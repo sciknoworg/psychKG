@@ -1,0 +1,67 @@
+# PsychKG extraction pipeline configuration.
+#
+# Relative paths are resolved against project_root, which is relative to
+# this file. Any value can be overridden on the command line, e.g.
+#   python run_pipeline.py --config configs/psychkg.yaml --set llm.provider=openai --set llm.model=gpt-4.1
+#
+# API keys are NOT stored here. Put them in .env (see .env.example).
+
+project_root: ..
+
+# ---------------------------------------------------------------- domain ---
+# A new domain = a new schema class + prompt templates + a copy of this file.
+domain:
+  name: psychology
+  description: psychological constructs and the instruments used to measure them
+  record_schema: kgextract.schemas.psychology:PsychMeasurementRecord
+  system_prompt: prompts/psychkg/system.txt
+  user_prompt: prompts/psychkg/user.txt
+
+# ----------------------------------------------------------------- paths ---
+paths:
+  tei_dir: data/papers_input_tei_xml     # GROBID TEI XML input
+  papers_dir: data/processed/papers      # ingestion output: <paper_id>.json
+  runs_dir: runs                         # one dated folder per extraction run
+
+# ------------------------------------------------------------------- llm ---
+# provider: kisski | openai | huggingface
+#   kisski      KISSKI / GWDG Chat AI (OpenAI-compatible). Key: KISSKI_API_KEY
+#   openai      OpenAI API.                                 Key: OPENAI_API_KEY
+#   huggingface Local transformers model (model = HF repo id or local path).
+# base_url, api_key_env and token_param default per provider; set them to override.
+llm:
+  provider: kisski
+  model: meta-llama-3.1-8b-instruct
+  temperature: 0.0              # null = not sent (needed for OpenAI reasoning models like o3)
+  max_output_tokens: 8000
+  structured_output: json_schema  # json_schema | json_object | none (prompt-only)
+  timeout: 180                  # seconds per request
+  max_retries: 3                # transport retries on rate limits / timeouts
+  extra_params: {}              # passed through to the API call as-is
+
+# Example alternatives:
+# llm:
+#   provider: openai
+#   model: gpt-4.1
+# llm:
+#   provider: huggingface
+#   model: Qwen/Qwen2.5-7B-Instruct
+#   structured_output: none
+#   device_map: auto
+#   torch_dtype: bfloat16
+
+# ---------------------------------------------------------------- prompt ---
+prompt:
+  max_paper_chars: 130000       # paper text beyond this is cut (logged per paper)
+  include_tables: true          # table/figure captions and cell text
+  include_back_matter: true     # appendices etc. (never the reference list)
+
+# ------------------------------------------------------------ validation ---
+validation:
+  max_retries: 1                # re-ask once if the answer breaks the schema
+  retry_temperature: 0.4        # retries use this, so they don't repeat a looping answer; null = llm.temperature
+  grounding_threshold: 90       # 0-100 fuzzy match score for justifications; 100 = exact only
+
+# ------------------------------------------------------------------- run ---
+run:
+  save_prompts: false           # true = store each full prompt in the run folder

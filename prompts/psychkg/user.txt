@@ -1,0 +1,24 @@
+Extract structured records from the psychology research article below. The records will build a knowledge graph that links psychological constructs to the instruments used to measure them.
+
+Create one record for every construct that THIS study measured with an identifiable instrument, scale, questionnaire, task or procedure. If one construct was measured with two instruments, create two records. Do not create records for instruments that are only cited from other studies.
+
+Fields of each record:
+$field_spec
+
+Rules:
+- `construct` and `measured_by` are short noun phrases usable as knowledge-graph entities, not sentences.
+- List each construct–instrument pair only ONCE, even if the article mentions it several times. Choose the clearest justification for it. Never repeat a record.
+- Use null for any optional field the article does not report. Never invent values.
+- `statistic` and `reliability` are copied exactly as written in the article (numbers and symbols included).
+- `justification` must be copied VERBATIM from the article: 1-3 consecutive sentences, no paraphrasing, no merging of text from different places. Records whose justification cannot be found word for word in the article are discarded.
+- If the article measures no psychological construct, return {"records": []}.
+
+Answer with only a JSON object in exactly this format:
+$output_example
+
+Article title: $title
+
+Article:
+<<<
+$paper_text
+>>>

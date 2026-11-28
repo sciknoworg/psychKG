@@ -23,6 +23,41 @@ Built to extract **construct–measurement–justification** triples from psycho
 
 ---
 
+## 🔁 Pipeline v2 (`kgextract`)
+
+A config-driven re-implementation that replaces the three scripts in `src/`.
+One config file chooses the domain schema, prompt and LLM backend
+(`kisski`, `openai` or `huggingface`).
+
+```
+configs/psychkg.yaml        settings for PsychKG (paths, LLM, prompt, validation)
+prompts/psychkg/            system + user prompt templates
+kgextract/
+  config.py                 loads + validates the YAML config, reads keys from .env
+  schemas/base.py           domain-independent record base class
+  schemas/psychology.py     8-field PsychKG record
+  ingestion.py              TEI XML -> data/processed/papers/<id>.json
+  prompt_builder.py         paper.json + template -> chat messages
+  llm/                      backends: openai_compatible.py (KISSKI, OpenAI), huggingface.py
+  extraction.py             one structured-output call per paper, raw answers saved
+  validation.py             schema check (+1 retry) and justification grounding
+run_pipeline.py             runs all steps
+runs/<date>_<provider>_<model>/   one folder per run (raw/, records/, rejected/, manifest, summary)
+```
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env               # add KISSKI_API_KEY (or OPENAI_API_KEY)
+python run_pipeline.py --dry-run   # build prompts only, no API calls
+python run_pipeline.py --limit 5   # small test run
+python run_pipeline.py             # all papers
+python run_pipeline.py --set llm.provider=openai --set llm.model=gpt-4.1
+python run_pipeline.py --resume runs/<run-folder>   # continue an interrupted run
+```
+
+
+---
+
 ## 📥 Input
 
 Raw TEI‑XML papers located in:
