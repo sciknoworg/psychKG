@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-d' following Maniscalco and Lau's (2012) method",
+    "population": "participants from the online Prolific platform",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, we calculated the meta-d' following Maniscalco and Lau's (2012) method, which provides a measure of metacognitive sensitivity which is independent of criterion biases."
+  },
+  {
+    "construct": "second-step metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "conventional d' formula",
+    "population": "participants from the online Prolific platform",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, to calculate second-step metacognitive sensitivity we used the conventional d' formula."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence scale ranging from \"I am not confident at all\" to \"I am completely sure that I was correct\", with 10 possible ratings",
+    "population": "participants from the online Prolific platform",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure type-2 performance, participants used a confidence scale ranging from \"I am not confident at all\" to \"I am completely sure that I was correct\", with 10 possible ratings."
+  },
+  {
+    "construct": "type-1 perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "perceptual task",
+    "population": "participants from the online Prolific platform",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The stimuli consisted of two classes of shapes (Xs and Os) arranged in a 7x7 grid, and participants were required to identify the predominant class in the ensemble (Haddara and Rahnev, 2022)."
+  }
+]

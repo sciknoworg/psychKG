@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "behavioral tendency to explore or exploit",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "inside the MR scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Considerable variation in participants' GUTs suggested that the participants differed in their behavioral tendency to either explore or exploit."
+  },
+  {
+    "construct": "giving-up times (GUT)",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "inside the MR scanner",
+    "statistic": "r Pearson = -0.676, p = .001",
+    "reliability": null,
+    "justification": "We were particularly interested in the participants' giving-up times (GUT). They are defined as the time since the last reward capture and leaving the current patch."
+  },
+  {
+    "construct": "residence times",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "inside the MR scanner",
+    "statistic": "r pearson = -0.653, p = .002",
+    "reliability": null,
+    "justification": "The same pattern of results we observed for the residence times (i.e, search times spent per display)."
+  },
+  {
+    "construct": "patch-leaving decisions",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "inside the MR scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim was to identify the neural correlates supporting exploratory shifts of attention during a visual foraging paradigm and to link brain activity related to exploration to behavioral parameters indexing rules of thumbs the participants used to make exploratory foraging decisions (specifically patch-leaving decisions)."
+  },
+  {
+    "construct": "monetary earnings",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "inside the MR scanner",
+    "statistic": "r pearson = -0.653, p = .002",
+    "reliability": null,
+    "justification": "They earned a monetary reward each time they located a target item using an MR-compatible PC-mouse inside the scanner."
+  }
+]

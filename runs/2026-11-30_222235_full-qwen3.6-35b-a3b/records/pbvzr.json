@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "accuracy violations",
+    "normalized_construct": null,
+    "measured_by": "dots task",
+    "population": "undergraduate students and Prolific participants",
+    "setting": "laboratory and online settings",
+    "statistic": "t(41) = 5.9, p < 0.001",
+    "reliability": null,
+    "justification": "We utilized the dots task (e.g., Gino et al., 2010;Hochman et al., 2016), a perceptual task that creates a conflict between accuracy and profit maximization (when incorrect responses yield higher payoffs than correct responses). This task has three advantages. It consists of many trials, thus permitting the examination of violation behavior over time."
+  }
+]

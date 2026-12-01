@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "personal choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "predator detection task",
+    "population": "141 students from Wageningen University (the Netherlands) and the University of Bielefeld (Germany)",
+    "setting": "laboratory group task",
+    "statistic": "74%",
+    "reliability": null,
+    "justification": "Participants achieved an accuracy of 74% in their personal choice ( Fig. 2a), and participants reporting higher confidence in their personal choice were also more accurate ( Fig. 2b; β = 3.82, CI = [3.35, 4.28])."
+  },
+  {
+    "construct": "confidence in personal choice",
+    "normalized_construct": null,
+    "measured_by": "predator detection task",
+    "population": "141 students from Wageningen University (the Netherlands) and the University of Bielefeld (Germany)",
+    "setting": "laboratory group task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They then made a personal choice on whether to 'Stay' or 'Escape' and then reported their confidence in that choice on a scale from 50% to 100%."
+  },
+  {
+    "construct": "response time during social choice",
+    "normalized_construct": null,
+    "measured_by": "predator detection task",
+    "population": "141 students from Wageningen University (the Netherlands) and the University of Bielefeld (Germany)",
+    "setting": "laboratory group task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were free to enter their choice at any point in time; they could thus respond early (thereby providing social information) or wait to observe the decisions of others."
+  },
+  {
+    "construct": "improvement in decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "predator detection task",
+    "population": "141 students from Wageningen University (the Netherlands) and the University of Bielefeld (Germany)",
+    "setting": "laboratory group task",
+    "statistic": "more than 15%",
+    "reliability": null,
+    "justification": "Participants reporting the lowest confidence level improved in more than 15% of trials; whereas the most confident, in less than 1% of trials."
+  }
+]

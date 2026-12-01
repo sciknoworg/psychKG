@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "candidate ratings",
+    "normalized_construct": null,
+    "measured_by": "feeling thermometer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately after reading the posts, participants rated the candidate on a feeling thermometer ( Figure 1C)."
+  },
+  {
+    "construct": "headline accuracy discernment",
+    "normalized_construct": null,
+    "measured_by": "MIST-20 headline accuracy judgment measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading posts about each candidate and providing a rating, participants then completed a series of self-report questionnaires (see Methods), as well as the MIST-20 headline accuracy judgment measure (40)."
+  },
+  {
+    "construct": "analytic thinking",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, higher scores on the Cognitive Reflection Test (CRT), which measures the degree to which people use analytical reasoning to overcome intuitive but incorrect responses, predicts greater accuracy discernment, i.e., success in identifying false information (18)."
+  },
+  {
+    "construct": "digital literacy",
+    "normalized_construct": null,
+    "measured_by": "digital literacy measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha among the pilot sample for these 6 items was .72, which we determined to be acceptable reliability.",
+    "justification": "We also included a novel digital literacy measure, building on (19,20); the digital literacy measure included 6 multiple-choice questions with 4 response options each to examine factual knowledge of user experience and content moderation on social media platforms."
+  },
+  {
+    "construct": "epistemic beliefs",
+    "normalized_construct": null,
+    "measured_by": "epistemic beliefs measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After viewing posts about all 27 candidates, participants completed several questionnaires: the Cognitive Reflection Test (CRT-2) (52); epistemic beliefs measure (21); two affective polarization measures -a dictator game, following (53), and a partisan feeling thermometer, following (54); a belief superiority measure (55); and the MIST-20 headline accuracy discernment scale (40)."
+  },
+  {
+    "construct": "affective polarization",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After viewing posts about all 27 candidates, participants completed several questionnaires: the Cognitive Reflection Test (CRT-2) (52); epistemic beliefs measure (21); two affective polarization measures -a dictator game, following (53), and a partisan feeling thermometer, following (54); a belief superiority measure (55); and the MIST-20 headline accuracy discernment scale (40)."
+  },
+  {
+    "construct": "affective polarization",
+    "normalized_construct": null,
+    "measured_by": "partisan feeling thermometer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After viewing posts about all 27 candidates, participants completed several questionnaires: the Cognitive Reflection Test (CRT-2) (52); epistemic beliefs measure (21); two affective polarization measures -a dictator game, following (53), and a partisan feeling thermometer, following (54); a belief superiority measure (55); and the MIST-20 headline accuracy discernment scale (40)."
+  },
+  {
+    "construct": "belief superiority",
+    "normalized_construct": null,
+    "measured_by": "belief superiority measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After viewing posts about all 27 candidates, participants completed several questionnaires: the Cognitive Reflection Test (CRT-2) (52); epistemic beliefs measure (21); two affective polarization measures -a dictator game, following (53), and a partisan feeling thermometer, following (54); a belief superiority measure (55); and the MIST-20 headline accuracy discernment scale (40)."
+  },
+  {
+    "construct": "cognitive empathy",
+    "normalized_construct": null,
+    "measured_by": "Questionnaire of Cognitive and Affective Empathy (QCAE)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected three exploratory individual difference measures: theQuestionnaire of Cognitive and Affective Empathy (58), which includes separate cognitive empathy and affective empathy components, the 12-item abbreviated Intolerance of Uncertainty (IUS) scale (59), and the 10-item Actively Open-Minded Thinking scale (25, 60)."
+  },
+  {
+    "construct": "intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty (IUS) scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected three exploratory individual difference measures: theQuestionnaire of Cognitive and Affective Empathy (58), which includes separate cognitive empathy and affective empathy components, the 12-item abbreviated Intolerance of Uncertainty (IUS) scale (59), and the 10-item Actively Open-Minded Thinking scale (25, 60)."
+  },
+  {
+    "construct": "actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "Actively Open-Minded Thinking scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected three exploratory individual difference measures: theQuestionnaire of Cognitive and Affective Empathy (58), which includes separate cognitive empathy and affective empathy components, the 12-item abbreviated Intolerance of Uncertainty (IUS) scale (59), and the 10-item Actively Open-Minded Thinking scale (25, 60)."
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "recognition memory test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, memory was assessed via a recognition memory test ( Figure 1E)."
+  }
+]

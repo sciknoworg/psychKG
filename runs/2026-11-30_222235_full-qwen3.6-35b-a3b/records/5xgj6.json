@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "treatment recommendation",
+    "normalized_construct": null,
+    "measured_by": "decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with a verbal or numerical probability by the physician (e.g., \"It is possible that the treatment will be helpful in that case\" or \"There is a 40% chance of the treatment being helpful in that case\"). Considering this probabilistic information about effectiveness of treatment, participants were asked to rate how much they would recommend this treatment to the friend, using a scale labeled \"not at all\" on the far left and \"absolutely\" on the far right."
+  },
+  {
+    "construct": "interpretation of verbal probabilities",
+    "normalized_construct": null,
+    "measured_by": "task measuring membership functions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this task, participants were presented with a single verbal probability by the physician and 11 probability values (1%, 10%, 20%,..., 90%, and 99%) simultaneously and asked to rate the degree (membership value) to which the verbal probability described each probability using a scale labeled \"not at all\" on the far left and \"absolutely\" on the far right."
+  },
+  {
+    "construct": "choice of directionality",
+    "normalized_construct": null,
+    "measured_by": "phrase choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted a phrase choice task. The cover story was as follows: Suppose there is a costly and long-lasting treatment for migraines based on acupuncture, which was administered to 10 patients."
+  },
+  {
+    "construct": "interpretation of verbal probabilities",
+    "normalized_construct": null,
+    "measured_by": "numerical translation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The numerical translation task has been used to measure how participants interpret verbal probabilities and to provide important findings in research on verbal probabilities (Meder et al., 2022;Teigen & Brun, 1999)."
+  }
+]

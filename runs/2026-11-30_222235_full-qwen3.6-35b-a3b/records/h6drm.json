@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "recognition of optimal strategy",
+    "normalized_construct": null,
+    "measured_by": "Actor Choice test trial",
+    "population": "3- and 4-year-old US children",
+    "setting": null,
+    "statistic": "3-year-olds: 20/24 children (83%) chose the Optimal Actor, binomial test p = .002); 4-year-olds: 23/26 children (88%) chose the optimal actor, binomial test p < .001",
+    "reliability": null,
+    "justification": "In the single Actor Choice Test trial (Supplemental Video S5; Figure 1), the experimenter showed children the photos of the Optimal Actor and Suboptimal Actor (whether the Optimal Actor was on the right or the left was counterbalanced across participants) and said, \"We will play the marble game again, but this time you get to choose who plays the game. Remember, our goal is to catch the marble. Who will catch the marble for sure?\" Children selected an actor by pointing to her photo or by saying the actor's name (43 children pointed, 7 children said the actor's name)."
+  },
+  {
+    "construct": "use of optimal catching strategy",
+    "normalized_construct": null,
+    "measured_by": "Marble Catch test trial",
+    "population": "3- and 4-year-old US children",
+    "setting": null,
+    "statistic": "3-year-olds: 6/24 children (25%) used the optimal strategy; 4-year-olds: 19/24 children (79%) used the optimal strategy; Fisher's exact test p < .001, two-tailed",
+    "reliability": null,
+    "justification": "In the first Marble Catch test trial, the experimenter held the marble over the opening at the top of the tube and said, \"Okay, are you ready? Can you catch the marble?\" The experimenter waited until children placed their hand/s either under one or both openings (usually 3-5 seconds). Once children had positioned their hand(s), the experimenter dropped the marble into the top of the tube."
+  }
+]

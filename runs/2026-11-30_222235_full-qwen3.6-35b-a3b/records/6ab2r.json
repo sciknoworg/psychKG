@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "marijuana withdrawal",
+    "normalized_construct": null,
+    "measured_by": "Marijuana Withdrawal Checklist",
+    "population": "heavy marijuana users",
+    "setting": "experimental session",
+    "statistic": null,
+    "reliability": "α=0.86",
+    "justification": "As expected, deprived users displayed significantly greater reported time since last use, reported greater withdrawal (Marijuana Withdrawal Checklist; Budney, Novy, & Hughes, 1999) and craving (Marijuana Craving Questionnaire; Heishman, Singleton, & Liguori, 2001) during the experimental session than did non-deprived users."
+  },
+  {
+    "construct": "marijuana craving",
+    "normalized_construct": null,
+    "measured_by": "Marijuana Craving Questionnaire",
+    "population": "heavy marijuana users",
+    "setting": "experimental session",
+    "statistic": null,
+    "reliability": "α=0.82",
+    "justification": "As expected, deprived users displayed significantly greater reported time since last use, reported greater withdrawal (Marijuana Withdrawal Checklist; Budney, Novy, & Hughes, 1999) and craving (Marijuana Craving Questionnaire; Heishman, Singleton, & Liguori, 2001) during the experimental session than did non-deprived users."
+  },
+  {
+    "construct": "subjective reward valuation",
+    "normalized_construct": null,
+    "measured_by": "Reward Uncertainty Decision-Making Task",
+    "population": "heavy marijuana users",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined the effects of acute (3 days) marijuana deprivation on heavy marijuana users' subjective reward valuation of certain vs. uncertain monetary rewards in a modified version of a decision-making task developed by Huettel and colleagues (2006)."
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.1
+    },
+    "record": {
+      "construct": "Self-reported depressive symptoms",
+      "normalized_construct": null,
+      "measured_by": "Beck Depression Inventory-II",
+      "population": "patients with recurrent depression",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "The total score of the Beck Depression Inventory-II (Beck et al., 1996) consists of 17 items assessing symptoms of depression that are rated on a scale from 0 = not present to 4 = severe."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.9
+    },
+    "record": {
+      "construct": "Emotion regulation strategies",
+      "normalized_construct": null,
+      "measured_by": "Cognitive Emotion Regulation Questionnaire",
+      "population": "patients with recurrent depression",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "The CERQ is a 36-item questionnaire assessing individuals' propensity to employ four maladaptive (Catastrophizing, Rumination, Other-Blame, and Self-Blame) and five adaptive (Acceptance, Positive Refocusing, Positive Reappraisal, Putting into Perspective, and Refocus on Planning) emotion regulation strategies when they were confronted with negative events."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.2
+    },
+    "record": {
+      "construct": "Baseline depression severity",
+      "normalized_construct": null,
+      "measured_by": "GRID-HAMD",
+      "population": "patients with recurrent depression",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "The only predictor available to the models was baseline symptom severity on the clinician-assessed Hamilton Rating Scale for Depression (HAMD; Hamilton, 1967) ( Figure S2), assessed using the 17-item GRID-HAMD (Williams et al., 2008)."
+    }
+  }
+]

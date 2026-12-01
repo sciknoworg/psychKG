@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence in judgment",
+    "normalized_construct": null,
+    "measured_by": "confidence rating box",
+    "population": "University of Florida participants",
+    "setting": "virtual reality environment",
+    "statistic": "average confidence level for hit trials was 3.79",
+    "reliability": null,
+    "justification": "Whenever the participants perceived a soldier, the instructions noted that they should (1) report the presence of the soldier via the trigger on a hand-held controller, and then (2) report their confidence in this judgment via a dialogue-box that popped up on the screen."
+  },
+  {
+    "construct": "target detection performance",
+    "normalized_construct": null,
+    "measured_by": "hand-held controller trigger button",
+    "population": "University of Florida participants",
+    "setting": "virtual reality environment",
+    "statistic": "average hit rate (0.81)",
+    "reliability": null,
+    "justification": "Participants were instructed to report when they perceived the soldier by pressing the trigger button on the controller."
+  },
+  {
+    "construct": "fixation success",
+    "normalized_construct": null,
+    "measured_by": "SteamVR eye-tracking Version 2.0",
+    "population": "University of Florida participants",
+    "setting": "virtual reality environment",
+    "statistic": "overall average of 81.3%",
+    "reliability": null,
+    "justification": "Before the experimental task, participants underwent an eye-tracking calibration using SteamVR Tracking Version 2.0 ( Figure 1A)."
+  }
+]

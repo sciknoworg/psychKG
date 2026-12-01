@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective estimations about vehicle behaviour",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected their subjective estimations about vehicle behaviour using a questionnaire. The questionnaire consisted of two questions."
+  },
+  {
+    "construct": "pedestrian road-crossing behaviour",
+    "normalized_construct": null,
+    "measured_by": "road-crossing task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, participants were required to complete two different tasks, including a natural road crossing task and a vehicle behaviour estimation task. Task one was a road-crossing task."
+  }
+]

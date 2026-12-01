@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "search performance",
+    "normalized_construct": null,
+    "measured_by": "active search task",
+    "population": "Ten subjects",
+    "setting": "computer-illustrated environments",
+    "statistic": "F (4,32) = 5.769, p = .001, η 2 = .419",
+    "reliability": null,
+    "justification": "Search performance was measured in two ways: points earned and reaction time. Both measures were analyzed using a mixed analysis of variance."
+  }
+]

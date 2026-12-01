@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "financial support",
+    "normalized_construct": null,
+    "measured_by": "Likert-type scale",
+    "population": "Twenty healthy, unpaid volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were shown seven fictional charities and asked their financial support on a Likert-type scale."
+  },
+  {
+    "construct": "offer acceptance",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "Twenty healthy, unpaid volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For behaviour, we analysed the acceptance rate whereas for EEG, we analysed the MFN, additionally including electrode (FCz, Cz, CPz) as factor."
+  },
+  {
+    "construct": "Medial frontal negativity",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": "Twenty healthy, unpaid volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "EEG activity was digitised at 1024 Hz from 64 scalp locations using active electrodes."
+  }
+]

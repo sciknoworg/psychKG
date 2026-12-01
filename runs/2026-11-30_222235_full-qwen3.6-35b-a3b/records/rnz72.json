@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "policy complexity",
+    "normalized_construct": null,
+    "measured_by": "instrumental learning tasks",
+    "population": "200 subjects on Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Policy complexity is formally defined as the mutual information between states and actions, which measures the average number of bits necessary to encode a policy: I_π(S; A) = ∑_s P(s) ∑_a π(a|s) log [π(a|s)/P(a)]"
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "instrumental learning tasks",
+    "population": "200 subjects on Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To build response time predictions into our model, we make two assumptions. First, we assumed that RT is monotonically related to the policy cost, log π_θ(a|s)/P(a). Second, we assumed that RT is monotonically related to the entropy of the policy on a given trial: H = -∑_a π_θ(a|s) log π_θ(a|s)."
+  },
+  {
+    "construct": "action bias",
+    "normalized_construct": null,
+    "measured_by": "instrumental learning tasks",
+    "population": "200 subjects on Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We computed the difference between suboptimal actions in states for which the optimal action was not high in marginal probability (Fig 6A)."
+  }
+]

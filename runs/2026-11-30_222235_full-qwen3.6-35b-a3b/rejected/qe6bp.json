@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 76.6
+    },
+    "record": {
+      "construct": "strategic plans",
+      "normalized_construct": null,
+      "measured_by": "pre-game writing task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Before starting the game, participants wrote strategic plans describing how they would ideally play the game."
+    }
+  }
+]

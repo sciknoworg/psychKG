@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceived changes in cognitive functions",
+    "normalized_construct": null,
+    "measured_by": "18-item questionnaire on perceived changes in cognitive functions",
+    "population": "oncological patients",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eighteen items were used to ask about changes in cognitive functions in the following categories: (1) Senses (4 items), (2) Attention (3 items), (3) Memory (4 items), (4) Spatial functions (2 items), (5) Problem solving and decision-making (4 items), (6) Verbal fluency (1 item)."
+  },
+  {
+    "construct": "post-traumatic stress",
+    "normalized_construct": null,
+    "measured_by": "International Trauma Questionnaire (ITQ)",
+    "population": "oncological patients",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Post-traumatic stress was measured by the ITQ (International Trauma Questionnaire [24]) which examines 6 core PTSD symptoms. The response scale ranges from 0 to 4, with a higher number indicating a higher level of post-traumatic stress."
+  },
+  {
+    "construct": "neuroticism",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory-2-Short form (BFI-2-S)",
+    "population": "oncological patients",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Neuroticism was measured by a 6-item subscale from the BFI-2-S (Big Five Inventory-2-Short form [25]). The response scale ranges from 0 to 4, with a higher number indicating a higher level of neuroticism."
+  }
+]

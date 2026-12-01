@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "free-response session",
+    "population": "students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choice accuracy in each session and three measures of confidence resolution are reported in Table 1 as averages over subjects. For the free-response session, accuracy corresponds to the fraction of trials in which subjects selected the stream generated from the higher Gaussian."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "interrogation session",
+    "population": "students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the interrogation session, accuracy corresponds to the selection of the alternative which received higher evidence in that trial, as selecting based on this is the best strategy a subject can adopt."
+  },
+  {
+    "construct": "confidence resolution",
+    "normalized_construct": null,
+    "measured_by": "difference between the confidence of correct and error responses",
+    "population": "students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three measures of confidence resolution were computed: i) the difference between the confidence of correct and error responses, ii) the trial by trial Gamma correlation between confidence and accuracy (Nelson, 1984), iii) the type-2 AUROC measure of metacognitive performance (Fleming & Lau, 2014)."
+  },
+  {
+    "construct": "confidence resolution",
+    "normalized_construct": null,
+    "measured_by": "trial by trial Gamma correlation between confidence and accuracy",
+    "population": "students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three measures of confidence resolution were computed: i) the difference between the confidence of correct and error responses, ii) the trial by trial Gamma correlation between confidence and accuracy (Nelson, 1984), iii) the type-2 AUROC measure of metacognitive performance (Fleming & Lau, 2014)."
+  },
+  {
+    "construct": "metacognitive performance",
+    "normalized_construct": null,
+    "measured_by": "type-2 AUROC measure of metacognitive performance",
+    "population": "students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three measures of confidence resolution were computed: i) the difference between the confidence of correct and error responses, ii) the trial by trial Gamma correlation between confidence and accuracy (Nelson, 1984), iii) the type-2 AUROC measure of metacognitive performance (Fleming & Lau, 2014)."
+  }
+]

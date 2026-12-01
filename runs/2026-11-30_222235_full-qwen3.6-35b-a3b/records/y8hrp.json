@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "broad autism phenotypes",
+    "normalized_construct": null,
+    "measured_by": "Broad Autism Phenotype Questionnaire (BAPQ)",
+    "population": "1001 online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure the expression of autism-related phenotypes, participants were asked to complete the Broad Autism Phenotype Questionnaire (BAPQ) prior to the task (22)."
+  },
+  {
+    "construct": "value-based decision making strategies",
+    "normalized_construct": null,
+    "measured_by": "restless three-armed bandit task",
+    "population": "1001 online participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine individual differences in value-based decision-making strategies, we employed a restless three-armed bandit task."
+  }
+]

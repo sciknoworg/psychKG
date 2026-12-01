@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "desirability",
+    "normalized_construct": null,
+    "measured_by": "scale from -50 to 50",
+    "population": "adults recruited from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, each participant rated the desirability of each item for eating or giving as a gift on a scale from -50 to 50."
+  },
+  {
+    "construct": "frequency of consumption",
+    "normalized_construct": null,
+    "measured_by": "scale from -50 to 50",
+    "population": "adults recruited from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated how frequently they consumed/gifted each of the items on a scale from -50 to 50."
+  }
+]

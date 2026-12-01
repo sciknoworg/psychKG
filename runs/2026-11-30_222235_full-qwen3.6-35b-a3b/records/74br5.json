@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "choice-consistency",
+    "normalized_construct": null,
+    "measured_by": "critical cost efficiency index",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": "r = −0.033",
+    "justification": "The critical cost efficiency index can be interpreted as how consistently multiple attributes of choice options are integrated into a decision value."
+  },
+  {
+    "construct": "choice-consistency",
+    "normalized_construct": null,
+    "measured_by": "Houtman-Maks-Index",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Further, we explored the robustness of our results using similar indices such as the money pump index (Echenique et al., 2011), the Houtman-Maks-Index (Heufer & Hjertstrand, 2015) and the minimum cost index (Dean & Martin, 2016)."
+  },
+  {
+    "construct": "choice-consistency",
+    "normalized_construct": null,
+    "measured_by": "Money Pump Index",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Further, we explored the robustness of our results using similar indices such as the money pump index (Echenique et al., 2011), the Houtman-Maks-Index (Heufer & Hjertstrand, 2015) and the minimum cost index (Dean & Martin, 2016)."
+  },
+  {
+    "construct": "choice-consistency",
+    "normalized_construct": null,
+    "measured_by": "Minimum Cost Index",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Further, we explored the robustness of our results using similar indices such as the money pump index (Echenique et al., 2011), the Houtman-Maks-Index (Heufer & Hjertstrand, 2015) and the minimum cost index (Dean & Martin, 2016)."
+  },
+  {
+    "construct": "memory representation strength",
+    "normalized_construct": null,
+    "measured_by": "exemplar reconstruction task",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We operationalized the memory representation strength of the exemplar as the absolute error with which its orientation could be reconstructed by the participants."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Age differences in choice were assessed using a within-subjects paradigm, where participants encountered the same choices in both description and experience formats. Participants were presented with a series of problems requiring a choice between two alternative \"point machines.\""
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Studies can test for rareweighting biases by comparing participants' choices across a set of problems that vary systematically as a function of rare-outcome favorability."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also took more risks in loss problems relative to gain problems (b=-0.34, OR=0.71, p=.002), evidence for loss aversion [8]."
+  },
+  {
+    "construct": "expected-value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "It is also important to consider whether age patterns in description or experience vary according to the relative advantageousness, or Expected Value (EV), of each option, computed as the sum of each possible outcome value, multiplied by its probability of occurring."
+  },
+  {
+    "construct": "uncertainty tolerance",
+    "normalized_construct": null,
+    "measured_by": "experience sampling",
+    "population": "adolescents and adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of samples taken before making a choice is thought to reflect a participant's attitude towards uncertainty, with less searching reflecting a greater uncertainty tolerance, or a greater willingness to make decisions with less information ([21]; also see S1 for a related brief discussion and analysis of Sampling Error)."
+  },
+  {
+    "construct": "gaze bias",
+    "normalized_construct": null,
+    "measured_by": "Tobii T60XL eye-tracking system",
+    "population": "adolescents and adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To better understand decision processes in description, we measured eye gaze and pupil size using a Tobii T60XL eye-tracking system at 60hz."
+  },
+  {
+    "construct": "pupil dilation",
+    "normalized_construct": null,
+    "measured_by": "Tobii T60XL eye-tracking system",
+    "population": "adolescents and adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pupil dilation, which can be measured simultaneously with eye gaze position, provides additional insights into physiological processing during decision making, as it is linked with noradrenergic activity in the locus coeruleus (LC; [41])."
+  },
+  {
+    "construct": "probability estimation",
+    "normalized_construct": null,
+    "measured_by": "probability estimation task",
+    "population": "adolescents and adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a validity check on participants' ability to form outcome probability estimates from experience sampling, participants completed a probability estimation task (see S1)."
+  }
+]

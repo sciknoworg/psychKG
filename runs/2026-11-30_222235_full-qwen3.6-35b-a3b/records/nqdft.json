@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "General decision-making style",
+    "normalized_construct": null,
+    "measured_by": "General Decision Making Style (GDMS) scale",
+    "population": "undergraduate students, employed adults, and entrepreneurs",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure decision-making styles, we used Scott and Bruce (1995) General Decision Making Style (GDMS) scale that assesses five different decision-making styles: rational, intuitive, avoidant, spontaneous and dependent. Each of the styles is assessed by five self-report items and the task of participants was to indicate their level of agreement with each of the statements on a five-point scale (1 = completely disagree, 5 = completely agree)."
+  },
+  {
+    "construct": "Fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource (ICAR)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured fluid intelligence with a 16 items version of the International Cognitive Ability Resource (ICAR; for details see icar-project.com and Condon and Revelle, 2014). ICAR is a broad cognitive ability assessment tool consisting of four different types of tasks: letters and numbers series, matrix reasoning items, verbal reasoning items and three-dimensional rotation items."
+  },
+  {
+    "construct": "Numeracy",
+    "normalized_construct": null,
+    "measured_by": "The Berlin numeracy test (BNT)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used The Berlin numeracy test (BNT; Cokely, Galesic, Schulz, Ghazal, & Garcia-Retamero, 2012) as a measure of numeracy. The BNT is a four-question test for assessing numeracy and risk literacy."
+  },
+  {
+    "construct": "Negative decision outcomes",
+    "normalized_construct": null,
+    "measured_by": "decisionoutcome inventory (DOI)",
+    "population": "undergraduate students and employed adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured negative decision outcomes (NDO) with the decisionoutcome inventory (DOI). DOI was developed by Bruine de Bruin et al. (2007) as a measure of decisionmaking success in terms of avoiding negative decision outcomes."
+  },
+  {
+    "construct": "Big 5 personality traits",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "employed adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items. Participants were instructed to rate the accuracy of the description on a five-point scale (1 = Completely incorrect 5 = Completely correct) and the total score is the average of the ratings on the four items per trait, after the items were recoded so that a higher score indicates a higher degree of a trait."
+  },
+  {
+    "construct": "Cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive reflection test (CRT)",
+    "population": "employed adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "CRT is test that originally (Frederick, 2005) consisted of three items, each with a distinctive characteristic of pitting an intuitive, but incorrect responses against a correct one. In this study, we used six items, each cuing strong but incorrect intuitive response 2 . The average of correct responses represented a total score."
+  },
+  {
+    "construct": "Job satisfaction",
+    "normalized_construct": null,
+    "measured_by": "single item",
+    "population": "employed adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured job satisfaction with a single item were participants rated their satisfaction on a five-point scale (1 = Very dissatisfied, 5 = Very satisfied)."
+  },
+  {
+    "construct": "Career satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Career Satisfaction Scale",
+    "population": "employed adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured career satisfaction with the five-item Career Satisfaction Scale (Greenhaus, Parasuraman, & Wormley, 1990). The participants were instructed to indicate to what extent they agreed or disagreed (1 = Completely disagree, 5 = Completely agree) with career related statements (see Appendix)."
+  },
+  {
+    "construct": "In-role job performance",
+    "normalized_construct": null,
+    "measured_by": "In-role Behaviors Scale",
+    "population": "employed adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This construct was measured with the In-role Behaviors Scale (Williams & Anderson, 1991) consisting of seven statements. Participants rated their agreement with these statements on a five-point scale (1 = Completely disagree, 5 = Completely agree)."
+  },
+  {
+    "construct": "Counterproductive work behavior",
+    "normalized_construct": null,
+    "measured_by": "short, 10-item measure developed by Spector et al. (2010)",
+    "population": "employed adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured counterproductive work behavior with a short, 10-item measure developed by Spector et al. (2010). The participants were instructed to rate how frequently they displayed different counterproductive work behaviors at their workplace during the last six months."
+  },
+  {
+    "construct": "Peer-rated general decision-making quality",
+    "normalized_construct": null,
+    "measured_by": "scale developed by Wood (2012)",
+    "population": "employed adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Peer-rated general decision-making quality. The scale was developed by Wood (2012) and consists of four items. Participants' peers were instructed to rate their agreement with the statements describing their colleague/friend participants on a five-point scale (1 = Completely disagree, 5 = Completely agree)."
+  },
+  {
+    "construct": "Need for achievement",
+    "normalized_construct": null,
+    "measured_by": "Unified motive scale (UMS)",
+    "population": "entrepreneurs",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured need for achievement (NfA) using the Unified motive scale (UMS) developed by Schönbrodt and Gerstenberg (2012). Achievement motivation is assessed with goal related items that require importance ratings on a six-point scale (1 = not important to me; 6 = extremely important to me)."
+  },
+  {
+    "construct": "Perceived entrepreneurial efficacy",
+    "normalized_construct": null,
+    "measured_by": "self-report scale from Slabbinck et al. (2018)",
+    "population": "employees of entrepreneurs",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adopted a self-report scale of entrepreneurial selfefficacy from Slabbinck et al. (2018) by reframing the items to be appropriate for employee ratings. The efficacy of entrepreneur was measured in terms of his/her employees' confidence in the ability of entrepreneur to perform critical entrepreneurial tasks."
+  },
+  {
+    "construct": "Perceived organizational support",
+    "normalized_construct": null,
+    "measured_by": "scale from Eisenberger, Huntington, Hutchison and Sowa (1986)",
+    "population": "employees of entrepreneurs",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured it with eight items taken from the Eisenberger, Huntington, Hutchison and Sowa (1986) scale, where participants indicated their level of agreement with the statements on a seven-point scale (1 = completely disagree, 7 = completely agree)."
+  },
+  {
+    "construct": "Job satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Index of Job Satisfaction measure",
+    "population": "employees of entrepreneurs",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured job satisfaction with five items taken from longer Index of Job Satisfaction measure (Brayfield & Rothe, 1951). Participants rated their level of agreement with five statements on a five-point scale (1 = completely disagree, 5 = completely agree), and the total score represents an average of their ratings on these five items."
+  },
+  {
+    "construct": "Intention of leaving organization",
+    "normalized_construct": null,
+    "measured_by": "three items assessing turnover intentions, adopted from Konovsky and Cropanzano, (1991)",
+    "population": "employees of entrepreneurs",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured this with three items assessing turnover intentions, adopted from Konovsky and Cropanzano, (1991). Participants rated their level of agreement with these statements on a five-point scale (1 = completely disagree, 5 = completely agree), and the total score was calculated as average of their ratings."
+  }
+]

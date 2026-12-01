@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Social distance",
+    "normalized_construct": null,
+    "measured_by": "seven-point scale (from 1, not similar at all to 7, extremely similar)",
+    "population": "81 participants recruited at a British university",
+    "setting": "laboratory",
+    "statistic": "M = 5.04, SD = 1.08) than participants in the Distant Contact condition (M = 3.26, SD = 1.66), t(79) = 5.71, p < .001, ηp 2 = .29",
+    "reliability": null,
+    "justification": "After completing the pricing task, participants were asked how similar the target person was to them on a seven-point scale (from 1, not similar at all to 7, extremely similar), based on the assumption that social distance would be reflected as a subjective similarity to the self (Liviatan et al., 2008)."
+  },
+  {
+    "construct": "Social distance",
+    "normalized_construct": null,
+    "measured_by": "seven point scale (from 1, not close at all to 7, extremely close)",
+    "population": "118 U.S. citizens recruited via Amazon's Mechanical Turk",
+    "setting": "online study",
+    "statistic": "M = 6.57, SD = .89) compared to participants in the Distant Contact condition (M = 2.86, SD = 1.70), t(116) = 14.32, p < .001, η 2 = .64",
+    "reliability": null,
+    "justification": "As a manipulation check, participants indicated how close the target person was to themselves on a seven point scale (from 1, not close at all to 7, extremely close)."
+  },
+  {
+    "construct": "Decision making focus",
+    "normalized_construct": null,
+    "measured_by": "two items on seven point scales (1, not important at all to 7, extremely important)",
+    "population": "118 U.S. citizens recruited via Amazon's Mechanical Turk",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated their responses for two items involving which aspect they thought was more important when making the pricing decisions, namely \"Maximizing monetary benefit of the target person\" and \"Fairness between a buyer and a seller\", each on seven point scales (1, not important at all to 7, extremely important)."
+  }
+]

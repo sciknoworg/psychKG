@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "participant confidence",
+    "normalized_construct": null,
+    "measured_by": "discrete confidence level (low, medium, and high)",
+    "population": "participants recruited using Amazon Mechanical Turk",
+    "setting": "concurrent and sequential paradigms",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each classification, the participant provided a discrete confidence level (low, medium, and high)."
+  },
+  {
+    "construct": "AI reliance",
+    "normalized_construct": null,
+    "measured_by": "cognitive modeling approach",
+    "population": "participants recruited using Amazon Mechanical Turk",
+    "setting": "concurrent and sequential paradigms",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Instead of using empirical measures to assess reliance, we developed a cognitive modeling approach that treats reliance as a latent construct."
+  }
+]

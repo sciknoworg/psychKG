@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "dual-systems reinforcement-learning model",
+    "population": "children aged 5 to 11 years and adults",
+    "setting": null,
+    "statistic": "Children had an average model-based contribution of 0.52 (SD = .17)",
+    "reliability": null,
+    "justification": "We used an established dual-systems reinforcement learning model, which has been tested previously (e.g. Daw et al., 2011;Kool et al., 2016Kool et al., , 2017, to estimate the parameter solutions used to determine the degree of model-based decision making in the behavior of the participants."
+  },
+  {
+    "construct": "metacontrol",
+    "normalized_construct": null,
+    "measured_by": "difference score in model-based contribution parameters",
+    "population": "children and adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Metacontrol was calculated as a difference score in the degree of model-based decision-making expressed during the low-and high-stake trials. The degree of model-based decision making was measured via a weighting parameter, whereby a value closer to 1 indicated more model-based control, and a value closer to 0 as more model-free control. Using a model with two weighing parameters, one for each stake condition, we measured the difference in the values between the two parameters."
+  },
+  {
+    "construct": "task performance",
+    "normalized_construct": null,
+    "measured_by": "corrected reward rate",
+    "population": "children",
+    "setting": null,
+    "statistic": "t(84) = 3.20, d = .35, p = .002, 95% CIs [.003, .013]",
+    "reliability": null,
+    "justification": "Performance on the task was calculated as each individual's corrected reward rate, which reflected the average number of points a participant earned per trial, corrected for each participant's possible rewards based on the drifting reward rates (Figure 1b)."
+  },
+  {
+    "construct": "model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "stay probability",
+    "population": "children and adults",
+    "setting": null,
+    "statistic": "beta = .12, se = .02, z = 5.56, p < .001",
+    "reliability": null,
+    "justification": "To complement the computational modeling analyses, we used generalized linear mixed models to approximate a behavioral model-based decision-making measure, which was the probability of repeating a visit to a planet (stay probability) as a function of reward on the previous trial."
+  }
+]

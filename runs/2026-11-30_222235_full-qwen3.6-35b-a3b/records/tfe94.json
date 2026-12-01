@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "sampling bias",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": "online participants and undergraduate students",
+    "setting": "online task",
+    "statistic": "MHC=8.52, MLC=6.85, V(36)=163, p=0.007 r=0.45",
+    "reliability": null,
+    "justification": "For the participants whose data was fit well by this model (36/40; see Supplements for details of the convergence tests), sampling bias estimates were significantly different between the two error cost conditions (see Figure 5D)."
+  },
+  {
+    "construct": "urgency weight",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": "online participants and undergraduate students",
+    "setting": "online task",
+    "statistic": "M=0.75, p=0.002",
+    "reliability": null,
+    "justification": "Within the SAMP model, a single urgency weight was estimated across the two conditions."
+  },
+  {
+    "construct": "accumulated evidence",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": "online participants and undergraduate students",
+    "setting": "online task",
+    "statistic": "MHC=5.56, MLC=4.89, V(39)=712, p<0.001, r=0.642",
+    "reliability": null,
+    "justification": "The stopping decisions (whether sample collection stopped or not), accumulated evidence (cumulative difference between the two decks), and sample count data (number of samples seen for the deck pair) were used to estimate individual model parameters under the different error cost conditions."
+  },
+  {
+    "construct": "number of samples used per decision",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": "online participants and undergraduate students",
+    "setting": "online task",
+    "statistic": "MHC=4.71, MLC=3.83, V(39)=802, p<0.001, r=0.833",
+    "reliability": null,
+    "justification": "The stopping decisions (whether sample collection stopped or not), accumulated evidence (cumulative difference between the two decks), and sample count data (number of samples seen for the deck pair) were used to estimate individual model parameters under the different error cost conditions."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": "online participants and undergraduate students",
+    "setting": "online task",
+    "statistic": "MHC=0.801, MLC=0.799, V(39)=433, p=0.76",
+    "reliability": null,
+    "justification": "We tested whether the error cost condition influenced three outcome metrics: the number of samples used per decision, accumulated evidence per decision, and accuracy."
+  }
+]

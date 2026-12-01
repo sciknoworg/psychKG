@@ -31,11 +31,11 @@ paths:
 # base_url, api_key_env and token_param default per provider; set them to override.
 llm:
   provider: kisski
-  model: meta-llama-3.1-8b-instruct
+  model: qwen3.6-35b-a3b
   temperature: 0.0              # null = not sent (needed for OpenAI reasoning models like o3)
-  max_output_tokens: 8000
+  max_output_tokens: 16000      # includes the model's hidden reasoning tokens
   structured_output: json_schema  # json_schema | json_object | none (prompt-only)
-  timeout: 180                  # seconds per request
+  timeout: 300                  # seconds per request; long papers + reasoning can exceed 180
   max_retries: 3                # transport retries on rate limits / timeouts
   extra_params: {}              # passed through to the API call as-is
 

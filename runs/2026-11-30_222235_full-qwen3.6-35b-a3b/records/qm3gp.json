@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "model-based and model-free reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The two-step task putatively distinguishes between participants' tendency to utilise modelbased versus model-free RL on a trial-by-trial basis (Figure 1)."
+  },
+  {
+    "construct": "goal-directed behaviour",
+    "normalized_construct": null,
+    "measured_by": "selective devaluation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In said outcome devaluation task, participants are instrumentally trained to associate actions with different food stimuli (e.g., chocolate and tomato soup). After a selective devaluation of one reward by feeding the participant to satiety on that food item, participants are tested in extinction (i.e., in the absence of all food delivery). Goal-directed behaviour is captured by sensitivity to outcome devaluation."
+  },
+  {
+    "construct": "goal-directed behaviour",
+    "normalized_construct": null,
+    "measured_by": "outcome devaluation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Goal-directed behaviour is captured by sensitivity to outcome devaluation."
+  },
+  {
+    "construct": "habitual behaviour",
+    "normalized_construct": null,
+    "measured_by": "outcome devaluation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In contrast to goal-directed behaviour, insensitivity to contingency degradation and/or outcome devaluation is a hallmark of habitual behaviour."
+  },
+  {
+    "construct": "goal-directed behaviour",
+    "normalized_construct": null,
+    "measured_by": "contingency degradation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Contingency learning involves understanding the relationship between an action and its outcome, and is often tested using contingency degradation, where an animal's behaviour is considered as goal-directed if its behaviour is sensitive to breakdowns in the action-outcome contingency."
+  },
+  {
+    "construct": "habitual behaviour",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian-to-instrumental transfer task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, future studies should eliminate this possibility by adopting alternative tests of habit formation (e.g., Pavlovian-to-instrumental transfer task; Cartoni et al., 2016) or by directly examining the construct validity of the selected outcome devaluation test (e.g., by measuring outcome insensitivity following extensive overtraining)."
+  }
+]

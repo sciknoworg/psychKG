@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "visual acuity",
+    "normalized_construct": null,
+    "measured_by": "Snellen acuity test",
+    "population": "96 six-to twelve-year-olds and 20 adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants initially completed a Snellen acuity test to confirm normal or corrected-to-normal vision."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "motion discrimination task",
+    "population": "96 six-to twelve-year-olds and 20 adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected behavioural and EEG data from 96 six-to twelve-year-olds and 20 adults completing a motion discrimination task."
+  },
+  {
+    "construct": "EEG correlates of evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Reliable Components Analysis (RCA)",
+    "population": "96 six-to twelve-year-olds and 20 adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As in Manning et al. (2019), we used a dimensionality reduction techniquereliable components analysis (RCA; Dmochowski et al., 2012;Dmochowski et al., 2014; Dmochowski & Norcia, 2015)to identify components that maximised spatiotemporal trialto-trial reliability."
+  }
+]

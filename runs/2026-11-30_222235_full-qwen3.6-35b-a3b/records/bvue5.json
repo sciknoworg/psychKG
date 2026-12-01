@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "explicit understanding of task structure",
+    "normalized_construct": null,
+    "measured_by": "structured interview",
+    "population": "healthy subjects",
+    "setting": "between learning and transfer phases",
+    "statistic": "R 2 =0.11, P=0.009",
+    "reliability": null,
+    "justification": "Between the leaning sessions and the transfer test subjects were interviewed in order to probe the extent of their explicit knowledge of the task's structure. More precisely the structured interview assessed: 1) whether or not the subjects were aware about the cues being presented in fixed pairs (choice contexts); 2) how many choice contexts they believed were simultaneously present in a learning session."
+  },
+  {
+    "construct": "state-dependent valuation",
+    "normalized_construct": null,
+    "measured_by": "transfer test",
+    "population": "healthy subjects",
+    "setting": "after the last learning session",
+    "statistic": "T(59)>3.0, P<0.004",
+    "reliability": null,
+    "justification": "After the last learning session, subjects performed a transfer test in which they were asked to indicate the option with the highest value, in choices involving all possible binary combinations -that is, including pairs of options that had never been associated during the task."
+  }
+]

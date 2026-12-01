@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.9
+    },
+    "record": {
+      "construct": "construal level / action identification level",
+      "normalized_construct": null,
+      "measured_by": "Behavior Identification Form",
+      "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+      "setting": "online",
+      "statistic": "F(1, 108) = 28.62, p < .001, η 2 p = .21, 95% CI [0.09, 0.33]",
+      "reliability": null,
+      "justification": "For each behavior, participants indicated which of two alternative descriptions or action identifications best fit the behavior: a high-level or low-level action identification. (the stimuli were borrowed from Vallacher & Wegner's [1989] Behavior Identification Form and translated into Hebrew)."
+    }
+  }
+]

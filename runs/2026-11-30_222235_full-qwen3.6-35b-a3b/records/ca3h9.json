@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "collision threat detection",
+    "normalized_construct": null,
+    "measured_by": "computer-simulated looming detection task",
+    "population": "22 participants",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we leverage collision threat detection as a task which is ecologically relevant in this sense, but which can also be rigorously observed and modelled in a laboratory setting."
+  },
+  {
+    "construct": "neural evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "concurrent EEG recordings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also complement our behavioral observations with concurrent EEG recordings, to investigate whether the previously reported CPP signature could be observed in our paradigm, and if so whether the nature of this neural signature aligned with the predictions of our time-varying evidence accumulation model."
+  },
+  {
+    "construct": "detection response",
+    "normalized_construct": null,
+    "measured_by": "key press",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were instructed to press a key as soon as they saw the car \"coming closer\"(i.e., growing on the screen)."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risky choice behaviour",
+    "normalized_construct": null,
+    "measured_by": "binary sequential presentation risky choice task",
+    "population": "179 participants",
+    "setting": "online",
+    "statistic": "overall mean ± s.d. P(choose Hp) = 0.62 ± 0.20",
+    "reliability": null,
+    "justification": "In our experiment, 179 participants performed a binary sequential presentation risky choice task ( Figure 2), where they made repeated choices between two all-or-nothing risky gambles: One alternative offering a high chance to win a smaller amount (Hp) and a second alternative offering a higher amount with a lower probability (Hm)."
+  },
+  {
+    "construct": "gaze",
+    "normalized_construct": null,
+    "measured_by": "webcam-based eye tracking",
+    "population": "179 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' gaze during the task was recorded using webcam-based eye tracking implemented in the JavaScript library webgazer.js (Papoutsaki et al., 2016;Yang & Krajbich, 2020)."
+  }
+]

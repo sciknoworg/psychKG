@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "selective attention",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the traditionally observed choice and response time aspects of decision making, we also used eye tracking to acquire a gaze-based measure of selective attention to dimensions [6,7,8,9,10,11,12,13]."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "classification learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a classification learning task while their gaze was tracked."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "button box",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each training trial, one stimulus was presented in the middle of the screen and participants indicated whether they thought it was a Flurp or a Jalet by pressing a button on a button box."
+  }
+]

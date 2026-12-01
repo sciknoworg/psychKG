@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "exploratory choice",
+    "normalized_construct": null,
+    "measured_by": "mushroom-foraging game",
+    "population": "participants recruited via Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a sequence of one-armed bandit problems in the form of a mushroom-foraging game."
+  },
+  {
+    "construct": "prospect frequency encoding",
+    "normalized_construct": null,
+    "measured_by": "field report",
+    "population": "participants recruited via Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Once the entire sample had been shown, the species were highlighted one at a time and participants submitted a \"field report\" by answering questions of the form \"If you saw 10 mushrooms on your hike back through the [Habitat Name], how many would you expect to be from the species [Species Name]?\" This ensured that participants noticed and encoded the relative frequency of each species."
+  }
+]

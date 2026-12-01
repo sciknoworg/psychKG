@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "effort allocation",
+    "normalized_construct": null,
+    "measured_by": "effort allocation task",
+    "population": "81 individuals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we tested 81 individuals (47 women) with an effort allocation task, where participants had to repeatedly press a button to collect food and money tokens."
+  },
+  {
+    "construct": "behavioral inhibition system (BIS) and behavioral activation system (BAS)",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS scale",
+    "population": "81 individuals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the German version of the BIS/BAS scale 21 , originally developed by Carver and White 19 . The BIS/BAS scale measures two motivational systems: the behavioral inhibition system (BIS), which corresponds to motivation to avoid aversive outcomes, and the behavioral activation system (BAS), which describes motivation to approach goal-oriented outcomes."
+  },
+  {
+    "construct": "subjective wanting and exertion",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scales",
+    "population": "81 individuals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented sequentially with two visual analogue scales inquiring about exertion and wanting of the reward at stake after every effort phase of each of the 48 trials comprised in the task."
+  }
+]

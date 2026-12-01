@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "metacognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Mratio",
+    "population": "36 participants",
+    "setting": "perceptual decision-making task",
+    "statistic": "mean = 0.96 vs mean = 0.46; t(35) = 4.39, p < .001",
+    "reliability": null,
+    "justification": "We found that high Type-3 ratings were associated with significantly higher Mratio values (mean = 0.96) than low Type-3 ratings (mean = 0.46; t(35) = 4.39, p < .001; Figure 3A, right panel)."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": "adult participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the \"Type-2-only\" condition, participants indicated their perceptual decision (Type-1 judgment) and then rated their decision confidence (Type-2 judgment) on a scale from 1 (\"very low confidence\") to 4 (\"very high confidence\"; Figure 2A)."
+  },
+  {
+    "construct": "meta-metacognitive judgment",
+    "normalized_construct": null,
+    "measured_by": "2-point scale",
+    "population": "adult participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both cases, participants reported their Type-3 judgment as low (i.e., low certainty in the appropriateness of the Type-2 confidence rating) vs. high (i.e., high certainty in the appropriateness of the Type-2 confidence rating)."
+  },
+  {
+    "construct": "perceptual decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": "adult participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a simple perceptual decision-making task where they indicated which of two black squares contained a higher number of white dots ( Figure 2)."
+  }
+]

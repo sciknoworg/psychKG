@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "classification performance",
+    "normalized_construct": null,
+    "measured_by": "classification task",
+    "population": "university students and online participants",
+    "setting": "online questionnaire via Qualtrics",
+    "statistic": "t(167) = 3.81, p <.001, d = 0.586",
+    "reliability": null,
+    "justification": "The main dependent variable in our experiment was the number of misclassifications of the ten 40/60 tissue samples of the task."
+  },
+  {
+    "construct": "trust in artificial intelligence",
+    "normalized_construct": null,
+    "measured_by": "post-experimental questions on a Likert scale",
+    "population": "university students and online participants",
+    "setting": "online questionnaire via Qualtrics",
+    "statistic": "r = .544, p <.001",
+    "reliability": null,
+    "justification": "Volunteers then answered, on a Likert scale from 1 (not at all) to 9 (completely), a series of questions about their own performance on the task, about their trust on the artificial intelligence used in this experiment, and about their trust in artificial intelligence in the area of health, in general."
+  },
+  {
+    "construct": "inherited bias",
+    "normalized_construct": null,
+    "measured_by": "classification task",
+    "population": "university students and online participants",
+    "setting": "online questionnaire via Qualtrics",
+    "statistic": "t(197) = 2.58, p = .011, d = 0.366",
+    "reliability": null,
+    "justification": "We measured an additional dependent variable in this phase: the number of times each participant classified the five 50/50 stimuli in the same direction as the bias of the AI recommendations. We named this variable as biased classifications."
+  }
+]

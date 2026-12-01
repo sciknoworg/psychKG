@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "pain intensity",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "deciding agents and passive targets",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, DAs were asked to rate the received pain on a visual analogue scale."
+  },
+  {
+    "construct": "willingness to pay",
+    "normalized_construct": null,
+    "measured_by": "bidding procedure",
+    "population": "deciding agents",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following their choice selection, participants were asked to bid on their selected option, by entering a price ranging from 0 to 20 MUs"
+  },
+  {
+    "construct": "choice preference",
+    "normalized_construct": null,
+    "measured_by": "probabilistic pain task",
+    "population": "deciding agents",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked whether they wanted to choose a gamble, with a 50% chance of avoiding pain altogether, or whether they preferred a sure option, with a sure reduction of pain intensity by one level"
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "probabilistic pain task",
+    "population": "deciding agents",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At each trial, agents were presented with cues predicting a given pain intensity with an associated probability of occurrences."
+  }
+]

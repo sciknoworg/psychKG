@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "US adults recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "M = 3.40, SD = 2.60",
+    "reliability": null,
+    "justification": "Participants began by playing a Dictator Game (DG). In the DG, they were given $0.10 and they had to decide how much, if any, to give to another anonymous participant who received no starting money allocation."
+  },
+  {
+    "construct": "morality preference",
+    "normalized_construct": null,
+    "measured_by": "Trade-Off Game",
+    "population": "US adults recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "Odds Ratio (OR) = 3.55, 95% CI [2.34, 5.40], Z = 5.94 p <.001",
+    "reliability": null,
+    "justification": "Following the DG, participants played an improved Trade-Off Game (TOG). In this TOG, participants (\"choosers\") had to decide between two choice options that affected their own payoff and the payoff of two other people; the latter being passive recipients who did not make any choices."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "conspiracy belief",
+    "normalized_construct": null,
+    "measured_by": "20 specific conspiracy theories",
+    "population": "non-clinical individuals",
+    "setting": "online study",
+    "statistic": "2.64 (SD = .77)",
+    "reliability": "Cronbach's α = .94",
+    "justification": "The tendency to endorse conspiracy theories, defined as conspiracy belief (CB), was measured using the classical approach of asking participants to rate several specific conspiracy theories regarding their respective approval (42). The mean approval rate of said theories is then interpreted as a measure for the superordinate general CB."
+  },
+  {
+    "construct": "analytic reasoning",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiental Inventory",
+    "population": "non-clinical individuals",
+    "setting": "online study",
+    "statistic": "69.83 (12.70)",
+    "reliability": "Cronbach's α = .82",
+    "justification": "Analytic and intuitive reasoning was measured with the German version of the Rational-Experiental Inventory (45 . The questions are answered on a seven-point Likert scale ranging from 1 (completely wrong) to 7 (completely true)."
+  },
+  {
+    "construct": "intuitive reasoning",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiental Inventory",
+    "population": "non-clinical individuals",
+    "setting": "online study",
+    "statistic": "62.00 (11.75)",
+    "reliability": "Cronbach's α = .86",
+    "justification": "Analytic and intuitive reasoning was measured with the German version of the Rational-Experiental Inventory (45 . The questions are answered on a seven-point Likert scale ranging from 1 (completely wrong) to 7 (completely true)."
+  },
+  {
+    "construct": "jumping to conclusions bias",
+    "normalized_construct": null,
+    "measured_by": "fish task",
+    "population": "non-clinical individuals",
+    "setting": "online study",
+    "statistic": "4.65 (2.32)",
+    "reliability": null,
+    "justification": "The JTC-bias was measured with a modified version of the traditional beads task (27). The fish task uses a more easily understandable scenario of a fisherman who fishes differently colored fish from one of two ponds (48)."
+  }
+]

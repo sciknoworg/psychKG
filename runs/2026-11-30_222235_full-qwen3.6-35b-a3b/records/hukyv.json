@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "COVID-19 worry",
+    "normalized_construct": null,
+    "measured_by": "Worry (adapted from Taber et al., 2019 and Weinstein et al., 2007)",
+    "population": "adults across the U.S.",
+    "setting": "online survey and daily diaries",
+    "statistic": "r = .76, p < .0001",
+    "reliability": null,
+    "justification": "Worry (adapted from Taber et al., 2019 and Weinstein et al., 2007) was assessed as the extent of worry that oneself and close others would be infected with COVID-19."
+  },
+  {
+    "construct": "Math anxiety",
+    "normalized_construct": null,
+    "measured_by": "Math anxiety items",
+    "population": "adults across the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated their overall math anxiety (Ashcraft, 2002) and math anxiety about specific types of numbers--whole numbers, fractions, percentages and whole number frequencies--for five items on a scale ranging from 1 = \"Not anxious\" to 10 = \"Very anxious.\""
+  },
+  {
+    "construct": "Math attitudes",
+    "normalized_construct": null,
+    "measured_by": "Math Attitudes Questionnaire",
+    "population": "adults across the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Math Attitudes Questionnaire. Participants answered 20 questions pertaining to their attitudes about math in general as well as their specific attitudes about whole numbers, fractions, and percentages."
+  },
+  {
+    "construct": "Math skills",
+    "normalized_construct": null,
+    "measured_by": "Number line estimation tasks",
+    "population": "adults across the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Math Skills. Math skills were measured with number line estimation tasks for fractions, whole number frequencies, and percentages."
+  },
+  {
+    "construct": "Health decision-making accuracy",
+    "normalized_construct": null,
+    "measured_by": "Health decision-making problems",
+    "population": "adults across the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately after the intervention, participants completed three health decision-making problems (see Table 3)."
+  },
+  {
+    "construct": "Whole number bias errors",
+    "normalized_construct": null,
+    "measured_by": "Strategy reports",
+    "population": "adults across the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to response choice, we collected strategy reports that would indicate WNB errors. Participants provided immediate retrospective strategy reports for each of the four decisionmaking problems (one at baseline, three post-intervention) by explaining their responses in a text box in response to the prompt, Please describe in as much detail as possible how you made your decision about…"
+  },
+  {
+    "construct": "Positive affect",
+    "normalized_construct": null,
+    "measured_by": "Negative and Positive Affect scale",
+    "population": "adults across the U.S.",
+    "setting": "online survey and daily diaries",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated their current affective experience for five specific positively valenced (relief, amusement, affection, happiness, and interest) and six negatively valenced (disgust, sadness, fear, guilt, distress, and anger) emotion words on a likert scale (1 = \"None\" to 7 = \"Strong;\" Coifman et al., 2016)."
+  },
+  {
+    "construct": "Negative affect",
+    "normalized_construct": null,
+    "measured_by": "Negative and Positive Affect scale",
+    "population": "adults across the U.S.",
+    "setting": "online survey and daily diaries",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated their current affective experience for five specific positively valenced (relief, amusement, affection, happiness, and interest) and six negatively valenced (disgust, sadness, fear, guilt, distress, and anger) emotion words on a likert scale (1 = \"None\" to 7 = \"Strong;\" Coifman et al., 2016)."
+  },
+  {
+    "construct": "Preventive health behaviors",
+    "normalized_construct": null,
+    "measured_by": "Preventive Health Behaviors scale",
+    "population": "adults across the U.S.",
+    "setting": "daily diaries",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Preventive Health Behaviors. Participants reported the frequency of 13 behaviors (e.g., social distancing, hand washing, wearing masks, avoiding group activities; Appendix G) recommended broadly by public health experts and agencies (e.g., CDC)."
+  },
+  {
+    "construct": "Need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition scale",
+    "population": "adults across the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Need for Cognition. This scale consists of the average of six items assessing the extent to which people enjoy engaging in the process of thinking (Cacioppo & Petty, 1982; Coelho et al., 2018), given that computing and comparing ratios is cognitively demanding."
+  },
+  {
+    "construct": "Health literacy",
+    "normalized_construct": null,
+    "measured_by": "Health literacy measure",
+    "population": "adults across the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Health Literacy. The health literacy measure (Chew et al., 2008) included three items (i.e., confidence in filling out medical forms on own, have someone help read health materials, or have problems learning about a medical condition because of a difficulty understanding written materials)."
+  },
+  {
+    "construct": "Number line estimation precision",
+    "normalized_construct": null,
+    "measured_by": "Number line estimation tasks",
+    "population": "adults across the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' performance on each trial was measured as percent absolute error (Siegler & Booth, 2004): PAE = ((|estimatetrue value|) / numerical range) * 100."
+  }
+]

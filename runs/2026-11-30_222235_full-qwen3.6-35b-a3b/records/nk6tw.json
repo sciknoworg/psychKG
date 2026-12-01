@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "disordered gambling",
+    "normalized_construct": null,
+    "measured_by": "Problem Gambling Severity Index (PGSI) Short Form",
+    "population": "Twitter users",
+    "setting": "short online survey",
+    "statistic": "r 5 0.248",
+    "reliability": null,
+    "justification": "The survey also contained the three-item Problem Gambling Severity Index (PGSI) Short Form disordered gambling screener (Volberg & Williams, 2012), in order to briefly assess the degree to which request-a-bet usage is correlated with disordered gambling."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "human decision making",
+    "normalized_construct": null,
+    "measured_by": "medical screening visual search task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study investigated how changes in AI transparency affected human decision making in a medical screening visual search task."
+  },
+  {
+    "construct": "miss errors",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography tasks",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, lab studies allow measures such as miss errors to be observed, which are difficult to determine in a clinical setting given that, by definition, radiologists will be unaware that they have missed a cancer."
+  },
+  {
+    "construct": "false alarms",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography tasks",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We can use this measure, along with False Alarms and other breast screening metrics such as Recall Rate (the percentage of mammograms that were reported to have abnormal findings) and Positive Predictive Value (PPV, the percentage of women recalled for further tests who have cancer) to investigate the effects of transparency on decision making with CAD."
+  },
+  {
+    "construct": "Recall Rate",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography tasks",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We can use this measure, along with False Alarms and other breast screening metrics such as Recall Rate (the percentage of mammograms that were reported to have abnormal findings) and Positive Predictive Value (PPV, the percentage of women recalled for further tests who have cancer) to investigate the effects of transparency on decision making with CAD."
+  },
+  {
+    "construct": "Positive Predictive Value (PPV)",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography tasks",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We can use this measure, along with False Alarms and other breast screening metrics such as Recall Rate (the percentage of mammograms that were reported to have abnormal findings) and Positive Predictive Value (PPV, the percentage of women recalled for further tests who have cancer) to investigate the effects of transparency on decision making with CAD."
+  },
+  {
+    "construct": "Sensitivity (d')",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory (SDT)",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To understand the reason for any differences in error rates across experiment we examined how Sensitivity (as measured by d') and Response Bias (measured by c) changed across CAD Systems using Signal Detection Theory (SDT, Green andSwets, 1967, Macmillan &Creelman, 2005"
+  },
+  {
+    "construct": "Response Bias (c)",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory (SDT)",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To understand the reason for any differences in error rates across experiment we examined how Sensitivity (as measured by d') and Response Bias (measured by c) changed across CAD Systems using Signal Detection Theory (SDT, Green andSwets, 1967, Macmillan &Creelman, 2005"
+  }
+]

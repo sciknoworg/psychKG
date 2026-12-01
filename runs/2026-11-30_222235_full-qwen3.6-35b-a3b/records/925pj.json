@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "computer-based task with doors",
+    "population": "humans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pigeons' choices were compared to those of humans who participated in a computer-based task with doors that similarly led to risky and safe amounts of points exchangeable for money."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "foraging analogue",
+    "population": "pigeons",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pigeons were tested in a foraging analogue of a human decision-making task in which they made a choice by walking behind one of two distinct panels to obtain food rewards."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "new operant task",
+    "population": "pigeons and humans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first experiment developed a new operant task for comparing risky choice across pigeons and humans (see Figure 1)."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "computer task using a computer mouse",
+    "population": "humans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then entered small individual rooms to complete the computer task using a computer mouse to make choices."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "foraging procedure",
+    "population": "pigeons",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because catch-trial performance of Experiment 1 and initial pilot data suggested that pigeons had more difficulty learning the necessary discriminations with the new values in an operant-chamber setting, the same type of foraging procedure described in Ludvig et al. (2014b) was used."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "operant procedure",
+    "population": "pigeons",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In view of the large methodological differences between the procedures used for pigeons in Experiment 1a and 2a, Experiment 3 sought to replicate the results using a refinement of the operant procedure from Experiment 1a."
+  },
+  {
+    "construct": "reinforcer magnitude discrimination",
+    "normalized_construct": null,
+    "measured_by": "reinforcer magnitude discrimination",
+    "population": "pigeons",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similar to Experiment 3, pigeons were presented with coloured choice circles that led to a horizontal array of token circles, each of which required a single peck to obtain 1 s of access to food."
+  }
+]

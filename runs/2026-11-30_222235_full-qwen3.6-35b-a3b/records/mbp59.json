@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "psychological well-being",
+    "normalized_construct": null,
+    "measured_by": "General Health Questionnaire (GHQ)",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychological well-being was measured using the General Health Questionnaire (GHQ) measured in each wave, a 12-item scale measuring psychological distress or 'disutility' (e.g., \"Have you recently lost much sleep over worry?' and 'Have you recently been feeling reasonably happy all things considered?\" [reverse-coded])."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "general risk question",
+    "population": "BHPS sample",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In estimating the effect of asymmetric anticipatory and reactive emotions on risk preferences, we use the general risk question (\"Are you generally a person who is fully prepared to take risks or do you try to avoid taking risks?\" from 1 (\"unwilling to take risks\") to 10 (\"fully prepared to take risks\")), which was only asked in the final wave (Wave 18) of the BHPS."
+  },
+  {
+    "construct": "time preferences",
+    "normalized_construct": null,
+    "measured_by": "10-item delayed gratification scale",
+    "population": "adults in Wave 5 of USoc (2013)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a=0.66",
+    "justification": "In Wave 5 of USoc (2013), all adults completed a 10-item delayed gratification scale (a=0.66), taken from a longer scale (Hoerger et al., 2011)."
+  }
+]

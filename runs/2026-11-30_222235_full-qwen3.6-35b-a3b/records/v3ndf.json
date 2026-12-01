@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "perfectionism",
+    "normalized_construct": null,
+    "measured_by": "Almost Perfect Scale (APS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "we added additional items from a perfectionism questionnaire (APS) (which has been related to Obsessive-Compulsive symptoms (68,69)), and the Padua Inventory (PI) (59) measuring Obsessive-Compulsive symptoms with a focus on dissociating between obsessions and compulsions."
+  },
+  {
+    "construct": "Obsessive-Compulsive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Padua Inventory (PI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "we added additional items from a perfectionism questionnaire (APS) (which has been related to Obsessive-Compulsive symptoms (68,69)), and the Padua Inventory (PI) (59) measuring Obsessive-Compulsive symptoms with a focus on dissociating between obsessions and compulsions."
+  },
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "cognitive test (I-CAR)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a cognitive test (I-CAR: https://icar-project.org/)(63) containing 16 items from four areas (Letter and Number Series, 3-dimensional Rotation, Matrix and Verbal Reasoning). Scores on this test served as global measure for participants' cognitive abilities (64), used to correct for differences in cognitive ability."
+  },
+  {
+    "construct": "clinical symptoms and states",
+    "normalized_construct": null,
+    "measured_by": "questionnaire battery",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then completed a well-established questionnaire battery (50) assessing a wide range of clinical symptoms and states with a focus on mood-anxiety and compulsive symptoms ( Table 1)."
+  },
+  {
+    "construct": "motivational biases",
+    "normalized_construct": null,
+    "measured_by": "Motivational Go/NoGo task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed a well-established motivational Go/NoGo learning task that robustly evokes motivational biases (51,52)."
+  }
+]

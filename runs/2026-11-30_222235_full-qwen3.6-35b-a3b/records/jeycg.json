@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "value",
+    "normalized_construct": null,
+    "measured_by": "Consumer Judgment Task",
+    "population": "twenty participants",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To index value at encoding and address our primary study goal, participants were asked to rate the valence of each consumer review while undergoing fMRI ( Fig. 3a). Ratings were given on a discrete valence scale from 1 (negative) to 4 (positive) while the product was visible on the screen for 4 seconds."
+  },
+  {
+    "construct": "episodic memory for product attributes",
+    "normalized_construct": null,
+    "measured_by": "behavioral memory test",
+    "population": "twenty participants",
+    "setting": "self-paced behavioral test outside the scanner",
+    "statistic": "t(19) = 11.41, p < .001, d = 5.24",
+    "reliability": null,
+    "justification": "Immediately after the value-retrieval task, participants exited the scanner and completed a selfpaced behavioral memory test on product attributes from the encoding phase (M = 15.95 min, SD = 2.37 min, 390 trials)."
+  }
+]

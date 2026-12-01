@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "optimism and pessimism biases",
+    "normalized_construct": null,
+    "measured_by": "Revised Life Orientation Test (LOT-R)",
+    "population": "98 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, to examine whether individuals' optimistic valuation is associated with individuals' optimism and pessimism biases, we used the Revised Life Orientation Test (LOT-R) (1)."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "98 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, Barratt Impulsiveness Scale (BIS-11) (2) was administered to assess the association between individuals' impulsivity and ambiguity aversion;"
+  },
+  {
+    "construct": "willingness to take risks",
+    "normalized_construct": null,
+    "measured_by": "11-likert scale response to \"How willing are you to take risks, in general?\" (General Risk)",
+    "population": "98 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Third, 11-likert scale response to \"How willing are you to take risks, in general?\" (General Risk)-a simple self-report measure that highly predicts real-world risky behaviors (3)-was measured and correlated with estimated risk preference parameters."
+  }
+]

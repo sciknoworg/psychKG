@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "overprecision",
+    "normalized_construct": null,
+    "measured_by": "slider on a 0-100% scale",
+    "population": "MTurk participants",
+    "setting": "online survey",
+    "statistic": "t(199) = 32.1, p < 10 -16 , d = 2.3",
+    "reliability": null,
+    "justification": "My preregistered measure of overprecision is the difference between peak confidence (the bin assigned highest probability) and accuracy (the frequency with which the truth falls inside that bin)."
+  }
+]

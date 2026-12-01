@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Montgomery-Asberg Depression Rating Scale (MADRS)",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "self-report psychiatric questionnaire",
+    "statistic": "24.31 ± 8.25",
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Beck's Depression Inventory (BDI)",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "self-report psychiatric questionnaire",
+    "statistic": "29.06 ± 8.63",
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Hamilton Depression Rating Scale (HAM-D)",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "self-report psychiatric questionnaire",
+    "statistic": "22.64 ± 6.40",
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Hamilton Anxiety Rating Scale (HAM-A)",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "self-report psychiatric questionnaire",
+    "statistic": "22.67 ± 6.63",
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait-Anxiety-Inventory (STAI)",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "self-report psychiatric questionnaire",
+    "statistic": "47.67 ± 9.58",
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "self-report psychiatric questionnaire",
+    "statistic": "61.75 ± 13.43",
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Worry Domains Questionnaire (WDQ)",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "self-report psychiatric questionnaire",
+    "statistic": "63.31 ± 19.11",
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Dynamically Optimized Sequential Experimentation (DOSE) task",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "laboratory task",
+    "statistic": "baseline: t = -28.2, p<.001; post-induction: t = -30.69, p<.001",
+    "reliability": null,
+    "justification": "Participants completed the Dynamically Optimized Sequential Experimentation (DOSE) task (Wang et al., 2010), an adaptive task with 20 trials dynamically adjusted to estimate a participant's parameters in a prospect-theoretic decision model (see Data Analysis section)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Dynamically Optimized Sequential Experimentation (DOSE) task",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "laboratory task",
+    "statistic": "baseline: t = 6.26, p<.001; post-induction: t = 6.31, p<.001",
+    "reliability": null,
+    "justification": "Participants completed the Dynamically Optimized Sequential Experimentation (DOSE) task (Wang et al., 2010), an adaptive task with 20 trials dynamically adjusted to estimate a participant's parameters in a prospect-theoretic decision model (see Data Analysis section)."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "Dynamically Optimized Sequential Experimentation (DOSE) task",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the Dynamically Optimized Sequential Experimentation (DOSE) task (Wang et al., 2010), an adaptive task with 20 trials dynamically adjusted to estimate a participant's parameters in a prospect-theoretic decision model (see Data Analysis section)."
+  },
+  {
+    "construct": "psychiatric diagnosis",
+    "normalized_construct": null,
+    "measured_by": "Structured Clinical Interview for DSM-IV (SCID-I/SCID-II)",
+    "population": "in-patients with MDD and healthy controls",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Diagnosis and comorbid disorders were assessed by a psychiatrist (DRB) using the Structured Clinical Interview for DSM-IV (SCID-I/SCID-II; First & Gibbon, 2004)."
+  }
+]

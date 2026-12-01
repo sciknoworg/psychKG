@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "zero-shot compositional reasoning",
+    "normalized_construct": null,
+    "measured_by": "compositional bandit task",
+    "population": "adults recruited via Prolific",
+    "setting": "online behavioural study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate compositional reinforcement learning in humans, we developed a novel multi-armed bandit paradigm based on previous works 20, 29, 30 as illustrated in Fig. 1."
+  }
+]

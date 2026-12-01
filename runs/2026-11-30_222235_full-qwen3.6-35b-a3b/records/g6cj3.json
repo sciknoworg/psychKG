@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "adolescent risk-taking propensity",
+    "normalized_construct": null,
+    "measured_by": "youth version of the BART",
+    "population": "adolescents aged 14-17",
+    "setting": "performance-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed adolescent risk-taking propensity using the youth version of the BART (Lejuez et al. 2007), a performance-based measure."
+  },
+  {
+    "construct": "physiological self-regulation",
+    "normalized_construct": null,
+    "measured_by": "heart rate variability (HRV)",
+    "population": "adolescents aged 14-17",
+    "setting": "peripheral psychophysiological recording during a discussion task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess whether HRV mediated the link between parent-adolescent conflict and adolescent risk-taking propensity, we measured adolescents' HRV during the discussion task as an index of physiological self-regulation."
+  },
+  {
+    "construct": "adolescent hostile behavior",
+    "normalized_construct": null,
+    "measured_by": "Hostile Conflict Scale of the Conflict Task Coding System",
+    "population": "adolescents aged 14-17",
+    "setting": "observational coding of video recordings",
+    "statistic": null,
+    "reliability": "kappa was 0.63",
+    "justification": "The Hostile Conflict Scale of the Conflict Task Coding System, a macro coding system, was used by four trained coders (Ziv, Cassidy, & Ramos-Marcuse, 2002, unpublished manuscript)."
+  },
+  {
+    "construct": "parent-adolescent conflict",
+    "normalized_construct": null,
+    "measured_by": "To(may)to-To(mah)to Interview (TTI)",
+    "population": "parent-adolescent dyads",
+    "setting": "structured interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The To(may)to-To(mah)to Interview (TTI; De Los Reyes et al. 2012b) reliably and validly assesses 1) behavioral conflict about daily life topics, and 2) parent and youth perceptions of whether discrepancies exist between their beliefs about these topics."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "delay discounting task",
+    "population": "healthy young adults (22-37 years)",
+    "setting": null,
+    "statistic": "r=0.28, p<0.0001",
+    "reliability": null,
+    "justification": "Delay discounting describes the undervaluing of rewards that are delayed in time (Frederick et al., 2003; Kable & Glimcher, 2007). A detailed description of the delay discounting measure can be found in the HCP_S1200_Release_Reference_Manual.pdf on the HCP website. In brief, on each trial, participants had to choose between two options: a smaller amount \"today\" or a larger amount at a later point in time."
+  },
+  {
+    "construct": "selective attention",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "healthy young adults (22-37 years)",
+    "setting": null,
+    "statistic": "r=0.12, p<0.05",
+    "reliability": null,
+    "justification": "The Eriksen flanker task is a perceptual decision-making task, which measures information processing and selective attention (Eriksen & Eriksen, 1974). A detailed description of the flanker task can be found in the HCP_S1200_Release_Reference_Manual.pdf on the HCP website and the NIH toolbox cognition battery web page (https://www.healthmeasures.net/exploremeasurement-systems/nih-toolbox/intro-to-nih-toolbox/cognition). In brief, participants were presented with a row of 5 arrows and had to choose whether the central arrow pointed to the left or to the right."
+  }
+]

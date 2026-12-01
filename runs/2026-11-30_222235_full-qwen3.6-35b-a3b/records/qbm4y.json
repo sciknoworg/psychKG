@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "mirror-sensory synesthesia",
+    "normalized_construct": null,
+    "measured_by": "vision-touch interference paradigm",
+    "population": "18 synesthetes and 18 controls",
+    "setting": "laboratory visit",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mirror-sensory synesthesia was confirmed with an established behavioural vision-touch interference paradigm (Banissy & Ward, 2007)."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "11 synesthetes and 6 controls",
+    "setting": "online from home",
+    "statistic": "F(1,11)=6.42, p=.028, η p | 2 =0.37",
+    "reliability": null,
+    "justification": "Additionally empathic behaviour was assessed with the Empathy Quotient [26] and the Interpersonal Reactivity Index [27] questionnaires."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Empathy Quotient",
+    "population": "11 synesthetes and 6 controls",
+    "setting": "online from home",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally empathic behaviour was assessed with the Empathy Quotient [26] and the Interpersonal Reactivity Index [27] questionnaires."
+  },
+  {
+    "construct": "theory of mind abilities",
+    "normalized_construct": null,
+    "measured_by": "Reading the Mind in the Eyes test",
+    "population": "11 synesthetes and 6 controls",
+    "setting": "online from home",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Theory of mind abilities were probed with the Reading the Mind in the Eyes test [42]."
+  },
+  {
+    "construct": "altruistic behaviour",
+    "normalized_construct": null,
+    "measured_by": "Dictator's game",
+    "population": "17 synesthetes and 13 controls",
+    "setting": "laboratory visit",
+    "statistic": "t(28)=2.45, p=.021, g=.90",
+    "reliability": null,
+    "justification": "A one-shot Dictator's game was played [46,54] to assess altruistic behaviour."
+  },
+  {
+    "construct": "mood state",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS) questionnaire",
+    "population": "18 synesthetes and 18 controls",
+    "setting": "laboratory visit and at home",
+    "statistic": "F(1,29)=161, p<.001, η p 2 =0.85",
+    "reliability": null,
+    "justification": "The mood state of the participants was assessed along with the cortisol measurements, i.e. before and after the arousing pictures experiment (as well as a baseline measure at home) using the Positive and Negative Affect Schedule (PANAS) questionnaire"
+  },
+  {
+    "construct": "synesthetic touch and pain intensity",
+    "normalized_construct": null,
+    "measured_by": "Exit laboratory questionnaire",
+    "population": "18 synesthetes and 18 controls",
+    "setting": "laboratory visit",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before leaving the laboratory (and before playing the Dictator's game), participants completed an exit questionnaire rating the intensity of the synesthetic touch (and/or synesthetic pain) as experienced during the two behavioural experiments on a 5-point Likert scale with (1) being \"very slightly\" and (5) \"very much\"."
+  },
+  {
+    "construct": "picture valence and arousal",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM) scales",
+    "population": "16 synesthetes and 14 controls",
+    "setting": "laboratory visit",
+    "statistic": "t(28)=-2.08, p=.046, g=0.76",
+    "reliability": null,
+    "justification": "after which the SAM scale for valence appeared below the picture and participants entered their response [51]. Next, the SAM scale for arousal appeared and was completed."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "trusting behaviour",
+    "normalized_construct": null,
+    "measured_by": "interactive multiround 'trust game'",
+    "population": "healthy adolescents (aged 14-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess trusting behaviour, participants engaged in 10 rounds of an interactive multiround 'trust game' (7,12) (Figure 1A), in which they played the role of the 'investor'."
+  },
+  {
+    "construct": "family adversity",
+    "normalized_construct": null,
+    "measured_by": "MOPS and APQ",
+    "population": "healthy adolescents (aged 14-25)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Internal consistency was good for the maternal subscales (Cronbach's alpha maternal over control = 0.70, indifference = 0.86, abuse = 0.78). For paternal parenting, the internal consistency at baseline ranged from acceptable (Cronbach's alpha paternal over control = 0.65) to excellent (Cronbach's alphas paternal abuse = 0.88, paternal indifference = 0.93).",
+    "justification": "We calculated a multi-modal composite score for family adversity as described in a previous publication on the same dataset (28). We conducted a PCA on standard-normally transformed individual total scores of the MOPS the APQ subscales using the R Package Lavaan (68)."
+  },
+  {
+    "construct": "quality of peer relations",
+    "normalized_construct": null,
+    "measured_by": "Cambridge Friendship Questionnaire (CFQ)",
+    "population": "healthy adolescents (aged 14-25)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To evaluate the development of peer relation from baseline to follow up, we used the Cambridge Friendship Questionnaire (CFQ (28,29,36) freely available at https://osf.io/cf59r/), measured three times as part of the homepack questionnaire battery around the time of the behavioural task assessment (baseline), as well as at a median of 1 (T2q) and 2.3 years later (T3q)."
+  }
+]

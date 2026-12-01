@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "lottery decision task",
+    "population": "Students (N = 88, 73% women)",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure participant's degree of risk aversion, we utilized the lottery decision task employed by de Martino, Kumaran, Seymour, and Dolan (2006)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "Students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk preferences were measured using the decisions in the Balloon Analogue Risk Task (BART; Lejuez et al., 2002;White et al., 2008)."
+  },
+  {
+    "construct": "emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": "Students",
+    "setting": "online version",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured emotion regulation with the ERQ (Abler & Kessler, 2009), Neuroticism with the NEO FFI (Borkenau & Ostendorf, 2008) for exploratory reasons."
+  },
+  {
+    "construct": "Neuroticism",
+    "normalized_construct": null,
+    "measured_by": "NEO Five-Factor Inventory (NEO FFI)",
+    "population": "Students",
+    "setting": "online version",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured emotion regulation with the ERQ (Abler & Kessler, 2009), Neuroticism with the NEO FFI (Borkenau & Ostendorf, 2008) for exploratory reasons."
+  }
+]

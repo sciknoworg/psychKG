@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian-to-Instrumental Transfer (PIT) paradigm",
+    "population": "healthy volunteers",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this hypothesis, a Pavlovian-to-Instrumental Transfer (PIT) paradigm was used."
+  },
+  {
+    "construct": "liking of conditioned stimuli",
+    "normalized_construct": null,
+    "measured_by": "liking 9-point Likert scale",
+    "population": "healthy volunteers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before and after the phase, a liking 9-point Likert scale ranging from 0 (not at all) to 9 (very much), was presented for each of the three CSs, to ensure (a) comparable values between CSs at the beginning of the experiment, and (b) the acquisition of Pavlovian learning at the end of the phase."
+  },
+  {
+    "construct": "current wanting of rewards",
+    "normalized_construct": null,
+    "measured_by": "9-point Likert scale",
+    "population": "healthy volunteers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before starting the experimental session, new liking and wanting 9-point Likert scales, ranging from 0 (not at all) to 9 (very much), were presented for the two foods previously detected, to ensure comparable values between the rewards. Specifically, we showed the picture of each food and asked to participants the following questions: \"How much do you usually like to eat it?\" and \"How much would you like to eat it now?\", respectively for investigating general liking and current wanting of the rewards."
+  },
+  {
+    "construct": "reward liking",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "healthy volunteers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each participant, the experimenter selected two highly and equally valued foods on a 5-point Likert scale ranging from 0 (Not at all) to 5 (Very much)."
+  }
+]

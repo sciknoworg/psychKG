@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After they made a choice, subjects gave a confidence rating on a 4-point scale where 1 is the lowest and 4 is the highest confidence rating."
+  },
+  {
+    "construct": "confidence serial dependence",
+    "normalized_construct": null,
+    "measured_by": "linear regression",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then employed linear regression to compute both choice and confidence serial dependence by fitting the lagged series (t-1) of trials as a predictor of the regular time series for repeat-hand and switch-hand trials separately:"
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "metadpy package for Python",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the effect of hand switching on metacognitive sensitivity, we used the metadpy package for Python (Fleming, 2017) and computed meta-d' (Maniscalco & Lau, 2012; separately for repeat-hand and switch-hand trials."
+  },
+  {
+    "construct": "orientation discrimination",
+    "normalized_construct": null,
+    "measured_by": "2-choice orientation discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both experiments, subjects completed a 2-choice orientation discrimination task. Each trial began with a 500-ms fixations screen, followed by a Gabor patch presented for 200 ms in the center of the screen"
+  }
+]

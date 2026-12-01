@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "action preparation",
+    "normalized_construct": null,
+    "measured_by": "forced response task",
+    "population": "Yale University undergraduate students",
+    "setting": null,
+    "statistic": "F(1.65, 87.51) = 9.34, p < .001, η 2 = 0.15",
+    "reliability": null,
+    "justification": "We addressed this hypothesis using a forced response paradigm designed to elicit responses at different points during the deliberation process on each trial, allowing us to track the dynamics of action selection in both structured and unstructured visuomotor mappings."
+  },
+  {
+    "construct": "transitional response times",
+    "normalized_construct": null,
+    "measured_by": "learning task",
+    "population": "Yale University undergraduate students",
+    "setting": null,
+    "statistic": "ts(39) >= 3.23, ps <= .002, Cohen's d >= 0.30",
+    "reliability": null,
+    "justification": "We used variation in RT between pairs of trials (\"transitional RTs\") as an index of whether people were sensitive to the structure of the visuomotor mappings"
+  },
+  {
+    "construct": "visuomotor mapping structure",
+    "normalized_construct": null,
+    "measured_by": "reaction time (RT) baseline task",
+    "population": "Yale University undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the data from this task to isolate the impact of the mapping structure on transitional RTs by subtracting the mean RT for each of the sixty-four pairwise transitions between fingers in the baseline task from the RTs recorded in the learning task that corresponded to the same finger-to-finger transitions"
+  }
+]

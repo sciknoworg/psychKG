@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Protestant Work Ethic beliefs",
+    "normalized_construct": null,
+    "measured_by": "Protestant Work Ethic (PWE) Scale",
+    "population": "U.S. adults, South Korean participants, and French participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the job characteristic measures for all 10 jobs, participants completed the Protestant Work Ethic (PWE) Scale (Mirels & Garrett, 1971), six items on Work Ethos tapping perceptions of work as good from the 2000-2004 wave of the World Values Survey, and demographic measures (age, sex, social political orientation, economic political orientation, subjective socioeconomic status, and objective socioeconomic status; the full materials are available on our OSF page)."
+  },
+  {
+    "construct": "Work Ethos",
+    "normalized_construct": null,
+    "measured_by": "Work Ethos items",
+    "population": "U.S. adults, South Korean participants, and French participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the job characteristic measures for all 10 jobs, participants completed the Protestant Work Ethic (PWE) Scale (Mirels & Garrett, 1971), six items on Work Ethos tapping perceptions of work as good from the 2000-2004 wave of the World Values Survey, and demographic measures (age, sex, social political orientation, economic political orientation, subjective socioeconomic status, and objective socioeconomic status; the full materials are available on our OSF page)."
+  },
+  {
+    "construct": "Morality",
+    "normalized_construct": null,
+    "measured_by": "15 trait items",
+    "population": "U.S. adults, South Korean participants, and French participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "ahigh-effort = 0.92, alow-effort = 0.91",
+    "justification": "Participants indicated how well they thought each of 15 traits described the targets using 7-point scales (1 = Does not describe Justin/Mark well, 4 = Describes Justin/Mark moderately well, 7 = Describes Justin/Mark extremely well). The traits were selected to capture evaluations of competence (\"Competent,\" \"Talented,\" \"Logical,\" \"Organized,\" and \"Intelligent\"), warmth (\"Warm,\" \"Agreeable,\" \"Sociable,\" \"Funny,\" and \"Happy\"), and morality (\"Moral,\" \"Responsible,\" \"Dedicated,\" \"Honest,\" and \"Principled\") and were presented in randomized order."
+  },
+  {
+    "construct": "Core goodness traits",
+    "normalized_construct": null,
+    "measured_by": "Core goodness trait items",
+    "population": "U.S. adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "ahigh-effort = 0.94, alow-effort = 0.95",
+    "justification": "Core goodness was measured with six items: \"Moral,\" \"Trustworthy,\" \"Honest,\" \"Respectful,\" \"Just,\" and \"Cooperative.\" Value commitment was measured using seven items: \"Dedicated,\" \"Responsible,\" \"Principled,\" \"Determined,\" \"Motivated,\" \"Disciplined,\" and \"Self-controlled.\""
+  },
+  {
+    "construct": "Value commitment traits",
+    "normalized_construct": null,
+    "measured_by": "Value commitment trait items",
+    "population": "U.S. adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "ahigh-effort = 0.93, alow-effort = 0.94",
+    "justification": "Value commitment was measured using seven items: \"Dedicated,\" \"Responsible,\" \"Principled,\" \"Determined,\" \"Motivated,\" \"Disciplined,\" and \"Self-controlled.\" Single items were used to measure competence (\"Competent\") and warmth (\"Warm\"), respectively."
+  },
+  {
+    "construct": "Cooperative partner choice",
+    "normalized_construct": null,
+    "measured_by": "Hypothetical partner choice measure",
+    "population": "U.S. adults",
+    "setting": "online survey",
+    "statistic": "569 out of 689 participants (83%) selected the high-effort target as their hypothetical TG partner, p < .001, 95% CI [0.80, 0.85].",
+    "reliability": null,
+    "justification": "On the subsequent page, participants completed a hypothetical partner choice measure, which read: Imagine that you were playing this game as Person A. You have $1.00 and Person B has $1.00. Any money you send will be doubled and delivered to Person B. They will then decide how much money they would like to send back to you. If you had a choice and could select one of the other people from earlier in this study (Justin or Mark), which one would you rather have in this game with you? Would you rather play with Justin or Mark?"
+  }
+]

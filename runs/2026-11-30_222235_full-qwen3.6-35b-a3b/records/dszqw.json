@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "post-identification confidence",
+    "normalized_construct": null,
+    "measured_by": "0-100 percentage scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then rated their level of confidence in their identification decision using a 0-100 percentage scale."
+  },
+  {
+    "construct": "eyewitness identification outcomes",
+    "normalized_construct": null,
+    "measured_by": "k-AFC task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first experiment primarily collected the k-AFC probabilities from a series lineup sizes k ∈ {2,…,7}."
+  },
+  {
+    "construct": "eyewitness identification outcomes",
+    "normalized_construct": null,
+    "measured_by": "simultaneous lineup task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second experiment collected lineup identification data, confidence ratings, justification statements (required for another study), and ranking probabilities from an 8-item simultaneous lineup."
+  }
+]

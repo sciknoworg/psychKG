@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "covert attention",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking data",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used raw eye-tracking data 4 . This was particularly important for the AOI definitions, as our analysis crucially depends on the choice of AOI margins when determining whether the target attribute had been fixated on or not."
+  },
+  {
+    "construct": "covert attention",
+    "normalized_construct": null,
+    "measured_by": "Tobii T60 XL eye tracker",
+    "population": "78 participants",
+    "setting": "online grocery store task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' eye movements were tracked using a Tobii T60 XL eye tracker with a screen resolution of 1,920 × 1,200 pixels."
+  }
+]

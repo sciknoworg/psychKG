@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "human decision-making accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice",
+    "population": "300 participants recruited via Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": "The overall participant accuracy across all conditions was 65.65% (sd = 10.92%)",
+    "reliability": null,
+    "justification": "In all conditions, each trial consists of a description of an individual and a two-alternative forced choice for the classification of that individual."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "300 participants recruited via Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": "r rm = 0.48, p < 0.001",
+    "reliability": null,
+    "justification": "After a decision is made, participants are asked to enter their confidence in that choice, on a Likert scale of 1 (No Confidence) to 5 (Full Confidence)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "computerized task",
+    "population": "300 participants recruited via Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": "F (2, 294) = 2.13, p = 0.12, η 2 = 0.01",
+    "reliability": null,
+    "justification": "We also assessed reaction time and summarize self-reported decision-making strategies."
+  },
+  {
+    "construct": "self-reported decision-making strategies",
+    "normalized_construct": null,
+    "measured_by": "brief questionnaire",
+    "population": "300 participants recruited via Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": "n = 80 indicated using the data without mentioning AI, n = 39 reported using a combination of the data and the AI, and only n = 16 said they primarily used, trusted, or followed the AI.",
+    "reliability": null,
+    "justification": "They completed 10 practice trials, followed by 50 test trials and a brief questionnaire assessing general demographic information and comments on strategies used during the task."
+  }
+]

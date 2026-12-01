@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.7
+    },
+    "record": {
+      "construct": "problem gambling",
+      "normalized_construct": null,
+      "measured_by": "National Opinion Research Center DSM Screen for Gambling Problems (NODS)",
+      "population": "individuals with problem gambling and healthy controls",
+      "setting": "structured interview",
+      "statistic": null,
+      "reliability": "α = .88",
+      "justification": "The National Opinion Research Center DSM Screen for Gambling Problems (NODS) (Gerstein et al., 1999). The NODS is a structured interview used to determine past-year and lifetime problem gambling. This measure has good internal consistency (α = .88; (Wickwire, Burke, Brown, Parker, & May, 2008)."
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "childhood socioeconomic position",
+    "normalized_construct": null,
+    "measured_by": "self-report survey question",
+    "population": "adults from 61 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Childhood socioeconomic position was measured by participants' self-report responses to a survey question asking them to assess their financial circumstances growing up. Specifically, they were asked, \"As a child, how would you describe the financial situation in your household compared to a typical home where you grew up?\" Possible responses included the following: poor, below average but not poor, around average, above average but not wealthy, or wealthy. Responses were then coded on a 5point Likert scale with \"poor\" corresponding to 1 and \"wealthy\" corresponding to 5."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "hypothetical adjusting binary choice sets",
+    "population": "adults from 61 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess temporal discounting, participants were presented with a series of hypothetical, adjusting binary choice sets framed across three different baseline scenarios (gain-frame, loss-frame, and high-magnitude gain-frame) followed by four additional questions about specific choice anomalies (present bias, sub-additivity, delay-speedup)."
+  },
+  {
+    "construct": "recent economic change",
+    "normalized_construct": null,
+    "measured_by": "self-report survey question",
+    "population": "adults from 61 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similar to childhood socioeconomic position, recent economic change was measured subjectively by asking participants to reflect on their recent financial status. The question asked, \"Overall, and considering the global pandemic, how did your financial situation change during 2020?\". Responses included, \"My financial situation became much worse\", \"My financial situation became somewhat worse\", \"There were no major impacts on my financial situation\", \"My financial situation became somewhat better\", or \"My financial situation became much better.\" Responses were coded on a 5-point Likert scale with \"My financial situation became much worse\" corresponding to 1 and \"My financial situation became much better.\" corresponding to 5."
+  }
+]

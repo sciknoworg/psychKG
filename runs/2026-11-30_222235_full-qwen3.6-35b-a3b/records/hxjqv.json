@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "consumer choice task",
+    "population": "449 participants recruited from Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "t(617) = −3.45, p < .001",
+    "reliability": null,
+    "justification": "Participants indicated the strength of their preference for the options by splitting 100 points between them."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "phantom decoy paradigm",
+    "population": "449 participants recruited from Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "t(596) = −2.89, p = .004",
+    "reliability": null,
+    "justification": "The procedure was similar to that of Experiment 1a, except that participants allocated points only to the target and competitor."
+  },
+  {
+    "construct": "value estimation",
+    "normalized_construct": null,
+    "measured_by": "value estimation task",
+    "population": "80 participants recruited from Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "t(970.0) = −9.24, p < .001",
+    "reliability": null,
+    "justification": "On each trial, they were shown three mines, and had to provide their best guess of how much gold would be found in each one."
+  }
+]

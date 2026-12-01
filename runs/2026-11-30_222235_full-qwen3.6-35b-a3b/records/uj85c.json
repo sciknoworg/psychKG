@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "Infinite Bandits Task",
+    "population": "174 participants (ages 18-25)",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether the theoretically predicted tradeoff between directed and random exploration is observed in human behavior, 174 participants (ages 18-25, mean 19.1; 80 identified as male, 93 identified as female, 1 identified as transgender) performed the Infinite Bandits Task in the laboratory."
+  },
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "Infinite Bandits Task",
+    "population": "174 participants (ages 18-25)",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether the theoretically predicted tradeoff between directed and random exploration is observed in human behavior, 174 participants (ages 18-25, mean 19.1; 80 identified as male, 93 identified as female, 1 identified as transgender) performed the Infinite Bandits Task in the laboratory."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Infinite Bandits Task",
+    "population": "174 participants",
+    "setting": "laboratory",
+    "statistic": "r(172) = 0.23, p = 0.008",
+    "reliability": null,
+    "justification": "Remarkably, the fit number of simulations correlates with overall reaction time across participants (r(172) = 0.23, p = 0.008, Figure 3C), such that individuals who use more samples are slower overall."
+  },
+  {
+    "construct": "number of simulations",
+    "normalized_construct": null,
+    "measured_by": "Deep Exploration model",
+    "population": "174 participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As shown in Figure 3A (insets on the right), the model provides an excellent fit to the behavior of individual participants (see Supplementary Figure S10 for additional fits), and allows us to estimate the average number of simulations each participant used to make their decision ( Figure 3B)."
+  }
+]

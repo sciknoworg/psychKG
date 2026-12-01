@@ -1,0 +1,35 @@
+project_root: C:\Users\Windows11\Documents\GitHub\psychKG
+domain:
+  name: psychology
+  description: psychological constructs and the instruments used to measure them
+  record_schema: kgextract.schemas.psychology:PsychMeasurementRecord
+  system_prompt: prompts\psychkg\system.txt
+  user_prompt: prompts\psychkg\user.txt
+paths:
+  tei_dir: data\papers_input_tei_xml
+  papers_dir: data\processed\papers
+  runs_dir: runs
+llm:
+  provider: kisski
+  model: qwen3.6-35b-a3b
+  base_url: https://chat-ai.academiccloud.de/v1
+  api_key_env: KISSKI_API_KEY
+  temperature: 0.0
+  max_output_tokens: 16000
+  token_param: max_tokens
+  structured_output: json_schema
+  timeout: 300.0
+  max_retries: 3
+  extra_params: {}
+  device_map: auto
+  torch_dtype: auto
+prompt:
+  max_paper_chars: 130000
+  include_tables: true
+  include_back_matter: true
+validation:
+  max_retries: 1
+  retry_temperature: 0.4
+  grounding_threshold: 90.0
+run:
+  save_prompts: false

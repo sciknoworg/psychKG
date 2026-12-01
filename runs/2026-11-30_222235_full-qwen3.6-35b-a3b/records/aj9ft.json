@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "animacy perception",
+    "normalized_construct": null,
+    "measured_by": "animacy judgment task",
+    "population": "university students",
+    "setting": null,
+    "statistic": "53.89%, 95% CI [51.89-55.89]; b = 0.34, z = 3.19, p < .001",
+    "reliability": null,
+    "justification": "The participants viewed two facial images with artificial features and then chose the image perceived as more animate."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "preference judgment task",
+    "population": "university students",
+    "setting": null,
+    "statistic": "57.03%, 95% CI [54.65-59.39]; b = 0.53, z = 4.21, p < .001",
+    "reliability": null,
+    "justification": "Study 1b was designed to replicate the effect of gaze manipulation on preference judgment (Shimojo et al., 2003) in the current experimental procedure. The procedure was similar, except that it made participants choose their preferred facial images."
+  },
+  {
+    "construct": "roundness judgment",
+    "normalized_construct": null,
+    "measured_by": "roundness judgment task",
+    "population": "university students",
+    "setting": null,
+    "statistic": "49.88%,; b = -0.02, z = -0.08, p = .98",
+    "reliability": null,
+    "justification": "Study 1c was designed to confirm the specificity of gaze manipulation for both preference and animacy perception. The procedure was almost the same, except that it required participants to choose a rounder facial image."
+  }
+]

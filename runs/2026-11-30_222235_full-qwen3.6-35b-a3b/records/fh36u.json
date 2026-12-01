@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "objective statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test",
+    "population": "volunteers",
+    "setting": "online study",
+    "statistic": "The mean score of participants in the BNT scale is 1.126 with SD of 1.24.",
+    "reliability": null,
+    "justification": "We used the BNT to measure objective statistical numeracy and risk literacy."
+  },
+  {
+    "construct": "objective statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "3-item numeracy scale",
+    "population": "volunteers",
+    "setting": "online study",
+    "statistic": "The mean score of participants in the numeracy scale is 3.27 (SD = 2).",
+    "reliability": null,
+    "justification": "We used the 3-item numeracy scale developed by Schwartz et al. (1997) and the BNT scale together to measure objective statistical numeracy and risk literacy."
+  }
+]

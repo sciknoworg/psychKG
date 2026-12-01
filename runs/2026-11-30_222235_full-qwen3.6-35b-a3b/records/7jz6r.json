@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "prescribed risk level",
+    "normalized_construct": null,
+    "measured_by": "standard gambles",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The agents then played standard gambles, which is a common method in health economics (cf. Drummond et al., 1987;Dolan et al., 1996) to elicit the utility of health interventions (here: a pill)."
+  },
+  {
+    "construct": "motivations behind choices",
+    "normalized_construct": null,
+    "measured_by": "self-reported motivations",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Importantly, after playing these standard gambles, participants were asked about their motivations behind their choices."
+  },
+  {
+    "construct": "incidental emotions",
+    "normalized_construct": null,
+    "measured_by": "autobiographical recall",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, which had a sample of 915 UK participants, we randomised agents into either a control condition or two mood induction treatments, one of which elicited incidental happiness, the other incidental sadness, using autobiographical recall as a proven induction procedure (cf. Jallais & Gilet, 2010;Siedlecka & Denson, 2019)."
+  }
+]

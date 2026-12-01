@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "German NFC short-scale",
+    "population": "Study 1 participants (N = 126)",
+    "setting": null,
+    "statistic": "mean = 14.63, sd = 13.48",
+    "reliability": "α = 0.88",
+    "justification": "We assessed NFC with the German NFC short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994). This scale consists of 16 items that are recorded on a 7-point Likert scale, ranging from -3 (\"totally disagree\") to +3 (\"totally agree\")."
+  },
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "English NFC short-scale",
+    "population": "Study 2 participants (N = 205)",
+    "setting": null,
+    "statistic": "mean = 64.81, sd = 9.68",
+    "reliability": "α = .84",
+    "justification": "We assessed NFC with the English NFC short-scale (Cacioppo et al., 1996;Cacioppo, Petty, & Kao, 1984). This scale consists of 18 items that are recorded on a 5-point Likert scale, ranging from 1 (\"extremely uncharacteristic\") to 5 (\"extremely characteristic\")."
+  },
+  {
+    "construct": "Metacontrol of decision making",
+    "normalized_construct": null,
+    "measured_by": "Sequential decision-making task",
+    "population": "Study 1 and Study 2 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In two independent studies, metacontrol was assessed by means of a decision-making task that dissociates different reinforcement-learning strategies."
+  },
+  {
+    "construct": "Model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "Sequential decision-making task",
+    "population": "Study 1 and Study 2 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reliance on decision-making strategies was assessed with a sequential decision-making task that dissociates model-free and model-based decision making (Bolenz et al., 2019;Kool et al., 2016; cf. Figure 1)."
+  }
+]

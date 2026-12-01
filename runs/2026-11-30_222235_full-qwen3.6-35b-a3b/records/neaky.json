@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "target identification accuracy",
+    "normalized_construct": null,
+    "measured_by": "Multiple Object-Tracking task (MOT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy, indexed by the proportion of correct interrogations out of these five dots, was recorded for the MOT task."
+  },
+  {
+    "construct": "response times and accuracy",
+    "normalized_construct": null,
+    "measured_by": "Detection-Response Task (DRT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy and response times were recorded for the DRT."
+  },
+  {
+    "construct": "online changes in workload",
+    "normalized_construct": null,
+    "measured_by": "Detection Response Task (DRT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A commonly used tool for measuring online changes in workload is the Detection Response Task (DRT, ISO:17488, 2016;Strayer et al., 2017)."
+  },
+  {
+    "construct": "residual cognitive resources",
+    "normalized_construct": null,
+    "measured_by": "Detection Response Task (DRT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DRT has been extensively used in driving research where it is a stimulus-response task that indexes residual cognitive resources (Strayer et al., 2017;Strayer & Drews, 2007)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Detection Response Task (DRT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Over many stimulus presentations, the DRT serves as a continuous measurement tool where the latency of responses and propensity to miss stimulus provide an a non-invasive yet sensitive (and well validated) measure of attention."
+  }
+]

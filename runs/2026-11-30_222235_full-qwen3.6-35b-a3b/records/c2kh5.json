@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "temperament",
+    "normalized_construct": null,
+    "measured_by": "Infant Behavior Questionnaire",
+    "population": "infants",
+    "setting": null,
+    "statistic": "predicted 10% variability in temperament at 6 months",
+    "reliability": null,
+    "justification": "Furthermore, they assessed the infants' temperament at 6 months using the Infant Behavior Questionnaire (Rothbart, 1981), where the hub values measured at the age of 6 days predicted 10% variability in temperament at 6 months."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "The Wechsler Preschool and Primary Scale of Intelligence",
+    "population": "children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nulman et al. (2012) studied IQ and behavior using The Wechsler Preschool and Primary Scale of Intelligence (Wechsler, 2002) for IQ measurement and the Child Behavior Checklist (Achenbach, 1991) and Conners' Parent Rating Scale (Conners, 1997) for measurement of behavior."
+  },
+  {
+    "construct": "behavior",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist",
+    "population": "children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nulman et al. (2012) studied IQ and behavior using The Wechsler Preschool and Primary Scale of Intelligence (Wechsler, 2002) for IQ measurement and the Child Behavior Checklist (Achenbach, 1991) and Conners' Parent Rating Scale (Conners, 1997) for measurement of behavior."
+  },
+  {
+    "construct": "behavior",
+    "normalized_construct": null,
+    "measured_by": "Conners' Parent Rating Scale",
+    "population": "children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nulman et al. (2012) studied IQ and behavior using The Wechsler Preschool and Primary Scale of Intelligence (Wechsler, 2002) for IQ measurement and the Child Behavior Checklist (Achenbach, 1991) and Conners' Parent Rating Scale (Conners, 1997) for measurement of behavior."
+  },
+  {
+    "construct": "visual attention and inhibition of motor control",
+    "normalized_construct": null,
+    "measured_by": "Neuropsychological Assessment II (NEPSY-II)",
+    "population": "children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hermansen et al. (2016) further assessed visual attention and inhibition of motor control with two subtasks within the Neuropsychological Assessment II (NEPSY-II; Korkman et al. 2000), and the children's processing efficiency of their attentional network with the Attentional Network Task (ANT; Rueda et al. 2004)."
+  },
+  {
+    "construct": "processing efficiency of their attentional network",
+    "normalized_construct": null,
+    "measured_by": "Attentional Network Task (ANT)",
+    "population": "children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hermansen et al. (2016) further assessed visual attention and inhibition of motor control with two subtasks within the Neuropsychological Assessment II (NEPSY-II; Korkman et al. 2000), and the children's processing efficiency of their attentional network with the Attentional Network Task (ANT; Rueda et al. 2004)."
+  },
+  {
+    "construct": "psychomotor, mental, and behavioral development",
+    "normalized_construct": null,
+    "measured_by": "Bayley Scales of Infant Development, Second Edition (BSID-II)",
+    "population": "infants",
+    "setting": null,
+    "statistic": "SSRI-exposed infants at the 26-weeks and 52-weeks assessments displayed a significant decline in scores in the Psychomotor Development Index.",
+    "reliability": null,
+    "justification": "Santucci et al. (2014) investigated infant's psychomotor, mental, and behavioral development at 12, 26, 52, and 78 weeks with the Bayley Scales of Infant Development, Second Edition (BSID-II), consisting of three primary scales; the Mental Development Index, Psychomotor Development Index and the Behavioral Rating Scale (Santucci et al., 2014)."
+  },
+  {
+    "construct": "neurobehavioral development",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": "infants",
+    "setting": null,
+    "statistic": "AD-only infants had lower attention scores compared to non-exposed and SSRI-exposed infants.",
+    "reliability": null,
+    "justification": "Finally, Salisbury et al. (2011) assessed infants with the Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS) (Lester & Tronick, 2004)."
+  }
+]

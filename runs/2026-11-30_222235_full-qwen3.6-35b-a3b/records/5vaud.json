@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "objective economic situation",
+    "normalized_construct": null,
+    "measured_by": "monthly household net income transformed in accordance with a slightly revised OECD modification scale",
+    "population": "Slovak adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Objective economic situation was measured as a monthly household net income transformed in accordance with a slightly revised OECD modification scale [81]."
+  },
+  {
+    "construct": "financial literacy",
+    "normalized_construct": null,
+    "measured_by": "3 basic and 3 advanced questions [84]",
+    "population": "Slovak adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "ωtotal = .81",
+    "justification": "In the first data collection, 3 basic and 3 advanced questions [84] for assessing financial literacy were used. Two additional advanced questions were included into the second data collection as the data screening after the first data collection showed a negatively skewed distribution, meaning the original set of questions were probably too easy for the participants."
+  },
+  {
+    "construct": "time-discounting",
+    "normalized_construct": null,
+    "measured_by": "Staircase model",
+    "population": "Slovak adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Time-discounting was assessed via the Staircase model proposed [78]."
+  },
+  {
+    "construct": "time-discounting",
+    "normalized_construct": null,
+    "measured_by": "27-Item Monetary Choice Questionnaire",
+    "population": "Slovak adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Due to the non-normal distribution (the distribution had several spikes), we settled for including 27-Item Monetary Choice Questionnaire [85,86] as an additional measure in the second data collection."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "model by Falk et al.",
+    "population": "Slovak adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk preference in case of reward and also in case of loss were, too, assessed using the model by Falk et al. [78], however, taking into account the Prospect theory and loss aversion tendency, we modified the measure in which loss was involved by reducing the presented amount of money to half in order to attenuate the experiencing of loss."
+  },
+  {
+    "construct": "subjective perception of socioeconomic status",
+    "normalized_construct": null,
+    "measured_by": "The MacArthur scale of subjective social status",
+    "population": "Slovak adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective poverty was measured by 3 indicators: (1) Subjective perception of socioeconomic status (The MacArthur scale of subjective social status; [82,83]);"
+  },
+  {
+    "construct": "wealth satisfaction",
+    "normalized_construct": null,
+    "measured_by": "6-item 5-point scale of wealth satisfaction",
+    "population": "Slovak adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "ωtotal = .92",
+    "justification": "(2) The mean score of the created 6-item 5-point scale of wealth satisfaction (e.g., \"Are you satisfied with your monthly income?\", or \"Are you able to handle unexpected financial expenses?\"; ωtotal = .92 for both exploratory and confirmatory datasets);"
+  },
+  {
+    "construct": "own perception of poverty/wealth",
+    "normalized_construct": null,
+    "measured_by": "own perception of poverty/wealth",
+    "population": "Slovak adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(3) own perception of poverty/wealth (You consider yourself as: 1 = poor; 5 = neither poor nor rich; 9 = rich)."
+  }
+]

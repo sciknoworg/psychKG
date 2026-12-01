@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "relationship quality",
+    "normalized_construct": null,
+    "measured_by": "IPPA",
+    "population": "young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Sample 1: Parent α = .94; Friend α = .91; Sample 2: Parent α = .95; Friend α = .90",
+    "justification": "The IPPA has been frequently used as a metric of subjective relationship quality (Branje, Hale, Frijns, & Meeus, 2010;Fanti, Henrich, Brookmeyer, & Kuperminc, 2008) and was initially developed for use in young adult populations. Participants used a five-point scale (1 = \"Almost never or never\" to 5 = \"Almost always or always\") to answer 28 items about their relationship quality with their parent and 25 items about their relationship quality with their friend."
+  },
+  {
+    "construct": "perceived obligation",
+    "normalized_construct": null,
+    "measured_by": "Respect for Family Subscale of the Family Obligation Scale",
+    "population": "MTurk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Parent α = 0.88, Friend α = 0.65",
+    "justification": "In addition to rating these traits, MTurk participants for Sample 1 adjectives/phrases also completed two modified versions of the Respect for Family Subscale of the Family Obligation Scale (Fuligni & Tseng, 2008)."
+  },
+  {
+    "construct": "other-oriented decision making",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task (CCT)",
+    "population": "young adults",
+    "setting": "experimental session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a modified version of the \"hot\" Columbia Card Task to assess how participants weighed parents and friends during decision making (CCT; Figner, Mackinlay, Wilkening, & Weber, 2009)."
+  },
+  {
+    "construct": "other-oriented decision making under conditions of certainty",
+    "normalized_construct": null,
+    "measured_by": "Donations Task",
+    "population": "Sample 2 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Sample 2 participants also completed an adapted version of a family assistance task (Telzer, Masten, Berkman, Lieberman, & Fuligni, 2010;Moll et al., 2006). In our version of the task (referred to as the Donations Task), individuals were instructed to make choices about point allocation proposals that had conflicting outcomes for their nominated parent and friend."
+  }
+]

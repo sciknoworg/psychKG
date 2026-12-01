@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "emotion-based decision making",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task",
+    "population": "adolescents",
+    "setting": "laboratory task",
+    "statistic": "r176 = -.03, p = .669",
+    "reliability": null,
+    "justification": "To study the impairments in emotion-based decision-making, the Iowa Gambling Task (Bechara et al., 1994) is the key experimental paradigm."
+  },
+  {
+    "construct": "emotion-based decision making",
+    "normalized_construct": null,
+    "measured_by": "Bangor Gambling Task",
+    "population": "adolescents",
+    "setting": "laboratory task",
+    "statistic": "r176 = -.03, p = .669",
+    "reliability": null,
+    "justification": "In 2004, the Bangor Gambling Task (BGT) was put forward as a simplified of the Iowa Gambling Task (IGT)-one of the primary experimental paradigms used to assess emotion-based decision making under uncertainty."
+  }
+]

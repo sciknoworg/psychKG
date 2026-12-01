@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "proactive decision-making skills",
+    "normalized_construct": null,
+    "measured_by": "Proactive Decision Making Scale (PDMS)",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey in the classroom",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The multi-dimensional PDMS combines aspects of 1) proactive personality traits derived from proactive personality (Bateman & Crant, 1993) and proactive attitude (Schmitz & Schwarzer, 1999), and 2) proactive cognitive skills derived from valuefocused thinking (Keeney, 1992) and decision quality (Howard, 1988). The PDMS allows describing individuals' self-perceived degree of proactivity on six dimensions."
+  },
+  {
+    "construct": "career choice self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "career choice resilience scale",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey in the classroom",
+    "statistic": null,
+    "reliability": "Cronbach's alpha (α) = .91",
+    "justification": "Career choice self-efficacy (CCSE) describes the belief in one's ability to influence one's process of career choice and describes the conviction of an individual of successfully making a career choice (Ratschinski, 2014) and was measured by five items as a short version of Fouad et al.'s Middle School Self-Efficacy scale (1997) with Cronbach's alpha (α) = .91."
+  },
+  {
+    "construct": "occupational self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "career choice resilience scale",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey in the classroom",
+    "statistic": null,
+    "reliability": "α = .86",
+    "justification": "Occupational self-efficacy (OSE) describes the trust in one's capability to cope with upcoming challenges and to achieve set goals in occupational situations (Schiml, 2013) and was also captured by five items developed by Ratschinski (2014; α = .86)."
+  },
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "self-esteem scale",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey in the classroom",
+    "statistic": null,
+    "reliability": "Cronbach's alpha at .87",
+    "justification": "Self-esteem (SE) was also operationalized by five positively phrased items as a short version of (von Collani & Herzberg, 2003) self-esteem scale with Cronbach's alpha at .87."
+  },
+  {
+    "construct": "general resilience",
+    "normalized_construct": null,
+    "measured_by": "resilience scale",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey in the classroom",
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "General resilience (GR) was assessed using five items of the resilience scale by Wagnild and Young (1993). Schumacher et al. (2005) translated and validated the 25-item resilience scale to German and derived an 11-item short scale. Ratschinski (2014) applied this scale in the context of high school students and derived a reduced 5-item scale (α = .84)."
+  }
+]

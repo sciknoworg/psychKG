@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "choice procedure involving pairs of door pictures",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all of our studies thus far, risk preferences are assessed in terms of choices between a fixed option that always leads to a specific outcome and a risky option that leads equally often to either a better outcome or a worse outcome; the expected value of the fixed and risky options are equal, and there are no rare events."
+  },
+  {
+    "construct": "memory availability",
+    "normalized_construct": null,
+    "measured_by": "first-outcome-reported test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, we presented pictures of each of the doors (in random order) and asked participants to type the first outcome that came to mind for that door, which we termed the 'first-outcome-reported' test. This test assessed the availability of each outcome in memory."
+  },
+  {
+    "construct": "memory distortion",
+    "normalized_construct": null,
+    "measured_by": "frequency-judgment test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we again presented each door, but this time also presented all of the possible outcomes within that experiment (e.g., −40, −20, 0, +20, +40); participants then estimated the percentage of the time that the presented door led to each of the possible outcomes, termed the 'frequency-judgment' test. This test assessed whether there were distortions in the remembered frequency of each outcome."
+  }
+]

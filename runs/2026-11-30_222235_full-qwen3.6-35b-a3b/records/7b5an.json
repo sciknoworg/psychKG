@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "email phishing susceptibility",
+    "normalized_construct": null,
+    "measured_by": "Phishing Email Suspicion Test (PEST)",
+    "population": "undergraduates from the University of Arizona Psychology subject pool",
+    "setting": "lab-based task",
+    "statistic": "mean accuracy of 62%",
+    "reliability": null,
+    "justification": "In this paper, we introduced PEST as a tool for assessing email phishing susceptibility in the lab with ecological validity."
+  }
+]

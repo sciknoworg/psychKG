@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper and Scissors task",
+    "population": null,
+    "setting": null,
+    "statistic": "F(2,78) = 6.334, MSE = 107065, p =.003, ƞp 2 = .140",
+    "reliability": null,
+    "justification": "Static pictures of blue-gloved (left; opponent) and white-gloved (right; participant) hands signalling Rock, Paper and Scissors poses (from Forder & Dyson, 2016) were displayed center screen at approximately 12° x 6°, with participants sat approximately 57 cm away from a 22\" ViewSonic VX2757 Monitor. Stimulus presentation was controlled by Presentation 20.2 (build 07.25.18) and responses were recorded using a keyboard."
+  },
+  {
+    "construct": "shift behaviour",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper and Scissors task",
+    "population": null,
+    "setting": null,
+    "statistic": "F(2,78) = 16.874, MSE = .025, p < .001, ƞp 2 = .302",
+    "reliability": null,
+    "justification": "The proportion of shift behaviour following wins, losses and draws was calculated from the last 119 trials in each block (the first trial has no history; see Table 1)."
+  },
+  {
+    "construct": "subjective impression of conditions",
+    "normalized_construct": null,
+    "measured_by": "visual analog scale from total luck to total skill",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also reported their subjective impression of each condition along a visual analog scale from total luck to total skill, as part of a larger empirical exercise to be reported elsewhere."
+  }
+]

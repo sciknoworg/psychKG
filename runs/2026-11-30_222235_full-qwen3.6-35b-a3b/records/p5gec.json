@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "financial risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "self-report 10-point scale",
+    "population": "older adults (ages 58-101)",
+    "setting": "self-report survey",
+    "statistic": "β = .24, 95% CI[.18, .30], p < .001",
+    "reliability": null,
+    "justification": "Financial risk tolerance is a self-report measure of willingness to take risks. Participants are asked to rate the statement, \"What is or has been over your lifetime your willingness to take risks in financial matters?\" on a scale from 1 to 10 with 1 indicating to a complete unwillingness to take risks and 10 indicating a complete willingness to take risks. A higher score relates to greater willingness to take risks. (Boyle et al., 2011)."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "10-item hypothetical gamble task",
+    "population": "older adults (ages 58-101)",
+    "setting": "decision making battery",
+    "statistic": "β = .08, 95% CI [.02, .13], p = .008",
+    "reliability": null,
+    "justification": "Risk aversion is assessed with 10 questions that ask participants if they would hypothetically prefer $15 for sure OR a coin toss in which they could get $[an amount greater than $15] if they flip heads or nothing if they flipped tails. Possible gains range from $20 to $300 and gain amounts vary across questions. The risk aversion coefficient, gamma, is estimated based on the participant's odds of choosing the gamble over the safe option and the expected utility of the gamble for each question"
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "10-item monetary choice task",
+    "population": "older adults (ages 58-101)",
+    "setting": "decision making battery",
+    "statistic": "β = .08, 95% CI [.02, .13], p = .007",
+    "reliability": null,
+    "justification": "Temporal discounting is assessed with 10 questions that ask participants if they would prefer a smaller monetary reward now or a larger reward later. Five questions ask about $10 now compared to $14, $20, $15, $11, $18, $13, or $30 in a month and five questions ask about $1000 now compared to $1200, $1100, $2200, $3000, or $1500 in a year. The hyperbolic time discount rate, alpha, is estimated separately for the $10 now questions and the $1000 now questions."
+  },
+  {
+    "construct": "financial literacy",
+    "normalized_construct": null,
+    "measured_by": "23-item financial knowledge and numeracy test",
+    "population": "older adults (ages 58-101)",
+    "setting": "decision making battery",
+    "statistic": "β = -.27, 95% CI[-.33, -.21], p < .001",
+    "reliability": null,
+    "justification": "Financial literacy is assessed with 23 questions designed to measure knowledge of financial information and concepts and numeracy. Questions assess knowledge of financial terms, institutions, and stocks and bonds (e.g., \"A mutual fund is an investment that holds what?: Only stocks; Only bonds; Stocks AND bonds.\" and \"When interest rates go up, what do bond prices do?: Go down; Go up; Stay the same\"). Questions dealing with numeracy assess the ability to perform simple monetary calculations such as sales (e.g., \"A store is offering 15% off a television that is normally priced at $1000. How much money would you save on the TV during this sale?: $15; $150; $1500\") and interest rates (e.g., \"Suppose you had $100 in a savings account and the interest rate was 2% per year. After 5 years, how much do you think you would have in the account if you left the money to grow?: More than $102; Exactly $102; Less than $102\")."
+  },
+  {
+    "construct": "confidence in financial knowledge",
+    "normalized_construct": null,
+    "measured_by": "9-item post-question confidence rating scale",
+    "population": "older adults (ages 58-101)",
+    "setting": "decision making battery",
+    "statistic": "β = -.16, 95% CI[-.22, -.11], p < .001",
+    "reliability": null,
+    "justification": "Confidence in financial knowledge is based on the average of 9 questions. Specifically, after answering a financial knowledge question, participants are asked, \"How confident are you that you answered that question correctly?\" on a 4-point rating scale (1 = Not at all confident, 2 = A little confident, 3 = Fairly confident, 4 = Extremely confident) with a higher rating indicating greater confidence. Hereafter this variable it referred to as confidence in financial knowledge."
+  },
+  {
+    "construct": "scam susceptibility",
+    "normalized_construct": null,
+    "measured_by": "self-report scale based on AARP and FINRA Risk Meter",
+    "population": "older adults (ages 58-101)",
+    "setting": "self-report survey",
+    "statistic": "β = .06, 95% CI [.01, .11], p = .026",
+    "reliability": null,
+    "justification": "Scam susceptibility is measured using a self-report scale based on content from AARP and questions from the Financial Industry Regulatory Authority's Risk Meter. Participants are asked to rate their agreement with 5 statements (e.g., \"I feel I have to answer the phone whenever it rings, even if I do not know who is calling.\" and \"If something sounds too good to be true, it usually is.\") using 7-point Likert scales (from 1 = Strongly agree to 7 = Strongly disagree). Some items are reverse coded and the overall scam susceptibility measure is the average rating of individual items so that higher scores indicate greater susceptibility to scams."
+  },
+  {
+    "construct": "fraud victimhood",
+    "normalized_construct": null,
+    "measured_by": "single-item dichotomous question",
+    "population": "older adults (ages 58-101)",
+    "setting": "self-report survey",
+    "statistic": "β = .20, 95% CI [-.02, .43], p = .067",
+    "reliability": null,
+    "justification": "Fraud victimhood is a dichotomous variable for which participants respond to the question, \"In the past year, were you a victim of financial fraud or have you been told you were a victim of financial fraud?\" with Yes or No."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.2
+    },
+    "record": {
+      "construct": "perceived importance of change",
+      "normalized_construct": null,
+      "measured_by": "importance-of-change measures",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": "average α=.94",
+      "justification": "Our main outcome variable, perceived importance of change, was assessed using 6 items for each of the three behaviors. For each item, participants responded on a scale from 1 (strongly disagree) to 5 (strongly agree). We aggregated across the items to create a mean importance-of-change composite for each behavior domain."
+    }
+  }
+]

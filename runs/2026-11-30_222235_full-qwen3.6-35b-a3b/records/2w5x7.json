@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "dogmatism",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale (Altemeyer, 2002)",
+    "population": "undergraduate psychology student pool at the University of Florida",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": "alpha = 0.89,",
+    "justification": "Dogmatism was measured by a 7-point Likert scale (Altemeyer, 2002) with 20-items ( alpha = 0.89,)."
+  },
+  {
+    "construct": "personal need for structure",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale (Neuberg & Newsom, 1993)",
+    "population": "undergraduate psychology student pool at the University of Florida",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": "α = 0.81",
+    "justification": "Personal need for structure (Neuberg & Newsom, 1993) was measured by a 6-point Likert scale, with 12 items (α = 0.81)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "policy complexity",
+    "normalized_construct": null,
+    "measured_by": "Hutter estimator",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We defined policy complexity as the mutual information between the observed states and chosen actions. Following prior work (Gershman & Bhui, 2020;, we estimated the policy complexity of each participant in each ITI condition using the Hutter estimator, which computes the posterior mean value of mutual information under a symmetric Dirichlet prior (Hutter, 2001)."
+  },
+  {
+    "construct": "perceived task difficulty",
+    "normalized_construct": null,
+    "measured_by": "perceived difficulty ranking",
+    "population": null,
+    "setting": null,
+    "statistic": "t(96) = −5.11, p < 10 −6",
+    "reliability": null,
+    "justification": "This was indeed the case, as participants ranked the ITI = 0s condition the easiest-which demands the lowest policy complexity-and ranked the ITI = 2s condition the most difficult-which demands the highest policy complexity (t(96) = −5.11, p < 10 −6 ; Figure 4A)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "computerized instrumental learning task",
+    "population": null,
+    "setting": null,
+    "statistic": "t(96) = −7.44, p < 10 −10",
+    "reliability": null,
+    "justification": "Participants also adopted slower RTs in longer ITI blocks (t(96) = −7.44, p < 10 −10 ; Figure 3C), consistent with the notion that higher complexity policies are slower to execute."
+  },
+  {
+    "construct": "action stochasticity",
+    "normalized_construct": null,
+    "measured_by": "computerized instrumental learning task",
+    "population": null,
+    "setting": null,
+    "statistic": "t(96) = 4.39, p < 10 −4",
+    "reliability": null,
+    "justification": "Action stochasticity similarly decreased in longer ITI blocks as policies became concentrated on one action for each state (t(96) = 4.39, p < 10 −4 ; Figure 3D)."
+  },
+  {
+    "construct": "perseveration",
+    "normalized_construct": null,
+    "measured_by": "computerized instrumental learning task",
+    "population": null,
+    "setting": null,
+    "statistic": "t(96) = 4.09, p < 10 −4",
+    "reliability": null,
+    "justification": "Perseveration, as predicted, decreased as a function of ITI (t(96) = 4.09, p < 10 −4 ; Figure 3E)."
+  },
+  {
+    "construct": "time-averaged reward",
+    "normalized_construct": null,
+    "measured_by": "computerized instrumental learning task",
+    "population": null,
+    "setting": null,
+    "statistic": "t(96) = 25.6, p < 10 −44",
+    "reliability": null,
+    "justification": "This overall led to a reduction in time-averaged reward as a function of ITI (t(96) = 25.6, p < 10 −44 ; Figure 3F,G)."
+  }
+]

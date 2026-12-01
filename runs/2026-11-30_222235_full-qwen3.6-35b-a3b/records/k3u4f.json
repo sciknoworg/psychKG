@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "guilt",
+    "normalized_construct": null,
+    "measured_by": "self-reported emotion ratings",
+    "population": "74 right-handed college students",
+    "setting": "computer room",
+    "statistic": "F 2, 72 = 72.61, p < 0.001",
+    "reliability": null,
+    "justification": "At the end of the trial, the participants were asked to rate the intensities of two emotions (i.e., guilt and embarrassment for Player A, anger and embarrassment for Player B) they experienced on the current trial from 0 to 10."
+  },
+  {
+    "construct": "embarrassment",
+    "normalized_construct": null,
+    "measured_by": "self-reported emotion ratings",
+    "population": "74 right-handed college students",
+    "setting": "computer room",
+    "statistic": "F 2, 72 = 26.23, p < 0.001",
+    "reliability": null,
+    "justification": "At the end of the trial, the participants were asked to rate the intensities of two emotions (i.e., guilt and embarrassment for Player A, anger and embarrassment for Player B) they experienced on the current trial from 0 to 10."
+  },
+  {
+    "construct": "approach motivation",
+    "normalized_construct": null,
+    "measured_by": "social interaction task",
+    "population": "74 right-handed college students",
+    "setting": "computer room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To probe the underlying transgressor's approach and avoidance motivations following a transgression, we asked the participant to make two-attribute binary choices with each option containing the amount of money used to compensate the victim (targeting approach motivation) and the probability of having a face-to-face contact with the victim (targeting avoidance motivation)."
+  },
+  {
+    "construct": "avoidance motivation",
+    "normalized_construct": null,
+    "measured_by": "social interaction task",
+    "population": "74 right-handed college students",
+    "setting": "computer room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To probe the underlying transgressor's approach and avoidance motivations following a transgression, we asked the participant to make two-attribute binary choices with each option containing the amount of money used to compensate the victim (targeting approach motivation) and the probability of having a face-to-face contact with the victim (targeting avoidance motivation)."
+  }
+]

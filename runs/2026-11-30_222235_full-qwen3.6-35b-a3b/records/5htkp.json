@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "subjective overall value",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "adults",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the overall value rating, participants responded to the question, \"How much would you want this as a frequent snack?\" using a horizontal slider scale."
+  },
+  {
+    "construct": "overall value certainty",
+    "normalized_construct": null,
+    "measured_by": "continuous horizontal slider scale",
+    "population": "adults",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the next screen, participants reported their subjective certainty about the overall value estimate that they had just reported. They responded to the question, \"How sure are you about that?\" using a continuous horizontal slider scale."
+  },
+  {
+    "construct": "pleasure rating",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "adults",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The format of the attribute rating tasks was identical to that of the overall value rating task, except now participants responded to the question, \"How pleasurable do you consider this item to be?\" or \"How nutritious do you consider this item to be?\""
+  },
+  {
+    "construct": "pleasure certainty",
+    "normalized_construct": null,
+    "measured_by": "continuous horizontal slider scale",
+    "population": "adults",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After finalizing their attribute rating for each option, participants then reported their subjective certainty about each attribute rating in a manner identical to that by which they reported the overall value certainty."
+  },
+  {
+    "construct": "nutrition rating",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "adults",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The format of the attribute rating tasks was identical to that of the overall value rating task, except now participants responded to the question, \"How pleasurable do you consider this item to be?\" or \"How nutritious do you consider this item to be?\""
+  },
+  {
+    "construct": "nutrition certainty",
+    "normalized_construct": null,
+    "measured_by": "continuous horizontal slider scale",
+    "population": "adults",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After finalizing their attribute rating for each option, participants then reported their subjective certainty about each attribute rating in a manner identical to that by which they reported the overall value certainty."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "adults",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question, \"How sure are you about your choice?\" using a horizontal slider scale."
+  }
+]

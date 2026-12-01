@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "AUROC-2",
+    "population": "participants in Experiment 1 and Experiment 2",
+    "setting": "computer-based task",
+    "statistic": "t 17 = 8.92, p < .001, d = 2.10, M = 0.61, CI = [0.59; Inf]",
+    "reliability": null,
+    "justification": "We operationalized metacognitive sensitivity as the area under a Receiver Operating Characteristic curve (AUROC-2; Fleming & Lau, 2014)."
+  },
+  {
+    "construct": "Confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence scale",
+    "population": "participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each second judgement, participants reported their confidence on being correct on a 4-point scale by clicking on any of four buttons representing the scale."
+  },
+  {
+    "construct": "Perceptual decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "size discrimination task",
+    "population": "participants",
+    "setting": "computer-based task",
+    "statistic": "mean performance for the first decision of 0.68 (SD = 0.06; Figure 3a)",
+    "reliability": null,
+    "justification": "For each subject, we computed the proportion of correct responses on the first decision (first decision performance), the proportion of correct responses on the second decision (second decision performance) and metacognitive sensitivity on the second decision."
+  }
+]

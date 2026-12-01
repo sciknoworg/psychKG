@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study used the Monetary Choice Questionnaire designed by Kirby & Maraković (1996), which features 27 choices between SS and LL options."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "delay discounting task",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Task performance and the parameters of the cognitive model (the hyperbolic discounting model) are frequently used as an indicator of temporal discounting, impulsivity, and a lack of self-control (Ainslie & Haslam, 1992)."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Raven progressive matrices",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the Monetary Choice Questionnaire of delay discounting and the Cambridge gambling task described below, all participants also completed 11 psychiatric measures including an IQ assessment using Raven progressive matrices (Raven, 2000),"
+  },
+  {
+    "construct": "nicotine dependence",
+    "normalized_construct": null,
+    "measured_by": "Fagerström test for nicotine dependence",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the Monetary Choice Questionnaire of delay discounting and the Cambridge gambling task described below, all participants also completed 11 psychiatric measures including an IQ assessment using Raven progressive matrices (Raven, 2000), the Fagerström test for nicotine dependence (Heatherton et al., 1991),"
+  },
+  {
+    "construct": "psychopathy",
+    "normalized_construct": null,
+    "measured_by": "screening version of the Psychopathy Checklist",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the Monetary Choice Questionnaire of delay discounting and the Cambridge gambling task described below, all participants also completed 11 psychiatric measures including an IQ assessment using Raven progressive matrices (Raven, 2000), the Fagerström test for nicotine dependence (Heatherton et al., 1991), structured interviews and the screening version of the Psychopathy Checklist (Hart et al., 1995;Hare, 2003),"
+  },
+  {
+    "construct": "ADHD",
+    "normalized_construct": null,
+    "measured_by": "Wender Utah rating scale",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the Monetary Choice Questionnaire of delay discounting and the Cambridge gambling task described below, all participants also completed 11 psychiatric measures including an IQ assessment using Raven progressive matrices (Raven, 2000), the Fagerström test for nicotine dependence (Heatherton et al., 1991), structured interviews and the screening version of the Psychopathy Checklist (Hart et al., 1995;Hare, 2003), and the Wender Utah rating scale for ADHD (Ward, 1993)."
+  },
+  {
+    "construct": "impulsiveness",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed personality measures including the Barratt Impulsiveness Scale (Patton et al., 1995),"
+  },
+  {
+    "construct": "impulsive behavior",
+    "normalized_construct": null,
+    "measured_by": "UPPS Impulsive Behavior Scale",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed personality measures including the Barratt Impulsiveness Scale (Patton et al., 1995), the UPPS Impulsive Behavior Scale (Whiteside & Lynam, 2001),"
+  },
+  {
+    "construct": "aggression",
+    "normalized_construct": null,
+    "measured_by": "Buss-Warren Aggression Questionnaires",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed personality measures including the Barratt Impulsiveness Scale (Patton et al., 1995), the UPPS Impulsive Behavior Scale (Whiteside & Lynam, 2001), the Buss-Warren Aggression Questionnaires (Buss & Warren, 2000),"
+  },
+  {
+    "construct": "psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Levenson self-report psychopathy scale",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed personality measures including the Barratt Impulsiveness Scale (Patton et al., 1995), the UPPS Impulsive Behavior Scale (Whiteside & Lynam, 2001), the Buss-Warren Aggression Questionnaires (Buss & Warren, 2000), the Levenson self-report psychopathy scale (Levenson et al., 1995),"
+  },
+  {
+    "construct": "sensation-seeking",
+    "normalized_construct": null,
+    "measured_by": "Sensation-Seeking Scale",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed personality measures including the Barratt Impulsiveness Scale (Patton et al., 1995), the UPPS Impulsive Behavior Scale (Whiteside & Lynam, 2001), the Buss-Warren Aggression Questionnaires (Buss & Warren, 2000), the Levenson self-report psychopathy scale (Levenson et al., 1995), and the Sensation-Seeking Scale (Zuckerman et al., 1964)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other behavioral measures they completed included the Iowa Gambling Task (Bechara et al., 1994),"
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "Immediate Memory Task",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other behavioral measures they completed included the Iowa Gambling Task (Bechara et al., 1994), the Immediate Memory Task (Dougherty et al., 2002),"
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other behavioral measures they completed included the Iowa Gambling Task (Bechara et al., 1994), the Immediate Memory Task (Dougherty et al., 2002), the Balloon Analogue Risk Task (Lejuez et al., 2002(Lejuez et al., , 2003),"
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Go/No-go task",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other behavioral measures they completed included the Iowa Gambling Task (Bechara et al., 1994), the Immediate Memory Task (Dougherty et al., 2002), the Balloon Analogue Risk Task (Lejuez et al., 2002(Lejuez et al., , 2003), the Go/No-go task (Lane et al., 2007),"
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Stop Signal task",
+    "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other behavioral measures they completed included the Iowa Gambling Task (Bechara et al., 1994), the Immediate Memory Task (Dougherty et al., 2002), the Balloon Analogue Risk Task (Lejuez et al., 2002(Lejuez et al., , 2003), the Go/No-go task (Lane et al., 2007), and the Stop Signal task (Dougherty et al., 2005)."
+  }
+]

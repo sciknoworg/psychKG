@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "20 financial decision tasks",
+    "population": "undergraduate students",
+    "setting": "online survey via Qualtrics",
+    "statistic": "r = .14, p = .074",
+    "reliability": null,
+    "justification": "Risky decision making was measured using 20 financial decision tasks that were presented to subjects in random order via Qualtrics."
+  },
+  {
+    "construct": "HEXACO personality traits",
+    "normalized_construct": null,
+    "measured_by": "HEXACO-60",
+    "population": "undergraduate students",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": "α > .73",
+    "justification": "The HEXACO-60 (Ashton & Lee, 2009) was used to measure the HEXACO personality traits."
+  },
+  {
+    "construct": "psychopathy constructs",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure (TriPM)",
+    "population": "undergraduate students",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Triarchic Psychopathy Measure (TriPM) was developed by Patrick (2009) to measure three constructs of psychopathy: boldness (19 items), meanness (19 items), and disinhibition (20 items)."
+  },
+  {
+    "construct": "AFFM personality factors",
+    "normalized_construct": null,
+    "measured_by": "Zuckerman-Kuhlman-Aluja Personality Questionnaire (ZKA-PQ)",
+    "population": "undergraduate students",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": "α > .85",
+    "justification": "Aluja, Kuhlman, and Zuckerman (2010) created the 200-item ZKA-PQ measure of the five factors (each with four facets) in the AFFM: extraversion (EX), neuroticism (NE), sensation seeking (SS), aggressiveness (AG) and activity (AC)."
+  },
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "60 decision-making tasks",
+    "population": "undergraduate students",
+    "setting": "online survey via Qualtrics",
+    "statistic": "r = .34, p < .001",
+    "reliability": null,
+    "justification": "Risky decision making was measured using 60 decision-making tasks that were presented to subjects in random order both between (i.e., either loss or gain was presented first) and within the manipulation (i.e., tasks within loss and gain frames were presented in randomized order)."
+  },
+  {
+    "construct": "antisocial behavior",
+    "normalized_construct": null,
+    "measured_by": "Antisocial Behavior Engagement Scale (ASB-ES)",
+    "population": "undergraduate students",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": "Interpersonal Hostility (α = .81), Social and Consequential Unconcern (α = .86), and Criminal Behavior (α = .77)",
+    "justification": "To measure antisocial behavior, we developed a measure titled ASB-ES which contains 27 items derived from an original set of 34 items."
+  }
+]

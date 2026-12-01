@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "context effects",
+    "normalized_construct": null,
+    "measured_by": "Relative Choice Share of the Target (RST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the all-ternary method, we calculate a measure called the Relative Choice Share of the Target (RST; Berkowitsch et al., 2014) and provide an alternative version of this measure in the supplement. The RST calculates the probability of selecting the target divided by the probability of selecting the target or competitor: pr(T )/(pr(T ) + pr(C))."
+  },
+  {
+    "construct": "similarity-based attention",
+    "normalized_construct": null,
+    "measured_by": "similarity judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before making their choice on each trial, all participants completed a similarity judgment task (see Figure 8 for an example). In the similarity condition, participants were asked to identify the pair of options having the most similar values on each attribute, separately."
+  },
+  {
+    "construct": "dissimilarity-based attention",
+    "normalized_construct": null,
+    "measured_by": "dissimilarity judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the dissimilarity condition, participants were asked to identify the pair of options having the most dissimilar values on each attribute prior to the investment decisions."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "two-parameter power discounting model",
+    "population": "healthy, right-handed participants",
+    "setting": "behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To precisely quantify how participants integrate effort and potential outcomes to calculate the subjective value of an option on a trial-by-trial basis, we examined a range of computational models (see Materials and Methods)."
+  },
+  {
+    "construct": "indifference points",
+    "normalized_construct": null,
+    "measured_by": "stepwise titration task",
+    "population": "healthy, right-handed participants",
+    "setting": "pre-scanning task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "we conducted another pre-scanning task ( Fig. 1e) to estimate participant-specific indifference points for different combinations of rewards and costs (i.e., effort or risk) using a stepwise titration manner (Westbrook et al., 2013(Westbrook et al., , 2019) (see Supplementary Methods and Fig. S1 for details)."
+  },
+  {
+    "construct": "effort discounting",
+    "normalized_construct": null,
+    "measured_by": "effort-based decision-making task",
+    "population": "healthy, right-handed participants",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For effort-based decision-making in study 1, model comparison results (Table 1) showed that choice behavior was best described by a model based on the two-parameter power function: = − • \"(1) where SV is subjective value, OC is prospective outcome, k and p are two free parameters, which reflect the discounting rate and cost sensitivity (i.e., effort in this case), respectively."
+  },
+  {
+    "construct": "risk discounting",
+    "normalized_construct": null,
+    "measured_by": "risky decision-making task",
+    "population": "healthy, right-handed participants",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding risky decision-making tasks, in addition to the ten candidate models sketched above, we added a model based on cumulative prospect theory (CPT) (Tversky & Kahneman, 1992) to the model space. Crucially, however, the model based on the two-parameter power function was also the winning model for the risky task in study 1, and the finding was confirmed in study 2."
+  }
+]

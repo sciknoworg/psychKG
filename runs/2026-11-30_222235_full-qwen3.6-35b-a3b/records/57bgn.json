@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Intention offloading",
+    "normalized_construct": null,
+    "measured_by": "Intention Offloading Task",
+    "population": "online participants via Prolific",
+    "setting": "web-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed a web-based intention offloading task individually on their computers or tablets. The task was modified from the optimal reminders paradigm developed by Gilbert et al. (2020)."
+  },
+  {
+    "construct": "Metacognitive confidence",
+    "normalized_construct": null,
+    "measured_by": "self-predictive measure",
+    "population": "online participants via Prolific",
+    "setting": "within the task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Metacognitive evaluation: a self-predictive measure with a range of 0% to 100% showing how confident participants thought they could accurately perform the task without external reminders (adopted from Gilbert et al., 2020)."
+  },
+  {
+    "construct": "Target accuracy",
+    "normalized_construct": null,
+    "measured_by": "Intention Offloading Task",
+    "population": "online participants via Prolific",
+    "setting": "web-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Target accuracy: the proportion of special circles correctly dragged to their target sides of matching colour, instead of to the bottom of the square (adopted from Gilbert, 2015a)."
+  }
+]

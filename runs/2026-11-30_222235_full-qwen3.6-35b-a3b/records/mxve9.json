@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "narcissism",
+    "normalized_construct": null,
+    "measured_by": "FFNI (Five-Factor Narcissism Inventory)",
+    "population": "undergraduate students and depressed elderly adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": ".92",
+    "justification": "Narcissism was assessed by the FFNI (Five-Factor Narcissism Inventory) (Sherman et al., 2015) and was treated as a continuous variable, given its dimensional structure corroborated by recent studies (Aslinger et al., 2018)."
+  },
+  {
+    "construct": "narcissism",
+    "normalized_construct": null,
+    "measured_by": "BPNI (Brief Pathological Narcissism Inventory)",
+    "population": "undergraduate students and depressed elderly adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": ".92",
+    "justification": "As a senstivity analysis testing the generalizability of our findings to the more pathological aspects of narcissism (Pincus et al., 2009(Pincus et al., , 2014, we additionally used the BPNI (Brief Pathological Narcissism Inventory), a 28-item version of the Pathological Narcissism Inventory (Schoenleber et al., 2015)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "DASS-21 depression subscale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": ".88",
+    "justification": "Depression was assessed by the DASS-21 depression subscale in Sample 1 (Henry & Crawford, 2005) and the Hamilton Rating Scale for Depression (HRSD) in Sample 2 (Hamilton, 1960)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "HRSD (Hamilton Rating Scale for Depression)",
+    "population": "depressed elderly adults",
+    "setting": "semistructured interview",
+    "statistic": null,
+    "reliability": ".89",
+    "justification": "In Sample 2, the HRSD was administered by a clinician within a week of the task session in the form of a semistructured interview."
+  },
+  {
+    "construct": "trait dominance",
+    "normalized_construct": null,
+    "measured_by": "IPIP-DS (International Personality Item Pool -Dominance Subscale)",
+    "population": "depressed elderly adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": ".84",
+    "justification": "Trait dominance was assessed in Sample 2 only by the IPIP-DS (International Personality Item Pool -Dominance Subscale) (Goldberg et al., 2006)."
+  }
+]

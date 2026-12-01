@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "category decisions",
+    "normalized_construct": null,
+    "measured_by": "categorization task",
+    "population": "20 participants (age 19-33)",
+    "setting": "behavioural testing room and fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We test the hypothesis that brain activation during a classic categorization task (Mack et al., 2013;Medin & Schaffer, 1978) corresponds to the rate of category evidence accumulation on a trial-by-trial basis."
+  },
+  {
+    "construct": "response choices and times",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Drift Diffusion Model (HDDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The brain-based DDM analysis offers a means for accounting for this trial-by-trial variability in response choices and times with neural function."
+  },
+  {
+    "construct": "category evidence",
+    "normalized_construct": null,
+    "measured_by": "Generalized Context Model (GCM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this prediction, we evaluated the association between category evidence, as derived from GCM-based model fits of learning behaviour, and neural activation in the DDM-identified brain regions."
+  }
+]

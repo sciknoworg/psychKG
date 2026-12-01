@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Preference for intuition in eating decision-making",
+    "normalized_construct": null,
+    "measured_by": "E-PID",
+    "population": "adults from the general public in Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .74; McDonald's ω = .74",
+    "justification": "Preference for an intuitive or deliberate style in eating decision-making (E-PID; König et al., 2018 was measured with seven items. Preference for intuition was measured with 3 items (e.g., 'When deciding what to eat, I rely on my gut feeling')."
+  },
+  {
+    "construct": "Preference for deliberation in eating decision-making",
+    "normalized_construct": null,
+    "measured_by": "E-PID",
+    "population": "adults from the general public in Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .85; McDonald's ω = .86",
+    "justification": "Preference for deliberation was assessed with 4 items (e.g., 'Before I make eating decisions, I usually think about it.')."
+  },
+  {
+    "construct": "Dietary intake",
+    "normalized_construct": null,
+    "measured_by": "validated food frequency questionnaire (FFQ)",
+    "population": "adults from the general public in Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Dietary intake was assessed with a validated food frequency questionnaire (FFQ, Winkler and Döring, 1995;1998; see also Szymczak et al., 2021)."
+  },
+  {
+    "construct": "Liking of healthy and unhealthy foods",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale",
+    "population": "adults from the general public in Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported their liking of the 15 food groups included in the food frequency index on a 6-point Likert scale from (1) 'I do not like it at all' to (6) 'I like it very much'."
+  },
+  {
+    "construct": "Habit strength for healthy and unhealthy eating",
+    "normalized_construct": null,
+    "measured_by": "Self-Reported Habit Index (SRHI) scale",
+    "population": "adults from the general public in Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Habit strength was assessed with the Self-Reported Habit Index (SRHI) scale adapted to unhealthy and healthy eating (Verplanken & Orbell, 2003) (German translation Thurn, 2014)."
+  },
+  {
+    "construct": "Nutrition knowledge",
+    "normalized_construct": null,
+    "measured_by": "consumer nutrition knowledge scale (CoNKS)",
+    "population": "adults from the general public in Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nutrition knowledge was measured using an adapted version of the consumer nutrition knowledge scale (CoNKS) by Dickson-Spillmann et al. (2011) (see Koch et al., 2021)."
+  }
+]

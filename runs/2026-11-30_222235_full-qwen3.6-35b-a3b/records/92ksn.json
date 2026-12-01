@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .82",
+    "justification": "First, we captured impulsivity using the Barratt Impulsiveness Scale (e.g., \"I do things without thinking\", α = .82; Patton, Stanford, and Barratt 1995)."
+  },
+  {
+    "construct": "reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "reward sensitivity",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .73",
+    "justification": "Second, we assessed reward sensitivity, following Wilmer and colleagues 2019 (e.g., \"When good things happen to me, it affects me strongly\", α = .73)."
+  },
+  {
+    "construct": "Need for Touch",
+    "normalized_construct": null,
+    "measured_by": "Need for Touch",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "Next, given that individual differences in touch proclivity might influence response to mobile vibration, we also assessed participants' Need for Touch (e.g., \"I feel more confident making a purchase after touching a product\", α = .93; Elhai et al. 2016;Peck and Childers 2003a)."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .88",
+    "justification": "After the shopping task, participants completed a 20-item version of the Positive and Negative Affect Schedule (PANAS) oriented to evaluate the grocery shopping task (e.g., \"During the grocery shopping simulation, to what extent did you feel [excited]?\", α = .88, adapted from Watson, Clark, and Tellegen 1988; see Web Appendix A1.10)."
+  },
+  {
+    "construct": "mobile device checking frequency",
+    "normalized_construct": null,
+    "measured_by": "Mobile Usage Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "\"how often do you check your mobile device (any of them)?\"; Wilmer and Chein 2016b). We included these particular measures of mobile usage and behavior because they have previously been associated with reward responsiveness and impulsivity (Wilmer et al. 2019; Wilmer and Chein 2016b) and therefore might explain variance in mobile vibration response."
+  }
+]

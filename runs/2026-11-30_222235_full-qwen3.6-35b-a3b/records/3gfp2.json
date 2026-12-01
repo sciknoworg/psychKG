@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "vertical visual analogue scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, a vertical visual analogue scale appeared, extending from 50% to 100%. Using the up and down arrow keys, participants moved a slider (with random starting location) along the scale to indicate their confidence in their orientation judgement."
+  },
+  {
+    "construct": "objective performance",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory (SDT) measure d'",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify objective performance we used the Signal Detection Theory (SDT) measure d' (Green & Swets, 1966)."
+  },
+  {
+    "construct": "metacognitive performance",
+    "normalized_construct": null,
+    "measured_by": "m-ratio",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify metacognitive performance we used the measure m-ratio, which reflects the SDT-optimality of participants' type 2 (metacognitive) performance."
+  }
+]

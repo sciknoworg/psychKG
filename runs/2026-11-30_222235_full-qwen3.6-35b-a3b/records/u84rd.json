@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Negative affective bias",
+    "normalized_construct": null,
+    "measured_by": "Ambiguous-cue decision-making task",
+    "population": "148 participants",
+    "setting": "online behavioural task",
+    "statistic": "0.55 (0.45-0.7)",
+    "reliability": null,
+    "justification": "As per Daniel-Watanabe et al. 2022, we measured negative bias as the proportion of high reward choices on ambiguous stimuli."
+  },
+  {
+    "construct": "Reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Probabilistic reward learning task",
+    "population": "148 participants",
+    "setting": "online behavioural task",
+    "statistic": "ß = 0.131, p=0.024",
+    "reliability": null,
+    "justification": "Reward sensitivity from the probabilistic reward task (ß = 0.131, p=0.024) and setting noise from the probabilistic reward task (ß=-0.187, p = 0.028) both predicted the affective bias score in a logistic regression."
+  },
+  {
+    "construct": "Reward learning rate",
+    "normalized_construct": null,
+    "measured_by": "Probabilistic reward learning task",
+    "population": "148 participants",
+    "setting": "online behavioural task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adapted Norton et al. (2019) task to a probabilistic reward learning task to probe the relationship between our negative affective bias signature, reward sensitivity and learning rate."
+  },
+  {
+    "construct": "Value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Gambling task",
+    "population": "148 participants",
+    "setting": "online behavioural task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One-hundred-forty-eight participants completed three online behavioural tasks: the original ambiguous-cue decision-making task probing negative affective bias, a probabilistic reward learning task probing reward sensitivity and reward learning rate, and a gambling task probing value sensitivity."
+  },
+  {
+    "construct": "Setting noise",
+    "normalized_construct": null,
+    "measured_by": "Probabilistic reward learning task",
+    "population": "148 participants",
+    "setting": "online behavioural task",
+    "statistic": "ß = -0.187, p = 0.028",
+    "reliability": null,
+    "justification": "Reward sensitivity from the probabilistic reward task (ß = 0.131, p=0.024) and setting noise from the probabilistic reward task (ß=-0.187, p = 0.028) both predicted the affective bias score in a logistic regression."
+  }
+]

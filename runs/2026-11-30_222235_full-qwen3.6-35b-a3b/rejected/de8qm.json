@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "Potential ambivalence",
+      "normalized_construct": null,
+      "measured_by": "Two split semantic differential scales",
+      "population": "Prolific workers from the UK",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "We employed two split semantic differential scales (Kaplan, 1972) to separately assess negative and positive evaluations of the self-chosen topic: \"Considering only the negative [/positive] aspects of the ambivalent topic, while ignoring the positive [/negative] aspects, how negative [/positive] are your thoughts and/or feelings regarding the topic?\", r(494) = -.32, p < .001."
+    }
+  }
+]

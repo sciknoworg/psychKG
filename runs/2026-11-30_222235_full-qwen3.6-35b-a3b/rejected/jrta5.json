@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.0
+    },
+    "record": {
+      "construct": "cognitive load",
+      "normalized_construct": null,
+      "measured_by": "maximum N-back level achieved",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Cognitive load was measured in both dimensions: in task dimension (mental workload) through both the maximum N-back level achieved (Walter and Bex, 2021) and maximum pupil dilation (van Rij et al., 2019;Zhang and Cui, 2024), and in the person-based dimension (cognitive workload) through NASA Task Load Index (NASA-TLX) (Hart and Staveland, 1988)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.0
+    },
+    "record": {
+      "construct": "cognitive load",
+      "normalized_construct": null,
+      "measured_by": "maximum pupil dilation",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Cognitive load was measured in both dimensions: in task dimension (mental workload) through both the maximum N-back level achieved (Walter and Bex, 2021) and maximum pupil dilation (van Rij et al., 2019;Zhang and Cui, 2024), and in the person-based dimension (cognitive workload) through NASA Task Load Index (NASA-TLX) (Hart and Staveland, 1988)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.0
+    },
+    "record": {
+      "construct": "cognitive load",
+      "normalized_construct": null,
+      "measured_by": "NASA Task Load Index (NASA-TLX)",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Cognitive load was measured in both dimensions: in task dimension (mental workload) through both the maximum N-back level achieved (Walter and Bex, 2021) and maximum pupil dilation (van Rij et al., 2019;Zhang and Cui, 2024), and in the person-based dimension (cognitive workload) through NASA Task Load Index (NASA-TLX) (Hart and Staveland, 1988)."
+    }
+  }
+]

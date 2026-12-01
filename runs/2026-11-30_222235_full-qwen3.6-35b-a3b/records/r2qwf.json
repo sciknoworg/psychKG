@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "attitudes towards forensic issues",
+    "normalized_construct": null,
+    "measured_by": "Forensic Issues Questionnaire",
+    "population": "clinicians and clinical psychology doctoral students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = 0.26",
+    "justification": "Forensic Issues Questionnaire. Participants rated their agreement with 12 items measuring attitudes towards forensic issues (e.g., \"Defendants are unlikely to malinger mental illness to avoid prosecution.\") using a 7-point Likert-type scale (1 = strongly agree; 7 = strongly disagree)."
+  },
+  {
+    "construct": "criminal responsibility opinions",
+    "normalized_construct": null,
+    "measured_by": "Defendant Evaluation Questionnaire",
+    "population": "clinicians and clinical psychology doctoral students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "McDonald's ωs = .86 -.93",
+    "justification": "Defendant Evaluation Questionnaire. Participants completed a defendant evaluation questionnaire after Phases One through Three of the study. Participants rated their strength of agreement with four statements pertaining to the defendant's meeting of criteria for criminal responsibility using a 10-point Likert-type scale (1 = strongly disagree; 10 = strongly agree), with lower scores indicating greater responsibility."
+  },
+  {
+    "construct": "satisfaction with the expert report",
+    "normalized_construct": null,
+    "measured_by": "Report Satisfaction Questionnaire",
+    "population": "clinicians and clinical psychology doctoral students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Report Satisfaction Questionnaire. After completing the expert reports, we asked participants to complete a report satisfaction questionnaire. Participants rated the strength of their agreement with 7 items measuring their satisfaction with the expert report (e.g., \"I am very satisfied with the final report\"), how closely the report reflects their case opinion (e.g., \"The final report closely reflects my opinions in the case\"), and the objectivity of the report (e.g., \"I evaluated the evidence objectively during the generation of the final report\") using a 10-point Likert-type scale (1 = strongly disagree; 10 = strongly agree)."
+  },
+  {
+    "construct": "satisfaction with the testimony process",
+    "normalized_construct": null,
+    "measured_by": "Testimony Satisfaction Questionnaire",
+    "population": "clinicians and clinical psychology doctoral students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Testimony Satisfaction Questionnaire. We asked all experts to complete a testimony satisfaction questionnaire following their testimony in Phase Three. Participants rated the strength of their agreement with 24 statements regarding the testimony process."
+  },
+  {
+    "construct": "opposing expert ratings",
+    "normalized_construct": null,
+    "measured_by": "Opposing Expert Questionnaire",
+    "population": "concurrent experts",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Opposing Expert Questionnaire. After completing the testimony satisfaction questionnaire, experts in the concurrent condition rated the expert they opposed in the case. We did not ask the experts in the adversarial condition to rate the opposing experts, because they did not witness the opposing expert's testimony. Participants rated their strength of agreement with 15 statements about the expert's qualifications (e.g., \"The opposing expert had specialized knowledge relevant to this case\"), level of bias (e.g., \"The opposing expert was advocated for the side that hired him/her\"), effectiveness (e.g., \"The opposing expert would persuade a jury\"), respectfulness (e.g., \"The opposing expert was combative\"), and testimony clarity (e.g., \"The opposing expert's testimony was clear\") using 10-point Likert-type scales (1 = strongly disagree; 10 = strongly agree)."
+  },
+  {
+    "construct": "cognitive dissonance",
+    "normalized_construct": null,
+    "measured_by": "Dissonance Affect Questionnaire",
+    "population": "clinicians and clinical psychology doctoral students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "McDonald's ωs = .87 -.92",
+    "justification": "Dissonance Affect Questionnaire. Participants completed the dissonance measure at the end of each phase after completing the defendant evaluation questionnaire and satisfaction measures. The measure consists of 24 items that represent different emotions, 3 related to the feeling of cognitive dissonance and additional filler items (Elliot & Devine, 1994)."
+  }
+]

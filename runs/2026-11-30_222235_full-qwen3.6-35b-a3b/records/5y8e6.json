@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "prediction of solver completion time",
+    "normalized_construct": null,
+    "measured_by": "puzzle prediction task",
+    "population": "students from Carnegie Mellon University and the University of Pittsburgh",
+    "setting": "laboratory task",
+    "statistic": "mean = 216s, SD = 149s",
+    "reliability": null,
+    "justification": "Predictors' task was to predict how long the Solver would take to solve the puzzle."
+  },
+  {
+    "construct": "expectations of predictor earnings",
+    "normalized_construct": null,
+    "measured_by": "earnings prediction task",
+    "population": "Choosers",
+    "setting": "laboratory task",
+    "statistic": "$3.43 (SD = 1.93)",
+    "reliability": null,
+    "justification": "Choosers were first asked to predict the average payoffs for the two types of Predictors."
+  },
+  {
+    "construct": "prediction of peer performance",
+    "normalized_construct": null,
+    "measured_by": "video clip difference prediction task",
+    "population": "participants in two sections of an introductory business class at Carnegie Mellon",
+    "setting": "laboratory task",
+    "statistic": "30 percent (SD = 26 percent)",
+    "reliability": null,
+    "justification": "Participants were also asked to predict what percentage of their classmates who did not know the difference would be able to spot it."
+  },
+  {
+    "construct": "willingness to acquire information",
+    "normalized_construct": null,
+    "measured_by": "Choice condition",
+    "population": "participants in two sections of an introductory business class at Carnegie Mellon",
+    "setting": "laboratory task",
+    "statistic": "29 percent",
+    "reliability": null,
+    "justification": "When given the choice of whether to learn the difference between the two pictures before seeing the clip and making their guess, 19 of 66 participants (29 percent) chose to open the envelope and become informed."
+  },
+  {
+    "construct": "preference for informed agents",
+    "normalized_construct": null,
+    "measured_by": "agent selection task",
+    "population": "participants in two sections of a large introductory business class at Carnegie Mellon",
+    "setting": "laboratory task",
+    "statistic": "29 percent",
+    "reliability": null,
+    "justification": "As the results indicate, subjects chose to draw their earnings from the informed group about 29 percent of the time."
+  }
+]

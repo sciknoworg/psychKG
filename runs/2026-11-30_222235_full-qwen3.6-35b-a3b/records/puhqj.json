@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "alcohol craving",
+    "normalized_construct": null,
+    "measured_by": "100-point visual analogue scale",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experimental session",
+    "statistic": "d = 0.59",
+    "reliability": null,
+    "justification": "They also reported their current craving for alcohol and current level of hunger using a 100-point visual analogue scale (0 = \"not at all\" -100 = \"very much\")."
+  },
+  {
+    "construct": "hunger",
+    "normalized_construct": null,
+    "measured_by": "100-point visual analogue scale",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experimental session",
+    "statistic": "d < 0.01",
+    "reliability": null,
+    "justification": "They also reported their current craving for alcohol and current level of hunger using a 100-point visual analogue scale (0 = \"not at all\" -100 = \"very much\")."
+  },
+  {
+    "construct": "drinking motives",
+    "normalized_construct": null,
+    "measured_by": "Drinking Motives Questionnaire (DMQ)",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experimental session",
+    "statistic": "d = 0.27",
+    "reliability": null,
+    "justification": "Finally, participants answered four items from the Drinking Motives Questionnaire (DMQ; Cooper, 1994) that were adapted to reflect daily motives (\"To what extent do you agree with these statements if you were to drink alcohol later today?\"; Stevenson et al., 2019) on a 100-point visual analogue scale (0 = \"strongly disagree\" -100 = \"strongly agree\")."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "single-item visual analogue scale",
+    "population": "participants",
+    "setting": "online experimental session",
+    "statistic": "dnegative vs neutral = 0.74; dpositive vs neutral = 0.60; dnegative vs positive = 1.81",
+    "reliability": null,
+    "justification": "Participants self-reported their mood with a single item (\"Please indicate how you feel right now.\") rated on a 100-point visual analogue scale (0 = \"very unhappy\" -100 = \"very happy\") immediately prior to and following each mood induction."
+  },
+  {
+    "construct": "stimulus value",
+    "normalized_construct": null,
+    "measured_by": "Image rating task",
+    "population": "participants",
+    "setting": "online experimental session",
+    "statistic": "Not at all = 25.8%; Not really = 24.9%; A little bit = 26.7%; A lot = 22.6%",
+    "reliability": null,
+    "justification": "Participants viewed each of 30 alcohol and food stimuli and indicated for each item how much they would like to consume them 'right now' (1 = \"not at all\", 2 = \"not really\", 3 = \"a little bit\", 4 = \"a lot\")."
+  }
+]

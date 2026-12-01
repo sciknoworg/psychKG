@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "178 adults recruited via Amazon Mechanical Turk",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this rating of overall value, participants responded to the question, \"Do you like this snack?\" using a horizontal slider scale. The instructions for this task encouraged participants to think carefully while assessing the overall subjective quality of each option, by asking them to imagine that the choice was for frequent consumption, rather than a \"one-off\" snack. The leftmost end of the scale was labeled \"HATE,\" and the rightmost end was labeled \"LOVE\"."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "178 adults recruited via Amazon Mechanical Turk",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants then responded to the question, \"How sure are you about your choice?\" using a horizontal slider scale. The leftmost end of the scale was labeled \"Not at all!\" and the rightmost end was labeled \"Absolutely!\""
+  }
+]

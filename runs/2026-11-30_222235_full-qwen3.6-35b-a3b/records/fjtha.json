@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "iterative predictions",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task involved trial-by-trial predictions of the price of a fictional financial asset: on each trial t, participants were asked to predict the immediately subsequent price (p t+1 ) of the asset given only their experience with its price history up to that point (p 1:t )."
+  },
+  {
+    "construct": "optimism",
+    "normalized_construct": null,
+    "measured_by": "mean expected movement",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As the present random walk target has no consistent trend, this would thus be expressed here as a bias towards positive movements in price; we therefore measured optimism according to the mean expected movement from the most recent price point, again using log space to account for differences in scale."
+  },
+  {
+    "construct": "deviation from rational predictions",
+    "normalized_construct": null,
+    "measured_by": "mean absolute log difference",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To provide a quantitative measure of deviation from rationality, we used the mean absolute difference between each log prediction and its preceding log price for each participant and simulation, where perfectly rational responses should produce a value of zero."
+  },
+  {
+    "construct": "autocorrelations",
+    "normalized_construct": null,
+    "measured_by": "autocorrelation function",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use two measures of this property given by existing studies: the autocorrelation function in changes between subsequent log predictions and the power spectral density of the log prediction series."
+  },
+  {
+    "construct": "autocorrelations",
+    "normalized_construct": null,
+    "measured_by": "power spectral density",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use two measures of this property given by existing studies: the autocorrelation function in changes between subsequent log predictions and the power spectral density of the log prediction series."
+  },
+  {
+    "construct": "excess volatility",
+    "normalized_construct": null,
+    "measured_by": "variance in the distribution of changes between subsequent log predictions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measure this property here according to the variance in the distribution of changes between subsequent log predictions (i.e., Var[ln(p e t )− ln(p e t−1 )]); following this property, this variance should exceed that of the true distribution of price changes in the underlying random walk (from Equation 2), though we here directly use this variance to provide a continuous measure rather than a binary comparison."
+  },
+  {
+    "construct": "heavy tails",
+    "normalized_construct": null,
+    "measured_by": "tail index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "first, we estimate the tail index of the distribution of changes between log predictions by fitting a Generalised Pareto distribution to the top 5% of these changes and taking the resulting shape parameter (Embrechts, Klüppelberg, & Mikosch, 1997;Kotz & Nadarajah, 2000), where an index of 0 implies Gaussian tails while positive values imply heavier tails."
+  },
+  {
+    "construct": "heavy tails",
+    "normalized_construct": null,
+    "measured_by": "kurtosis",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we take the kurtosis (i.e., the fourth standardised moment) of the distribution of changes between log predictions, where kurtosis values above 3 imply heavier tails than Gaussian."
+  },
+  {
+    "construct": "psychophysical kernel",
+    "normalized_construct": null,
+    "measured_by": "linear regressions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The kernel is captured here via a regression of predictions over the recent history of prices, examining the influence of past values on subsequent forecasts. We therefore performed linear regressions on the prediction series of each participant and model simulation using the five preceding price values as predictors for each forecast."
+  },
+  {
+    "construct": "trend damping",
+    "normalized_construct": null,
+    "measured_by": "mean signed deviation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trend damping did not apply to the previous data set as that target series had no trend to damp, but can be investigated in this case by considering how predictions relate to the true trend: positive mean deviation values thus suggest damping for negative trends, and negative mean deviation values suggest damping of positive trends."
+  }
+]

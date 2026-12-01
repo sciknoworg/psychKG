@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "intention",
+    "normalized_construct": null,
+    "measured_by": "navigation task",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our study reveals four behavioral signatures of human intention by demonstrating how human sequential decision-making deviates from the optimal policy based on MEU in a navigation task: \"Disruption resistance\" as the persistent pursuit of an original intention despite an unexpected change has made that intention suboptimal; \"Ulysses-constraint of freedom\" as the proactive constraint of one's freedom by avoiding a path that could lead to many futures, similar to Ulysses's self-binding to resist the temptation of the Siren's song; \"Enhanced legibility\" as an active demonstration of intention by choosing a path whose destination can be promptly inferred by a third-party observer; \"Temporal leap\" as committing to a distant future even before reaching the proximal one."
+  },
+  {
+    "construct": "disruption resistance",
+    "normalized_construct": null,
+    "measured_by": "navigation task",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory computers",
+    "statistic": "t(98) = 10.69, two-tailed P < 0.001, Cohen's d = 2.14",
+    "reliability": null,
+    "justification": "Experiment 1 explored the \"disruption resistance\" nature of intention as the persistent pursuit of a future despite unexpected disruptions and setbacks that have made that future suboptimal."
+  },
+  {
+    "construct": "Ulysses-constraint of freedom",
+    "normalized_construct": null,
+    "measured_by": "navigation task",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory computers",
+    "statistic": "t(19) = 4.17, two-tailed P < 0.001, d = 0.93",
+    "reliability": null,
+    "justification": "Experiment 2 explored the \"Ulysses-constraint of freedom\" as the proactive constraint of one's freedom by avoiding a path that could lead to many futures, named after Ulysses, who bound himself to a mast to resist the temptation of the Siren's song (Elster, 2000)."
+  },
+  {
+    "construct": "enhanced legibility",
+    "normalized_construct": null,
+    "measured_by": "navigation task",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory computers",
+    "statistic": "cluster-based permutation tests identified significant gaps from steps 6 to 11, all P < 0.05",
+    "reliability": null,
+    "justification": "Humans revealed their actual destination much faster than MEU (cluster-based permutation tests identified significant gaps from steps 6 to 11, all P < 0.05)."
+  },
+  {
+    "construct": "temporal leap",
+    "normalized_construct": null,
+    "measured_by": "Pac-Man like task",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 3 explored the \"temporal leap\" nature of intention as committing to a distant future even before reaching the proximal one."
+  }
+]

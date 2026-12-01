@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "beliefs about treatment efficacy",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After responding to these questions, participants were then asked on a five-point Likert scale whether they believe B-12 injections are an effective medical treatment (1 = \"Not effective at all\", 5 = \"Extremely effective\")."
+  },
+  {
+    "construct": "willingness to try treatment",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, participants were asked how likely it was they would try B-12 injections on a five-point Likert scale."
+  },
+  {
+    "construct": "willingness to give treatment to child",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, they were asked how likely they were to give B-12 injections to their child (if applicable)."
+  },
+  {
+    "construct": "treatment efficacy attitudes",
+    "normalized_construct": null,
+    "measured_by": "posttest questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the trial, participants answered questions to test how effective they thought the medical treatments are and whether they would try them themselves or recommend someone they know to try them."
+  }
+]

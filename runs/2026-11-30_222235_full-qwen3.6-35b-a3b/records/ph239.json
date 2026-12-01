@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "positive and negative feelings about risks",
+    "normalized_construct": null,
+    "measured_by": "Berlin Emotional Responses to Risk Instrument (BERRI)",
+    "population": "diverse adults from three countries",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We introduce a brief instrument specifically validated for measuring positive and negative feelings about risks-the Berlin Emotional Responses to Risk Instrument (BERRI)."
+  },
+  {
+    "construct": "general risk-taking propensity",
+    "normalized_construct": null,
+    "measured_by": "Domain-specific risk-taking scale (DOSPERT)",
+    "population": "515 adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This 30-item scale measures general risk-taking propensity in five different domains: ethical, financial, health/safety, recreational, and social (Blais & Weber, 2006)."
+  },
+  {
+    "construct": "Big Five personality dimensions",
+    "normalized_construct": null,
+    "measured_by": "Ten-item personality inventory (TIPI)",
+    "population": "515 adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This brief 10-item measure of the Big Five personality dimensions was used to assess extraversion, agreeableness, conscientiousness, emotional stability, and openness to experience (Gosling et al., 2003)."
+  },
+  {
+    "construct": "statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin numeracy + Schwarz test (BNT-S)",
+    "population": "515 adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Berlin numeracy + Schwarz test (BNT-S) was administered, which is a test of practical probabilistic math skills that measures people's general ability to independently evaluate and understand risk (i.e., risk literacy) based on three items developed by Schwartz et al. (1997) and four items from the Berlin Numeracy Test (Cokely et al., 2012, 2014)."
+  },
+  {
+    "construct": "emotional distress",
+    "normalized_construct": null,
+    "measured_by": "Distress Thermometer",
+    "population": "102 psychology students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the study participants also indicated the amount of emotional distress they had felt in the past week using the Distress Thermometer from 1 (no distress at all) to 10 (extreme distress) (Vaíllo et al., 2015)."
+  },
+  {
+    "construct": "willingness to take the risk",
+    "normalized_construct": null,
+    "measured_by": "Willingness to take the risk (WTT) scale",
+    "population": "515 adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked how willing they would be to engage in the risky behavior in question (e.g., make the financial investment) on a scale from 1 (Not at all willing) to 7 (Extremely willing)."
+  },
+  {
+    "construct": "willingness to pay to reduce risk",
+    "normalized_construct": null,
+    "measured_by": "Willingness to pay to reduce one's risk (WTP)",
+    "population": "515 adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were given a brief description of an alternative option to a given risky behavior (e.g., getting a broker's advice about better options) and asked how much they would be willing to pay for this alternative by indicating an amount in US dollars."
+  }
+]

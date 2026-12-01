@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.3
+    },
+    "record": {
+      "construct": "reckless-responsible perceptions",
+      "normalized_construct": null,
+      "measured_by": "6-item semantic differential scale",
+      "population": "250 MTurk workers",
+      "setting": "online study",
+      "statistic": null,
+      "reliability": "McDonald's ω = .97",
+      "justification": "We measured the extent to which the two pictured investors were perceived as reckless/reckless with the following items using 9-point semantic differential scales: (1) reckless-cautious, (2) irresponsible-responsible, careless-careful, (4) thoughtless-thoughtful, (5) inconsiderate-considerate, and (6) imprudentprudent. Reckless-responsible perceptions were scored by averaging the items together (McDonald's ω = .97), such that higher scores reflect greater perceived responsibleness (and lower recklessness)."
+    }
+  }
+]

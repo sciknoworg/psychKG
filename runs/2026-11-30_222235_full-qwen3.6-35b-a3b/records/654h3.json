@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "State anxiety",
+    "normalized_construct": null,
+    "measured_by": "The Anxiety Thermometer",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": "β = 1.50, 95%CI [0.69, 2.31], p < .001; std. beta = 0.73",
+    "reliability": null,
+    "justification": "State anxiety (S-ANX) during each experimental condition was assessed using The Anxiety Thermometer (49), which requires participants to report their anxiety at the current moment on a simple scale ranging from 0-10 (0 = not at all anxious; 10 = extremely anxious)."
+  },
+  {
+    "construct": "Heart rate",
+    "normalized_construct": null,
+    "measured_by": "Polar H10 Heart Rate Sensor",
+    "population": "undergraduate students",
+    "setting": "chest-worn sensor",
+    "statistic": "β = 10.06, 95%CI [6.99, 13.12], p < .001; std. beta = 0.60",
+    "reliability": null,
+    "justification": "Heart rate was used to index sympathetic nervous system activation changes related to anxious states. Participants wore a Polar H10 Heart Rate Sensor (Polar Electro Oy, Kempele, Finland) around the chest, with data recorded via a Polar 2 Heart Rate Monitor Transmitter Watch (Polar Electro Oy, Kempele, Finland)."
+  },
+  {
+    "construct": "Predictive eye movements",
+    "normalized_construct": null,
+    "measured_by": "VR eye tracking system",
+    "population": "undergraduate students",
+    "setting": "virtual reality task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Gaze-in-world coordinates (i.e., the intersection point of the gaze vector with the task environment) were recorded from the VR eye tracking system and then denoised with a three frame moving median filter and a second-order 15 Hz lowpass Butterworth filter (50)."
+  },
+  {
+    "construct": "Task performance",
+    "normalized_construct": null,
+    "measured_by": "manual interception task",
+    "population": "undergraduate students",
+    "setting": "virtual reality task",
+    "statistic": "β = 0.36, 95% CI [0.14, 0.58], p < .001; std. beta = 0.36",
+    "reliability": null,
+    "justification": "The experimental task consisted of manual interception of a projectile performed in virtual reality (VR). The task was a simplified racquetball game in which participants were instructed to intercept a ball projected from one of two possible locations at the front of the court using a virtual racquet operated by a tracked hand controller."
+  },
+  {
+    "construct": "Pursuit gain",
+    "normalized_construct": null,
+    "measured_by": "VR eye tracking system",
+    "population": "undergraduate students",
+    "setting": "virtual reality task",
+    "statistic": "β = 0.33, 95% CI [0.21, 0.45], p < .001; std. beta = 0.10",
+    "reliability": null,
+    "justification": "To index whether eye position was keeping up with the target in this way, we calculated a measure of pursuit gain. Following Palidis et al. (57), this was computed as the saccade-free eye velocity divided by target velocity (i.e., values of 1 indicate that the eye perfectly kept pace with the ball)."
+  },
+  {
+    "construct": "Gaze variability",
+    "normalized_construct": null,
+    "measured_by": "VR eye tracking system",
+    "population": "undergraduate students",
+    "setting": "virtual reality task",
+    "statistic": "β = 0.04, 95% CI [0.02, 0.05], p < .001; std. beta = 0.15",
+    "reliability": null,
+    "justification": "Gaze variability was defined as the 2-dimensional standard deviation of the gaze intersection position for the period from the trial start until the ball release cue."
+  },
+  {
+    "construct": "Gaze entropy",
+    "normalized_construct": null,
+    "measured_by": "VR eye tracking system",
+    "population": "undergraduate students",
+    "setting": "virtual reality task",
+    "statistic": "β = 0.01, 95% CI [3.38e-03, 0.01], p = .002; std. beta = 0.12",
+    "reliability": null,
+    "justification": "Gaze entropy was calculated to index signal complexity, for which we adopted a sample entropy measure calculated from the natural logarithm of the conditional probability that a series similar for n points remains similar at the next point (see (54))."
+  }
+]

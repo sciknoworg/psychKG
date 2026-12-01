@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Support for climate adaptation",
+    "normalized_construct": null,
+    "measured_by": "58-item support for climate adaptation measures scale",
+    "population": "urban population aged 18-60 in four European countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α =.92-.94, and separation reliability, rel. = .80-.93",
+    "justification": "Support of climate adaptation in cities was assessed with 58 items eliciting support for specific urban adaptation measures (see Appendix for details of items); an example of an item: \"Installation of roofs designed to capture and reuse rainwater on public buildings.\" The majority of these items were adopted from recent inventories of urban adaptation measures (Pötz, 2016;RESIN consortium, 2018)."
+  },
+  {
+    "construct": "Intention to engage in climate mitigation behavior",
+    "normalized_construct": null,
+    "measured_by": "58-item intention to engage in climate mitigation behavior scale",
+    "population": "urban population aged 18-60 in four European countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α =.79-.81, and separation reliability, rel. = .75-.80",
+    "justification": "Intention to engage in climate mitigation behavior was assessed with 58 items eliciting individual intention to engage in specific climate mitigation actions over the next year. Forty-eight mitigation actions were adopted from the recent version of the General Environmental Behavior scale (Byrka et al., 2017). The remaining 10 items were developed by authors and their face validity was checked independently by four environmental scientists (see Appendix for details of items)."
+  },
+  {
+    "construct": "Biospheric dilemma preference",
+    "normalized_construct": null,
+    "measured_by": "Environmental Portrait Value Questionnaire (E-PVQ)",
+    "population": "urban population aged 18-60 in four European countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .90-.91",
+    "justification": "Social dilemma preferences were assessed using biospheric (four items), egoistic (five items), and altruistic (five items) subscales from the Environmental Portrait Value Questionnaire (E-PVQ, Bouman et al., 2018). Items were translated from English into the four national languages using the translation and back-translation procedure (Brislin, 1970). An example of an item measuring biospheric values: \"It is important to [him/her] to prevent environmental pollution.\""
+  },
+  {
+    "construct": "Egoistic dilemma preference",
+    "normalized_construct": null,
+    "measured_by": "Environmental Portrait Value Questionnaire (E-PVQ)",
+    "population": "urban population aged 18-60 in four European countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .74-.79",
+    "justification": "Social dilemma preferences were assessed using biospheric (four items), egoistic (five items), and altruistic (five items) subscales from the Environmental Portrait Value Questionnaire (E-PVQ, Bouman et al., 2018). Items were translated from English into the four national languages using the translation and back-translation procedure (Brislin, 1970). An example of an item measuring biospheric values: \"It is important to [him/her] to prevent environmental pollution.\""
+  },
+  {
+    "construct": "Altruistic dilemma preference",
+    "normalized_construct": null,
+    "measured_by": "Environmental Portrait Value Questionnaire (E-PVQ)",
+    "population": "urban population aged 18-60 in four European countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 79-84",
+    "justification": "Social dilemma preferences were assessed using biospheric (four items), egoistic (five items), and altruistic (five items) subscales from the Environmental Portrait Value Questionnaire (E-PVQ, Bouman et al., 2018). Items were translated from English into the four national languages using the translation and back-translation procedure (Brislin, 1970). An example of an item measuring biospheric values: \"It is important to [him/her] to prevent environmental pollution.\""
+  },
+  {
+    "construct": "Focus on future consequences",
+    "normalized_construct": null,
+    "measured_by": "Consideration of Future Consequences scale (CFC)",
+    "population": "urban population aged 18-60 in four European countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .67-.74",
+    "justification": "Temporal dilemma preferences were assessed with the Consideration of Future Consequences scale (CFC, Strathman et al., 1994). Five items from this scale captured focus on future consequences (CFC-F); an example of an item: \"I consider how things might be in the future.\" Another seven items captured focus on immediate consequences (CFC-I); an example of an item: \"I mainly act to satisfy my immediate concerns, figuring the future will take care of itself.\""
+  },
+  {
+    "construct": "Focus on immediate consequences",
+    "normalized_construct": null,
+    "measured_by": "Consideration of Future Consequences scale (CFC)",
+    "population": "urban population aged 18-60 in four European countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 80 -.84",
+    "justification": "Temporal dilemma preferences were assessed with the Consideration of Future Consequences scale (CFC, Strathman et al., 1994). Five items from this scale captured focus on future consequences (CFC-F); an example of an item: \"I consider how things might be in the future.\" Another seven items captured focus on immediate consequences (CFC-I); an example of an item: \"I mainly act to satisfy my immediate concerns, figuring the future will take care of itself.\""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "perceived speed and accuracy",
+    "normalized_construct": null,
+    "measured_by": "1 to 7 semantic differential scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After every phase of choices, participants rated their perceptions of both their speed and their accuracy on a 1 to 7 semantic differential scale, anchored by \"Very Slow\" and \"Very Fast\" or \"Not at all Accurate\" and \"Very Accurate\", and were then informed of their accuracy and earnings in the previous phase (number of decisions made, number of correct decisions, percent correct, and monetary earnings)."
+  },
+  {
+    "construct": "decision speed",
+    "normalized_construct": null,
+    "measured_by": "two-tier pricing problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants engaged in repeated choices in the same decision environment. The task was a two-tier pricing problem in which participants were asked to determine which of three cell phone pricing plans would yield the lowest bill for a given level of usage."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-tier pricing problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This task is ideal for our purposes because it enables measurement of decision accuracy, since every set contains an objectively correct option (i.e., the option with the lowest price)."
+  },
+  {
+    "construct": "decision speed",
+    "normalized_construct": null,
+    "measured_by": "perceptual discrimination dot task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This second task showed a 10 by 10 grid of white squares, many of which were filled with red dots. Participants were asked to judge whether the grid contained greater or fewer than 50 red dots (the grid never contained exactly 50 dots)."
+  },
+  {
+    "construct": "decision speed",
+    "normalized_construct": null,
+    "measured_by": "Mouselab procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The measures used to summarize a participant's decision process from a Mouselab choice can be classified into two categories: those that measure speed and those that measure processing style (for a review of measures, see Payne et al., 1988). The three measures of decision speed are 1) BoxTime (the total amount of time spent with the mouse cursor over a box); 2) TimePerAcquisition (the average time spent on each box); and 3) Acquisitions (the total number of times the mouse cursor was moved over a box)."
+  },
+  {
+    "construct": "decision strategy",
+    "normalized_construct": null,
+    "measured_by": "Mouselab procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used three measures of decision strategy derived from the Mouselab procedure: 1) VarAtt (the variance in the proportion of time spent examining each attribute); 2) VarAlt (the variance in proportion of time spent examining each alternative); and 3) Pattern (the proportion of attribute-based versus alternative-based transitions)."
+  }
+]

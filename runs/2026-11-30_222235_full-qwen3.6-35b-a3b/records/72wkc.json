@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Right-wing authoritarianism",
+    "normalized_construct": null,
+    "measured_by": "revised RWA scale",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .90",
+    "justification": "RWA was measured using the revised RWA scale (Altemeyer, 2006). Twenty items assessed levels of RWA. Responses were given on a 9-point Likert scale, ranging from very strongly disagree (-4) to very strongly agree (+4)."
+  },
+  {
+    "construct": "Social dominance orientation",
+    "normalized_construct": null,
+    "measured_by": "SDO6 scale",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "SDO was measured using the SDO6 scale (Pratto et al., 1994). Sixteen items assessed levels of SDO. Responses were given on a 7-point Likert scale, ranging from very negative (1) to very positive (7)."
+  },
+  {
+    "construct": "Belief in a just world",
+    "normalized_construct": null,
+    "measured_by": "Global Belief in a Just World Scale",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .88",
+    "justification": "BJW was measured using the Global Belief in a Just World Scale (GBJWS; Lipkus, 1991). Seven items assessed levels of BJW. Responses were given on a 7-point Likert scale, ranging from strong disagreement (1) to strong agreement (7)."
+  },
+  {
+    "construct": "Guilt likelihood",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "JVs were measured using a 5-point Likert scale, ranging from highly unlikely (1) to highly likely (5), with participants being asked to rate the likelihood that each of the four defendants were guilty."
+  }
+]

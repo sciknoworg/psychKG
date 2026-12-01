@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk-reward trade-offs",
+    "normalized_construct": null,
+    "measured_by": "Choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A choice task followed (Fig 1A,C). It involved choices between pairs of options, composed of value and probability information. Typically, one option was risky and had a low probability of success (but a high potential reward), whilst the other option was relatively safe (but with a low potential reward)."
+  },
+  {
+    "construct": "risk-reward trade-offs",
+    "normalized_construct": null,
+    "measured_by": "Mental arithmetic task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the arithmetic task (top panel, Fig. 3B), participants summed four central numbers, keyed in their response on a virtual keypad, and received feedback on how far their estimated sum was from the true sum (red numbers, 3B). As in the motor task, participants gained points if their response lay within a target interval (green +-, 3B), and lost points if they responded too slowly. And just as before, participants used their experience with the task(s) to trade-off risk and rewards (bottom panel, Fig. 3B), which now involved three different risk domains: description, arithmetic and motor."
+  },
+  {
+    "construct": "risk-reward trade-offs",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "BART shares none of the surface properties of canonical tasks (c.f., Fig 1, Fig 5A), but like the latter involves trading off risk and reward. In BART, participants' goal in is to maximize earnings by inflating virtual balloons (Fig 5A). With each pump of the balloon, trial-wise earnings increase."
+  }
+]

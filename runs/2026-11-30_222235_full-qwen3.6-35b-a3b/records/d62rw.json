@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "fluid reasoning",
+    "normalized_construct": null,
+    "measured_by": "Matrix Reasoning Item Bank (MaRs-IB)",
+    "population": "participants (ages 8-25 years)",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the Four-in-a-row task, participants completed the MaRs-IB in order to obtain an index of fluid reasoning ability (Chierchia et al., 2019)."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale - Brief (BIS-Brief)",
+    "population": "participants (ages 8-25 years)",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the MaRs-IB, participants completed the BIS-Brief, an abbreviated 8-item version of the BIS (Steinberg et al., 2013), to assess their self-reported impulsive personality traits."
+  },
+  {
+    "construct": "future orientation",
+    "normalized_construct": null,
+    "measured_by": "Future Orientation Scale (FOS)",
+    "population": "participants (ages 8-25 years)",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, participants completed the 15-item FOS (Steinberg et al., 2009), which examines future orientation along three, 5-item dimensions: time perspective, anticipation of future consequences, and planning ahead."
+  },
+  {
+    "construct": "playing strength",
+    "normalized_construct": null,
+    "measured_by": "Bayeselo algorithm",
+    "population": "participants (ages 8-25 years)",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed each individual's playing strength (Elo rating) by using the Bayeselo algorithm (https: //www.remi-coulom.fr/Bayesian-Elo/)."
+  },
+  {
+    "construct": "planning depth",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row task",
+    "population": "participants (ages 8-25 years)",
+    "setting": "online study",
+    "statistic": "B = 0.83, p = 1.45⋅10 −6 , 95% CI[0.50; 1.16]",
+    "reliability": null,
+    "justification": "Planning depth monotonically improved with age (B = 0.83, p = 1.45⋅10 −6 , 95% CI[0.50; 1.16]), such that older participants tended to think more steps ahead into the future."
+  },
+  {
+    "construct": "heuristic quality",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row task",
+    "population": "participants (ages 8-25 years)",
+    "setting": "online study",
+    "statistic": "linear B = 0.03, p= 5.37⋅10 −7 , 95% CI[0.02; 0.04]; quadratic: B = -0.02, p = 2.32⋅10 −3 , 95% CI[-0.03; -0.01]",
+    "reliability": null,
+    "justification": "Heuristic quality showed both a linear and a quadratic age effect, suggesting that age-related improvements in heuristic quality emerged most strongly between childhood and early adolescence (linear B = 0.03, p= 5.37⋅10 −7 , 95% CI[0.02; 0.04]; quadratic: B = -0.02, p = 2.32⋅10 −3 , 95% CI[-0.03; -0.01])."
+  },
+  {
+    "construct": "attentional oversights",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row task",
+    "population": "participants (ages 8-25 years)",
+    "setting": "online study",
+    "statistic": "B = 0.00, p = 0.884, 95% CI[-0.02; 0.02]",
+    "reliability": null,
+    "justification": "Feature drop rate reflects attentional oversights and is calculated as an estimated parameter in the model."
+  }
+]

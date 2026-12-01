@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perseveration",
+    "normalized_construct": null,
+    "measured_by": "Markov Analysis",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second pattern predicted by the model is perseveration as measured by Markov Analysis (see Figure 2b): A choice of an option increases the probability of repeating this choice independent from the relative attractiveness of the options."
+  },
+  {
+    "construct": "oscillatory switching",
+    "normalized_construct": null,
+    "measured_by": "distribution of switches between options",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first pattern predicted by the model is noise-induced oscillatory switching as measured by the distribution of switches between options in a sequence of repeating choices (see Figure 2a)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "gamified decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To study the effects predicted by the model empirically, we used a gamified decision task in which participants had to navigate an avatar in a virtual world to collect coins, choosing between small coins near to their avatar and large coins farther away within limited time [22]."
+  }
+]

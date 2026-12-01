@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Strain",
+    "normalized_construct": null,
+    "measured_by": "OLBI scale",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Strain was measured with the OLBI scale, shortened from eight items to seven (Demerouti et al., 2003)."
+  },
+  {
+    "construct": "Strain",
+    "normalized_construct": null,
+    "measured_by": "one general item from Thielsch et al. (2021)",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, strain was measured using one general item from Thielsch et al. (2021)."
+  },
+  {
+    "construct": "Engagement and work motivation",
+    "normalized_construct": null,
+    "measured_by": "modified nine-item short version of the Utrecht Work Engagement Scale",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Engagement and work motivation were measured with a modified nine-item short version of the Utrecht Work Engagement Scale (Schaufeli et al., 2006), in which we replaced one item with another item from the long version due to a better fit to the CMT context."
+  },
+  {
+    "construct": "Overall motivation",
+    "normalized_construct": null,
+    "measured_by": "global assessment item we constructed",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, overall motivation was measured using a global assessment item we constructed."
+  },
+  {
+    "construct": "Satisfaction with work",
+    "normalized_construct": null,
+    "measured_by": "two items on satisfaction with their own work and with work of the crisis management team from Thielsch et al. (2021)",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants evaluated the outcomes of CMT work using two items on satisfaction with their own work and with work of the crisis management team from Thielsch et al. (2021)"
+  },
+  {
+    "construct": "Intention to quit",
+    "normalized_construct": null,
+    "measured_by": "four items we created on the overall assessment of their own performance, the overall performance of the CMT, the overall capability of the CMT, and their intention to quit the CMT",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants evaluated the outcomes of CMT work using two items on satisfaction with their own work and with work of the crisis management team from Thielsch et al. (2021) and using four items we created on the overall assessment of their own performance, the overall performance of the CMT, the overall capability of the CMT, and their intention to quit the CMT."
+  },
+  {
+    "construct": "Lessons learned",
+    "normalized_construct": null,
+    "measured_by": "adapted seven-item scale based on Thielsch and Hadzihalilovic (2020)",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, lessons learned were assessed with an adapted seven-item scale based on Thielsch and Hadzihalilovic (2020) and one additional open question on best practices."
+  },
+  {
+    "construct": "Effective behaviors of CMTs",
+    "normalized_construct": null,
+    "measured_by": "12 items based on the results of Thielsch et al. (2021)",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Further, effective behaviors of CMTs were assessed with 12 items based on the results of Thielsch et al. (2021)."
+  },
+  {
+    "construct": "Demands",
+    "normalized_construct": null,
+    "measured_by": "28 items we created to measure four categories of demands",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on the results of Thielsch et al. (2021), we created 28 items to measure four categories of demands (general characteristics of the situation, problems within the CMT, problems with stakeholders, personal workload) and three categories of resources (job resources, leisure time resources, personal resources)."
+  },
+  {
+    "construct": "Resources",
+    "normalized_construct": null,
+    "measured_by": "28 items we created to measure three categories of resources",
+    "population": "CMT members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on the results of Thielsch et al. (2021), we created 28 items to measure four categories of demands (general characteristics of the situation, problems within the CMT, problems with stakeholders, personal workload) and three categories of resources (job resources, leisure time resources, personal resources)."
+  }
+]

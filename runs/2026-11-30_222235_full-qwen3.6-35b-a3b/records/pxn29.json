@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Education level",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Education was assessed via a 7-point scale: \"What is the highest level of education you have completed?\" (1 = High-School No Diploma, 2 = High-School Diploma, 3 = Some College, 4 = Associate Degree, 5 = Bachelor's Degree, 6 = Master's Degree, 7 = Professional Degree or Doctorate Degree)."
+  },
+  {
+    "construct": "Political orientation",
+    "normalized_construct": null,
+    "measured_by": "9-point Likert scale",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Political orientation was assessed using a 9-point Likert scale: \"Where on the following scale of political orientation would you place yourself?\" (1 = Extremely Liberal to 5 = Moderate to 9 = Extremely Conservative)."
+  },
+  {
+    "construct": "Quantity of social media use",
+    "normalized_construct": null,
+    "measured_by": "four-item survey",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured the quantity of social media use with four-items. Participants responded to: \"How often are you on on social media (eg. Facebook, Twitter)?\", \"How often do you post or share content on social media?\" (1 = Never, 2 = Every few weeks, 3 = 1 to 2 days a week, 4 = 3 to 6 days a week, 5 = About once a day, 6 = 2 to 5 times a day, 7 = 5 to 10 times a day, 8 = Over 10 times a day), \"On an average day in the past week, how many minutes would you say you spent on social media (eg. Facebook, Twitter)?\" (open-ended response); and \"Over the past week, how often did you get news from social media (eg. Facebook, Twitter)?\" (1 = Never, 2 = Hardly Ever, 3 = Sometimes, 4 = Fairly Often, 5 = Very Often)."
+  },
+  {
+    "construct": "Media literacy",
+    "normalized_construct": null,
+    "measured_by": "four-item digital literacy quiz",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second media literacy measure was a four-item digital literacy quiz (e.g., \"Which of the following four passwords is the most secure?\" 1 = WTh@5Z, 2 = Boat1234, 3 = intro*48, 4 = 123456; Levin & Redmiles, 2021)."
+  },
+  {
+    "construct": "Political knowledge",
+    "normalized_construct": null,
+    "measured_by": "four-item quiz on U.S. politics",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Political knowledge was measured using a four-item quiz on U.S. politics (e.g., \"Whose responsibility is it to decide if a law is constitutional or not?\" 1 = The President, 2 = Congress, 3 = The Supreme Court, 4 = The Parliament; averaged: 0 = Incorrect, 1 = Correct; Tappin et al., 2021)."
+  },
+  {
+    "construct": "Analytic thinking",
+    "normalized_construct": null,
+    "measured_by": "three-item cognitive reflection test (CRT)",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For psychological variables, participants answered a three-item cognitive reflection test (CRT) that measures analytic thinking by using problems with intuitively compelling but incorrect answers (averaged: 0 = Incorrect, 1 = Correct; Thomson & Oppenheimer, 2016)."
+  },
+  {
+    "construct": "Misplaced certainty",
+    "normalized_construct": null,
+    "measured_by": "three-item misplaced certainty scale",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a three-item misplaced certainty scale, which assessed their tendency to feel certain about claims that are opposed by counter-evidence or judged skeptically by others (e.g., \"I feel certain about things that most people think lack clear evidence\"; 1 = Never, 7 = Often; e.g., Gollwitzer et al., 2022;Oettingen et al., 2022)."
+  },
+  {
+    "construct": "Media literacy",
+    "normalized_construct": null,
+    "measured_by": "single-item survey question",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first media literacy measure assessed participants' knowledge of the Facebook algorithm: \"How are decisions about what stories to show people on Facebook made?\" (1 = At Random, 2 = By editors and journalists that work for news outlets, 3 = By editors and journalists that work for Facebook, 4 = By computer analysis of what stories might interest you)"
+  },
+  {
+    "construct": "Propensity to share news online",
+    "normalized_construct": null,
+    "measured_by": "pretest rating scale",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "pretest",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked in a pretest to rate how often they share news articles, ranging from 1 (never) to 5 (always)."
+  },
+  {
+    "construct": "News sharing behavior",
+    "normalized_construct": null,
+    "measured_by": "News Item Sharing Task",
+    "population": "U.S. adults recruited via Prolific",
+    "setting": "online experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to repeatedly choose whether to share or not share news items."
+  }
+]

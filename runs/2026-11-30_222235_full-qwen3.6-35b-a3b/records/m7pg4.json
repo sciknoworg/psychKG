@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Operation Span task",
+    "population": "undergraduate students",
+    "setting": "computerized laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the risky decision-making tasks, participants completed well-established complex span tasks, the operation span (OSpan) task and the symmetry span (SymSpan) task 85 to measure individual differences in working memory capacity."
+  },
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Symmetry Span task",
+    "population": "undergraduate students",
+    "setting": "computerized laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the risky decision-making tasks, participants completed well-established complex span tasks, the operation span (OSpan) task and the symmetry span (SymSpan) task 85 to measure individual differences in working memory capacity."
+  },
+  {
+    "construct": "habitual use of cognitive reappraisal",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the 10-item Emotion Regulation Questionnaire (ERQ) 86 to assess individual differences in the habitual use of cognitive reappraisal and suppression."
+  },
+  {
+    "construct": "habitual use of expressive suppression",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the 10-item Emotion Regulation Questionnaire (ERQ) 86 to assess individual differences in the habitual use of cognitive reappraisal and suppression."
+  },
+  {
+    "construct": "motivation",
+    "normalized_construct": null,
+    "measured_by": "Post-task questionnaire",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a post-task questionnaire to assess their subjective experiences throughout the task including their overall motivation and the extent to which the two rounds of the task felt independent."
+  },
+  {
+    "construct": "experienced difficulty",
+    "normalized_construct": null,
+    "measured_by": "Post-task questionnaire",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Linear mixed effect models of ratings of participants' reported experience indicated no significant effects of condition (strategy vs. act natural; main effect or interaction with round) on experienced difficulty (easy 1, to difficult 100; natural M = 30.95, SD = 22.18; strategy M = 34.18, SD = 26.37) or the frequency with which participants were able to follow the instructions (not at all 1, to all the time 100; natural M = 75.17, SD = 18.71; strategy M = 75.06, SD = 19.90, p's > .08; see Supplementary Materials)."
+  },
+  {
+    "construct": "perceived independence of gambling task rounds",
+    "normalized_construct": null,
+    "measured_by": "Post-task questionnaire",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested whether participants' reports of perceived gambling round independence varied as a function of participants' experience of condition and order (natural-natural, natural-strategy, strategy-natural, strategy-strategy). A one-way ANOVA revealed no statistically significant difference in perceived round independence between the four groups (F(3,120) = 2.088, p = .11) and moderately high overall ratings of independence (M = 4.99(1.55), median = 5, range = 1-7 from not independent to totally independent)."
+  }
+]

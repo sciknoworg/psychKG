@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "physiognomic beliefs",
+    "normalized_construct": null,
+    "measured_by": "physiognomic belief scale",
+    "population": "Dutch population",
+    "setting": null,
+    "statistic": "M = 4.17, SD = 1.08",
+    "reliability": "McDonald's ω = .63",
+    "justification": "We measured lay beliefs in physiognomy with the physiognomic belief scale (Jaeger et al., 2020). Participants were prompted to imagine seeing the passport photo of a stranger. They were asked to indicate how much they agreed with three statements (e.g., I can learn something about a person's personality just from looking at his or her face) on a scale from 1 (strongly disagree) to 7 (strongly agree)."
+  },
+  {
+    "construct": "belief in the entity theory of personality",
+    "normalized_construct": null,
+    "measured_by": "eight items adapted from Levy and colleagues (1998)",
+    "population": "Dutch population",
+    "setting": null,
+    "statistic": "r(2622) = .025, p = .192",
+    "reliability": "ω = .83",
+    "justification": "Belief in the entity theory of personality was measured with eight items (e.g., \"The kind of person someone is, is something basic about them, and it can't be changed very much\"; ω = .83) adapted from Levy and colleagues (1998)."
+  },
+  {
+    "construct": "belief in a just world",
+    "normalized_construct": null,
+    "measured_by": "seven items adapted from Lipkus (1991)",
+    "population": "British participants",
+    "setting": null,
+    "statistic": "r(227) = .154, p = .020",
+    "reliability": "ω = 0.91",
+    "justification": "Belief in a just world was measured with seven items (e.g., \"I feel that people get what they deserve\"; ω = 0.91) adapted from Lipkus (1991)."
+  },
+  {
+    "construct": "faith in intuition",
+    "normalized_construct": null,
+    "measured_by": "twelve items adapted from Epstein and colleagues (1996)",
+    "population": "British participants",
+    "setting": null,
+    "statistic": "r(227) = .409, p < .001",
+    "reliability": "ω = 0.90",
+    "justification": "Faith in intuition was measured with twelve items (e.g., \"I trust my initial feelings about people\"; ω = 0.90) adapted from Epstein and colleagues (1996)."
+  },
+  {
+    "construct": "need to evaluate",
+    "normalized_construct": null,
+    "measured_by": "sixteen items adapted from Jarvis and Petty (1996)",
+    "population": "British participants",
+    "setting": null,
+    "statistic": "r(227) = .125, p = .058",
+    "reliability": "ω = 0.88",
+    "justification": "The need to evaluate was measured with sixteen items (e.g., \"I form opinions about everything\"; ω = 0.88) adapted from Jarvis and Petty (1996)."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "seven-item cognitive reflection test (CRT)",
+    "population": "British participants",
+    "setting": null,
+    "statistic": "r(227) = -.048, p = .46",
+    "reliability": "ω = 0.76",
+    "justification": "Cognitive reflection was measured with the seven-item cognitive reflection test (CRT; e.g., \"If you are in a race and you pass the person in second place, what place are you in?\"; ω = 0.76) adapted from Thomson and Oppenheimer (2016)."
+  },
+  {
+    "construct": "confidence in facial impressions",
+    "normalized_construct": null,
+    "measured_by": "averaged confidence ratings across 20 trials",
+    "population": "Dutch university students",
+    "setting": null,
+    "statistic": "r(386) = .260, p < .001",
+    "reliability": "ω = 0.97",
+    "justification": "After indicating their trustworthiness judgment, participants were asked to rate their confidence in the accuracy of their judgment on a scale from 1 (not at all) to 9 (extremely). We then averaged participants' confidence ratings across the 20 trials (ω = 0.97)."
+  }
+]

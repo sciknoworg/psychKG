@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "dual-system reinforcement learning model",
+    "population": "144 participants from the University's recruitment platform",
+    "setting": "online task",
+    "statistic": "t(128.97) = -2.374, p < .01",
+    "reliability": null,
+    "justification": "We formally quantified model-based and model-free contributions to behaviour using a dual-system reinforcement learning model developed by Kool et al. (2016)."
+  },
+  {
+    "construct": "model-free control",
+    "normalized_construct": null,
+    "measured_by": "dual-system reinforcement learning model",
+    "population": "144 participants from the University's recruitment platform",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We formally quantified model-based and model-free contributions to behaviour using a dual-system reinforcement learning model developed by Kool et al. (2016)."
+  }
+]

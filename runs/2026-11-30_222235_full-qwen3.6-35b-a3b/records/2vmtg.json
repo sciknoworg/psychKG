@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "perceived prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "3-point scale from -3 (very inaccurate) to 3 (very accurate)",
+    "population": "MTurk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants evaluated what they thought the accuracy of the prediction was on a scale from -3 (very inaccurate) to 3 (very accurate)."
+  },
+  {
+    "construct": "willingness to use predictions",
+    "normalized_construct": null,
+    "measured_by": "3-point scale from -3 (very unlikely) to 3 (very likely)",
+    "population": "MTurk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, after providing all six of the accuracy estimates, each participant responded to two questions (one for fast and one for slow speedspresented randomly) on how likely they would have been to use the prediction as their own (-3 very unlikely to 3 very likely)."
+  },
+  {
+    "construct": "perceived task difficulty",
+    "normalized_construct": null,
+    "measured_by": "single-item easy/difficult selection question",
+    "population": "MTurk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, we inserted a question asking people how difficult they thought making predictions was for humans/algorithms: \"Fill in the blank: Predicting future sales is a task that is relatively ____ for an algorithm [human] to accomplish.\" Participants could either select \"easy\" or \"difficult\"."
+  },
+  {
+    "construct": "perceived effort",
+    "normalized_construct": null,
+    "measured_by": "7-point scale from 1 (Little effort) to 7 (Much effort)",
+    "population": "MTurk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, after being presented with the speed of the prediction provider, participants were asked: \"How much effort did your colleague [StatCast] exert to come to this prediction?\". They could answer on a 1 (Little effort) to 7 (Much effort) scale."
+  },
+  {
+    "construct": "willingness to disregard algorithmic prediction",
+    "normalized_construct": null,
+    "measured_by": "3-point scale from -3 (very unlikely) to 3 (very likely)",
+    "population": "MTurk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The only difference was the wording of the main dependent variable which now read: \"Given StatCast's response time, how likely are you to disregard its prediction and consult a colleague instead\"ranging from -3 (very unlikely) to 3 (very likely)."
+  },
+  {
+    "construct": "familiarity with the English Championship League",
+    "normalized_construct": null,
+    "measured_by": "four-item self-report scale",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .94",
+    "justification": "Fourth, towards the end, we explored participants' familiarity with the English Championship League by presenting them with four statements for which they had to indicate their agreement from -3 (Completely disagree) to 3 (Completely agree). The statements were: \"I am an avid fan of the English Championship League\", \"I consider myself an expert when it comes to the English Championship League\", \"I watch at least one of the English Championship League matches every week (during the season)\", \"I am familiar with the current standings in the English Championship League.\" Cronbach's alpha was very high at .94 so we made one composite measure by averaging the results of the four statements."
+  }
+]

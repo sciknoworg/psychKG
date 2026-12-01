@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.8
+    },
+    "record": {
+      "construct": "contextual choice reversals",
+      "normalized_construct": null,
+      "measured_by": "9 ethical dilemmas",
+      "population": "U.S. participants from Prolific",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Part 2 and Part 3 are the 9 ethical dilemmas with Wedell (1991)-like structures. For the complete descriptions of the scenarios, see Appendix C.3."
+    }
+  }
+]

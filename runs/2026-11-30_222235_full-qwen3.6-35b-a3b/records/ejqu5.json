@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "Twenty-two healthy participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each response, participants were required to estimate how much their response choice was guided by the dotmotion, reporting their subjective experience of being more or less detached from the stimulus. To do so, a scale was presented for 3000ms and participants could move the slider with the ',<' and '.>' keys to reflect how they felt about their response."
+  },
+  {
+    "construct": "objective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "random-dot-motion discrimination task",
+    "population": "Twenty-two healthy participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our analyses of objective freedom of choice centred on two dependent measures: (1) the proportion of responses made congruent to motion direction for each instruction, and (2) our measure of the association between different response types and stimulus strength"
+  }
+]

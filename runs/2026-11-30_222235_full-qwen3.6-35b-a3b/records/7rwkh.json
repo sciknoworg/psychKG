@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "decision-making under ambiguity",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "opiate users in early and sustained remission and control participants",
+    "setting": "computerized neurocognitive task",
+    "statistic": "F(2,172) = 4.43, p = 0.013, ηp 2 = 0.049",
+    "reliability": null,
+    "justification": "The Iowa Gambling Task (IGT) [22, 73] is a computerized neurocognitive task that examines decision-making under ambiguity and involves learning by trial-and-error."
+  },
+  {
+    "construct": "decision-making under risk",
+    "normalized_construct": null,
+    "measured_by": "Cambridge Gambling Task (CGT)",
+    "population": "opiate users in early and sustained remission and control participants",
+    "setting": "computerized neurocognitive task",
+    "statistic": "H(2) = 10. 45, p = 0.005, ε 2 = 0.059",
+    "reliability": null,
+    "justification": "The Cambridge Gambling Task (CGT) [23] is a computerized neurocognitive task that measures decision-making under risk and does not require learning."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "opiate users in early and sustained remission and control participants",
+    "setting": "self-report instrument",
+    "statistic": "H(2) = 14.30, p = 0.001, ε 2 = 0.079",
+    "reliability": null,
+    "justification": "The Monetary Choice Questionnaire (MCQ) [21] is a self-report instrument that examines delay discounting."
+  },
+  {
+    "construct": "action inhibition",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go Task (GNG)",
+    "population": "opiate users in early and sustained remission and control participants",
+    "setting": "computerized measure",
+    "statistic": "H(2) = 8.36, p = 0.015; ε 2 = 0.048",
+    "reliability": null,
+    "justification": "The Go/No-Go Task (GNG)[16] is a computerized measure of response inhibition in conditions of varying difficulty (i.e., automatic inhibition)."
+  },
+  {
+    "construct": "action cancellation",
+    "normalized_construct": null,
+    "measured_by": "Stop Signal Task (SST)",
+    "population": "opiate users in early and sustained remission and control participants",
+    "setting": "stop-signal paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Stop Signal Task (SST) [14,76] is a stop-signal paradigm examining action cancellation (i.e., controlled inhibition)."
+  },
+  {
+    "construct": "fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "Raven's Standard Progressive Matrices (RSPM)",
+    "population": "opiate users in early and sustained remission and control participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Raven's Standard Progressive Matrices (RSPM) [70] were used to measure fluid intelligence."
+  },
+  {
+    "construct": "substance use disorders",
+    "normalized_construct": null,
+    "measured_by": "Structured Clinical Interview for DSM-IV-Substance Abuse Module (SCID-SAM)",
+    "population": "opiate users in early and sustained remission and control participants",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "SUDs were examined using the Structured Clinical Interview for DSM-IV-Substance Abuse Module (SCID-SAM) [72]."
+  }
+]

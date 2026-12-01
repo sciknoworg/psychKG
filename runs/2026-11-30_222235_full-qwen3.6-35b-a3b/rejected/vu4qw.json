@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.4
+    },
+    "record": {
+      "construct": "positive and negative affect",
+      "normalized_construct": null,
+      "measured_by": "Positive and Negative Affect Scale",
+      "population": "undergraduate emerging adults",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": "positive emotions, alpha = .84; negative emotions, alpha = .94",
+      "justification": "The Positive and Negative Affect Scale (PANAS; Watson, Clark, & Tellegen 1988) includes 30 negative (e.g., frightened, upset) and positive (e.g., happy, energetic), rated on a 5-point scale for how participants felt at the moment (not at all -extremely; positive emotions, alpha = .84; negative emotions, alpha = .94)."
+    }
+  }
+]

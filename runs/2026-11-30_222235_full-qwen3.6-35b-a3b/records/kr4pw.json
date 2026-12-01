@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "honesty and dishonesty",
+    "normalized_construct": null,
+    "measured_by": "message-sending task",
+    "population": "undergraduate and graduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the experiment, we used a modified signaling game: a message task adopted from previous studies (Zhu et al., 2014). The game captures a core dilemma involved in honest behavior where the interests of the signaler conflict with those of the signal receiver."
+  },
+  {
+    "construct": "self-interest concern",
+    "normalized_construct": null,
+    "measured_by": "utility model",
+    "population": "undergraduate and graduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, we have also used the computational modeling of the choices to define how much they concern about self and other's payoffs."
+  },
+  {
+    "construct": "decision dynamics",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking",
+    "population": "undergraduate and graduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "MT is an emerging technique to measure the real-time mouse movements during decision-making (J. . It provides rich temporal information to reveal how decisions evolve, such as hesitating or changing mind halfway, and allow researchers to understand the time-course of a"
+  },
+  {
+    "construct": "evidence accumulation speed",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion modeling",
+    "population": "undergraduate and graduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The drift rate in DDM represents the speed of evidence accumulation used for the decision."
+  }
+]

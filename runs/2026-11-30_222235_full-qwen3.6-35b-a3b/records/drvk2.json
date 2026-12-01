@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Confidence was indicated with a separate button press using an 11-point scale."
+  },
+  {
+    "construct": "metacognitive ability",
+    "normalized_construct": null,
+    "measured_by": "M-Ratio",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We computed M-Ratio using the codes provided by Maniscalco & Lau (2012)."
+  },
+  {
+    "construct": "task performance",
+    "normalized_construct": null,
+    "measured_by": "d'",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We computed task performance (d') using the formula:"
+  }
+]

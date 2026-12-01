@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "physical effort",
+    "normalized_construct": null,
+    "measured_by": "hand-dynamometer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Physical effort will be measured using a hand-dynamometer (Neulog, U.S.)."
+  },
+  {
+    "construct": "effortful control",
+    "normalized_construct": null,
+    "measured_by": "frontal midline theta power",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "FMT power is believed to originate in the ACC, and appears to reflect (at least in part) cognitive control processes requiring effort (e.g., Cavanagh & Frank, 2014;Holroyd & Umemoto, 2016)."
+  },
+  {
+    "construct": "reward valuation",
+    "normalized_construct": null,
+    "measured_by": "reward positivity amplitude",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A growing number of studies indicates that RewP amplitude may index individuals' subjective reward valuation signals (Holroyd & Umemoto, 2016 for review), with a higher reward sensitivity reflected by a larger RewP amplitude (Bress & Hajcak, 2013, Umemoto & Holroyd, 2017) and a lower reward sensitivity reflected by a smaller RewP amplitude, as seen in depression (e.g., Proudfit, 2015;Umemoto & Holroyd, 2017; see also Paul & Pourtois, 2017)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "computational models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will model behavioral choices using computational models previously used in this task to estimate the subjective value of each effort and reward combination relative to the baseline choice for each subject (e.g., Lockwood et al., 2017)."
+  },
+  {
+    "construct": "motivation",
+    "normalized_construct": null,
+    "measured_by": "self-report questions on a 1-7 Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On randomly selected trials (approximately every 5 trials), participants will answer one of three questions on a 1-7 Likert scale: 1) 'How much do you want the reward offered?', 2) 'How much did you like the feedback you just received?' (This applies whether reward or noreward feedback is received), and 3) 'How motivated are you to exert the effort you just selected?'."
+  }
+]

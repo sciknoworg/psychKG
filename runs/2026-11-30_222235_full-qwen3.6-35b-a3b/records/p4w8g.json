@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "judgments of valid consent",
+    "normalized_construct": null,
+    "measured_by": "composite measure of judgments of valid consent",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α =.89",
+    "justification": "A composite measure of judgments of valid consent was created by averaging together Consent 1, Consent 2 (reverse-scored), and Consent 3 (reverse-scored) (α =.89)."
+  },
+  {
+    "construct": "judgments of right choice",
+    "normalized_construct": null,
+    "measured_by": "Right Choice measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured participants' judgments of the extent to which the agent was making the right choice by saying \"yes\": Right Choice: Having surgery was probably the right choice for Marvin."
+  },
+  {
+    "construct": "manipulation checks for rational and authentic capacity/exercise",
+    "normalized_construct": null,
+    "measured_by": "manipulation check measures",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To ensure that our manipulations had the intended effect, we included four measures to check whether participants thought the agent had the general capacity to make decisions rationally and authentically (phrased as \"the ability to be true to himself when making decisions\"), as well as whether they thought the agent had done so in this particular instance (e.g. \"Marvin made this particular decision rationally\"; \"When Marvin said 'yes' to having surgery, he was not being true to himself\")."
+  },
+  {
+    "construct": "judgments of autonomy",
+    "normalized_construct": null,
+    "measured_by": "two manipulation check questions eliciting judgments of autonomy",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the manipulation check measures from Study 1, we added two manipulation check questions eliciting judgments of autonomy: Capacity for autonomy: Marvin has the ability to shape his own life freely according to his own values and what is right for him. Decided autonomously: The way Marvin made this particular decision expressed an ability to shape his life freely according to his own values and what is right for him."
+  },
+  {
+    "construct": "moral judgments",
+    "normalized_construct": null,
+    "measured_by": "Morality measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Moral judgments of the consented-to action were measured as follows: Morality: Under these circumstances, it was morally wrong for Sam to proceed with selling the bracelet. (reverse-scored)"
+  },
+  {
+    "construct": "judgments of ownership transfer",
+    "normalized_construct": null,
+    "measured_by": "ownership transfer measures",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α =.89",
+    "justification": "The five measures of ownership transfer showed very high scale reliability (α =.89), so a composite measure of ownership transfer was created by averaging together all five variables."
+  },
+  {
+    "construct": "binary ownership judgments",
+    "normalized_construct": null,
+    "measured_by": "binary multiple-choice measure of ownership judgments",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we included one binary multiple-choice measure of ownership judgments as follows: Ownership, binary: Who is the rightful owner of the bracelet? [Options: Jessica/Melanie]"
+  }
+]

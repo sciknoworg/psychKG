@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "moral preference",
+    "normalized_construct": null,
+    "measured_by": "iterative dilemma",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all three studies, participants' own moral preference was measured by confronting them with a single iterative dilemma taken from Bostyn and Roets (2022)."
+  },
+  {
+    "construct": "baseline trust",
+    "normalized_construct": null,
+    "measured_by": "uninformed trust game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a measure of their baseline levels of trust and cooperation, participants first played a single uninformed trust game."
+  },
+  {
+    "construct": "inferred trust",
+    "normalized_construct": null,
+    "measured_by": "informed trust game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Afterward, participants completed a series of three informed trust games. On each of these trust games, participants were asked to read a (different) iterative sacrificial dilemma. Crucially, they were told how their partner in the trust game had responded to that dilemma."
+  },
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we included the shortened six-statement version of the 'Need for Cognition ' (Petty et al., 1984) and the 'Empathic Concern' (Davis, 1983) scales for exploratory purposes."
+  },
+  {
+    "construct": "Empathic Concern",
+    "normalized_construct": null,
+    "measured_by": "Empathic Concern scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we included the shortened six-statement version of the 'Need for Cognition ' (Petty et al., 1984) and the 'Empathic Concern' (Davis, 1983) scales for exploratory purposes."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "exploration behavior",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "online experiment on MTurk (n = 99)",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted an online experiment on MTurk (n = 99; 36 female; M age =34.82; SD age =10.1)) to study how time pressure influences exploration behavior ( Fig. 1). Our \"Time Bandit\" experiment employed repeated four-armed bandit tasks, where we independently manipulated expected reward and uncertainty across four payoff conditions ( Fig. 1c; Table 1), along with time pressure (limited vs. unlimited time)."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "four-armed bandit tasks",
+    "population": "online experiment on MTurk (n = 99)",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our second analysis looked at how RTs (see Fig S3 for raw RT analysis) were influenced by expectations of rewards and estimated uncertainties."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator (LBA)",
+    "population": "online experiment on MTurk (n = 99)",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our third analysis, we used a Linear Ballistic Accumulator 60,61 (LBA) to model choices and RTs simultaneously (see Methods). This model assumes that choices are the result of an evidence accumulation process, where evidence for each option accumulates as a function of drift rate, which is independently estimated for each option."
+  },
+  {
+    "construct": "expected reward",
+    "normalized_construct": null,
+    "measured_by": "Bayesian mean tracker (BMT)",
+    "population": "online experiment on MTurk (n = 99)",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To model learning and decision making in our task, we use a Bayesian mean tracker (BMT) as an RL model for estimating expected rewards and associated uncertainties, which are then updated based on prediction errors (see Methods)."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Bayesian mean tracker (BMT)",
+    "population": "online experiment on MTurk (n = 99)",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To model learning and decision making in our task, we use a Bayesian mean tracker (BMT) as an RL model for estimating expected rewards and associated uncertainties, which are then updated based on prediction errors (see Methods)."
+  }
+]

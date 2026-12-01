@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "associative memory recall",
+    "normalized_construct": null,
+    "measured_by": "2AFC Recall Task",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": "average recall performance for social content was 76% ± 0.009, while non-social content recall rate was 74% ± 0.009",
+    "reliability": null,
+    "justification": "An associative memory retrieval test was then administered. Participants were presented with 40 trials where they needed to discriminate between which of either two social elements or two non-social elements were associated with a cued activity element."
+  },
+  {
+    "construct": "decision-making performance",
+    "normalized_construct": null,
+    "measured_by": "drag-and-drop role assignment task",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": "overall first-rank choice accuracy was 34%, which was significantly greater than chance level of 20% (T = 7.02, p < 0.001)",
+    "reliability": null,
+    "justification": "Participants then performed a drag-and-drop role assignment task, where they needed to decide which role to assign to a person."
+  },
+  {
+    "construct": "subjective confidence",
+    "normalized_construct": null,
+    "measured_by": "continuous scale between 1 and 7",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": "participants responded with higher confidence (5.06 ± 0.11) in correct trials vs incorrect trials (3.88 ± 0.11) (T = 14.6, p < 0.001)",
+    "reliability": null,
+    "justification": "After participants made their recall choice, they are prompted to rate their recall confidence on a continuous scale between 1 and 7."
+  }
+]

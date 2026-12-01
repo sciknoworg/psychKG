@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.2
+    },
+    "record": {
+      "construct": "injunctive norms",
+      "normalized_construct": null,
+      "measured_by": "single-item self-report statement",
+      "population": null,
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In study 2, we assessed subjective descriptive and injunctive norms with one item each after each trial. Regarding injunctive norms, we asked participants to rate the following statement: 'The people I care about in my personal Twitter network approve of me sharing Covid-19-related information such as the ones I just saw'."
+    }
+  }
+]

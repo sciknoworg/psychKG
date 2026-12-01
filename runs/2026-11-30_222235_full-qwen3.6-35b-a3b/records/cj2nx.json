@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "alcohol craving",
+    "normalized_construct": null,
+    "measured_by": "alcohol cue-reactivity task",
+    "population": "college students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with past work on the regulation of alcohol craving (Naqvi et al., 2015;Suzuki et al., 2020), we used images of alcohol (beer, wine, and liquor) to elicit craving."
+  },
+  {
+    "construct": "ego-network",
+    "normalized_construct": null,
+    "measured_by": "Friendly Universe task",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We characterized each participant's ego-network beyond the social group recruited into the study using the Friendly Universe task (Pei et al., 2022) or an earlier version of this task called Friendly Ocean, which are name-generation based methods to capture the ego-network of the participants."
+  },
+  {
+    "construct": "mood, craving, and alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "ecological momentary assessment",
+    "population": "college students",
+    "setting": "mobile phone application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used ecological momentary assessment to assess dynamic, intra-individual fluctuations in mood, craving, and alcohol consumption, among other variables."
+  },
+  {
+    "construct": "social network structure",
+    "normalized_construct": null,
+    "measured_by": "Full network survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants characterized the members of their social group who were recruited into the study according to the following dimensions: popularity, closeness, recent interaction, social support, leadership, influence, and alcohol consumption."
+  },
+  {
+    "construct": "COVID-19 stress and affect",
+    "normalized_construct": null,
+    "measured_by": "COVID-specific online survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  }
+]

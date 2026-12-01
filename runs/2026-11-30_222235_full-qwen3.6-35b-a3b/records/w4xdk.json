@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "judgment accuracy",
+    "normalized_construct": null,
+    "measured_by": "general knowledge questions",
+    "population": "participants in three online experiments",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We presented 65 difficult general knowledge questions such as \"How tall is the Eiffel Tower?\" or \"When was Leonardo da Vinci born?\" to the participants."
+  },
+  {
+    "construct": "judgment accuracy",
+    "normalized_construct": null,
+    "measured_by": "geographic maps",
+    "population": "participants in three online experiments",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Instead of general knowledge questions, participants were presented with geographic maps on which they had to locate the positions of different cities."
+  },
+  {
+    "construct": "change probability",
+    "normalized_construct": null,
+    "measured_by": "sequential-collaboration questionnaire",
+    "population": "participants in sequential-collaboration condition",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hypothesis 1a states that change probability decreases over the course of a sequential chain. To test this prediction, we only considered data of participants completing the sequential-collaboration questionnaire who could decide whether to change or maintain a presented judgment (position 2, 3, or 4 in a sequential chain)."
+  },
+  {
+    "construct": "change magnitude",
+    "normalized_construct": null,
+    "measured_by": "sequential-collaboration questionnaire",
+    "population": "participants in sequential-collaboration condition",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hypothesis 1b states that change magnitude decreases over the course of a sequential chain. Again, we only used judgments from the sequential-collaboration questionnaire (chain positions 2, 3, and 4) and excluded all trials in which participants did not change the presented judgment of a previous participant."
+  }
+]

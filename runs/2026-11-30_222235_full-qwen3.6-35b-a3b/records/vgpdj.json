@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "novel algorithm for calculating the riskiness of each move",
+    "population": null,
+    "setting": null,
+    "statistic": "F(9, 984600) = 704.3, p < 0.001",
+    "reliability": null,
+    "justification": "To this end, we propose a new algorithm to measure risk in chess that can be evaluated at each individual board-state, providing a measure of risk for each move not available through current measures. Specifically we measure risk of a given move as the variance of expected outcomes after the opponents immediate response."
+  },
+  {
+    "construct": "player skill",
+    "normalized_construct": null,
+    "measured_by": "ELO rating system",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, chess uses the ELO rating system which is a precise, zero-sum measure of player skill ranging from novices (ELO < 1200) to experts (ELO > 2200)."
+  }
+]

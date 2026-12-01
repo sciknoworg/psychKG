@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision-making under risk",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task",
+    "population": "33 SSD and 28 non-SSD individuals between the ages of 18-65 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision-making under risk was assessed with the \"hot\" version of the Columbia Card Task (Figner et al., 2009)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "WAIS-IV digit span task",
+    "population": "33 SSD and 28 non-SSD individuals between the ages of 18-65 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed working memory with the WAIS-IV digit span task (backwards and sequencing scores) (Wechsler, 2008);"
+  },
+  {
+    "construct": "social and role functioning",
+    "normalized_construct": null,
+    "measured_by": "Global Functioning Scales Social and Role Scale",
+    "population": "33 SSD and 28 non-SSD individuals between the ages of 18-65 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed working memory with the WAIS-IV digit span task (backwards and sequencing scores) (Wechsler, 2008); social and role functioning in the past month with the Global Functioning Scales Social and Role Scale ; and symptoms in the SSD group with the Positive and Negative Syndrome Scale (PANSS; ."
+  },
+  {
+    "construct": "symptoms",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Syndrome Scale",
+    "population": "SSD participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed working memory with the WAIS-IV digit span task (backwards and sequencing scores) (Wechsler, 2008); social and role functioning in the past month with the Global Functioning Scales Social and Role Scale ; and symptoms in the SSD group with the Positive and Negative Syndrome Scale (PANSS; ."
+  }
+]

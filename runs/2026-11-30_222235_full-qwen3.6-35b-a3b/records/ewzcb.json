@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "probability estimates",
+    "normalized_construct": null,
+    "measured_by": "lottery task",
+    "population": "participants",
+    "setting": "behavioral lab and online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Different participants saw different total payoffs x (e.g., e 2.5, 4, 10, 20), and were asked two questions: (1) How many red balls do you think are in the basket? and (2) Would you pay e 2 to play? Here we focus on participants' responses to the first question and ask to what extent their estimated probabilities (via the estimated number of red balls in the basket) reveal two properties that CET predicts to occur frequently."
+  },
+  {
+    "construct": "probability estimates",
+    "normalized_construct": null,
+    "measured_by": "apartment scenario",
+    "population": "N = 800 participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked N = 800 participants in an online study to judge the probability of obtaining each of the five apartment types under five ecological conditions: standard, new market, nonideal competitors, unsaturated market, and unequal competitors (Table 4)."
+  }
+]

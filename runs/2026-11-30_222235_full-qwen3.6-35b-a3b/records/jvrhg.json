@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "prescription of optimism",
+    "normalized_construct": null,
+    "measured_by": "original prescription measure",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual computer terminals",
+    "statistic": "M = 0.37, SD = 0.60",
+    "reliability": null,
+    "justification": "Half of the participants always saw prescription questions that used the original wording from Armor et al. (2008): Under the circumstances described in this story, would it be best for [Lisa] what is the ideal prediction for [Lisa] to make? In the light of the situation that she is in, it would be best to be:\" The five response options had these labels: Extremely pessimistic, Moderately pessimistic, Accurate, Moderately optimistic, and Extremely optimistic."
+  },
+  {
+    "construct": "prescription of likelihood estimation",
+    "normalized_construct": null,
+    "measured_by": "estimation wording prescription measure",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual computer terminals",
+    "statistic": "M = -0.23, SD = 0.48",
+    "reliability": null,
+    "justification": "The other half of the participants saw prescription questions that used the new \"estimation wording,\" focusing more on likelihood estimates: wording omitted the positively-valence terms \"best\" and \"ideal\" that were in the original wording (both here and in Armor et al., 2008). We consider those to be potentially biasing features of the question-perhaps priming a positive valence or creating a misinterpretation of the question as asking for how a protagonist would feel if the protagonist's situation was ideal."
+  },
+  {
+    "construct": "prescription of optimism",
+    "normalized_construct": null,
+    "measured_by": "Feeling Wording prescription measure",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual computer terminals",
+    "statistic": "M = 0.43, SD = 0.60",
+    "reliability": null,
+    "justification": "For example, for the first question about the Lisa scenario, the wording of the feeling vs. thinking versions was as follows: Under the circumstances described in this story, how should Lisa [feel/think] The response options for both prescriptions were always: Extremely pessimistic, Moderately pessimistic, Realistic, Moderately optimistic, and Extremely optimistic."
+  },
+  {
+    "construct": "prescription of optimism",
+    "normalized_construct": null,
+    "measured_by": "Thinking Wording prescription measure",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual computer terminals",
+    "statistic": "M = 0.31, SD = 0.59",
+    "reliability": null,
+    "justification": "For example, for the first question about the Lisa scenario, the wording of the feeling vs. thinking versions was as follows: Under the circumstances described in this story, how should Lisa [feel/think] The response options for both prescriptions were always: Extremely pessimistic, Moderately pessimistic, Realistic, Moderately optimistic, and Extremely optimistic."
+  }
+]

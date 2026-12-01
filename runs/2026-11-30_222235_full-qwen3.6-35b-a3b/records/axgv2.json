@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "case strength",
+    "normalized_construct": null,
+    "measured_by": "sliding scale (0-100 points)",
+    "population": "jury-eligible subjects (N = 83)",
+    "setting": "online mock juror task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects were specifically asked to rate the strength of the case, the strength of their memories for similar cases and their perceived realism of the case."
+  },
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "sliding scale (0-100 points)",
+    "population": "jury-eligible subjects (N = 83)",
+    "setting": "online mock juror task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects rated their ability to remember events similar to the presented case (i.e. episodic memory), how knowledgeable they were concerning similar cases (i.e. semantic memory), and how realistic they believed the case to be (i.e. perceived realism)."
+  },
+  {
+    "construct": "semantic memory",
+    "normalized_construct": null,
+    "measured_by": "sliding scale (0-100 points)",
+    "population": "jury-eligible subjects (N = 83)",
+    "setting": "online mock juror task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects rated their ability to remember events similar to the presented case (i.e. episodic memory), how knowledgeable they were concerning similar cases (i.e. semantic memory), and how realistic they believed the case to be (i.e. perceived realism)."
+  },
+  {
+    "construct": "perceived realism",
+    "normalized_construct": null,
+    "measured_by": "sliding scale (0-100 points)",
+    "population": "jury-eligible subjects (N = 83)",
+    "setting": "online mock juror task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects rated their ability to remember events similar to the presented case (i.e. episodic memory), how knowledgeable they were concerning similar cases (i.e. semantic memory), and how realistic they believed the case to be (i.e. perceived realism)."
+  },
+  {
+    "construct": "judgments of guilt",
+    "normalized_construct": null,
+    "measured_by": "binary choice question",
+    "population": "jury-eligible subjects (N = 83)",
+    "setting": "online mock juror task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects were also asked to indicate if they found the accused party to be guilty or not guilty beyond a reasonable doubt."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.7
+    },
+    "record": {
+      "construct": "use of sanitary inspection grade information in judgment",
+      "normalized_construct": null,
+      "measured_by": "open-response question",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants were asked to explain the reasoning behind their responses in an open response. Later, we coded participants' responses by indicating whether they spontaneously mentioned the SIG."
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "mood states",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed five questionnaires online, before arriving to the lab: the Positive and Negative Affect Schedule (PANAS) (Watson et al., 1988), Beck's Hopelessness Scale (BHS) (Beck et al., 1974), the Behavioral Inhibition System/Behavioral Activation System (BIS/BAS) Scale (Carver & White, 1994), the Locus of Control Behavior (LCB) Scale (Craig et al., 1984), and the Need for Cognition scale (Cacioppo et al., 1984)."
+  },
+  {
+    "construct": "tendency to develop hopelessness under challenging situations",
+    "normalized_construct": null,
+    "measured_by": "Beck's Hopelessness Scale (BHS)",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "personality traits related to exhibiting Pavlovian-type response tendencies in everyday life",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition System/Behavioral Activation System (BIS/BAS) Scale",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "attribution of controllability to internal or external sources",
+    "normalized_construct": null,
+    "measured_by": "Locus of Control Behavior (LCB) Scale",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "predisposition to implement cognitive effort in demanding tasks",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition scale",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "reinforcement learning performance",
+    "normalized_construct": null,
+    "measured_by": "orthogonalized Go/NoGo task",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a pre-registered, 2x2 between-group, double-blind study (N = 100), healthy adult participants underwent 3 blocks of an orthogonalized Go/NoGo task with two interleaved bouts of active or sham iTBS, and either EHP or warm skin stimulation combined with compromised outcome controllability during the task."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian Performance Index (PPI)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the analysis of the change in Pavlovian bias across task blocks and groups was done via calculating the Pavlovian Performance Index (PPI) as the mean of two measures, Reward-Based Invigoration (RBI; the number of Go responses on Win trials/total number of Go) and Punishment-Based Suppression (PBS; the number of NoGo responses on Avoid trials/total number of NoGo)."
+  },
+  {
+    "construct": "subjective level of outcome controllability, success, and perceived pain",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale (VAS)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block of the task, participants were asked to rate their subjective level of outcome controllability (\"Please rate the degree to which you felt you could control the outcomes (points), by either picking or not picking up the cards!\") and success (\"Please rate how successful you think you were in collecting points!\"). In addition, two questions were used to measure mean and peak levels of perceived pain in each block (\"Please rate the maximum pain level you felt in this block!\", \"Please rate the average pain level you felt in this block!\"). These questions were answered by dragging an arrow across a visual analogue scale (VAS) ranging from 0 (absent) to 100 (maximal)."
+  },
+  {
+    "construct": "possible side-effects of TMS",
+    "normalized_construct": null,
+    "measured_by": "TMS-checklist",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experimental session, participants filled out a TMS-checklist about possible side-effects (Brunoni et al., 2011) and were asked to guess whether they received active or sham stimulation."
+  },
+  {
+    "construct": "latent parameters of reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "computational model",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied the computational model used in previous studies (Cavanagh et al., 2013; to estimate how latent parameters of RL are affected by EHP and/or iTBS."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "unrealistic optimism",
+    "normalized_construct": null,
+    "measured_by": "variable target age task",
+    "population": "national representative sample of the English population over age 50",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, to measure we utilize responses to a probabilistic question on survival asked in every wave of ELSA. Specifically, ELSA asks all individuals \"What are the chances that you will live to be or more?\" Where is a target age depending on the age of the respondent."
+  },
+  {
+    "construct": "unrealistic optimism",
+    "normalized_construct": null,
+    "measured_by": "static target age task",
+    "population": "national representative sample of the English population over age 50",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, in Waves 3 to 9, all respondents under the age of 70 are asked \"What are the chances that you will live to be 85 or more?\" Panel B of Table 1 reports the relevant statistics for this further subjective survival probability task."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Midlife Development Inventory",
+    "population": "national representative sample of the English population over age 50",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this proposition, we use data on the Big Five personality traits-Extraversion, Agreeableness, Conscientiousness, Neuroticism and Openness to experience-which were assessed at Wave 5 using a version of the Midlife Development Inventory, which has previously used in the US Health and Retirement Survey (Lachman & Weaver, 1997)."
+  },
+  {
+    "construct": "Word Recall",
+    "normalized_construct": null,
+    "measured_by": "immediate and delayed word recall task",
+    "population": "national representative sample of the English population over age 50",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all Waves of data, ELSA also assessed respondents' memory, using an immediate and delayed word recall task. Specifically, participants were read a series of 10 words and immediately afterwards were asked to recall as many words as possible, in any order."
+  }
+]

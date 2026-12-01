@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "change-of-mind display",
+    "population": "Human participants (N=36, 26 females)",
+    "setting": "laboratory task",
+    "statistic": "B= 0.062, SE= 0.010, t= 6.17, p<.001",
+    "reliability": null,
+    "justification": "To assess metacognition, participants rated their desire to change their mind after each trial."
+  },
+  {
+    "construct": "motion discrimination performance",
+    "normalized_construct": null,
+    "measured_by": "visual-motion discrimination task",
+    "population": "Human participants (N=36, 26 females)",
+    "setting": "laboratory task",
+    "statistic": "B = -0.202, SE = 0.027, t = -7.59, p < .001",
+    "reliability": null,
+    "justification": "On each trial, participants were required to report, as quickly and as accurately as possible, whether the dots moved toward the orange or the blue side of the Gabor using the left and right mouse buttons"
+  }
+]

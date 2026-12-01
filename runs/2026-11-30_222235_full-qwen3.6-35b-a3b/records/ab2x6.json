@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "inductive generalization",
+    "normalized_construct": null,
+    "measured_by": "slider bar task",
+    "population": "undergraduates from the University of Adelaide",
+    "setting": "computer-based task",
+    "statistic": "t 1407 = −4.98, p < .001",
+    "reliability": null,
+    "justification": "Responses were obtained by allowing people to position a slider bar using the mouse, with response values ranging from 0% probability to 100% probability."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "nine-point Likert scale",
+    "population": "university community members",
+    "setting": "computer-based task",
+    "statistic": "t 1299 = −6.5, p < .001",
+    "reliability": null,
+    "justification": "Participants responded using the keyboard, indicating their confidence on a nine-point Likert scale (1 = very low confidence and 9 = very high confidence)."
+  }
+]

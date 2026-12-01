@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective valuation",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' subjective valuation of each snack was assessed on a continuous rating scale (Figure 1)."
+  },
+  {
+    "construct": "memory strength",
+    "normalized_construct": null,
+    "measured_by": "recall",
+    "population": "students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "During recall, the snack-location associations were probed to assess memory strength for each snack location."
+  }
+]

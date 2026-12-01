@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Expected performance",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "51 cognitive psychologists",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Expected performance was measured by asking respondents to indicate how they expected participants to perform on the task on a 7-point scale ranging from \"extremely poorly\" to \"extremely well\"."
+  },
+  {
+    "construct": "Expected caution",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "51 cognitive psychologists",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Expected caution was measured by asking respondents to indicate how cautiously they expected the hypothetical participants to respond, with low caution meaning sacrificing accuracy in order to respond quickly and high caution meaning sacrificing speed in order to respond accurately. Caution was rated on a 7-point scale ranging from \"extremely low caution\" to \"extremely high caution\"."
+  },
+  {
+    "construct": "Efficiency of information processing",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator (LBA) model with mixture modeling approach",
+    "population": "undergraduate students, paid in-person participants, and online participants",
+    "setting": "laboratory and online tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The difference in the rates of evidence accumulation for the correct and incorrect response alternatives captures the efficiency of information processing. Differences in this value across participant groups captures differences in overall levels of performance."
+  },
+  {
+    "construct": "Consistency in task focus",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator (LBA) model with mixture modeling approach",
+    "population": "undergraduate students, paid in-person participants, and online participants",
+    "setting": "laboratory and online tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To develop the mixture model, we incorporated an additional parameter, p guess , which was the probability of the v dif f for any given trial being 0, which would reflect the participant failing to attend to the stimulus in that trial, and therefore, receiving no useful information about the stimulus. Therefore, this parameter provides an indication of the proportion of trials where a participant was not using the stimulus to guide their decision making, where lower values reflect more stimulus-driven decisions. In other words, p guess quantifies the (in)consistency in task focus for each participant."
+  },
+  {
+    "construct": "Response caution",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator (LBA) model with mixture modeling approach",
+    "population": "undergraduate students, paid in-person participants, and online participants",
+    "setting": "laboratory and online tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The response threshold quantifies the degree of caution. Higher threshold reflect more caution as they require more evidence before a decision is made."
+  },
+  {
+    "construct": "Non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator (LBA) model with mixture modeling approach",
+    "population": "undergraduate students, paid in-person participants, and online participants",
+    "setting": "laboratory and online tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The LBA also includes a non-decision time parameter (t 0 ) that captures the component of the response time attributable to processes other than the decision process (e.g., encoding the stimulus and manually executing the response)."
+  }
+]

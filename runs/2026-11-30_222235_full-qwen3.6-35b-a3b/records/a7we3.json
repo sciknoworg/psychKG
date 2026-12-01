@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Social value orientation",
+    "normalized_construct": null,
+    "measured_by": "SVO-Slider",
+    "population": "participants",
+    "setting": "paper-and-pencil",
+    "statistic": "r (56) = .23, p = .077",
+    "reliability": null,
+    "justification": "While participants waited for the payment and before they saw their experimental gains, they filled out the paper-and-pencil 6-item version of the SVO-Slider (Murphy, Ackerman, & Handgraaf, 2011)."
+  },
+  {
+    "construct": "Risk preference",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience (DfE) task",
+    "population": "participants",
+    "setting": "computerized task",
+    "statistic": "13.3 ± 6.5 percentage points",
+    "reliability": null,
+    "justification": "In this study, we developed a decisions-from-experience (DfE) design where people have no prior knowledge of the odds or outcomes, but can only learn them by sampling from the different options."
+  },
+  {
+    "construct": "Prosocial and antisocial classification",
+    "normalized_construct": null,
+    "measured_by": "catch trials",
+    "population": "participants",
+    "setting": "computerized task",
+    "statistic": "26 participants consistently chose the lower-EV option for the other participant",
+    "reliability": null,
+    "justification": "The final two choices served as catch trials, with an obvious dominant alternative, and, post-hoc, as a means of classifying participants as pro-or anti-social based on how they chose for the other participant."
+  }
+]

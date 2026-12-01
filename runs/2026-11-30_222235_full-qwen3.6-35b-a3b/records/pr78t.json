@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "rule orientation",
+    "normalized_construct": null,
+    "measured_by": "Rule Orientation scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.921",
+    "justification": "We asked participants to complete several questionnaires used in earlier research to measure the tendency to follow rules: Rule Orientation scale (Fine et al., 2016; 12 items, Cronbach's alpha = 0.921), Perceived Obligation to Obey the Law (POOL, Tyler, 2006;6 items, Cronbach's alpha = 0.827), General Neutralization Acceptance scale (Esbensen and Osgood, 1999); 9 items, Cronbach's alpha = 0.822), and Mechanisms of Moral Disengagement (Moore et al., 2012;8 items, Cronbach's alpha = 0.777)."
+  },
+  {
+    "construct": "perceived obligation to obey the law",
+    "normalized_construct": null,
+    "measured_by": "Perceived Obligation to Obey the Law (POOL)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.827",
+    "justification": "We asked participants to complete several questionnaires used in earlier research to measure the tendency to follow rules: Rule Orientation scale (Fine et al., 2016; 12 items, Cronbach's alpha = 0.921), Perceived Obligation to Obey the Law (POOL, Tyler, 2006;6 items, Cronbach's alpha = 0.827), General Neutralization Acceptance scale (Esbensen and Osgood, 1999); 9 items, Cronbach's alpha = 0.822), and Mechanisms of Moral Disengagement (Moore et al., 2012;8 items, Cronbach's alpha = 0.777)."
+  },
+  {
+    "construct": "neutralization acceptance",
+    "normalized_construct": null,
+    "measured_by": "General Neutralization Acceptance scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.822",
+    "justification": "We asked participants to complete several questionnaires used in earlier research to measure the tendency to follow rules: Rule Orientation scale (Fine et al., 2016; 12 items, Cronbach's alpha = 0.921), Perceived Obligation to Obey the Law (POOL, Tyler, 2006;6 items, Cronbach's alpha = 0.827), General Neutralization Acceptance scale (Esbensen and Osgood, 1999); 9 items, Cronbach's alpha = 0.822), and Mechanisms of Moral Disengagement (Moore et al., 2012;8 items, Cronbach's alpha = 0.777)."
+  },
+  {
+    "construct": "moral disengagement",
+    "normalized_construct": null,
+    "measured_by": "Mechanisms of Moral Disengagement",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.777",
+    "justification": "We asked participants to complete several questionnaires used in earlier research to measure the tendency to follow rules: Rule Orientation scale (Fine et al., 2016; 12 items, Cronbach's alpha = 0.921), Perceived Obligation to Obey the Law (POOL, Tyler, 2006;6 items, Cronbach's alpha = 0.827), General Neutralization Acceptance scale (Esbensen and Osgood, 1999); 9 items, Cronbach's alpha = 0.822), and Mechanisms of Moral Disengagement (Moore et al., 2012;8 items, Cronbach's alpha = 0.777)."
+  },
+  {
+    "construct": "temptations for unethical consumption",
+    "normalized_construct": null,
+    "measured_by": "scenarios describing situations with temptations for unethical consumption",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.762",
+    "justification": "Participants also read four scenarios (from Fine et al., 2016) describing situations with temptations for unethical consumption (e.g., buy an iPad on the black market, download a software program illegally). Three of the scenarios showed adequate reliability (Cronbach's alpha = 0.762), but the last one, which was about stealing a snack from a store, showed low correlation with the others (due to a floor effect; M = 1.61, SD = 1.34), and we thus omitted it from further analyses."
+  },
+  {
+    "construct": "dishonesty",
+    "normalized_construct": null,
+    "measured_by": "matrices task",
+    "population": null,
+    "setting": "online version",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were invited to a study about \"problem solving\" and were first given instructions about the main task they would perform: an online version of the matrices task (Mazar et al., 2008)."
+  }
+]

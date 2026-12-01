@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "perceived confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence prompt (slider from 0 to 100)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They then began a series of blocks where they were shown choices from other agents and guessed how confident they thought the other agent was in that choice."
+  },
+  {
+    "construct": "self-directed metacognition",
+    "normalized_construct": null,
+    "measured_by": "RHmeta-d model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-directed metacognition was operationalised as metacognitive efficiency computed via a hierarchical regression model (the RHmeta-d model, an extended version of the HMeta-d model; see https://github.com/metacoglab/HMeta-d; [62])."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness question",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, we also asked participants to evaluate the agents' trustworthiness and competence (for details, see Methods and Materials)."
+  },
+  {
+    "construct": "advice-taking behavior",
+    "normalized_construct": null,
+    "measured_by": "reversal prompt",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each trial thus comprised: (1) a fixation cross, for 500ms; (2) the stimuli, until response; (3) a response highlight, for 500ms; and (4) a screen with the advice (e.g., \"Your choice: right; Other participant/Computer algorithm's choice: left\") and reversal prompt (\"Would you like to change your initial choice? Press 'y' for yes, 'n' for no.\"), until response."
+  }
+]

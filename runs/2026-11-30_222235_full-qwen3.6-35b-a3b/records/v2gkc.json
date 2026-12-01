@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "problems with timing",
+    "normalized_construct": null,
+    "measured_by": "timing problems scale",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": "average score of 46.80 (SD = 10.09)",
+    "reliability": "Cronbach's α coefficient ρ T = 0.85",
+    "justification": "Scores on our new timing problems scale were calculated by summing the responses (strongly disagree = 1 to strongly agree = 5) after reverse coding. Participants had an average score of 46.80 (SD = 10.09). It also showed a high degree of reliability, with Cronbach's α coefficient ρ T = 0.85."
+  },
+  {
+    "construct": "procrastination",
+    "normalized_construct": null,
+    "measured_by": "Steel's procrastination scale",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": "average score was 28.39 (SD = 7.79)",
+    "reliability": "Cronbach's α, was ρ T = 0.89",
+    "justification": "For procrastination (Steel, 2010), participants' average score was 28.39 (SD = 7.79). Reliability, assessed using Cronbach's α, was ρ T = 0.89."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "need for cognition scale",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We therefore included a need for cognition scale (Cacioppo & Petty, 1982). This last measure was ultimately not related to any interesting model parameters or measures of performance, so we do not discuss it further."
+  }
+]

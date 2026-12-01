@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based self-report task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants responded to the question \"How much do you like this item?\" using a horizontal slider scale (labeled \"I hate it!\" at the left end and \"I love it!\" at the right end) to indicate their value rating for the option."
+  },
+  {
+    "construct": "certainty about value",
+    "normalized_construct": null,
+    "measured_by": "expanding a solid bar symmetrically around the cursor of the value slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based self-report task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question \"What degree of certainty do you have?\" (about the option's value) by expanding a solid bar symmetrically around the cursor of the value slider scale to indicate the range of possible value ratings that would be compatible with their subjective feeling."
+  },
+  {
+    "construct": "familiarity",
+    "normalized_construct": null,
+    "measured_by": "vertical slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based self-report task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this task, participants viewed individual options displayed at the center of the computer screen and responded to the question \"How familiar are you with this?\" using a vertical slider scale labeled \"Not at all!\" at the bottom and \"Absolutely!\" at the top."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "vertical slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based self-report task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question \"Are you sure about your choice?\" using a vertical slider scale (labeled \"Not at all!\" at the bottom and \"Absolutely!\" at the top) as a report of choice confidence."
+  },
+  {
+    "construct": "subjective mental effort",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based self-report task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants responded to the question \"To what extent did you think about this choice?\" using a horizontal slider scale (labeled \"Not at all!\" at the left and \"Really a lot!\" at the right) as a report of subjective effort."
+  }
+]

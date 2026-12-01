@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "higher-level planning of behavior and intermediate action structures",
+    "normalized_construct": null,
+    "measured_by": "two-stage binary choice task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We trained 16 female Long Evans rats in a two-stage binary choice task and performed two probe tests, one following acute restraint stress and one under control conditions, to identify how stress affected higher-level planning of behavior and intermediate action structures."
+  },
+  {
+    "construct": "habitual action sequences",
+    "normalized_construct": null,
+    "measured_by": "two-stage decision-making task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The goal of this experiment was to test the influence of stress on whether rats perform habitual action sequences during serial decision-making."
+  },
+  {
+    "construct": "chunked action sequences",
+    "normalized_construct": null,
+    "measured_by": "probe tests",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Probe tests were conducted to assess whether rats were using chunked action sequences to approximate optimal stay/switch behavior."
+  }
+]

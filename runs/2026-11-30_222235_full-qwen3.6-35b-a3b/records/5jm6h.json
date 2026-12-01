@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "social-comparative standing",
+    "normalized_construct": null,
+    "measured_by": "slider scale with a numerical readout",
+    "population": "University of Iowa undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participant used a slider scale with a numerical readout to respond between 0 and 99. A reminder of what responses like 99, 50, and 0 would mean always appeared in small font above an item (e.g., \"0 would mean you do this behavior the least of anyone else in the study.\"). A row of 99 person icons always appeared below the slider scale, as a reminder of the social comparative nature of the scale."
+  },
+  {
+    "construct": "absolute behavior frequency",
+    "normalized_construct": null,
+    "measured_by": "absolute questions",
+    "population": "University of Iowa undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants responded to 20 nonsocial frequency or proportion questionshenceforth called absolute questions. For some behaviors, the absolute question asked for the frequency the participant engaged in the behavior within a particular time-period."
+  },
+  {
+    "construct": "personal-frequency ratings",
+    "normalized_construct": null,
+    "measured_by": "personal-frequency ratings",
+    "population": "University of Iowa undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, before demographic questions and a debriefing, participants gave 20 personalfrequency ratings (1=I don't do this; 6=I do this very frequently) and 20 commonness-amongstudents ratings (1=very uncommon; 5=very common) in two counterbalanced blocks."
+  },
+  {
+    "construct": "commonness among students",
+    "normalized_construct": null,
+    "measured_by": "commonness-among-students ratings",
+    "population": "University of Iowa undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, before demographic questions and a debriefing, participants gave 20 personalfrequency ratings (1=I don't do this; 6=I do this very frequently) and 20 commonness-amongstudents ratings (1=very uncommon; 5=very common) in two counterbalanced blocks."
+  },
+  {
+    "construct": "cognitive capability",
+    "normalized_construct": null,
+    "measured_by": "7-item expanded version of the Cognitive Reflection Test (CRT)",
+    "population": "University of Iowa undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also added the 7-item expanded version of the Cognitive Reflection Test (CRT; Toplak, West, & Stanovich, 2014) in Study 2 to examine if individual differences in cognitive capability could be related to percentile miscalibration."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "self-reports of ACT or SAT scores",
+    "population": "University of Iowa undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By using this measure and also self-reports of ACT or SAT scores, we can examine if individual differences in cognitive ability are related to participants' healthiness and/or quartile standing."
+  },
+  {
+    "construct": "healthiness categorizations",
+    "normalized_construct": null,
+    "measured_by": "healthiness items",
+    "population": "University of Iowa undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A third change was that two sets of healthiness items were answered after the other manipulation check measures. These first of these healthiness measures, which were the same as those used in pilot testing for Study 1, asked: \"Would you consider these behaviors to be positive health behaviors or negative health behaviors?\"-with response options of positive, negative, or neither/neutral."
+  },
+  {
+    "construct": "beliefs about absolute frequencies of the average person's behavior",
+    "normalized_construct": null,
+    "measured_by": "absolute-other questions",
+    "population": "University of Iowa undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each of the 20 behaviors, they gave an absolute estimate about behavior of the \"typical University of Iowa student.\" The soliciting questions and response options were otherwise identical to those used for the absoluteself questions."
+  }
+]

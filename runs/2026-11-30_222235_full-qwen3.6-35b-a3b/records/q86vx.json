@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "cognitive deliberation motivation",
+    "normalized_construct": null,
+    "measured_by": "Need For Cognition (NFC)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Need For Cognition (NFC) (Cacioppo, Petty, & Kao, 1984), which assesses intrinsic motivation to engage in cognitive deliberation;"
+  },
+  {
+    "construct": "logical and analytical thinking ability",
+    "normalized_construct": null,
+    "measured_by": "Rational Experiential Inventory (REI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Rational Ability (RA), which indexes ability to think logically and analytically, and Rational Engagement (RE), which gauges reliance on and enjoyment of thinking in an analytical, logical manner -these are subscales of the Rational Experiential Inventory (REI) (Pacini & Epstein, 1999);"
+  },
+  {
+    "construct": "open-minded thinking disposition",
+    "normalized_construct": null,
+    "measured_by": "Actively Open-Minded Thinking (AOT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Actively Open-Minded Thinking (AOT) (Baron, 1993;Baron et al., 2015), which assesses individual differences in disposition to be fair towards different conclusions even if they go against one's initially favored conclusion, to spend enough time on a problem before giving up, and to consider carefully the opinions of others in forming one's own;"
+  },
+  {
+    "construct": "belief bias tendency",
+    "normalized_construct": null,
+    "measured_by": "Belief Bias (BB)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Belief Bias (BB) (syllogisms taken from Morley (née Lambell), Evans, & Handley, 2004;Thompson & Evans, 2012;Baron et al., 2015), which measures the tendency to uncritically accept evidence when it favors prior beliefs, and to dismiss or discredit evidence that supports a conclusion that one does not agree with;"
+  },
+  {
+    "construct": "intuitive response suppression ability",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive Reflection Test (CRT) (Frederick, 2005), which measures individuals' ability to suppress an intuitive response in favor of a more reflective and deliberative response."
+  },
+  {
+    "construct": "utilitarian moral judgment",
+    "normalized_construct": null,
+    "measured_by": "moral dilemma task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the classic approach to studying utilitarian moral judgments, participants are asked to judge a harmful action as either acceptable or unacceptable, which is taken to be an endorsement of either the utilitarian or deontological principle, respectively."
+  },
+  {
+    "construct": "utilitarian and deontological inclinations",
+    "normalized_construct": null,
+    "measured_by": "Process Dissociation (PD) method",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, in Study 3, we assessed utilitarian and deontological inclinations separately using the PD approach and hypothesized that individual differences in cognitive ability and deliberation would be positively associated specifically with utilitarian inclinations, which represent a favorable attitude for harm considering the cost-benefit analysis."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "two-step tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' degree of model-based control using both the Daw (2011) and Kool (2016) versions of the two-step task, applying each of these in two different framings."
+  },
+  {
+    "construct": "dlPFC cortical thickness",
+    "normalized_construct": null,
+    "measured_by": "High-resolution structural images",
+    "population": "healthy community members",
+    "setting": "MRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "High-resolution structural images were acquired as 190 T1-weighted transverse images with 3D ultrafast gradient echo sequence on a 3T Philips Achieva scanner equipped with an 8-channel SENSE head coil."
+  }
+]

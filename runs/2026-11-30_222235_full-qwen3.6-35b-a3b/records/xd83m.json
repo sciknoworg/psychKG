@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Philosophical tendencies",
+    "normalized_construct": null,
+    "measured_by": "PhilPapers survey items",
+    "population": "philosophers and laypeople",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants were asked to report their position on the 19 PhilPapers survey items (Chalmers & Bourget, 2014) that seemed most similar to the kinds of questions that have correlated with reflection test performance among laypeople (e.g., questions related to non-natural entities, non-physical entities, religion, science, politics, and morality) and that were easiest to translate into ordinary language-more on that below."
+  },
+  {
+    "construct": "Personality",
+    "normalized_construct": null,
+    "measured_by": "Big-Five personality assessment",
+    "population": "philosophers and laypeople",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following prior surveys of philosophers (Holtzman, 2013), all participants completed a brief, validated, and widely-used Big-Five personality assessment (Gosling et al., 2003) by rating their agreement with statements such as, \"I see myself as disorganized, careless\" on a 7-point scale ranging from Disagree strongly to Agree strongly."
+  },
+  {
+    "construct": "Reflective reasoning",
+    "normalized_construct": null,
+    "measured_by": "3-item Cognitive Reflection Test",
+    "population": "philosophers and laypeople",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Toward the end of the reflection test battery were items adapted from the 3-item Cognitive Reflection Test (Frederick, 2005) with questions like, \"A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?\""
+  },
+  {
+    "construct": "Reflective reasoning",
+    "normalized_construct": null,
+    "measured_by": "New 14-item reflection test battery",
+    "population": "philosophers and laypeople",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To overcome these potential confounds with familiarity and numeracy, the replication's participants completed fourteen newer reflection test items that are less familiar and mostly non-mathematical (e.g., Byrd et al., 2022) before they completed the 3-item CRT."
+  },
+  {
+    "construct": "Logical competence",
+    "normalized_construct": null,
+    "measured_by": "Logical syllogisms task",
+    "population": "philosophers and laypeople",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Of the seven logical syllogisms, three included quantifiers (e.g., 'some' or 'all') as follows: \"In a box, some red things are square, and some square things are large. What can we conclude? (a) Some red things are large. (b) All red things are large. (c) We can't conclude anything about red things and large things\" (Johnson-Laird & Bara, 1984). The other four syllogisms lacked quantifiers but contained unfamiliar pseudowords such as \"All laloobays are rich. Sandy is a laloobay. If these two statements are true, can we conclude from them that Sandy is rich?\" (Baron et al., 2015). Correct responses to these questions were summed for each participant."
+  },
+  {
+    "construct": "Numeracy",
+    "normalized_construct": null,
+    "measured_by": "4-item Berlin Numeracy Test",
+    "population": "philosophers and laypeople",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure mathematical competence, participants were asked to complete the 4-item Berlin Numeracy Test with questions such as, \"Imagine we are throwing a five-sided die 50 times. On average, out of these 50 throws how many times would this five-sided die show an odd number (1, 3 or 5)? (a) 5 out of 50 throws, (b) 25 out of 50 throws, (c) 30 out of 50 throws, or (d) None of the above\"(Cokely et al., 2012). Correct responses were summed for each participant."
+  },
+  {
+    "construct": "Preferences for open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "10-item Actively Open-Minded Thinking scale",
+    "population": "philosophers and laypeople",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next participants completed the 10-item Actively Open-Minded Thinking scale(Baron, 2018) by rating their agreement with statements such as \"People should revise their beliefs in response to new information or evidence\" on a 5-point scale ranging from Completely disagree to Completely agree. After reverse-coding items accordingly, Actively Open-Minded Thinking (AOT) ratings were summed."
+  }
+]

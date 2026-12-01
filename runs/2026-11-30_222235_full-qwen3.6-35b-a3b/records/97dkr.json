@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "empathic concern",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI) subscale",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the 28-item version of the Interpersonal Reactivity Index (IRI) (19). For analysis, we used scores on the empathic concern subscale (7 items) to test whether differences in interest between conditions were linked to other-focused emotions."
+  },
+  {
+    "construct": "charitable giving",
+    "normalized_construct": null,
+    "measured_by": "incentivised charitable giving task",
+    "population": null,
+    "setting": "in-person session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the information-seeking task, participants indicated the percentage of their winnings they wanted to donate to charity. A percentage was given for each of seven charities, with one decision chosen at random and implemented."
+  }
+]

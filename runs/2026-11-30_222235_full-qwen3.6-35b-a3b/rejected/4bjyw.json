@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.9
+    },
+    "record": {
+      "construct": "collaboration quality",
+      "normalized_construct": null,
+      "measured_by": "visual analogue scale",
+      "population": "32 unique pairs of individuals",
+      "setting": "laboratory task",
+      "statistic": "τ=0.01, p=0.961",
+      "reliability": null,
+      "justification": "Each individual took part in two or three consecutive collaborative sessions. After 25 trials, each individual indicated on a visual analogue scale how good they thought the collaboration was, how fair they thought their collaborator was, and how likeable they thought their collaborator was."
+    }
+  }
+]

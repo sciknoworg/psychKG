@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandit task",
+    "population": "first-year students from the University of New South Wales",
+    "setting": "self-paced computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we adapt a two-armed bandit task, in which participants are asked to play a \"Safer\" or a \"Riskier\" slot-machine."
+  }
+]

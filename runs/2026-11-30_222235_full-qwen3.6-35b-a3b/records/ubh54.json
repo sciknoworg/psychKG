@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "goal prioritization",
+    "normalized_construct": null,
+    "measured_by": "farm simulation task",
+    "population": "undergraduate students and local community members",
+    "setting": "computerized laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task was broken down into a series of trials, which each represented an independent goal pursuit episode. For each trial, participants had to simultaneously manage either two crops (in the approach condition) or two weeds (in the avoidance condition)."
+  },
+  {
+    "construct": "motivation to expend effort",
+    "normalized_construct": null,
+    "measured_by": "starters' on-court time",
+    "population": "professional basketball teams",
+    "setting": "naturalistic context of professional basketball",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Beck et al. (2019), we operationalize the motivation to expend effort in terms of the amount of workload allocated to a team's strongest players. In an NBA game, each team has five players on the court at a given time, with each team having up to eight additional reserve players."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "choice-induced preference change",
+    "normalized_construct": null,
+    "measured_by": "roommate selection task",
+    "population": "college students",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured to what extent they correct the manipulation, and if accepting the manipulation led to preference change as measured in subsequent choices."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "seven-point Likert scale",
+    "population": "college students",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After participants had chosen, they completed a seven-point Likert scale indicating how high their individual confidence was in their choice."
+  },
+  {
+    "construct": "choice response times",
+    "normalized_construct": null,
+    "measured_by": "roommate selection task",
+    "population": "college students",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyzed choice response times to the second presentation of the faces (i.e. when consistency is measured) split by trial type and if the choice was consistent or not."
+  },
+  {
+    "construct": "correction of manipulation",
+    "normalized_construct": null,
+    "measured_by": "audio and video recordings",
+    "population": "college students",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the audio and video recordings as evidence, a manipulated trial was classified as having been corrected if the participants voiced suspicion that a switch of pictures had taken place and as a result clearly questioned that their chosen picture was the one being displayed."
+  }
+]

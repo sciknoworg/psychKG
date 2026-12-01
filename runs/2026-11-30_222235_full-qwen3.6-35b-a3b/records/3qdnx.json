@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "risk attitudes",
+    "normalized_construct": null,
+    "measured_by": "gamified risky decision making task",
+    "population": "2,599 participants",
+    "setting": "smartphone platform",
+    "statistic": "r = 0.037, p < 0.0001",
+    "reliability": null,
+    "justification": "To this end, we measured propensity to take different types of risks at different time of the day in a within-subject design, availing a sample of 2,599 participants who played a gamified risky decision making task more than once on a smartphone platform (The Great Brain Experiment)."
+  },
+  {
+    "construct": "loss sensitivity",
+    "normalized_construct": null,
+    "measured_by": "prospect theory model",
+    "population": "26,720 participants",
+    "setting": "smartphone platform",
+    "statistic": "r = -0.039, p < 0.0001",
+    "reliability": null,
+    "justification": "As expected, time of day was correlated with αloss (r = -0.039, p < 0.0001, BF10 = 3.12 × 10 +6 , Figure 4A)."
+  },
+  {
+    "construct": "gain sensitivity",
+    "normalized_construct": null,
+    "measured_by": "prospect theory model",
+    "population": "26,720 participants",
+    "setting": "smartphone platform",
+    "statistic": "r = -0.0042, p = 0.50",
+    "reliability": null,
+    "justification": "αgain (1.02 ± 0.30, mean ± SD) was not associated with time of day (r = -0.0042, p = 0.50, BF01= 103.49)"
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "prospect theory model",
+    "population": "26,720 participants",
+    "setting": "smartphone platform",
+    "statistic": "r = 0.013, p = 0.036",
+    "reliability": null,
+    "justification": "We also observed a modest increase in loss aversion log(λ) (r = 0.013, p = 0.036 Figure 4B)."
+  },
+  {
+    "construct": "choice stochasticity",
+    "normalized_construct": null,
+    "measured_by": "prospect theory model",
+    "population": "26,720 participants",
+    "setting": "smartphone platform",
+    "statistic": "r = -0.0071, p = 0.24",
+    "reliability": null,
+    "justification": "nor was choice stochasticity μ (0.74 ± 2.76; r = -0.0071, p = 0.24, BF01= 66.84)."
+  }
+]

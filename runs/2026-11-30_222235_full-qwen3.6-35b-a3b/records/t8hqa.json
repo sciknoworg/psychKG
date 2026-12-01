@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence in statement accuracy",
+    "normalized_construct": null,
+    "measured_by": "six-item scale ranging from 1 (not confident at all) to 7 (very confident)",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alphas of the confidence constructs were respectively .86 (free recall) and .87 (cued recall)",
+    "justification": "In the free recall phase, participant were asked to write down all they could remember about the incident and subsequently rate their confidence in the accuracy of the statement they had just provided on a six-item scale ranging from 1 (not confident at all) to 7 (very confident)."
+  },
+  {
+    "construct": "memorial performance",
+    "normalized_construct": null,
+    "measured_by": "template technique developed by Memon, Holley, Wark, Bull, and Kohnken (1996)",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All statements were coded using a well-tried template technique, developed by Memon, Holley, Wark, Bull, and Kohnken (1996)."
+  }
+]

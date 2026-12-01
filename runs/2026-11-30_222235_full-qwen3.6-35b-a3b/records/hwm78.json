@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "somatic anxiety, cognitive anxiety, negative affect, and low self-esteem",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory-Trait version (STAIT)",
+    "population": "80 subjects from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After finishing the task, subjects completed two anxiety inventories: the State-Trait Anxiety Inventory-Trait version (STAIT; Spielberger, 1983) Grös et al., 2007)."
+  },
+  {
+    "construct": "somatic anxiety, cognitive anxiety, negative affect, and low self-esteem",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory of Cognitive and Somatic Anxiety-Trait version (STICSAT)",
+    "population": "80 subjects from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Fan et al. (2023), we used responses on the STAIT and STICSAT (41 total responses) and calculated scores on four factors for each subject."
+  }
+]

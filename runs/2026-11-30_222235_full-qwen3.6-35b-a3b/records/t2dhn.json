@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ-9)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were 18-55 years of age, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (32)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (33)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (34)) score > 3."
+  },
+  {
+    "construct": "Anxiety severity",
+    "normalized_construct": null,
+    "measured_by": "Overall Anxiety Severity and Impairment Scale (OASIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were 18-55 years of age, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (32)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (33)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (34)) score > 3."
+  },
+  {
+    "construct": "Substance use",
+    "normalized_construct": null,
+    "measured_by": "Drug Abuse Screening Test (DAST-10)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were 18-55 years of age, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (32)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (33)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (34)) score > 3."
+  },
+  {
+    "construct": "Psychiatric diagnoses",
+    "normalized_construct": null,
+    "measured_by": "Mini International Neuropsychiatric Inventory (MINI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were grouped based on DSM-IV or DSM-5 diagnosis using the Mini International Neuropsychiatric Inventory (MINI) (46), and current analyses focused on groups of individuals with major depressive and/or co-morbid anxiety disorders (social anxiety, generalized anxiety, panic, and/or posttraumatic stress disorder; N=260), SUDs (recreational drugs excluding alcohol and nicotine, with or without comorbid depression and anxiety disorders; N=159), and HCs with no mental health diagnoses (N=59)."
+  },
+  {
+    "construct": "Premorbid IQ",
+    "normalized_construct": null,
+    "measured_by": "Wide Range Achievement Test (WRAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the R statistical software package to conduct analyses of covariance (ANCOVAs) to identify possible group differences in each parameter, while accounting for individual differences in age, sex, and the Wide Range Achievement Test reading score (WRAT; a common measure of premorbid IQ (63)), and the interaction between group and each of these factors."
+  },
+  {
+    "construct": "Decision uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Approach-avoidance conflict (AAC) task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a relatively large sample comprising healthy controls (HCs) without psychiatric symptomatology and a transdiagnostic sample of patients with depression and anxiety (DEP/ANX) and/or SUDs, we estimate model parameters reflecting decision uncertainty and emotional conflict using an affect-based AAC task (11,12,30)."
+  },
+  {
+    "construct": "Emotional conflict",
+    "normalized_construct": null,
+    "measured_by": "Approach-avoidance conflict (AAC) task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a relatively large sample comprising healthy controls (HCs) without psychiatric symptomatology and a transdiagnostic sample of patients with depression and anxiety (DEP/ANX) and/or SUDs, we estimate model parameters reflecting decision uncertainty and emotional conflict using an affect-based AAC task (11,12,30)."
+  },
+  {
+    "construct": "Depression and anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient Reported Outcomes Measurement Information System (PROMIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We performed post-hoc within-group Pearson correlations between model parameters and symptom severity measures available within the T1000 dataset, including the DAST, PHQ-9, and OASIS, as well as scales from the Patient Reported Outcomes Measurement Information System (PROMIS) assessing depression and anxiety (41) and the Anxiety Sensitivity Index (ASI) (42)."
+  },
+  {
+    "construct": "Anxiety sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Anxiety Sensitivity Index (ASI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We performed post-hoc within-group Pearson correlations between model parameters and symptom severity measures available within the T1000 dataset, including the DAST, PHQ-9, and OASIS, as well as scales from the Patient Reported Outcomes Measurement Information System (PROMIS) assessing depression and anxiety (41) and the Anxiety Sensitivity Index (ASI) (42)."
+  },
+  {
+    "construct": "State anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "No significant relationships were observed within each group between model parameters and the continuous clinical measures tested (i.e., DAST, PHQ, OASIS, PROMIS anxiety and depression scales, STAI, and ASI)."
+  }
+]

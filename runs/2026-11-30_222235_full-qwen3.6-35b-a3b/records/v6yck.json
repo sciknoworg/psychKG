@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "episodic memory recall",
+    "normalized_construct": null,
+    "measured_by": "Fennimals task",
+    "population": "participants via Amazon Mechanical Turk",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we support all three predictions of the cascading recall process through a novel experimental paradigm ( Figure 2) in which participants naturalistically engage with previously unencountered stimuli and are given minimal instructions."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Fennimals task",
+    "population": "participants via Amazon Mechanical Turk",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were tasked to choose one toy to give to each of these new Fennimals."
+  }
+]

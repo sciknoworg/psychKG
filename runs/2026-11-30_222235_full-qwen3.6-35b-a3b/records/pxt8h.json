@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "subjective socioeconomic status",
+    "normalized_construct": null,
+    "measured_by": "MacArthur subjective SES scale",
+    "population": "undergraduates from a university in Singapore",
+    "setting": null,
+    "statistic": "The mean SES in our sample was 6.22 (SD = 1.43)",
+    "reliability": null,
+    "justification": "Participants first completed the MacArthur subjective SES scale (Adler et al., 2000), which is an established measure of SES widely used in social psychology (e.g., Dubois et al., 2015;Piff et al., 2012). They were asked to position themselves on a ladder representing where people in Singapore stand in relation to education, wealth, and respectful jobs (i.e., the definition of SES), on a 1 ("
+  },
+  {
+    "construct": "perceived authority of doctors",
+    "normalized_construct": null,
+    "measured_by": "three items modified from the Moral Foundations Questionnaire",
+    "population": "483 participants (231 White and 252 Black)",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .73",
+    "justification": "After the threat of inequality manipulation participants answered three items measuring how they perceive the authority of doctors, modified from the Moral Foundations Questionnaire (Graham et al., 2011) on a 1 (Strongly disagree) to 5 (Strongly agree) scale:"
+  },
+  {
+    "construct": "preference for algorithm decision-making",
+    "normalized_construct": null,
+    "measured_by": "1 to 5 scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants answered the question on a 1 ("
+  },
+  {
+    "construct": "preference for algorithm decision-making",
+    "normalized_construct": null,
+    "measured_by": "binary choice measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 4 we used a binary choice measure, rather than a continuous preference measure."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "moral acceptability",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale",
+    "population": "United States residents, aged 20 or older",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the presentation of each story, participant would have to rate their moral judgments: 1) perceived-transgression ( name] did to the officer?) in a yes/no binary format to depict the real-life nature of this situation where people have to make a choice, and 2) the difficulty of doing so (\"Based on your response above, how difficult is it to consider disclosing/ not disclosing what [agent's name] did to the police officer?\") in a 5-point Likert scale. The use of 5-point Likert scale to measure difficulty to disclose what agent did and 6-point Likert scale for moral judgments was adapted from Lee and Holyoak (2020) to maintain consistency across studies."
+  },
+  {
+    "construct": "perceived transgression",
+    "normalized_construct": null,
+    "measured_by": "yes/no binary format",
+    "population": "United States residents, aged 20 or older",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the presentation of each story, participant would have to rate their moral judgments: 1) perceived-transgression ( name] did to the officer?) in a yes/no binary format to depict the real-life nature of this situation where people have to make a choice, and 2) the difficulty of doing so (\"Based on your response above, how difficult is it to consider disclosing/ not disclosing what [agent's name] did to the police officer?\") in a 5-point Likert scale."
+  },
+  {
+    "construct": "willingness to disclose",
+    "normalized_construct": null,
+    "measured_by": "yes/no binary format",
+    "population": "United States residents, aged 20 or older",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "we assessed moral decisions (i.e., willingness to disclose what the agent did to the police and the difficulty of doing so) without utilizing the subtraction method. Instead, we derived these scores directly from the original data of the target story."
+  },
+  {
+    "construct": "difficulty to disclose",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "United States residents, aged 20 or older",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the presentation of each story, participant would have to rate their moral judgments: 1) perceived-transgression ( name] did to the officer?) in a yes/no binary format to depict the real-life nature of this situation where people have to make a choice, and 2) the difficulty of doing so (\"Based on your response above, how difficult is it to consider disclosing/ not disclosing what [agent's name] did to the police officer?\") in a 5-point Likert scale."
+  },
+  {
+    "construct": "perceived closeness to real brother",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "United States residents, aged 20 or older",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked the participants if they actually have a brother in real life, as well as how close they feel they are to the brother on a 5-point Likert scale."
+  }
+]

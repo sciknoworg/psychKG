@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "obsessive-compulsive symptoms",
+    "normalized_construct": null,
+    "measured_by": "revised Obsessive-Compulsive Inventory questionnaire (OCI-R)",
+    "population": null,
+    "setting": "online tool LimeSurvey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon completion of the decision-making task, participants were asked to fill out a demographic questionnaire (assessing birthday, gender, native language, handedness, educational attainment, and income) and the German versions of the 18-item revised Obsessive-Compulsive Inventory questionnaire (OCI-R) (Foa et al., 2002) and the 27-item Intolerance of Uncertainty scale (IUS) (Buhr & Dugas, 2002)."
+  },
+  {
+    "construct": "intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty scale (IUS)",
+    "population": null,
+    "setting": "online tool LimeSurvey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon completion of the decision-making task, participants were asked to fill out a demographic questionnaire (assessing birthday, gender, native language, handedness, educational attainment, and income) and the German versions of the 18-item revised Obsessive-Compulsive Inventory questionnaire (OCI-R) (Foa et al., 2002) and the 27-item Intolerance of Uncertainty scale (IUS) (Buhr & Dugas, 2002)."
+  },
+  {
+    "construct": "option liking",
+    "normalized_construct": null,
+    "measured_by": "rating task",
+    "population": null,
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated how much they liked the option on a continuous scale from 1 to 10, using the mouse to click on the desired position of the rating scale."
+  },
+  {
+    "construct": "overt visual attention",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 Plus eye tracker",
+    "population": null,
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye movements were recorded using an EyeLink 1000 Plus eye tracker from SR Research (desktop mount) at a sampling rate of 1 kHz."
+  }
+]

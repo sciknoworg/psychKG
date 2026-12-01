@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test",
+    "population": "freelance software developers and computer science students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive reflection is the ability to reflect upon a question before answering and inhibiting the immediate response and is most commonly measured using a form of the Cognitive Reflection Test (CRT; Frederick, 2005)."
+  },
+  {
+    "construct": "Cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "CRT-2",
+    "population": "freelance software developers and computer science students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed two cognitive reflection tests. The original CRT (Frederick, 2005), and the CRT-2 (Thomson & Oppenheimer, 2016), an alternate version designed both to reduce the numerical nature of the questions and address floor effects."
+  },
+  {
+    "construct": "Risk aversion",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "freelance software developers and computer science students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The gambling exercise replicated that used by Frederick (2005). Thirteen questions sought preference between two options of gaining or losing money."
+  },
+  {
+    "construct": "Optimism bias",
+    "normalized_construct": null,
+    "measured_by": "OWASP vulnerability task",
+    "population": "freelance software developers and computer science students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure optimism, we used a novel, software developer specific task, the OVT. The intention was to measure relative optimism between an individual and the \"average\" developer."
+  }
+]

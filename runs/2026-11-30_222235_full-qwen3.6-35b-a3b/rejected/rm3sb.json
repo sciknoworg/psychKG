@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.3
+    },
+    "record": {
+      "construct": "self-reported compassion",
+      "normalized_construct": null,
+      "measured_by": "visual-analog scale",
+      "population": "civil servants at the Swedish Migration Agency",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants were also asked to indicate how much compassion they felt with the persons depicted in the scenarios and how effortful they felt responding to the questionnaire was. Both questions were answered using a visual-analog scale. The compassion question was anchored with (in Swedish), \"No compassion\" and \"A great amount of compassion\","
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.1
+    },
+    "record": {
+      "construct": "self-reported effort",
+      "normalized_construct": null,
+      "measured_by": "visual-analog scale",
+      "population": "civil servants at the Swedish Migration Agency",
+      "setting": "self-report survey",
+      "statistic": "b = -2.7, SE = 2.1, 95% CrI = [-6.8, 1.6]",
+      "reliability": null,
+      "justification": "Participants were also asked to indicate how much compassion they felt with the persons depicted in the scenarios and how effortful they felt responding to the questionnaire was. Both questions were answered using a visual-analog scale. The effort question was anchored with (in Swedish), \"No effort at all\" and \"Very effortful\"."
+    }
+  }
+]

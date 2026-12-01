@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "hierarchies of motivation",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online decision-making battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By the conclusion of the assessment, each trait referenced in one or more trade-offs was assigned its associated numerical value, which allowed for the subsequent calculation of the participant's hierarchies of motivations (with one hierarchy per psychological stratum, as outlined in Table 1)."
+  },
+  {
+    "construct": "attitudes and opinions",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online questionnaire",
+    "statistic": "r = .44",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  }
+]

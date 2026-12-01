@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "social exclusion",
+    "normalized_construct": null,
+    "measured_by": "Cyberball paradigm",
+    "population": "undergraduate student participants",
+    "setting": "online ball-tossing game",
+    "statistic": "M = 5.03, SD = 1.59",
+    "reliability": null,
+    "justification": "We used the Cyberball paradigm (K. D. Williams & Jarvis, 2006) to manipulate the feeling of immediate social exclusion ( Figure 1a)."
+  },
+  {
+    "construct": "self-control resource",
+    "normalized_construct": null,
+    "measured_by": "The Self-Control Resources Scale",
+    "population": "undergraduate student participants",
+    "setting": "self-report questionnaire",
+    "statistic": "t(129) = 3.65, p < .001, Cohen's d =0.64, 95%CI= [1.18, 4.00]",
+    "reliability": null,
+    "justification": "To this end, we measured self-control resource using The Self-Control Resources Scale (Finkel et al., 2006)."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal Choice Task",
+    "population": "undergraduate student participants",
+    "setting": "computer-based task",
+    "statistic": "t(129) = 3.73, p < .001, Cohen's d = 0.65, 95%CI = [-1.97, -0.60]",
+    "reliability": null,
+    "justification": "In all experiments, the IC task was adopted from Wang & Dvorak (2010)."
+  },
+  {
+    "construct": "long-term social exclusion",
+    "normalized_construct": null,
+    "measured_by": "Ostracism Experience Scale for Adolescents",
+    "population": "undergraduate student participants",
+    "setting": "self-report questionnaire",
+    "statistic": "Pearson's r = -0.28, p = .002, 95% CI = [-0.42, -0.14]",
+    "reliability": "Cronbach's alpha = 0.85",
+    "justification": "we recruited a large number of participants and measured their long-term social exclusion using the Ostracism Experience Scale for Adolescents (OES-A, Cronbach's alpha = 0.85, Gilman et al., 2013;Zhang et al., 2018)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Felt ambivalence",
+    "normalized_construct": null,
+    "measured_by": "Felt Ambivalence Questionnaire",
+    "population": "Prolific workers from the UK",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .66",
+    "justification": "The Felt Ambivalence Questionnaire (Priester & Petty, 1996) measured metacognitive awareness of ambivalence about the self-generated topic."
+  },
+  {
+    "construct": "Perceived recurrence",
+    "normalized_construct": null,
+    "measured_by": "Three-item scale",
+    "population": "Prolific workers from the UK",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .81",
+    "justification": "A three-item scale measured the perceived extent to which experiences of ambivalence about the self-generated topic recur."
+  },
+  {
+    "construct": "Motivation for effortful coping",
+    "normalized_construct": null,
+    "measured_by": "Four-item scale",
+    "population": "Prolific workers from the UK",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "Four items measured the motivation to engage in effortful problem-focused coping (adapted from Carver et al., 1989;DeMarree et al., 2014;Pearlin & Schooler, 1978;Wrosch et al., 2000): \"I am willing to do what I can to change my ambivalence about the topic and achieve a more one-sided attitude\", \"I will take action to resolve my ambivalence about the topic\", \"I am motivated to get rid of my ambivalence about this topic once and for all\", \"Even if it costs me a lot of effort, I would try to resolve my ambivalence about the topic\"."
+  },
+  {
+    "construct": "Future orientation",
+    "normalized_construct": null,
+    "measured_by": "Consideration of Future Consequences scale",
+    "population": "Prolific workers from the UK",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .77",
+    "justification": "We employed the subscale Concern with Future Consequences from a revised two-factor solution of the of Consideration of Future Consequences scale (Joireman et al., 2012;Strathman et al., 1994)."
+  },
+  {
+    "construct": "Negative affect",
+    "normalized_construct": null,
+    "measured_by": "Two-item scale",
+    "population": "Prolific workers from the UK",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subsequently, we assessed the valence of affective reactions to recurrence on two items, i.e., \"negative\" and \"positive\" (Diener et al., 2010), anchored by the question: \"When you consider the frequency of you thinking about the topic, to what extent do you feel...\""
+  },
+  {
+    "construct": "Attitude importance",
+    "normalized_construct": null,
+    "measured_by": "Single item",
+    "population": "Prolific workers from the UK",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line with previous research (Krosnick, 1989), perceived importance of the self-generated attitude object was assessed with one item to control for potential non-target effects of variation in attitude importance by different topics: \"To what extent is the topic important to you?\""
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "depression severity",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-Revised (BDI-II)",
+    "population": "patients with MDD and healthy controls",
+    "setting": null,
+    "statistic": "F (3, 104) = 77.472, p <.0001, η2 = .69",
+    "reliability": "0.94",
+    "justification": "The BDI-II is used to assess the severity of depression over the past two weeks (Beck et al., 1996). The questionnaire consists of 21 items, each rated on a four-point scale, with scores ranging from 0 to 3, based on the severity of symptoms. In this study, we used the Traditional-Chinese version of BDI-II to evaluate the level of depression of the participants."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "patients with MDD and healthy controls",
+    "setting": null,
+    "statistic": "F (3, 104) = 6.78, p < .0001, η2 = .164",
+    "reliability": "0.83",
+    "justification": "The BIS-11 is used to assess the level of impulsivity. Three dimensions of impulsivity were measured: \"motor impulsiveness,\" \"cognitive impulsiveness,\" and \"lack of planning\" (Barratt, 1975). The questionnaire consists of 30 items, each rated on a four-point scale, with scores ranging from 0 to 3."
+  },
+  {
+    "construct": "suicidal intent",
+    "normalized_construct": null,
+    "measured_by": "Pierce Suicide Intent Scale (PSIS)",
+    "population": "patients with MDD",
+    "setting": null,
+    "statistic": null,
+    "reliability": "0.77",
+    "justification": "The PSIS is used to assess the degree of suicidal intent. Three subscales were measured: \"circumstance,\" \"subjective feelings,\" and \"other risk factors\" (Pierce, 1981). The questionnaire consists of 12 items, each rated on a three-point scale, with scores ranging from 0 to 2."
+  },
+  {
+    "construct": "medical lethality of SIB",
+    "normalized_construct": null,
+    "measured_by": "Beck Lethality Scale (LS)",
+    "population": "patients with MDD",
+    "setting": null,
+    "statistic": null,
+    "reliability": "0.80",
+    "justification": "The Beck Lethality Scale (LS) is used to assess the medical lethality of SIB. The questionnaire was translated in Traditional-Chinese by the authors. Eight possible suicidal methods were listed in the LS, including sedative drugs, non-sedative drugs and other substances, shooting, immolation, drowning, cutting, jumping, and hanging (Beck et al., 1975)."
+  },
+  {
+    "construct": "risk decision-making behavior",
+    "normalized_construct": null,
+    "measured_by": "The Balloon Analogue Risk Task (BART)",
+    "population": "patients with MDD and healthy controls",
+    "setting": null,
+    "statistic": "F (3, 104) = .63, p =.477, η2 = .024",
+    "reliability": null,
+    "justification": "The Balloon Analogue Risk Task (BART) (see Figure 1), developed by Lejuez et al., is a behavioral paradigm that evaluates individuals' risk decision-making behavior (Lejuez et al., 2002;Van Ravenzwaaij et al., 2011)."
+  }
+]

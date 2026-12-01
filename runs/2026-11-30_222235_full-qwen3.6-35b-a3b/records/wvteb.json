@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cortical arousal",
+    "normalized_construct": null,
+    "measured_by": "Critical Flicker Fusion task",
+    "population": "well-trained junior athletes",
+    "setting": null,
+    "statistic": "interaction between drink and exercise (β = .37, SE = .13, p = .028)",
+    "reliability": null,
+    "justification": "The CFF is a visual sensory-discrimination task that measures the point at which an individual perceives that a flickering light has become fused, and the point at which a fused light begins to flicker [18]. This task is used as an index of overall central nervous activity and cortical arousal and has been shown to be very sensitive to psychotropic drugs [19] and to the exercise-induced changes (e.g. [20])."
+  },
+  {
+    "construct": "decision-making and executive control",
+    "normalized_construct": null,
+    "measured_by": "Simon task",
+    "population": "well-trained junior athletes",
+    "setting": null,
+    "statistic": "interaction between drink and exercise duration (β = .11, SE = .0019, p < .001)",
+    "reliability": null,
+    "justification": "Among the diversity of cognitive processes involved in sporting performance, we decided to focus on decision-making and executive control through the Simon task achievement [17]."
+  },
+  {
+    "construct": "perceived exertion",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "well-trained junior athletes",
+    "setting": null,
+    "statistic": "main effect of drink has been observed (β = -0.58, SE = 0.26, p =.05)",
+    "reliability": null,
+    "justification": "The participant's perceived exertion (RPE) was assessed using a visual analogue scale since it has shown a good reproducibility and sensitivity to assess the perceived exertion during exercise [21]."
+  }
+]

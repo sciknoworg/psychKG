@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "non--symbolic numerical comparison task",
+    "population": "children aged 5 to 8 years",
+    "setting": "laboratory session",
+    "statistic": "60% correct",
+    "reliability": null,
+    "justification": "The non--symbolic number comparison task is used as a measure of the numeracy construct for children as young as pre--school."
+  },
+  {
+    "construct": "number to space mapping ability",
+    "normalized_construct": null,
+    "measured_by": "symbolic number line estimation task",
+    "population": "children aged 5 to 8 years",
+    "setting": "laboratory session",
+    "statistic": "M = 14.15 SD = 7.81",
+    "reliability": null,
+    "justification": "The number line estimation task measures number to space mapping ability, which has been shown to be important in numerical development (Gunderson, Ramirez, Beilock, & Levine, 2012)."
+  }
+]

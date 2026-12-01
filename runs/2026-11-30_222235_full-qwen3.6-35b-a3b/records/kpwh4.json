@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "source memory retrieval",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome source memory task",
+    "population": "undergraduate students and Prolific participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present study, participants are shown words positioned continuously around the perimeter of a circle, and then later asked to reproduce the location of the cued word."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "six-point Old/New confidence scale",
+    "population": "undergraduate students and Prolific participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the recognition phase, participants were shown a shuffled list of 10 previously studied items and 10 foils and asked to rate each item on a six-point Old/New confidence scale."
+  }
+]

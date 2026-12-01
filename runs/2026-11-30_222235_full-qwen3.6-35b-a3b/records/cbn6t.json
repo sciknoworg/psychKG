@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "optimal stopping behavior",
+    "normalized_construct": null,
+    "measured_by": "ticket-shopping task",
+    "population": "129 participants",
+    "setting": "computer-based",
+    "statistic": "17.1 points (SD: 4.2)",
+    "reliability": null,
+    "justification": "We asked 129 participants to solve a computer-based optimal stopping problem following the ticket-shopping task described above."
+  },
+  {
+    "construct": "search length",
+    "normalized_construct": null,
+    "measured_by": "ticket-shopping task",
+    "population": "129 participants",
+    "setting": "computer-based",
+    "statistic": "4.7 (SD: 2.9)",
+    "reliability": null,
+    "justification": "The average position at which a ticket was accepted was 4.7 (SD: 2.9), whereas an optimal agent would have stopped at an average stopping position of 5.2 (SD: 2.8)."
+  },
+  {
+    "construct": "accept probabilities",
+    "normalized_construct": null,
+    "measured_by": "ticket-shopping task",
+    "population": "129 participants",
+    "setting": "computer-based",
+    "statistic": "28%, 95%-CI [26%, 29%]",
+    "reliability": null,
+    "justification": "On the second-to-last (9th) position, participants accepted the ticket only with a 28%, 95%-CI [26%, 29%], probability, whereas the optimal policy prescribes a significantly higher acceptance rate of 50% (χ 2 (1) = 801, p < .0001)."
+  }
+]

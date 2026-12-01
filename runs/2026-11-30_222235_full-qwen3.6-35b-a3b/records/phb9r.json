@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "thoughts of God",
+    "normalized_construct": null,
+    "measured_by": "God salience manipulation check",
+    "population": "U.S. participants from Prolific Academic",
+    "setting": "online survey",
+    "statistic": "M = 2.49, SD = 1.59",
+    "reliability": null,
+    "justification": "Finally, participants completed a manipulation check that assessed the extent to which they thought about God during the study (1 = not at all, 5 = a great deal)."
+  },
+  {
+    "construct": "algorithm aversion",
+    "normalized_construct": null,
+    "measured_by": "24-item slider scale",
+    "population": "U.S. participants from Prolific Academic",
+    "setting": "online survey",
+    "statistic": "M = 53.94, SD = 17.16",
+    "reliability": null,
+    "justification": "They were then presented with the same set of 24 tasks from the original study and asked to, 'Please use the sliders to indicate how likely you are to follow the recommendation a computer algorithm (which is specialized in each of the tasks below) over the recommendation of an equally effective human counterpart to perform the task.'"
+  },
+  {
+    "construct": "small self",
+    "normalized_construct": null,
+    "measured_by": "4-item self-report measure",
+    "population": "U.S. participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .79",
+    "justification": "Participants completed a measure of small self using responses to the following items: 'Right now, I feel small,' 'I feel the presence of something greater than me,' 'I feel like I am in the presence of something grand,' and 'I feel part of some greater entity' (α = .79)."
+  },
+  {
+    "construct": "human imperfection",
+    "normalized_construct": null,
+    "measured_by": "4-item self-report measure",
+    "population": "U.S. participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "Participants completed a measure of human imperfection using responses to the following items: 'We are all imperfect in many ways,' 'All people have flaws,' 'There is no perfect person,' and 'We all make mistakes' (α = .92)."
+  },
+  {
+    "construct": "state authenticity",
+    "normalized_construct": null,
+    "measured_by": "3-item self-report measure",
+    "population": "U.S. participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .82",
+    "justification": "To measure state authenticity, we used a set of face-valid items as in prior research. Specifically, participants responded to the following prompt, 'Right now, I feel…' with the following three items: 'authentic,' 'like myself,' and 'fake'* (* = reverse-coded; α = .82)"
+  },
+  {
+    "construct": "religiosity",
+    "normalized_construct": null,
+    "measured_by": "single-item self-report",
+    "population": "U.S. participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to this measure, we also added a measure of religiosity using responses to the following item, 'Overall, how religious do you consider yourself to be?' Participants responded on a 7-point scale where 1 = Not religious at all and 5 = Extremely religious."
+  },
+  {
+    "construct": "dental risk perceptions",
+    "normalized_construct": null,
+    "measured_by": "3-item self-report scale",
+    "population": "U.S. participants from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then answered three questions designed to assess what the authors referred to as 'dental risk'. Specifically, they indicated their level of agreement with three statements (1 = Strongly disagree, 7 = Strongly agree): (1) It is likely that will be negative health consequences in this situation 7 , (2) If there are negative health consequences, these consequences will be significant, and (3) If I lose my health by choosing the wrong treatment, I will be able to cope with it very well."
+  },
+  {
+    "construct": "current feelings",
+    "normalized_construct": null,
+    "measured_by": "20-item emotion rating scale",
+    "population": "U.S. participants from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the writing task, participants completed a battery of measures designed to assess (1) feelings of smallness (e.g., 'Right now, I feel small'), (2) beliefs about human fallibility (e.g., 'All people have flaws'), (3) their current feelings, assessed by asking them to rate the extent to which they were feeling 20 different emotions (e.g., 'Interested', 'Upset'), and (4) their beliefs about the extent to which the world is deterministic (e.g., 'The future has already been determined by fate')."
+  },
+  {
+    "construct": "beliefs about determinism",
+    "normalized_construct": null,
+    "measured_by": "single-item self-report",
+    "population": "U.S. participants from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the writing task, participants completed a battery of measures designed to assess (1) feelings of smallness (e.g., 'Right now, I feel small'), (2) beliefs about human fallibility (e.g., 'All people have flaws'), (3) their current feelings, assessed by asking them to rate the extent to which they were feeling 20 different emotions (e.g., 'Interested', 'Upset'), and (4) their beliefs about the extent to which the world is deterministic (e.g., 'The future has already been determined by fate')."
+  },
+  {
+    "construct": "perceived AI mysteriousness",
+    "normalized_construct": null,
+    "measured_by": "4-item self-report scale",
+    "population": "U.S. participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the next page, the participants were asked to indicate their extent of agreement with four statements about the article presented at the beginning of the survey, on a scale ranging from 1 = 'Strongly disagree' to 7 = 'Strongly agree'. Those statements were: (1) The information in the article was believable; (2) I enjoyed reading the article; (3) The article was a good fit for the tech magazine or blog; and, (4) After reading the article, it is uncertain to me how AI systems make decisions."
+  },
+  {
+    "construct": "perception of AI as God-like",
+    "normalized_construct": null,
+    "measured_by": "single-item self-report",
+    "population": "U.S. participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the first they were asked, 'To what extent do AI systems remind you of God or a higher power in how they work?' (1 = 'Not at all', 7 = 'To a very great extent')."
+  }
+]

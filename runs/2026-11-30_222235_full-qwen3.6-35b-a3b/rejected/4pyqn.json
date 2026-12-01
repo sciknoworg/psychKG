@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.0
+    },
+    "record": {
+      "construct": "preference for emotional processing",
+      "normalized_construct": null,
+      "measured_by": "chimeric face procedure",
+      "population": "undergraduate students",
+      "setting": "online mobile app task",
+      "statistic": "average effect size estimate of 0.262 [CI -/+ 95%: 0.177 -0.347; n = 551]",
+      "reliability": null,
+      "justification": "Levy et al (1983; see also Rueckert & Naybar, 2008) inferred a preference for emotional processing in the right hemisphere by revealing a left-sided bias when participants were asked to choose between two copies of chimeric faces."
+    }
+  }
+]

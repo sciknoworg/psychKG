@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.6
+    },
+    "record": {
+      "construct": "prospect theory utility weighting bias",
+      "normalized_construct": null,
+      "measured_by": "drift diffusion model",
+      "population": "49 participants (age: mean = 22.55, SD = 6.10; 67.3% female)",
+      "setting": "laboratory",
+      "statistic": "posterior mean is 1.5",
+      "reliability": null,
+      "justification": "The posterior mean for the prospect theory utility weighting parameter (lambda) is 1.5, and the 95% credible interval for beta_loss is strictly larger than that for beta_gain, indicating a group-level utility weighting bias for losses in our data."
+    }
+  }
+]

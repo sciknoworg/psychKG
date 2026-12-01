@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "goal-directed decision-making",
+    "normalized_construct": null,
+    "measured_by": "validated, naturalistic threat inference task",
+    "population": "Participants (n=1025)",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we used a validated, naturalistic threat inference task to assess the use of goal-directed decision-making in complex interactive decision problems."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "STICSA-T",
+    "population": "Participants (n=1025)",
+    "setting": "online self-report survey",
+    "statistic": "β = 0.38 [0.22, 0.54], p < .001",
+    "reliability": null,
+    "justification": "Correlation between trait anxiety (STICSA-T) scores and fear ratings in the game."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "GAD-7",
+    "population": "Participants (n=1025)",
+    "setting": "online self-report survey",
+    "statistic": "β = 0.86 [0.25, 1.48], p = .006",
+    "reliability": null,
+    "justification": "Correlation between state anxiety (GAD-7) and fear ratings."
+  },
+  {
+    "construct": "autism spectrum traits",
+    "normalized_construct": null,
+    "measured_by": "Autism Spectrum Quotient (AQ10)",
+    "population": "Participants (n=1025)",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We administered a battery of measures assessing various aspects of mental health problems and neurodevelopmental conditions. For consistency, we selected measures targeting trait-level characteristics of these conditions. Specifically, we used the Autism Spectrum Quotient (AQ10), ADHD Self-Report Scale (ASRS 50"
+  },
+  {
+    "construct": "ADHD symptoms",
+    "normalized_construct": null,
+    "measured_by": "ADHD Self-Report Scale (ASRS)",
+    "population": "Participants (n=1025)",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We administered a battery of measures assessing various aspects of mental health problems and neurodevelopmental conditions. For consistency, we selected measures targeting trait-level characteristics of these conditions. Specifically, we used the Autism Spectrum Quotient (AQ10), ADHD Self-Report Scale (ASRS 50"
+  }
+]

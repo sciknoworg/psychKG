@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": "non-expert users (N=100)",
+    "setting": "online survey on the Prolific platform",
+    "statistic": "average answer was 3.72",
+    "reliability": null,
+    "justification": "Findings from an online survey on trust and explainability in machine learning (N=100 participants) run by our group on the Prolific platform also suggest that non-expert users see the ability to provide reasons as conducive to trust regardless of whether the reasons provided by the machine indeed accurately track the low-level algorithmic details. In the survey, people with little to no technical expertise were asked whether they agreed with the claim 'In order for me to trust an AI, that AI must be able to explain why it makes decisions'. On a Likert scale from 1 (Strongly disagree) to 5 (Strongly agree), the average answer was 3.72, which is significantly higher than the 'neutral' answer (3 on a scale of 1 to 5)."
+  }
+]

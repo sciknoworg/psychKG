@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.5
+    },
+    "record": {
+      "construct": "student wellbeing",
+      "normalized_construct": null,
+      "measured_by": "daily surveys",
+      "population": "students in each classroom",
+      "setting": "daily surveys taken by students in each classroom",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Here a Shiny application is introduced, it is a dashboard that tracks student emotions, feelings about friends and school, and usage of emotional regulation techniques, each of which has its own tab in the application. The dashboard is designed to use daily surveys taken by students in each classroom."
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Reinforcement Learning task",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To evaluate risk sensitivity from experience, we examined behavior on a reinforcement learning task previously used to track the dynamics of risk sensitivity and identify its neural substrates (Niv et al., 2012;Arkadir et al., 2016)."
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Holt and Laury's method",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online computer task",
+    "statistic": "M =6.31, SD=2.51",
+    "reliability": null,
+    "justification": "To evaluate risk sensitivity in decisions from description, we used a variant of the paradigm popularized by Holt and Laury (Holt & Laury, 2002, 2005."
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking Scale (DOSPERT)",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": "M = -0.24, SD=0.31",
+    "reliability": null,
+    "justification": "To obtain a valid measure of risk attitudes in ecologically-valid settings, we administered an online RISK SENSITIVITY 10 version of the DOSPERT questionnaire (Weber et al., 2002;Blais et al., 2006)."
+  }
+]

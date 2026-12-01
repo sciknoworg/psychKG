@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.8
+    },
+    "record": {
+      "construct": "confidence",
+      "normalized_construct": null,
+      "measured_by": "confidence rating scale",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants also rated how confident they are that their expectations are accurate by dragging a slider along a scale ranging from 0 (I am not confident at all) to 100 (I am extremely confident)."
+    }
+  }
+]

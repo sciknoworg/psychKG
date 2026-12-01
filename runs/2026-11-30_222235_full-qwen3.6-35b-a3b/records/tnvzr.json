@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "estimation uncertainty",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate students",
+    "setting": "behavioral laboratory",
+    "statistic": "V = 4,307, p < .001",
+    "reliability": null,
+    "justification": "To measure participants' insights into their estimation uncertainty, we asked them about their confidence after each estimation as follows: \"How sure are you that your estimate is within 10% of the actual mean?\" Answers were recorded on a 7-point Likert scale ranging from not sure at all to completely sure."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "short form of the Hagen Matrices Test",
+    "population": "stratified national U.S. sample",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": "α = .65",
+    "justification": "To assess cognitive ability, we used the short form of the Hagen Matrices Test (Heydasch et al., 2013), a measure previously validated against a general measure of intelligence (Intelligence Structure Test: I-S-T 2000R). The test consists of six matrices that participants are asked to complete with the correct puzzle piece. In our data, the internal consistency of the measure was sufficiently high for a short version of the task (α = .65)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "looking time proportion (LTP)",
+    "population": "stratified national U.S. sample",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure participants' attention, only one option was displayed at a time. Participants could press the \"F\" key on the keyboard to switch between the options as often as they liked. After they had accumulated enough information to make their decision, participants could press the space bar and advance to the choice screen on which they could indicate their choice by pressing the left or right arrow key."
+  }
+]

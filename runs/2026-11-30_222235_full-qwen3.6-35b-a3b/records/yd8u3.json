@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Financial literacy",
+    "normalized_construct": null,
+    "measured_by": "Big 3 questionnaire",
+    "population": "Italian individuals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess financial literacy, respondents were asked to answer four questions regarding the investment domain. Three out of the four items were the so-called \"Big 3\" developed by Lusardi and Mitchell (2011). These questions measure individuals' knowledge concerning interest rates, inflation, and risk diversification."
+  },
+  {
+    "construct": "Financial risk attitude",
+    "normalized_construct": null,
+    "measured_by": "Kapteyn and Teppa (2011) six-item scale",
+    "population": "Italian individuals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "ω = .661; ω = .757",
+    "justification": "Financial risk attitude (i.e., the general construct that consists of risk tolerance and risk aversion) was measured using a six-item scale retrieved from Kapteyn and Teppa (2011). This measure assesses risk attitudes specifically in financial and investment domains. Respondents are asked to express their agreement on a Likert scale (1 = completely disagree; 7 = completely agree)."
+  },
+  {
+    "construct": "Financial self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "Financial Self-Efficacy Scale (FSES)",
+    "population": "Italian individuals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "ω = .730",
+    "justification": "The measure of financial self-efficacy has been assessed with the Financial Self-Efficacy Scale (FSES; Lown, 2011), a single-factor scale composed of six items (ω = .730) measuring individuals' perceived difficulties and confidence (e.g., \"When faced with a financial challenge, I have a hard time figuring out a solution\")."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "BIS-15",
+    "population": "Italian individuals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "ω = .804; ω = .715; ω = .697",
+    "justification": "Levels of individual impulsivity were measured with BIS-15, a 15-item psychometric instrument developed by Spinella (2007). The scale is composed of three factors, representing different aspects of impulsivity. The first one is Motor Impulsivity (ω = .804), which represents the tendency to act without thinking (e.g., \"I act on the spur of the moment\"); the second factor is Attentional impulsivity (ω = .715), which indicates lack or difficulties in focusing attention (e.g., \"I get easily bored solving thought problems\"); the Non-planning subscale (ω = .697), once items are reversed, measures people's lack of concerns about the future (e.g., \"I plan for the future\")."
+  }
+]

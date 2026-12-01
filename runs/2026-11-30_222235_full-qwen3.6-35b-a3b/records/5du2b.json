@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision-making strategy",
+    "normalized_construct": null,
+    "measured_by": "paired comparison tasks",
+    "population": "students from the University of Marburg",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each participant performed 30 different paired comparison tasks that were randomly generated according to the previously described distribution."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "paired comparison tasks",
+    "population": "students from the University of Marburg",
+    "setting": null,
+    "statistic": "68.25 ± 7.55% correct choices",
+    "reliability": null,
+    "justification": "On average, participants made 68.25 ± 7.55% correct choices."
+  },
+  {
+    "construct": "judgments about feature ranking and direction",
+    "normalized_construct": null,
+    "measured_by": "post-task questions",
+    "population": "students from the University of Marburg",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We additionally probed participants' judgments about ranking and direction of features at the end of each task. In particular, we asked them for both attributes whether they believe a positive value is advantageous for winning the competition, and which of the two attributes they believe is more important for determining the winner."
+  }
+]

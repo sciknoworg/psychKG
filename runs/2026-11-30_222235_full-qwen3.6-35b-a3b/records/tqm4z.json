@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Spontaneous face impressions",
+    "normalized_construct": null,
+    "measured_by": "Open-ended free-response task",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After providing consent, participants read the instructions: \"In this study you will see a face, and you will be asked to provide the first 6 characteristics that you spontaneously think about when you see this person.\""
+  },
+  {
+    "construct": "Face impression dimensions",
+    "normalized_construct": null,
+    "measured_by": "Dictionary coding",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Dictionaries were used to evaluate coverage, prevalence, and direction. These dictionaries are word lists that are semantically associated with different dimensions of person evaluation, and have been shown to be internally reliable and valid (e.g., dictionary coding correlated with convergent human ratings) 32 ."
+  },
+  {
+    "construct": "Direction of face impressions",
+    "normalized_construct": null,
+    "measured_by": "1-to-5 rating scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": null,
+    "statistic": null,
+    "reliability": "M = .85, range: .75-.935",
+    "justification": "After the open-ended task, participants saw the same faces and rated each on direction along multiple dimensions, using a 1-not at all to 5-a lot scale."
+  },
+  {
+    "construct": "General valence",
+    "normalized_construct": null,
+    "measured_by": "General valence scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After rating each face twice, in separate blocks, they saw them again to rate general valence in a 1-very negatively to 5-very positively scale (\"In general, how do you feel about this person?\")."
+  },
+  {
+    "construct": "Decision-making",
+    "normalized_construct": null,
+    "measured_by": "Decision-making scenarios scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subsequently, participants saw each face one more time to rate them across decisionmaking scenarios, using a 1-none at all to 5-a great deal scale."
+  }
+]

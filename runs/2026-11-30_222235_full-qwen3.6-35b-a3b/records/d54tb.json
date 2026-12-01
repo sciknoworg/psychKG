@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective emotional valence",
+    "normalized_construct": null,
+    "measured_by": "Affective Slider",
+    "population": "adults aged 18-65",
+    "setting": "web browser",
+    "statistic": "mean = .55, [.54, .57]",
+    "reliability": null,
+    "justification": "To measure participants' subjective emotional valence, we used an Affective Slider (Betella & Verschure, 2016; see Figure 1). Every 3-5 trials throughout the task (randomly jittered; 56 times in total), participants used the computer mouse to rate the valence of their current subjective emotional state from 'extremely unhappy' (left) to 'extremely happy' (right), with emoji symbols used as anchors."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "risky decision-making task",
+    "population": "adults aged 18-65",
+    "setting": "web browser",
+    "statistic": "choosing the higher-risk choice option in 55.5% of trials",
+    "reliability": null,
+    "justification": "Participants each completed a risky decision-making task that was modelled after tasks previously developed by Mellers and colleagues (1997) and Rutledge and colleagues (2014), and a variant of which we have described in more detail elsewhere (Forbes & Bennett, 2023)."
+  }
+]

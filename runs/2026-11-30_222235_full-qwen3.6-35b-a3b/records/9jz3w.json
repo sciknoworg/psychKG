@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "usability",
+    "normalized_construct": null,
+    "measured_by": "System Usability Scale",
+    "population": "12 participants with various levels of ship bridge experience",
+    "setting": "paper questionnaire",
+    "statistic": "63.33 (SD = 18.2)",
+    "reliability": "Cronbach Alpha of the SUS was 0.87, which is similar to previous uses of the SUS (Borsci et al., 2015).",
+    "justification": "Confirming the qualitative data, quantitative data about AR for ship navigation, using the SUS and the TAM, indicate mediocre usability and technology acceptance. On the SUS, it got a score of 63.33 (SD = 18.2), which corresponds to a usability grade of \"C-\" on a scale ranging from \"F\" (absolutely unsatisfactory) to A+ (absolutely satisfactory)."
+  },
+  {
+    "construct": "technology acceptance",
+    "normalized_construct": null,
+    "measured_by": "Technology Acceptance Model questionnaire",
+    "population": "12 participants with various levels of ship bridge experience",
+    "setting": "paper questionnaire",
+    "statistic": "3.51 out of 7 (SD = 1.19) for perceived usefulness, 3.01 (SD = 1.17) for perceived ease of use, and a total score of 3.26 (SD = 1.02)",
+    "reliability": "Cronbach Alpha of the TAM was 0.93, with an Alpha of 0.95 for the Perceived Usability Scale and 0.93 for the Perceived Ease of Use Scale",
+    "justification": "The TAM scores were 3.51 out of 7 (SD = 1.19) for perceived usefulness, 3.01 (SD = 1.17) for perceived ease of use, and a total score of 3.26 (SD = 1.02)."
+  }
+]

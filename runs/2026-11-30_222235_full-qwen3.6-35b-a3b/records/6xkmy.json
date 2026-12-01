@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "effort-based choice",
+    "normalized_construct": null,
+    "measured_by": "Parametric Estimation by Sequential Testing (PEST)",
+    "population": "university students",
+    "setting": "computer-assisted laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The design employed a modified version of the psychophysical procedure called Parametric Estimation by Sequential Testing (PEST; Klein-Flügge et al., 2015; Taylor & Creelman, 1967). This procedure allows for the collection of data on choices made by participants with parametrically changing properties of each decision, which in this case included the nominal value and effort associated with the choice alternatives."
+  },
+  {
+    "construct": "choice liking and confidence",
+    "normalized_construct": null,
+    "measured_by": "Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a manipulation check, participants were asked to evaluate their final choice in each effort block, i.e., the choice that resulted in the point of subjective indifference between the effortless option (money) and the effortful option (item), in terms of how much they liked each option and how confident they were in their final choice (for details, see Supplemental Material). These evaluations were performed on a Likert scale ranging from 1 to 7."
+  },
+  {
+    "construct": "perceived effort demand",
+    "normalized_construct": null,
+    "measured_by": "effort demand ratings",
+    "population": null,
+    "setting": "supplementary experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, to ensure that increasing the number of steps effectively enhances perceived effort demand, we conducted a supplementary experiment (see Supplemental Material). Results showed that effort demand ratings significantly increased with the number of steps performed, even when controlling for temporal demand."
+  }
+]

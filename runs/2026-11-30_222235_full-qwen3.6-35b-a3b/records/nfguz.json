@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift diffusion model (HDDM)",
+    "population": "native French-speaking participants (HD mutation carriers and controls)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the hierarchical drift diffusion model (HDDM) to analyze the participants' responses and to assess the decision-making and non-decision-making processes (linguistic or non-linguistic) separately."
+  },
+  {
+    "construct": "language performance",
+    "normalized_construct": null,
+    "measured_by": "simple AX auditory discrimination task",
+    "population": "native French-speaking participants (HD mutation carriers and controls)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We evaluated each step, from perception to motor action, with a simple AX auditory discrimination task in which participants were asked to compare two sequences and to indicate whether they were the same or different by pressing P for \"pareil\" (the French word for \"same\") or D for different, on an AZERTY keyboard ( Figure 1)."
+  },
+  {
+    "construct": "discriminability",
+    "normalized_construct": null,
+    "measured_by": "same-different d-prime scores",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We calculated discriminability by computing same-different d-prime scores for each participant."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "simple AX auditory discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy and response times were recorded after each trial."
+  },
+  {
+    "construct": "motor symptoms",
+    "normalized_construct": null,
+    "measured_by": "Unified Huntington's Disease Rating Scale (UHDRS)",
+    "population": "HD mutation carriers and controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were evaluated with the UHDRS (Huntington Study Group, 1996), the Mattis Dementia Rating Scale (MDRS) (Mattis, 1976), the forward digit span test and the categorical fluency test."
+  },
+  {
+    "construct": "cognitive functioning",
+    "normalized_construct": null,
+    "measured_by": "Mattis Dementia Rating Scale (MDRS)",
+    "population": "HD mutation carriers and controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were evaluated with the UHDRS (Huntington Study Group, 1996), the Mattis Dementia Rating Scale (MDRS) (Mattis, 1976), the forward digit span test and the categorical fluency test."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "forward digit span test",
+    "population": "HD mutation carriers and controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were evaluated with the UHDRS (Huntington Study Group, 1996), the Mattis Dementia Rating Scale (MDRS) (Mattis, 1976), the forward digit span test and the categorical fluency test."
+  },
+  {
+    "construct": "verbal fluency",
+    "normalized_construct": null,
+    "measured_by": "categorical fluency test",
+    "population": "HD mutation carriers and controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were evaluated with the UHDRS (Huntington Study Group, 1996), the Mattis Dementia Rating Scale (MDRS) (Mattis, 1976), the forward digit span test and the categorical fluency test."
+  }
+]

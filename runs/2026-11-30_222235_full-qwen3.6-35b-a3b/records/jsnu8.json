@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Vagal tone",
+    "normalized_construct": null,
+    "measured_by": "Alive Software biofeedback system",
+    "population": "cyber cadets",
+    "setting": "recorded at rest in a separate room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cardiac activity was recorded at rest for seven minutes two days prior to the start of the exercise using the Alive Software (Alive TM by Somatic Vision, Inc.) biofeedback system."
+  },
+  {
+    "construct": "Affective states",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin",
+    "population": "cyber cadets",
+    "setting": "administered at the beginning of each day during the exercise",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The self-assessment manikin (SAM) is a non-verbal assessment of affective states (Bradley & Lang, 1994). It consists of three pictorial items: Valence (mood; ranging from very negative to very positive), arousal (activation; ranging from very low to very high), and dominance (control; ranging from very low to very high) that are each measured on a 9-point scale, where participants indicate what they feel in the moment for each item."
+  },
+  {
+    "construct": "Prospective performance estimations",
+    "normalized_construct": null,
+    "measured_by": "Judgment of Performance questionnaire",
+    "population": "cyber cadets",
+    "setting": "handed out at the beginning and at the end of each day",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A judgment of performance (JOP) questionnaire was used to assess the participants' prospective estimations of how well they would perform. The JOP questionnaire is used to assess how confident participants are about their future performance (e.g. Sütterlin et al., 2022)."
+  },
+  {
+    "construct": "Team workload demands",
+    "normalized_construct": null,
+    "measured_by": "Team Workload Questionnaire",
+    "population": "cyber cadets",
+    "setting": "administered at the end of each day",
+    "statistic": null,
+    "reliability": "Cronbach's α = .839",
+    "justification": "The team workload questionnaire (TWLQ; Sellers et al., 2014) was administered at the end of each day and used to assess how participants experienced workload demands on team tasks during the exercise."
+  },
+  {
+    "construct": "Cyber situational awareness",
+    "normalized_construct": null,
+    "measured_by": "Cyber Situational Awareness Questionnaire for Analysts",
+    "population": "cyber cadets",
+    "setting": "administered at the end of each day",
+    "statistic": null,
+    "reliability": "Cronbach's α = .771",
+    "justification": "To assess CSA among participants, the CSA Questionnaire for Analysts (CSAQA; Lif et al., 2017) was administered at the end of each day."
+  }
+]

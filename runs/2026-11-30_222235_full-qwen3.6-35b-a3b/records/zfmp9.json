@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "reliance on intuition versus deliberation",
+    "normalized_construct": null,
+    "measured_by": "Reliance on intuition versus deliberation scale",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first scale measures how much the decision was driven by intuitive versus deliberative processing (see Table 1."
+  },
+  {
+    "construct": "reliance on rules versus consequences",
+    "normalized_construct": null,
+    "measured_by": "Reliance on rules versus consequences scale",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second scale measures how much the person relied on CBR versus moral rules (see Table 3)."
+  },
+  {
+    "construct": "integration of moral considerations",
+    "normalized_construct": null,
+    "measured_by": "Integration of moral considerations scale",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The third scale measures how much the person integrated these different types of moral considerations (see Table 2)."
+  },
+  {
+    "construct": "utilitarianism",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale Sacrificial Harm Subscale",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure utilitarianism, we selected the OUS Sacrificial Harm Subscale, which is a well-known and commonly used measure of utilitarian beliefs."
+  },
+  {
+    "construct": "deontology",
+    "normalized_construct": null,
+    "measured_by": "Deontological-Consequentialist Scale Deontology Subscale",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure deontology, we selected the DCS Deontology Subscale because it is the logical counterpart to the OUS and maps onto the rule-based choice in moral dilemmas."
+  }
+]

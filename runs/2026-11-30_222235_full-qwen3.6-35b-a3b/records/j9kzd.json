@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "PAPM stage for COVID-19 booster vaccination",
+    "normalized_construct": null,
+    "measured_by": "PAPM stage classification items",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To categorise participants by PAPM stage, participants were asked \"Which of the following best describes your thoughts about having a COVID-19 booster vaccine, once Public Health authorities recommend you have one?\" and were asked to select one of six options that represented Stages 2 to 6 (see Appendix A)."
+  },
+  {
+    "construct": "Previous vaccine experience",
+    "normalized_construct": null,
+    "measured_by": "HEAL short form items and custom survey items",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha 0.68-0.91",
+    "justification": "Questions focused on individuals' overall experiences of receiving their first and second vaccine (5 items), the quality of the healthcare environment (6 items) and patient-provider connection (4 items) when they received their second COVID-19 vaccine (adapted from the HEAL short form items [28]), vaccine access (3 items), and the perceived benefits from COVID-19 vaccination (3 items) (see Appendix A)."
+  },
+  {
+    "construct": "Psychological constructs (attitudes, subjective norms, perceived control, anticipated regret, perceived severity, perceived susceptibility, perceived benefits, perceived vaccine safety, trust in Government, fear of needles)",
+    "normalized_construct": null,
+    "measured_by": "extended Theory of Planned Behaviour and Health Belief Model items",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha 0.70-0.97",
+    "justification": "Regarding the extended TPB, we captured vaccine attitudes (2 items), vaccine subjective norms (4 items), vaccine perceived control (1 item), and anticipated regret (3 items). Regarding the HBM, we captured perceived severity (1 item), perceived susceptibility (3 items), perceived benefits (6 items), and perceived vaccine safety (2 items)."
+  },
+  {
+    "construct": "Knowledge about vaccine effectiveness, safety, and transmissibility",
+    "normalized_construct": null,
+    "measured_by": "custom survey items",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Other factors deemed relevant included knowledge about vaccine effectiveness, vaccine safety, and transmissibility of COVID-19 post-vaccination (3 items) [29];"
+  }
+]

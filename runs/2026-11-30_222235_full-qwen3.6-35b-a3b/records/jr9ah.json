@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "caregiving",
+    "normalized_construct": null,
+    "measured_by": "caregiving index",
+    "population": "Prolific participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": "> .89",
+    "justification": "The caregiving index was the primary outcome variable and consisted of seven questions, each accompanied by a 5-point Likert scale (strongly agree, agree, neither agree nor disagree, disagree, strongly disagree)."
+  },
+  {
+    "construct": "treatment acceptance",
+    "normalized_construct": null,
+    "measured_by": "treatment acceptance items",
+    "population": "chronic pain patients",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all three studies, treatment acceptance was assessed by asking participants if they would accept a series of treatments in order to access one additional pain-free day during their worst period of their pain."
+  },
+  {
+    "construct": "chronic pain levels",
+    "normalized_construct": null,
+    "measured_by": "Chronic Pain Grade Scale",
+    "population": "chronic pain patients",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess chronic pain levels use used the Chronic Pain Grade Scale, it its original (studies 3a or 3b, B. H. Smith et al. (1997)) or newly revised form (study 3c, Von Korff et al. (2020))."
+  },
+  {
+    "construct": "illness stigma",
+    "normalized_construct": null,
+    "measured_by": "Stigma Scale for Chronic Illnesses (SSCI-8)",
+    "population": "chronic pain patients",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the correlational study, we included a measure of stigma, the eight-item Stigma Scale for Chronic Illnesses (SSCI-8, Molina et al. (2013)) to assess people's sense that their value as a social partner has declined due to their illness."
+  },
+  {
+    "construct": "perception of illness legitimacy",
+    "normalized_construct": null,
+    "measured_by": "6-item legitimacy measure",
+    "population": "chronic pain patients",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To more directly measure the perception that other people think one's illness is legitimate, the correlational study (3a) used a 6-item measure, derived from the caregiving index used in studies 1 and 2."
+  }
+]

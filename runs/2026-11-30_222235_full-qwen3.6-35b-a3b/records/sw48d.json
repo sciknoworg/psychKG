@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "weights on decision criteria",
+    "normalized_construct": null,
+    "measured_by": "survey questions rating six decision criteria",
+    "population": "100 adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": "r = 0.47",
+    "reliability": null,
+    "justification": "Participants rated six decision criteria, including discussing the decision with one's partner (\"partner\"), financial costs (\"cost\"), whether becoming a parent is consistent with life goals (\"consistent\"), what it will feel like to have the experiences and emotions of being a parent (\"subjective value\"), whether they are happy to undergo changes to personality (\"openness\"), and reading about the pros and cons of having a baby (\"reading\")."
+  },
+  {
+    "construct": "willingness to take the transporter",
+    "normalized_construct": null,
+    "measured_by": "hypothetical transporter scenario",
+    "population": "100 adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": "76%",
+    "reliability": null,
+    "justification": "We asked participants several questions regarding this scenario. First, we asked them if they would take this opportunity. Second, we asked them to explain, in their own words, why or why not. Third, we asked them how much money they would be willing to pay for this opportunity."
+  },
+  {
+    "construct": "willingness to pay",
+    "normalized_construct": null,
+    "measured_by": "survey question on willingness to pay",
+    "population": "100 adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": "mean $137,450; median $150",
+    "reliability": null,
+    "justification": "Third, we asked them how much money they would be willing to pay for this opportunity."
+  },
+  {
+    "construct": "uncertainty about preference for having children",
+    "normalized_construct": null,
+    "measured_by": "demographic questions",
+    "population": "100 adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": "X 2 (1, N = 71) = 3.99, p = .046",
+    "reliability": null,
+    "justification": "Following this, we asked a number of additional demographic questions, including whether or not they wanted to have children, and how certain they were about this preference."
+  },
+  {
+    "construct": "shift in importance rating",
+    "normalized_construct": null,
+    "measured_by": "scale from -10 to 10",
+    "population": "253 adults from Prolific",
+    "setting": "online survey",
+    "statistic": "F(252) = 28.20, p < .001",
+    "reliability": null,
+    "justification": "We measured participants' shift in importance rating on a scale from -10 to 10 where -10 corresponds to 'less important', 10 corresponds to 'more important' and 0 corresponds to 'no change'."
+  },
+  {
+    "construct": "adequacy of information for evaluation",
+    "normalized_construct": null,
+    "measured_by": "survey question on information adequacy",
+    "population": "253 adults from Prolific",
+    "setting": "online survey",
+    "statistic": "r = 0.15, p = 0.018",
+    "reliability": null,
+    "justification": "we also asked them to rate the extent to which they felt they had adequate information to evaluate each criterion."
+  },
+  {
+    "construct": "influence of unexpected information on decision reversal",
+    "normalized_construct": null,
+    "measured_by": "scale of 0 to 10",
+    "population": "253 adults from Prolific",
+    "setting": "online survey",
+    "statistic": "SV: t(252) = 40.13, p <.001, financial cost: t(252) = 39.37, p < .001",
+    "reliability": null,
+    "justification": "We asked participants to rate the importance of the unexpected new information in influencing their decision reversal on a scale of 0 to 10, with 0 being 'not at all important' and 10 being 'extremely important'."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "susceptibility to financial fraud",
+    "normalized_construct": null,
+    "measured_by": "Susceptibility questions",
+    "population": "American adults (younger <60 and older ≥60)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading the email, participants rated it on five 10-point Likert scales assessing the offer's appeal, trustworthiness, their willingness to invest in it, willingness to recommend it to a friend, and perceived riskiness (see Appendix B for Susceptibility questions)."
+  },
+  {
+    "construct": "risk appetite",
+    "normalized_construct": null,
+    "measured_by": "Personal Risk Assessment",
+    "population": "American adults (younger <60 and older ≥60)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Personal Risk Assessment is a series of 13 Likert-scale questions about risk appetite and financial knowledge adapted from Davey (2005; see Appendix A)."
+  }
+]

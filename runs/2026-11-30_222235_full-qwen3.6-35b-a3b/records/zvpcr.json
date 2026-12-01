@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "quality of information processed",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator model",
+    "population": "undergraduate students from the University of Queensland",
+    "setting": "random dot motion discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The difference in the mean drift rates between the correct and incorrect alternatives summarizes the discriminative evidence driving the decision process, capturing the quality of the information being processed."
+  },
+  {
+    "construct": "quantity of information processed",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator model",
+    "population": "undergraduate students from the University of Queensland",
+    "setting": "random dot motion discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A novel aspect of this research is our use of the LBA to measure the quantity of information processed, which can be indexed by taking the sum of the drift rates for the correct and incorrect responses."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator model",
+    "population": "undergraduate students from the University of Queensland",
+    "setting": "random dot motion discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The LBA also estimates a threshold parameter for each response alternative, which quantifies the amount of evidence required to select that alternative, and reflects the cautiousness of the decision maker."
+  }
+]

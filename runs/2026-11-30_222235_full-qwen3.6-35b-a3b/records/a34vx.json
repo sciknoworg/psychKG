@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Subjective social status",
+    "normalized_construct": null,
+    "measured_by": "MacArthur Scale of Subjective Social Status",
+    "population": "230 UK participants",
+    "setting": "Onboarding questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated their rank on the MacArthur Scale of Subjective Social Status (Adler et al., 2000)."
+  },
+  {
+    "construct": "Daily hassles",
+    "normalized_construct": null,
+    "measured_by": "Daily Inventory of Stressful Events",
+    "population": "230 UK participants",
+    "setting": "Daily diary",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adapted these questions from the Daily Inventory of Stressful Events (Almeida et al., 2002)."
+  },
+  {
+    "construct": "Life satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Cheung & Lucas (2014)",
+    "population": "230 UK participants",
+    "setting": "Offboarding questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the offboarding questionnaire, we asked participants how stressful they generally found their life (i.e. overall life stress), their life satisfaction (Cheung & Lucas, 2014), their sense of control (Lachman & Weaver, 1998), their time and risk preferences (Falk et al., 2016), as well as their trust in people (Rosenberg, 1956)."
+  },
+  {
+    "construct": "Sense of control",
+    "normalized_construct": null,
+    "measured_by": "Lachman & Weaver (1998)",
+    "population": "230 UK participants",
+    "setting": "Offboarding questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the offboarding questionnaire, we asked participants how stressful they generally found their life (i.e. overall life stress), their life satisfaction (Cheung & Lucas, 2014), their sense of control (Lachman & Weaver, 1998), their time and risk preferences (Falk et al., 2016), as well as their trust in people (Rosenberg, 1956)."
+  },
+  {
+    "construct": "Time and risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Falk et al. (2016)",
+    "population": "230 UK participants",
+    "setting": "Offboarding questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the offboarding questionnaire, we asked participants how stressful they generally found their life (i.e. overall life stress), their life satisfaction (Cheung & Lucas, 2014), their sense of control (Lachman & Weaver, 1998), their time and risk preferences (Falk et al., 2016), as well as their trust in people (Rosenberg, 1956)."
+  },
+  {
+    "construct": "Trust in people",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg (1956)",
+    "population": "230 UK participants",
+    "setting": "Offboarding questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the offboarding questionnaire, we asked participants how stressful they generally found their life (i.e. overall life stress), their life satisfaction (Cheung & Lucas, 2014), their sense of control (Lachman & Weaver, 1998), their time and risk preferences (Falk et al., 2016), as well as their trust in people (Rosenberg, 1956)."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "motor sequence learning",
+    "normalized_construct": null,
+    "measured_by": "Serial Reaction Time Task (SRTT)",
+    "population": "adults aged 18-35 years",
+    "setting": "online experiment on Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a modified version of the Serial Reaction Time Task (SRTT), a cognitive task widely-used for measuring implicit motor skill learning across training 1 ."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Serial Reaction Time Task (SRTT)",
+    "population": "adults aged 18-35 years",
+    "setting": "online experiment on Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we employed measures of reaction times (RT), accuracy, and coefficient of variation (CV) as a measure of intra-individual variability on RT and an entropy sum as a measure of a choice distribution (or expected amount of information in information theory) among available choices in Experiment 1 and 2."
+  },
+  {
+    "construct": "choice distribution",
+    "normalized_construct": null,
+    "measured_by": "Serial Reaction Time Task (SRTT)",
+    "population": "adults aged 18-35 years",
+    "setting": "online experiment on Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we employed measures of reaction times (RT), accuracy, and coefficient of variation (CV) as a measure of intra-individual variability on RT and an entropy sum as a measure of a choice distribution (or expected amount of information in information theory) among available choices in Experiment 1 and 2."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants rated how enjoyable they found each clip using a 5-point Likert scale in a 4000 ms window after the clip finished playing (S1 Fig)."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 5.61; SD = 1.11",
+    "reliability": "alpha = .832",
+    "justification": "in response to the question \"How much did you enjoy the video?\" using a 7-point Likert scale (1 = \"not at all\"; 7 = \"a great deal\"), participants indicated they found the video quite enjoyable: video 1 (M = 5.61; SD = 1.11). To account for differences in scale ranges in the several different types of enjoyment questions participants answered (S1 Table), all enjoyment ratings were standardized and combined into a composite score before being submitted to further analysis (alpha = .832)."
+  },
+  {
+    "construct": "motivation to share experiences",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Task",
+    "population": null,
+    "setting": null,
+    "statistic": "On average, participants chose to engage in shared experiences on 73.4% of trials.",
+    "reliability": null,
+    "justification": "In addition to rating their enjoyment of each video, participants concurrently completed a Monetary Choice Task [30] to measure the value that individuals placed on sharing experiences."
+  },
+  {
+    "construct": "perceived connection",
+    "normalized_construct": null,
+    "measured_by": "connection questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "alpha = .819",
+    "justification": "All connection questions were combined into a composite before analysis (alpha = .819)."
+  },
+  {
+    "construct": "emotional experiences",
+    "normalized_construct": null,
+    "measured_by": "list of 20 adjectives",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "alpha = .670",
+    "justification": "These questions, asked participants to circle all of the emotions that they had felt while watching the video, from a list of 20 adjectives."
+  },
+  {
+    "construct": "emotional state",
+    "normalized_construct": null,
+    "measured_by": "seven simple line drawn faces",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This question asked participants to report how they felt while viewing the video by selecting from seven simple line drawn faces depicting gradations of emotion, ranging from a large frown (coded as the number 1) to a large smile (coded as the number 7), with a neutral face in the center (coded as the number 4)"
+  },
+  {
+    "construct": "expected enjoyment of shared versus solo experiences",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 5.50, SD = 2.05",
+    "reliability": null,
+    "justification": "Ratings were made using a 7-point Likert scale anchored from \"Enjoy Share more\" to \"Enjoy Solo More.\""
+  }
+]

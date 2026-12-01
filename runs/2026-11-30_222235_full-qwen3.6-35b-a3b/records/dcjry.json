@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Grit",
+    "normalized_construct": null,
+    "measured_by": "Grit Scale",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": "Pearson's r(340) = -.26; p < .001",
+    "reliability": null,
+    "justification": "The grit scale is a 12-item questionnaire used to measure passion and perseverance towards long term goals."
+  },
+  {
+    "construct": "Sensation Seeking",
+    "normalized_construct": null,
+    "measured_by": "Arnett Inventory of Sensation Seeking",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": "Pearson's r(389) = .26; p < .001",
+    "reliability": null,
+    "justification": "The Arnett sensation seeking scale is a 20-item questionnaire used to measure attitudes towards general sensation seeking."
+  },
+  {
+    "construct": "Empathic Concern",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Scale",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": "Pearson's r(389) = -.17; p < .001",
+    "reliability": null,
+    "justification": "The interpersonal reactivity index is a 28-item questionnaire used to measure first order factors of perspective taking, fantasy, empathetic concern, and personal distress."
+  },
+  {
+    "construct": "Cooperation",
+    "normalized_construct": null,
+    "measured_by": "IPIP-NEO-120",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": "Pearson's r(218) = -0.24; p < .001",
+    "reliability": null,
+    "justification": "The IPIP-NEO-120 is a scale used to measure a broad range of different personality traits using 300 questions. The traits correspond to the big five and include neuroticism, extraversion, openness to experience, agreeableness, and conscientiousness."
+  },
+  {
+    "construct": "Achievement Striving",
+    "normalized_construct": null,
+    "measured_by": "IPIP-NEO-120",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": "Pearson's r(218) = -0.25; p < .001",
+    "reliability": null,
+    "justification": "The IPIP-NEO-120 is a scale used to measure a broad range of different personality traits using 300 questions. The traits correspond to the big five and include neuroticism, extraversion, openness to experience, agreeableness, and conscientiousness."
+  },
+  {
+    "construct": "Curiosity and Exploration",
+    "normalized_construct": null,
+    "measured_by": "Curiosity and Exploration Inventory",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α=.86",
+    "justification": "The CEI-II is a 10-item questionnaire used to measure feelings about and behavior towards curiosity and exploration."
+  },
+  {
+    "construct": "Competitiveness",
+    "normalized_construct": null,
+    "measured_by": "Revised Competitiveness Scale",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "inter-item α=.93, test-retest r = .85",
+    "justification": "The revised competitiveness scale is a 14-item questionnaire used to measure individual differences in competitiveness."
+  },
+  {
+    "construct": "Collectivism and Individualism",
+    "normalized_construct": null,
+    "measured_by": "Collectivism/Individualism Scale",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's α for the items was: .81(HI), .82(VI), .80(HC), .73(VC)",
+    "justification": "The individualistic/collectivistic (I/C) scale 2 is a 16-item self-report questionnaire used to measure individual differences in individualistic versus collectivistic tendencies."
+  },
+  {
+    "construct": "Temporal Discounting",
+    "normalized_construct": null,
+    "measured_by": "Delay Discounting Questionnaire",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Temporal discounting was measured by the Delay Discounting Questionnaire (Kirby et al., 1999)."
+  },
+  {
+    "construct": "Personal Need for Structure",
+    "normalized_construct": null,
+    "measured_by": "Personal Need for Structure Scale",
+    "population": "psychology students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The personal need for structure scale is a 10-item questionnaire developed to measure individual differences in how much personal structure participants prefer to have in their lives."
+  }
+]

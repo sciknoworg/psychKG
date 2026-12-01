@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "broad personality dimensions",
+    "normalized_construct": null,
+    "measured_by": "HEXACO assessment of personality",
+    "population": "all participants",
+    "setting": "online screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess broad personality dimensions, including unselfishness, we administered the sixfactor HEXACO assessment of personality to all participants."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "participants",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a self-report measure of empathy (IRI, Interpersonal Reactivity Index) 39 , a self-report measure of risk taking tendencies and perceptions (Domain-Specific Risk-Taking, DOSPERT) 37,38 , a self-report measure on psychopathy (Psychopathic Personality Inventory-Short Form, PPI-SF) 40 , and the CRT that measures fast and intuitive versus slow and reflective deliberation during decision-making 36 ."
+  },
+  {
+    "construct": "risk taking tendencies and perceptions",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking",
+    "population": "participants",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a self-report measure of empathy (IRI, Interpersonal Reactivity Index) 39 , a self-report measure of risk taking tendencies and perceptions (Domain-Specific Risk-Taking, DOSPERT) 37,38 , a self-report measure on psychopathy (Psychopathic Personality Inventory-Short Form, PPI-SF) 40 , and the CRT that measures fast and intuitive versus slow and reflective deliberation during decision-making 36 ."
+  },
+  {
+    "construct": "psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Psychopathic Personality Inventory-Short Form",
+    "population": "participants",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a self-report measure of empathy (IRI, Interpersonal Reactivity Index) 39 , a self-report measure of risk taking tendencies and perceptions (Domain-Specific Risk-Taking, DOSPERT) 37,38 , a self-report measure on psychopathy (Psychopathic Personality Inventory-Short Form, PPI-SF) 40 , and the CRT that measures fast and intuitive versus slow and reflective deliberation during decision-making 36 ."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test",
+    "population": "participants",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a self-report measure of empathy (IRI, Interpersonal Reactivity Index) 39 , a self-report measure of risk taking tendencies and perceptions (Domain-Specific Risk-Taking, DOSPERT) 37,38 , a self-report measure on psychopathy (Psychopathic Personality Inventory-Short Form, PPI-SF) 40 , and the CRT that measures fast and intuitive versus slow and reflective deliberation during decision-making 36 ."
+  },
+  {
+    "construct": "social discounting",
+    "normalized_construct": null,
+    "measured_by": "social discounting task",
+    "population": "subset of our original sample (N=275, including 217 altruists and 58 controls)",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a subset of our original sample (N=275, including 217 altruists and 58 controls; see Supplementary Information , Table S4), we assessed social discounting using a validated online task."
+  },
+  {
+    "construct": "third-person social discounting judgments",
+    "normalized_construct": null,
+    "measured_by": "third-person social discounting task",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants also completed a third-person social discounting task, which assessed their judgments about how an individual who had engaged in each of the six forms of altruism (as well an average person) would be likely to allocate resources for others (see Methods)."
+  }
+]

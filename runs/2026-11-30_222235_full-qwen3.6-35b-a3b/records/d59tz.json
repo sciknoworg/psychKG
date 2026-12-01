@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "stated probability of winning",
+    "normalized_construct": null,
+    "measured_by": "Stated Probability assessment (SP phase)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we assessed the stated probability (SP) of winning for each symbol by asking participants to explicitly rate each E-option, following a probability matching procedure (29)."
+  },
+  {
+    "construct": "attitude toward ambiguous lotteries",
+    "normalized_construct": null,
+    "measured_by": "Ambiguity assessment",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nonetheless, to assess whether the participant's attitude toward ambiguous lotteries differed between experiential and symbolic options in a final experiment we included choices with ambiguous lotteries (i.e., lotteries, whose value was hidden)."
+  },
+  {
+    "construct": "task engagement and probability representation understanding",
+    "normalized_construct": null,
+    "measured_by": "catch trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess participants' engagement in the different tasks and their understanding of probability representation, we inserted catch trials consisting in choices between two lotteries (S-options), with one of the two cues being obviously better in terms of expected value maximization."
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.0
+    },
+    "record": {
+      "construct": "social choice accuracy",
+      "normalized_construct": null,
+      "measured_by": "predator detection task",
+      "population": "141 students from Wageningen University (the Netherlands) and the University of Bielefeld (Germany)",
+      "setting": "laboratory group task",
+      "statistic": "79%",
+      "reliability": null,
+      "justification": "With an average accuracy of 79%, participants' choices during the social phase, where they had the opportunity to wait for social information before choosing again, were more accurate ( Fig. 2a; β = 0.3, CI = [0.20, 0.39])"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.6
+    },
+    "record": {
+      "construct": "likelihood to change decision",
+      "normalized_construct": null,
+      "measured_by": "predator detection task",
+      "population": "141 students from Wageningen University (the Netherlands) and the University of Bielefeld (Germany)",
+      "setting": "laboratory group task",
+      "statistic": "β = 0.62, CI = [0.57, 0.67]",
+      "reliability": null,
+      "justification": "The larger the majority favouring the opposing option, the more likely participants were to change their decision. ( Fig. 3c; β = 0.62, CI = [0.57, 0.67])"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups, laboratory setting, and tablets deployed in schools",
+    "statistic": "Est. = 0.11, SE = 0.03, p = < .001",
+    "reliability": null,
+    "justification": "To assess risky decision-making, a modified version of the Columbia Card Task (CCT, Figner et al., 2009) was employed in E-Prime 3.0 software (Psychology Software Tools, 2016) based on Murphy (2019)."
+  },
+  {
+    "construct": "emotional responses",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin Task",
+    "population": "adolescents",
+    "setting": "during experimental procedure",
+    "statistic": "all p's < .001",
+    "reliability": null,
+    "justification": "To assess emotional responses to the social manipulations used in this study, the Self-Assessment Manikin (SAM, Bradley & Lang, 1994) was employed at multiple time points."
+  },
+  {
+    "construct": "emotions and cognitions",
+    "normalized_construct": null,
+    "measured_by": "Need Threat Questionnaire",
+    "population": "adolescents",
+    "setting": "post-experimental session",
+    "statistic": "all Est. = -0.39 --1.05; all p's = .022 -< .001",
+    "reliability": null,
+    "justification": "To further assess changes in emotions and cognitions during the two Cyberball sessions, a German adaptation (Grzyb, 2005) of the Need Threat Questionnaire (NTQ) (Williams et al., 2000) was used after the experimental session."
+  }
+]

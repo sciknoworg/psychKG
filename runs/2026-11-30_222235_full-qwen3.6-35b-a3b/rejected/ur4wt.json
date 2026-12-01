@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.3
+    },
+    "record": {
+      "construct": "performance prediction probabilities",
+      "normalized_construct": null,
+      "measured_by": "percentage chance prediction",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "In this study, participants provided a percentage chance prediction for each of the ten contestants to score in the top-half on a new ten-item geography test."
+    }
+  }
+]

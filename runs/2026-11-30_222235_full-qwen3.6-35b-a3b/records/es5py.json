@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale (from \"I hate it!\" to \"I love it.\")",
+    "population": "50 people (39 females, 11 males; age: mean=27, stdev=5, min=19, max=40)",
+    "setting": "computer-based experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants responded to the question, \"How much do you like this item?\" using a horizontal slider scale to indicate their value rating for the item (from \"I hate it!\" to \"I love it.\", with \"I don't care.\" at the center of the scale)."
+  },
+  {
+    "construct": "certainty",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale (expanding a solid bar)",
+    "population": "50 people (39 females, 11 males; age: mean=27, stdev=5, min=19, max=40)",
+    "setting": "computer-based experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question, \"What degree of certainty do you have?\" by expanding a solid bar symmetrically around the cursor of the slider scale to indicate their uncertainty about the value rating they had just provided."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale (from \"Not at all\" to \"Absolutely\")",
+    "population": "50 people (39 females, 11 males; age: mean=27, stdev=5, min=19, max=40)",
+    "setting": "computer-based experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question, \"Are you sure about your choice?\" using a horizontal slider scale (from \"Not at all\" to \"Absolutely\"). This provided a subjective measure of choice confidence."
+  },
+  {
+    "construct": "mental effort",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale (from \"Not at all\" to \"Really a lot\")",
+    "population": "50 people (39 females, 11 males; age: mean=27, stdev=5, min=19, max=40)",
+    "setting": "computer-based experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants responded to the question, \"To what extent did you think about this choice?\" using a horizontal slider scale (from \"Not at all\" to \"Really a lot\"). This provided a subjective measure of mental effort expenditure to supplement the objective effort proxy of response time."
+  }
+]

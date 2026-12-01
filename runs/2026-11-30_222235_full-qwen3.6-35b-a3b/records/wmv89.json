@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "11-point confidence scale",
+    "population": "healthy volunteers",
+    "setting": "laboratory room in front of a computer screen",
+    "statistic": "z = 3.12, p = 0.002",
+    "reliability": null,
+    "justification": "In each individual trial, participants had to make a choice between two CS and subsequently indicated their choice confidence on a scale from 0 to 10 ( Figure 1B)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "healthy volunteers",
+    "setting": "laboratory room in front of a computer screen",
+    "statistic": "z = 0.64, p = 0.522",
+    "reliability": null,
+    "justification": "Before and after phase 2, a rating scale appeared in which participants rated the subjective value of each CS in the current block on a continuous scale."
+  }
+]

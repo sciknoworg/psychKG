@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "state loneliness",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Measures of self-reported state loneliness (0-100), social craving (0-100), boredom (0-100) and current affect (using the Positive and Negative Affect Schedule (PANAS 70 ) were also acquired at the beginning of the baseline session."
+  },
+  {
+    "construct": "reward seeking",
+    "normalized_construct": null,
+    "measured_by": "effort-based decision making (EBDM) task",
+    "population": "adolescents aged 16-19 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure reward seeking, we used an effort-based decision making (EBDM) task with three factors: reward (high/low), effort (high/low) and context (social/non-social)."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reinforcement and reversal learning (RL) task",
+    "population": "adolescents aged 16-19 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a probabilistic reinforcement and reversal learning (RL) task 29 to measure how isolation affects the ability to learn stimulus-reinforcement associations, and to reverse them, based on probabilistic feedback."
+  },
+  {
+    "construct": "neural reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "monetary incentive delay (MID) task",
+    "population": "adolescents aged 16-19 years",
+    "setting": "fMRI scan",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each participant underwent an fMRI scan at baseline, during which they carried out four runs of a monetary incentive delay (MID) task. This task is commonly used to study activity in the neural reward system 43 ."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Index (STAI)",
+    "population": "adolescents aged 16-19 years",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the beginning of the behavioural testing in the baseline session, participants completed self-report questionnaires assessing trait and state anxiety (the State Trait Anxiety Index (STAI 68 )) and depression (the Center for Epidemiological Studies Depression (CES-D) scale) 69 ."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Index (STAI)",
+    "population": "adolescents aged 16-19 years",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the beginning of the behavioural testing in the baseline session, participants completed self-report questionnaires assessing trait and state anxiety (the State Trait Anxiety Index (STAI 68 )) and depression (the Center for Epidemiological Studies Depression (CES-D) scale) 69 ."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiological Studies Depression (CES-D) scale",
+    "population": "adolescents aged 16-19 years",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the beginning of the behavioural testing in the baseline session, participants completed self-report questionnaires assessing trait and state anxiety (the State Trait Anxiety Index (STAI 68 )) and depression (the Center for Epidemiological Studies Depression (CES-D) scale) 69 ."
+  },
+  {
+    "construct": "chronic loneliness",
+    "normalized_construct": null,
+    "measured_by": "UCLA loneliness scale",
+    "population": "adolescents aged 16-19 years",
+    "setting": "online screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report exploratory analyses assessing interactions between individual differences in trait anxiety and depression, in addition to measures of chronic loneliness (UCLA loneliness scale 27 ) collected during the online screening, and the effects of our experimental manipulations in the SI."
+  },
+  {
+    "construct": "current affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "adolescents aged 16-19 years",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Measures of self-reported state loneliness (0-100), social craving (0-100), boredom (0-100) and current affect (using the Positive and Negative Affect Schedule (PANAS 70 ) were also acquired at the beginning of the baseline session."
+  }
+]

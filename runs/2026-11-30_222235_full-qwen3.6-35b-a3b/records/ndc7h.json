@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "affective state",
+    "normalized_construct": null,
+    "measured_by": "9 by 9 computerised self-report affect grid",
+    "population": "Thirty-nine students from the University of Bristol",
+    "setting": "computerised self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the start of the test block of each task and following every 10 subsequent trials (Fig. 5), participants were asked to report their current mood using a 9 by 9 computerised self-report affect grid [39,40]."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "judgement bias task",
+    "population": "Thirty-nine students from the University of Bristol",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we examined the relationships between reward and loss experience, affect, and decision-making in humans using a novel judgement bias task analysed with a novel computational model."
+  }
+]

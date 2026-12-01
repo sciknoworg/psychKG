@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "general anxiety",
+    "normalized_construct": null,
+    "measured_by": "Overall Anxiety Severity and Impairment Scale (OASIS)",
+    "population": "subjects based in the United States",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects completed a battery of questionnaires designed to measure attitudes towards the COVID-19 pandemic in addition to general anxiety in the past week, which was measured using the Overall Anxiety Severity and Impairment Scale (OASIS)."
+  },
+  {
+    "construct": "perceived threat, virus-related anxiety, and engagement in protective behaviors",
+    "normalized_construct": null,
+    "measured_by": "24-item questionnaire battery",
+    "population": "479 subjects",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "alpha value of 0.91 and an omega of 0.95",
+    "justification": "Subjects completed a battery of questions regarding perceived threat from the virus, virus-related anxiety, general anxiety, and engagement in protective behaviors, alongside various other items regarding responses to the pandemic. In order to reduce the dimensionality of this data and facilitate the examination of relationships with decision making variables, we initially selected 24 items that measured the constructs of interest and then used factor analysis to extract the latent structure of these measures and provide estimates of individuals' scores on these latent factors."
+  },
+  {
+    "construct": "risk aversion, loss aversion, and ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "simple gambling task",
+    "population": "479 subjects",
+    "setting": "online decision-making task",
+    "statistic": "t(478) = -6.77, p < .001; t(478) = 16.69, p < .001; t(478) = 14.40, p < .001",
+    "reliability": null,
+    "justification": "We measured aversion to loss, risk, and ambiguity using a simple gambling task, where subjects chose been options involving varying levels of these three variables (Figure 1, see Methods for a full description) with the aim of collecting points."
+  }
+]

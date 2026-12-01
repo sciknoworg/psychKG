@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "prosocial behavior",
+    "normalized_construct": null,
+    "measured_by": "economic game",
+    "population": "university students",
+    "setting": "Qualtrics Survey Software",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined the potential effects of time pressure (Study 1) and psychosocial stress (Study 2) on prosocial behavior using a newly developed economic game."
+  },
+  {
+    "construct": "subjective stress",
+    "normalized_construct": null,
+    "measured_by": "Subjective Ratings of Stress Scale (SRSS)",
+    "population": "university students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the Subjective Ratings of Stress Scale (SRSS). The SRSS is a four-item scale designed to measure an individual's subjective reports of stress after completing a task (Gaab, Rohleder, Nater, & Ehlert, 2005)."
+  }
+]

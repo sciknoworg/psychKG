@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Political Ideology",
+    "normalized_construct": null,
+    "measured_by": "Political Ideology Scale",
+    "population": "Indian nationals",
+    "setting": "online Qualtrics form",
+    "statistic": null,
+    "reliability": "ɑnorms =. 89, ɑheirarchies = .93, ɑeeconomic= .21",
+    "justification": "This scale measures the extent to which individuals identify with left and right ideologies across social (norms and hierarchies) and economic issues in India. As in the original construction, the first factor of social and cultural norms and the second factor of obedience in hierarchical authority had acceptable internal consistency scores (ɑnorms =. 89, ɑheirarchies = .93), but the economic ideology factor did not (ɑeeconomic= .21)."
+  },
+  {
+    "construct": "Moral Decision-Making",
+    "normalized_construct": null,
+    "measured_by": "Moral Decision-Making Tasks",
+    "population": "Indian nationals",
+    "setting": "online Qualtrics form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with modified versions of three dilemmas: Transplant, Fumes, and Burning Building (see Appendix B), along with a scale to measure to what degree they are willing to make a utilitarian (versus non utilitarian) choices (i.e., (1) $0 (I'd do it for free); (2) $10; (3) $100; 4$1000; (5) $10,000; (6) $100,000; (7) a million dollars; (8) never for any amount of money)."
+  },
+  {
+    "construct": "Empathetic Concern",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "Indian nationals",
+    "setting": "online Qualtrics form",
+    "statistic": null,
+    "reliability": "ɑ = .65, ɑ = .72, ɑ = .53",
+    "justification": "A 7-item measure from the longer Interpersonal Reactivity Index (IRI; Davis, 1980), rated on a scale of 1 (= does not describe me well) to 5 (= describes me well) was used to measure empathetic concern (ɑ = .65). It was further modified (Appendix C) to measure the extent of concern for out-group (ɑ = .72) and in-group members (ɑ = .53)."
+  },
+  {
+    "construct": "Social Desirability",
+    "normalized_construct": null,
+    "measured_by": "BIDR-16",
+    "population": "Indian nationals",
+    "setting": "online Qualtrics form",
+    "statistic": null,
+    "reliability": "ɑ = .70, ɑ = .55",
+    "justification": "(BIDR-16;Hart et al., 2015) This scale comprises a multi-dimensional 16 item social desirability measure, using a 7-point rating scale (ranging from 1 = 'Not True' to 7 = 'Very True'). It provides separate scores for two dimensions of social desirability-Self-Deceptive Enhancement (SDE; ɑ = .70) and Impression Management (IM; ɑ = .55)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Working memory task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder",
+    "setting": "smartphone-based monthly assessment",
+    "statistic": null,
+    "reliability": "test-retest reliability (27) of the working memory task from .36 to .64",
+    "justification": "Cognitive control was assessed with working memory (31) and a response inhibition task (32)."
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Inhibition Task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder",
+    "setting": "smartphone-based monthly assessment",
+    "statistic": null,
+    "reliability": "test-retest reliability (27) of the stop signal task from .51 to .70",
+    "justification": "Inhibition Task. Each trial ((32), Fig. 1). began with two fruits hanging at the top of a tree for one to three seconds (randomly selected from a uniform distribution)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Risk-taking task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder",
+    "setting": "smartphone-based monthly assessment",
+    "statistic": null,
+    "reliability": "test-retest reliability (27) of the win, loss and mixed condition of the risk-taking task from .65, .57, and .52 to .80, .73, and .75",
+    "justification": "Decision-making was tested with a risk-taking (33) and an informationsampling task (34)."
+  },
+  {
+    "construct": "information sampling",
+    "normalized_construct": null,
+    "measured_by": "Information sampling task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder",
+    "setting": "smartphone-based monthly assessment",
+    "statistic": null,
+    "reliability": "test-retest reliability (27) of the information sampling task from .78 to .91",
+    "justification": "Information sampling task. Participants were presented with four playing cards in rows of two and had to choose the row with the largest sum of card values ( 34"
+  },
+  {
+    "construct": "alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "EMA self-reports",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder",
+    "setting": "daily self-report via smartphone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "EMA self-reports. Every two days, participants were asked how much alcohol they consumed the day before and two days before ("
+  }
+]

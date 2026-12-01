@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "adoption of the intentional stance",
+    "normalized_construct": null,
+    "measured_by": "InStance Questionnaire (ISQ)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "laboratory",
+    "statistic": "F(1,40) = 4.554, p = .039",
+    "reliability": null,
+    "justification": "A recent study by Marchesi et al. [2] designed the InStance Questionnaire (ISQ), a novel tool to assess the adoption of the intentional stance towards social robots."
+  },
+  {
+    "construct": "expectations regarding robots' capabilities",
+    "normalized_construct": null,
+    "measured_by": "Frankenstein Syndrome Questionnaire (FSQ)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "laboratory",
+    "statistic": "F(1,39) = 8.202, p = .007, partial Eta squared .174",
+    "reliability": null,
+    "justification": "Perez-Osorio et al. [14] explored this alternative creating a questionnaire that evaluates the expectations of participants regarding iCub."
+  },
+  {
+    "construct": "negative attitudes towards robots",
+    "normalized_construct": null,
+    "measured_by": "Negative Attitude Towards Robots questionnaire (NARS)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "laboratory",
+    "statistic": "p > .124",
+    "reliability": null,
+    "justification": "Then, they completed the first group of items (17 out of the 34) from the InStance Questionnaire before the interaction (ISQ PRE), and the RobEx questionnaire [14], Frankenstein Syndrome Questionnaire, FSQ [16], the Negative Attitude Towards Robots questionnaire, NARS [17], and the Robotic Social Attributes Scale, RoSAS [18]."
+  },
+  {
+    "construct": "robot social attributes",
+    "normalized_construct": null,
+    "measured_by": "Robotic Social Attributes Scale (RoSAS)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "laboratory",
+    "statistic": "r(21) = .490, p = .024",
+    "reliability": null,
+    "justification": "Then, they completed the first group of items (17 out of the 34) from the InStance Questionnaire before the interaction (ISQ PRE), and the RobEx questionnaire [14], Frankenstein Syndrome Questionnaire, FSQ [16], the Negative Attitude Towards Robots questionnaire, NARS [17], and the Robotic Social Attributes Scale, RoSAS [18]."
+  },
+  {
+    "construct": "anthropomorphism",
+    "normalized_construct": null,
+    "measured_by": "Godspeed questionnaire",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "laboratory",
+    "statistic": "r(21) = .496, p = .022",
+    "reliability": null,
+    "justification": "After 40 trials, participants proceeded to complete the second half (17 items) from the InStance Questionnaire (ISQ POST), Godspeed questionnaire [19] and Big Five Inventory [20]."
+  },
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "laboratory",
+    "statistic": "r(21) = .436, p = .048",
+    "reliability": null,
+    "justification": "After 40 trials, participants proceeded to complete the second half (17 items) from the InStance Questionnaire (ISQ POST), Godspeed questionnaire [19] and Big Five Inventory [20]."
+  },
+  {
+    "construct": "expectations regarding robots",
+    "normalized_construct": null,
+    "measured_by": "RobEx questionnaire",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, they completed the first group of items (17 out of the 34) from the InStance Questionnaire before the interaction (ISQ PRE), and the RobEx questionnaire [14], Frankenstein Syndrome Questionnaire, FSQ [16], the Negative Attitude Towards Robots questionnaire, NARS [17], and the Robotic Social Attributes Scale, RoSAS [18]."
+  }
+]

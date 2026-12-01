@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "likelihood of coming to mind",
+    "normalized_construct": null,
+    "measured_by": "category instance generation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants recruited from MTurk (N = 123, M age = 38.0, SD age = 10.0, 62 females, 3 non-binary) were presented sequentially with each of 10 categories (zoo animals, holidays, jobs, kitchen appliances, chain restaurants, sports, vegetables, types of furniture, types of clothing, and breakfast foods) and asked to list 10 items in that category as they came to mind."
+  },
+  {
+    "construct": "feature relevance",
+    "normalized_construct": null,
+    "measured_by": "ease of response metric",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We take the ease of response to a feature to track the extent to which that feature is relevant to participants' encodings of category members, and so, from this point on, we will refer to the normalized ease of response to a feature simply as \"feature relevance.\""
+  },
+  {
+    "construct": "typicality",
+    "normalized_construct": null,
+    "measured_by": "typicality and goodness ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Critically, we also collected judgments of the typicality of each category member to investigate how these features relate to what comes to mind. In accordance with past work, we asked about typicality in two ways: the extent to which category members are typical of the category (Hampton & Gardiner, 1983;Janczura & Nelson, 1999;Rosch et al., 1976), and the extent to which category members are good members of the category (Mervis et al., 1976)."
+  },
+  {
+    "construct": "consideration set",
+    "normalized_construct": null,
+    "measured_by": "consideration set listing",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After answering, participants where then asked to list all the zoo animals they considered before making their decision, including the one they gave as their response, providing us with the \"consideration set\" employed in their decision making (Morris et al., 2021)."
+  },
+  {
+    "construct": "intrusions",
+    "normalized_construct": null,
+    "measured_by": "sliding scale rating",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, they were asked to rate the extent to which each of the options they considered had the desired feature. To illustrate, one participant who was asked to name the smallest zoo animal responded with \"armadillo,\" and reported having additionally considered a giraffe, a deer, and a badger. This participant was then asked to rate how small they think each of these zoo animals are on a sliding scale from \"not small\" to \"very small.\""
+  },
+  {
+    "construct": "feature description",
+    "normalized_construct": null,
+    "measured_by": "1-to-5 rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For most features, participants rated how well statements of the general form 'This [category member] [has this feature]' described the category member on a scale from 1 ('not well') to 5 ('very well'), e.g., a participant may have been asked to rate how well the sentence \"This zoo animal is dangerous\" described a zebra."
+  }
+]

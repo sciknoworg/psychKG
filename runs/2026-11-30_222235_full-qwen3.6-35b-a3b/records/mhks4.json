@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "beliefs about future wealth",
+    "normalized_construct": null,
+    "measured_by": "prediction task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": "Z = 22.48, p < .001",
+    "reliability": null,
+    "justification": "In the prediction task, participants were instructed that on each trial they would see a financial profile (described as assets and debt) that described their financial situation Their task was to predict the future value of their assets and debts one year from now."
+  },
+  {
+    "construct": "investment decisions",
+    "normalized_construct": null,
+    "measured_by": "investment decision task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": "mean choice proportion for the PLS account was 0.36 for the positive net worth profiles and 0.39 for the negative net worth profiles.",
+    "reliability": null,
+    "justification": "In the investment decision task, participants were presented with a profile and a choice between investing half of their assets in one of two different savings accounts."
+  },
+  {
+    "construct": "beliefs about future wealth",
+    "normalized_construct": null,
+    "measured_by": "cross-sectional survey",
+    "population": "nationally representative sample of participants",
+    "setting": "online cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure people's beliefs about their future wealth, we first told people to \"Think about your assets and debts at the beginning of January 2020 (prior to the COVID-19 outbreak in the US). Relative to that, what do you predict that your assets and debts will be in January 2021?\" After reading these instructions, participants reported the predicted change in their assets and debts on a 13 point scale"
+  },
+  {
+    "construct": "investment decisions",
+    "normalized_construct": null,
+    "measured_by": "hypothetical investment allocation task",
+    "population": "nationally representative sample of participants",
+    "setting": "online survey",
+    "statistic": "On average, people allocated about 41% of the $1000 to the stock market index (SD = 34%).",
+    "reliability": null,
+    "justification": "For this question, participants were told \"Imagine that you received $1,000 that you did not need to use right away. How much of this money would you invest in the US stock market (e.g., an index fund representing a broad stock market index) versus a bond earning 2% with certainty?\""
+  }
+]

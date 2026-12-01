@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.4
+    },
+    "record": {
+      "construct": "preferences for physical and cognitive effort",
+      "normalized_construct": null,
+      "measured_by": "Ring Task",
+      "population": "adults recruited from Amazon Mechanical Turk",
+      "setting": "online task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "To assess preferred effort allocations, we used a validated computational approach to measure social preferences with decomposed binary games known as the \"Ring Task\" 37,38 . In the original Ring Task, people make 24 decisions about how to allocate monetary payoffs between themselves and another person, which are then aggregated into a single score that represents one's relative preference for oneself versus the other person. We adapted this task to the domain of physical and cognitive effort preference for our research purposes."
+    }
+  }
+]

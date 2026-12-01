@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "exploration task",
+    "population": "children, adolescents, and adults (ages 8-27 years, N = 122)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, children, adolescents, and adults (ages 8-27 years, N = 122) completed an adapted version of a recently developed value-guided decision-making task (Cockburn et al., 2022) that decouples novelty and uncertainty."
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "surprise memory test",
+    "population": "children, adolescents, and adults (ages 8-27 years, N = 122)",
+    "setting": null,
+    "statistic": "Mean = .25; SE = .01; t(119) = 4.02, p < .001",
+    "reliability": null,
+    "justification": "After the exploration task, participants completed a surprise memory test in which they were shown each of the ten creatures, one at a time, and asked to select its favorite hiding spot from an array of five options."
+  },
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence",
+    "population": "children, adolescents, and adults (ages 8-27 years, N = 122)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the exploration task and memory test, participants were administered the vocabulary and matrix reasoning subtests of the Wechsler Abbreviated Scale of Intelligence (Wechsler, 2011)."
+  }
+]

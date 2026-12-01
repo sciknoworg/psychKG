@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "boredom",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block, participants were asked two self-report questions for each task they had seen in the previous block: \"how mentally demanding was the [task type] deck?\" and \"how boring was the [task type] deck?\". Ratings were obtained on a 7-point Likert scale, with 1 indicating low demand or boredom, and 7 indicating the highest level of demand or boredom."
+  },
+  {
+    "construct": "mental demand",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block, participants were asked two self-report questions for each task they had seen in the previous block: \"how mentally demanding was the [task type] deck?\" and \"how boring was the [task type] deck?\". Ratings were obtained on a 7-point Likert scale, with 1 indicating low demand or boredom, and 7 indicating the highest level of demand or boredom."
+  },
+  {
+    "construct": "choice preference",
+    "normalized_construct": null,
+    "measured_by": "demand-selection task",
+    "population": "undergraduate students",
+    "setting": "online and laboratory settings",
+    "statistic": "βlab = .938, p < 0.001, OR = 2.55; 95% CI: [2.30, 2.84]",
+    "reliability": null,
+    "justification": "The experiment consisted of six blocks, each of which contained 10 repeated choices between the two tasks on offer."
+  },
+  {
+    "construct": "task accuracy",
+    "normalized_construct": null,
+    "measured_by": "Add-1 and Add-3 tasks",
+    "population": "undergraduate students",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We calculated accuracy on a per trial basis with participants required to get all four numbers correct in their response on the Add-1 and Add-3 tasks."
+  }
+]

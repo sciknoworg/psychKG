@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "trait impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "healthy older adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Barratt Impulsiveness Scale (BIS-11; 47) was administered to assess participants' degree of trait impulsivity. The scale is a self-report questionnaire, consisting of 30 statements that participants rate on a 4-point Likert scale (\"never\" to \"almost always\")."
+  },
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "digit span",
+    "population": "healthy older adults",
+    "setting": "neuropsychological test",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Baseline working memory capacity was assessed with the digit span (58) at the end of both experimental sessions. The digit span consists of two parts: forward and backward digit span."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition Scale",
+    "population": "healthy older adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The self-report Need for Cognition Scale (47,48) was administered to investigate participants' tendency (trait) to engage in effortful tasks. The scale consists of 18 statements, which participants rate on a 5-point Likert scale (\"extremely uncharacteristic of me\" to \"extremely characteristic of me\")."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "Bond and Lader Visual Analogue Scales",
+    "population": "healthy older adults",
+    "setting": "self-report assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the same time points, participants' mood was assessed using the Bond and Lader Visual Analogue Scales (calmness, contentedness, alertness; 63)."
+  },
+  {
+    "construct": "subjective value of cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "cognitive effort discounting task (COGED)",
+    "population": "healthy older adults",
+    "setting": "behavioral lab",
+    "statistic": "tyrosine did not significantly increase overall valuation of the N-back task (drug: F(1, 28) = 0.15, p = 0.699)",
+    "reliability": null,
+    "justification": "Here we employed a cognitive effort discounting task (COGED) that enabled us to explicitly quantify the value of cognitive control (16) and its modulation by a catecholamine challenge."
+  },
+  {
+    "construct": "working memory performance",
+    "normalized_construct": null,
+    "measured_by": "N-back task",
+    "population": "healthy older adults",
+    "setting": "behavioral lab",
+    "statistic": "d' decreased as a linear function of N-back levels (level effect: F(1, 25) = 129.45, p < 0.001; Figure 3A), while response times increased (level effect: F(1, 25) = 20.99, p < 0.001; Figure 3B).",
+    "reliability": null,
+    "justification": "The N-back task was used to expose participants to different levels of working memory load. To assess whether performance on the N-back task was sensitive to the load manipulation, we analyzed performance measures: response times and signal detection d' as a measure of sensitivity to targets corrected for the propensity to make a target response (false alarms)."
+  },
+  {
+    "construct": "perceived task difficulty and effort",
+    "normalized_construct": null,
+    "measured_by": "self-report N-back questionnaire",
+    "population": "healthy older adults",
+    "setting": "self-report questionnaire",
+    "statistic": "subjective ratings of perceived difficulty and effort increased as a function of N-back level, evidenced by a main effect of level on difficulty (F(3,81) = 136.3, p < 0.001) and effort (F(3,81) = 69.6, p < 0.001) rating.",
+    "reliability": null,
+    "justification": "Additionally, after each level of N-back experience, participants completed a self-report questionnaire reflecting on their task experience (see Supplemental Material 3). Participants indicated on a Likert scale from 1 to 10 how difficult and effortful they perceived the task and, for higher levels, how effortful the level was compared with level 1."
+  }
+]

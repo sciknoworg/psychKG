@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "credit assignment precision",
+    "normalized_construct": null,
+    "measured_by": "credit assignment RL algorithm",
+    "population": "adults (N = 28)",
+    "setting": "fMRI scanner",
+    "statistic": "trust task mean CA estimate = 0.74; bandit task mean CA estimate = 0.54; F = 10.67, p = .002",
+    "reliability": null,
+    "justification": "In particular, we developed a credit assignment model which evaluates credit assignment precision along a continuum of perfect credit assignment (i.e., outcomes are correctly attributed to specific partner/bandit stimuli) to complete credit spreading across stimuli (i.e., outcomes are incorrectly attributed to a global state representing all partners/bandits)."
+  },
+  {
+    "construct": "state representations",
+    "normalized_construct": null,
+    "measured_by": "functional neuroimaging (fMRI) and representational similarity analysis (RSA)",
+    "population": "adults (N = 28)",
+    "setting": "fMRI scanner",
+    "statistic": "trust task mean b = 0.019; bandit task mean b = 0.012; t = -3.64, p < .001",
+    "reliability": null,
+    "justification": "Using a whole brain searchlight, we extracted single trial coefficients of the neural pattern on each trial and for each stimulus to create a neural representational dissimilarity matrix (RDM), separately for choice and feedback ( Fig. 4A; see Methods)."
+  },
+  {
+    "construct": "investment",
+    "normalized_construct": null,
+    "measured_by": "Trust Game and matched bandit task",
+    "population": "adults (N = 28)",
+    "setting": "fMRI scanner",
+    "statistic": "mean social investment: $7.12; mean bandit investment: $6.43; t = -3.57, p < .001",
+    "reliability": null,
+    "justification": "Participants made a series of monetary decisions with partners and bandits that varied in their reward rate ( Fig. 1, A to D) and could optimize their earnings by investing the full $10 with the high return stimulus and investing $0 with the low return stimulus."
+  }
+]

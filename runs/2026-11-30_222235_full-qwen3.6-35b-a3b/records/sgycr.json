@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "visual working memory performance",
+    "normalized_construct": null,
+    "measured_by": "copying task",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 0.65; SE = 0.12; z-value = 5.42; p < 0.001",
+    "reliability": null,
+    "justification": "Here, we ask how visual memories build up over self-paced viewing times, and how they 1 decay over self-paced delays, in a task that naturally engages VWM. We employed a copying task, in which participants were tasked to recreate an \"example\" arrangement of items in an adjacent empty \"workspace\"."
+  },
+  {
+    "construct": "precision of reports",
+    "normalized_construct": null,
+    "measured_by": "continuous color report task",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 1.29; 95% Cred. Int. = [0.73,2.29]; BF incl = 2.49 × 10 7",
+    "reliability": null,
+    "justification": "The dependent variable was the precision of the reports on the color wheel. Precision was computed as the reciprocal of the circular standard deviation, minus the expected value if all responses would be purely random (Bays et al., 2011)."
+  }
+]

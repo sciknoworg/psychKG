@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "defendant dangerousness",
+    "normalized_construct": null,
+    "measured_by": "four-item rating scale",
+    "population": "mTurk workers (n = 100) over the age of 18",
+    "setting": "hypothetical grand jury experience",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each one, the participants rated their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The defendant seems dangerous, the defendant is likely guilty, there is enough evidence to go to trial, and the prosecutor would have a good case."
+  },
+  {
+    "construct": "defendant guilt",
+    "normalized_construct": null,
+    "measured_by": "four-item rating scale",
+    "population": "mTurk workers (n = 100) over the age of 18",
+    "setting": "hypothetical grand jury experience",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each one, the participants rated their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The defendant seems dangerous, the defendant is likely guilty, there is enough evidence to go to trial, and the prosecutor would have a good case."
+  },
+  {
+    "construct": "sufficient evidence for trial",
+    "normalized_construct": null,
+    "measured_by": "four-item rating scale",
+    "population": "mTurk workers (n = 100) over the age of 18",
+    "setting": "hypothetical grand jury experience",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each one, the participants rated their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The defendant seems dangerous, the defendant is likely guilty, there is enough evidence to go to trial, and the prosecutor would have a good case."
+  },
+  {
+    "construct": "prosecutor case strength",
+    "normalized_construct": null,
+    "measured_by": "four-item rating scale",
+    "population": "mTurk workers (n = 100) over the age of 18",
+    "setting": "hypothetical grand jury experience",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each one, the participants rated their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The defendant seems dangerous, the defendant is likely guilty, there is enough evidence to go to trial, and the prosecutor would have a good case."
+  },
+  {
+    "construct": "prisoner reformation",
+    "normalized_construct": null,
+    "measured_by": "four-item rating scale",
+    "population": "mTurk workers (n = 100) over the age of 18",
+    "setting": "hypothetical parole board setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each case, the participants were asked to rate their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The prisoner does not seem reformed, the prisoner would be a threat to society, the prisoner does not seem repentant, and the board should not grant parole."
+  },
+  {
+    "construct": "threat to society",
+    "normalized_construct": null,
+    "measured_by": "four-item rating scale",
+    "population": "mTurk workers (n = 100) over the age of 18",
+    "setting": "hypothetical parole board setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each case, the participants were asked to rate their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The prisoner does not seem reformed, the prisoner would be a threat to society, the prisoner does not seem repentant, and the board should not grant parole."
+  },
+  {
+    "construct": "prisoner repentance",
+    "normalized_construct": null,
+    "measured_by": "four-item rating scale",
+    "population": "mTurk workers (n = 100) over the age of 18",
+    "setting": "hypothetical parole board setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each case, the participants were asked to rate their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The prisoner does not seem reformed, the prisoner would be a threat to society, the prisoner does not seem repentant, and the board should not grant parole."
+  },
+  {
+    "construct": "parole recommendation",
+    "normalized_construct": null,
+    "measured_by": "four-item rating scale",
+    "population": "mTurk workers (n = 100) over the age of 18",
+    "setting": "hypothetical parole board setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each case, the participants were asked to rate their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The prisoner does not seem reformed, the prisoner would be a threat to society, the prisoner does not seem repentant, and the board should not grant parole."
+  }
+]

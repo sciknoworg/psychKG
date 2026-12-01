@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "Ten Item Personality Inventory",
+    "population": "319 participants representative of the US age, gender, and race distribution",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the following questionnaires to measure psychographic features of our participants: Ten Item Personality Inventory (Gosling et al., 2003), Domain-Specific Risk-Taking Scale (Weber et al., 2002), Barratt Impulsiveness Scale (Patton et al., 1995), Self-Report Altruism Scale (Rushton et al., 1981), Grit Scale (Duckworth et al., 2009), Satisfaction With Life Scale (Arrindell et al., 1999), and Maximization Scale short (Nenkov et al., 2008)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking Scale",
+    "population": "319 participants representative of the US age, gender, and race distribution",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the following questionnaires to measure psychographic features of our participants: Ten Item Personality Inventory (Gosling et al., 2003), Domain-Specific Risk-Taking Scale (Weber et al., 2002), Barratt Impulsiveness Scale (Patton et al., 1995), Self-Report Altruism Scale (Rushton et al., 1981), Grit Scale (Duckworth et al., 2009), Satisfaction With Life Scale (Arrindell et al., 1999), and Maximization Scale short (Nenkov et al., 2008)."
+  },
+  {
+    "construct": "impulsiveness",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale",
+    "population": "319 participants representative of the US age, gender, and race distribution",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the following questionnaires to measure psychographic features of our participants: Ten Item Personality Inventory (Gosling et al., 2003), Domain-Specific Risk-Taking Scale (Weber et al., 2002), Barratt Impulsiveness Scale (Patton et al., 1995), Self-Report Altruism Scale (Rushton et al., 1981), Grit Scale (Duckworth et al., 2009), Satisfaction With Life Scale (Arrindell et al., 1999), and Maximization Scale short (Nenkov et al., 2008)."
+  },
+  {
+    "construct": "altruism",
+    "normalized_construct": null,
+    "measured_by": "Self-Report Altruism Scale",
+    "population": "319 participants representative of the US age, gender, and race distribution",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the following questionnaires to measure psychographic features of our participants: Ten Item Personality Inventory (Gosling et al., 2003), Domain-Specific Risk-Taking Scale (Weber et al., 2002), Barratt Impulsiveness Scale (Patton et al., 1995), Self-Report Altruism Scale (Rushton et al., 1981), Grit Scale (Duckworth et al., 2009), Satisfaction With Life Scale (Arrindell et al., 1999), and Maximization Scale short (Nenkov et al., 2008)."
+  },
+  {
+    "construct": "grit",
+    "normalized_construct": null,
+    "measured_by": "Grit Scale",
+    "population": "319 participants representative of the US age, gender, and race distribution",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the following questionnaires to measure psychographic features of our participants: Ten Item Personality Inventory (Gosling et al., 2003), Domain-Specific Risk-Taking Scale (Weber et al., 2002), Barratt Impulsiveness Scale (Patton et al., 1995), Self-Report Altruism Scale (Rushton et al., 1981), Grit Scale (Duckworth et al., 2009), Satisfaction With Life Scale (Arrindell et al., 1999), and Maximization Scale short (Nenkov et al., 2008)."
+  },
+  {
+    "construct": "satisfaction with life",
+    "normalized_construct": null,
+    "measured_by": "Satisfaction With Life Scale",
+    "population": "319 participants representative of the US age, gender, and race distribution",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the following questionnaires to measure psychographic features of our participants: Ten Item Personality Inventory (Gosling et al., 2003), Domain-Specific Risk-Taking Scale (Weber et al., 2002), Barratt Impulsiveness Scale (Patton et al., 1995), Self-Report Altruism Scale (Rushton et al., 1981), Grit Scale (Duckworth et al., 2009), Satisfaction With Life Scale (Arrindell et al., 1999), and Maximization Scale short (Nenkov et al., 2008)."
+  },
+  {
+    "construct": "maximization",
+    "normalized_construct": null,
+    "measured_by": "Maximization Scale short",
+    "population": "319 participants representative of the US age, gender, and race distribution",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the following questionnaires to measure psychographic features of our participants: Ten Item Personality Inventory (Gosling et al., 2003), Domain-Specific Risk-Taking Scale (Weber et al., 2002), Barratt Impulsiveness Scale (Patton et al., 1995), Self-Report Altruism Scale (Rushton et al., 1981), Grit Scale (Duckworth et al., 2009), Satisfaction With Life Scale (Arrindell et al., 1999), and Maximization Scale short (Nenkov et al., 2008)."
+  },
+  {
+    "construct": "behavioral propensity",
+    "normalized_construct": null,
+    "measured_by": "Likert scale",
+    "population": "319 participants representative of the US age, gender, and race distribution",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated how much they agreed with the given statement on a Likert scale from 1 (strongly disagree) to 7 (strongly agree)."
+  }
+]

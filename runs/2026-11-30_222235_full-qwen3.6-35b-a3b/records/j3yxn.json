@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "choice anxiety",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": "22 participants",
+    "setting": "computerized task",
+    "statistic": "β = 0.22, t(20.9) = 4.99, p < 0.001",
+    "reliability": null,
+    "justification": "In Phase 3, participants viewed each choice set again and rated each of the following in separate blocks: (1) how stressed/anxious they had felt when facing each set, (2) how confident they were with the choice they had made, and (3) how much they liked the set as a whole. Each of these experiences was rated on a 5-point scale."
+  },
+  {
+    "construct": "choice anxiety",
+    "normalized_construct": null,
+    "measured_by": "fMRI",
+    "population": "30 participants",
+    "setting": "fMRI scanner",
+    "statistic": "β = 0.14, t(137.9) = 5.09, p < 0.001",
+    "reliability": null,
+    "justification": "We next tested for neural correlates of these anxiety ratings in an a priori network previously implicated in choice anxiety (comprising regions in dACC and AI; Figure 5 inset). Activity in these regions during the choice period was positively correlated with anxiety."
+  },
+  {
+    "construct": "item liking",
+    "normalized_construct": null,
+    "measured_by": "computerized visual analog liking scale",
+    "population": "22 participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They evaluated each product on a computerized visual analog liking scale, anchored at 0 ('not at all') and 10 ('a great deal')."
+  },
+  {
+    "construct": "willingness to pay",
+    "normalized_construct": null,
+    "measured_by": "willingness to pay (WTP) procedure",
+    "population": "19 participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Phase 4 evaluation consisted of indicating their willingness to pay (WTP) for each item. Participants were asked to imagine that each trial was an independent event in which they had $20.00 to spend."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "risk and benefit sensitivity",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice task",
+    "population": "425 participants recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "OR = 0.79, 95% CI [0.75, 0.82], p < 0.001",
+    "reliability": null,
+    "justification": "We used a two-alternative forced choice task to measure individuals' sensitivity to risks and benefits when serving as a physician hypothetically deciding whether to recommend a treatment for cognitive dysfunction."
+  }
+]

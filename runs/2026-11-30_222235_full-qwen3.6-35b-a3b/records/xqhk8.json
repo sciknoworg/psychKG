@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "memorability",
+    "normalized_construct": null,
+    "measured_by": "continuous recognition task",
+    "population": "199 participants (35% women, ages ranging between 18-35)",
+    "setting": "online experiment",
+    "statistic": "median of 0.48",
+    "reliability": "ρ = 0.29, p < 0.001",
+    "justification": "To measure each food item's memorability score, participants engaged in a continuous recognition task where they identified repeats amongst a stream of food images."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "0 to 10 preference rating scale",
+    "population": "44 participants (30% women, ages ranging between 21-42)",
+    "setting": "online experiment",
+    "statistic": "r(136) = 0.15, p = 0.07",
+    "reliability": null,
+    "justification": "Participants were asked to rate all 138 food stimuli on a scale from 0 to 10 for how much they would prefer to eat that food today. A score of 0 indicated they did not want to eat that food at all, while 10 indicated that they most strongly preferred to eat that food."
+  },
+  {
+    "construct": "choice preference",
+    "normalized_construct": null,
+    "measured_by": "value-based choice task",
+    "population": "44 participants (30% women, ages ranging between 21-42)",
+    "setting": "online experiment",
+    "statistic": "Odds Ratio (OR) = 3.57, 95% Confidence Interval (CI) = 2.88 -4.43, p < .001",
+    "reliability": null,
+    "justification": "In the choice phase, two food items appeared on the screen, placed to the left and right of a central fixation point. Participants were instructed to choose one item per trial by pressing one of two keys on their keyboard; they pressed the 'j' key to select the item on the left and the 'k' key to select the item on the right."
+  },
+  {
+    "construct": "stimulus representativeness",
+    "normalized_construct": null,
+    "measured_by": "representativeness task",
+    "population": "40 participants (48% women, ages ranging between 22-39)",
+    "setting": "online experiment",
+    "statistic": "M = 6.9, SD = 1.23",
+    "reliability": null,
+    "justification": "Participants were instructed to rate how much the image on the screen matched the food they depicted in their mind. They rated each image on a scale from 0 to 10, with 0 being 'does not match all' and 10 being 'perfect match' ( Figure 4A)."
+  }
+]

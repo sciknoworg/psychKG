@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Modality switching costs",
+    "normalized_construct": null,
+    "measured_by": "concept-property verification task",
+    "population": "native speakers of English",
+    "setting": "computer task",
+    "statistic": "The grand mean of RT was 805ms (SD = 255ms) across all three target modalities.",
+    "reliability": null,
+    "justification": "Participants will read pairs of concepts (nouns) and properties (adjectives), such as SUN -bright, and decide whether the property is usually true for the concept."
+  },
+  {
+    "construct": "Modality switching costs",
+    "normalized_construct": null,
+    "measured_by": "128-channel EEG net",
+    "population": "native speakers of English",
+    "setting": "laboratory task",
+    "statistic": "The mean BF across the scalp for the model with linguistic switch in Step 2 (i.e., without interaction) was 0.004 (SD = 0.003)",
+    "reliability": null,
+    "justification": "In this experiment, we studied the ERP of modality switching costs in a 1000ms epoch across the whole scalp."
+  }
+]

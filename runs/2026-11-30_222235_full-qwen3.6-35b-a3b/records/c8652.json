@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "lexical access",
+    "normalized_construct": null,
+    "measured_by": "visual lexical decision task",
+    "population": "Hungarian native speakers",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We ran a visual lexical decision task online with Hungarian native speakers. Participants responded to 250 trials of written stimuli presented in random order."
+  },
+  {
+    "construct": "vocabulary size",
+    "normalized_construct": null,
+    "measured_by": "novel calibrated measure",
+    "population": "Hungarian native speakers",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participant vocabulary size was established as follows. Each participant responded to non-words and real words. As described above, real words were distributed across pre-established familiarity bins (from 1, least familiar, to 50, most familiar)."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "simple visual task",
+    "population": "119 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two processing speed measures, one from a simple visual task (detecting the image of a polka-dot ball on the screen) and a visual decision task (judging whether two visual grating plots have the same orientation)."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "visual decision task",
+    "population": "119 participants",
+    "setting": "online",
+    "statistic": "est = .27",
+    "reliability": null,
+    "justification": "We used two processing speed measures, one from a simple visual task (detecting the image of a polka-dot ball on the screen) and a visual decision task (judging whether two visual grating plots have the same orientation)."
+  },
+  {
+    "construct": "word familiarity",
+    "normalized_construct": null,
+    "measured_by": "pilot experiment ratings",
+    "population": "400 participants",
+    "setting": "pilot experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Word familiarity ranged from a score of 1 (highly unfamiliar, examples: diffamál 'to slander', krakéler 'roisterer') to 50 (highly familiar, examples: pohár 'glass', extrém 'extreme'). It was established based on the pilot experiment."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "election attitudes",
+    "normalized_construct": null,
+    "measured_by": "7-point scale from 1 (\"very good news\") to 7 (\"very bad news\")",
+    "population": "225 valid AMT participants",
+    "setting": null,
+    "statistic": "Mchance-forecast-display = 1.76 vs. Mmargin-forecast-display = 1.38, d = 0.32, t(223) = 2.41, p = .017",
+    "reliability": null,
+    "justification": "Participants were asked to assess their opinions of the current predictions on a scale from 1 (\"very good news\") to 7 (\"very bad news\"), along with several other questions (see Appendix)."
+  },
+  {
+    "construct": "belief estimates",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "1,163 Amazon Mechanical Turk (AMT) workers",
+    "setting": null,
+    "statistic": "60.5% estimated share for Clinton vs. 52.6% actual share, d = 0.58, t(575) = 13.91, p < .001",
+    "reliability": null,
+    "justification": "In the margin-forecast-display condition, they saw the predicted vote-margin for both candidates and were asked to estimate the corresponding chance forecast for each candidate. In the chance-forecast-display condition, they saw the probability of each candidate winning and were asked to estimate the corresponding margin forecast for each candidate."
+  },
+  {
+    "construct": "willingness to bet",
+    "normalized_construct": null,
+    "measured_by": "incentive-compatible betting task",
+    "population": "387 valid AMT participants",
+    "setting": null,
+    "statistic": "Mchance-forecast-display = $3.03 vs. Mmargin-forecast-display = $2.62, d = .22, t(369) = 2.15, p = .033",
+    "reliability": null,
+    "justification": "Before finding out if they had won, they could choose to bet as much of the potential $5 as they wished on the team more likely to win (Raptors) and keep the remainder. Their bets would pay off $3 for each $1 bet on the winning team, but they would lose the money if they bet on the losing team. Participants then allocated the $5 between betting on the team predicted to win and not betting."
+  },
+  {
+    "construct": "statistical inferences",
+    "normalized_construct": null,
+    "measured_by": "incentive-compatible estimation task in a statistical scenario",
+    "population": "245 valid AMT participants",
+    "setting": null,
+    "statistic": "Mestimated = 64.60 vs. Mactual = 83.75, d = 1.26, t(105) = 12.99, p < .001",
+    "reliability": null,
+    "justification": "In the chance-forecast-display condition, they were shown the chance forecast (the probability of more red than green marbles) for each of the four samples and estimated the corresponding margin forecasts. In the margin-forecast-display condition, participants were shown the margin forecasts (how many more red than green marbles were expected) for each of the four samples and then estimated the corresponding chance forecasts."
+  },
+  {
+    "construct": "voting intention",
+    "normalized_construct": null,
+    "measured_by": "self-report scale",
+    "population": "225 valid AMT participants",
+    "setting": null,
+    "statistic": "Mchance-forecast-display = 4.20 vs. Mmargin-forecast-display = 4.46, t(223) = 1.47, d = -0.20, p = .143",
+    "reliability": null,
+    "justification": "Forecast format yielded only a non-significant difference in the self-reported likelihood of voting (Study 1: Mchance-forecast-display = 4.20 vs. Mmargin-forecast-display = 4.46, t(223) = 1.47, d = -0.20, p = .143)"
+  }
+]

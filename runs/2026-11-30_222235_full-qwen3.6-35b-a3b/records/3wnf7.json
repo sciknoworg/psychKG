@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "desirability to consume",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "healthy young volunteers",
+    "setting": "rating phase",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first part of the experiment, participants (n=33) were presented with single food items and asked to indicate on a continuous rating scale their desirability to consume the presented item at the end of the experiment, rating phase 1 (Fig. 1a)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "healthy young volunteers",
+    "setting": "after each choice",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each choice, participants indicated their confidence in their decision on a continuous rating scale. We informed participants that the leftmost side of the confidence rating scale means \"Not at all\" confident and the rightmost side means \"Totally\" confident."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "incentive-compatible choices",
+    "population": "healthy young volunteers",
+    "setting": "choice task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate this, the same participants underwent a series of incentive-compatible choices in which they selected from pairs of the previously rated food items the one item they preferred to eat (Fig. 1a)."
+  },
+  {
+    "construct": "attentional effort",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 Plus eyetracker",
+    "population": "healthy young volunteers",
+    "setting": "choice task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants eye movements were recorded throughout the choice task at 1,000 Hz with an EyeLink 1000 Plus eyetracker (SR Research)."
+  }
+]

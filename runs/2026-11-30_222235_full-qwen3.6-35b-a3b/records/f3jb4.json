@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "credit deservingness",
+    "normalized_construct": null,
+    "measured_by": "three-item measure",
+    "population": null,
+    "setting": null,
+    "statistic": "a × b = -6.33, SE = 1.22, 95% CI = [-8.81, -4.05], p < .001",
+    "reliability": "α = 0.94",
+    "justification": "A reliability analysis showed high reliability for the three items (α = 0.94, average inter-item correlation = 0.85), suggesting that the mediator items were highly consistent in measuring the construct of credit deservingness."
+  },
+  {
+    "construct": "worker compensation",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": null,
+    "setting": null,
+    "statistic": "M = $33, SD = $14",
+    "reliability": null,
+    "justification": "Participants determined their hypothetical compensation for the graphic designer on a 101-point slider scale from $0 to $100 with $1 increments (and the slider button initially anchored at $0)."
+  },
+  {
+    "construct": "worker compensation",
+    "normalized_construct": null,
+    "measured_by": "ternary choice measure",
+    "population": null,
+    "setting": null,
+    "statistic": "χ 2 (1) = 23.81, p < .001",
+    "reliability": null,
+    "justification": "participants answered the dependent measure with three choices: \"Assuming that the current level of productivity [driven by the AI tools (this phrase was added only in the AI condition)] can be sustained next year, would you adjust the compensation for the [full-time / part-time] employees? That is, would you increase or decrease the compensation, or keep it the same? (Decrease the compensation / Keep the compensation the same / Increase the compensation).\""
+  },
+  {
+    "construct": "worker compensation",
+    "normalized_construct": null,
+    "measured_by": "numeric entry",
+    "population": null,
+    "setting": null,
+    "statistic": "M = $0.35, SD = $0.21",
+    "reliability": null,
+    "justification": "each manager decided the amount of bonus to give to each worker by entering a number between 0 and 100 (representing $1.00 or 100 cents) in each of four text boxes"
+  }
+]

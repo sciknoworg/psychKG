@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "fear of negative evaluation",
+    "normalized_construct": null,
+    "measured_by": "Bfne-II questionnaire",
+    "population": "players",
+    "setting": "online platform",
+    "statistic": "no significant correlation between the Mb and MF control, w parameter and social anxiety score",
+    "reliability": null,
+    "justification": "Our participants played the game while their performance was being observed and evaluated by their teammate who had the observer role; therefore, we asked all players to fill the Bfne-II questionnaire (a brief fear of negative evaluation questionnaire [45]) on an online platform."
+  },
+  {
+    "construct": "model-based and model-free learning control",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "healthy individuals",
+    "setting": "conference room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The players completed a two-step task designed by Kool, Cushman, & Gershman, 2016, [37]. This paradigm allowed us to distinguish the MB and MF behaviour among subjects."
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "self-control behavior",
+    "normalized_construct": null,
+    "measured_by": "time-allocation decision-making task",
+    "population": "participants in three studies",
+    "setting": "online survey and task via Qualtrics and Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The present research operationalizes self-control behavior as the choice between tasks consistent with one's long-term goals and tasks that present short-term temptation. We examine this question in the context of time-allocation choices between a goal-relevant, effortful task and a goal-irrelevant, entertaining task."
+  },
+  {
+    "construct": "relational obligation",
+    "normalized_construct": null,
+    "measured_by": "relationship assessment items",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that across all three conditions, moral obligation and concern about letting the individual down were positively and significantly correlated (Financial: r = .51, p < .001; Social: r = .71, p < .001; Celebrity: r = .46, p < .001). We combined these variables to create a composite variable termed relational obligation (Table 1)."
+  },
+  {
+    "construct": "social desirability",
+    "normalized_construct": null,
+    "measured_by": "Social Desirability Scale",
+    "population": "participants in Studies 2 and 3",
+    "setting": "self-report survey",
+    "statistic": "b = .24, se = .10, z = 2.5, OR = 1.27, p = .01",
+    "reliability": null,
+    "justification": "In addition, to more directly examine any association between demand and prior results, we also included the Social Desirability Scale (Fischer and Fick, 1993)."
+  },
+  {
+    "construct": "impulsiveness",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS)",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all three studies we collected measures of individual differences in self-regulation. These included the Barratt Impulsiveness Scale (BIS), the Difficulty with Emotion Regulation Scale (DERS), the Considerations of Future Consequences Scale (CFC), the Domain Specific Risk-Taking Scale (DOSPERT), the Interpersonal Reactivity Index (IRI), the Three-Factor Eating Questionnaire (TFEQ), and indications of both academic (AES) and general self-efficacy (GES)."
+  },
+  {
+    "construct": "emotion regulation difficulty",
+    "normalized_construct": null,
+    "measured_by": "Difficulty with Emotion Regulation Scale (DERS)",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all three studies we collected measures of individual differences in self-regulation. These included the Barratt Impulsiveness Scale (BIS), the Difficulty with Emotion Regulation Scale (DERS), the Considerations of Future Consequences Scale (CFC), the Domain Specific Risk-Taking Scale (DOSPERT), the Interpersonal Reactivity Index (IRI), the Three-Factor Eating Questionnaire (TFEQ), and indications of both academic (AES) and general self-efficacy (GES)."
+  },
+  {
+    "construct": "future consequences consideration",
+    "normalized_construct": null,
+    "measured_by": "Considerations of Future Consequences Scale (CFC)",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all three studies we collected measures of individual differences in self-regulation. These included the Barratt Impulsiveness Scale (BIS), the Difficulty with Emotion Regulation Scale (DERS), the Considerations of Future Consequences Scale (CFC), the Domain Specific Risk-Taking Scale (DOSPERT), the Interpersonal Reactivity Index (IRI), the Three-Factor Eating Questionnaire (TFEQ), and indications of both academic (AES) and general self-efficacy (GES)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all three studies we collected measures of individual differences in self-regulation. These included the Barratt Impulsiveness Scale (BIS), the Difficulty with Emotion Regulation Scale (DERS), the Considerations of Future Consequences Scale (CFC), the Domain Specific Risk-Taking Scale (DOSPERT), the Interpersonal Reactivity Index (IRI), the Three-Factor Eating Questionnaire (TFEQ), and indications of both academic (AES) and general self-efficacy (GES)."
+  },
+  {
+    "construct": "interpersonal reactivity",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI)",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all three studies we collected measures of individual differences in self-regulation. These included the Barratt Impulsiveness Scale (BIS), the Difficulty with Emotion Regulation Scale (DERS), the Considerations of Future Consequences Scale (CFC), the Domain Specific Risk-Taking Scale (DOSPERT), the Interpersonal Reactivity Index (IRI), the Three-Factor Eating Questionnaire (TFEQ), and indications of both academic (AES) and general self-efficacy (GES)."
+  },
+  {
+    "construct": "eating behavior",
+    "normalized_construct": null,
+    "measured_by": "Three-Factor Eating Questionnaire (TFEQ)",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all three studies we collected measures of individual differences in self-regulation. These included the Barratt Impulsiveness Scale (BIS), the Difficulty with Emotion Regulation Scale (DERS), the Considerations of Future Consequences Scale (CFC), the Domain Specific Risk-Taking Scale (DOSPERT), the Interpersonal Reactivity Index (IRI), the Three-Factor Eating Questionnaire (TFEQ), and indications of both academic (AES) and general self-efficacy (GES)."
+  },
+  {
+    "construct": "academic self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "academic self-efficacy (AES)",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all three studies we collected measures of individual differences in self-regulation. These included the Barratt Impulsiveness Scale (BIS), the Difficulty with Emotion Regulation Scale (DERS), the Considerations of Future Consequences Scale (CFC), the Domain Specific Risk-Taking Scale (DOSPERT), the Interpersonal Reactivity Index (IRI), the Three-Factor Eating Questionnaire (TFEQ), and indications of both academic (AES) and general self-efficacy (GES)."
+  },
+  {
+    "construct": "general self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "general self-efficacy (GES)",
+    "population": "participants in three studies",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all three studies we collected measures of individual differences in self-regulation. These included the Barratt Impulsiveness Scale (BIS), the Difficulty with Emotion Regulation Scale (DERS), the Considerations of Future Consequences Scale (CFC), the Domain Specific Risk-Taking Scale (DOSPERT), the Interpersonal Reactivity Index (IRI), the Three-Factor Eating Questionnaire (TFEQ), and indications of both academic (AES) and general self-efficacy (GES)."
+  },
+  {
+    "construct": "social motivation",
+    "normalized_construct": null,
+    "measured_by": "self-report item on social motivation",
+    "population": "participants in Study 2",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given that we were not having them generate a specific target, we modified the relational assessment questions to ask about their social motivation in the financial domain more generally (i.e., the extent to which they work to achieve their financial goals for themselves versus for others; 1 = \"Entirely for myself\" to 7 = \"Entirely for others\") (reverse-coded)."
+  },
+  {
+    "construct": "goal association",
+    "normalized_construct": null,
+    "measured_by": "self-report item on goal association",
+    "population": "participants in Study 3",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Goal association was operationalized by asking the extent to which participants associate each name with both financial goals and social goals (on a scale of 1 = \"Not at all\", to 7 = \"Completely\")."
+  }
+]

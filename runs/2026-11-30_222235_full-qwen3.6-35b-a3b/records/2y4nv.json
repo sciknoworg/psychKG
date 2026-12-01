@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "attentional allocation",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking device",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While performing the task, subjects wore an eye-tracking device that recorded both their pupil size and gaze."
+  },
+  {
+    "construct": "pupil size",
+    "normalized_construct": null,
+    "measured_by": "Pupil Core headset",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pupil diameter was recorded using a Pupil Core headset 39 , through the binocular 200Hz eye cameras and the high-speed world camera."
+  },
+  {
+    "construct": "confirmation bias",
+    "normalized_construct": null,
+    "measured_by": "2-arm bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We modelled subjects' behaviour in the task with a reinforcement learning model able to account for confirmatory biases in valuebased decisions 10 ."
+  },
+  {
+    "construct": "counterfactual learning",
+    "normalized_construct": null,
+    "measured_by": "2-arm bandit task with full information",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects performed a 2-arm bandit task with full information replicated from 10 (see Figure 1)."
+  }
+]

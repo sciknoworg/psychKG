@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "decisions to help others",
+    "normalized_construct": null,
+    "measured_by": "Prosocial Ecology Task",
+    "population": null,
+    "setting": "online and laboratory task",
+    "statistic": "OR = 1.49, 95% confidence interval [1.05, 2.12], z = 2.20, p = 0.027",
+    "reliability": null,
+    "justification": "Participants in study 1 (n = 237 participants, aged 18-35 years, M (SD) = 28.8 (4.4); selfreported gender: 124 women, 112 men, 1 non-binary) completed the novel Prosocial Ecology Task (Figure 1)."
+  },
+  {
+    "construct": "anxiety and depression",
+    "normalized_construct": null,
+    "measured_by": "Depression and Anxiety Stress Scales (DASS)",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the shortened version of the Depression and Anxiety Stress Scales (DASS) to measure individual differences in anxiety and depression (74)."
+  },
+  {
+    "construct": "utilitarian beliefs",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale (OUS)",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured individual differences in utilitarian beliefs using the Oxford Utilitarianism Scale (OUS) (75)."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Questionnaire for Cognitive and Affective Empathy (QCAE)",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured individual levels of empathy using the Questionnaire for Cognitive and Affective Empathy (QCAE) (73)."
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index (AMI)",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The AMI is an 18-item scale where participants are asked to indicate their agreement with each item using a 5-point Likert scale. The scale measures apathy in behavioural, social, and emotional domains as separate subscales."
+  }
+]

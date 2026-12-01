@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "avoidance of wicked desires",
+    "normalized_construct": null,
+    "measured_by": "index of avoidance of wicked desires",
+    "population": "115 students from Leiden University",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "We assessed participants' avoidance of wicked desires by asking, on a 7-point scale (1 = not at all, 7 = very much), to what extent they agreed with three statements regarding their (un)willingness to put themselves in a position to benefit from misfortune: (I wanted to avoid the desire that the other would lose; I did not want to hope that the other would lose; I did not want to like it that the other would suffer any losses). Participants' answers to the three statements were combined into an index of avoidance of wicked desires (α = .85)."
+  },
+  {
+    "construct": "magical beliefs",
+    "normalized_construct": null,
+    "measured_by": "index of magical beliefs",
+    "population": "115 students from Leiden University",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "We assessed participant's magical beliefs by asking, on a 7-point scale (1 = not at all, 7 = very much), to what extent they agreed with four statements regarding their beliefs about causing the misfortune: I believe that my choice could influence the outcome of the ball draw; my guess could influence the outcome of the draw from the cage; I made this choice because I did not want to bring misfortunes to the other; I feel responsible for the outcomes of the other. Participants' answers to the four statements were combined into an index of magical beliefs (α = .83)."
+  }
+]

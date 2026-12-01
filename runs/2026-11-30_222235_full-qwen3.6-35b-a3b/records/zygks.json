@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "latitude of acceptance",
+    "normalized_construct": null,
+    "measured_by": "decontextualized latitude measure",
+    "population": "adults recruited from Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each issue, participants were presented with another sentence with a blank inserted (e.g. \"It is reasonable for someone to be ________ more gun control\"). Participants were instructed to use two sliders to indicate the mark the boundaries of their latitudes of acceptance ( Figure 1)."
+  },
+  {
+    "construct": "contextualized latitude",
+    "normalized_construct": null,
+    "measured_by": "item-by-item contextualized judgment task",
+    "population": "adults recruited from Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each trial, participants made both a cognitive and affective judgment: they indicated whether or not they thought the person's opinion was reasonable (yes/no) and whether the opinion was inside or outside of their latitude of acceptance (\"inside=does not bother me or make me angry\" or \"outside=bothers me or makes me angry\")."
+  },
+  {
+    "construct": "willingness to associate",
+    "normalized_construct": null,
+    "measured_by": "hypothetical partner choice scenario",
+    "population": "adults recruited from Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were then reminded of the initial hypothetical scenario presented to them, and were asked to select which partner they would \"choose to be…[their] partner.\""
+  },
+  {
+    "construct": "math ability",
+    "normalized_construct": null,
+    "measured_by": "sliding scale from 0 to 100",
+    "population": "adults recruited from Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior to learning about the two potential partners, participants indicated their own math ability on a sliding scale from 0 (extremely bad) to 100 (extremely good)."
+  },
+  {
+    "construct": "issue importance",
+    "normalized_construct": null,
+    "measured_by": "sliding scale from 0 to 100",
+    "population": "adults recruited from Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also indicated how much they cared about each issue on a sliding scale from 0 (not at all) to 100 (very much)."
+  }
+]

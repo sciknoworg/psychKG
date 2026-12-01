@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "visual scale from -100 to 100",
+    "population": null,
+    "setting": "self-paced rating phase",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For subjective value estimation, participants rated how much they like the product presented (by mouse clicking on a visual scale from -100 to 100 with a single tick-mark in the middle), they were encouraged to sometimes think of the products cooked or as part of a meal and to dissociate the frequency at which they consume the product from the pleasure they feel consuming it."
+  },
+  {
+    "construct": "objective price estimation",
+    "normalized_construct": null,
+    "measured_by": "visual scale bar from 0 to 10 euros",
+    "population": null,
+    "setting": "self-paced rating phase",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the rating of the objective price, participants had to estimate the monetary cost of the product in a supermarket (visual scale bar from 0 to 10 euros)."
+  },
+  {
+    "construct": "conflict monitoring",
+    "normalized_construct": null,
+    "measured_by": "mid-frontal theta (MFT) oscillations",
+    "population": null,
+    "setting": "scalp EEG recordings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We hypothesised that this conflicting situation in incongruent trials would engage conflict-processing brain mechanisms, indexed via the amplitude of mid-frontal theta (MFT) oscillations in our experiment."
+  },
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "mid-frontal theta (MFT) oscillations",
+    "population": null,
+    "setting": "scalp EEG recordings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Human EEG studies have put forth mid-frontal theta oscillations (MFT, 4-7Hz) as a potential indicator signalling the need for cognitive control (Cavanagh & Frank, 2014)."
+  },
+  {
+    "construct": "motor preparation",
+    "normalized_construct": null,
+    "measured_by": "lateralized-readiness potential (LRP)",
+    "population": null,
+    "setting": "scalp EEG recordings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Motor preparation for response was analysed through inter-hemispheric imbalances in parietal beta-band (13-30Hz) desynchronization, and lateralized-readiness potential (LRP)."
+  },
+  {
+    "construct": "motor preparation",
+    "normalized_construct": null,
+    "measured_by": "parietal beta-band (13-30Hz) desynchronization",
+    "population": null,
+    "setting": "scalp EEG recordings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Motor preparation for response was analysed through inter-hemispheric imbalances in parietal beta-band (13-30Hz) desynchronization, and lateralized-readiness potential (LRP)."
+  }
+]

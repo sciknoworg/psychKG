@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "perception of automatic behavior in others",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": "US-based adults recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "M = 44.5%",
+    "reliability": null,
+    "justification": "Participants were then asked to give their best estimate for the percentage of interactions that included 'automatic behavior' by the other person (meaning, the other person behaved in a way that seemed scripted). Participants reported their answers using a slider ranging from 0% (none of the interactions they thought about involved automatic behavior by the other person) to 100% (all of the interactions involved automatic behavior by the other person)."
+  },
+  {
+    "construct": "automaticity in others",
+    "normalized_construct": null,
+    "measured_by": "video rating scale (0 to 100)",
+    "population": "US-based adults recruited via Prolific",
+    "setting": "online video rating task",
+    "statistic": "r = 0.939 [95% CI: 0.938 − 0.940]",
+    "reliability": null,
+    "justification": "Depending on their assigned condition, participants rated each clip based on how automatic, informative, engaging, convincing, or likable the person in the video was on a scale from 0 = Not at all to 100 = Extremely."
+  }
+]

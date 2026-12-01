@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 2,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.0
+    },
+    "record": {
+      "construct": "Autistic traits",
+      "normalized_construct": null,
+      "measured_by": "Autism Quotient (AQ)",
+      "population": "autistic and non-autistic adults",
+      "setting": "online via Qualtrics and Pavlovia",
+      "statistic": "t(30) = -4.51, p < .001, BF01 < 0.01",
+      "reliability": null,
+      "justification": "The Autism Quotient (AQ; Baron-Cohen, Hoekstra, Knickmeyer, & Wheelwright, 2006) was also completed to ensure that the autistic group were higher on autistic traits."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 2,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 76.4
+    },
+    "record": {
+      "construct": "Social cognition",
+      "normalized_construct": null,
+      "measured_by": "Social cognition task",
+      "population": "autistic and non-autistic adults",
+      "setting": "online via Qualtrics and Pavlovia",
+      "statistic": "t(30) = 3.07, p = .005; Mann-Whitney = 192, p = .014, BF01 = 0.108",
+      "reliability": null,
+      "justification": "In this social cognition task (developed by Sowden et al. (in press); reported in full in Keating et al. (under review)), participants viewed 108 trials comprising point-light displays of three facial expressions (angry, happy and sad). Participants rated how angry, happy and sad each stimulus appeared."
+    }
+  }
+]

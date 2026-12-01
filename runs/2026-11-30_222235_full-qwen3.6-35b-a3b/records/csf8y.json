@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Working memory",
+    "normalized_construct": null,
+    "measured_by": "Alpha Span task",
+    "population": "101 young adults",
+    "setting": "computerized task",
+    "statistic": "MPre = .634; SDPre = .076; MPost = .729; SDPost = .108; t[100] = 11.639; p < .05",
+    "reliability": null,
+    "justification": "Average performance on the practiced WM tasks improved significantly from pretest to posttest for Alpha Span (MPre = .634; SDPre = .076; MPost = .729; SDPost = .108; t[100] = 11.639; p < .05), Numerical Memory Updating (MPre = .639; SDPre = .116; MPost = .802; SDPost = .118; t[100] = 16.907; p < .05), and Spatial 3-Back (MPre = .810; SDPre = .096; MPost = .911; SDPost = .104; t[100] = 10.734; p < .05)."
+  },
+  {
+    "construct": "Working memory",
+    "normalized_construct": null,
+    "measured_by": "Numerical Memory Updating task",
+    "population": "101 young adults",
+    "setting": "computerized task",
+    "statistic": "MPre = .639; SDPre = .116; MPost = .802; SDPost = .118; t[100] = 16.907; p < .05",
+    "reliability": null,
+    "justification": "Average performance on the practiced WM tasks improved significantly from pretest to posttest for Alpha Span (MPre = .634; SDPre = .076; MPost = .729; SDPost = .108; t[100] = 11.639; p < .05), Numerical Memory Updating (MPre = .639; SDPre = .116; MPost = .802; SDPost = .118; t[100] = 16.907; p < .05), and Spatial 3-Back (MPre = .810; SDPre = .096; MPost = .911; SDPost = .104; t[100] = 10.734; p < .05)."
+  },
+  {
+    "construct": "Working memory",
+    "normalized_construct": null,
+    "measured_by": "Spatial 3-Back task",
+    "population": "101 young adults",
+    "setting": "computerized task",
+    "statistic": "MPre = .810; SDPre = .096; MPost = .911; SDPost = .104; t[100] = 10.734; p < .05",
+    "reliability": null,
+    "justification": "Average performance on the practiced WM tasks improved significantly from pretest to posttest for Alpha Span (MPre = .634; SDPre = .076; MPost = .729; SDPost = .108; t[100] = 11.639; p < .05), Numerical Memory Updating (MPre = .639; SDPre = .116; MPost = .802; SDPost = .118; t[100] = 16.907; p < .05), and Spatial 3-Back (MPre = .810; SDPre = .096; MPost = .911; SDPost = .104; t[100] = 10.734; p < .05)."
+  },
+  {
+    "construct": "Evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Diffusion decision modeling",
+    "population": "101 young adults",
+    "setting": "computerized task",
+    "statistic": "drift rates systematically varied with masking times at pretest (F(3, 300] = 496.58, 453.34, 629.98, for the letters, digits, and figures task, respectively)",
+    "reliability": null,
+    "justification": "Here we use diffusion decision modeling in combination with latent factor modeling to test the stronger prediction that practice-induced changes in evidence accumulation correlate with changes in WM performance."
+  },
+  {
+    "construct": "Perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "Choice reaction time tasks",
+    "population": "101 young adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Analyses are based on data from the COGITO Study, in which 101 young adults practiced a battery of cognitive tasks, including three simple two-choice reaction-time tasks and three WM tasks, in 100 day-today training sessions distributed over six months."
+  }
+]

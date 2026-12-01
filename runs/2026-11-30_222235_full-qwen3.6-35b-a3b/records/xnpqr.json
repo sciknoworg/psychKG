@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "overall positivity",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": "Evaluators",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also rated Actors, using 0-100 scales, on overall positivity of impression, fairness, competence, and loyalty to the relevant moral cause."
+  },
+  {
+    "construct": "fairness",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": "Evaluators",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also rated Actors, using 0-100 scales, on overall positivity of impression, fairness, competence, and loyalty to the relevant moral cause."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": "Evaluators",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also rated Actors, using 0-100 scales, on overall positivity of impression, fairness, competence, and loyalty to the relevant moral cause."
+  },
+  {
+    "construct": "loyalty",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": "Evaluators",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also rated Actors, using 0-100 scales, on overall positivity of impression, fairness, competence, and loyalty to the relevant moral cause."
+  },
+  {
+    "construct": "money shared",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "Evaluators",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a 'Dictator Game': Evaluators received an endowment of 50¢ and decided how much to share with an Actor of their same political affiliation, on the basis of the Actor's study decisions."
+  },
+  {
+    "construct": "looking",
+    "normalized_construct": null,
+    "measured_by": "link-clicking behavior",
+    "population": "Actors",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tracked subjects' link-clicking behavior and define 'looking' as clicking at least one link to an opposing perspective article."
+  },
+  {
+    "construct": "punishment",
+    "normalized_construct": null,
+    "measured_by": "Change.org petition signing",
+    "population": "Actors",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We define 'punishing' as clicking the link to the petition and self-reporting signing."
+  },
+  {
+    "construct": "strength of partisanship",
+    "normalized_construct": null,
+    "measured_by": "binary strength of partisanship measure",
+    "population": "Evaluators and Actors",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this survey, subjects answered a binary strength of partisanship measure, used in our moderation analyses (in which they were asked to identify as either 'a strong Democrat/Republican, who strongly supports the party' or 'a weak Democrat/Republican, who only leans towards the party')."
+  }
+]

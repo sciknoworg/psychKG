@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "validated survey measure of Dohmen et al. (2011)",
+    "population": "male participants",
+    "setting": "self-report survey",
+    "statistic": "r = .01, p = .96, N = 66 for MAT and SAT combined in Study 2; r = .16, p = .101, N = 103 in Study 3",
+    "reliability": null,
+    "justification": "At the end of the experiment, participants completed a brief questionnaire on basic background data and on their risk tolerance using the validated survey measure of Dohmen et al. (2011): \"How do you see yourself: Are you generally a person who is fully prepared to take risks or do you try to avoid taking risks? Please tick a box on the scale, where the value 0 means: 'unwilling to take risks' and the value 10 means: 'fully prepared to take risks'.\""
+  },
+  {
+    "construct": "proneness to aggression",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale rating",
+    "population": "male participants",
+    "setting": "experimental lab and online survey",
+    "statistic": "r = .63, p < .001, N = 42",
+    "reliability": null,
+    "justification": "At the beginning of each war of attrition game, when participants looked up the silhouette of their otherwise anonymous opponent in a booklet of pictures, they rated whether the person shown is someone who is prone to physical aggression. Specifically, they answered the following question from Study 4: \"Please look at the person in the picture. How likely do you think it is that the pictured person is someone who is prone to physical aggression?\" Answers were on a 7-point Likert scale (Extremely likely (1), Moderately likely (2), Slightly likely (3), Neither likely nor unlikely (4), Slightly unlikely (5), Moderately unlikely (6), Extremely unlikely (7))."
+  },
+  {
+    "construct": "physical attractiveness",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "male raters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each body picture, they assessed separately physical strength/physical attractiveness on 7-point Likert scales (1 = Very weak/Homely and 7 = Very strong/Handsome)."
+  },
+  {
+    "construct": "perceived intelligence",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale rating",
+    "population": "male participants",
+    "setting": "online survey",
+    "statistic": "r=-.25, p=.11",
+    "reliability": null,
+    "justification": "Participants then rated each picture on the personality feature associated with the condition by answering the following question \"Please look at the person in the picture. How likely do you think it is that the pictured person is someone who is <personality feature>\" on a 7-point Likert scale (Extremely likely (1), Moderately likely (2), Slightly likely (3), Neither likely nor unlikely (4), Slightly unlikely (5), Moderately unlikely (6), Extremely unlikely (7))."
+  },
+  {
+    "construct": "perceived cooperativeness",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale rating",
+    "population": "male participants",
+    "setting": "online survey",
+    "statistic": "r=-.28, p=.077",
+    "reliability": null,
+    "justification": "Participants then rated each picture on the personality feature associated with the condition by answering the following question \"Please look at the person in the picture. How likely do you think it is that the pictured person is someone who is <personality feature>\" on a 7-point Likert scale (Extremely likely (1), Moderately likely (2), Slightly likely (3), Neither likely nor unlikely (4), Slightly unlikely (5), Moderately unlikely (6), Extremely unlikely (7))."
+  },
+  {
+    "construct": "assertiveness",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale rating",
+    "population": "male participants",
+    "setting": "online survey",
+    "statistic": "r = .49, p < .001",
+    "reliability": null,
+    "justification": "Participants then rated each picture on the personality feature associated with the condition by answering the following question \"Please look at the person in the picture. How likely do you think it is that the pictured person is someone who is <personality feature>\" on a 7-point Likert scale (Extremely likely (1), Moderately likely (2), Slightly likely (3), Neither likely nor unlikely (4), Slightly unlikely (5), Moderately unlikely (6), Extremely unlikely (7))."
+  },
+  {
+    "construct": "physical strength",
+    "normalized_construct": null,
+    "measured_by": "composite measure of physical strength",
+    "population": "male participants",
+    "setting": "laboratory measurement",
+    "statistic": null,
+    "reliability": "Cronbach's α= .81 in Study 2; α=.69 in Study 3",
+    "justification": "Similar to Sell et al. (2009a), we combined standardized scores for chest and handgrip strength, bicep circumference, and a self-reported measure of physical strength into a composite measure of physical strength (Cronbach's α= .81 in Study 2; α=.69 in Study 3)."
+  }
+]

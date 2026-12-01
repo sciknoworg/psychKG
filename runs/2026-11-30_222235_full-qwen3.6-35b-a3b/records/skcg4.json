@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "prior",
+    "normalized_construct": null,
+    "measured_by": "number-to-position mapping task with finger tracking",
+    "population": "right-handed adults",
+    "setting": "iPad touchscreen",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We propose that the number-to-position mapping task with finger tracking is a powerful paradigm to investigate fine-grained aspects of priors in a simple decision-making scenario."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "number-to-position mapping task with finger tracking",
+    "population": "right-handed adults",
+    "setting": "iPad touchscreen",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Methodologically, the present study confirms that finger tracking can shed light on the temporal dynamics of cognitive tasks (Dotan & Dehaene, 2016;Dotan et al., 2018;Finkbeiner et al., 2014;Freeman et al., 2011;Friedman et al., 2013;Pinheiro-Chagas et al., 2017;Song & Nakayama, 2008). Even more importantly for the present topic, we propose that the paradigm we introduced here may prove extremely useful to study decision making."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "Axis 1 psychiatric disorder",
+    "normalized_construct": null,
+    "measured_by": "Structured Clinical Interview for DSM-IV (SCID-IV)",
+    "population": "Participants",
+    "setting": "Screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During screening, Axis 1 psychiatric disorder based on the Diagnostic and Statistical Manual of Mental Disorders (DSM-IV) (1) was assessed with the Structured Clinical Interview for DSM-IV (SCID-IV) (6)."
+  },
+  {
+    "construct": "Depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory",
+    "population": "Participants",
+    "setting": "Screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression symptoms were measured with the Beck Depression Inventory (3) total score."
+  },
+  {
+    "construct": "Anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety",
+    "population": "Participants",
+    "setting": "Screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Anxiety symptoms were measured using the State-Trait Inventory for Cognitive and Somatic Anxiety (4) total score."
+  },
+  {
+    "construct": "Exposure to traumatic events",
+    "normalized_construct": null,
+    "measured_by": "Trauma Assessment for Adults",
+    "population": "Participants",
+    "setting": "Screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Exposure to traumatic events was measured using the Trauma Assessment for Adults (5) total score."
+  },
+  {
+    "construct": "Problematic cannabis consumption",
+    "normalized_construct": null,
+    "measured_by": "21-item Cannabis Problems Questionnaire",
+    "population": "Participants",
+    "setting": "Screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Problematic cannabis consumption was measured using the 21-item Cannabis Problems Questionnaire (7) and the Marijuana Problem Scale (8)."
+  },
+  {
+    "construct": "Problematic cannabis consumption",
+    "normalized_construct": null,
+    "measured_by": "Marijuana Problem Scale",
+    "population": "Participants",
+    "setting": "Screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Problematic cannabis consumption was measured using the 21-item Cannabis Problems Questionnaire (7) and the Marijuana Problem Scale (8)."
+  },
+  {
+    "construct": "Problematic alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Short Michigan Alcohol Screening Test",
+    "population": "Participants",
+    "setting": "Screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Problematic alcohol consumption was measured using the Short Michigan Alcohol Screening Test (9)."
+  },
+  {
+    "construct": "Subjective effects of cues",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scales (VAS)",
+    "population": "Participants",
+    "setting": "Before and after visual and multisensory cues",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective effects of cues were measured with Visual Analogue Scales (VAS) before and after both the visual and multisensory cues."
+  },
+  {
+    "construct": "Subjective mood state",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scales (VAS)",
+    "population": "Participants",
+    "setting": "Sampling and administration sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective mood state in response to the reinforcers (cannabis and snacks) and the cues was measured with Visual Analogue Scales (VAS)."
+  },
+  {
+    "construct": "Subjective responses to cues",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scales (VAS)",
+    "population": "Participants",
+    "setting": "Cue sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective responses to cues were assessed with 3 VAS measuring ratings of I want cannabis, I want a snack and aroused."
+  },
+  {
+    "construct": "Decision strength",
+    "normalized_construct": null,
+    "measured_by": "Decision strength ratings",
+    "population": "Participants",
+    "setting": "fMRI choice task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision strength ratings provided a behavioral measure of the participant's SV for that cannabis/snack option relative to the monetary option (6,32), and was subsequently used for parametric modulation in analyses."
+  }
+]

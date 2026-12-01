@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "social skills",
+    "normalized_construct": null,
+    "measured_by": "Social Responsiveness Scale",
+    "population": "adolescents",
+    "setting": "parent-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we aimed to test whether the magnitude of social skills, measured by the Social Responsiveness Scale also predicted sustained cooperation."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Differential Ability Scales second edition (DAS-II)",
+    "population": "adolescents at Yale University",
+    "setting": "laboratory cognitive testing",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At Yale, IQ scores were determined using the Differential Ability Scales second edition (DAS-II) (Elliott et al., 2007)."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence-Second Edition (WASI-II)",
+    "population": "adolescents at George Washington University",
+    "setting": "laboratory cognitive testing",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At GW, IQ scores were determined using the Wechsler Abbreviated Scale of Intelligence-Second Edition (WASI-II) (Wechsler, 1999)."
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "multi-round trust game",
+    "population": "adolescents (N=67)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adolescents (N= 67) were invited into the laboratory to play various rounds of the multiround trust game."
+  },
+  {
+    "construct": "generosity",
+    "normalized_construct": null,
+    "measured_by": "multi-round trust game",
+    "population": "adolescents",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Generosity, measured by number of coins shared on average in the game, differed significantly between adaptive and fixed conditions."
+  }
+]

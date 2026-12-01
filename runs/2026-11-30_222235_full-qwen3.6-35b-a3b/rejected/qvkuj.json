@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.3
+    },
+    "record": {
+      "construct": "moral judgment development",
+      "normalized_construct": null,
+      "measured_by": "behavioral Defining Issues Test (bDIT)",
+      "population": "college students",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": "α = .79",
+      "justification": "We created the bDIT by extracting statement items from the original DIT-1r. Once participants completed the whole survey, we calculated their bDIT P score by dividing the number of selected post-conventional schema statement items by 24 (the total number of questions), and multiplying the quotient by 100."
+    }
+  }
+]

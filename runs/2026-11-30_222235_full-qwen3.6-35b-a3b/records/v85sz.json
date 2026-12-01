@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "confidence in choice",
+    "normalized_construct": null,
+    "measured_by": "1 to 7 continuous scale",
+    "population": "76 participants",
+    "setting": "laboratory",
+    "statistic": "b = 0.34, CrI = [0.05, 0.65], BF 10 = 3.9",
+    "reliability": null,
+    "justification": "Following selection participants were asked to estimate their confidence in the choice on a 1 to 7 continuous scale by clicking along the scale using the mouse."
+  },
+  {
+    "construct": "response times to feedback",
+    "normalized_construct": null,
+    "measured_by": "computerized choice blindness task",
+    "population": "76 participants",
+    "setting": "laboratory",
+    "statistic": "M = 5.6s, SD = 4.2",
+    "reliability": null,
+    "justification": "Response times to the feedback portion of the trial, where the choice blindness manipulation occurs, provides a first indicator of processing differences between trial types. During control trials participants responded to the feedback screen on average after 5.6s (SD = 4.2), when accepting the manipulation average response times longer (M = 6.6s, SD = 5.2)."
+  },
+  {
+    "construct": "pupil dilation",
+    "normalized_construct": null,
+    "measured_by": "SensoMotoric Instruments HiSpeed system",
+    "population": "76 participants",
+    "setting": "laboratory",
+    "statistic": "M = 1.31, SD = 0.74",
+    "reliability": null,
+    "justification": "Average z-scored pupil dilation over the course of participants responses to the feedback screen was largest during first correction trials (M = 1.31, SD = 0.74) and later correction trials (M = 0.80, SD = 0.81), followed by accepted trials (M = 0.47, SD = 0.77) and smallest for control trials (M = 0.21, SD = 0.72)."
+  },
+  {
+    "construct": "gaze patterns",
+    "normalized_construct": null,
+    "measured_by": "SensoMotoric Instruments HiSpeed system",
+    "population": "76 participants",
+    "setting": "laboratory",
+    "statistic": "63.0% (SD = 20)",
+    "reliability": null,
+    "justification": "When viewing the feedback screen, participants gazed at the face 63.0% (SD = 20) of the time during control trials."
+  },
+  {
+    "construct": "choice blindness detection",
+    "normalized_construct": null,
+    "measured_by": "'I actually prefer the other face' button",
+    "population": "76 participants",
+    "setting": "laboratory",
+    "statistic": "394 (64.8%) were corrected",
+    "reliability": null,
+    "justification": "We operationalised rejection of the false feedback as when participants clicked the \"I actually prefer the other face\" button (hereafter: 'other preference' button). Such trials are referred to as corrected trials and manipulated trials where participants clicked any of the facial features are referred to as accepted trials."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Snaith-Hamilton Pleasure Scale (SHAPS)",
+    "population": "1,000 pre-screened participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this validation, 1,000 participants were pre-screened with the Snaith-Hamilton Pleasure Scale (SHAPS), Dimensional Anhedonia Rating Scale (DARS), Generalized Anxiety Disorder Assessment (GAD), and Zung Self-Rating Depression Scale (ZUNG)."
+  },
+  {
+    "construct": "anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Dimensional Anhedonia Rating Scale (DARS)",
+    "population": "1,000 pre-screened participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants scoring above 2 on SHAPS and below 45 on DARS were classified as anhedonic, while those scoring 0 on SHAPS and above 55 on DARS were classified as non-anhedonic, resulting in 111 anhedonic and 95 non-anhedonic individuals who completed the 3AB task."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder Assessment (GAD-7)",
+    "population": "1,000 pre-screened participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to these anhedonia measures, participants completed the GAD-7, which measures anxiety, with cut-off points of 5, 10, and 15 corresponding to mild, moderate, and severe anxiety, respectively (Spitzer et al., 2006)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Zung Self-Rating Depression Scale (ZUNG)",
+    "population": "1,000 pre-screened participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ZUNG was used to assess depressive symptoms, with a score of ≥50 indicating clinically significant depression (Zung, 1965)."
+  },
+  {
+    "construct": "reward learning rate",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "p = 0.23",
+    "reliability": null,
+    "justification": "Modelling results revealed no significant group differences in reward learning rate (p = 0.23), punishment learning rate (p = 0.37), reward sensitivity (p = 0.28), or punishment sensitivity (p = 0.46)."
+  },
+  {
+    "construct": "punishment learning rate",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "p = 0.37",
+    "reliability": null,
+    "justification": "Modelling results revealed no significant group differences in reward learning rate (p = 0.23), punishment learning rate (p = 0.37), reward sensitivity (p = 0.28), or punishment sensitivity (p = 0.46)."
+  },
+  {
+    "construct": "reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "p = 0.28",
+    "reliability": null,
+    "justification": "Modelling results revealed no significant group differences in reward learning rate (p = 0.23), punishment learning rate (p = 0.37), reward sensitivity (p = 0.28), or punishment sensitivity (p = 0.46)."
+  },
+  {
+    "construct": "punishment sensitivity",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "p = 0.46",
+    "reliability": null,
+    "justification": "Modelling results revealed no significant group differences in reward learning rate (p = 0.23), punishment learning rate (p = 0.37), reward sensitivity (p = 0.28), or punishment sensitivity (p = 0.46)."
+  },
+  {
+    "construct": "win-stay strategy",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "BF01 = 2.68",
+    "reliability": null,
+    "justification": "For the win-stay strategy, the Bayes Factor (BF01) was 2.68, indicating moderate evidence in support of the null hypothesis."
+  },
+  {
+    "construct": "lose-shift strategy",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "BF01 = 5.60",
+    "reliability": null,
+    "justification": "Similarly, for the lose-shift strategy, the BF01 was 5.60 suggesting strong evidence in favour of the null."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additional assessments of win-stay/lose-shift strategies and reaction times also showed no significant differences."
+  }
+]

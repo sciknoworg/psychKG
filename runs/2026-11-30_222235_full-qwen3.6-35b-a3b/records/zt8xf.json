@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "anxiety severity",
+    "normalized_construct": null,
+    "measured_by": "Screen for Child Anxiety and Related Emotional Disorders (SCARED)",
+    "population": "137 diverse early adolescents (ages 9-13)",
+    "setting": "self-report survey",
+    "statistic": "MAnx=19.27, SDAnx=11.48",
+    "reliability": null,
+    "justification": "Participants were recruited to capture the full spectrum of anxiety symptom severity as measured by the Screen for Child Anxiety and Related Emotional Disorders (SCARED) (46)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Driving Game",
+    "population": "137 adolescents (ages 9-13)",
+    "setting": "fMRI task",
+    "statistic": "r(137)=-.09, p=.29",
+    "reliability": null,
+    "justification": "Here, we measured anxiety, risk-taking, and response inhibition in 137 adolescents (9-13y/o) as they played the Driving Game, a decision-making task, during functional magnetic resonance imaging (fMRI)."
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Driving Game",
+    "population": "137 adolescents (ages 9-13)",
+    "setting": "fMRI task",
+    "statistic": "r(137)=.08, p=.33",
+    "reliability": null,
+    "justification": "Participants were instructed to lights, and choose whether to stop or go at yellow lights, thereby measuring response inhibition (stopping a prepotent response when the light turns red) and risky decision-making in the same design."
+  }
+]

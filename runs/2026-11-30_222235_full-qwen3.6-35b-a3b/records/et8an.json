@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Hubristic pride",
+    "normalized_construct": null,
+    "measured_by": "The Hubristic and Authentic Pride Scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "a = .93, wtotal = .96",
+    "justification": "The hubristic pride scale included arrogant, conceited, egotistical, pompous, smug, snobbish, and stuck up (a = .93, wtotal = .96)."
+  },
+  {
+    "construct": "Authentic pride",
+    "normalized_construct": null,
+    "measured_by": "The Hubristic and Authentic Pride Scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "a = .97, wtotal = .98",
+    "justification": "The authentic pride scale included accomplished, achieving, confident, fulfilled, productive, selfworth, and successful (a = .97, wtotal = .98)."
+  },
+  {
+    "construct": "Dominance",
+    "normalized_construct": null,
+    "measured_by": "The Dominance and Prestige Scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "a = .92, wtotal = .95",
+    "justification": "The dominance scale had four items, such as \"The person enjoys having control over me\" (a = .92, wtotal = .95)."
+  },
+  {
+    "construct": "Prestige",
+    "normalized_construct": null,
+    "measured_by": "The Dominance and Prestige Scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "a = .85, wtotal = .89",
+    "justification": "The prestige scale had four items, such as \"I recognize his/her unique talents and abilities\" (a = .85, wtotal = .89)."
+  },
+  {
+    "construct": "Fear of rejection",
+    "normalized_construct": null,
+    "measured_by": "Fear of rejection scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fear of rejection was rated on a 7-point Likert scale."
+  },
+  {
+    "construct": "Token allocation",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were then instructed to indicate the number of tokens they would offer to the other person using an integer scale ranging from 0 to 12, which served as the main dependent variable in the study."
+  }
+]

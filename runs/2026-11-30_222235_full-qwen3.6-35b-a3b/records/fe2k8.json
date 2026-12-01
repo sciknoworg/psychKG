@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "semantic processing of cognates and interlingual homographs",
+    "normalized_construct": null,
+    "measured_by": "semantic relatedness task",
+    "population": "highly proficient Dutch-English bilinguals and English monolinguals",
+    "setting": "online questionnaire",
+    "statistic": "interlingual homograph inhibition effect of 39 ms only for the bilinguals",
+    "reliability": null,
+    "justification": "In Experiment 1, highly proficient Dutch-English bilinguals (N = 29) and English monolinguals (N = 30) judged the semantic relatedness of word pairs that included a cognate (e.g. \"wolf\"-\"howl\"; n = 50), an interlingual homograph (e.g. \"angel\"-\"heaven\"; n = 50) or an English control word (e.g. \"carrot\"-\"vegetable\"; n = 50)."
+  },
+  {
+    "construct": "language proficiency",
+    "normalized_construct": null,
+    "measured_by": "LexTALE",
+    "population": "highly proficient Dutch-English bilinguals",
+    "setting": null,
+    "statistic": "Dutch: M = 87.2%, SD = 6.3%; English: M = 82.5%, SD = 9.5%; t(28) = 2.406 p = .023",
+    "reliability": null,
+    "justification": "These self-ratings were confirmed by their high LexTALE scores in both languages, which a two-sided paired t-test showed were also higher in Dutch [Dutch: M = 87.2%, SD = 6.3%; English: M = 82.5%, SD = 9.5%; t(28) = 2.406 p = .023]."
+  },
+  {
+    "construct": "language background",
+    "normalized_construct": null,
+    "measured_by": "self-report language background survey",
+    "population": "bilingual and monolingual participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, the participants completed a self-report language background survey (in Dutch for the bilinguals or English for the monolinguals)."
+  },
+  {
+    "construct": "task engagement",
+    "normalized_construct": null,
+    "measured_by": "Towers of Hanoi task",
+    "population": "Dutch-English bilinguals",
+    "setting": null,
+    "statistic": "M = 2.3 puzzles, range = 1-3",
+    "reliability": null,
+    "justification": "Every participant completed at least one puzzle, confirming task engagement. On average, participants completed 2.3 puzzles (mode = 2, range = 1-3)."
+  }
+]

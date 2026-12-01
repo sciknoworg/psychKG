@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "choice frequency",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A multi-attribute DCE presents a set of two or more options that vary across two or more features or attributes, and asks the respondent to select their most preferred option."
+  },
+  {
+    "construct": "choice time",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To calculate attribute-level response times, we subset to the choice sets where an attribute level was in the selected option (i.e., the subset of choice sets included in c from the choice proportion calculations) and then computed summary statistics based on those response times."
+  }
+]

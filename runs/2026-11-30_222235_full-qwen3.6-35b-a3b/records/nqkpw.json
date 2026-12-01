@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "choice preference",
+    "normalized_construct": null,
+    "measured_by": "risky choice task",
+    "population": "110 undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we examine this question by conducting an eye-tracking experiment where participants (N = 110) chose between certain and risky options."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 Plus eye tracker",
+    "population": "110 undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded the dwell time of the eye-tracking data on all the ROIs per trial, which measured the sum of the durations of the fixations to reflect the amount of attention to each ROI (Kessels & Ruite, 2012)."
+  }
+]

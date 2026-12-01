@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "perceptual decision-making performance",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": "200 participants (mean age = 23.1)",
+    "setting": "web-based experiment",
+    "statistic": "beta = .65; z = 3.58; p <.001",
+    "reliability": null,
+    "justification": "We exposed participants to a perceptual decision-making task in which they had to identify the majority motion direction or majority color of dots in a random-dot-motion kinematograms (RDK)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "apathetic traits",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Apathy Motivation Index 115 , a scale consisting of 18 items, was used to assess participants' apathetic traits."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Symptoms of depression were assessed through the 21-item Beck Depression Inventory 116 (BDI)."
+  },
+  {
+    "construct": "visual attention and executive function",
+    "normalized_construct": null,
+    "measured_by": "Trail Making Test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In TMT-A, participants are tasked with sequentially drawing lines to connect 25 numbers scattered randomly on a paper in ascending order (i.e., 1-2-3-4, etc.), serving as a test of visual attention. TMT-B requires participants to alternate between numbers (1-13) and letters (A-L) in their connections (i.e., 1-A-2-B-3-C, etc.), which is considered a measure of executive function."
+  },
+  {
+    "construct": "temporal discounting preferences",
+    "normalized_construct": null,
+    "measured_by": "delegated inter-temporal choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants engaged in a delegated inter-temporal choice task where they learnt about the preferences of impulsive and patient others after making their own temporal discounting choices (Figure 2a)."
+  },
+  {
+    "construct": "perceived similarity",
+    "normalized_construct": null,
+    "measured_by": "sliding scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented questions to assess their perceived similarity to others in the task. They provided their ratings using a sliding scale ranging from 0 (not at all) to 10 (very similar)."
+  }
+]

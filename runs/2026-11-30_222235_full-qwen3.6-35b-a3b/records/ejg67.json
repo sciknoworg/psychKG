@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "modified dictator game",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this, we exposed younger and older adults to a widely used task to measure prosociality (modified dictator game, Hutcherson et al., 2015)."
+  },
+  {
+    "construct": "inhibitory control",
+    "normalized_construct": null,
+    "measured_by": "inhibitory control battery",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate whether inhibitory control moderates the relationship between adult age and the way values for oneself and others are integrated, we used a previously validated, computerized task battery designed to assess (amongst other constructs) inhibition performance (adopted from Wolff et al., 2016)."
+  },
+  {
+    "construct": "cognitive functioning",
+    "normalized_construct": null,
+    "measured_by": "cognitive functioning battery",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We characterized differences between YA and OA in cognitive functioning by adopting a previously used task battery (Reiter et al., 2017) that included the following tests: Trail Making tests A and B (TMT A and B; Reitan, 1955), the Identical Pictures test (IDP; Ekstrom et al., 1976), the Digit Span backward (DSb; Wechsler, 1997), and the Spot A Word test (SAW; Lindenberger et al., 1993)."
+  },
+  {
+    "construct": "empathy, compassion, and Theory of Mind",
+    "normalized_construct": null,
+    "measured_by": "EmpaToM paradigm",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The EmpaToM (Kanske et al., 2015;Tholen et al., 2020), a video-based social understanding task, was designed to measure empathy, compassion, and Theory of Mind (ToM) within the same individual and task."
+  }
+]

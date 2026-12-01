@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "punishment learning and decision-making",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates",
+    "population": "international OECD sample",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our international OECD sample (N = 267; mean age = 32.17, SD = 10.74; n = 118 female, 143 male, 6 other) participated in an online game (\"Planets & Pirates\") designed to measure punishment learning and decision-making 4,5 ."
+  },
+  {
+    "construct": "cognitive flexibility",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Flexibility Index",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CFI is a measure of one's ability to think adaptively when encountering difficult situations 39 . The questionnaire consists of 20 items rated on a seven-point scale ranging from 1 (\"strongly disagree\") to 7 (\"strongly agree\")."
+  },
+  {
+    "construct": "habitual tendencies",
+    "normalized_construct": null,
+    "measured_by": "Habitual Tendency Questionnaire",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The HTQ assesses inclinations to enact repeated behaviour without conscious thought or effort 40 . The questionnaire contains 11 items rated on a seven-point scale ranging from 1 (\"strongly disagree\") to 7 (\"strongly agree\")."
+  },
+  {
+    "construct": "alcohol consumption patterns",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The AUDIT is a measure of alcohol consumption patterns over the past 12 months. It consists of 10 items rated on a five-point scale ranging from 0 to 4."
+  }
+]

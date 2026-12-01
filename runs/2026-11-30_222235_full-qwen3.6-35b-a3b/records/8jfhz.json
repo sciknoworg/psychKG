@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Motivational orientation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition and Behavioral Approach Scales",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α=.80",
+    "justification": "The Behavioral Inhibition and Behavioral Approach Scales (Carver & White, 1994) measured approach orientation (BAS; Cronbach's α=.80) and avoidance orientation (BIS; α=.75)."
+  },
+  {
+    "construct": "Flossing behavior",
+    "normalized_construct": null,
+    "measured_by": "single item",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Flossing behavior was measured before the manipulation with a single item (Davidson, Rams, & Andersen, 1997): \"In general, how often do you floss your teeth?\", measured from 1 (Never) to 7 (Two or more times per day)."
+  },
+  {
+    "construct": "Message memory",
+    "normalized_construct": null,
+    "measured_by": "surprise recall memory test",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following a 10-minute figure-drawing delay task (adapted from Christianson, Loftus, Hoffman, & Loftus, 1991), participants took a surprise recall memory test and were asked to type all the statements they remembered, one per box."
+  },
+  {
+    "construct": "Cultural exposure",
+    "normalized_construct": null,
+    "measured_by": "demographic measure",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cultural exposure is an objective, demographic measure calculated by the mean of two proportions: life spent in the U.S. and how many of one's parents were born in the U.S."
+  }
+]

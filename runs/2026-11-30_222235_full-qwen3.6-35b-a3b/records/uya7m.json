@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "perceived healthiness of food products",
+    "normalized_construct": null,
+    "measured_by": "seven-point Likert scale",
+    "population": "adolescents, lay adults, and nutrition experts",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first part, respondents were presented with a set of 43 common food products (each represented by an image taken from the website of a large Swiss supermarket) and asked \"How healthy is this food product?\" Responses for each product were given on a seven-point Likert scale (1 = very unhealthy; 7 = very healthy)."
+  },
+  {
+    "construct": "perceived characteristics of food products",
+    "normalized_construct": null,
+    "measured_by": "seven-point Likert scale",
+    "population": "adolescents, lay adults, and nutrition experts",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the second part of the study, respondents were again presented with each food product and asked to rate them on 17 characteristics that respondents in a prestudy had identified as relevant for judging the healthiness of a food product. The characteristics were fat content, type of fat (e.g., unsaturated), sugar content, vitamin content, salt content, protein content, fiber content, mineral content, calorie content, cholesterol content, carbohydrate content, natural production, recommended proportion of diet (i.e., amount of that food that should be contained in a balanced diet according to the food pyramid), artificial additives, level of processing, origin (local vs. nonlocal), and level of packaging. Respondents rated each of the 43 food products on these characteristics on a seven-point Likert scale, with labels differing slightly depending on the characteristic."
+  }
+]

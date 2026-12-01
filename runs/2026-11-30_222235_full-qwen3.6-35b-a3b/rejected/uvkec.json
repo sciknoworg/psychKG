@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.6
+    },
+    "record": {
+      "construct": "Assertiveness",
+      "normalized_construct": null,
+      "measured_by": "Assertiveness measure",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": "α = .71 in 1 = 5 = 7115 Experiment 2, α = .76 in Experiment 3",
+      "justification": "We also included a measure of assertiveness in the robots to in Experiments 1 and 2 (i.e., \"The robot seems assertive\", \"The robot seems confident\", \"The robot seems dominant\", α = .71 in 1 = 5 = 7115 Experiment 2, α = .76 in Experiment 3), rated on the same 7-point scale as the other appraisal measures (Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  }
+]

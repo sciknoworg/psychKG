@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "standard intertemporal choice task",
+    "population": "Forty participants",
+    "setting": "laboratory task",
+    "statistic": "M = 0.36, SD = 0.16",
+    "reliability": null,
+    "justification": "To study the influences of the different design factors, we used a standard intertemporal choice task, a value-based decision-making task that is well established in decision science (e.g., Cheng & González-Vallejo, 2017;Dai & Busemeyer, 2014;Franco-Watkins, Mattson, & Jackson, 2015)."
+  },
+  {
+    "construct": "date-delay effect",
+    "normalized_construct": null,
+    "measured_by": "standard intertemporal choice task",
+    "population": "Forty participants",
+    "setting": "laboratory task",
+    "statistic": "M = 0.40, SD = 0.13",
+    "reliability": null,
+    "justification": "A well-established modulation of temporal discounting is represented by the date-delay effect (DeHart & Odum, 2015;Read, Frederick, Orsel, & Rahman, 2005) which refers to decreased temporal discounting when temporal delays are presented as calendar dates rather than intervals of days."
+  },
+  {
+    "construct": "mouse movement consistency",
+    "normalized_construct": null,
+    "measured_by": "continuous movement index",
+    "population": "Forty participants",
+    "setting": "laboratory task",
+    "statistic": "M = .86, SD = 0.097",
+    "reliability": null,
+    "justification": "Consistency within trials was evaluated by calculating the continuous movement index and inspecting mean profiles of movements on the y-axis and velocity."
+  },
+  {
+    "construct": "mouse movement consistency",
+    "normalized_construct": null,
+    "measured_by": "bimodality index",
+    "population": "Forty participants",
+    "setting": "laboratory task",
+    "statistic": "M = .43, SD = 0.14",
+    "reliability": null,
+    "justification": "Consistency across trials was evaluated by computing the bimodality index and inspecting visual heatmaps of pooled movements on the x/y plane."
+  },
+  {
+    "construct": "mouse movement consistency",
+    "normalized_construct": null,
+    "measured_by": "movement initiation time",
+    "population": "Forty participants",
+    "setting": "laboratory task",
+    "statistic": "M = 0.43, SD = 0.21",
+    "reliability": null,
+    "justification": "Consistency across participants was evaluated by comparing the distributions of movement initiation times and positions after the stimuli were presented."
+  },
+  {
+    "construct": "discrete mouse movement effects",
+    "normalized_construct": null,
+    "measured_by": "average deviation (AD) of mouse trajectories",
+    "population": "Forty participants",
+    "setting": "laboratory task",
+    "statistic": "t(36) = 0.81, p = .42, g = 0.26",
+    "reliability": null,
+    "justification": "We inspected discrete movement measures by calculating the directness of mouse trajectories towards the response boxes. We expected less direct mouse movements for LL choices, indicating greater reflection on these decisions. Directness was defined as the average deviation (AD) of trajectories from a notional line between starting and ending point of the movement."
+  },
+  {
+    "construct": "continuous mouse movement effects",
+    "normalized_construct": null,
+    "measured_by": "time continuous multiple regression (TCMR)",
+    "population": "Forty participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the statistical analysis of mouse movement dynamics, we performed time continuous multiple linear regression (TCMR; Scherbaum & Dshemuchadse, submitted) on movement angle on the x/y plane."
+  }
+]

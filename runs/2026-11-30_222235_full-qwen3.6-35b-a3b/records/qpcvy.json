@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "persistence",
+    "normalized_construct": null,
+    "measured_by": "persistence task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To operationalize individual differences in persistence, we constructed a Kaplan-Meier survival curve for each participant."
+  },
+  {
+    "construct": "surprise",
+    "normalized_construct": null,
+    "measured_by": "phasic pupil responses",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "we measured pupil diameter during a persistence task, as a physiological marker of surprise (phasic responses) and effort (pre-decision diameter)."
+  },
+  {
+    "construct": "effort",
+    "normalized_construct": null,
+    "measured_by": "pre-decision pupil diameter",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "we measured pupil diameter during a persistence task, as a physiological marker of surprise (phasic responses) and effort (pre-decision diameter)."
+  },
+  {
+    "construct": "intertemporal choice",
+    "normalized_construct": null,
+    "measured_by": "computerized intertemporal choice questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  },
+  {
+    "construct": "locus of control",
+    "normalized_construct": null,
+    "measured_by": "Rotter locus of control questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  },
+  {
+    "construct": "alcohol use",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  },
+  {
+    "construct": "drug abuse",
+    "normalized_construct": null,
+    "measured_by": "Drug Abuse Screening Test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  },
+  {
+    "construct": "nicotine dependence",
+    "normalized_construct": null,
+    "measured_by": "Fagerstrom Test for Nicotine Dependence",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  }
+]

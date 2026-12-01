@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Pavlovian learning profiles",
+    "normalized_construct": null,
+    "measured_by": "gaze index",
+    "population": null,
+    "setting": null,
+    "statistic": "sign-trackers gaze index: M = 0.88; SD = 0.09; goal-trackers gaze index: M = 0.35; SD = 0.25",
+    "reliability": null,
+    "justification": "Participants were categorized into sign-trackers and goal-trackers based on the time allocated towards the location of the CS and the location of the reward during the CS presentation in the Pavlovian learning phase."
+  },
+  {
+    "construct": "incentive value attribution",
+    "normalized_construct": null,
+    "measured_by": "pupil dilation",
+    "population": null,
+    "setting": null,
+    "statistic": "BF10 = 19; err% = 1.24",
+    "reliability": null,
+    "justification": "Pupil dilation in response to CSs typically reflects the acquisition of incentive value by such stimuli (Manohar & Husain, 2015;Schad et al., 2020)."
+  },
+  {
+    "construct": "liking of CSs",
+    "normalized_construct": null,
+    "measured_by": "liking Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": "BF10 = 2.43x10 4 ; err% = 1.54",
+    "reliability": null,
+    "justification": "Before and after this phase, the same liking 9-point Likert scale was presented for each of the three CSs, with the question \"How much do you like this stimulus?\" to ensure (a) that the CSs had comparable at the beginning of the experiment, and (b) that the acquisition of Pavlovian learning was effective at the end of the phase."
+  },
+  {
+    "construct": "current level of hunger",
+    "normalized_construct": null,
+    "measured_by": "rating from 0 (not at all) to 9 (very much)",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 5.5, SD = 1.9",
+    "reliability": null,
+    "justification": "Participants were also asked to rate the current level of hunger from 0 (not at all) to 9 (very much), to ensure a high hunger state (30 Sign-trackers: M = 5.5, SD = 1.9; 30 Goal-trackers: M = 6.6, SD = 1.6)."
+  },
+  {
+    "construct": "maladaptive Pavlovian bias in decision-making",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian-to-Instrumental Transfer paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": "BF12 = 40.37",
+    "reliability": null,
+    "justification": "To test this hypothesis, we implement a modified version of the Pavlovian-to-Instrumental Transfer paradigm (Badioli et al., 2024;Cartoni et al., 2016) which allowed to test optimal and suboptimal strategies of decision-making ."
+  },
+  {
+    "construct": "CS associative value updating",
+    "normalized_construct": null,
+    "measured_by": "Rescorla-Wagner model",
+    "population": null,
+    "setting": null,
+    "statistic": "BF12 = 7.54",
+    "reliability": null,
+    "justification": "The Rescorla-Wagner model [Equation 2 and 3 (Wagner & Rescorla, 1972)] was utilized to compute the associations between CSs, responses, and rewards."
+  },
+  {
+    "construct": "weight of the CSs value with respect to the response value",
+    "normalized_construct": null,
+    "measured_by": "Rescorla-Wagner model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This model enabled the estimation of two parameters crucial to test our hypotheses, namely: • Pavlovian α -the learning rate for CSs value update • γ -the weight of the CSs value with respect to the response value"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "eating restriction",
+    "normalized_construct": null,
+    "measured_by": "Eating Disorders Examination Questionnaire (EDE-Q)",
+    "population": "non-clinical and clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha for the present study samples ranged from 0.85 to 0.95 (see Supplementary Materials).",
+    "justification": "The EDE-Q is a widelyused self-report measure of eating disorder symptoms, used in research with both clinical and non-clinical samples. The EDE-Q provides measures of dietary Restraint, Eating Concern, Shape Concern, and Weight Concernplus a Global scale score computed from the average of the four subscales. Higher scores reflect greater eating-related pathology."
+  },
+  {
+    "construct": "body image disturbances and concerns",
+    "normalized_construct": null,
+    "measured_by": "Body Image Disturbance Questionnaire (BIDQ)",
+    "population": "non-clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The BIDQ comprises quantifies body image impairment in terms of body dissatisfaction, distress and dysfunction. Low scores indicate a low level of concern, no distress, or functional limitation, whereas high scores indicating a high level of concern, emotional distress, or impairment of function. Previous research 51,76 has established the BIDQ as a valid assessment in non-clinical samples with good internal consistency and test-retest reliability."
+  },
+  {
+    "construct": "impulsiveness",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale Version 11 (BIS-11)",
+    "population": "non-clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The BIS-11 is a widely used, selfreported assessment of impulsiveness, which has also been linked to other personality traits including risk-taking propensity and compulsiveness 77 . The BIS-11 assesses three aspects of impulsiveness: (1) Motor Impulsiveness -i.e. acting without thinking, (2) Non-Planning Impulsiveness -i.e. a lack of forethought, and (3) Attentional Impulsiveness -i.e. an inability to focus attention or concentrate. Higher scores indicate greater levels of impulsiveness."
+  },
+  {
+    "construct": "depression, anxiety, and stress",
+    "normalized_construct": null,
+    "measured_by": "Depression Anxiety Stress Scales -21-Item Version (DASS-21)",
+    "population": "non-clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DASS-21 is a set of three self-report scales designed to measure depression, anxiety and stress. Scores for each scale are calculated by summing the relevant subscale items, with higher scores indicating a greater occurrence of the specific dimension. The DASS-21 has demonstrated good psychometric properties, with good concurrent validity and internal consistency 78 ."
+  },
+  {
+    "construct": "obsessive-compulsive behaviours",
+    "normalized_construct": null,
+    "measured_by": "Obsessive-Compulsive Inventory (short version, OCI-R)",
+    "population": "non-clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The OCI-R is a selfreport questionnaire designed to assess a variety of obsessions and compulsions, including obsessing, washing, hoarding, ordering, checking and neutralizing behaviours. The outcome measure is a sum of all items, with a possible range from 0-72, and higher scores indicating greater obsessive-compulsive behaviours. The OCI-R has good to excellent internal consistency, test-retest reliability, and convergent validity 53 ."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "Balloon and Body Analogue Risk Task (B-BART)",
+    "population": "non-clinical and clinical samples",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed the Balloon and Body Analogue Risk Task (B-BART) by adapting a wellestablished behavioural measure of risk-taking, i.e. the Balloon Analogue Risk Task (BART 38 ; see also 74,75 for a similar adaptation of the BART)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "long-range temporal correlation",
+    "normalized_construct": null,
+    "measured_by": "detrended fluctuation analysis (DFA)",
+    "population": "healthy Japanese university students",
+    "setting": "resting-state electroencephalography (EEG) recording",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify LRTC, we performed detrended fluctuation analysis (DFA) Hardstone et al., 2012;Linkenkaer-Hansen et al., 2001;Peng et al., 1994;Zhigalov et al., 2015) using the Neurophysiological Biomarker Toolbox (NBT ver. 0.5.5; Hardstone et al., 2012) The Hurst exponent from the DFA (DFAe), which ranges from 0.5 to 1.0, indicates the degree of the LRTC, with higher values indicating a stronger LRTC."
+  },
+  {
+    "construct": "superiority of intrinsically learned values",
+    "normalized_construct": null,
+    "measured_by": "CIPC-implemented computational model",
+    "population": "healthy Japanese university students",
+    "setting": "internally guided decision making (IDM) task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report the results of the SIV, calculated from the final value at the end of the IDM task (Figure 1(b)), estimated by the computational model implemented with CIPC."
+  },
+  {
+    "construct": "ratio of new stimuli chosen",
+    "normalized_construct": null,
+    "measured_by": "internally guided decision making (IDM) task",
+    "population": "healthy Japanese university students",
+    "setting": "computer-based decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the extent to which extrinsically or intrinsically learned values influenced for trials where a combination of an old stimulus (from the EDM task) and a new stimulus was presented (old-new trials, 44 trials), we calculated the ratio of new stimuli chosen in these trials."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "internally guided decision making (IDM) task",
+    "population": "healthy Japanese university students",
+    "setting": "computer-based decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the reaction time (RT), in the IDM, trials were categorized into three types: old-new trials, old trials (combinations of two stimuli presented in the EDM, six trials), and new trials (combinations of two new stimuli, 55 trials)."
+  }
+]

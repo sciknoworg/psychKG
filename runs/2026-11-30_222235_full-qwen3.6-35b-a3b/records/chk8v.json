@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cognitive effort costs",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Effort Discounting Paradigm (Cog-ED)",
+    "population": "adults aged 18-40 years",
+    "setting": "laboratory calibration session and fMRI scanning",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This calibration session enabled participants to become familiar with the various tasks that they would later perform in the scanner as well as providing a baseline measure of each participant's cognitive effort costs (to be used in the neuroimaging visit)."
+  },
+  {
+    "construct": "decision difficulty",
+    "normalized_construct": null,
+    "measured_by": "proximity metric",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We selected the squared-value of the proximity metric as a trial-by-trial index of decision difficulty."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Effort Discounting Paradigm (Cog-ED)",
+    "population": null,
+    "setting": "fMRI scanning",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, participant choice behavior during the Cog-ED across both the domains in the scanner also replicated prior work (Westbrook et al., 2019)."
+  }
+]

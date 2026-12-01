@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "risky-choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choosing to draw from Jar A indicates an appetite for risk and choosing Jar B indicates an aversion to risk. Risk seeking individuals are those, who chose Jar A (either by choosing to stick to this jar or by actively switching to draw from it) on the majority of trials. Risk averse individuals are those, who chose Jar B (either by choosing to stick to this jar or by actively switching to draw from it) on the majority of trials."
+  },
+  {
+    "construct": "choice strategies",
+    "normalized_construct": null,
+    "measured_by": "verbal descriptions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Crucially, at the end of the experiment, participants were asked to describe any choice strategies they used in the first block (i.e., when making risky decisions alone) and those they used in the second block (i.e., when making decisions after observing the choices made by the other hypothetical players). Participants inserted their verbal descriptions into an empty text box that was not restricted by a maximum length."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "NDBI strategy fidelity",
+    "normalized_construct": null,
+    "measured_by": "Naturalistic Developmental Behavioral Intervention-Fidelity Scale (NDBI-Fi)",
+    "population": "25 families with an autistic toddler and their EI SLP",
+    "setting": "home-based EI sessions",
+    "statistic": "Overall average NDBI-Fi scores were 2.9 out of a possible 5 points (SD: 0.4; Range: 2.2-3.8).",
+    "reliability": null,
+    "justification": "The NDBI-Fi (Frost et al., 2020;Sone et al., 2021) was used to characterize the fidelity with which SLPs implemented individual NDBI strategies during the recorded sessions."
+  },
+  {
+    "construct": "self-reported strategy use",
+    "normalized_construct": null,
+    "measured_by": "Therapeutic Approach Survey",
+    "population": "25 families with an autistic toddler and their EI SLP",
+    "setting": "following recorded sessions",
+    "statistic": "SLPs across the sample reported using a total of 24 different language facilitation strategies, with an average of 9.4 strategies reported in a single session (SD: 4.2).",
+    "reliability": null,
+    "justification": "SLPs completed a survey created by the research team to gather information about the strategies used during the recorded session. SLP participants selected the strategies they used during the session from a list of 27 strategies that are commonly used in EI and autism-specific interventions."
+  }
+]

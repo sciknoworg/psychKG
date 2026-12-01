@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision outcomes",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome random dot motion task",
+    "population": "young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task is a benchmark test of decision models because it yields bimodal distributions of decision outcomes: In addition to a peak or mode in the true direction of motion, there is a secondary, antipodal, mode at 180 • to the true direction."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome random dot motion task",
+    "population": "young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The hitting point is the reported decision outcome (where the participant saccades or moves the mouse) and the hitting time is the decision time component of RT."
+  },
+  {
+    "construct": "perceived motion direction and strength",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome random dot motion task",
+    "population": "young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that performance was well-described by a spherical (3D) diffusion model in which the drift rate encodes perceived motion direction and strength and the points on the bounding sphere representing the decision criterion are projected onto a 2D circle to make a response."
+  }
+]

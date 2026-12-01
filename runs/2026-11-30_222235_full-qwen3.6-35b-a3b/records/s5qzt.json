@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "scientific knowledge",
+    "normalized_construct": null,
+    "measured_by": "11 objective questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .68",
+    "justification": "The apprehension of basic scientific facts was measured using 11 objective questions (e.g., \"Electrons are smaller than atoms\") drawn from previous studies examining general scientific knowledge that is not particularly religiously contested (Impey et al., 2011;Johnson et al., 2015;McPhetres & Zuckerman, 2018)."
+  },
+  {
+    "construct": "trust in science",
+    "normalized_construct": null,
+    "measured_by": "Trust in Science and Scientists Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "Trust in science was measured with the Trust in Science and Scientists Inventory, which captures a general level of trust in science and scientists (Nadelson et al., 2014)."
+  },
+  {
+    "construct": "health literacy",
+    "normalized_construct": null,
+    "measured_by": "short form of the European Health Literacy Survey Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "Individuals' self-reported knowledge, motivation, and competencies to access, understand, appraise and apply health information were measured using the short form of the European Health Literacy Survey Questionnaire, which consists of 16 items (HLS-EU-Q16; Pelikan et al., 2019), such as \"How easy is it for you to understand information in the media on how to get healthier?\"."
+  },
+  {
+    "construct": "conspiracy ideation",
+    "normalized_construct": null,
+    "measured_by": "15-item Generic Conspiracist Beliefs scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .95",
+    "justification": "The 15-item Generic Conspiracist Beliefs scale was used to measure individual differences in generic conspiracist ideation (Brotherton et al., 2013)."
+  },
+  {
+    "construct": "health-promoting lifestyle",
+    "normalized_construct": null,
+    "measured_by": "Health-Promoting Lifestyle Profile II",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .94",
+    "justification": "To measure the extent to which adults engage in a health-promoting lifestyle, we used the Health-Promoting Lifestyle Profile II (HPLP II; Walker & Hill-Polerecky, 1996)."
+  },
+  {
+    "construct": "COVID-19 compliance",
+    "normalized_construct": null,
+    "measured_by": "11-item scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .90",
+    "justification": "Compliance with COVID-19 prevention guidelines was measured using an 11-item scale, which tackles different COVID-19 preventive behaviors outlined by the World Health Organization, Centers for Disease Control and Prevention, and European Center for Disease Prevention and Control (e.g., \"Frequently washing your hands with soap and water for at least 20 seconds\"; Plohl & Musil, 2021)."
+  },
+  {
+    "construct": "COVID-19 vaccination intention",
+    "normalized_construct": null,
+    "measured_by": "one additional question",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Those who answered with \"No\", received one additional question aimed at measuring their COVID-19 vaccination intention. The response format for this question was a 5-point agreement scale ranging from \"Definitely not\" to \"Definitely yes\"."
+  },
+  {
+    "construct": "religiosity",
+    "normalized_construct": null,
+    "measured_by": "one item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Religiosity was assessed with one item; specifically, participants were asked to express their level of agreement with the statement \"I am very religious\" on a 7-point agreement scale from \"Strongly disagree\" to \"Strongly agree\"."
+  },
+  {
+    "construct": "political conservatism",
+    "normalized_construct": null,
+    "measured_by": "two questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .94",
+    "justification": "Finally, political conservatism was measured using the following two questions: \"How would you describe your political outlook with regard to (1) social / (2) economic issues?\", answered on a response scale from 1 (\"Very liberal\") to 7 (\"Very conservative\"; e.g., Talhelm et al., 2015)."
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "conjunction fallacy",
+    "normalized_construct": null,
+    "measured_by": "Linda problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We began our investigations of GPT-3's decision-making by prompting the canonical \"Linda problem\" 15 (Linda, see Figure 1A). This problem has been known to assess the conjunction fallacy, a formal fallacy that occurs when it is assumed that specific conditions are more probable than a single general one."
+  },
+  {
+    "construct": "base-rate fallacy",
+    "normalized_construct": null,
+    "measured_by": "cab problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we prompted the so-called \"cab problem\" 16 (Cab, see SI Appendix), in which participants commonly fail to take the base rate of different colors of taxis in a city into account when judging the probability of the color of a cab that was involved in an accident."
+  },
+  {
+    "construct": "decision-making from descriptions",
+    "normalized_construct": null,
+    "measured_by": "Decisions from descriptions paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": "t(29134) = −16.85, p =< .001",
+    "reliability": null,
+    "justification": "In the decisions from descriptions paradigm, a decision-maker is asked to choose between one of two hypothetical gambles like the ones shown in Figure 2A. To test whether GPT-3 can reliably solve such problems, we presented the model with over 13, 000 problems taken from a recent benchmark data-set 26 ."
+  },
+  {
+    "construct": "information search",
+    "normalized_construct": null,
+    "measured_by": "Toma scenario",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ruggeri et al. 18 manipulated the particular reasons for why a fictitious character named Toma was repeatedly late to school (Toma, see SI Appendix). While for one group he was frequently late because his bicycle had broken, for the other group he was late for various reasons with half of them being that he could not find various objects."
+  },
+  {
+    "construct": "congruence bias",
+    "normalized_construct": null,
+    "measured_by": "Baron et al. illness test scenario",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Secondly, we confronted GPT-3 with a scenario originally presented by Baron et al. 19 in which subjects need to choose an appropriate test to discriminate between two illnesses (Test, see SI Appendix). Empirically, participants tend to choose the wrong test, likely because they overvalue questions that have a high probability of a positive result given the most likely hypothesis."
+  },
+  {
+    "construct": "logical reasoning",
+    "normalized_construct": null,
+    "measured_by": "Wason's Card Selection Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we presented Wason's well-known \"Card Selection Task\" 20 to GPT-3, explaining that the visible faces of four cards showed A, K, 4 and 7, and that the truth of the proposition \"If a card shows a vowel on one face, then its opposite face shows an even number\" needed to be tested (Wason, see SI Appendix)."
+  },
+  {
+    "construct": "deliberation",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also tried to estimate GPT-3's tendency to override an incorrect fast response with answers derived by further deliberation. For this, we prompted the three items of the Cognitive Reflection Test 21 (CRT1-CRT3, see SI Appendix)."
+  },
+  {
+    "construct": "causal reasoning",
+    "normalized_construct": null,
+    "measured_by": "Blicket experiment",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a first test, we prompted GPT-3 with a version of the well-known \"Blicket\" experiment 23 (Blicket, see SI Appendix). For this, blickets are introduced as objects that turn on a machine."
+  },
+  {
+    "construct": "causal reasoning",
+    "normalized_construct": null,
+    "measured_by": "Intervene task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a second test, we asked GPT-3 to intervene in a scenario by removing the correct object to prevent an effect after having read about three different objects, one causing and two not causing the effect (in this case, an allergic reaction; Intervene, see SI Appendix)."
+  },
+  {
+    "construct": "mature causal reasoning",
+    "normalized_construct": null,
+    "measured_by": "Mature causal reasoning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the final test, we probed GPT-3's ability of mature causal reasoning 24 (Mature, see SI Appendix). In this task, GPT-3 was told that there were four pills: A, B, C and D."
+  },
+  {
+    "construct": "exploration-exploitation trade-off",
+    "normalized_construct": null,
+    "measured_by": "Wilson's horizon task",
+    "population": null,
+    "setting": null,
+    "statistic": "t(38878) = −5.03, p < .001",
+    "reliability": null,
+    "justification": "Wilson's horizon task is the canonical experiment to test whether a decision-maker applies the two aforementioned forms of exploration 30 . It involves a series of two-armed bandit tasks, in each of which the decision-maker is provided with data from four forced-choice trials, followed by either one or six free-choice trials (referred to as the horizon)."
+  },
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "Two-step task paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": "t(1982) = −6.16, p < .001",
+    "reliability": null,
+    "justification": "These two modes of learning can be disentangled empirically in the two-step task paradigm 35 . The two-step task involves a series of two-stage decision problems."
+  },
+  {
+    "construct": "causal reasoning",
+    "normalized_construct": null,
+    "measured_by": "Waldman & Hagmayer experiment",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Waldman & Hagmayer 38 devised an experiment to highlight that people are sensitive to the difference between seeing and doing. They first presented subjects with 20 observations of a three-variable system, and then provided additional information about the causal structure of the system."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "true value of items",
+    "normalized_construct": null,
+    "measured_by": "liking-ratings",
+    "population": "Caltech students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants first provided liking-ratings for 70 snack items on a -10 to 10 scale, which are used as an independent measure of the items' true values."
+  }
+]

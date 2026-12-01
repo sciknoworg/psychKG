@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "statetrait anxiety index (STAI-T)",
+    "population": "subset of task participants (n=173)",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we collected the following psychometric surveys from a subset of task participants (n=173): the statetrait anxiety index (STAI-T), the Zung depression scale (SDS), and the obsessive-compulsive inventory (OCI-R) ( Fig. 4A)."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Zung depression scale (SDS)",
+    "population": "subset of task participants (n=173)",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we collected the following psychometric surveys from a subset of task participants (n=173): the statetrait anxiety index (STAI-T), the Zung depression scale (SDS), and the obsessive-compulsive inventory (OCI-R) ( Fig. 4A)."
+  },
+  {
+    "construct": "intrusive thoughts and rumination",
+    "normalized_construct": null,
+    "measured_by": "statetrait anxiety index (STAI-T)",
+    "population": "subset of task participants (n=173)",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Factor analysis identified three, non-overlapping prominent factors ( Fig. S3A): positive affect (factor 1; e.g. \"I am content\"), intrusive thoughts and rumination (factor 2; e.g. \"I lack self-confidence\"), and obsessive-compulsive behaviors (factor 3; e.g. \"I feel I have to repeat certain numbers\") ( Fig. 4B, Table 2)."
+  },
+  {
+    "construct": "intrusive thoughts and rumination",
+    "normalized_construct": null,
+    "measured_by": "Zung depression scale (SDS)",
+    "population": "subset of task participants (n=173)",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Factor analysis identified three, non-overlapping prominent factors ( Fig. S3A): positive affect (factor 1; e.g. \"I am content\"), intrusive thoughts and rumination (factor 2; e.g. \"I lack self-confidence\"), and obsessive-compulsive behaviors (factor 3; e.g. \"I feel I have to repeat certain numbers\") ( Fig. 4B, Table 2)."
+  },
+  {
+    "construct": "intrusive thoughts and rumination",
+    "normalized_construct": null,
+    "measured_by": "obsessive-compulsive inventory (OCI-R)",
+    "population": "subset of task participants (n=173)",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Factor analysis identified three, non-overlapping prominent factors ( Fig. S3A): positive affect (factor 1; e.g. \"I am content\"), intrusive thoughts and rumination (factor 2; e.g. \"I lack self-confidence\"), and obsessive-compulsive behaviors (factor 3; e.g. \"I feel I have to repeat certain numbers\") ( Fig. 4B, Table 2)."
+  },
+  {
+    "construct": "obsessive-compulsive behaviors",
+    "normalized_construct": null,
+    "measured_by": "obsessive-compulsive inventory (OCI-R)",
+    "population": "subset of task participants (n=173)",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Factor analysis identified three, non-overlapping prominent factors ( Fig. S3A): positive affect (factor 1; e.g. \"I am content\"), intrusive thoughts and rumination (factor 2; e.g. \"I lack self-confidence\"), and obsessive-compulsive behaviors (factor 3; e.g. \"I feel I have to repeat certain numbers\") ( Fig. 4B, Table 2)."
+  }
+]

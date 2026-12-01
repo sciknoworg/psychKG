@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "reappraisal use",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "r = 0.16",
+    "reliability": "α = 0.83",
+    "justification": "We assessed reappraisal use via two items from the Emotion Regulation Questionnaire 63 , based on advice from the scale's creator: \"When I want to experience more positive emotions, I alter the way I'm thinking about the situation\" and \"When I want to reduce negative emotions, I change my perspective on the situation\" (α = 0.83)."
+  },
+  {
+    "construct": "emotional well-being",
+    "normalized_construct": null,
+    "measured_by": "overall index of emotional well-being",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "r = 0.16",
+    "reliability": "α = 0.89",
+    "justification": "The average inter-item correlation was 0.45, and exploratory factor analysis corroborated this decision for a one-factor structure. Therefore, we created an overall index of emotional wellbeing (α = 0.89)."
+  },
+  {
+    "construct": "job performance",
+    "normalized_construct": null,
+    "measured_by": "single-item self-report measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "r = 0.05",
+    "reliability": null,
+    "justification": "Adhering to our pre-registration, we assessed self-reported job performance with one item 72 . We asked, \"In the past year, how well have you performed your job duties?\" Participants rated their answers on a scale from 0 (not at all well) to 100 (extremely well)."
+  },
+  {
+    "construct": "reappraisal beliefs",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.04, SE = 0.04, t(2344) = 1.03, P = 0.304, d = 0.04, 95% CI = [-0.04, 0.12]",
+    "reliability": null,
+    "justification": "We pre-registered the hypotheses that the reappraisal (vs. active control) condition would trigger larger increases in reappraisal beliefs (i.e., believing that reappraisal can change emotions) and reappraisal intentions (i.e., planning to use reappraisal to change emotions)."
+  },
+  {
+    "construct": "reappraisal intentions",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.08, SE = 0.04, t(2344) = 1.98, P = 0.048, d = 0.08, 95% CI = [0.001, 0.16]",
+    "reliability": null,
+    "justification": "We pre-registered the hypotheses that the reappraisal (vs. active control) condition would trigger larger increases in reappraisal beliefs (i.e., believing that reappraisal can change emotions) and reappraisal intentions (i.e., planning to use reappraisal to change emotions)."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = -0.12, SE = 0.04, t(2344) = -3.10, P = 0.002, d = -0.13, 95% CI = [-0.21, -0.05]",
+    "reliability": null,
+    "justification": "We first tested the effects on emotional well-being outcomes, with pre-registered hypotheses that the reappraisal (vs. active control) condition would lead to less frequent stress, more frequent happiness, greater sense of control over stressors, and more frequent action-taking to solve problems six months later."
+  },
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.02, SE = 0.04, t(2344) = 0.52, P = 0.606, d = 0.02, 95% CI = [-0.06, 0.10]",
+    "reliability": null,
+    "justification": "We first tested the effects on emotional well-being outcomes, with pre-registered hypotheses that the reappraisal (vs. active control) condition would lead to less frequent stress, more frequent happiness, greater sense of control over stressors, and more frequent action-taking to solve problems six months later."
+  },
+  {
+    "construct": "sense of control over stressors",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.11, SE = 0.04, t(2344) = 2.62, P = 0.009, d = 0.11, 95% CI = [0.03, 0.19]",
+    "reliability": null,
+    "justification": "We first tested the effects on emotional well-being outcomes, with pre-registered hypotheses that the reappraisal (vs. active control) condition would lead to less frequent stress, more frequent happiness, greater sense of control over stressors, and more frequent action-taking to solve problems six months later."
+  },
+  {
+    "construct": "action-taking to solve problems",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.14, SE = 0.04, t(2344) = 3.37, P < 0.001, d = 0.14, 95% CI = [0.06, 0.22]",
+    "reliability": null,
+    "justification": "We first tested the effects on emotional well-being outcomes, with pre-registered hypotheses that the reappraisal (vs. active control) condition would lead to less frequent stress, more frequent happiness, greater sense of control over stressors, and more frequent action-taking to solve problems six months later."
+  },
+  {
+    "construct": "job satisfaction",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.08, SE = 0.04, t(2083) = 2.21, P = 0.027, d = 0.10, 95% CI = [0.01, 0.18]",
+    "reliability": null,
+    "justification": "We next tested the effects on workplace outcomes, with pre-registered hypotheses that the reappraisal intervention would lead to higher job satisfaction and resilience at work among people who reported lower support at work."
+  },
+  {
+    "construct": "resilience at work",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.03, SE = 0.04, t(2081) = 0.79, P = 0.433, η² = 0.0003",
+    "reliability": null,
+    "justification": "We next tested the effects on workplace outcomes, with pre-registered hypotheses that the reappraisal intervention would lead to higher job satisfaction and resilience at work among people who reported lower support at work."
+  },
+  {
+    "construct": "impatience",
+    "normalized_construct": null,
+    "measured_by": "incentivized decision-making task",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = -0.10, SE = 0.04, t(2345) = -2.51, P = 0.012, d = -0.10, 95% CI = [-0.18, -0.02]",
+    "reliability": null,
+    "justification": "Not only did we observe significant differences in self-reported workplace outcomes such as quit intentions and job performance, but we also found a significant difference in an incentivized decision-making measure of impatience."
+  },
+  {
+    "construct": "quit intentions",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.12, SE = 0.04, t(2181) = 2.80, P = 0.005, d = 0.12, 95% CI = [0.04, 0.20]",
+    "reliability": null,
+    "justification": "Not only did we observe significant differences in self-reported workplace outcomes such as quit intentions and job performance, but we also found a significant difference in an incentivized decision-making measure of impatience."
+  },
+  {
+    "construct": "workplace well-being",
+    "normalized_construct": null,
+    "measured_by": "composite factor",
+    "population": "Head Start workers",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.14, SE = 0.04, t(2084) = 3.13, P = 0.002, d = 0.14, 95% CI = [0.05, 0.22]",
+    "reliability": null,
+    "justification": "To provide a broader understanding of findings, we conducted an unregistered exploratory factor analysis on these four outcomes, which resulted in a single \"workplace wellbeing\" factor (see factor loadings in supplementary information)."
+  }
+]

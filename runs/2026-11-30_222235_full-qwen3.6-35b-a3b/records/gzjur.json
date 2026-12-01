@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "zero-shot learning of novel behaviours",
+    "normalized_construct": null,
+    "measured_by": "novel experimental paradigm",
+    "population": "12 subjects aged 18-35",
+    "setting": null,
+    "statistic": "mean proportion of 0.77 (SD = 0.29)",
+    "reliability": null,
+    "justification": "We demonstrate that humans can learn entirely novel sequences of actions without practice, by generalising learned sequence structures from one context to another. Computational modelling showed that this 'zero-shot learning' of novel behaviours was successfully captured by a hierarchical organisation of the kind we propose."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "sharing discernment",
+    "normalized_construct": null,
+    "measured_by": "headline task",
+    "population": null,
+    "setting": null,
+    "statistic": "mean sharing discernment across all conditions was 0.56 (SD = 1.0)",
+    "reliability": null,
+    "justification": "All participants then completed a headline task assessing their sharing intentions for a set of 12 headlines."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test-2",
+    "population": null,
+    "setting": null,
+    "statistic": "mean CRT-2 score (on a scale from 0 to 4) in non-adopters was 2.74 (SD = 0.93, t(220.77) = 3.00, p = .003)",
+    "reliability": null,
+    "justification": "After the main task, participants completed the Cognitive Reflection Test-2 (CRT-2; Thomson & Oppenheimer, 2016)."
+  }
+]

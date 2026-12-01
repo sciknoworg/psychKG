@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "response accuracy",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "students from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The primary measures of interest were (1) response accuracy, (2) the rate of partial muscle activation, (3) the premotor time (PMT), (4) the slope of muscle activation, and (5) the motor time (MT: latency between the onset of muscle activation and the response) 7 ."
+  },
+  {
+    "construct": "rate of partial muscle activation",
+    "normalized_construct": null,
+    "measured_by": "EMG recording",
+    "population": "students from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The EMG activity of a group of muscles (the flexor pollicis brevis in particular, involved in the flexion of the thumb at both carpometacarpal and metacarpophalangeal joints) was recorded using two active Ag/Cl electrodes fixed 1 cm apart on the skin of the thenar eminence of each hand."
+  },
+  {
+    "construct": "premotor time",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "students from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The primary measures of interest were (1) response accuracy, (2) the rate of partial muscle activation, (3) the premotor time (PMT), (4) the slope of muscle activation, and (5) the motor time (MT: latency between the onset of muscle activation and the response) 7 ."
+  },
+  {
+    "construct": "motor time",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "students from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The primary measures of interest were (1) response accuracy, (2) the rate of partial muscle activation, (3) the premotor time (PMT), (4) the slope of muscle activation, and (5) the motor time (MT: latency between the onset of muscle activation and the response) 7 ."
+  },
+  {
+    "construct": "slope of muscle activation",
+    "normalized_construct": null,
+    "measured_by": "EMG recording",
+    "population": "students from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The EMG activity of a group of muscles (the flexor pollicis brevis in particular, involved in the flexion of the thumb at both carpometacarpal and metacarpophalangeal joints) was recorded using two active Ag/Cl electrodes fixed 1 cm apart on the skin of the thenar eminence of each hand."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "probability discounting",
+    "normalized_construct": null,
+    "measured_by": "5-trial adjusting probability task",
+    "population": "30 participants recruited from Prolific",
+    "setting": "online platform",
+    "statistic": "d=0.78",
+    "reliability": null,
+    "justification": "All four discounting tasks were 5-trial adjusting probability tasks (Cox & Dallery, 2016;Jarmolowicz et al., 2016;Miranda et al., 2018)."
+  },
+  {
+    "construct": "probability matching",
+    "normalized_construct": null,
+    "measured_by": "probability matching task",
+    "population": "30 participants recruited from Prolific",
+    "setting": "online platform",
+    "statistic": "r 2 =0.99; MAE=0.02",
+    "reliability": null,
+    "justification": "The probability matching task involved four, 10-trial blocks (40 total trials; Figure 1)."
+  },
+  {
+    "construct": "ethical theory preference",
+    "normalized_construct": null,
+    "measured_by": "preference assessment for ethical theory",
+    "population": "30 participants recruited from Prolific",
+    "setting": "online platform",
+    "statistic": "r = -.53",
+    "reliability": null,
+    "justification": "The final task that all participants completed was a preference assessment for ethical theory (Figure 1). Specifically, participants were asked to rank five ethical statements from most-to-least important when deciding whether something is the \"right thing to do\" or the \"wrong thing to do\"."
+  }
+]

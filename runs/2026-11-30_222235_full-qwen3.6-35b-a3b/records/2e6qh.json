@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "umpire sensitivity",
+    "normalized_construct": null,
+    "measured_by": "signal detection paradigm",
+    "population": "elite cricket umpires",
+    "setting": null,
+    "statistic": "F(2, 14.56) = 21.15, p < .001, ηp2 = 0.74",
+    "reliability": null,
+    "justification": "We assess umpire performance using a signal detection paradigm (Green & Swets, 1966) to take into account the multiple ways to be right (hits and correct rejections) and wrong (misses and false alarms)."
+  },
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "signal detection paradigm",
+    "population": "elite cricket umpires",
+    "setting": null,
+    "statistic": "F(2, 12.39) = 6.56, p =.011, ηp2 = 0.51",
+    "reliability": null,
+    "justification": "Response bias scores <1 indicate a liberal response bias (that is, a tendency to respond \"out\" regardless of whether the player is actually out or not) and scores >1 indicate conservative response bias (that is, a tendency to respond \"not out\" regardless of whether the player is actually out or not)."
+  },
+  {
+    "construct": "LBW decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "match referee ratings",
+    "population": "elite cricket umpires",
+    "setting": null,
+    "statistic": "98.08%",
+    "reliability": null,
+    "justification": "The data included the decision made by the umpire (\"out\" or \"not out\"), and a rating of the decision from a match referee (\"correct\", \"incorrect\", or \"inconclusive\") for all games between 2009-2016."
+  }
+]

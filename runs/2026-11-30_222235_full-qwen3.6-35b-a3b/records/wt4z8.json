@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "emotional responses to the task",
+    "normalized_construct": null,
+    "measured_by": "Emotional Response to Task Scale (ERTS)",
+    "population": "SWPS University students",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .81",
+    "justification": "To assess participants' emotional responses to the task, we used the Emotional Response to Task Scale (ERTS), which included five items-four measuring negative affect (\"The study was difficult,\" \"The study was unpleasant,\" \"The study was boring,\" and \"The study was stressful for me\") and one measuring positive affect (\"I liked the study\")."
+  },
+  {
+    "construct": "objective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test (BNT)",
+    "population": "SWPS University students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Numeracy was assessed using the 4-item Berlin Numeracy Test (BNT; Cokely et al., 2012) and the 8-item Subjective Numeracy Scale (SNS; Fagerlin et al., 2007). In the BNT, participants solved tasks that required an understanding of statistics and probability (e.g., \"Imagine we are rolling a five-sided die 50 times. On average, how many times would the die land on an odd number?\"). Scores ranged from 0 to 4, with higher scores indicating greater objective numeracy."
+  },
+  {
+    "construct": "subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale (SNS)",
+    "population": "SWPS University students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the SNS, participants rated their perceived numerical competence on a 6-point scale. Items assessed their confidence in working with numbers (e.g., \"How good are you at working with percentages?\") and their preference for numerical information (e.g., \"How often do you find numerical information useful?\")."
+  },
+  {
+    "construct": "math attitudes",
+    "normalized_construct": null,
+    "measured_by": "Mathematics Attitude Scale for Adults (MASA)",
+    "population": "SWPS University students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MASA, on the other hand, measures individuals' attitudes toward mathematics across three dimensions: cognitive, affective, and behavioral. Higher scores on the MASA indicate a more positive attitude toward mathematics."
+  },
+  {
+    "construct": "EV-consistent choices",
+    "normalized_construct": null,
+    "measured_by": "Lottery Task",
+    "population": "SWPS University students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used 10 lottery problems developed by , adapted from Cokely & Kelley (2009). Each task presented participants with a choice between two options (e.g., Option A: Lose PLN 50 for sure, or Option B: A 50% chance to lose PLN 400 and a 50% chance to lose nothing)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "internal motivation to respond without prejudice",
+    "normalized_construct": null,
+    "measured_by": "Internal Motivation to Respond Without Prejudice questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Omega = .85",
+    "justification": "Internal Motivation to Respond Without Prejudice. A 5-item questionnaire that asses a person's internal motivation to respond without prejudice (Plant & Devine, 1998). The scale demonstrated strong reliability in the current sample (Omega = .85)."
+  },
+  {
+    "construct": "external motivation to respond without prejudice",
+    "normalized_construct": null,
+    "measured_by": "External Motivation to Respond Without Prejudice questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Omega = .79",
+    "justification": "External Motivation to Respond Without Prejudice. A 5-item questionnaire that asses a person's external motivation to respond without prejudice (Plant & Devine, 1998). The scale demonstrated moderate to strong reliability in the current sample (Omega = .79)."
+  },
+  {
+    "construct": "social dominance orientation",
+    "normalized_construct": null,
+    "measured_by": "Social Dominance Orientation questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Omega = .81",
+    "justification": "Social Dominance Orientation. A 16-item questionnaire that asses a person's preference for inequality among social groups (Pratto et al., 1994). The scale demonstrated strong reliability in the current sample (Omega = .81)."
+  },
+  {
+    "construct": "probabilistic category learning",
+    "normalized_construct": null,
+    "measured_by": "weather prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine whether and how pre-existing task-irrelevant associations disrupt probabilistic learning, we created a modified version of the weather prediction task (WPT; Knowlton et al., 1994)."
+  }
+]

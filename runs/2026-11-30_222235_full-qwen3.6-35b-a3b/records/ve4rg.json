@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence",
+    "population": "healthy volunteers (ages 14 to 24 years; N = 54)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dataset also includes for each subject a Wechsler Abbreviated Scale of Intelligence (Wechsler, 1999)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "healthy volunteers (ages 14 to 24 years; N = 54)",
+    "setting": "lab setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 2, we analyzed an empirical dataset with N = 54 participants who completed three sessions of a two-step decision task in a lab setting."
+  }
+]

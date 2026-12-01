@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "road-crossing decisions",
+    "normalized_construct": null,
+    "measured_by": "HTC Vive Virtual Reality (VR) headset",
+    "population": "university participants",
+    "setting": "virtual reality experiment",
+    "statistic": "Mean absolute deviation (MAD) of the predictions across scenarios is 0.37 s.",
+    "reliability": null,
+    "justification": "Standing upright and wearing an HTC Vive Virtual Reality (VR) headset, the participants experienced a VR scene, created in Unity 2018, consisting of a straight two-lane road of total width 5.85 m, with a zebra crossing at the participant's location; see Figure 2 for an illustration."
+  },
+  {
+    "construct": "road-crossing decisions",
+    "normalized_construct": null,
+    "measured_by": "CAVE-based pedestrian simulator",
+    "population": "Forty participants (age 19-36)",
+    "setting": "CAVE-based pedestrian simulator",
+    "statistic": "For non-eHMI yielding trials the Mean absolute deviation (MAD) of the predictions is 0.44 s.",
+    "reliability": null,
+    "justification": "The experiment took place in the University of Leeds HIKER (Highly Immersive Kinematic Experimental Research) lab, a CAVE-based pedestrian simulator with projection on three walls and a 9 m × 4 m floor space on which participants could walk freely, while their head position and orientation was being tracked, for perspective correction and movement recording."
+  }
+]

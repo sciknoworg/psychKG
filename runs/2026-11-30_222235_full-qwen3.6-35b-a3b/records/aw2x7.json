@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "online participants and laboratory volunteers",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a binary choice task featuring a sure and a risky option in each trial."
+  },
+  {
+    "construct": "expected value maximization",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "online participants and laboratory volunteers",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a binary choice task featuring a sure and a risky option in each trial."
+  }
+]

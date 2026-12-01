@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "cognitive empathy",
+    "normalized_construct": null,
+    "measured_by": "QCAE",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha .915",
+    "justification": "Study 4 also included measures of cognitive and affective empathy (QCAE) 42 and wise reasoning 43 to investigate whether impact uncertainty's prosocial effect depends on individual differences."
+  },
+  {
+    "construct": "affective empathy",
+    "normalized_construct": null,
+    "measured_by": "QCAE",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha .833",
+    "justification": "Study 4 also included measures of cognitive and affective empathy (QCAE) 42 and wise reasoning 43 to investigate whether impact uncertainty's prosocial effect depends on individual differences."
+  },
+  {
+    "construct": "wise reasoning",
+    "normalized_construct": null,
+    "measured_by": "wise reasoning",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "range Cronbach's alpha = .756 to .863",
+    "justification": "Study 4 also included measures of cognitive and affective empathy (QCAE) 42 and wise reasoning 43 to investigate whether impact uncertainty's prosocial effect depends on individual differences."
+  },
+  {
+    "construct": "beliefs about social norms",
+    "normalized_construct": null,
+    "measured_by": "incentivized coordination game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a third study, we showed that the opposing effects of outcome and impact uncertainty on prosocial behavior are paralleled at the level of beliefs about social norms, measured via an incentivized coordination game (see Supplementary Notes)."
+  }
+]

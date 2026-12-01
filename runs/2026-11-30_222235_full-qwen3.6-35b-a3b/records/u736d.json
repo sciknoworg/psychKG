@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "prosocial tendencies",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "33.57% (SD=28.40%)",
+    "reliability": null,
+    "justification": "Prosocial tendencies were measured as the proportion of cooperative PGG decisions made by each participant ."
+  },
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "university students",
+    "setting": "post-scan task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an independent measure of prosociality, participants played two dictator games upon exiting the scanner: one with a student from the prosocial school and one with a student from the antisocial school."
+  },
+  {
+    "construct": "norm-detection",
+    "normalized_construct": null,
+    "measured_by": "Explicit Estimation",
+    "population": "university students",
+    "setting": "survey",
+    "statistic": "t(41)=4.34, d=0.67, p < .001",
+    "reliability": null,
+    "justification": "Using a slider bar, participants estimated the percentage of students that cooperated from each school. We took the difference between these scores for each participant to compute a measure of norm-detection (i.e., the extent to which students from the prosocial school cooperated more often than the antisocial school)."
+  },
+  {
+    "construct": "group identification",
+    "normalized_construct": null,
+    "measured_by": "group identification survey",
+    "population": "university students",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two survey measures were collected and analyzed for exploratory analyses reported in the supplement: emotional ratings for each PGG outcome (see Supplementary Sec. S1) and group identification with each university (Van Bavel & Cunningham, 2012) (see Supplementary Sec. S2)."
+  },
+  {
+    "construct": "emotional ratings",
+    "normalized_construct": null,
+    "measured_by": "emotional ratings survey",
+    "population": "university students",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, after the main task, participants reported how positively and negatively they felt upon giving and keeping; when using relative positive affect during giving versus keeping as an alternative measure of individual cooperative preference, we observed the same patterns of activation in vmPFC and dlPFC described above"
+  }
+]

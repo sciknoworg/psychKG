@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "sharing intentions",
+    "normalized_construct": null,
+    "measured_by": "news-sharing task",
+    "population": "American participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated how likely they would be to share the headline if they were to see it on social media."
+  },
+  {
+    "construct": "headline perceived accuracy",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Note that headline perceived accuracy was measured with Likert scales and within-participant centered before model fitting to ensure β0 has a meaningful interpretation (i.e., capturing the drift rate for headlines with average perceived accuracy; note this parameter was not the focus of our investigation or analyses)."
+  },
+  {
+    "construct": "amount of deliberation",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": "b = -0.06 [-0.24, 0.14], d = -0.02 [-0.11, 0.06], BF = 0.13",
+    "reliability": null,
+    "justification": "Crucially, DDMs enable us to make separable inferences about the (i) amount of deliberation that occurs and (ii) extent to which that deliberation is influenced by accuracy."
+  },
+  {
+    "construct": "weight on accuracy",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": "b = 0.19 [0.02, 0.37], d = 0.19 [0.01, 0.36], BF = 3.35",
+    "reliability": null,
+    "justification": "we focus specifically on the effect of the headline's perceived accuracy to test the attention account's prediction that accuracy prompts will increase the weight put on perceived accuracy when deliberating."
+  }
+]

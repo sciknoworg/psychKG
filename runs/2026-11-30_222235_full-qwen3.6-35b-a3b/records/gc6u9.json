@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "rationality",
+    "normalized_construct": null,
+    "measured_by": "base-rate word problems",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "r(28) = 0.64, p = .0001",
+    "reliability": null,
+    "justification": "Within our reasoning task, participants completed a series of base-rate word problems wherein their decisions were either biased by a provided stereotype or based on statistical probability. Post experiment, we defined participant rationality as the percentage of responses that were made based on likelihood."
+  }
+]

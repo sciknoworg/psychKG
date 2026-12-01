@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "learning",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "Aarhus University students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the role of estimation uncertainty and complex interactions between visual fixation, learning, and choice, we administered a multi-armed bandit task in which we also tracked subjects' gaze as they chose repeatedly between six, initially unknown, options."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "Aarhus University students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the role of estimation uncertainty and complex interactions between visual fixation, learning, and choice, we administered a multi-armed bandit task in which we also tracked subjects' gaze as they chose repeatedly between six, initially unknown, options."
+  },
+  {
+    "construct": "visual fixation",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 eye tracker",
+    "population": "Aarhus University students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded eye movements and pupillary responses using a desk-mounted EyeLink 1000 eye tracker (SR Research, https://www.sr-research.com/) with a monocular sampling rate of 500 Hz."
+  }
+]

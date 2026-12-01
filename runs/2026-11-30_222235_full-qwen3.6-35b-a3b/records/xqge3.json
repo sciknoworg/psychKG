@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "global comparison beliefs",
+    "normalized_construct": null,
+    "measured_by": "direct global comparison questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Direct global comparison questions (for sleep) asked 'Think about an average person your age and gender. How much sleep do you typically get compared to the average person?' In Study 3, the wording of the direct global question was changed to 'Think about all University of [blinded] students. How much sleep do you typically get compared to University of [blinded] students?'"
+  },
+  {
+    "construct": "local comparison beliefs",
+    "normalized_construct": null,
+    "measured_by": "direct local comparison questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Direct local comparison questions asked 'Think about your close peers (people you see or hang out with often). How much sleep do you typically get compared to your close peers?'"
+  },
+  {
+    "construct": "expert comparison beliefs",
+    "normalized_construct": null,
+    "measured_by": "direct expert questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Direct expert questions for all three studies asked 'Think about the amount of sleep that experts recommend. How much sleep do you typically get compared to what experts recommend?'"
+  },
+  {
+    "construct": "absolute behavior frequency",
+    "normalized_construct": null,
+    "measured_by": "self-estimates of behavior frequency",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants always answered the importance-of-change items first-six for each of the three behaviors. Next, participants answered items about amount-relevant beliefs-i.e., absolute behavior estimates and direct comparison questions involving global, local, and expert standards."
+  }
+]

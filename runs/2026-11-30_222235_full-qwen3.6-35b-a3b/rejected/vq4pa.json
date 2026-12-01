@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.0
+    },
+    "record": {
+      "construct": "moral decision making",
+      "normalized_construct": null,
+      "measured_by": "Moral Decision Task",
+      "population": "British participants",
+      "setting": "laboratory task",
+      "statistic": "t60 = 2.850, p = 0.006",
+      "reliability": null,
+      "justification": "We developed a moral decision-making paradigm (Crockett et al., 2014, 2015, 2017) where participants made 204 decisions that involved a trade-off between real monetary rewards and mildly painful electric shocks (Figure 2a)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.3
+    },
+    "record": {
+      "construct": "blame judgments",
+      "normalized_construct": null,
+      "measured_by": "Moral Judgment Task",
+      "population": "UK university students",
+      "setting": "online crowdsourcing platform, Prolific",
+      "statistic": "t = 5.563, p < .001, d = 0.976",
+      "reliability": null,
+      "justification": "We tested our pre-registered prediction that participants would judge decisions to take dirty money as more blameworthy when the destination of the money was personal profit relative to charitable donation using a Moral Judgment Task."
+    }
+  }
+]

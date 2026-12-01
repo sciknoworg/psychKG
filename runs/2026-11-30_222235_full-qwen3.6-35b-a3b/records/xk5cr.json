@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Subjective poverty",
+    "normalized_construct": null,
+    "measured_by": "The MacArthur scale of subjective social status",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective poverty (subjective perception of own economic situation) was reflected by 3 indicators, namely, The MacArthur scale of subjective social status (Adler & Stewart, 2007;Giatti, Camelo, Rodrigues, & Baretto, 2012), the mean score of the created 6-item scale of financial satisfaction (ω = .92-.93); 1-item perception of own poverty/wealth."
+  },
+  {
+    "construct": "Negative affect",
+    "normalized_construct": null,
+    "measured_by": "PANAS",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ω = .92",
+    "justification": "Negative affect was assessed by PANAS (Watson, Clark, & Tellegen, 1988; ω = .92)"
+  },
+  {
+    "construct": "Perceived stress",
+    "normalized_construct": null,
+    "measured_by": "Perceived stress scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ω = .81-.86",
+    "justification": "the level of perceived stress was measured by the Perceived stress scale (Cohen, Kamarck, & Mermelstein, 1983, ω = .81-.86)."
+  },
+  {
+    "construct": "Working memory",
+    "normalized_construct": null,
+    "measured_by": "digit span test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ω = .81-.86",
+    "justification": "A digit span test was used to measure working-memory (ω = .81-.86)."
+  },
+  {
+    "construct": "Self-control",
+    "normalized_construct": null,
+    "measured_by": "Self-control scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ω = .75-.81",
+    "justification": "To measure participants` selfcontrol, the Self-control scale (Tangney, Baumeister, & Boone, 2004, ω = .75-.81) was used."
+  },
+  {
+    "construct": "Tendency of intuitive/deliberative thinking",
+    "normalized_construct": null,
+    "measured_by": "test of cognitive reflection",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ω = .80-.87",
+    "justification": "In order to examine the tendency of intuitive/deliberative thinking, a test of cognitive reflection containing 3 items from the original Cognitive reflection test (Frederick, 2005) and 3 additional items proposed by (Oldrati, Patricelli, Colombo, & Antonietti, 2016) was used (ω = .80-.87)."
+  },
+  {
+    "construct": "Economic preferences",
+    "normalized_construct": null,
+    "measured_by": "Staircase time and risk modules",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess participants` economic preferences, we employed the Staircase time and risk modules, as proposed by Falk, Becker, Dohmen, Huffman, and Sunde (2016)."
+  },
+  {
+    "construct": "Time-discounting",
+    "normalized_construct": null,
+    "measured_by": "IMCQ",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 2, we also administered IMCQ (Kirby, Petry, & Bickel, 1999;Kaplan, Amlung, Reed, Jarmolowicz, McKerchar, & Lemley, 2016) as an additional measure of timediscounting."
+  },
+  {
+    "construct": "Financial literacy",
+    "normalized_construct": null,
+    "measured_by": "Lusardi financial literacy items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ω = .70-.81",
+    "justification": "To measure financial literacy, we used 6/8 items proposed by Lusardi (2008;ω = .70-.81)."
+  }
+]

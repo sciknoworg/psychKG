@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "digital health literacy",
+    "normalized_construct": null,
+    "measured_by": "four-item self-report scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "ω u = 0.82 representing the proportion of total-score variance due to a common single factor (Cronbach´s α = 0.80)",
+    "justification": "We assessed digital health-literacy with four items asking their subjective ability to browse, search and find as well as assess the quality and trustworthiness of digital health-related content. We created these items in accordance with ability-oriented conceptions of digital literacy (Janssen et al., 2013) and the HLS EU-Q16 (Sørensen et al., 2013) which assesses the ability to find and process health-related information. Participants were asked to answer each question on a seven-point scale."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "single-item self-report scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": "M = 3.49, SD = 2.33",
+    "reliability": null,
+    "justification": "Additionally, we asked participants to rate their political orientation on a continuum (ranging from 1-10): 'Many people use the terms \"left\" and \"right\" when they want to describe different political views. Thinking of your own political views, where would you place these on this scale¿'. The distribution of participants´answers was right skewed (M = 3.49, SD = 2.33)."
+  },
+  {
+    "construct": "intergroup bias",
+    "normalized_construct": null,
+    "measured_by": "single-item ratings of positive and negative traits",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In study 3, we assessed inter-group bias on positive and negative traits after each trial as well as their overall in-group-identification post-assessment. Inter-group bias-related traits were, for example, 'intelligent', 'trustworthy' or 'gullible' and participants rated how well those described their personal Twitter network as well as others with similar or different opinions on COVID-19 (range from 1-7)."
+  },
+  {
+    "construct": "in-group identification",
+    "normalized_construct": null,
+    "measured_by": "three-item self-report scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "ω u = 0.83 representing the proportion of total-score variance due to a common single factor (Cronbach´s α = 0.83)",
+    "justification": "Additionally, participants were asked to answer whether they agreed with three statements regarding their in-group-identification post-assessment on a seven-point scale (e.g., 'I am similar to others who have opinions on COVID-19 similar to mine', Leach et al. (2008)). The three-item scale exhibited good reliability with ω u = 0.83 representing the proportion of total-score variance due to a common single factor (Cronbach´s α = 0.83)."
+  }
+]

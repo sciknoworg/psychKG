@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "investment permissibility",
+    "normalized_construct": null,
+    "measured_by": "3-item scale",
+    "population": "Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "Participants then rated the following items on a scale of 1 (strongly disagree) to 7 (strongly agree): 1. I would be comfortable if this fund manager invested in these companies on my behalf. 2. It is appropriate for this fund manager to make such investments. 3. This fund manager should be forbidden from making these investments (reversed). We computed the mean (α = .83), which served as our dependent variable."
+  },
+  {
+    "construct": "investment permissibility",
+    "normalized_construct": null,
+    "measured_by": "5-item scale",
+    "population": "Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .91",
+    "justification": "Participants rated the following items on a scale of 1 (strongly disagree) to 7 (strongly agree): 1. I would be comfortable if this fund manager made this investment on my behalf. 2. It is appropriate for this fund manager to make such an investment. 3. This fund manager should be forbidden from making such an investment (reversed). 4. It is perfectly fine for this fund manager to make this trade. 5. This fund manager should NOT make this trade (reversed). We computed the mean (α = .91)."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "1 (liberal) to 7 (conservative) scale",
+    "population": "Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured political orientation from 1 (liberal) to 7 (conservative), and tested whether results held both for participants scoring below the midpoint (N = 404) and equal to or above the midpoint (N = 516)."
+  },
+  {
+    "construct": "perceived hypocrisy",
+    "normalized_construct": null,
+    "measured_by": "five-item scale",
+    "population": "Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .94",
+    "justification": "Participants also rated the moral hypocrisy of the fund manager using a five-item scale (e.g., \"This fund manager is two-faced\", α = .94; Effron & Miller, 2015;)."
+  },
+  {
+    "construct": "judgment of short/long derivatives",
+    "normalized_construct": null,
+    "measured_by": "3 items",
+    "population": "Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "αlong = .98, αshort = .98",
+    "justification": "Furthermore, as manipulation checks, we checked whether people generally judge investing in short positions less favorably than long positions (3 items, e.g., \"buying long/short derivatives is moral/immoral\", αlong = .98, αshort = .98;"
+  },
+  {
+    "construct": "judgment of traders",
+    "normalized_construct": null,
+    "measured_by": "2 items",
+    "population": "Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "αlong = .89, αshort = .83",
+    "justification": "generally judge traders who make short (vs. long) investments less favorably (2 items, e.g., \"people that buy long/short derivatives are good/bad people\", αlong = .89, αshort = .83;"
+  },
+  {
+    "construct": "willingness to adopt investment position",
+    "normalized_construct": null,
+    "measured_by": "2 items",
+    "population": "Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "αlong = .94, αshort = .94",
+    "justification": "and are less willing to personally adopt a short than long position (2 items, \"buying long/short derivatives is very attractive/very unattractive to you\", αlong = .94, αshort = .94;"
+  },
+  {
+    "construct": "judgment of shorting tobacco stocks",
+    "normalized_construct": null,
+    "measured_by": "three items",
+    "population": "Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .97",
+    "justification": "and judged the act of shorting a 'laggard' company (a tobacco manufacturer with lax corporate responsibility policies) using three items adapted from , such as \"buying 'short' derivatives on a tobacco stock is moral/immoral\" (α = .97)."
+  }
+]

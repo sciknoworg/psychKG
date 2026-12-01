@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Affect positivity and negativity",
+    "normalized_construct": null,
+    "measured_by": "BERRI scale",
+    "population": null,
+    "setting": null,
+    "statistic": "t(208) = 1.90, p = .029, d = 0.26",
+    "reliability": null,
+    "justification": "Afterward, by using questionnaires, we assessed participants' affect negativity and positivity as well as statistical numeracy, subjective numeracy, and math anxiety."
+  },
+  {
+    "construct": "Statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Berlin Numeracy Test (BNT; Cokely et al., 2012). BNT contains four tasks requiring the use of statistical and probability information."
+  },
+  {
+    "construct": "Subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective numeracy was measured with the eight-item Subjective Numeracy Scale (Fagerlin et al., 2007). Participants answered each question using a six-point scale to assess their perceived numerical abilities and preference for numerical information."
+  },
+  {
+    "construct": "Math anxiety",
+    "normalized_construct": null,
+    "measured_by": "Math Anxiety Questionnaire for Adults",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Math Anxiety Questionnaire for Adults (MAQA; Szczygieł, 2022). For each of the 19 items, participants are asked to declare the level of anxiety that they would feel in hypothetical situations involving numbers."
+  }
+]

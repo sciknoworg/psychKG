@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Empathy",
+    "normalized_construct": null,
+    "measured_by": "Toronto Empathy Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Toronto Empathy answers were summed to derive totals according to the Toronto Empathy Questionnaire protocol 41 ."
+  },
+  {
+    "construct": "Decision-Making Avoidance & Hypervigilance",
+    "normalized_construct": null,
+    "measured_by": "Melbourne Decision Making Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha of α = .78",
+    "justification": "'Decision-Making Avoidance & Hypervigilance' comprises three subscales from the Melbourne Decision Making Quotient. The factor incorporates factor loadings from .83 and .64 with Cronbach's alpha of α = .78, explaining 7% of the variance."
+  },
+  {
+    "construct": "Self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "General Self-Efficacy",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "General Self-Efficacy scores were summed to derive a total 43 ."
+  },
+  {
+    "construct": "Collaborative Personality",
+    "normalized_construct": null,
+    "measured_by": "NEO Five-Factor Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha value of α = .75",
+    "justification": "'Collaborative Personality' comprises three subscales from the NEO personality test: agreeableness, conscientiousness, and extraversion (Figure 1E). The factor incorporates loadings between .79 and .49 with a Cronbach's alpha value of α = .75, explaining 7% of the variance."
+  },
+  {
+    "construct": "Creative Capacity",
+    "normalized_construct": null,
+    "measured_by": "NEO Five-Factor Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha of α = .59",
+    "justification": "'Creative Capacity' includes three subscales relating to creativity and openness to ideas: the alternative uses fluency score, the alternative uses originality score, and NEO openness (Figure 1D). The factor loadings reach from .99 to .51 with Cronbach's alpha of α = .59 and explain 8% of the variance."
+  },
+  {
+    "construct": "Creative Achievements and Activities",
+    "normalized_construct": null,
+    "measured_by": "Creative Achievements and Activities",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Creative Achievements and Activities answers were split into Creative Activities and Creative Achievements, each separated into eight domains. Domain-specific scores were averaged or summed across each question, and domain-general scores were summed across each domain score 45 ."
+  },
+  {
+    "construct": "Negative Emotions",
+    "normalized_construct": null,
+    "measured_by": "NIH Toolbox instruments",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha of α = .90",
+    "justification": "'Negative Emotions' comprises nine subscales relating to negative emotional states: social hostility, affective fear, social rejection, stress, loneliness, affective anger, sadness, neuroticism, and hostile anger (Figure 1B). The factor loadings reach between .81 and .51 with Cronbach's alpha of α = .90 and explain 15% of the variance."
+  },
+  {
+    "construct": "Fulfillment & Support",
+    "normalized_construct": null,
+    "measured_by": "NIH Toolbox instruments",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha of α = .86",
+    "justification": "'Fulfillment and Support' consists of five subscales relating to general life fulfillment and social support. Factor loadings reach from .77 to .52 with Cronbach's alpha of α = .86. The factor explains 11% of the variance."
+  },
+  {
+    "construct": "Creative Capacity",
+    "normalized_construct": null,
+    "measured_by": "Alternative Uses Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "intraclass coefficient of .7 for originality and .94 for fluency",
+    "justification": "The Alternative Uses Task 47 was scored by two independent raters along two dimensions of fluency and originality. Fluency was defined as the number of uses listed, and Originality was defined as the frequency of the use across participants (i.e., one divided by the number of times any participant listed the use)."
+  },
+  {
+    "construct": "Entrepreneurial-Managerial Spectrum",
+    "normalized_construct": null,
+    "measured_by": "Entrepreneur Manager Quotient",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The groups were defined based on the participant's responses to the Entrepreneur Manager Quotient, which established their experience in both entrepreneurship and management 48 ."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "run_dir": "C:\\Users\\Windows11\\Documents\\GitHub\\psychKG\\runs\\2026-11-30_222235_full-qwen3.6-35b-a3b",
+  "finished_at": "2026-12-01T05:38:13.799532+00:00",
+  "papers_in_run": 1618,
+  "status_counts": {
+    "ok": 1160,
+    "no_records": 454,
+    "skipped_empty": 2,
+    "error": 2
+  },
+  "records_accepted": 4861,
+  "records_rejected": 121,
+  "papers_retried": 12,
+  "papers_truncated": 52,
+  "this_session": {
+    "ok": 804,
+    "records_accepted": 3424,
+    "no_records": 306,
+    "error": 2,
+    "skipped_empty": 1
+  },
+  "rejected_reasons_this_session": {
+    "justification_not_found": 91
+  }
+}

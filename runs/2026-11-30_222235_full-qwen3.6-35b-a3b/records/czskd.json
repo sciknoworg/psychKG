@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "perceived risk",
+    "normalized_construct": null,
+    "measured_by": "0 (not at all likely) to 100 (very likely) scale",
+    "population": "UK-based participants",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to indicate how likely they believed they were to contract the COVID-19 virus, on a 0 (not at all likely) to 100 (very likely) scale."
+  },
+  {
+    "construct": "dispositional and situational attribution",
+    "normalized_construct": null,
+    "measured_by": "essay response box",
+    "population": "UK-based participants",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To explore these responses further, participants were asked 'Can you explain why?' and were provided with an essay response box."
+  }
+]

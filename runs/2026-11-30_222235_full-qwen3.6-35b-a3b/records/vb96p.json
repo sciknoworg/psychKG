@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Non-selective superiority bias",
+    "normalized_construct": null,
+    "measured_by": "comparative questions",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Likert scale ranged from -4 (much less than the average member of this group), through to 0 (equal to the average member of this group), to +4 (much more than the average member of this group). Henceforth, this dissertation will refer to these questions as \"comparative questions\". Then, participants repeated this procedure until they finished evaluating all the group members of their group."
+  },
+  {
+    "construct": "Perceived within-group similarity",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked \"To what extent are all group members perceived as similar or different from each other?\" using a 5-point Likert scale, ranging from 1 (\"the four group members are very different from each other\") to 5 (\"the four group members are very similar to each other\")."
+  },
+  {
+    "construct": "Perceived group liking",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, participants were asked to judge to what extent they liked or disliked the group they created, and to what extent they estimated the group valence as a positive or negative group. Both questions were rated using a 5-point Likert scale."
+  },
+  {
+    "construct": "Perceived group valence",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, participants were asked to judge to what extent they liked or disliked the group they created, and to what extent they estimated the group valence as a positive or negative group. Both questions were rated using a 5-point Likert scale."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "partial-feedback paradigm",
+    "population": "University of Tübingen undergraduate psychology students",
+    "setting": "online behavioral testing environment",
+    "statistic": "F(2, 88) = 7.28, p = .001, η p 2 = .14",
+    "reliability": null,
+    "justification": "This allowed us to directly measure participant probability weightings through how often the uncertain option was selected versus an equivaluable safe option."
+  },
+  {
+    "construct": "uncertainty preferences",
+    "normalized_construct": null,
+    "measured_by": "equivaluable (=SvsU) trials",
+    "population": null,
+    "setting": "online behavioral testing environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The critical condition of the post-training experimental blocks involved decisions between equivaluable safe and uncertain options -options that had the same expected value (probability x amount; see Figure 2C)."
+  },
+  {
+    "construct": "choice reaction times",
+    "normalized_construct": null,
+    "measured_by": "QWERTZ keyboards",
+    "population": null,
+    "setting": "online behavioral testing environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants responded with their left and right index fingers by pressing the \"Q\" (left) and \"P\" (right) keys on QWERTZ keyboards."
+  }
+]

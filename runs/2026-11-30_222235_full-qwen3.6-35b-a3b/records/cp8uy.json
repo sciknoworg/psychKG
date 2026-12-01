@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "volunteer healthy adults",
+    "setting": null,
+    "statistic": "F(1, 32) = 22.63, p = 0.000, ηp2=0.41",
+    "reliability": null,
+    "justification": "In the horizon task, the agent's vulnerability to round-to-round variability i.e., random exploration, is captured by how often they choose the lower-value machine in equal information (see Methods) rounds."
+  },
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "volunteer healthy adults",
+    "setting": null,
+    "statistic": "M = 0.61, SD = 0.14",
+    "reliability": null,
+    "justification": "To measure the tendency to prioritize gaining more information about the less well known choice options over accumulating immediate reward, we focused on the unequal information condition in the horizon task."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "volunteer healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy -defined as the proportion of trials in which agents (be it individual or dyad) selected the slot machine with the higher mean payout-was consistently higher ( Figure 2) under dyadic (versus individual) condition both in the discovery as well as the replication experiments."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barrat Impulsivity scale (BIS-11)",
+    "population": "volunteer healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Inspired by Dubois et al., we did measure individual impulsivity using the Barrat Impulsivity scale (BIS-11) (72) but found no clear evidence for correlation between impulsivity and random exploration in the individual condition."
+  }
+]

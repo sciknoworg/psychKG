@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "demographics",
+    "normalized_construct": null,
+    "measured_by": "self-report demographics survey",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completion of all experimental trials, participants completed a self-report demographics survey delivered through Qualtrics."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To explore how delay and risk concurrently affect the value of an outcome, we ran an experiment where participants chose between two delayed and probabilistic prospects."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also priced each prospect individually as if they were selling or buying the prospect."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The choice model uses choices and their corresponding response times to estimate the cognitive parameters involved in subjective valuation outlined above, including the utility / risk aversion parameter α, the probability weight b, and the discounting rate k."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavior on the price task was modeled using a similar approach of sequential sampling, corresponding to an accumulation process driven by repeated mental simulation of possible outcomes (see Figure 3). The price model uses price responses and response times to estimate many of the same cognitive parameters outlined in the choice model (α, k, b, and τ)."
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The choice model uses choices and their corresponding response times to estimate the cognitive parameters involved in subjective valuation outlined above, including the utility / risk aversion parameter α, the probability weight b, and the discounting rate k."
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavior on the price task was modeled using a similar approach of sequential sampling, corresponding to an accumulation process driven by repeated mental simulation of possible outcomes (see Figure 3). The price model uses price responses and response times to estimate many of the same cognitive parameters outlined in the choice model (α, k, b, and τ)."
+  },
+  {
+    "construct": "utility",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The choice model uses choices and their corresponding response times to estimate the cognitive parameters involved in subjective valuation outlined above, including the utility / risk aversion parameter α, the probability weight b, and the discounting rate k."
+  },
+  {
+    "construct": "utility",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavior on the price task was modeled using a similar approach of sequential sampling, corresponding to an accumulation process driven by repeated mental simulation of possible outcomes (see Figure 3). The price model uses price responses and response times to estimate many of the same cognitive parameters outlined in the choice model (α, k, b, and τ)."
+  },
+  {
+    "construct": "anchoring",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": "10 participants (50% female, ages 18-34)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the price model, anchoring response processes offer a competing mechanism to account for gain/loss and buy/sell manipulations. We estimate four bias strength (ν) parameters to allow this response process to vary freely between the manipulations."
+  }
+]

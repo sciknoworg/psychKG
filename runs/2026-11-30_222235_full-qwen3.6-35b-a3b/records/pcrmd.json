@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "true self ascriptions",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale",
+    "population": "US Americans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, they were asked whether they thought the character in the T2 vignette was still their \"true self\" on a 6-point Likert scale."
+  },
+  {
+    "construct": "Inclusion of the Other in the Self",
+    "normalized_construct": null,
+    "measured_by": "Inclusion of the Other in the Self scale",
+    "population": "US Americans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked how strongly and deeply-held they thought the T2 preference was, and to complete the Inclusion of the Other in the Self scale (Aron, et al. 1992) with the T2 character."
+  },
+  {
+    "construct": "Utilitarianism",
+    "normalized_construct": null,
+    "measured_by": "9-question Oxford Utilitarianism Scale battery",
+    "population": "US Americans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants were given an attention check adapted from Shen et al. (2017), asked to complete the 9-question Oxford Utilitarianism Scale battery (Kahane, et al. 2017), and demographic questions."
+  }
+]

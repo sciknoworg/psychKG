@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "memory bias",
+    "normalized_construct": null,
+    "measured_by": "remember-and-decide task",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ultimately, the memory bias is quantified by the strength of preference for remembered over forgotten options."
+  },
+  {
+    "construct": "risk attitudes",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess participants' risk and ambiguity parameters we used an adapted version of a previously proposed model (Levy et al., 2010;FeldmanHall, Glimcher, Baker, & Phelps, 2016)."
+  },
+  {
+    "construct": "ambiguity attitudes",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess participants' risk and ambiguity parameters we used an adapted version of a previously proposed model (Levy et al., 2010;FeldmanHall, Glimcher, Baker, & Phelps, 2016)."
+  },
+  {
+    "construct": "subjective value of images",
+    "normalized_construct": null,
+    "measured_by": "incentivized rating task",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Images Experiment, participants' subjective value of the images was assessed with an incentivized rating task prior to the remember-and-decide task."
+  },
+  {
+    "construct": "memory estimation",
+    "normalized_construct": null,
+    "measured_by": "estimate-your-memory task",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, they performed the estimate-your-memory task, in which they indicated how well they remembered each possible item from the remember-and-decide task of session 1 (similar to Mechera-Ostrovsky and Gluth, 2018)."
+  }
+]

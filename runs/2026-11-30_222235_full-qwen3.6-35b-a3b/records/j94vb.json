@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "consumption and reward features",
+    "normalized_construct": null,
+    "measured_by": "feature listing task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In an initial study (Papies, 2013), participants were asked to list features that are \"typically true\" of four temping (i.e., highly attractive yet unhealthy foods, such as chips, cookies) and four neutral (i.e., less attractive, healthier foods such as rice, apple)."
+  },
+  {
+    "construct": "eating simulations",
+    "normalized_construct": null,
+    "measured_by": "self-report rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In some of the other experiments reviewed above, we have used self-report rating scales to assess participants' eating or drinking simulations (Keesman et al., 2016;Papies et al., 2022;)."
+  },
+  {
+    "construct": "desire",
+    "normalized_construct": null,
+    "measured_by": "salivation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Salivation in response to food cues can be interpreted as a physiological measure of the motivation to eat, or of food desire."
+  },
+  {
+    "construct": "perceived habit strength",
+    "normalized_construct": null,
+    "measured_by": "self-report habit index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also used the self-report habit index (Verplanken & Orbell, 2003) to assess perceived habit strength of drinking sugar-sweetened beverages and water, independent of specific situations (e.g., \"Drinking soft drinks is something I do automatically\"; \"…that belongs to my daily routine\", \"… that I do without thinking\")."
+  },
+  {
+    "construct": "water drinking motivation",
+    "normalized_construct": null,
+    "measured_by": "interview study",
+    "population": "UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted a large interview study (N = 60) on water drinking motivation and behaviour in a UK sample ."
+  },
+  {
+    "construct": "attractiveness",
+    "normalized_construct": null,
+    "measured_by": "rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, they rated how attractive they found each food."
+  }
+]

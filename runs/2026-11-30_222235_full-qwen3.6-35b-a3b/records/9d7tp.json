@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "therapeutic relationship",
+    "normalized_construct": null,
+    "measured_by": "Working Alliance Inventory (WAI-SR)",
+    "population": "individuals with prior mental health experience",
+    "setting": "messaging interface",
+    "statistic": "t=-2.13, p=.020, one-sided",
+    "reliability": null,
+    "justification": "To evaluate the efficacy of the interactions from a user perspective, we employed the Working Alliance Inventory (WAI-SR) which is used as a standard measure in human therapy to assess the quality of the therapeutic relationship between the client and the therapist [8]."
+  },
+  {
+    "construct": "clinical performance",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Therapy Scale Revised (CTSR) questionnaire",
+    "population": "17 experienced clinicians",
+    "setting": "transcript evaluation",
+    "statistic": "t=4.03, p<.001",
+    "reliability": null,
+    "justification": "After the detailed evaluation process for each of the chatbots, the clinicians were tasked to quantitatively rate the clinical performance of each chatbot using the the Cognitive Therapy Scale Revised (CTSR) questionnaire [5]."
+  }
+]

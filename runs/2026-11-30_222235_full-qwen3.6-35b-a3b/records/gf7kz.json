@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "perceived conflict of interests",
+    "normalized_construct": null,
+    "measured_by": "Situational Interdependence Scale (SIS) conflict subscale",
+    "population": "undergraduate business administration students",
+    "setting": "in-class experiment",
+    "statistic": null,
+    "reliability": "Ωt = .77",
+    "justification": "In the following studies, we draw on a measure of perceived conflict of interests, the conflict subscale of the Situational Interdependence Scale (Gerpott et al., 2018), to measure , test the degree to which it is influenced by framing effects, and probe perceptions of interdependence as a mechanism underlying framing effects on behaviour."
+  },
+  {
+    "construct": "first-order beliefs",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "undergraduate business administration students",
+    "setting": "in-class experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Beliefs about the other player's behaviour were assessed using a single-item measure asking whether the other player was more likely to choose 'A' or 'B'."
+  },
+  {
+    "construct": "first-order beliefs",
+    "normalized_construct": null,
+    "measured_by": "most likely interval (MLI) elicitation rule",
+    "population": "participants recruited through a German online survey panel",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Beliefs about the other player's behaviour were assessed using the most likely interval (MLI) elicitation rule ."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "variant of the strategy method",
+    "population": "participants recruited through a German online survey panel",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we also elicited social preferences using a variant of the strategy method (Fischbacher et al., 2001;Fischbacher, Gächter, & Quercia, 2012)."
+  },
+  {
+    "construct": "mutual dependence",
+    "normalized_construct": null,
+    "measured_by": "Situational Interdependence Scale (SIS)",
+    "population": "undergraduate business administration students",
+    "setting": "in-class experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived interdependence was measured using the German version of the Situational Interdependence Scale (SIS;Gerpott et al., 2018)."
+  }
+]

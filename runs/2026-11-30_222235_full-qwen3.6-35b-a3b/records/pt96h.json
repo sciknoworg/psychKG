@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "lightbulb classification task",
+    "population": "8 participants recruited on the Prolific experimental platform",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This procedure provides a somewhat coarse measure of human trust in the bot's recommendation."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "Judge Advisor System (JAS)",
+    "population": "20 participants recruited via the Prolific online platform",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiments 2 and 3 we extract a continuous and more precise measure of trust using a variation of the Judge Advisor System (JAS)."
+  }
+]

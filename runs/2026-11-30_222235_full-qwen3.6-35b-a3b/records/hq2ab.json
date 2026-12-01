@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "identity judgment",
+    "normalized_construct": null,
+    "measured_by": "7-point identity judgment scale",
+    "population": "facial examiners and super-recognizers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Identity judgments were obtained using a 7-point identity judgment scale (-3: the observations strongly support that it is not the same person; -2: the observations support that it is not the same person; -1: the observations support to some extent that it is not the same person; 0: the observations support neither that it is the same person nor that it is different persons; +1: the observations support to some extent that it is the same person; +2: the observations support that it is the same person; +3: the observations strongly support that it is the same person)."
+  },
+  {
+    "construct": "difficulty rating",
+    "normalized_construct": null,
+    "measured_by": "5-point difficulty rating scale",
+    "population": "facial examiners and super-recognizers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to providing an identity judgment, participants rated the difficulty of the comparison on a 5-point difficulty rating scale (1: Easy, The comparison was easier than most facial comparisons; 2: Moderate, The comparison was a typical facial comparison; 3: Difficult, The comparison was more difficult than most facial comparisons; 4: Very Difficult, The comparison was unusually difficult, involving significant photometric illumination, or pose changes, other red flags; 5: Not Possible, The comparison was virtually impossible, due to a lack of detail in the image(s))."
+  },
+  {
+    "construct": "facial comparison accuracy",
+    "normalized_construct": null,
+    "measured_by": "area under the receiver operating characteristic curve (AUC)",
+    "population": "facial examiners and super-recognizers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy was measured using the area under the receiver operating characteristic curve (AUC) for each individual. The inputs to compute the AUC were the identity judgments themselves, labeled by trial type."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "absolute value of the identity judgment",
+    "population": "facial examiners and super-recognizers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We obtained confidence from the absolute value of the identity judgment. For example, a judgment of +3 or -3 implied high confidence."
+  },
+  {
+    "construct": "inter-rater reliability",
+    "normalized_construct": null,
+    "measured_by": "Cohen's Kappa, weighted for ordinal data",
+    "population": "facial examiners and super-recognizers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Agreement was assessed using a standard measure of inter-rater reliability, Cohen's Kappa, weighted for ordinal data ! ʹ (J. Fleiss et al., 2003;Gwet, 2014b)."
+  },
+  {
+    "construct": "metacognitive ability",
+    "normalized_construct": null,
+    "measured_by": "correlation between confidence, difficulty ratings, and accuracy",
+    "population": "facial examiners and super-recognizers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured metacognitive ability: the extent to which people were aware of their own ability. To examine the level of this behavioral insight, we tested whether accuracy was associated with confidence and rated difficulty."
+  }
+]

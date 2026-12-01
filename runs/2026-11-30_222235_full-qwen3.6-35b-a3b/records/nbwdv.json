@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "inhibition of prepotent or automatized responses",
+    "normalized_construct": null,
+    "measured_by": "The Zoo Game",
+    "population": "middle childhood (the period between 6 and 12 years of age)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We designed an adapted version of the task \"The Zoo Game\" by Lamm et al. (2012Lamm et al. ( , 2014 to evaluate the ability to inhibit prepotent or automatized responses based on the GO / No GO paradigm."
+  },
+  {
+    "construct": "suppression of interference from distractors",
+    "normalized_construct": null,
+    "measured_by": "Catch the frog",
+    "population": "middle childhood (the period between 6 and 12 years of age)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The suppression of interference from distractors is evaluated using a modified version of the \"The Flanker\" task (Traverso et al., 2015(Traverso et al., , 2018, which is based on the flanking paradigm of Eriksen and Eriksen (1974)."
+  },
+  {
+    "construct": "updating of working memory",
+    "normalized_construct": null,
+    "measured_by": "The colored owls",
+    "population": "middle childhood (the period between 6 and 12 years of age)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This task is an adapted version of the task developed by Robinson and Fuller (2004), based on the n-back paradigm used to assess the ability to update working memory."
+  },
+  {
+    "construct": "set-shifting",
+    "normalized_construct": null,
+    "measured_by": "Find the way",
+    "population": "middle childhood (the period between 6 and 12 years of age)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To evaluate set-shifting ability, we designed a version of the \"Dimensional Change Card Sort\" task (Zelazo, 2006)."
+  },
+  {
+    "construct": "delay of gratification",
+    "normalized_construct": null,
+    "measured_by": "Planes and Rewards",
+    "population": "middle childhood (the period between 6 and 12 years of age)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This is an adaptation of the task developed by Scheres et al. (2006Scheres et al. ( , 2014, based on the delay discounting paradigm designed to assess the ability to delay gratification."
+  },
+  {
+    "construct": "decision-making in uncertain situations",
+    "normalized_construct": null,
+    "measured_by": "The Hungry Donkey",
+    "population": "middle childhood (the period between 6 and 12 years of age)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision-making in uncertain situations was evaluated through a version of the \"The Hungry Donkey\" task developed by Crone et al. (2005)."
+  },
+  {
+    "construct": "affective reversal learning",
+    "normalized_construct": null,
+    "measured_by": "The Mechanic's Game",
+    "population": "middle childhood (the period between 6 and 12 years of age)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To evaluate affective reversal learning, we designed an adapted version of the \"Probabilistic Reversal Learning Task\" (D'Cruz et al., 2013), based on the probabilistic reversal learning paradigm (PRL)."
+  },
+  {
+    "construct": "theory of mind",
+    "normalized_construct": null,
+    "measured_by": "Playing with Jack",
+    "population": "middle childhood (the period between 6 and 12 years of age)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the theory of mind, we adapted the \"Jack and Jill Task\" by Dennis et al. (2012)."
+  }
+]

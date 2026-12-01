@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "suspiciousness",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF) Alienation subscale",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Alienation subscale quantifies suspiciousness in day-to-day life and contains items such as \"some people are against me for no good reason.\""
+  },
+  {
+    "construct": "spite sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Minnesota Trust Game",
+    "population": "undergraduate students",
+    "setting": "computerized economic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MTG is designed to distinguish suspicious decision-making from otherwise rational mistrust by incentivizing the player to trust in certain situations."
+  }
+]

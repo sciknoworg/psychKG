@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale",
+    "population": "expert and public samples",
+    "setting": "self-report survey",
+    "statistic": "expert M (SD) = 4.51 (.92), public M (SD) = 4.38 (.93)",
+    "reliability": "Cronbach's alpha for the composites were .84 in each sample.",
+    "justification": "Participants completed the eight-item Subjective Numeracy Scale (Fagerlin et al., 2007) indicating their comfort with understanding and working with numbers, with most items responded to on a Likert-type scale from 1 (not at all good) to 6 (extremely good). Cronbach's alpha for the composites were .84 in each sample."
+  },
+  {
+    "construct": "Objective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Objective numeracy task",
+    "population": "public sample",
+    "setting": "survey task",
+    "statistic": "Of n = 251, 92.4% answered correctly.",
+    "reliability": null,
+    "justification": "Objective numeracy provides an estimate of individual facility with numbers and calculations that does not have the measurement problems of self-report (e.g., lack of insight and/or social desirability). Participants were asked which of the following numbers represents the biggest risk of getting a disease: 1 in 100 risk of getting a disease; 1 in 1,000 risk of getting a disease; 1 in 10 risk of getting a disease [correct]; validation by Wright et al., 2009)."
+  },
+  {
+    "construct": "Objective comprehension",
+    "normalized_construct": null,
+    "measured_by": "26-item composite of main and secondary icons",
+    "population": "expert and public samples",
+    "setting": "online survey",
+    "statistic": "expert comprehension M (SD) = 50.6% (12.6), was slightly higher than public comprehension, M (SD) = 48.0% (10.9), t(593) = 2.39, p = .009.",
+    "reliability": "alpha = .38 across both samples.",
+    "justification": "Together, the main and secondary icons comprise 26 items in current use with objectively correct answers based on designer intention. These 26 were combined into a mean composite: each item was scored and then the average of those scored variables were computed for each participant."
+  }
+]

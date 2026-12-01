@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "self-reported fear",
+    "normalized_construct": null,
+    "measured_by": "fear scale",
+    "population": "working adults and business school students",
+    "setting": "online and laboratory settings",
+    "statistic": "M = 3.38, SD = 1.62",
+    "reliability": "αfear = .85, α = .88",
+    "justification": "Participants indicated on a 7-point Likert scale (1 = not at all, 7 = very much) the extent to which they felt fearful, worried, anxious, angry, outraged, and irritated during their recall of the anger-related vs. fear-related event. We averaged the first three items into a fear scale and the last three into an anger scale. Both demonstrated good reliability (αfear = .85, αanger = .89)."
+  },
+  {
+    "construct": "self-reported anger",
+    "normalized_construct": null,
+    "measured_by": "anger scale",
+    "population": "working adults and business school students",
+    "setting": "online and laboratory settings",
+    "statistic": "M = 4.18, SD = 1.52",
+    "reliability": "αanger = .89, α = .90",
+    "justification": "Participants indicated on a 7-point Likert scale (1 = not at all, 7 = very much) the extent to which they felt fearful, worried, anxious, angry, outraged, and irritated during their recall of the anger-related vs. fear-related event. We averaged the first three items into a fear scale and the last three into an anger scale. Both demonstrated good reliability (αfear = .85, αanger = .89)."
+  },
+  {
+    "construct": "perceived distance",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "working adults and business school students",
+    "setting": "online and laboratory settings",
+    "statistic": "M = 4.24, SD = 1.52",
+    "reliability": null,
+    "justification": "Participants responded to the item \"How far did you feel from the event you wrote about?\" on a 7-point Likert scale (1 = very near, 7 = very distant)."
+  },
+  {
+    "construct": "affective decision-making under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task",
+    "population": "working adults and business school students",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, they completed a task that is commonly used to measure affective decision-making under uncertainty, the Iowa Gambling Task."
+  }
+]

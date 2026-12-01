@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "computer-based reinforcement learning task",
+    "population": "293 undergraduate students from Texas A&M University",
+    "setting": "Windows lab computers using Psychtoolbox 3 for MATLAB",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To empirically test our model and explore these nuanced interactions, we presented participants with four options (A, B, C, D) across three randomly assigned levels of reward variance: low variance (LV), moderate variance (MV), and high variance (HV)."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "computer-based reinforcement learning task",
+    "population": "293 undergraduate students from Texas A&M University",
+    "setting": "Windows lab computers using Psychtoolbox 3 for MATLAB",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We were particularly interested in examining selections from the new CA pair to gauge participants' subjective evaluation of C versus A, as this pair presents a scenario where the more frequently rewarded option (A) has a lower average payoff than the other option (C)."
+  },
+  {
+    "construct": "learning",
+    "normalized_construct": null,
+    "measured_by": "computer-based reinforcement learning task",
+    "population": "293 undergraduate students from Texas A&M University",
+    "setting": "Windows lab computers using Psychtoolbox 3 for MATLAB",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were instructed that they would make repeated choices on each trial, and they would gain or lose rewards for each choice. They were told their goal was to gain as many points as possible, so they should try to learn which options are most rewarding."
+  }
+]

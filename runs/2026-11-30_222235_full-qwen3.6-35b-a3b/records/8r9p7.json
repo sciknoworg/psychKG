@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "A/B effect",
+    "normalized_construct": null,
+    "measured_by": "decision-making vignette",
+    "population": "United States participants recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Meyer et al. (2019), we define an \"A/B effect\" as the difference between participants' mean policy rating and their rating of the A/B test-that is, the degree to which the policies are (on average) rated higher than the A/B test."
+  },
+  {
+    "construct": "experiment aversion",
+    "normalized_construct": null,
+    "measured_by": "decision-making vignette",
+    "population": "United States participants recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Heck et al. (2020;see also Mislavsky et al., 2019), we define \"experiment aversion\" as the difference between participants' rating of their own lowest-rated policy and their rating of the A/B test."
+  },
+  {
+    "construct": "experiment rejection",
+    "normalized_construct": null,
+    "measured_by": "decision-making vignette",
+    "population": "United States participants recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "\"Experiment rejection\" (first reported in Heck et al., 2020, but without this name) occurs when a participant rates the A/B test as inappropriate (1 or 2 on the 5-point scale) while also rating each policy as neutral or appropriate (3-5 on the scale)."
+  },
+  {
+    "construct": "reverse A/B effect",
+    "normalized_construct": null,
+    "measured_by": "decision-making vignette",
+    "population": "United States participants recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A \"reverse A/B effect\" is the difference between participants' rating of the A/B test and their mean policy rating-that is, the degree to which the A/B test is rated higher than the policies (on average)."
+  },
+  {
+    "construct": "experiment appreciation",
+    "normalized_construct": null,
+    "measured_by": "decision-making vignette",
+    "population": "United States participants recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "\"Experiment appreciation\" is the difference between participants' rating of the A/B test and their rating of their own highest-rated policy."
+  },
+  {
+    "construct": "experiment endorsement",
+    "normalized_construct": null,
+    "measured_by": "decision-making vignette",
+    "population": "United States participants recruited via Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "\"Experiment endorsement\" occurs when a participant rates the A/B as appropriate (4 or 5 on the 5-point scale) while also rating each intervention as neutral or inappropriate (1-3 on the scale)."
+  }
+]

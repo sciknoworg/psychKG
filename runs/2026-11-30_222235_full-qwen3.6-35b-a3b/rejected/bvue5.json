@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.8
+    },
+    "record": {
+      "construct": "reinforcement learning behavior",
+      "normalized_construct": null,
+      "measured_by": "probabilistic instrumental learning task",
+      "population": "healthy subjects",
+      "setting": null,
+      "statistic": "T(59)=16.6, P<0.001",
+      "reliability": null,
+      "justification": "Healthy subjects performed two variants of a probabilistic instrumental learning task with monetary rewards and losses. In order to characterize the learning behavior of participants in our tasks, we first simply analyzed the correct response rate in the learning sessions, i.e., choices directed toward the most favorable stimulus (i.e. associated with the highest expected reward or the lowest expected loss)."
+    }
+  }
+]

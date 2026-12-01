@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision-making under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Tiger Task (TT)",
+    "population": "182 naive participants",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adapted the Tiger Problem and the Interactive Tiger Problem to a single-agent Tiger Task (TT) and a dyadic Interactive Tiger Task (ITT), respectively."
+  },
+  {
+    "construct": "Theory of Mind (ToM)",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 naive participants",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Asking participants to predict the other participants' actions -a novel task element that was not part of the multiagent Tiger Problem -was intended to elicit explicit ToM processes."
+  },
+  {
+    "construct": "prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 naive participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "0.91 ± 0.45",
+    "reliability": null,
+    "justification": "Participants exhibited more accurate predictions of the other participant in the cooperative context (0.91 ± 0.45) compared to the competitive context (0.81 ± 0.08, t(89.47) = −8.82, p = 8.6 × 10 −14 , 95% CI [−0.13, −0.08],Cohen d = 1.61), indicating that participants responded to the demand characteristics of the cooperative ITT, which incentivizes precise coordination of actions and hence a demand for accurate predictions of the other participant's actions."
+  },
+  {
+    "construct": "reaction time (RT)",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 naive participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "6.68 ± 0.36",
+    "reliability": null,
+    "justification": "We therefore expect an increase in reaction time (RT), whenever participants think about the other participant in detail."
+  }
+]

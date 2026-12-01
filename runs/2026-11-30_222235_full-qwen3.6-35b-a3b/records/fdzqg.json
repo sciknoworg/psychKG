@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "likelihood of offering monetary compensation",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "Prolific participants",
+    "setting": "online experiment",
+    "statistic": "M = 3.92, SD = 2.04",
+    "reliability": null,
+    "justification": "For each complaint, we asked participants to rate the likelihood of providing hypothetical monetary compensation regarding each complaint (\"If you were handling the complaint above, how likely would you be to offer monetary compensation to address the consumer's complaint? [1 = Not likely at all, 7 = Extremely likely])."
+  },
+  {
+    "construct": "intent to modify linguistic features",
+    "normalized_construct": null,
+    "measured_by": "10-item 5-point scale",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants read one complaint at a time, and for each complaint, they answered the study's main dependent measure, consisting of 10 items, each with a 5-point scale of disagreement or agreement: \"For this complaint, I would ask ChatGPT to make the complaint...(1) more polite, (2) more coherent, (3) more fact-based, (4) more persuasive, (5) more clear, (6) more professional, (7) more assertive, (8) more concise, (9) less repetitive, and (10) less emotional (1 = Strongly Disagree, 5 = Strongly Agree).\""
+  },
+  {
+    "construct": "perceived clarity, coherence, and professionalism",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "Prolific participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, for each complaint, they answered the question, \"How clear / coherent / professional is the complaint above?\" on a 7-point scale (1 = Not clear / coherent / professional at all, 7 = Extremely clear / coherent / professional )."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.3
+    },
+    "record": {
+      "construct": "Cognitive reflection",
+      "normalized_construct": null,
+      "measured_by": "Cognitive reflection test",
+      "population": "undergraduate University of Zagreb students",
+      "setting": "computer-based survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Cognitive reflection test is test that originally (Frederick, 2005) consisted of three items, each with a distinctive characteristic of pitting an intuitive but incorrect responses against a correct one."
+    }
+  }
+]

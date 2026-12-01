@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective probability",
+    "normalized_construct": null,
+    "measured_by": "11-point Likert scale",
+    "population": "general adult UK population",
+    "setting": "online questionnaire",
+    "statistic": "Hedge's g =-0.36, 95% CI [-0.47,-0.24], z =-6.18, p < .001",
+    "reliability": null,
+    "justification": "Participants expressed their subjective probability of contracting malaria on an 11-point Likert scale (anchored as 1: extremely low, 11: extremely high)."
+  },
+  {
+    "construct": "health-related decision",
+    "normalized_construct": null,
+    "measured_by": "dichotomous Yes/No scale",
+    "population": "general adult UK population",
+    "setting": "online questionnaire",
+    "statistic": "OR = 1.32, 95% CI [1.10, 1.59], z = 2.99, p = .003",
+    "reliability": null,
+    "justification": "On the same page, they reported their decision to cancel the trip (or not) on a dichotomous Yes/No scale."
+  }
+]

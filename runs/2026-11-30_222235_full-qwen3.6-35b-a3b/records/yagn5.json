@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "subjective cognitive demand",
+    "normalized_construct": null,
+    "measured_by": "NASA TLX scale",
+    "population": "adults from McGill University",
+    "setting": "self-report rating",
+    "statistic": "b= 1.87, 95% CI= [1.47, 2.27], p<0.001",
+    "reliability": null,
+    "justification": "After each choice, participants were either asked to rate how demanding the preceding choice was (\"How mentally demanding was that choice\") following the NASA TLX scale (Hart, 2006), or how confident they felt in having made the best choice (\"How confident are you that the choice you made was the best choice?\") (Folke, Jacobsen, Fleming, & De Martino, 2016)."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "self-report confidence rating",
+    "population": "adults from McGill University",
+    "setting": "self-report rating",
+    "statistic": "b= -1.64, 95% CI= [-1.89, -1.40], p< .001",
+    "reliability": null,
+    "justification": "After each choice, participants were either asked to rate how demanding the preceding choice was (\"How mentally demanding was that choice\") following the NASA TLX scale (Hart, 2006), or how confident they felt in having made the best choice (\"How confident are you that the choice you made was the best choice?\") (Folke, Jacobsen, Fleming, & De Martino, 2016)."
+  },
+  {
+    "construct": "demand avoidance",
+    "normalized_construct": null,
+    "measured_by": "Decision Avoidance Task",
+    "population": "participants from McGill University's Psychology participant pool",
+    "setting": "laboratory task",
+    "statistic": "b=-1.7788, 95% CI= [-2.26, -1.29], p<.001",
+    "reliability": null,
+    "justification": "Having established that these two types of choice pairs engender differential levels of subjective cognitive demand, in Experiment 2, we developed a novel decision-making paradigm inspired by influential studies of effort avoidance in the cognitive control domain (Kool et al., 2010)-which we termed the Decision Avoidance Task-to examine whether individuals, when given the choice, avoid choosing between Highdemand risky choice pairs in favor of Low-demand choice pairs."
+  },
+  {
+    "construct": "momentary effort exertion",
+    "normalized_construct": null,
+    "measured_by": "task-evoked pupillary responses (TEPRs)",
+    "population": "participants from McGill University community",
+    "setting": "laboratory eye-tracking task",
+    "statistic": "b= -61.52, 95%CI= [-93.68, -29.36], p<0.001",
+    "reliability": null,
+    "justification": "As task-evoked pupillary responses (TEPRs) are believed to index momentary cognitive effort exertion (Beatty, 1982;da Silva Castanheira, LoParco, et al., 2021;van der Wel & Steenbergen, 2018), we reasoned that individuals that those who exerted more effort on High-Demand choice pairs (as indexed by TEPRs) would also exhibit the strongest demand-avoidant preferences."
+  },
+  {
+    "construct": "effortful information sampling",
+    "normalized_construct": null,
+    "measured_by": "gaze shifts between options",
+    "population": "participants from McGill University community",
+    "setting": "laboratory eye-tracking task",
+    "statistic": "demand level: b= -0.06, 95% CI= [-0.12, -0.01], p=0.031",
+    "reliability": null,
+    "justification": "To directly address the possibility that participants invested less effort in the comparison of risky options on High-demand choices, we conducted an exploratory analysis of participants' patterns of gaze during Learning Phase choices, examining the frequency of shifts in gaze between the two options preceding choices (see example gaze trajectory depicted in Figure 7A), which we took as a proxy for effortful information sampling (Folke, Jacobsen, Fleming, & De Martino, 2016;Horstmann et al., 2009)."
+  }
+]

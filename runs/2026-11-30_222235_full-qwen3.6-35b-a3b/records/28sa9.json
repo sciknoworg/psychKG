@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "interpersonal dishonest behavior",
+    "normalized_construct": null,
+    "measured_by": "10-round die-rolling task",
+    "population": "3,166 participants from nine countries",
+    "setting": "online survey via Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the measure of interpersonal dishonest behavior, participants completed a 10-round die-rolling task where they could earn up to £60 (in addition to their base payment)depending on their self-reported die scores and luck in the lottery."
+  },
+  {
+    "construct": "beliefs about cheating different sexes",
+    "normalized_construct": null,
+    "measured_by": "slider scales from 0 (Completely disagree) to 10 (Completely agree)",
+    "population": "3,166 participants from nine countries",
+    "setting": "online survey via Prolific",
+    "statistic": "M = 0.85, SD = 2.03",
+    "reliability": null,
+    "justification": "After the dishonesty task, participants were asked to what extent they agreed with statements about the morality of their actions (\"I believe my actions in the previous task are acceptable.\"), inference about the paired participant (\"I believe the paired X would view my actions as fair.\"), and beliefs about cheating different sexes in general (\"It is equally unacceptable to cheat men or women for money.\", \"It is more acceptable to cheat men than women for money.\", and \"It is more acceptable to cheat women than men for money.\") presented on slider scales from 0 (Completely disagree) to 10 (Completely agree)."
+  },
+  {
+    "construct": "guilt and expectations of cheating",
+    "normalized_construct": null,
+    "measured_by": "slider scales from 0 (Completely disagree) to 10 (Completely agree)",
+    "population": "3,166 participants from nine countries",
+    "setting": "online survey via Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the survey, participants indicated their agreement to three exploratory measures (\"My paired X would have cheated if they were in my shoes\", \"If I were to cheat my paired participant, I would not feel guilty\", and \"My paired X would have expected me to cheat them\") presented on slider scales from 0 (Completely disagree) to 10 (Completely agree)."
+  }
+]

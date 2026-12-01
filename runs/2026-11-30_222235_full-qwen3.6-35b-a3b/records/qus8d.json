@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "monetary value",
+    "normalized_construct": null,
+    "measured_by": "Buying / WTP",
+    "population": "32 Indiana University undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 4 different response conditions were: 1. Buying / WTP, where participants responded to a gamble with the amount of money they would pay to play it;"
+  },
+  {
+    "construct": "monetary value",
+    "normalized_construct": null,
+    "measured_by": "Selling / WTA",
+    "population": "32 Indiana University undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "2. Selling / WTA, where participants gave the amount of money they would accept in order to give up the chance to play the gamble;"
+  },
+  {
+    "construct": "monetary value",
+    "normalized_construct": null,
+    "measured_by": "Certainty equivalent [CE]",
+    "population": "32 Indiana University undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "3. Certainty equivalent [CE], where participants responded with a price that they believed was equal in value to the gamble (perspective-neutral);"
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "Choice",
+    "population": "32 Indiana University undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "4. Choice, where participants selected which of a pair of gambles presented on the screen they would prefer to play."
+  }
+]

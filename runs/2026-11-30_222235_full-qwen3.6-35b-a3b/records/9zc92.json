@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "numerical comparison performance",
+    "normalized_construct": null,
+    "measured_by": "non-symbolic numerical comparison task",
+    "population": "adults and children",
+    "setting": null,
+    "statistic": "Performance ranged from 32% to 84% correct.",
+    "reliability": null,
+    "justification": "Numeracy, as measured by performance on the non-symbolic numerical comparison task, is a key construct in numerical and mathematical cognition."
+  },
+  {
+    "construct": "estimation accuracy",
+    "normalized_construct": null,
+    "measured_by": "Free Response Estimation task",
+    "population": "adults and children",
+    "setting": null,
+    "statistic": "Participants' mean deviation ranged from 7.78 to 44.51 with a median of 17.33.",
+    "reliability": null,
+    "justification": "Participants' performance was calculated using the deviations between the participants' response and the actual number of shapes displayed."
+  },
+  {
+    "construct": "estimation precision",
+    "normalized_construct": null,
+    "measured_by": "Free Response Estimation task",
+    "population": "adults and children",
+    "setting": null,
+    "statistic": "Participants' precision scores ranged from 0.09 to 0.42 with a median of 0.17.",
+    "reliability": null,
+    "justification": "We also calculated the variation in participants' responses, separately from accuracy ( Figure 1)."
+  },
+  {
+    "construct": "mathematical ability",
+    "normalized_construct": null,
+    "measured_by": "Test of Early Mathematics Ability 3rd Edition (TEMA)",
+    "population": "children aged 7 years to 8 years, 9 months",
+    "setting": null,
+    "statistic": "Participant's scores ranged from 85 to 132 with a median of 114.",
+    "reliability": null,
+    "justification": "Participants completed the Test of Early Mathematics Ability 3rd Edition (TEMA), a standardized early mathematics assessment (Ginsburg & Baroody, 2003). The TEMA is designed to assess children's overall mathematical knowledge including formal and informal mathematics."
+  }
+]

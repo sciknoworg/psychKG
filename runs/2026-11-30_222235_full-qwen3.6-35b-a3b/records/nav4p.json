@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "anxious arousal",
+    "normalized_construct": null,
+    "measured_by": "Mood and Anxiety Symptom Questionnaire (MASQ) anxious arousal (AA) subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires from left to right: Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ; the Beck Depression Inventory 55 somatic (Som.) and cognitive (Cog.) subscales; Apathy Motivation Index 23 behavioral subscale (AMI Beh.); Temporal Experience of Pleasure 50 anticipatory anhedonia subscale (TEPS Ant.)."
+  },
+  {
+    "construct": "anhedonic depression",
+    "normalized_construct": null,
+    "measured_by": "Mood and Anxiety Symptom Questionnaire (MASQ) anhedonic depression (AD) subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires from left to right: Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ; the Beck Depression Inventory 55 somatic (Som.) and cognitive (Cog.) subscales; Apathy Motivation Index 23 behavioral subscale (AMI Beh.); Temporal Experience of Pleasure 50 anticipatory anhedonia subscale (TEPS Ant.)."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires from left to right: Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ; the Beck Depression Inventory 55 somatic (Som.) and cognitive (Cog.) subscales; Apathy Motivation Index 23 behavioral subscale (AMI Beh.); Temporal Experience of Pleasure 50 anticipatory anhedonia subscale (TEPS Ant.)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Inventory - Trait version (STAI-T) anxiety (Anx.) subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires from left to right: Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ; the Beck Depression Inventory 55 somatic (Som.) and cognitive (Cog.) subscales; Apathy Motivation Index 23 behavioral subscale (AMI Beh.); Temporal Experience of Pleasure 50 anticipatory anhedonia subscale (TEPS Ant.)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Inventory - Trait version (STAI-T) depression (Dep.) subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires from left to right: Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ; the Beck Depression Inventory 55 somatic (Som.) and cognitive (Cog.) subscales; Apathy Motivation Index 23 behavioral subscale (AMI Beh.); Temporal Experience of Pleasure 50 anticipatory anhedonia subscale (TEPS Ant.)."
+  },
+  {
+    "construct": "somatic symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory (BDI) somatic (Som.) subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires from left to right: Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ; the Beck Depression Inventory 55 somatic (Som.) and cognitive (Cog.) subscales; Apathy Motivation Index 23 behavioral subscale (AMI Beh.); Temporal Experience of Pleasure 50 anticipatory anhedonia subscale (TEPS Ant.)."
+  },
+  {
+    "construct": "cognitive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory (BDI) cognitive (Cog.) subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires from left to right: Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ; the Beck Depression Inventory 55 somatic (Som.) and cognitive (Cog.) subscales; Apathy Motivation Index 23 behavioral subscale (AMI Beh.); Temporal Experience of Pleasure 50 anticipatory anhedonia subscale (TEPS Ant.)."
+  },
+  {
+    "construct": "behavioral apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy and Motivation Index (AMI) behavioral subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We broadened an anxiety and depression questionnaire battery we previously used 49 (see Methods) to include measures of anticipatory anhedonia (the Temporal Experience of Pleasure anticipatory hedonia subscale 50 ) and apathy (the Apathy and Motivation Index behavioral subscale 23 )."
+  },
+  {
+    "construct": "anticipatory anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Temporal Experience of Pleasure (TEPS) anticipatory hedonia subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We broadened an anxiety and depression questionnaire battery we previously used 49 (see Methods) to include measures of anticipatory anhedonia (the Temporal Experience of Pleasure anticipatory hedonia subscale 50 ) and apathy (the Apathy and Motivation Index behavioral subscale 23 )."
+  }
+]

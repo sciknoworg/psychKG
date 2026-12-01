@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "relative trust in automation",
+    "normalized_construct": null,
+    "measured_by": "Lee and Moray's (1994) two item questionnaire of trust in automation and self-confidence",
+    "population": null,
+    "setting": null,
+    "statistic": "rs = .32, p < .001",
+    "reliability": null,
+    "justification": "Our primary measure of relative trust in automation was derived from Lee and Moray's (1994) two item questionnaire of trust in automation and self-confidence."
+  },
+  {
+    "construct": "self-confidence",
+    "normalized_construct": null,
+    "measured_by": "Lee and Moray's (1994) two item questionnaire of trust in automation and self-confidence",
+    "population": null,
+    "setting": null,
+    "statistic": "rs = .12, p = .149",
+    "reliability": null,
+    "justification": "Participants were asked to indicate their level of confidence in their ability to match faces accurately (self-confidence), along with their level of trust in the sAFRS to accurately judge whether two photographs show the same person (trust in automation)."
+  },
+  {
+    "construct": "trust in sAFRS",
+    "normalized_construct": null,
+    "measured_by": "direct question about whether the participant trusted the AFRS to assist them in the task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also asked a number of exploratory questions that were developed for the current project. These questions included some that were first asked in Experiment 1 (with minor wording changes to improve clarity), along with new questions for the current experiment, including a direct question about whether the participant trusted the AFRS to assist them in the task (yes, no)."
+  },
+  {
+    "construct": "face matching performance",
+    "normalized_construct": null,
+    "measured_by": "Glasgow Face Matching Test 2 (GFMT2-S)",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 82.23, SD = 9.45",
+    "reliability": null,
+    "justification": "Participants in Experiment 2 completed the short version of the Glasgow Face Matching Test 2 (GFMT2-S; White et al., 2022)."
+  },
+  {
+    "construct": "face matching performance",
+    "normalized_construct": null,
+    "measured_by": "Expertise in Facial Comparison Test (EFCT)",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 75.79, SD = 7.32",
+    "reliability": null,
+    "justification": "Briefly, these participants completed the Expertise in Facial Comparison Test (EFCT; White, Phillips, et al., 2015) in two phases: an unassisted baseline phase, and an aided task phase where they were shown the identification decision made by an sAFRS prior to making their own response."
+  },
+  {
+    "construct": "estimated accuracy",
+    "normalized_construct": null,
+    "measured_by": "initial estimates of ability questions",
+    "population": null,
+    "setting": null,
+    "statistic": "rs = .12, p = .115",
+    "reliability": null,
+    "justification": "After reading the task instructions, participants were asked to indicate their confidence in their face matching ability, estimate their accuracy on the task, and whether they believed their unassisted performance would be below or above the average human."
+  }
+]

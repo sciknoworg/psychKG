@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "time preferences",
+    "normalized_construct": null,
+    "measured_by": "The Truck task",
+    "population": "adolescents from El Salvador",
+    "setting": "lab-in-the-field on a platform called SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Truck task is a visual version of the Multiple Price List task of Coller and Williams (1999) to elicit time preferences developed by Alfonso et al. (2023a)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "The Gumball Machine",
+    "population": "adolescents from El Salvador",
+    "setting": "lab-in-the-field on a platform called SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Gumball Machine is a graphic version of Holt and Laury (2002) test to measure risk preferences introduced by Vasco and Vazquez (2023)."
+  },
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "adolescents from El Salvador",
+    "setting": "lab-in-the-field on a platform called SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two complementary tasks to study cognitive abilities: the Cognitive Reflection Test (CRT ) adapted for teenagers and a financial numeracy test (F inAb) comprising three mathematical questions related to basic operations and interest rates."
+  },
+  {
+    "construct": "financial numeracy",
+    "normalized_construct": null,
+    "measured_by": "financial numeracy test (FinAb)",
+    "population": "adolescents from El Salvador",
+    "setting": "lab-in-the-field on a platform called SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two complementary tasks to study cognitive abilities: the Cognitive Reflection Test (CRT ) adapted for teenagers and a financial numeracy test (F inAb) comprising three mathematical questions related to basic operations and interest rates."
+  },
+  {
+    "construct": "probability abilities",
+    "normalized_construct": null,
+    "measured_by": "extended version of the Delavande test",
+    "population": "adolescents from El Salvador",
+    "setting": "lab-in-the-field on a platform called SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To study probability abilities we used an extended version of the Delavande test (Delavande & Kohler, 2009) adapted by Brañas-Garza et al. (2021) that allows assessing subjects' accuracy and consistency when handling probabilities."
+  },
+  {
+    "construct": "school performance",
+    "normalized_construct": null,
+    "measured_by": "Self-reported GPA",
+    "population": "adolescents from El Salvador",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we built an index from 0 to 12 according to students' report of the number of subjects in which they obtained excellent or good grades during the previous school year. We refer to this variable as Self-reported GPA."
+  },
+  {
+    "construct": "educational expectations",
+    "normalized_construct": null,
+    "measured_by": "self-report question on likelihood of continuing studying",
+    "population": "adolescents from El Salvador",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Also, they were asked about the likelihood of continuing studying in school in the next year."
+  },
+  {
+    "construct": "likelihood of going to university",
+    "normalized_construct": null,
+    "measured_by": "self-report question",
+    "population": "adolescents from El Salvador",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, we captured students' long-term educational expectations and aspirations by asking them to report the likelihood of going to university and whether they want to go to university."
+  }
+]

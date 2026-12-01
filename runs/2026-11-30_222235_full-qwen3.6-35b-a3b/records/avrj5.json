@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "reported likelihood of harming",
+    "normalized_construct": null,
+    "measured_by": "continuous Likert scale from 1 (\"very unlikely\") to 7 (\"very likely\")",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online self-report survey",
+    "statistic": "b = 0.22 [0.06,0.38], β = 0.11 [0.031,0.19], t(7.9) = 2.9, p = 0.022",
+    "reliability": null,
+    "justification": "First, they were asked: \"If you were in this situation, how likely would you be to perform the underlined behavior?\" They responded on a continuous Likert scale from 1 (\"very unlikely\") to 7 (\"very likely\")."
+  },
+  {
+    "construct": "moral justification",
+    "normalized_construct": null,
+    "measured_by": "continuous Likert scale from 1 (\"very unjustified\") to 7 (\"very justified\")",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online self-report survey",
+    "statistic": "mean of 3.1 (standard deviation 1.7) and median of 3.0",
+    "reliability": null,
+    "justification": "Second, they were asked: \"How morally justified was the underlined behavior?\", on a continuous Likert scale from 1 (\"very unjustified\") to 7 (\"very justified\")."
+  },
+  {
+    "construct": "affect",
+    "normalized_construct": null,
+    "measured_by": "self-report question on a 1-7 scale from \"Very Bad\" to \"Very Good\"",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online self-report survey",
+    "statistic": "mean rating = 3.4 [3.2, 3.7]",
+    "reliability": null,
+    "justification": "People rated how the story made them feel on a 1-7 scale from \"Very Bad\" to \"Very Good\"."
+  }
+]

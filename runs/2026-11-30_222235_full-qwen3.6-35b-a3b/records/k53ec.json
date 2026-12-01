@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "disgust sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Three Domain Disgust Scale (pathogen disgust subscale)",
+    "population": "festival visitors",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "To keep the questionnaire as short as possible, we used the pathogen disgust subscale of the Three Domain Disgust Scale (Tybur, Lieberman, & Griskevicius, 2009) to measure disgust sensitivity (7 items, α = .85)."
+  },
+  {
+    "construct": "disgust sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Disgust Sensitivity Scalerevised",
+    "population": "festival visitors and students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "Disgust sensitivity was measured with the 27-item Disgust Sensitivity Scalerevised (Haidt et al., 1994;modified by Olatunji et al., 2007, α = .84)."
+  }
+]

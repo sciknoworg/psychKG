@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Center for epidemiologic studies -depression scale (CESD)",
+    "population": "participants",
+    "setting": "secure online server",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .86, 95% CI [.83, .88]",
+    "justification": "The CESD [28] is a 20-item, self-report scale designed to assess the presence and severity of depressive symptoms over the past week. A total score of CESD < 16 (not dysphoric) was required for study inclusion."
+  },
+  {
+    "construct": "self-referential processing",
+    "normalized_construct": null,
+    "measured_by": "self-referent encoding task (SRET)",
+    "population": "participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The self-referent encoding task (SRET) [15] is a computer-based task designed to assess schema strength by measuring the content and speed of the participants' self-referential affective judgments."
+  },
+  {
+    "construct": "psychiatric diagnoses",
+    "normalized_construct": null,
+    "measured_by": "Mini International Neuropsychiatric Interview (MINI)",
+    "population": "potential participants",
+    "setting": "telephone screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To do so, potential participants were screened via telephone using the Mini International Neuropsychiatric Interview (MINI), which screened for 17 different Axis I Diagnostic and Statistical Manual of Mental Disorders-IV (DSM-IV) disorders. The MINI has acceptable validity, test-retest, and inter-rater reliability [26,27]."
+  }
+]

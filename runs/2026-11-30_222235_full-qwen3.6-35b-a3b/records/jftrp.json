@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "anhedonia symptoms",
+    "normalized_construct": null,
+    "measured_by": "mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD)",
+    "population": "nonpatient online participants",
+    "setting": "online self-report survey",
+    "statistic": "r = 0.187, p = 0.033, rank correlation",
+    "reliability": null,
+    "justification": "replication, study 2, we also found that test performance was positively correlated with anhedonia symptoms (MASQ r = 0.187, p = 0.033, rank correlation; Figure 2b; Figure S2)."
+  },
+  {
+    "construct": "general depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Zung Depression Scale (SDS)",
+    "population": "nonpatient online participants",
+    "setting": "online self-report survey",
+    "statistic": "r = -0.0024, p = 0.979",
+    "reliability": null,
+    "justification": "Test performance was not correlated with general depression symptoms (SDS; r = -0.0024, p = 0.979)."
+  },
+  {
+    "construct": "positive valence symptoms",
+    "normalized_construct": null,
+    "measured_by": "Positive Valence Systems Scale (PVSS)",
+    "population": "nonpatient online participants",
+    "setting": "online self-report survey",
+    "statistic": "r = -0.151, p = 0.087",
+    "reliability": null,
+    "justification": "The next-strongest correlation was with positive valence symptoms (PVSS; r = -0.151, p = 0.087; Figure S2)."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "nonpatient online participants",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across all scales, baseline mood ratings showed the strongest negative correlations with the anhedonia scale and, in study 1, the STAI scale ( Figure S3)."
+  },
+  {
+    "construct": "confidence during reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": "nonpatient online participants",
+    "setting": "online task",
+    "statistic": "r = -0.118, p = 0.0238, uncorrected",
+    "reliability": null,
+    "justification": "In turn, confidence ratings were negatively related to anhedonia (r = -0.118, p = 0.0238, uncorrected; Figure S6)."
+  }
+]

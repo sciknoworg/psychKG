@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Depression levels",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiologic Studies Depression Scale, Revised",
+    "population": "44 female college students",
+    "setting": null,
+    "statistic": "M = 13.6; SD = 7.9",
+    "reliability": null,
+    "justification": "Depression levels of the sample (M = 13.6; SD = 7.9), as measured by the Center for Epidemiologic Studies Depression Scale, Revised [80], were similar to a normative sample of undergraduate students (N = 243, M = 16.4, SD = 13."
+  },
+  {
+    "construct": "State anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Inventory",
+    "population": "44 female college students",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 34.3, SD = 10.1",
+    "reliability": null,
+    "justification": "State and trait anxiety were measured using the State Trait Anxiety Inventory [84]. This instrument is a self-report questionnaire divided into a state anxiety subscale, which assesses anxiety symptoms experienced by the participant in the moment, and a trait anxiety subscale, which assesses frequency of anxiety symptoms generally experienced by the participant."
+  },
+  {
+    "construct": "Trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Inventory",
+    "population": "44 female college students",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 43.0, SD = 10.8",
+    "reliability": null,
+    "justification": "State and trait anxiety were measured using the State Trait Anxiety Inventory [84]. This instrument is a self-report questionnaire divided into a state anxiety subscale, which assesses anxiety symptoms experienced by the participant in the moment, and a trait anxiety subscale, which assesses frequency of anxiety symptoms generally experienced by the participant."
+  },
+  {
+    "construct": "Pleasantness",
+    "normalized_construct": null,
+    "measured_by": "Pleasantness Rating Task",
+    "population": "44 female college students",
+    "setting": null,
+    "statistic": "r = -0.73 (SD = 0.16)",
+    "reliability": null,
+    "justification": "To evaluate the subjective reward value of viewing photographs occluded by lines, participants were administered a pleasantness rating task (Fig.3). Participants were presented with a series of novel photographs with varying occlusion levels, randomly selected among the bank of photographs that were not used during the experiential intertemporal choice task. After presentation of each photograph, viewed for 5 seconds, participants rated the pleasantness of their experience using a Likert scale ranging from extremely unpleasant (-4) to extremely pleasant (+4)."
+  },
+  {
+    "construct": "Experiential temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Experiential intertemporal choice task",
+    "population": "44 female college students",
+    "setting": null,
+    "statistic": "median R^2 = 0.657",
+    "reliability": null,
+    "justification": "The present study focused on experiential intertemporal choices. First, a novel intertemporal choice task was developed and validated, using delays experienced in real time and artistic photographs as consumable perceptual rewards."
+  },
+  {
+    "construct": "Hypothetical temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Hypothetical intertemporal choice task",
+    "population": "44 female college students",
+    "setting": null,
+    "statistic": "median R^2 = 0.850",
+    "reliability": null,
+    "justification": "Second, performance on the experiential task was compared to performance on a classic intertemporal choice task with hypothetical outcomes."
+  }
+]

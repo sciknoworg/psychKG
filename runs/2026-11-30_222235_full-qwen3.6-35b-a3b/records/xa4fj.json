@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "subjective experience",
+    "normalized_construct": null,
+    "measured_by": "controlled reproduction task",
+    "population": "participants from the University of Amsterdam lab pool",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end we recently validated a measure ('controlled reproduction') that can be used to establish whether a given manipulation affects subjective experience, independently from effects of response bias (Sánchez-Fuenzalida et al., 2023)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "decision/confidence task",
+    "population": "participants from the University of Amsterdam lab pool",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, participants had to either categorise a line as being shorter or longer than a reference line and report their confidence on this decision (decision/confidence task) or they had to reproduce the length of the lines presented to them (controlled reproduction task)."
+  },
+  {
+    "construct": "first-order decisions",
+    "normalized_construct": null,
+    "measured_by": "categorization task",
+    "population": "participants from the University of Amsterdam lab pool",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the decision data (categorization task) we fitted a Cumulative Gaussian function to each participant's distribution of 'short' and 'long' responses as a function of the length of the target lines separately for each bias source and bias direction condition."
+  }
+]

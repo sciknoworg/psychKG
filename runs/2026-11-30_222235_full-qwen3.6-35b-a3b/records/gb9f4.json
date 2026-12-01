@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "meta-d'/d'",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": "β = .23, SE = .10, p = .023",
+    "reliability": null,
+    "justification": "We calculated metacognitive efficiency (meta-d'/d') using signal detection theory approach and maximum likelihood estimation using Matlab (Maniscalco & Lau, 2014; function provided by http://www.columbia.edu/~bsm2105/type2sdt/)."
+  },
+  {
+    "construct": "metacognitive bias",
+    "normalized_construct": null,
+    "measured_by": "confidence rating",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": "β = .26, SE = .12, p = .029",
+    "reliability": null,
+    "justification": "We calculated metacognitive bias by taking the mean confidence rating across all trials in which confidence ratings were given."
+  },
+  {
+    "construct": "advice taking",
+    "normalized_construct": null,
+    "measured_by": "Space Explorers task",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": "β = -.26, SE = .09, p = .005",
+    "reliability": null,
+    "justification": "To assess participants' overall propensity to follow advice, we first calculated the difference between the proportion of trials that participants changed their minds when the advisor disagreed vs when the advisor agreed with them (accounting for task-irrelevant switching behaviour)."
+  },
+  {
+    "construct": "resistance to false advice",
+    "normalized_construct": null,
+    "measured_by": "Space Explorers task",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": "β = .20, SE = .10, p = .037",
+    "reliability": null,
+    "justification": "To investigate resistance to false advice, we looked only at trials on which the advice was conflicting and calculated a difference score between the proportion of trials that participants were correct but followed the misleading advice (out of total number of trials where participants were correct and received misleading advice) and the proportion of trials that participants were incorrect and followed the helpful advice (out of total number trials participants were incorrect and received conflicting advice)."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence verbal and abstract reasoning tests",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory",
+    "statistic": "F(2) = 1.24, p = .294",
+    "reliability": null,
+    "justification": "Participants also completed three other tasks (reported elsewhere), a battery of questionnaires and the Wechsler Abbreviated Scale of Intelligence verbal and abstract reasoning tests (Wechsler, 1991;WISC)."
+  }
+]

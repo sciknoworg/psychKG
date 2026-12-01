@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "decision making under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Florida-And-Georgia (FLAG) gambling task",
+    "population": "170 young adult college students at the University of Central Florida",
+    "setting": "online implemented in jsPsych",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task aimed to examine participants' decision making under uncertainty, based on potential variability in outcomes from the deck versus the sure-thing/guaranteed offer."
+  },
+  {
+    "construct": "sensitivity to outliers",
+    "normalized_construct": null,
+    "measured_by": "Florida-And-Georgia (FLAG) gambling task",
+    "population": "170 young adult college students at the University of Central Florida",
+    "setting": "online implemented in jsPsych",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These parameters helped to capture participants' sensitivity to outliers."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Florida-And-Georgia (FLAG) gambling task",
+    "population": "170 young adult college students at the University of Central Florida",
+    "setting": "online implemented in jsPsych",
+    "statistic": null,
+    "reliability": null,
+    "justification": "we applied computational cognitive models to disentangle the roles of sensitivity to outliers, loss aversion, and primacy-recency bias in the FLAG task."
+  },
+  {
+    "construct": "primacy-recency bias",
+    "normalized_construct": null,
+    "measured_by": "Florida-And-Georgia (FLAG) gambling task",
+    "population": "170 young adult college students at the University of Central Florida",
+    "setting": "online implemented in jsPsych",
+    "statistic": null,
+    "reliability": null,
+    "justification": "we applied computational cognitive models to disentangle the roles of sensitivity to outliers, loss aversion, and primacy-recency bias in the FLAG task."
+  },
+  {
+    "construct": "value integration",
+    "normalized_construct": null,
+    "measured_by": "Florida-And-Georgia (FLAG) gambling task",
+    "population": "170 young adult college students at the University of Central Florida",
+    "setting": "online implemented in jsPsych",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This approach allows us to model value integration as influenced by both learning processes (e.g., primacy-recency bias) and key factors drawn from Prospect Theory, including sensitivity to outliers and loss aversion."
+  }
+]

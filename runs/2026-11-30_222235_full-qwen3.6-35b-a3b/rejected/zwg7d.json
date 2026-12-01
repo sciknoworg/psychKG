@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.4
+    },
+    "record": {
+      "construct": "depression criteria",
+      "normalized_construct": null,
+      "measured_by": "Patient Health Questionnaire Depression Module (PHQ-9)",
+      "population": "adults aged 18-60 recruited via Amazon's Mechanical Turk",
+      "setting": "self-report questionnaire",
+      "statistic": null,
+      "reliability": "Internal consistency in the present study was excellent ( = .92).",
+      "justification": "The PHQ-9 is a 9-item scale designed to measure the nine depression criteria as per the DSM-5 (AMA, 2013; Kroenke et al., 2001). Participants reported how much they had been bothered by each problem over the past two weeks using a Likert scale ranging from 0 (not at all) to 3 (nearly every day). Internal consistency in the present study was excellent ( = .92)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.0
+    },
+    "record": {
+      "construct": "trans-diagnostic and disorder-specific repetitive negative thought",
+      "normalized_construct": null,
+      "measured_by": "Repetitive Negative Thought Questionnaire (RNTQ)",
+      "population": "adults aged 18-60 recruited via Amazon's Mechanical Turk",
+      "setting": "self-report questionnaire",
+      "statistic": null,
+      "reliability": "Internal consistency in the present study was excellent for all subscales (α ≥ .88).",
+      "justification": "The RNTQ is a 22-item scale designed to measure trans-diagnostic and disorder-specific repetitive negative thought. Participants indicated how typical each statement regarding thoughts or behaviors was to them on a Likert scale ranging from 1 (not at all typical) to 6 (extremely typical). Internal consistency in the present study was excellent for all subscales (α ≥ .88)."
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Habitual distancing",
+    "normalized_construct": null,
+    "measured_by": "Temporal Distancing Questionnaire",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.88",
+    "justification": "Individuals' general tendency to engage in distancing to regulate negative emotions was measured using the single-factor Temporal Distancing Questionnaire, developed by Bruehlman-Senecal et al. (2016)."
+  },
+  {
+    "construct": "Dispositional fear",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.97",
+    "justification": "Dispositional fear was measured using the Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990)."
+  },
+  {
+    "construct": "Trait anger",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anger Expression Inventory",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.90",
+    "justification": "We measured trait anger using the State-Trait Anger Expression Inventory (STAXI-II; Spielberger, 1999)."
+  },
+  {
+    "construct": "Risk preference",
+    "normalized_construct": null,
+    "measured_by": "Risky decision-making tasks",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with three different framing problems that were modeled on the classic Unusual Disease Problem (Kahneman and Tversky, 1979) : The Cancer Problem (Fagley and Miller, 1987), Plant Problem (Bazerman, 1984), and the Shareholding Problem (Teigen and Nikolaisen, 2009)."
+  },
+  {
+    "construct": "Trait fear",
+    "normalized_construct": null,
+    "measured_by": "Fear Survey Schedule-II",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.86",
+    "justification": "Trait fear was measured using the Fear Survey Schedule-II (Geer, 1965;Bernstein and Allen, 1969)."
+  },
+  {
+    "construct": "Trait anger",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anger Expression Inventory and Lerner and Keltner's 10-item anger scale",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.94",
+    "justification": "We used two complementary measures of trait anger: the State-Trait Anger Expression Inventory (STAXI-II; Spielberger, 1999) and Lerner and Keltner's (2001) 10-item anger scale. We combined the two measures to form one single index of trait anger (α = 0.94)"
+  },
+  {
+    "construct": "Optimistic risk estimation",
+    "normalized_construct": null,
+    "measured_by": "Lerner's shortened optimistic risk estimation scale",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.56",
+    "justification": "Risk estimation was measured with an adapted version of Lerner's shortened optimistic risk estimation scale (Lerner and Keltner, 2001;Winterich et al., 2010)."
+  }
+]

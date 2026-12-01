@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "conflicted feelings",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "62 adult U.K. residents",
+    "setting": "post-task self-report questionnaire",
+    "statistic": "Spearman's ρ = 0.39, t = 3.22, p = 0.002",
+    "reliability": null,
+    "justification": "To obtain a measure of conflicted feelings, after participants completed the moral decision-making task in the scanner, they indicated their subjective perception of \"facing a moral dilemma\" during the task on a 7-point Likert scale."
+  },
+  {
+    "construct": "blameworthiness judgments",
+    "normalized_construct": null,
+    "measured_by": "visual analog scale",
+    "population": "62 adult U.K. residents",
+    "setting": "behavioral testing session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to judge the blameworthiness of each harmful choice on that specific trial on a visual analog scale ranging from \"not at all blameworthy\" to \"extremely blameworthy\"."
+  },
+  {
+    "construct": "guilt",
+    "normalized_construct": null,
+    "measured_by": "Guilt-Related Brain Signature (GRBS)",
+    "population": "62 adult U.K. residents",
+    "setting": "fMRI scanning session",
+    "statistic": "Spearman's ρ = 0.34, t = 2.74, p = 0.008",
+    "reliability": null,
+    "justification": "Instead, we leveraged a multivariate brain-based classifier trained on two independent datasets to identify brain states that positively predict guilt evoked by interpersonal interactions (Guilt-Related Brain Signature, GRBS; (Yu et al., 2020))."
+  },
+  {
+    "construct": "perception of hypocrisy",
+    "normalized_construct": null,
+    "measured_by": "vignette and 7-point Likert scales",
+    "population": "188 U.S. adult participants",
+    "setting": "online survey",
+    "statistic": "t = 11.4, p < 0.001, Cohen's d = 1.64",
+    "reliability": null,
+    "justification": "Participants then were asked to indicate to what extent they thought the protagonist was hypocritical, moral, and trustworthy on 7-point Likert scales (1 = not at all, 7 = extremely) (see Supplemental Online Materials: Vignettes for folk intuitions of discrepant blamers for full text of vignettes)."
+  },
+  {
+    "construct": "hypocritical blame",
+    "normalized_construct": null,
+    "measured_by": "moral decision task and moral judgment task",
+    "population": "62 adult U.K. residents",
+    "setting": "fMRI and behavioral testing sessions",
+    "statistic": "M±s.d. = 12.9±7.5",
+    "reliability": null,
+    "justification": "Because we assessed participants' actual decisions and moral judgments of others' decisions in the same set of trials (see Materials and Methods for details), we were able to quantify each participant's degree of hypocritical blame by comparing (a) their own likelihood of making a harmful decision on each trial of the decision-making task with (b) the blameworthiness they assign to another person for a harmful decision on each trial of the moral judgment task."
+  }
+]

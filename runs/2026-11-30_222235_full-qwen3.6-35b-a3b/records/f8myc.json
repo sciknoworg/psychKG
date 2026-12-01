@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Hare Psychopathy Checklist-Revised (PCL-R)",
+    "population": "male prison inmates",
+    "setting": null,
+    "statistic": "mean PCL-R score of 16.9 (SD = 7.0)",
+    "reliability": null,
+    "justification": "The Psychopathy Checklist -Revised (PCL-R) is a psychological assessment tool developed by Robert D. Hare and currently the standard method for measuring and identifying psychopathic personality traits in offenders."
+  },
+  {
+    "construct": "social value orientation",
+    "normalized_construct": null,
+    "measured_by": "Social Value Orientation slider-measure",
+    "population": "male prison inmates",
+    "setting": null,
+    "statistic": "r = 0.2116, p = 0.2706",
+    "reliability": null,
+    "justification": "Social Value Orientation (SVO) describes a person's preferences about how money should be allocated between themselves and another person. Participants completed a visually simplified version of the paper-version of a commonly used task 24 that measures Social Value Orientation across 15 items (6 items measure their primary SVO score and 9 items measure their secondary prosocial motivation score)."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "male prison inmates",
+    "setting": null,
+    "statistic": "mean offer was 59/41 (€ self/€ other)",
+    "reliability": null,
+    "justification": "For the Dictator Game, participants were told that they were given 100€ to split up between themselves and another person. The other person had no influence on how the money was allocated. The participant could keep all the money, give all to the other, or any combination in between."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "male prison inmates",
+    "setting": null,
+    "statistic": "mean offer was 50/50",
+    "reliability": null,
+    "justification": "For the Ultimatum Game, participants were told that the situation was identical to before, but with one difference: now, the other person could reject the offer; if the offer was rejected, both players would get 0€, but if the offer was accepted both players would get what the participant wrote down."
+  },
+  {
+    "construct": "economic decision-making",
+    "normalized_construct": null,
+    "measured_by": "2x2 games",
+    "population": "male prison inmates",
+    "setting": null,
+    "statistic": "r = -0.0050, p = 0.9814",
+    "reliability": null,
+    "justification": "Participants also played four different 2x2 games: Prisoner's Dilemma, Stag-Hunt, Hawk-Dove, and No Conflict. 2x2 games are economic games in which 2 players choose simultaneously between 2 options, leading to 4 possible outcomes (both cooperate (CC), both defect (DD), player 1 cooperates and player 2 defects (CD), and the reverse (player 1 defects and player 2 cooperates; DC)):"
+  },
+  {
+    "construct": "fairness perception",
+    "normalized_construct": null,
+    "measured_by": "fairness rating scale (0 to 100)",
+    "population": "male prison inmates",
+    "setting": null,
+    "statistic": "mean fairness rating was 16.1 (out of 100)",
+    "reliability": null,
+    "justification": "Participants then circled whether they accepted or rejected each offer, and participants indicated how fair they thought the offer was, using any number from 0 (totally unfair) to 100 (totally fair)."
+  },
+  {
+    "construct": "expectation of other player's behavior",
+    "normalized_construct": null,
+    "measured_by": "expectation rating scale (0 to 100)",
+    "population": "male prison inmates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked for their expectation of the other person. For this, participants wrote their number from 0 to 100 below their decision."
+  }
+]

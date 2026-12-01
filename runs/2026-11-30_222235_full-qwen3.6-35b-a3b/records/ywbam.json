@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "Parent and Friend Relationship Quality",
+    "normalized_construct": null,
+    "measured_by": "Inventory of Parent and Peer Attachment (IPPA)",
+    "population": "late adolescents and young adults",
+    "setting": "self-report instruments",
+    "statistic": null,
+    "reliability": "α-Parent: 0.94; α-Friend: .92",
+    "justification": "Following the nomination, participants completed a slightly modified version of the Inventory of Parent and Peer Attachment (IPPA; Armsden & Greenberg, 1987). We collected this measure chiefly for (i) the purposes of replicating our prior findings and (ii) because, as we mention above, it may be one way to account for individual differences in social decision making preferences observed in similar studies (Bouwmeester et al., 2017;Kwak et al., 2014). The measure is frequently used to assess subjective relationship quality in adolescent and young adult populations (e.g., Noftle & Shaver, 2006)."
+  },
+  {
+    "construct": "Other-oriented decision making preferences under conditions of risk",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task (CCT)",
+    "population": "late adolescents and young adults",
+    "setting": "computer tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with our prior work, we used a modified version of the 'hot' Columbia Card Task (CCT) to assess other-oriented decision making preferences under conditions of risk ( Figure 1, row C, first schematic)."
+  },
+  {
+    "construct": "Other-oriented preferences in probabilistic learning",
+    "normalized_construct": null,
+    "measured_by": "Social Gambling Task (SGT)",
+    "population": "late adolescents and young adults",
+    "setting": "computer tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to assess other-oriented preferences in probabilistic learning, we employed the Social Gambling Task (SGT; Figure 1, row C, second schematic) (Kwak et al., 2014)."
+  },
+  {
+    "construct": "Self-other similarity judgments",
+    "normalized_construct": null,
+    "measured_by": "Lexical Trait Judgment Task (LTJT)",
+    "population": "late adolescents and young adults",
+    "setting": "computer tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess self-other similarity judgments between participants and their parents and friends, respectively, we utilized the lexical trait-judgment (LTJT) task (Chavez et al., 2017)."
+  },
+  {
+    "construct": "Sensation seeking",
+    "normalized_construct": null,
+    "measured_by": "Brief Sensation Seeking Scale (BSSS-8)",
+    "population": "late adolescents and young adults",
+    "setting": "self-report instruments",
+    "statistic": null,
+    "reliability": "α: .78",
+    "justification": "Given the importance of sensation seeking for decision making behavior in this age group (Shulman et al., 2016;Steinberg et al., 2017), we collected the Brief Sensation Seeking Scale (BSSS-8;Hoyle, Stephenson, Palmgreen, Lorch, & Donohew, 2002). Using a five-point Likert scale (1 = strongly disagree, 3 = neither disagree nor agree, 5 = strongly agree), participants rated the extent to which they agreed with a series of eight items describing sensation-seeking behaviors."
+  },
+  {
+    "construct": "Real world risky behavior",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Taking scale (DOSPERT)",
+    "population": "late adolescents and young adults",
+    "setting": "self-report instruments",
+    "statistic": null,
+    "reliability": "α: .70",
+    "justification": "We measured real world risky behavior to understand how self-oriented risk-taking related to other-oriented decision-making preferences. To this end, we administered the Domain Specific Risk-Taking Taking scale (DOSPERT;Figner & Weber, 2011) to our participants."
+  },
+  {
+    "construct": "Perceived stress",
+    "normalized_construct": null,
+    "measured_by": "Perceived Stress Scale",
+    "population": "late adolescents and young adults",
+    "setting": "self-report instruments",
+    "statistic": null,
+    "reliability": "α: 0.84",
+    "justification": "We collected a measure of perceived stress to potentially map how otheroriented decision-making is related to wellbeing. Participants were administered the Perceived Stress Scale (Cohen, Kamarck, & Mermelstein, 1983), which measures how often individuals presented 14 stress-related behaviors over the course of the previous month."
+  },
+  {
+    "construct": "Emotion regulation tendency",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": "late adolescents and young adults",
+    "setting": "self-report instruments",
+    "statistic": null,
+    "reliability": "α: .70 (suppression); α: .87 (reappraisal)",
+    "justification": "Emotion regulation tendency was measured to allow for the possibility of investigating potential associations between dispositional emotion regulation use and other-oriented decision-making preferences. The traditional Emotion Regulation Questionnaire (ERQ) was administered."
+  },
+  {
+    "construct": "Emotion regulation capacity",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (modified version)",
+    "population": "late adolescents and young adults",
+    "setting": "self-report instruments",
+    "statistic": null,
+    "reliability": "α: .92",
+    "justification": "Emotion regulation capacity was measured to potentially address associations between cognitive reappraisal capacity and other-oriented decision-making preferences. We administered a version of the Emotion Regulation Questionnaire edited to address one's ability to effectively use cognitive reappraisal (Troy, College, Ford, & Mauss, 2017)."
+  },
+  {
+    "construct": "Other-oriented probabilistic learning",
+    "normalized_construct": null,
+    "measured_by": "Alternative Other-Oriented Probabilistic Learning Task",
+    "population": "late adolescents and young adults",
+    "setting": "computer tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To safeguard against this possibility, we pared down the SGT and administered a second, two-choice other-oriented probabilistic reversal learning task that contained only the most rudimentary elements of the SGT. This task-presented as the 'shapes game' to participants-featured two stimuli (⨂ and ☒) that were associated with unique reward contingencies for one's nominated parent friend, respectively."
+  },
+  {
+    "construct": "Self-oriented probabilistic learning",
+    "normalized_construct": null,
+    "measured_by": "canonical, two-choice probabilistic reversal learning task",
+    "population": "late adolescents and young adults",
+    "setting": "computer tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A canonical, two-choice probabilistic reversal learning task (e.g., den Ouden et al., 2013;Hanson et al., 2017), identical to the one used by Guassi Moreira and colleagues (2017), was administered to measure self-oriented probabilistic learning."
+  }
+]

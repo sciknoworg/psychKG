@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Language proficiency",
+    "normalized_construct": null,
+    "measured_by": "Oxford Placement Test (OPT)",
+    "population": "unbalanced Chinese-English (L1-L2) bilinguals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Language proficiency was also measured with the Oxford Placement Test (OPT; Allan, 2004), by administering 25 multiple choice questions and a cloze test."
+  },
+  {
+    "construct": "Risk attitude",
+    "normalized_construct": null,
+    "measured_by": "Risk Attitude Scale",
+    "population": "unbalanced Chinese-English (L1-L2) bilinguals",
+    "setting": null,
+    "statistic": "M = 2.81, SD = 0.60",
+    "reliability": null,
+    "justification": "At the end of the session, participants completed a Risk Attitude Scale ranging from 1 (= conservative) to 5 (= adventure), M = 2.81, SD = 0.60 (Weber et al., 2002;Appendix B)."
+  }
+]

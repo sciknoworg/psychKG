@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "visual attention",
+    "normalized_construct": null,
+    "measured_by": "SMI RED-250 Mobile Eyetracking System",
+    "population": "undergraduate students",
+    "setting": "lab testing room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The eye gaze of each participant was monitored throughout the experiment using the SMI eyetracker."
+  },
+  {
+    "construct": "visual attention",
+    "normalized_construct": null,
+    "measured_by": "BubbleView technique",
+    "population": "US-based population on Amazon Mechanical Turk",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "required to use their cursor to reveal the underlying content via a fovea-like circular area around the mouse (similar to the BubbleView technique; see Kim et al., 2017)."
+  },
+  {
+    "construct": "memory recall",
+    "normalized_construct": null,
+    "measured_by": "surprise memory test",
+    "population": "undergraduate students",
+    "setting": "lab testing room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately after placing their order, participants were given a surprise memory test asking them to recall as many menu food items as possible."
+  },
+  {
+    "construct": "discount request",
+    "normalized_construct": null,
+    "measured_by": "order typing procedure",
+    "population": "US-based population on Amazon Mechanical Turk",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After viewing the menu, participants typed their order on the next page."
+  }
+]

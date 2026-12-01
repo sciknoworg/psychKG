@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.8
+    },
+    "record": {
+      "construct": "Task seriousness, carefulness, and difficulty",
+      "normalized_construct": null,
+      "measured_by": "seven-point scales (from 1, strongly disagree to 7, strongly agree)",
+      "population": "118 U.S. citizens recruited via Amazon's Mechanical Turk",
+      "setting": "online study",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants also answered questions assessing how much they agreed with the following sentences: \"I took the pricing task seriously.\", \"I considered the pricing task carefully.\" and \"The pricing task was difficult,\" all rated on seven-point scales (from 1, strongly disagree to 7, strongly agree)."
+    }
+  }
+]

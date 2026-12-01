@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "caregiver satisfaction",
+    "normalized_construct": null,
+    "measured_by": "survey instrument",
+    "population": "caregivers of individuals with ASD from Myanmar",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The survey instrument was developed specifically for this study and included validated measures of caregiver satisfaction and communication."
+  },
+  {
+    "construct": "communication quality",
+    "normalized_construct": null,
+    "measured_by": "survey instrument",
+    "population": "caregivers of individuals with ASD from Myanmar",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The survey instrument was developed specifically for this study and included validated measures of caregiver satisfaction and communication."
+  },
+  {
+    "construct": "inclusivity",
+    "normalized_construct": null,
+    "measured_by": "survey instrument",
+    "population": "caregivers of individuals with ASD from Myanmar",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The survey comprised 19 questions, encompassing Likert-scale items to evaluate satisfaction, communication, and inclusivity, alongside open-ended prompts for elaboration on specific experiences."
+  },
+  {
+    "construct": "caregiver involvement in decision-making",
+    "normalized_construct": null,
+    "measured_by": "survey instrument",
+    "population": "caregivers of individuals with ASD from Myanmar",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Key questions addressed the following areas: [1] Overall satisfaction with care [2] Communication quality between caregivers and healthcare providers [3] Attention to both medical and emotional needs of patients [4] Consideration of sensory sensitivities during care [5] Caregiver involvement in decision-making and care planning"
+  }
+]

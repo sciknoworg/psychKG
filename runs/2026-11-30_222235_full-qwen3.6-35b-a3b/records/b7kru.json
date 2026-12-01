@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence scale",
+    "population": "62 subjects",
+    "setting": "online crowdsourcing platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects subsequently rated their confidence on a 4-point scale, where 1 corresponds to low confidence and 4 corresponds to high confidence."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Gabor patch orientation discrimination task",
+    "population": "62 subjects",
+    "setting": "online crowdsourcing platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects first indicated whether the Gabor patch was tilted left (counterclockwise) or right (clockwise) relative to a 45° tilt."
+  }
+]

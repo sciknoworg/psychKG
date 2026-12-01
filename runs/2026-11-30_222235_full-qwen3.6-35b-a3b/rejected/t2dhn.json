@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 67.8
+    },
+    "record": {
+      "construct": "Self-reported task experience",
+      "normalized_construct": null,
+      "measured_by": "Post-task Likert scale questionnaire",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "After task completion, a screen appeared displaying total points received and an award ribbon. Participants were asked to fill out a questionnaire that asked about their experience during the task (Table 2)."
+    }
+  }
+]

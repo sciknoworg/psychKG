@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "anonymous online survey",
+    "population": "high-school students",
+    "setting": "in-class",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To demonstrate the concept of neurodiversity,and to connect the topic to students' organic classroom experience we perform an (anonymous) online survey among students asking about the level of their attention \"right now\"."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Eriksen-Flanker paradigm",
+    "population": "high-school students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We introduce students to the process of operationalization by presenting several well-validated experimental paradigms used in attention research. Prominent examples include The Eriksen-Flanker paradigm (Eriksen & Eriksen, 1974;Stoffels & van der Molen, 1988), the Stroop paradigm (Stroop, 1935) and the Continuous Performance Tasks (Rosvold et al., 1956)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Stroop paradigm",
+    "population": "high-school students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We introduce students to the process of operationalization by presenting several well-validated experimental paradigms used in attention research. Prominent examples include The Eriksen-Flanker paradigm (Eriksen & Eriksen, 1974;Stoffels & van der Molen, 1988), the Stroop paradigm (Stroop, 1935) and the Continuous Performance Tasks (Rosvold et al., 1956)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Continuous Performance Tasks",
+    "population": "high-school students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We introduce students to the process of operationalization by presenting several well-validated experimental paradigms used in attention research. Prominent examples include The Eriksen-Flanker paradigm (Eriksen & Eriksen, 1974;Stoffels & van der Molen, 1988), the Stroop paradigm (Stroop, 1935) and the Continuous Performance Tasks (Rosvold et al., 1956)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "mobile EEG",
+    "population": "high-school students",
+    "setting": "in-school neuroscience laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "we conduct experiments with students using behavioral tasks, mobile EEG, and mobile eye-tracking devices."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "mobile eye-tracking devices",
+    "population": "high-school students",
+    "setting": "in-school neuroscience laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "we conduct experiments with students using behavioral tasks, mobile EEG, and mobile eye-tracking devices."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "procrastination",
+    "normalized_construct": null,
+    "measured_by": "Pure Procrastination Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .165; p = .019",
+    "reliability": "Cronbach's αprocrastination = 0.898",
+    "justification": "We used the Polish version of the Pure Procrastination Scale (Stępień & Topolewska, 2014) and the translation of the dependent style subscale from the GDMS (Scott & Bruce, 1995). Both scales had excellent reliability (Cronbach's αdependent style = 0.809; and Cronbach's αprocrastination = 0.898)."
+  },
+  {
+    "construct": "dependent decision-making style",
+    "normalized_construct": null,
+    "measured_by": "dependent style subscale from the GDMS",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .165; p = .019",
+    "reliability": "Cronbach's αdependent style = 0.809",
+    "justification": "We used the Polish version of the Pure Procrastination Scale (Stępień & Topolewska, 2014) and the translation of the dependent style subscale from the GDMS (Scott & Bruce, 1995). Both scales had excellent reliability (Cronbach's αdependent style = 0.809; and Cronbach's αprocrastination = 0.898)."
+  },
+  {
+    "construct": "willingness to take instrumental risk",
+    "normalized_construct": null,
+    "measured_by": "7-point scales",
+    "population": null,
+    "setting": null,
+    "statistic": "F(2, 124) = 4.721; p = .011; η 2 = 0.07",
+    "reliability": null,
+    "justification": "After solving a puzzle, participants were shown three scenarios related to instrumental risk and declared their willingness to take such risks using 7-point scales."
+  },
+  {
+    "construct": "subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "subjective numeracy test",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .195, p = .005, d = 0.398",
+    "reliability": null,
+    "justification": "Participants completed a subjective numeracy test and made decisions in 24 choice problems."
+  },
+  {
+    "construct": "moral acceptability",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": "F(1, 200) = 8.12, p = .005, ηp 2 = .04",
+    "reliability": null,
+    "justification": "Moreover, before the main task, participants were asked whether each choice (safe vs. risky) was morally acceptable using a 5-point scale (1completely disagree, 5-completely agree)."
+  },
+  {
+    "construct": "openness-to-experience",
+    "normalized_construct": null,
+    "measured_by": "TIPI scale",
+    "population": null,
+    "setting": null,
+    "statistic": "b = -186.96, t = -2.467, p = .015",
+    "reliability": null,
+    "justification": "In our replication, we used a Polish version of the TIPI scale as a measure of openness-toexperience."
+  },
+  {
+    "construct": "self-control",
+    "normalized_construct": null,
+    "measured_by": "Brief Self-Control Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "t(200) = 2.826, p = .005, d = 0.398",
+    "reliability": null,
+    "justification": "We used five items from the Brief Self-Control Scale and four items from the Short-Term Future Orientation Scale to measure self-control."
+  },
+  {
+    "construct": "financial behavior",
+    "normalized_construct": null,
+    "measured_by": "Financial Management Behavior Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "t(200) = 2.826, p = .005, d = 0.398",
+    "reliability": null,
+    "justification": "In the replication study, we also used the first 12 items from FMBS to measure financial behaviors."
+  },
+  {
+    "construct": "assessment of students' quality of work",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": "F(1, 200) = 33.58, p < .001, η 2 = .144",
+    "reliability": null,
+    "justification": "In our replication, participants were randomly assigned to one of the two conditions (i.e., positive vs. negative framing) and were asked to assess students' quality of work using the same scale as in the original study."
+  },
+  {
+    "construct": "perceived generosity",
+    "normalized_construct": null,
+    "measured_by": "6-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": "t(200) = -4.458, p < .001, d = -0.632",
+    "reliability": null,
+    "justification": "Participants were asked to rate how generous that friend was using a 6point scale."
+  },
+  {
+    "construct": "numerical estimation",
+    "normalized_construct": null,
+    "measured_by": "15 questions adapted to Polish settings",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .46, p < .001",
+    "reliability": null,
+    "justification": "We used 15 questions that were similar to the original study and adapted to Polish settings."
+  }
+]

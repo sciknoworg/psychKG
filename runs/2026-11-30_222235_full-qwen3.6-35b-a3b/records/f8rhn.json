@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "navigation strategy",
+    "normalized_construct": null,
+    "measured_by": "probe trials",
+    "population": null,
+    "setting": "virtual navigation task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Probe trials were conducted twice (early and late in training) to assess navigation strategy by rotating the participants' starting position by 180º."
+  },
+  {
+    "construct": "vicarious trial-and-error",
+    "normalized_construct": null,
+    "measured_by": "behavioral measures of reorientations, pausing, rotation, and distance travelled",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "VTE-like behaviors (distance travelled, rotation, and pausing) were characterized using a set of measures developed for a translational foraging task (Huynh et al., 2020) applied to behavior in the start arm (up to the first exit on each trial)."
+  },
+  {
+    "construct": "route stability",
+    "normalized_construct": null,
+    "measured_by": "route distance",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The similarity between trajectories was measured for each pairs of trials i and j was using route distance, a measure of the average distance between position samples, aligned to the start of each trial (Schmitzer-Torbert, 2007)."
+  },
+  {
+    "construct": "navigation efficiency",
+    "normalized_construct": null,
+    "measured_by": "latency and distance overshoot scores",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, the latency and distance travelled up to when participants made their first choice was compared to the minimum achieved across all participants for the same (egocentric) choice (r). The ratio of the latency/distance achieved to the minimum achieved across the sample was defined as the distance/latency score, with a score of 1 being equal to the shortest/fastest trial for the location chosen."
+  }
+]

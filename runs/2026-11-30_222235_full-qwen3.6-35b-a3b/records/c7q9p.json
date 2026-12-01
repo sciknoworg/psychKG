@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "self-report stress rating",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": "M=3.46, SD=1.98, range=0 to 7; Cohen's d=2.40",
+    "reliability": null,
+    "justification": "All participants reported their subjective level of stress (1='not at all stressed', 10='extremely stressed') and mood (1='extremely unhappy', 10='extremely happy') prior to and following the mental imaging exercise."
+  },
+  {
+    "construct": "subjective intoxication",
+    "normalized_construct": null,
+    "measured_by": "self-report intoxication rating",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": "M=4.96, SD=1.85, range=1 to 9; Cohen's d=2.93",
+    "reliability": null,
+    "justification": "All participants reported their subjective intoxication (1='not at all intoxicated', 10='extremely intoxicated') prior to leaving the bar."
+  },
+  {
+    "construct": "drink preference",
+    "normalized_construct": null,
+    "measured_by": "Rating task",
+    "population": null,
+    "setting": "computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated 60 images (30 alcoholic drinks: various beers, wines, and liquors; 30 non-alcoholic drinks: various sodas, energy drinks, and sparkling waters) on a 4point scale (1='not at all', 2='not really', 3='a little bit', 4='a lot')."
+  },
+  {
+    "construct": "alcohol choice",
+    "normalized_construct": null,
+    "measured_by": "Two-alternative forced choice (2AFC) task",
+    "population": null,
+    "setting": "computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each trial, participants chose between an alcoholic and a non-alcoholic drink they had rated earlier."
+  },
+  {
+    "construct": "vigilance",
+    "normalized_construct": null,
+    "measured_by": "Psychomotor vigilance task (PVT)",
+    "population": null,
+    "setting": "computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We ran a PVT for three minutes 38 . Participants were required to respond to a simple visual stimulus presented at a random interval (uniformly distributed between 2-10s) by pressing the spacebar on the keyboard as fast as possible."
+  },
+  {
+    "construct": "alcohol demand",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Purchase Task",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line with prior research on momentary demand 11,43 , participants reported how many alcoholic drinks (min=0, max=20) they would consume after the completion of the experiment at 16 different prices ranging from $0 to $15 per drink 29 ."
+  },
+  {
+    "construct": "alcohol use disorder risk",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorder Identification Test",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": "median=8, mean=9.38, SD=4.58, range=2 to ra22",
+    "reliability": null,
+    "justification": "The median Alcohol Use Disorder Identification Test score of the sample was 8 (mean=9.38, SD=4.58, range=2 to ra22), indicating that this can be considered a high-risk drinking sample."
+  }
+]

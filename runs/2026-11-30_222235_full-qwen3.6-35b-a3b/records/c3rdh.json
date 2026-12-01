@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "physiognomic beliefs",
+    "normalized_construct": null,
+    "measured_by": "physiognomic belief scale",
+    "population": "first-year psychology students and US American workers",
+    "setting": "self-report survey and online questionnaire",
+    "statistic": "Paired ttests showed that physiognomic beliefs were significantly stronger for sociability (M = 41.43, SD = 23.96) compared to morality (M = 22.64, SD = 21.50), t(337) = 21.10, p < .001, d = 0.82, and competence (M = 21.73, SD = 20.19), t(337) = 20.41, p < .001, d = 0.87",
+    "reliability": "sociability: McDonald's ω = .90; competence: ω = .90; morality: ω = .89",
+    "justification": "We measured physiognomic beliefs for sociability, morality, and competence with the physiognomic belief scale (Jaeger et al., 2020)."
+  },
+  {
+    "construct": "confidence in judgment accuracy",
+    "normalized_construct": null,
+    "measured_by": "confidence scale",
+    "population": "first-year psychology students from a Dutch university",
+    "setting": "laboratory task",
+    "statistic": "participants were more confident when judging sociability than when judging competence, β = 0.093, SE = 0.023, t(15272) = 4.13, p < .001, or morality, β = 0.158, SE = 0.023, t(15272) = 7.02, p < .001",
+    "reliability": null,
+    "justification": "After each judgment, participants indicated their confidence in the accuracy of their judgment on a scale from 1 (not at all confident) to 9 (extremely confident)."
+  },
+  {
+    "construct": "perceived diagnostic value of facial appearance",
+    "normalized_construct": null,
+    "measured_by": "usefulness rating scale",
+    "population": "US American MTurk workers",
+    "setting": "online questionnaire",
+    "statistic": "usefulness ratings of photos significantly varied across the three conditions F(2, 378) = 37.42, p < .001",
+    "reliability": null,
+    "justification": "To measure the perceived value of facial photographs, participants saw a list of five typical components of a job application (photograph, experience, recommendation letter, education level, grades) in a random order and were asked to rate how useful each component is for making the hiring decision on a scale from 0 (not at all useful) to 100 (extremely useful)."
+  },
+  {
+    "construct": "perceived appropriateness of relying on facial appearance",
+    "normalized_construct": null,
+    "measured_by": "appropriateness scale",
+    "population": "US American MTurk workers",
+    "setting": "online questionnaire",
+    "statistic": "appropriateness ratings significantly varied across the three conditions F(2, 518) = 11.00, p < .001",
+    "reliability": "ω = 0.95",
+    "justification": "We measured perceived appropriateness with three items (appropriate, moral, ethical; ω = 0.95) which were evaluated on a scale that ranged from -50 (e.g., extremely inappropriate) to 50 (e.g., extremely appropriate)."
+  },
+  {
+    "construct": "perceived effectiveness of relying on facial appearance",
+    "normalized_construct": null,
+    "measured_by": "effectiveness scale",
+    "population": "US American MTurk workers",
+    "setting": "online questionnaire",
+    "statistic": "effectiveness ratings also varied significantly across the three conditions F(2, 518) = 16.35, p < .001",
+    "reliability": "ω = 0.97",
+    "justification": "We measured perceived effectiveness with three items (effective, successful, likely to achieve goal; ω = 0.97) which were evaluated on a scale that ranged from -50 (e.g., extremely ineffective) to 50 (e.g., extremely effective)."
+  }
+]

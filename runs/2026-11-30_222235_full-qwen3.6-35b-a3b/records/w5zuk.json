@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "6-point scale from 1 (not at all confident) to 6 (absolutely certain)",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each decision in the MCQ, participants answered the following question on a 6-point scale from 1 (not at all confident) to 6 (absolutely certain): 'How confident are you that the choice you made was the right one for you?'."
+  },
+  {
+    "construct": "time-discounted subjective value",
+    "normalized_construct": null,
+    "measured_by": "Bidding task",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon finishing the MCQ and confidence portion of the experiment, participants completed the 'Bidding task' based on Cooper et al., (31), with one bidding question matched to each of the 51 larger, later rewards from the MCQ (sliding scale from $0 to [AMOUNTLL])."
+  },
+  {
+    "construct": "intertemporal choice",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants made a series of choices between smaller, sooner (SS) amounts of money available 'today', and larger, later (LL) amounts of money available at various delays in a standard 'Monetary Choice Questionnaire' (MCQ) (38,39)."
+  }
+]

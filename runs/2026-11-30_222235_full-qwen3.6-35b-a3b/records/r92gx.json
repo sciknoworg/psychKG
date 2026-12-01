@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "extended goal pursuit",
+    "normalized_construct": null,
+    "measured_by": "suit collection paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We introduce a suit collection paradigm to simulate extended goal pursuit inspired by traditional card games."
+  },
+  {
+    "construct": "goal persistence",
+    "normalized_construct": null,
+    "measured_by": "goal probes",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We elicited goal probes from the participant every third round of the task. We relied on goal probe estimates to account for model predictions of goal persistence that is different from action selection."
+  },
+  {
+    "construct": "retrospective strategy",
+    "normalized_construct": null,
+    "measured_by": "novel task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We probe whether humans engage in prospective valuation of goals by estimating which goals are likely to yield future success and choosing those, or whether they rely on a less optimal retrospective strategy, favoring goals with greater accumulated progress even if less likely to result in success."
+  }
+]

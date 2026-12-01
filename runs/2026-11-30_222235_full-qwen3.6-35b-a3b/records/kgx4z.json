@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "bullshit receptivity",
+    "normalized_construct": null,
+    "measured_by": "7-point meaningfulness rating scale",
+    "population": "100 self-identified German native speakers",
+    "setting": "web-based experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were told that they should rate the meaningfulness of each sentence in comparison to a completely meaningless baseline sentence (Bats don't go defiantly into the computer next to love without pumping). This baseline sentence was presented in each trial. The rating scale for the target sentences ranged from 1 (\"equally bad\") to 7 (\"much better\")."
+  },
+  {
+    "construct": "superficial processing",
+    "normalized_construct": null,
+    "measured_by": "reading times and sentence length effect",
+    "population": "100 self-identified German native speakers",
+    "setting": "web-based experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The slope adjustment for each participant was intended as a measure of their tendency towards superficial or \"good enough\" processing. It has been found that word length effects are reduced during \"mindless\" reading (Schad et al. 2012, Reichle et al. 2010, Franklin et al. 2011, so it is plausible that the less attention a participant is paying to the sentences, the less the overall sentence length should affect their reading times."
+  }
+]

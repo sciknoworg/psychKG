@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "location estimation",
+    "normalized_construct": null,
+    "measured_by": "computer task",
+    "population": "observers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task required the observers to use a novel cue, a familiar cue, or the novel and familiar cues simultaneously to estimate the location of a hidden target by using a computer mouse to adjust the horizontal position of a bar on a computer screen."
+  },
+  {
+    "construct": "color vision deficiency",
+    "normalized_construct": null,
+    "measured_by": "Ishihara Colour Plates",
+    "population": "observers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All observers had normal or corrected to normal visual acuity (self-report) and no colour vision deficiencies (assessed using Ishihara Colour Plates)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Perceived fairness",
+    "normalized_construct": null,
+    "measured_by": "a question based on past research",
+    "population": "602 participants from Prolific",
+    "setting": "online experiment",
+    "statistic": "M = 3.2, SD = 1.1",
+    "reliability": null,
+    "justification": "Perceived fairness (M = 3.2, SD = 1.1) was measured with a question based on past research (Araujo et al., 2020;Lee, 2018)."
+  },
+  {
+    "construct": "Trust in ADM",
+    "normalized_construct": null,
+    "measured_by": "a question based on previous research",
+    "population": "602 participants from Prolific",
+    "setting": "online experiment",
+    "statistic": "M = 2.8, SD = 0.9",
+    "reliability": null,
+    "justification": "Trust in ADM (M = 2.8, SD = 0.9) was measured with a question based on previous research (Lee, 2018)."
+  },
+  {
+    "construct": "Negative emotion",
+    "normalized_construct": null,
+    "measured_by": "three questions",
+    "population": "602 participants from Prolific",
+    "setting": "online experiment",
+    "statistic": "M = 4.4, SD = 1.3",
+    "reliability": "α = 0.93",
+    "justification": "Negative emotion (M = 4.4, SD = 1.3, α = 0.93) was measured with three questions (Lee, 2018)."
+  },
+  {
+    "construct": "Tendency to question the outcome",
+    "normalized_construct": null,
+    "measured_by": "two statements rated on a 7-point scale",
+    "population": "602 participants from Prolific",
+    "setting": "online experiment",
+    "statistic": "M = 5.0, SD = 1.0",
+    "reliability": "α = 0.91",
+    "justification": "The tendency to question the outcome represents a broad skepticism about the outcome, while perceived fairness, trust, and negative emotions focus on a specific aspect of algorithms and outcomes. It was measured by asking participants to rate their agreement with each of the following two statements, \"This outcome is problematic.\" and \"This outcome is questionable.\" on a 7-point scale from 1 to 7. The two responses were then averaged to create a single variable (M = 5.0, SD = 1.0, α = 0.91)."
+  },
+  {
+    "construct": "Perceived likelihood of the outcome",
+    "normalized_construct": null,
+    "measured_by": "a question on a 7-point scale",
+    "population": "602 participants from Prolific",
+    "setting": "online experiment",
+    "statistic": "M = 4.0, SD = 1.1",
+    "reliability": null,
+    "justification": "The perceived likelihood of the outcome detects the subjective evaluation of the possibility of a certain outcome. This variable (M = 4.0, SD = 1.1) was measured on a 7-point scale from 1 to 7 using a question: \"How likely is this outcome to happen in your everyday life?\""
+  }
+]

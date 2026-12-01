@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Risk Propensity Scale",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": "M = 3.61 and SD = 1.86",
+    "reliability": "Cronbach's α observed in this sample of 56 participants was 0.90",
+    "justification": "The Risk Propensity Scale (RPS) was designed to be a short and easily administered test for measuring general risk-taking tendencies."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Risk Taking Index",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": "range from 12 to 42",
+    "reliability": "Cronbach's α observed in this sample of 56 participants was 0.84",
+    "justification": "The Risk Taking Index (RTI) assesses overall risk propensity in six domains: recreation, health, career, finance, safety, and social."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk Taking scale",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": "r = −0.22",
+    "reliability": "Cronbach's α observed in this sample of 56 participants was 0.92 for the overall risk-taking score, and 0.92 for the overall risk-perception score",
+    "justification": "The Domain Specific Risk Taking scale (DOSPERT) was originally developed by Weber, Blais, and Betz (2002) and later revised by Blais and Weber (2006) to be shorter and more broadly applicable."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Balloon Analogue Risk Task is a well-established and widelyused decision-making task for measuring risk propensity (Lejuez, Aklin, Jones, et al., 2003;Lighthall, Mather, & Gorlick, 2009;Rao, Korczykowski, Pluta, Hoang, & Detre, 2008;Aklin, Lejuez, Zvolensky, Kahler, & Gwadz, 2005)."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "preferential choice gambling task",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All four of these decision-making tasks involve risk and uncertainty, and have corresponding cognitive models with parameters that can be interpreted as measuring some form of risk propensity."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "optimal stopping problem",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All four of these decision-making tasks involve risk and uncertainty, and have corresponding cognitive models with parameters that can be interpreted as measuring some form of risk propensity."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "bandit problem",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All four of these decision-making tasks involve risk and uncertainty, and have corresponding cognitive models with parameters that can be interpreted as measuring some form of risk propensity."
+  }
+]

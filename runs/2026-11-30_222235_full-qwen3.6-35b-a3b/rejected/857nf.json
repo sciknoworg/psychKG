@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.6
+    },
+    "record": {
+      "construct": "Metacognitive accuracy",
+      "normalized_construct": null,
+      "measured_by": "Predictive Control Task",
+      "population": "60 young healthy adults",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "After their response, a visual representation of the normal time line was displayed, and patient had to indicate (by touching the screen to position an arrow) when they thought they had responded in relation to this time line. This rating provided a measure of metacognitive accuracy, i.e., the precision of ones' perception of their own performance."
+    }
+  }
+]

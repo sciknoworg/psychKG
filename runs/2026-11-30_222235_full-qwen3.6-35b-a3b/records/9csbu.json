@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "sexist attitudes towards women",
+    "normalized_construct": null,
+    "measured_by": "Ambivalent Sexism Inventory - Short Form (ASI)",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ASI (Glick & Whitehead, 2010) measures sexist attitudes towards women along two dimensions: hostile and benevolent sexism."
+  },
+  {
+    "construct": "perceptions of police and police bias",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of Police Scale (POPS)",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The POPS (Nadal & Davidoff, 2015) measures perceptions of police and police bias."
+  },
+  {
+    "construct": "personal alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test -Consumption (AUDIT-C)",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Personal alcohol consumption was assessed using the Alcohol Use Disorders Identification Test -Consumption (AUDIT-C; Bush et al., 1998); a three-item screening tool for hazardous alcohol use."
+  },
+  {
+    "construct": "alcohol familiarity",
+    "normalized_construct": null,
+    "measured_by": "four items adapted from Monds et al. (2021)",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Alcohol familiarity was measured using four items adapted from Monds et al. (2021)."
+  },
+  {
+    "construct": "perceived victim credibility",
+    "normalized_construct": null,
+    "measured_by": "seven-item measure adapted from Berman & Cutler (1996)",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The credibility of the victim as a witness was assessed using a seven-item measure adapted from Berman & Cutler (1996)."
+  },
+  {
+    "construct": "perceived responsibility",
+    "normalized_construct": null,
+    "measured_by": "single item on a 7-point Likert scale",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The perceived responsibility of the perpetrator for the incident was assessed via agreement with a single item on a 7-point Likert scale (1 = not at all, 7 = very much)."
+  },
+  {
+    "construct": "verdict",
+    "normalized_construct": null,
+    "measured_by": "dichotomous choice and 7-point Likert scale",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Verdict was measured in two ways: dichotomously (i.e., 'guilty' or 'not guilty') and a rating of the probability that the defendant committed the crime."
+  },
+  {
+    "construct": "influences on decision-making",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the efficacy of primary manipulations, participants rated the impact of several factors on their decision-making via a 7-point Likert scale (1 = no influence, 7 = extremely influential)."
+  }
+]

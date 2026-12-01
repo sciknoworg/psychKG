@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.7
+    },
+    "record": {
+      "construct": "COVID-19 risk perceptions",
+      "normalized_construct": null,
+      "measured_by": "Risk perceptions (adapted from Klein & Ferrer, 2018)",
+      "population": "adults across the U.S.",
+      "setting": "online survey and daily diaries",
+      "statistic": "r = 0.69, p < .0001",
+      "reliability": null,
+      "justification": "Risk perceptions (adapted from Klein & Ferrer, 2018) were assessed as the perceived likelihood that oneself and close others would be infected with COVID-19 in the next year."
+    }
+  }
+]

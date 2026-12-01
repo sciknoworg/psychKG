@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "digital literacy",
+    "normalized_construct": null,
+    "measured_by": "Dutch \"Quick scan digital skills\" measurement tool",
+    "population": "adult patients residing in the Netherlands",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Digital literacy, defined by the American Library Association as \"the ability to use information and communication technologies to find, evaluate, create, and communicate information, requiring both cognitive and technical skills\" [39], was assessed using five items from the Dutch \"Quick scan digital skills\" measurement tool."
+  },
+  {
+    "construct": "health literacy",
+    "normalized_construct": null,
+    "measured_by": "HSL-EU-Q47",
+    "population": "adult patients residing in the Netherlands",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess health literacy, six items from the HSL-EU-Q47 [42] were selected that cover all cognitive domains deemed necessary to handle health information within the health care setting [43]."
+  },
+  {
+    "construct": "beliefs about effects of online access",
+    "normalized_construct": null,
+    "measured_by": "16-item survey",
+    "population": "adult patients residing in the Netherlands",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Beliefs about the effects of online access (hereafter: \"beliefs\") were assessed at both measurement points using 16 items. Content of the items was derived from expectations mentioned by patients in a preceding interview study [14]. Those expectations were operationalized by following instructions on measuring instrumental attitude belief expectations from the PsyCoRe repository [45]:"
+  }
+]

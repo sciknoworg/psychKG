@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Ability",
+    "population": "UK Understanding Society panel survey",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha is 0.71",
+    "justification": "From these residualized scores we also create a composite measure of cognitive function which we refer to as 'Cognitive Ability'. This composite measure standardizes and then combines the residualized scores from each of the five cognitive tasks. The level of internal consistency across the five items appears to be high: Cronbach's alpha is 0.71."
+  },
+  {
+    "construct": "Personality traits",
+    "normalized_construct": null,
+    "measured_by": "short 15-item Big-Five inventory (BFI-15)",
+    "population": "UK Understanding Society panel survey",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Personality traits-openness, neuroticism, extraversion, conscientiousness and agreeableness-are measured using the short 15-item Big-Five inventory (BFI-15)."
+  }
+]

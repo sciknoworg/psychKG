@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Jumping to conclusions bias",
+    "normalized_construct": null,
+    "measured_by": "Beads Task",
+    "population": "primary school children",
+    "setting": null,
+    "statistic": "r = .51, p < .001",
+    "reliability": "α = .72",
+    "justification": "The JTC bias was assessed using the 85:15 and 60:40 versions of the beads task, as they are the most common versions that are tested (Dudley et al., 1997a(Dudley et al., , 1997bGarety et al., 2005)."
+  },
+  {
+    "construct": "Decision threshold",
+    "normalized_construct": null,
+    "measured_by": "Decision Threshold Beads Task",
+    "population": "primary school children",
+    "setting": null,
+    "statistic": "M = 67.02%, SD = 10.47%",
+    "reliability": null,
+    "justification": "We adapted the original beads task (Dudley et al., 1997a(Dudley et al., , 1997bGarety et al., 2005) to assess the decision threshold on the basis of objective probabilities with a signal detection analytical approach."
+  },
+  {
+    "construct": "Confirmation bias",
+    "normalized_construct": null,
+    "measured_by": "selfassessment questionnaire",
+    "population": "primary school children",
+    "setting": null,
+    "statistic": "r = -.24, p < .001",
+    "reliability": "α = .50",
+    "justification": "We assessed children's confirmation bias with six items from a selfassessment questionnaire (e.g., \"My first impression usually seems to be correct\"; Rassin, 2008)."
+  },
+  {
+    "construct": "Alternation bias",
+    "normalized_construct": null,
+    "measured_by": "self-developed instrument",
+    "population": "primary school children",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .52",
+    "justification": "We assessed the alternation bias with a self-developed instrument."
+  },
+  {
+    "construct": "Epistemic certainty beliefs",
+    "normalized_construct": null,
+    "measured_by": "adapted items",
+    "population": "primary school children",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .52",
+    "justification": "We assessed children's epistemic certainty beliefs with nine adapted items (e.g., \"If you have found something out, it is certainly true\"; Conley et al., 2004;Urhahne & Hopf, 2004)."
+  },
+  {
+    "construct": "Self-concept in data-related tasks",
+    "normalized_construct": null,
+    "measured_by": "six items",
+    "population": "primary school children",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .47",
+    "justification": "We assessed children's domain-specific selfconcept with six items (e.g., \"Anything that has to do with data is easy for me\"; Arens et al., 2011;Gaspard et al., 2015)."
+  },
+  {
+    "construct": "General self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "short form of the selfefficacy scale from Beierlein et al. (2012)",
+    "population": "primary school children",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .65",
+    "justification": "We assessed general self-efficacy with the short form of the selfefficacy scale from Beierlein et al. (2012)."
+  },
+  {
+    "construct": "Math performance",
+    "normalized_construct": null,
+    "measured_by": "self-reported mathematics grade",
+    "population": "primary school children",
+    "setting": null,
+    "statistic": "r = .19, p = .009",
+    "reliability": null,
+    "justification": "Math performance was assessed by asking the participants \"What grade did you get in math on your last report card?\""
+  }
+]

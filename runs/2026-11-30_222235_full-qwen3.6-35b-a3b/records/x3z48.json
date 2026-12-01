@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "social conservatism",
+    "normalized_construct": null,
+    "measured_by": "self-placement on a social conservatism continuum",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we administered RWA (11 items; Altemeyer, 1981), SDO (16 items; Pratto et al., 1994), the self-placement on a social conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on social issues?' 1 = very liberal, 7 = very conservative), and the self-placement on an economic conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on economic issues?' 1 = very liberal, 7 = very conservative)."
+  },
+  {
+    "construct": "economic conservatism",
+    "normalized_construct": null,
+    "measured_by": "self-placement on an economic conservatism continuum",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we administered RWA (11 items; Altemeyer, 1981), SDO (16 items; Pratto et al., 1994), the self-placement on a social conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on social issues?' 1 = very liberal, 7 = very conservative), and the self-placement on an economic conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on economic issues?' 1 = very liberal, 7 = very conservative)."
+  },
+  {
+    "construct": "right-wing authoritarianism",
+    "normalized_construct": null,
+    "measured_by": "RWA",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we administered RWA (11 items; Altemeyer, 1981), SDO (16 items; Pratto et al., 1994), the self-placement on a social conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on social issues?' 1 = very liberal, 7 = very conservative), and the self-placement on an economic conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on economic issues?' 1 = very liberal, 7 = very conservative)."
+  },
+  {
+    "construct": "social dominance orientation",
+    "normalized_construct": null,
+    "measured_by": "SDO",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we administered RWA (11 items; Altemeyer, 1981), SDO (16 items; Pratto et al., 1994), the self-placement on a social conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on social issues?' 1 = very liberal, 7 = very conservative), and the self-placement on an economic conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on economic issues?' 1 = very liberal, 7 = very conservative)."
+  },
+  {
+    "construct": "rationality",
+    "normalized_construct": null,
+    "measured_by": "cognitive reflection test (CRT)",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "cognitive reflection test (CRT) was assessed as an indicator of rationality. This combined scale consists of seven mathematical problems that require only basic mathematical abilities to solve, but that have intuitively compelling incorrect answers. An example item reads: 'The ages of Lance and John add up 28 in total. Lance is 20 years older than John. How many years old is John?'"
+  },
+  {
+    "construct": "preference for color-blindness over multiculturalism",
+    "normalized_construct": null,
+    "measured_by": "scale from 1 to 7",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to indicate which policy they preferred on a scale from 1 (strongly prefer policy 1) to 7 (strongly prefer policy 2). Responses were recoded such that higher scores indicated a relative preference for color-blindness over multiculturalism."
+  }
+]

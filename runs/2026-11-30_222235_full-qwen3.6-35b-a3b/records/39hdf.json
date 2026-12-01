@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Highway Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Indeed, behavioral performance in the Highway Task was very highly correlated with the self-reported impulsivity, the Barrett Impulsiveness Scale (BIS-11) (r = -.46, p<0.01)."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barrett Impulsiveness Scale (BIS-11)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Indeed, behavioral performance in the Highway Task was very highly correlated with the self-reported impulsivity, the Barrett Impulsiveness Scale (BIS-11) (r = -.46, p<0.01)."
+  },
+  {
+    "construct": "ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "ADO-based decision-making tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The results revealed that ADO-based computational markers, such as ambiguity aversion and delay discounting rate are important predictors of future smoking behavior."
+  },
+  {
+    "construct": "delay discounting rate",
+    "normalized_construct": null,
+    "measured_by": "ADO-based decision-making tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The results revealed that ADO-based computational markers, such as ambiguity aversion and delay discounting rate are important predictors of future smoking behavior."
+  },
+  {
+    "construct": "subjective rewards",
+    "normalized_construct": null,
+    "measured_by": "deep inverse reinforcement learning",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "By integrating DNN with inverse reinforcement learning (i.e., deep inverse reinforcement learning), subjective rewards are inferred in real time for given states and actions."
+  },
+  {
+    "construct": "internal reward or preference",
+    "normalized_construct": null,
+    "measured_by": "deep inverse reinforcement learning",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rewards derived by inverse reinforcement learning can be interpreted as a participant's internal reward or preference, making it a valuable tool for modeling human decision making."
+  }
+]

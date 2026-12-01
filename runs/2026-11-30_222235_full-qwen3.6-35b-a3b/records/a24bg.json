@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "win-stay and lose-shift behaviour",
+    "normalized_construct": null,
+    "measured_by": "zero-sum games",
+    "population": "students from the University of Alberta",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, we studied the prevalence and flexibility of win-stay and lose-shift behaviour as a function of the number of response options available to the individual within simple game spaces."
+  },
+  {
+    "construct": "item-based shift rate",
+    "normalized_construct": null,
+    "measured_by": "zero-sum games",
+    "population": "students from the University of Alberta",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Item-based shift rate was the degree to which participants chose a response not identical to the response made in the previous trial."
+  },
+  {
+    "construct": "between-category shift rate",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "students from the University of Alberta",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Between-category shift rates (Table 6) were analysed via a three-way repeated-measures ANOVA using outcome (win vs. loss), player response (2, 4, 6) and opponent response (2, 4, 6) as within-participant factors (see Table 5)."
+  },
+  {
+    "construct": "within-category shift rate",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "students from the University of Alberta",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Within-category shift rates (Table 6) were entered into a similar three-way repeated-measures ANOVA (see Table 5), apart from the reduction in the number of conditions for player response from three levels (2, 4, 6) to two levels (4, 6)."
+  },
+  {
+    "construct": "win-rates",
+    "normalized_construct": null,
+    "measured_by": "zero-sum games",
+    "population": "students from the University of Alberta",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Win-rates (Table 4) were compared across the number of player responses (2, 4, 6) and the number of opponent responses (2, 4, 6) using a two-way repeatedmeasures ANOVA (see Table 5)."
+  },
+  {
+    "construct": "median response time",
+    "normalized_construct": null,
+    "measured_by": "zero-sum games",
+    "population": "students from the University of Alberta",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Average median RT (Table 6) was analysed by a three-way repeated-measures ANOVA similar in structure to item-based shift rates (see Table 5)."
+  }
+]

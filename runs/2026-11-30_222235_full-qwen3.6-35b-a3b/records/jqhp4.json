@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "repeated, 28 trial public-goods game",
+    "population": "96 participants recruited from the local participant pool",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, 96 participants were recruited from the local participant pool and played a repeated, 28 trial public-goods game against three preprogrammed avatars who they were led to believe were actual participants."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "remote eye-tracker",
+    "population": "96 participants recruited from the local participant pool",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While the participants played the game their eye-movements were recorded using a remote eye-tracker."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "visual variance",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "first-year Psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed random dot kinematograms (RDKs), which allow independent manipulation of mean and variance, and asked participants to score the 'randomness' of the motion of RDKs using a visual analogue scale."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "first-year Psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the response phase of each trial, two identical visual analogue scales were displayed on the screen: the upper one for scoring 'randomness' (variance) and the lower one for confidence (see Figure 1)."
+  }
+]

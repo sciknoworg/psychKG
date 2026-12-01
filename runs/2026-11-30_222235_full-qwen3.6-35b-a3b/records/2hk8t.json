@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questions are typically investigated with paradigms like the flanker task, which require participants to inhibit an automatic response before making a decision."
+  },
+  {
+    "construct": "visual attention",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": "8 right-handed participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using latent input joint modeling analyses (Mack, Preston, & Love, 2013;Palestro, Sederberg, Osth, Van Zandt, & Turner, 2018;Turner, Forstmann, Love, Palmeri, & Van Maanen, 2017), we determined the correlation between each model's calculations of attentional drive and observed neural activity at the level of each individual trial."
+  },
+  {
+    "construct": "decision process",
+    "normalized_construct": null,
+    "measured_by": "Shrinking Spotlight model",
+    "population": null,
+    "setting": "computational modeling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We selected the SSP as the basis of our model investigation, systematically modifying the original model to incorporate an attentional spotlight driven by cognitive control as well as strongly-and weakly-correlated evidence accumulation mechanisms."
+  },
+  {
+    "construct": "conflict",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the current article, we introduce an SSM of the flanker task in which cognitive control and attention are emergent properties of the dynamics of the decision itself. Three core concepts from decades of research on cognitive control are foundational to this work: 1) conflict arises from the mutual activation of multiple choice options, 2) cognitive control is deployed as a direct response to the presence of conflict, and 3) cognitive control biases visual attention toward goal-relevant information."
+  }
+]

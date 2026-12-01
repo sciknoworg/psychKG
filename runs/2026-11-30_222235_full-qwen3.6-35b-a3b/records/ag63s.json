@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "eye movements",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 desk-mounted eye tracker",
+    "population": "Forty participants (45.16% female, mean age = 23.19, SD = 2.95)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye-movements were recorded with an EyeLink 1000 desk-mounted eye tracker (SR Research, Ontario, Canada), which has a reported average accuracy between .25 and .50° of visual angle and RMS resolution of .01° (www.sr-research.com)."
+  },
+  {
+    "construct": "strategy application",
+    "normalized_construct": null,
+    "measured_by": "strategy check",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each risky gamble problem, participants had to indicate whether they had applied the correct strategy-the strategy check (see Figure 1, bottom panel)."
+  },
+  {
+    "construct": "dwell patterns",
+    "normalized_construct": null,
+    "measured_by": "Böckenholt's Search Metric (SM) calculation",
+    "population": null,
+    "setting": null,
+    "statistic": "SMEV=6. 10 ( 10 SD=1.66), indicating a predominance of within-option transitions; the application of PH and MM resulted on average in a negative index, SMPH=-9.19 (1.77), SMMM=-11.93 (2.51), indicating a predominance of between-option transitions.",
+    "reliability": null,
+    "justification": "In order to evaluate the overall pattern of information acquisition as indicated by dwell pattern, we determined the ratio of within-to between-option transitions by applying Böckenholt's Search Metric (SM) calculation (Böckenholt & Hynan, 1994):"
+  },
+  {
+    "construct": "dwell frequencies",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking system",
+    "population": null,
+    "setting": null,
+    "statistic": "FixEV=66.78 (SD = 24.28), FixPH=31.01 (11.31), FixMM=8.67 (2.30)",
+    "reliability": null,
+    "justification": "The average number of dwells was highest when participants applied EV, FixEV=66.78 (SD = 24.28), indicating that a comparably large number of dwells was needed to follow this strategy (see Figure 3)."
+  },
+  {
+    "construct": "dwell times",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking system",
+    "population": null,
+    "setting": null,
+    "statistic": "705.2 ms (SD = 219.0 ms) in EV, 429.4 ms (109.6 ms) in PH, and 362.5 ms (70.9 ms) in MM",
+    "reliability": null,
+    "justification": "The average dwell time was 705.2 ms (SD = 219.0 ms) in EV, 429.4 ms (109.6 ms) in PH, and 362.5 ms (70.9 ms) in MM (see Figure 4)."
+  },
+  {
+    "construct": "choices",
+    "normalized_construct": null,
+    "measured_by": "risky gamble problems",
+    "population": null,
+    "setting": null,
+    "statistic": "EV -81%, PH -82%, and MM -97%",
+    "reliability": null,
+    "justification": "When taking into account whether the strategy check was also answered correctly, results showed a similar pattern (EV -81%, PH -82%, and MM -97%) with lower overall accuracy."
+  },
+  {
+    "construct": "decision processes",
+    "normalized_construct": null,
+    "measured_by": "linear Support Vector Machines (SVM)",
+    "population": null,
+    "setting": null,
+    "statistic": "95.0",
+    "reliability": null,
+    "justification": "As a first step in this direction, we trained linear Support Vector Machines (SVM) fed with various combinations of standardized eye movement measures using a 20 fold crossvalidation (see Table B1)."
+  }
+]

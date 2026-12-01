@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "preference for bold prospect",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "126 twelfth-grade students at two upscale high schools in Jerusalem",
+    "setting": "questionnaire",
+    "statistic": "r=-0.92 and r=-0.93 for gains and for losses, respectively",
+    "reliability": null,
+    "justification": "The study presents a new model for predicting the popularity of choices made in binary risk problems. A CT-based regression model is tested on data gathered from 126 respondents who indicated their preferences with respect to 44 choice problems."
+  },
+  {
+    "construct": "earning power",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "126 twelfth-grade students at two upscale high schools in Jerusalem",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the present purpose, the variable chosen for assessing individual's earning power was student's own earnings (not their family incomes, which could be used as another, distinct indicator). The tacit assumption was that the actual experience of personally earning money suggests some financial skill (considered here as a kind of resource) that would be reflected in respondents' attitudes and gambling behavior, as hypothesized. Hence, participants were asked what their hourly pay was in their recent job, if any."
+  }
+]

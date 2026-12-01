@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "partner choice",
+    "normalized_construct": null,
+    "measured_by": "partner choice paradigm",
+    "population": "online sample",
+    "setting": "online experiment",
+    "statistic": "t(71) = -8.43, p < .001, d = -.99",
+    "reliability": null,
+    "justification": "We used a partner choice paradigm in which participants chose who to partner with in economic games (either prisoners' dilemma or stag-hunt)."
+  },
+  {
+    "construct": "conflict",
+    "normalized_construct": null,
+    "measured_by": "response times (RTs)",
+    "population": "online sample",
+    "setting": "online experiment",
+    "statistic": "t(71) = -4.53, p = < .001, d = -.533",
+    "reliability": null,
+    "justification": "We used the participants' response times (RTs) when choosing between the two partners, as an exploratory index of how conflicted they were when making their choice."
+  }
+]

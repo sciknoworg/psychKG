@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "computerized perceptual decision-making task",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1 participants completed a novel computerized perceptual decision-making task delivered using PsychoPy version 3 (Peirce et al., 2019)."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "four-point confidence rating scale",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants rated how confident they were about the preceding decision from low to high on a four-point scale using a slider on the screen (Figure 1C)."
+  },
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory (SDT)",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptual sensitivity (d') and response bias (c) were measured using Signal Detection Theory (SDT) with equal variance Gaussian assumptions (Green & Swets, 1966)."
+  },
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory (SDT)",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptual sensitivity (d') and response bias (c) were measured using Signal Detection Theory (SDT) with equal variance Gaussian assumptions (Green & Swets, 1966)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Model (HDDM)",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After establishing the behavioral findings, we used the drift diffusion model (DDM) to investigate the hidden computational processes in Experiment 1-2."
+  }
+]

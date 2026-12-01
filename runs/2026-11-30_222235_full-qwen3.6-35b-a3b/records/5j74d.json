@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "sampling behaviour",
+    "normalized_construct": null,
+    "measured_by": "optimal stopping task",
+    "population": "participants",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The key dependent variable of interest for all three of our studies is the number of samples before choice (i.e., the position of the chosen price in the sequence)."
+  },
+  {
+    "construct": "attractiveness",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "participants",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated each price on its attractiveness using a slider scale from very unattractive (1) to very attractive (100)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "time preferences",
+    "normalized_construct": null,
+    "measured_by": "Multiple Price List (MPL) task",
+    "population": "secondary school students aged 12 to 16",
+    "setting": "online questionnaire and classroom sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants always completed the tasks in the same order. They first answered the Multiple Price List (MPL) task of Prissé (2022) to measure time preferences."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Holt and Laury (2002) task",
+    "population": "secondary school students aged 12 to 16",
+    "setting": "online questionnaire and classroom sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk preferences were measured by a modified version of the Holt-Laury task."
+  },
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "secondary school students aged 12 to 16",
+    "setting": "online questionnaire and classroom sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two complementary tasks to study cognitive abilities: the Cognitive Reflection Test (CRT) adapted to teenagers, and a financial numeracy test (Fin) composed of three mathematical questions related to basic operations and interest rates."
+  },
+  {
+    "construct": "financial abilities",
+    "normalized_construct": null,
+    "measured_by": "financial numeracy test (Fin)",
+    "population": "secondary school students aged 12 to 16",
+    "setting": "online questionnaire and classroom sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two complementary tasks to study cognitive abilities: the Cognitive Reflection Test (CRT) adapted to teenagers, and a financial numeracy test (Fin) composed of three mathematical questions related to basic operations and interest rates."
+  },
+  {
+    "construct": "ability to understand probabilities",
+    "normalized_construct": null,
+    "measured_by": "Delavande test (DL)",
+    "population": "secondary school students aged 12 to 16",
+    "setting": "classroom sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the third wave we used a revised version of the booklet updated with \"visual\" versions of the MPL-time and the HL tasks, a modified version of the CRT, and the Delavande test (DL) of Estepa et al. (2021) inspired by the original work of Delavande and Kohler (2009) to measure the ability of teenagers to understand probabilities."
+  }
+]

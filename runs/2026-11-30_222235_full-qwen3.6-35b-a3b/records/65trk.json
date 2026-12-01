@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "perceived consensus",
+    "normalized_construct": null,
+    "measured_by": "unnumbered ten-point scale",
+    "population": "Prolific workers located in the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, for each trivia claim, participants were asked \"How many Americans do you think would believe this claim?\", and made their responses on an unnumbered ten-point scale with the endpoints \"hardly anyone\" (coded as 1) on the left and \"almost everyone\" (coded as 10) on the right."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "12-item Need for Cognition Scale",
+    "population": "Prolific workers located in the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These were a 12-item Need for Cognition Scale (NFC; Cacioppo & Petty, 1982) to capture individual differences in tendency to engage in elaborative thinking, and a 7-item Cognitive Reflective Task (CRT; 3-item reworded version of Frederick, 2005via Shenhav et al., (2012, and 4-item CRT by Thomson & Oppenheimer, 2016 to capture individual differences in reliance on analytical (vs. intuitive) thinking."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "7-item Cognitive Reflective Task",
+    "population": "Prolific workers located in the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These were a 12-item Need for Cognition Scale (NFC; Cacioppo & Petty, 1982) to capture individual differences in tendency to engage in elaborative thinking, and a 7-item Cognitive Reflective Task (CRT; 3-item reworded version of Frederick, 2005via Shenhav et al., (2012, and 4-item CRT by Thomson & Oppenheimer, 2016 to capture individual differences in reliance on analytical (vs. intuitive) thinking."
+  },
+  {
+    "construct": "identification with Americans",
+    "normalized_construct": null,
+    "measured_by": "adapted Inclusion of Others in the Self Scale",
+    "population": "Prolific workers located in the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "An additional two items were included to assess participants' identification with Americans, the target of judgment for our consensus measure. The first item was an adapted Inclusion of Others in the Self Scale (Aron et al., 1992), where participants select one of seven pairs of circles overlapping to various extents that best describes their relationship with Americans."
+  },
+  {
+    "construct": "perceived similarity to typical American",
+    "normalized_construct": null,
+    "measured_by": "seven-point unnumbered scale",
+    "population": "Prolific workers located in the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also asked participants to answer the question, \"How similar do you think you are to the typical American?\" with responses made on a seven-point unnumbered scale with the endpoints \"not at all similar\" (coded as 1) on the left and \"extremely similar\" (coded as 7) on the right."
+  },
+  {
+    "construct": "perception of claim truth",
+    "normalized_construct": null,
+    "measured_by": "unnumbered Likert-type scale",
+    "population": "Prolific workers located in the U.S.",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "If participants marked yes, they received a follow-up question asking them approximately how many of the claims they thought were true and made their ratings on an unnumbered Likert-type scale with the endpoints \"Almost none\" (coded as 1) and \"Almost all\"(coded as 7), with \"about half\" in the middle (coded as 4)."
+  }
+]

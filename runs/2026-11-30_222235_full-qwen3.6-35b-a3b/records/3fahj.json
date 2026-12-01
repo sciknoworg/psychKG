@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "liking ratings",
+    "normalized_construct": null,
+    "measured_by": "rating task",
+    "population": null,
+    "setting": "online web application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, in the rating task, participants were asked to rate how much they would like to eat each food \"right now\" (Fig. 4A). The rating scale ranged from to 100, corresponding to ratings from \"Not at all\" to \"Very much!\"."
+  },
+  {
+    "construct": "preference similarity",
+    "normalized_construct": null,
+    "measured_by": "preference similarity rating task",
+    "population": null,
+    "setting": "online web application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, in Set-Choice Studies 2-3, participants were asked to assess preference similarity for 100 sets of six items (Fig. 4C). For each set, participants were asked: \"if someone likes one of the foods, how likely is it that they also similarly like the other foods?\" The rating scale ranged from 1 to 100, corresponding to ratings from \"Not at all likely\" to \"Very likely\"."
+  },
+  {
+    "construct": "set choice",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": null,
+    "setting": "online web application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each trial, participants were presented with two sets, one on each side of the screen and were instructed to choose the set that they preferred."
+  }
+]

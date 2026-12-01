@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The PSWQ (Meyer, Miller, Metzger, & Borkovec, 1990) is a 16-item measure that assesses for self-reported symptoms of worry by asking participants to rate on a 1 (\"Not at all typical of me\") to 5 (\"Very typical of me\") scale how characteristic various worry related statements are for them (for e.g., \"My worries overwhelm me.\")."
+  },
+  {
+    "construct": "health compliance",
+    "normalized_construct": null,
+    "measured_by": "World Health Organization (WHO) health directives",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's ɑ = .71",
+    "justification": "Health behavior adherence was assessed based on recommendations appearing on the website of the World Health Organization (World Health Organization, 2020) during the first week of April, 2020. A total of 8 items were administered pertaining to changes in frequency of the following health behaviors: handwashing; use of hand sanitizer; social distancing; avoiding touching eyes, nose and mouth; covering mouth and nose with bent elbow or a tissue when coughing or sneezing; disinfecting or washing surfaces that are frequently touched."
+  },
+  {
+    "construct": "perceived probability of COVID-19 infection",
+    "normalized_construct": null,
+    "measured_by": "COVID-19 Perceived Probability items",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated their perceived probability of various COVID-19 related scenarios and outcomes. For example, items included \"I think my chances of getting infected with COVID-19 are\" and \"I think my chances of becoming seriously ill due to COVID-19 are\"."
+  },
+  {
+    "construct": "perceived cost of COVID-19 infection",
+    "normalized_construct": null,
+    "measured_by": "COVID-19 Perceived Cost measure",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's ɑ = .95",
+    "justification": "Projected consequences of COVID-19 infection were measured using a novel, 30-item measure. Five domains of projected illness costs were assessed, including perceived physical symptom consequences (\"If I get infected with COVID-19, I will have breathing problems\"; responses ranged from 1-Not distressing to 5-Severely distressing); daily functioning consequences (\"If I get infected with COVID-19, it will impact my ability to do my work\"; responses ranged from 1-Not at all to 5-Severely); emotional/mood consequences (\"If I get infected with COVID-19, I will feel irritable\"; responses ranged from 1-None to 5-Severe); social consequences (\"If I get infected with COVID-19, I will impact people by making them worry\"; responses ranged from 1-Not at all to 5-Severely); and financial/livelihood consequences (\"If I get infected with COVID-19, I will suffer financially\"; responses ranged from 1-Not at all to 5-Severely)."
+  }
+]

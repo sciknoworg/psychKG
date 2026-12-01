@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "time preferences",
+    "normalized_construct": null,
+    "measured_by": "truck task",
+    "population": "4830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The truck task is a visual version of the Multiple Price List task of Coller and Williams (1999) used to elicit time preferences as developed by Alfonso et al. (2023)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "gumball task",
+    "population": "4830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The gumball machine is a graphical version of the risk preferences task of Holt and Laury (2002), introduced by Vasco and Vazquez (2023)."
+  },
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test",
+    "population": "4830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, we administered the Cognitive Reflection Test (CRT ) of Frederick (2005), with a version adapted for teenagers."
+  },
+  {
+    "construct": "probability understanding",
+    "normalized_construct": null,
+    "measured_by": "Delavande Test",
+    "population": "4830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we included six questions to assess subjects' accuracy in probability understanding, as outlined in Delavande and Kohler (2009)"
+  }
+]

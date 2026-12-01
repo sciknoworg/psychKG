@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "alcohol expectancies",
+    "normalized_construct": null,
+    "measured_by": "Brief Comprehensive Effects of Alcohol Questionnaire (B-CEOA)",
+    "population": "mock jurors",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's = .71",
+    "justification": "The Brief Comprehensive Effects of Alcohol Questionnaire (B-CEOA; Ham et al., 2005) is a fifteen-item measure of alcohol outcome expectancies and valuations. Participants rated their agreement with statements describing a possible consequence of alcohol consumption (e.g., 'They would feel dizzy') on a 4-point Likert scale (1 = disagree, 4 = agree). Total positive and negative expectancy scores were calculated, where higher scores indicated more positive and negative valuations of alcohol consequences, respectively."
+  },
+  {
+    "construct": "perceptions of police",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of Police Scale (POPS)",
+    "population": "mock jurors",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Perceptions of Police Scale (POPS; Nadal & Davidoff, 2015) was included as a distractor task. Participants rated their agreement with twelve statements about police on a 5point Likert scale (1 = strongly disagree, 5 = strongly agree). Higher scores indicated more positive perceptions of police."
+  },
+  {
+    "construct": "perceived credibility",
+    "normalized_construct": null,
+    "measured_by": "seven-item measure adapted from Berman & Cutler (1996)",
+    "population": "mock jurors",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "victim Cronbach's = .91; witness Cronbach's = .91",
+    "justification": "A seven-item measure adapted from Berman & Cutler (1996) assessed the perceived credibility of the victim/witness at trial. Items measured perceptions of the victim/witness' honesty, accuracy, overall credibility, cognitive competence, likeability, trustworthiness, and consistency. Ratings were provided on a 7-point Likert scale (1 = not at all, 7 = very), where higher scores indicated greater perceived credibility."
+  },
+  {
+    "construct": "perceived cognitive impairment",
+    "normalized_construct": null,
+    "measured_by": "single 7-point Likert scale",
+    "population": "mock jurors",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A single 7-point Likert scale assessed the perceived cognitive impairment of the victim/witness during the crime (1 = not at all, 7 = very). Higher scores indicated greater perceived cognitive impairment."
+  },
+  {
+    "construct": "personal alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test -Consumption (AUDIT-C)",
+    "population": "mock jurors",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's = .72",
+    "justification": "The Alcohol Use Disorders Identification Test -Consumption (AUDIT-C; Bush et al., 1998) measured participants' personal alcohol consumption. The AUDIT-C is a three-item multiple choice screening tool for hazardous alcohol use. Higher total scores indicated greater personal alcohol consumption."
+  }
+]

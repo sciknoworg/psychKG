@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "ternary choice sets",
+    "population": "2293 participants from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyze the attraction effect using the relative choice share of the target (RST) determined by the ternary choice sets (Berkowitsch et al., 2014)."
+  }
+]

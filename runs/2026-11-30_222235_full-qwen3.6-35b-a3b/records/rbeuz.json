@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "mood in the past month",
+    "normalized_construct": null,
+    "measured_by": "PANAS-Past",
+    "population": "103 healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we collected data on mood in the past month (PANAS-Past) and at the moment (PANAS-Present-Before) (Watson et al., 1988), personality attributes of motivated behavior (BIS/BAS) (Carver and White, 1994) and predisposition to develop hopelessness (BHS) (Beck et al., 1974)."
+  },
+  {
+    "construct": "momentary mood",
+    "normalized_construct": null,
+    "measured_by": "PANAS-Present-Before",
+    "population": "103 healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we collected data on mood in the past month (PANAS-Past) and at the moment (PANAS-Present-Before) (Watson et al., 1988), personality attributes of motivated behavior (BIS/BAS) (Carver and White, 1994) and predisposition to develop hopelessness (BHS) (Beck et al., 1974)."
+  },
+  {
+    "construct": "personality attributes of motivated behavior",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS",
+    "population": "103 healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we collected data on mood in the past month (PANAS-Past) and at the moment (PANAS-Present-Before) (Watson et al., 1988), personality attributes of motivated behavior (BIS/BAS) (Carver and White, 1994) and predisposition to develop hopelessness (BHS) (Beck et al., 1974)."
+  },
+  {
+    "construct": "predisposition to develop hopelessness",
+    "normalized_construct": null,
+    "measured_by": "BHS",
+    "population": "103 healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we collected data on mood in the past month (PANAS-Past) and at the moment (PANAS-Present-Before) (Watson et al., 1988), personality attributes of motivated behavior (BIS/BAS) (Carver and White, 1994) and predisposition to develop hopelessness (BHS) (Beck et al., 1974)."
+  },
+  {
+    "construct": "perceived levels of success",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scales",
+    "population": "103 healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block, participants rated their perceived levels of success and control using two visual analogue scales (data missing for one participant)."
+  },
+  {
+    "construct": "perceived outcome controllability",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scales",
+    "population": "103 healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block, participants rated their perceived levels of success and control using two visual analogue scales (data missing for one participant)."
+  },
+  {
+    "construct": "momentary mood scores",
+    "normalized_construct": null,
+    "measured_by": "PANAS-Present-After",
+    "population": "103 healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the session, participants had to guess whether they received active or sham stimulation, which was followed by assessing momentary mood scores (PANAS-Present-After) and a working memory task (OSPAN) (Turner and Engle, 1989)."
+  },
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "OSPAN",
+    "population": "103 healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the session, participants had to guess whether they received active or sham stimulation, which was followed by assessing momentary mood scores (PANAS-Present-After) and a working memory task (OSPAN) (Turner and Engle, 1989)."
+  }
+]

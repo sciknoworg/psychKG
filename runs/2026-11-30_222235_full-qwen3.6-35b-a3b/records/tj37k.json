@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "language skills",
+    "normalized_construct": null,
+    "measured_by": "six-point scale",
+    "population": "Chinese-English bilingual students",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also self-rated their language skills using a six-point scale that ranged from 1 (= no knowledge of L1/L2) to 6 (= perfect knowledge)."
+  },
+  {
+    "construct": "language proficiency",
+    "normalized_construct": null,
+    "measured_by": "Oxford Placement Test (OPT)",
+    "population": "Chinese-English bilingual students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Language proficiency was assessed with the Oxford Placement Test (OPT; Allan, 2004), by administering 25 multiple choice questions and a cloze test"
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Gambling task",
+    "population": "Chinese-English bilingual students",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants played a Gambling task where they had to decide whether to bet or not."
+  }
+]

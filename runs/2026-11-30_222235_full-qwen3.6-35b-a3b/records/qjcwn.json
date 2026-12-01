@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "episodic future thinking",
+    "normalized_construct": null,
+    "measured_by": "Test of Episodic Future Thinking",
+    "population": "McMaster University students",
+    "setting": "web-based task",
+    "statistic": "r(260) = 0.188, p = 0.002",
+    "reliability": null,
+    "justification": "To obtain written narratives of personal future events, we used the Test of Episodic Future Thinking (Hallford et al., 2019)."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "monetary choice task",
+    "population": "McMaster University students",
+    "setting": "web-based task",
+    "statistic": "r(301) = 0.186, p = 0.001",
+    "reliability": null,
+    "justification": "To measure temporal discounting, we used a monetary choice task in which participants made a series of hypothetical choices between smaller immediate rewards and larger delayed rewards (our particular implementation of this task has been described in detail elsewhere ."
+  },
+  {
+    "construct": "future self-continuity",
+    "normalized_construct": null,
+    "measured_by": "Future Self-Continuity Questionnaire",
+    "population": "McMaster University students",
+    "setting": "web-based task",
+    "statistic": "r(294) = 0.216, p < 0.001",
+    "reliability": null,
+    "justification": "To measure self-continuity, we used a web-based implementation of the Future Self-Continuity Questionnaire (Sokol and Serper, 2019)."
+  }
+]

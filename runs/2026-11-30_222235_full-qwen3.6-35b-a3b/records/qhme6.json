@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "gaze",
+    "normalized_construct": null,
+    "measured_by": "WebGazer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "WebGazer uses participants' webcams to monitor their gaze location, privacy concerns naturally arise."
+  },
+  {
+    "construct": "desire for food",
+    "normalized_construct": null,
+    "measured_by": "discrete rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first rated their desire for 70 snack food items on a discrete scale from 0 to 10. Participants were told that 0 means indifference towards the snack, while 10 indicates extreme liking of the snack."
+  },
+  {
+    "construct": "food choice",
+    "normalized_construct": null,
+    "measured_by": "binary-choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were told to choose their preferred food in each trial. They selected the left option by pressing the left arrow key and the right option by pressing the right arrow key."
+  }
+]

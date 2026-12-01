@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "subjective well-being",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Psychological Well-Being Scale (MPWB)",
+    "population": "Lebanese, Syrian, and Palestinian participants",
+    "setting": "online survey and in-person administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess if this approach can provide meaningful insights regarding links between mental health and decision-making in disadvantaged populations, our first step was to test the validity of a ten-item well-being measure for use in Lebanon, both for local and refugee populations. This short measure, informally referred to as a multidimensional psychological well-being scale, is commonly used in other countries for macro-level policy insights (Huppert and So, 2013)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "decision-making items",
+    "population": "Lebanese, Syrian, and Palestinian participants",
+    "setting": "online survey and in-person administration",
+    "statistic": "β = 0•07, SE = 0•02, z = 4•63, p < •01",
+    "reliability": null,
+    "justification": "All decision-making items involved choosing between two financial options with risk, varied between gains and losses of differing values and probabilities."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "standard binary items",
+    "population": "Lebanese, Syrian, and Palestinian participants",
+    "setting": "online survey and in-person administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants generally rated their trust of others very poorly, with Palestinians indicating the lowest overall level in trust in the standard binary items (Table 5)."
+  }
+]

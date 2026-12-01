@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "preference for holistic and mechanical prediction",
+    "normalized_construct": null,
+    "measured_by": "combination methods",
+    "population": "decision makers involved in personnel selection",
+    "setting": "online questionnaire",
+    "statistic": "M = 2.38, SD = 0.58 for holistic; M = 1.51, SD = 0.76 for mechanical",
+    "reliability": null,
+    "justification": "Participants who indicated using multiple sources (n = 92) reported how frequently (1 = never, 5 = always) they use several methods to combine information, and which method they use most often (see Table 1; results from Study 1 and Study 2 are also included in this Table, but are further discussed in the results sections below)."
+  },
+  {
+    "construct": "understanding of holistic and mechanical prediction",
+    "normalized_construct": null,
+    "measured_by": "knowledge check items",
+    "population": "participants with a college degree",
+    "setting": "online questionnaire",
+    "statistic": "43% answered all three \"knowledge check\" items correctly",
+    "reliability": null,
+    "justification": "After reading an explanation on the distinction between holistic and mechanical prediction, participants indicated for each of three fictitious hiring scenarios whether information was combined holistically, mechanically, or whether they could not tell without further information. These \"knowledge check\" items were administered to investigate whether participants understood the distinction between holistic and mechanical prediction."
+  },
+  {
+    "construct": "reasons for algorithm aversion",
+    "normalized_construct": null,
+    "measured_by": "pre-listed reasons",
+    "population": "decision makers who do not always use an algorithm",
+    "setting": "online questionnaire",
+    "statistic": "35%",
+    "reliability": null,
+    "justification": "Participants who reported that they do not always use an algorithm (decision strategy 4 in Table 1, n = 86) selected pre-listed reasons why they do not always use an algorithm (see Table 2)."
+  },
+  {
+    "construct": "reasons for algorithm appreciation",
+    "normalized_construct": null,
+    "measured_by": "pre-listed reasons",
+    "population": "decision makers who use algorithms at least to some extent",
+    "setting": "online questionnaire",
+    "statistic": "45%",
+    "reliability": null,
+    "justification": "We also asked participants who indicated using algorithms at least to some extent (n = 219) why (see Table 7)."
+  },
+  {
+    "construct": "information sources consulted",
+    "normalized_construct": null,
+    "measured_by": "information sources survey items",
+    "population": "decision makers involved in personnel selection",
+    "setting": "online questionnaire",
+    "statistic": "M = 3.10, SD = 1.11",
+    "reliability": null,
+    "justification": "Participants reported that they most frequently obtain information on how to best make selection decisions by consulting other HR professionals (see Table 4)."
+  }
+]

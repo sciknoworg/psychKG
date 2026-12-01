@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "maximizing as a goal",
+    "normalized_construct": null,
+    "measured_by": "MTS-7",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.85; α = 0.77",
+    "justification": "(Dalal et al., 2015) was used to measure the tendency of maximizing as a goal (Cheek & Schwartz, 2016). It consists of 7 items (e.g.: \"No matter what I do, I have the highest standards for myself.\", or \"I don't like having to settle for good enough.\"; McDonald's ω = 0.85; α = 0.77) focused on measuring high standards."
+  },
+  {
+    "construct": "maximizing as a strategy",
+    "normalized_construct": null,
+    "measured_by": "alternative search subscale of MI",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.88; α = 0.85",
+    "justification": "MI -Maximization Inventory -and its subscale -the alternative search subscale (Turner et al., 2012) was used to measure the tendency of maximizing as a strategy (Cheek & Schwartz, 2016)."
+  },
+  {
+    "construct": "satisficing tendency",
+    "normalized_construct": null,
+    "measured_by": "less ambitious satisficing subscale",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.60; α = 0.56",
+    "justification": "In the present study the less ambitious satisficing subscale (Misuraca et al., 2015) was used to measure the satisficing tendency (Cheek & Schwartz, 2016)."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "scale by John & Srivastava (1999)",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.91; α = 0.86",
+    "justification": "(John & Srivastava, 1999). A modification of the Czech version to the Slovak version of this scale was used (Hřebíčková et al., 2016). The subscales extraversion (e.g.: \"...is outgoing, sociable\"; McDonald's ω = 0.91; α = 0.86) and neuroticism (e.g.: \"...gets nervous easily\"; McDonald's ω = 0.89; α = 0.87) were used to measure personality traits."
+  },
+  {
+    "construct": "neuroticism",
+    "normalized_construct": null,
+    "measured_by": "scale by John & Srivastava (1999)",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.89; α = 0.87",
+    "justification": "(John & Srivastava, 1999). A modification of the Czech version to the Slovak version of this scale was used (Hřebíčková et al., 2016). The subscales extraversion (e.g.: \"...is outgoing, sociable\"; McDonald's ω = 0.91; α = 0.86) and neuroticism (e.g.: \"...gets nervous easily\"; McDonald's ω = 0.89; α = 0.87) were used to measure personality traits."
+  },
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "scale by Lyubomirsky & Lepper (1999)",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.87; α = 0.82",
+    "justification": "(Lyubomirsky & Lepper, 1999) was used to measure happiness. It consists of 4 items (e.g.: \"In general, I consider myself: from 1-not a very happy person to 7-a very happy person\", or \"Compared to most of my peers, I consider myself: from 1-less happy to 7-more happy\"; McDonald's ω = 0.87; α = 0.82) which measure subjective happiness."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "BDI-II",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.93; α = 0.92",
+    "justification": "(Beck et al., 1996) measures the presence and severity of depressive symptoms. It consists of 21 items (McDonald's ω = 0.93; α = 0.92) characterized by 4-5 assertions and 4 grades that evaluate the problem."
+  },
+  {
+    "construct": "self-rumination",
+    "normalized_construct": null,
+    "measured_by": "RRQ",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.93; α = 0.91",
+    "justification": "RRQ -Rumination-Reflection Questionnaire (Trapnell & Campbell, 1999) measures selfreflection and self-rumination. The self-rumination scale was used in the present study It consists of 12 items (e.g.: \"My attention is often focused on aspects of myself I wish I'd stop thinking about.\", or \"I always seem to be \"re-hashing\" in my mind recent things I've said or done.\"; McDonald's ω = 0.93; α = 0.91)."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "continuous post-decision wagering",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The use of continuous post-decision wagering gave us a time series of confidence positions for both dyad members on every trial over the five seconds time window of each trial's social part."
+  },
+  {
+    "construct": "confidence-to-accuracy calibration",
+    "normalized_construct": null,
+    "measured_by": "type II A ROC",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A third and final measure of performance considered was the calibration of confidence relatively to objective accuracy, defined here as the type II A ROC (50)."
+  },
+  {
+    "construct": "confidence change",
+    "normalized_construct": null,
+    "measured_by": "confidence scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The influence that social information has on each dyad member can be quantified as the distance between their postexchange confidence and pre-exchange confidence: to involuntary cursor movements (a \"trembling hand\"), we defined a confidence \"change\" as a shift larger than 5 confidence points in the unexpected direction."
+  }
+]

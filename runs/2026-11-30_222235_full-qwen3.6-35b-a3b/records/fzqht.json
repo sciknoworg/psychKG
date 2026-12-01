@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "operation span task",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first session, participants first completed the category learning and generalization blocks and then completed an operation span task (Turner & Engle, 1989) as a measure of working memory capacity."
+  },
+  {
+    "construct": "category learning accuracy",
+    "normalized_construct": null,
+    "measured_by": "category learning task",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the category learning task, there were six blocks of 40 trials each. Participants heard the 440 ms duration sound, followed by a prompt about the category identity (\"Which category?\"). They pressed the 1, 2, 3, and 4 buttons on the keyboard to respond."
+  },
+  {
+    "construct": "generalization",
+    "normalized_construct": null,
+    "measured_by": "generalization task",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the generalization task, there was one block of 40 trials. Participants heard the 440 ms duration sound, followed by a prompt about the category identity (\"Which category?\"). They pressed the 1, 2, 3, and 4 buttons on the keyboard to respond."
+  },
+  {
+    "construct": "maintenance of category knowledge",
+    "normalized_construct": null,
+    "measured_by": "category learning task",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed category performance maintenance by comparing adjacent training blocks that were either separated by no delay (i.e., blocks 5 and 6 of the same session) or a delay of one or two months (i.e., block 6 of one session and block 1 of the next session)."
+  },
+  {
+    "construct": "evidence accumulation rate",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion modeling",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined participants' decision processes based on the parameters from the drift diffusion models. We will focus on the evidence accumulation rate (i.e., drift rate; Figure 6A) and decision threshold (i.e., boundary; Figure 6C) parameters."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion modeling",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined participants' decision processes based on the parameters from the drift diffusion models. We will focus on the evidence accumulation rate (i.e., drift rate; Figure 6A) and decision threshold (i.e., boundary; Figure 6C) parameters."
+  }
+]

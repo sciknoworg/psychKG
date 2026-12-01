@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "operation span task",
+    "population": "participants from the Heidelberg Psychology Department",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "We measured working memory capacity (WMC) with the operation span task (Turner & Engle, 1989), following the recommendations for partial scoring by Conway et al. (2005)."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "participants from the Heidelberg Psychology Department",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α = .78",
+    "justification": "In addition, we assessed participants' cognitive and reflective abilities with the CRT 1 (Frederick, 2005), which included six additional problems (Shane Frederick, personal correspondence, 02 February 2016)."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition (NFC) scale of the Rational-Experiential Inventory (REI)",
+    "population": "participants from the Heidelberg Psychology Department",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α = .80",
+    "justification": "We assessed participants' disposition to engage in critical thinking with the need for cognition (NFC) scale of the Rational-Experiential Inventory (REI; Epstein et al., 1996;Keller et al., 2000)."
+  }
+]

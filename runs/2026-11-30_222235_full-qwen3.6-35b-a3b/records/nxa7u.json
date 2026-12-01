@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "proportion of risky choices",
+    "normalized_construct": null,
+    "measured_by": "Ludvig & Spetch (2011) Doors Task",
+    "population": "participants from the University of Warwick",
+    "setting": "computer-based laboratory task",
+    "statistic": "z = 1.77, d = .23, p = .076",
+    "reliability": null,
+    "justification": "The dependent measures were the proportion of risky choices and the underweighting of rare events in Exp 1 and the proportion of risky choices only in Exp 2."
+  },
+  {
+    "construct": "underweighting of rare events",
+    "normalized_construct": null,
+    "measured_by": "Ludvig & Spetch (2011) Doors Task",
+    "population": "participants from the University of Warwick",
+    "setting": "computer-based laboratory task",
+    "statistic": "W(n=80) = 926, d = 0.23, p = .076",
+    "reliability": null,
+    "justification": "The dependent measures were the proportion of risky choices and the underweighting of rare events in Exp 1 and the proportion of risky choices only in Exp 2."
+  }
+]

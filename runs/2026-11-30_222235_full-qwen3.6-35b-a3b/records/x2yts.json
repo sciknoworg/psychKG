@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Pavlovian choice bias",
+    "normalized_construct": null,
+    "measured_by": "motivational Go/NoGo task",
+    "population": "93 participants (12-42 years)",
+    "setting": null,
+    "statistic": "ß = 0.369, SE = 0.05, χ 2 (1) = 59.53, p<0.001",
+    "reliability": null,
+    "justification": "The significant main effect of valence indicated that Pavlovian bias impacted choice behavior (ß = 0.369, SE = 0.05, χ 2 (1) = 59.53, p<0.001; Figure 1). Specifically, participants displayed more Go responses when facing Win cues compared to Avoid punishment cues."
+  },
+  {
+    "construct": "instrumental learning bias",
+    "normalized_construct": null,
+    "measured_by": "motivational Go/NoGo task",
+    "population": "93 participants (12-42 years)",
+    "setting": null,
+    "statistic": "ß = 0.063, SE = 0.03, χ 2 (1) = 6.10, p = 0.01",
+    "reliability": null,
+    "justification": "The mixed-model provided evidence for such influence in the form of a significant 3-way interaction: action shown x outcome valence x outcome salience (ß = 0.063, SE = 0.03, χ 2 (1) = 6.10, p = 0.01; Figure 1B). However, the model did not substantiate the presence of agedependent changes of instrumental learning biases, as indicated by a non-significant 4-way interaction effect of age x action shown x outcome valence x outcome salience (ß = 0.033, SE = 0.03, χ 2 (1) = 1.73, p = 0.2; Figure 1D)"
+  },
+  {
+    "construct": "decision noise",
+    "normalized_construct": null,
+    "measured_by": "motivational Go/NoGo task",
+    "population": "93 participants (12-42 years)",
+    "setting": null,
+    "statistic": "p = .039",
+    "reliability": null,
+    "justification": "Model comparison indicated that model M7 including two feedback sensitivity parameters for outcome valence (ρ +FB and ρ -FB), alongside a learning rate, a Gobias capturing individual's general tendency to make a go response and a Pavlovian bias parameter, best accounted for our data (Protected exceedance probability (PXP) = 1). The model was expressed by 63.84 % of the sample (see Table 1 in SI for an overview of parameter estimates and model comparison statistics)."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "sequential decision-making task",
+    "population": "93 participants (12-42 years)",
+    "setting": null,
+    "statistic": "rs (90) = 0.52, p < 0.001",
+    "reliability": null,
+    "justification": "As expected, we found evidence that higher feedback sensitivity for positive outcomes was significantly linked to more model-based control [rs (90) = 0.52, p < 0.001]. At the same time and more unexpectedly, we found a negative correlation pattern for feedback sensitivity for negative outcomes with model-based control."
+  },
+  {
+    "construct": "cognitive flexibility",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reversal learning task",
+    "population": "93 participants (12-42 years)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This entailed a well-established motivational Go/NoGo task, which can disentangle Pavlovian and instrumental learning biases in choice behavior (10,15) but also two more RL, namely a probabilistic reversal learning task (20) measuring cognitive flexibility, and a sequential decision-making task (31)(32)(33)."
+  },
+  {
+    "construct": "decision noise",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reversal learning task",
+    "population": "93 participants (12-42 years)",
+    "setting": null,
+    "statistic": "rs(87) = 0.45, p < 0.001",
+    "reliability": null,
+    "justification": "We first examined the association between computationally modelled noise parameters across the Go/NoGo task (ρ +FB and ρ -FB) and a probabilistic reversal learning task using spearman correlations. For the reversal task, noise parameters were extracted from the winning model, that had contained 4 noise parameters accounting for both outcome and cue valence, namely ρ Win +FB, ρ Win -FB, ρ Loss +FB and ρ Loss -FB."
+  }
+]

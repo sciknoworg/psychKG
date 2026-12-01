@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "creative ability",
+    "normalized_construct": null,
+    "measured_by": "Alternative Uses Task",
+    "population": "first-year psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": "The ICC for the originality scores were 0.71 95%CI [0.63, 0.77], 0.75 95%CI [0.68, 0.80], 0.78 95%CI [0.72, 0.83] and 0.72 95%CI [0.65, 0.77] for \"brick\", \"fork\", \"paperclip\" and \"towel\" respectively.",
+    "justification": "Divergent thinking tasks are often used to assess creative ability, the ability to produce original and useful ideas (Barron, 1955;Runco & Jaeger, 2012;Stein, 1953). Perhaps the most common divergent thinking measure is the alternative uses task (AUT; Guilford, 1967;Runco & Acar, 2012)."
+  },
+  {
+    "construct": "implicit values of originality and utility",
+    "normalized_construct": null,
+    "measured_by": "Creative-or-Not task",
+    "population": "first-year psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CON-task stimuli vary on the two dimensions of originality and utility, allowing us to unobtrusively assess individuals' implicit values of originality and utility when judging creativity in the CON-task."
+  },
+  {
+    "construct": "explicit opinions about the relevance of originality and utility for creativity",
+    "normalized_construct": null,
+    "measured_by": "Importance Ratings of Originality and Utility",
+    "population": "first-year psychology students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the CON-task, participants indicated, separately, to what extent they thought utility, innovativeness, originality and appropriateness played a role when evaluating creativity (1 = not important at all to 5 = very important)."
+  }
+]

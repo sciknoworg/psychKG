@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Willingness to donate (WTD) judgements",
+    "normalized_construct": null,
+    "measured_by": "Willingness to donate (WTD) task",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were then directed to a site that described a kindergarten with 100 children from low-income families and asked participants how much they would be willing to donate:"
+  },
+  {
+    "construct": "Contingent valuation judgements",
+    "normalized_construct": null,
+    "measured_by": "Contingent valuation task",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To switch to a contingent valuation setup in Study 4, we replaced the question about donations in Study 3 with the following question: Please think about all [10 in the lower scope condition] of these children. How much money do you think is needed to buy Christmas gifts for these 50 children? Please indicate the amount here: __$"
+  },
+  {
+    "construct": "Desire for consistency",
+    "normalized_construct": null,
+    "measured_by": "Single-item desire for consistency measure",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each Unit Asking condition also included the following, exploratory, desire for consistency measure: \"You said you would give X dollars for a single child and Y dollars for the group of N children. In doing so, were you trying to be consistent? That is, were you trying to allocate for each child in the group of N children as much of money as for the single child? (1 = not at all, 4 = somewhat 7= yes, absolutely)\"."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "human error bias",
+    "normalized_construct": null,
+    "measured_by": "percentage allocation task",
+    "population": "undergraduate students and professional industrial investigators",
+    "setting": "testing booklets",
+    "statistic": "Undergraduates' difference scores ranged from -90 to 100 (M = 44.2, SD = 52.17) and professionals difference scores ranged from -60 to 100 (M = 63, SD = 46.82).",
+    "reliability": null,
+    "justification": "Participants used an open-ended box to state their hypothesis of what directly caused the workplace event and then allocated the cause of the event between the factors they identified as causal (e.g., tire man 50%; tire 20%; tire cage 30%)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "9-point Likert scales",
+    "population": "undergraduate students and professional industrial investigators",
+    "setting": "testing booklets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used 9-point Likert scales to make their meta-cognitive judgments. They rated the likelihood that their hypothesis would be proven correct (1 = extremely unlikely to 9 = extremely likely) and the number that best reflected how objective they believe they were in their evaluation of the evidence (1 = not objective to 9 = extremely objective)."
+  },
+  {
+    "construct": "objectivity",
+    "normalized_construct": null,
+    "measured_by": "9-point Likert scales",
+    "population": "undergraduate students and professional industrial investigators",
+    "setting": "testing booklets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used 9-point Likert scales to make their meta-cognitive judgments. They rated the likelihood that their hypothesis would be proven correct (1 = extremely unlikely to 9 = extremely likely) and the number that best reflected how objective they believe they were in their evaluation of the evidence (1 = not objective to 9 = extremely objective)."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "recommended consequence",
+    "normalized_construct": null,
+    "measured_by": "eight questions",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": "B = 0.43, SE = 0.11, z = 3.99, p < .001",
+    "reliability": null,
+    "justification": "Question 1 (concerning recommended consequence), Question 2 (malicious or mentally ill), Question 3 (degree of maliciousness), and Question 4 (degree of mental illness) were based on the measures used in the study by Saavedra and colleagues (2017)."
+  },
+  {
+    "construct": "main cause of crime",
+    "normalized_construct": null,
+    "measured_by": "eight questions",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": "B = 0.26, SE = 0.07, z = 3.81, p < .001",
+    "reliability": null,
+    "justification": "Question 1 (concerning recommended consequence), Question 2 (malicious or mentally ill), Question 3 (degree of maliciousness), and Question 4 (degree of mental illness) were based on the measures used in the study by Saavedra and colleagues (2017)."
+  },
+  {
+    "construct": "degree of maliciousness",
+    "normalized_construct": null,
+    "measured_by": "eight questions",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Question 1 (concerning recommended consequence), Question 2 (malicious or mentally ill), Question 3 (degree of maliciousness), and Question 4 (degree of mental illness) were based on the measures used in the study by Saavedra and colleagues (2017)."
+  },
+  {
+    "construct": "degree of mental illness",
+    "normalized_construct": null,
+    "measured_by": "eight questions",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": "B = 0.02, SE = 0.01, z = 2.24, p = .025",
+    "reliability": null,
+    "justification": "Question 1 (concerning recommended consequence), Question 2 (malicious or mentally ill), Question 3 (degree of maliciousness), and Question 4 (degree of mental illness) were based on the measures used in the study by Saavedra and colleagues (2017)."
+  },
+  {
+    "construct": "background factors",
+    "normalized_construct": null,
+    "measured_by": "Historical Clinical Risk Management-20, Version 3",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": "B = -0.09, SE = 0.01, z = 8.56, p < .001",
+    "reliability": null,
+    "justification": "The background factors presented in Question 5 were retrieved from the Historical Clinical Risk Management-20, Version 3 (Douglas, Hart, Webster, & Belfrage, 2013), which consists of items that in previous research have been found to increase the risk of violent offending."
+  },
+  {
+    "construct": "moral responsibility",
+    "normalized_construct": null,
+    "measured_by": "eight questions",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Question 6, 7, and 8 were formulated to examine how morally responsible for the crime the participants found the perpetrator, whether they thought that preventive efforts would be effective, and how likely they found it that the offender would commit a violent crime in the future."
+  },
+  {
+    "construct": "effectiveness of preventive efforts",
+    "normalized_construct": null,
+    "measured_by": "eight questions",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": "B = -0.36, SE = 0.13, z = 2.86, p = .004",
+    "reliability": null,
+    "justification": "Question 6, 7, and 8 were formulated to examine how morally responsible for the crime the participants found the perpetrator, whether they thought that preventive efforts would be effective, and how likely they found it that the offender would commit a violent crime in the future."
+  },
+  {
+    "construct": "likelihood of future violent offending",
+    "normalized_construct": null,
+    "measured_by": "eight questions",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": "B = -0.06, SE = 0.01, z = 5.63, p < .001",
+    "reliability": null,
+    "justification": "Question 6, 7, and 8 were formulated to examine how morally responsible for the crime the participants found the perpetrator, whether they thought that preventive efforts would be effective, and how likely they found it that the offender would commit a violent crime in the future."
+  }
+]

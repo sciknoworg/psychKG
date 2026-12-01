@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "trait mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Mindful Awareness Attention Scale (MAAS)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r(148) = -0.06, p = 0.46",
+    "reliability": "α = 0.92",
+    "justification": "Scale reliabilities were assessed using Cronbach's α, and were acceptably high for most measures: MAAS (α = 0.92), SE (α = 0.94), and SCFQ (α = 0.86, measured across all 16 scenarios/investments)."
+  },
+  {
+    "construct": "trait mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire (FFMQ)",
+    "population": "mTurk participants",
+    "setting": "online survey",
+    "statistic": "r(194) = 0.23, p = 0.001",
+    "reliability": "α > 0.83 for all subscales",
+    "justification": "To better assess mindfulness in general, participants in Study 3 also completed another measure of mindfulness, the Five Facet Mindfulness Questionnaire (FFMQ, Baer, 2003)."
+  },
+  {
+    "construct": "resistance to sunk-costs",
+    "normalized_construct": null,
+    "measured_by": "Resistance to Sunk Costs subscale of the Adult Decision Making Competence index (RSC)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r(148) = 0.28, p < 0.001",
+    "reliability": "α = 0.42",
+    "justification": "Scale reliabilities in MINDFULNESS AND THE SUNK-COST BIAS 11 Study 2 were: MAAS (α = 0.92), RSC (α = 0.42), SE (α = 0.94), and SCFQ (α = 0.88, measured across all 16 scenarios/investments)."
+  },
+  {
+    "construct": "sunk-cost bias",
+    "normalized_construct": null,
+    "measured_by": "Sunk-cost Fallacy Questionnaire (SCFQ)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r(148) = -0.06, p = 0.46",
+    "reliability": "α = 0.86",
+    "justification": "For that reason, I used in Study 1 a different self-report measure of sunk-costs developed by Strough, Schlosnagle, Karns, Lemaster, and Pichayayothin (2014), referred to in this report as the Sunk-cost Fallacy Questionnaire (SCFQ)."
+  },
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-esteem Scale (SE)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r(148) = 0.45, p < 0.001",
+    "reliability": "α = 0.94",
+    "justification": "Scale reliabilities were assessed using Cronbach's α, and were acceptably high for most measures: MAAS (α = 0.92), SE (α = 0.94), and SCFQ (α = 0.86, measured across all 16 scenarios/investments)."
+  },
+  {
+    "construct": "aggression",
+    "normalized_construct": null,
+    "measured_by": "filler questionnaire assessing attitudes toward aggression",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r(148) = -0.19, p = 0.023",
+    "reliability": null,
+    "justification": "In order, participants completed the MAAS, the SCFQ scenarios (4 presented with the high-investment framing language, and 4 presented with the low/no-investment framing language), the Rosenberg self-esteem scale (SE), a filler questionnaire measuring aggressive perceptions of actions (created as part of a class activity for an undergraduate research methodology course), and then the SCFQ scenarios for a second time (with the alternate wording for each scenario), ending with demographic information (gender, age, and ethnicity)."
+  }
+]

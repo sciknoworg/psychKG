@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "serial bias",
+    "normalized_construct": null,
+    "measured_by": "orientation delayed estimation task",
+    "population": "eighty-eight college students between the ages of 18 and 30",
+    "setting": "laboratory task",
+    "statistic": "M = -1.17º, t(26) = -3, 95% CI = [-1.96º, -.37º], p = .006, Cohen's d = -.58",
+    "reliability": null,
+    "justification": "In the present study, we used a novel delayed estimation paradigm with an intervening task, designed to disrupt the maintenance of stimulus information to investigate the involvement of WM in serial bias."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking",
+    "population": "eighty-eight college students between the ages of 18 and 30",
+    "setting": "laboratory task",
+    "statistic": "M = 73.9 ms, t(26) = 5.72, 95% CI = [47.36 ms, 100.43 ms], p < .001, Cohen's d = 1.1",
+    "reliability": null,
+    "justification": "Response time -the time difference between the onset of the response ring and the mouse click -was also recorded."
+  },
+  {
+    "construct": "response trajectory",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking",
+    "population": "eighty-eight college students between the ages of 18 and 30",
+    "setting": "laboratory task",
+    "statistic": "M = 128.06º, t(26) = 5.45, 95% CI = [79.79º, 176.34º], p < .001, Cohen's d = 1.05",
+    "reliability": null,
+    "justification": "During the mouse report, the angular position of the mouse pointer was recorded every 10 ms and the recording stopped when participants clicked the mouse button."
+  },
+  {
+    "construct": "cardinal bias",
+    "normalized_construct": null,
+    "measured_by": "orientation delayed estimation task",
+    "population": "eighty-eight college students between the ages of 18 and 30",
+    "setting": "laboratory task",
+    "statistic": "M = 1.93º t(26) = .14, 95% CI = [-27.01º, 30.86º], p = .892, BF01 = 4.87",
+    "reliability": null,
+    "justification": "For comparisons, we also analyzed the response trajectories for cardinal bias which is known to occur during the perception of the stimulus (Bae, 2021;Girshick et al., 2011)."
+  }
+]

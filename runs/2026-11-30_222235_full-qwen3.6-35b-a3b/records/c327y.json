@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "violations of stochastic dominance",
+    "normalized_construct": null,
+    "measured_by": "choice between gambles",
+    "population": "1,309 participants recruited from Amazon Mechanical Turk",
+    "setting": "online study",
+    "statistic": "68% of participants violated dominance in the G- vs. G+ choice",
+    "reliability": null,
+    "justification": "68% of participants violated dominance in the G- vs. G+ choice, which is significantly higher than the 18% violation rate in the split form of the same choice"
+  },
+  {
+    "construct": "preference for dominated gamble",
+    "normalized_construct": null,
+    "measured_by": "Select the option you prefer question",
+    "population": "1,998 participants via Prolific",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Condition 2 included two questions: \"Select the option you prefer\" and \"Which is more likely to yield a better outcome?\""
+  },
+  {
+    "construct": "perceived likelihood of better outcome",
+    "normalized_construct": null,
+    "measured_by": "Which is more likely to yield a better outcome? question",
+    "population": "1,998 participants via Prolific",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Condition 2 included two questions: \"Select the option you prefer\" and \"Which is more likely to yield a better outcome?\""
+  }
+]

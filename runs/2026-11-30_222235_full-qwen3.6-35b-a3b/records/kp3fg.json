@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Knowledge of disability legislation",
+    "normalized_construct": null,
+    "measured_by": "Knowledge of Disability Legislation Survey - Australian Adaptation (KDLA)",
+    "population": "159 Australian adults (managers and HR professionals)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .41",
+    "justification": "The KDLA was adapted from Hazer and Bedell (2000). The original scale measured knowledge of United States disability legislation. We adapted the items to reflect Australian disability legislation (see Online Appendix for item content)."
+  },
+  {
+    "construct": "Productivity perceptions",
+    "normalized_construct": null,
+    "measured_by": "Productivity perceptions scale",
+    "population": "159 Australian adults (managers and HR professionals)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .77",
+    "justification": "The productivity perceptions scale measures the degree to which a person believes that employees with disabilities tend to make a positive contribution to the workplace (e.g., the reversed item \"Employees with disabilities slow down the rate at which work is completed\")."
+  },
+  {
+    "construct": "Helpfulness",
+    "normalized_construct": null,
+    "measured_by": "Helpfulness scale",
+    "population": "159 Australian adults (managers and HR professionals)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .80",
+    "justification": "The helpfulness scale is designed to measure a person's general willingness to positively interact with employees with a disability (e.g., \"I would assist a new co-worker who was disabled in learning his or her new job\")."
+  },
+  {
+    "construct": "Discomfort",
+    "normalized_construct": null,
+    "measured_by": "Interaction with Disabled Persons Scale (IDPS) - discomfort scale",
+    "population": "159 Australian adults (managers and HR professionals)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "The measure of discomfort was drawn from the Interaction with Disabled Persons Scale (IDPS; Gething & Wheeler, 1992). The IDPS scale was originally a 21-item scale developed to measure the multifaceted attitudes that individuals have towards people with disabilities. Following extensive re-analyses, Iacono, Tracy, Keating, and Brown (2009) suggested that the main psychometrically defensible scale in the IDP was the discomfort scale."
+  },
+  {
+    "construct": "Experience with accommodations",
+    "normalized_construct": null,
+    "measured_by": "Single item",
+    "population": "159 Australian adults (managers and HR professionals)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experience with accommodation requests was measured using a single item that was rated 0 = no experience, 1 = limited experience, 2 = moderately experienced, 3 = highly experienced."
+  },
+  {
+    "construct": "Psychological disability contact",
+    "normalized_construct": null,
+    "measured_by": "Three-item composite",
+    "population": "159 Australian adults (managers and HR professionals)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The measure of contact with people with a psychological disability was a three-item composite. The first two items measured how much contact a person had with people with a psychological disability at work and outside of work respectively, scored 0 = none to 3 = regularly. The third item asked about the closest contact the person has with a person with a psychological disability, with scale points 0 = no relationship, 1 = customer, 2 = co-worker, 3 = friend, 4 = family member, 5 = partner, 6 = yourself."
+  },
+  {
+    "construct": "Vignette ratings",
+    "normalized_construct": null,
+    "measured_by": "Single-item scales",
+    "population": "159 Australian adults (managers and HR professionals)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each vignette, participants responded to six items: (a) empathy: \"This employee is someone with whom I can empathize\"); (b) legitimacy: \"Irrespective of the accommodation, I believe this specific disability to be a legitimate disability\"; (c) necessity: \"This specific accommodation is necessary for organizational productivity\"; (d) rated cost: \"What cost would you associate with this specific work accommodation?\"; (e) reasonableness: \"This work accommodation request is reasonable\"; and (f) granting: \"Would you grant this specific work accommodation request?\". Response scales were 1 = strongly disagree to 5 = strongly agree for empathy, legitimacy, necessity, and reasonableness items, 1 = very inexpensive to 5 = very expensive for the cost item, and 0 = no, 1 = yes for the granting item."
+  }
+]

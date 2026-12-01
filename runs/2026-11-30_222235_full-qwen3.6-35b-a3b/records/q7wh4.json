@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "play motivation",
+    "normalized_construct": null,
+    "measured_by": "game design task",
+    "population": "5-to-10-year-old children",
+    "setting": "outdoor area",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we investigate the rewards and motivations underlying play by using a game design task in which children are prompted to manipulate the features of a game to make it more appropriate either for playing for fun (i.e. optimizing for intrinsic, self-motivated reward), or playing to win (i.e. optimizing for extrinsic, externally-defined reward) (Ryan & Deci, 2020)."
+  },
+  {
+    "construct": "preference for game settings",
+    "normalized_construct": null,
+    "measured_by": "forced-choice questions",
+    "population": "5-to-10-year-old children",
+    "setting": "outdoor area",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, Experimenter 1 asked for children's first preference. Options were presented in the same order as when first introduced. Finally, Experimenter 1 prompted children for their preference among the remaining two options."
+  },
+  {
+    "construct": "relevance judgments",
+    "normalized_construct": null,
+    "measured_by": "relevance judgment questions",
+    "population": "5-to-10-year-old children",
+    "setting": "outdoor area",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also collected participants' explicit judgments about how important each feature was in achieving these ends."
+  }
+]

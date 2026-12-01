@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "motion perception",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "18 healthy and right-handed participants from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eighteen healthy and right-handed participants (two men; age range: 18-32; mean age: 21.1) from the University of Franche-Comté performed a random dot motion task with six levels of coherence (0, .05, .08, .12, .2, .4)."
+  },
+  {
+    "construct": "motor preparation and motor execution",
+    "normalized_construct": null,
+    "measured_by": "electromyography (EMG)",
+    "population": "18 healthy and right-handed participants from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The EMG activity of response agonists (the flexor pollicis brevis in particular) was recorded by means of two electrodes fixed 1 cm apart on the skin of the thenar eminence of each hand."
+  },
+  {
+    "construct": "numerical cognition",
+    "normalized_construct": null,
+    "measured_by": "numerosity judgment task",
+    "population": "24 students from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we use another common task in numeracy research in which subjects have to determine whether the number of dots (range: 31-70) randomly scattered in a 10×10 virtual array is greater or less than a criterion quantity (50)."
+  },
+  {
+    "construct": "recognition memory",
+    "normalized_construct": null,
+    "measured_by": "recognition memory task",
+    "population": "24 students from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we perform an EMG analysis of response-relevant muscles in a standard study-test task. During the study phase, participants had to memorize a list of words, each word being presented individually at a pace of 1 s. During the test phase, studied words were intermixed with nonstudied words, and participants had to decide whether each word was old or new by pressing a left or right button."
+  },
+  {
+    "construct": "lexical knowledge",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "24 students from the University of Franche-Comté",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this task, subjects have to decide whether strings of letters are words or nonwords."
+  }
+]

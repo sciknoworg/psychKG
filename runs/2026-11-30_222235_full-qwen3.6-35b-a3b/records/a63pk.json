@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "adolescents and young adults",
+    "setting": "laboratory decision-making task",
+    "statistic": "t(120.55) = -0.388, p > 0.250, Cohen's d = 0.085; PI Mean (SD) = 29.333 (8.144), Comparison Mean (SD) = 28.605 (8.970)",
+    "reliability": null,
+    "justification": "To measure risky decision-making in the laboratory, we employed a computerized version of the cups task (Levin & Hart, 2003)."
+  },
+  {
+    "construct": "real-world risky behavior",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "adolescents and young adults",
+    "setting": "self-report questionnaire",
+    "statistic": "t(115.31) = 1.92, p = 0.132, Cohen's d = 0.263; PI Mean (SD) = 2.969 (0.693), comparison Mean (SD) = 3.151 (0.691)",
+    "reliability": "Child: ω = 0.931, ω-hierarchical = 0.455; Adolescent: ω = 0.887, ω-hierarchical = 0.398",
+    "justification": "We used developmentally appropriate versions of the Domain Specific Risk-Taking Scale (DOSPERT) (Figner & Weber, 2011) to measure the self-reported likelihood of participants engaging in 'real-world' risky behaviors across five domains (social, recreational, financial, health, ethical)."
+  }
+]

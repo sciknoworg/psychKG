@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Attitudes",
+    "normalized_construct": null,
+    "measured_by": "follow-up survey",
+    "population": "participants who voluntarily signed up for AAC's one-to-one calls or online course programmes",
+    "setting": "online questionnaire (Google Forms)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The attitudes metric includes component questions about: • The importance to participants that their job has high impact for animals (assessed via a five-point scale from \"Irrelevant for you\" to \"The most important factor for you\"). • Participants' confidence that there are career paths that are viable for them that will enable them to have a high impact for animals (assessed via a five-point Likert-type scale from \"Very low confidence\" to \"Very high confidence\"). • Whether the participants are focusing on the causes that seem likely to have the best opportunities to do good (scored as a 1 or 0). • Whether the participants hold beliefs that seem likely to enable them to focus on the best opportunities within those causes, assessed via seven-point Likert-type scales."
+  },
+  {
+    "construct": "Career plans",
+    "normalized_construct": null,
+    "measured_by": "follow-up survey",
+    "population": "participants who voluntarily signed up for AAC's one-to-one calls or online course programmes",
+    "setting": "online questionnaire (Google Forms)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess career plans, we asked whether participants had changed their study plans, internship plans, job plans, or long-term plans. The options provided were \"changed substantially\" (scored as 1), \"changed somewhat\" (scored as 0.5), \"no change\" (scored as 0) or \"I wasn't previously planning to do this and still am not\" (scored as 0)."
+  },
+  {
+    "construct": "Career-related behaviours",
+    "normalized_construct": null,
+    "measured_by": "follow-up survey",
+    "population": "participants who voluntarily signed up for AAC's one-to-one calls or online course programmes",
+    "setting": "online questionnaire (Google Forms)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For example, rather than evaluating the direct usefulness of the roles that the participants are working in at the time of the posttest survey, we ask them whether they have secured any new role, applied to one or more positions or programmes, or had two or more in-depth conversations about their career plans (each scored as a 1 if they had or a 0 otherwise), since some roles and actions might be beneficial for animals longer-term by helping the participant to develop career capital that they can later apply to helping animals or test their personal fit with certain career paths, rather than being immediately helpful for animals."
+  },
+  {
+    "construct": "Self-assessed expected impact for altruistic causes",
+    "normalized_construct": null,
+    "measured_by": "follow-up survey",
+    "population": "participants who voluntarily signed up for AAC's one-to-one calls or online course programmes",
+    "setting": "online questionnaire (Google Forms)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questions are not specific to altruistic causes, but are supplemented by a question about whether, all things considered, the participants expect that their impact for altruistic causes has changed (assessed via a five-point Likert-type scale from \"substantially lower impact\" to \"substantially higher impact\")."
+  }
+]

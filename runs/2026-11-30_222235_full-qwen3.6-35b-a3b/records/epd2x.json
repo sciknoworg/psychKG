@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "sequential decision making",
+    "normalized_construct": null,
+    "measured_by": "ticket-shopping task",
+    "population": "129 participants",
+    "setting": "computer-based",
+    "statistic": "Subjects earned on average 17.1 points (SD: 4.2) in each trial",
+    "reliability": null,
+    "justification": "We asked 129 participants to solve a computer-based optimal stopping problem following the ticket-shopping task described above."
+  },
+  {
+    "construct": "optimal stopping behavior",
+    "normalized_construct": null,
+    "measured_by": "online product shopping task",
+    "population": "95 participants",
+    "setting": "online",
+    "statistic": "participants accepted too early, on average at position 4.6 (SD: 2.9)",
+    "reliability": null,
+    "justification": "In experiment 3, participants performed an online product shopping task that started with a practice trial followed by 120 test trials divided into two blocks containing the same sixty products."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Identical Picture test",
+    "population": "participants",
+    "setting": null,
+    "statistic": "H = 74.034, p < 0.001",
+    "reliability": null,
+    "justification": "To compare basic psychometric profiles across our data sets and to previous work, we measured the participants' processing speed and verbal knowledge using the Identical Picture and Spot-a-Word test ."
+  },
+  {
+    "construct": "verbal knowledge",
+    "normalized_construct": null,
+    "measured_by": "Spot-a-Word test",
+    "population": "participants",
+    "setting": null,
+    "statistic": "H = 82.768, p < 0.001",
+    "reliability": null,
+    "justification": "To compare basic psychometric profiles across our data sets and to previous work, we measured the participants' processing speed and verbal knowledge using the Identical Picture and Spot-a-Word test ."
+  }
+]

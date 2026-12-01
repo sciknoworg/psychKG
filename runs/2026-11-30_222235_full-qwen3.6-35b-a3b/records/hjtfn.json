@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "deep-learning-based method using BERT Large Language Model",
+    "population": "Yelp and TripAdvisor reviewers",
+    "setting": "online review texts",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We utilize the BERT Large Language Model (Devlin et al. 2018) to develop a novel deep-learning-based method that enables us to measure the granularity with which consumers describe their emotions in online reviews."
+  },
+  {
+    "construct": "trait-level negative emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "experience-sampling-based measurement",
+    "population": "605 participants from CloudResearch",
+    "setting": "single experimental session",
+    "statistic": "r = .104, p = .040",
+    "reliability": null,
+    "justification": "Experience sampling studies often involve measuring participants' emotions several times a day through the course of several weeks. However, Cameron and colleagues (2013) have successfully adapted the method for a single experimental session. Specifically, to measure participants' granularity in negative emotions, these authors presented their participants with a set of 10 images and measured the extent to which participants felt anger, guilt, sadness, and shame in response to each image."
+  },
+  {
+    "construct": "extremity of negative emotions",
+    "normalized_construct": null,
+    "measured_by": "The Lexical Suite",
+    "population": "online reviewers",
+    "setting": "online review texts",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, to assess the distinctiveness of granularity in negative emotions from extremity of negative emotions, emotional certainty (Rocklage et al. 2023), and participants' degree of focus on negative emotions (i.e., negative \"emotionality\"; Rocklage et al. 2015), we used The Lexical Suite (see Rocklage and Fazio 2015 for operationalization of variables in The Lexical Suite), to compute the review text's score on each of these constructs."
+  },
+  {
+    "construct": "emotional certainty",
+    "normalized_construct": null,
+    "measured_by": "The Lexical Suite",
+    "population": "online reviewers",
+    "setting": "online review texts",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, to assess the distinctiveness of granularity in negative emotions from extremity of negative emotions, emotional certainty (Rocklage et al. 2023), and participants' degree of focus on negative emotions (i.e., negative \"emotionality\"; Rocklage et al. 2015), we used The Lexical Suite (see Rocklage and Fazio 2015 for operationalization of variables in The Lexical Suite), to compute the review text's score on each of these constructs."
+  },
+  {
+    "construct": "negative emotionality",
+    "normalized_construct": null,
+    "measured_by": "The Lexical Suite",
+    "population": "online reviewers",
+    "setting": "online review texts",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, to assess the distinctiveness of granularity in negative emotions from extremity of negative emotions, emotional certainty (Rocklage et al. 2023), and participants' degree of focus on negative emotions (i.e., negative \"emotionality\"; Rocklage et al. 2015), we used The Lexical Suite (see Rocklage and Fazio 2015 for operationalization of variables in The Lexical Suite), to compute the review text's score on each of these constructs."
+  }
+]

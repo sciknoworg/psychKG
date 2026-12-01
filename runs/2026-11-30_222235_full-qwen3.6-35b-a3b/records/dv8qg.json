@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "explore-exploit dilemma",
+    "normalized_construct": null,
+    "measured_by": "observe or bet task",
+    "population": "USA-based participants recruited via Amazon Mechanical Turk",
+    "setting": "online via a dedicated website",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper we present experimental evidence from an \"observe or bet\" task, in which people have to determine when to engage in information-seeking behavior and when to switch to reward-taking actions."
+  },
+  {
+    "construct": "explore-exploit dilemma",
+    "normalized_construct": null,
+    "measured_by": "physical deck of playing cards",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we ran the study in the lab, using a physical deck of playing cards to generate random outcomes instead of using a computer to generate (easily faked) outcomes."
+  },
+  {
+    "construct": "strategy use",
+    "normalized_construct": null,
+    "measured_by": "short questionnaire",
+    "population": "undergraduate students",
+    "setting": "post-task questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the card guessing game, participants were asked to complete a short questionnaire querying their knowledge of the card deck composition and their strategy use during the game."
+  }
+]

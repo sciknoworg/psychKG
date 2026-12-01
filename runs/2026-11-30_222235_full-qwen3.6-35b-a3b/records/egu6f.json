@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "diagnostic impression",
+    "normalized_construct": null,
+    "measured_by": "forced choice from four pre-defined options",
+    "population": "practicing paramedics and undergraduate paramedicine students",
+    "setting": "self-report survey",
+    "statistic": "94% of participants forming an impression of ACS in the most objectively likely condition and 26% in the least objectively likely condition",
+    "reliability": null,
+    "justification": "This study used a repeated-measures experimental design that manipulated four levels of likelihood and measured self-reports of typicality and confidence on five-point ordinal scales and impression as a forced choice from four pre-defined options."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "five-point ordinal scale",
+    "population": "practicing paramedics and undergraduate paramedicine students",
+    "setting": "self-report survey",
+    "statistic": "overall 65% of impressions were rated confident or very confident",
+    "reliability": null,
+    "justification": "This study used a repeated-measures experimental design that manipulated four levels of likelihood and measured self-reports of typicality and confidence on five-point ordinal scales and impression as a forced choice from four pre-defined options."
+  },
+  {
+    "construct": "subjective typicality",
+    "normalized_construct": null,
+    "measured_by": "five-point ordinal scale",
+    "population": "practicing paramedics and undergraduate paramedicine students",
+    "setting": "self-report survey",
+    "statistic": "Typicality had a negative relationship with answer fluency increasing from 3.02 seconds (IQR 1.84) in vignettes rated as very typical to 9.96 seconds (IQR 12.31) in atypical vignettes",
+    "reliability": null,
+    "justification": "This study used a repeated-measures experimental design that manipulated four levels of likelihood and measured self-reports of typicality and confidence on five-point ordinal scales and impression as a forced choice from four pre-defined options."
+  },
+  {
+    "construct": "answer fluency",
+    "normalized_construct": null,
+    "measured_by": "response time for the impression",
+    "population": "practicing paramedics and undergraduate paramedicine students",
+    "setting": "self-report survey",
+    "statistic": "participant responses were more fluent for impression of ACS compared to other impressions (median: 3.84 (3.66) seconds vs 7.88 (6.25); W = 9542.5, p < .001)",
+    "reliability": null,
+    "justification": "Answer fluency was measured as the response time for the impression; timing commenced from when the options were presented and stopped with the participant's first recorded impression."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Random exploration is quantified as the probability of choosing the option that has the lower average payout in the forced-choice plays in the equal, or [2 2], condition, p(low mean)."
+  },
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Directed exploration is quantified as the probability of choosing the more informative option p(high info) in the unequal, or [1 3], condition."
+  },
+  {
+    "construct": "choice inconsistency",
+    "normalized_construct": null,
+    "measured_by": "Repeated-Games Horizon Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify choice inconsistency we computed the frequency with which participants made different responses for pairs of repeated games"
+  }
+]

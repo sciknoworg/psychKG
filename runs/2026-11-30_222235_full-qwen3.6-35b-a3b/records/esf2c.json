@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Listening Span Task",
+    "population": "100 healthy subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our main finding is that action-specific PIT was modulated by MPH as a function of working memory capacity, as measured by the Listening Span Task (Action Context x Valence x Drug x Listening Span: c 2 =9.5, p=0.002; Figure 2B)."
+  },
+  {
+    "construct": "trait impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "100 healthy subjects",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trait impulsivity was assessed with the Barratt Impulsiveness Scale (BIS-11) (Patton et al., 1995)."
+  },
+  {
+    "construct": "mood and medical symptoms",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale, Bond and Lader Visual Analogues Scales, medical Visual Analogues Scale",
+    "population": "100 healthy subjects",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The mood ratings consisted of the Positive and Negative Affect Scale (Watson et al., 1988) and the Bond and Lader Visual Analogues Scales (calmness, contentedness, alertness; (Bond and Lader, 1974), as well as a medical Visual Analogues Scale (see below)."
+  }
+]

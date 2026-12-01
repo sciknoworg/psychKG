@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.3
+    },
+    "record": {
+      "construct": "Global cognitive functioning",
+      "normalized_construct": null,
+      "measured_by": "Addenbrooke's Cognitive Examination-III (ACE-III)",
+      "population": "bvFTD patients, Alzheimer's disease patients, and healthy older adults",
+      "setting": "clinical assessment",
+      "statistic": "p < .001",
+      "reliability": null,
+      "justification": "This included a measure of global cognition (ACE-III), along with more detailed examination of specific cognitive domains including verbal attention and working memory (Digit Span Forward and Backward Maximum Span; Wechsler, 1997), language (ACE-III Language subscale; Hsieh et al., 2013), verbal (Rey Auditory Verbal Learning Test [RAVLT] Delayed Recall; Rey, 1941) and nonverbal (Rey Complex Figure [RCF] 3 minute recall; Rey, 1941) episodic memory, and executive function (Trail Making Test Part B-A; Tombaugh, 2004)."
+    }
+  }
+]

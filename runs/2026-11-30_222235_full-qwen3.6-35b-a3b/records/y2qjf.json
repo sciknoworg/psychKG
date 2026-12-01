@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Identical Picture test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, younger adults showed better performance than older adults in processing speed (measured by the Identical Picture test, Lindenberger and Baltes, 1994), but showed worse performance than older adults in verbal knowledge (measured by the Spot-A-Word test, Lindenberger and Baltes, 1994) as previously reported."
+  },
+  {
+    "construct": "verbal knowledge",
+    "normalized_construct": null,
+    "measured_by": "Spot-A-Word test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, younger adults showed better performance than older adults in processing speed (measured by the Identical Picture test, Lindenberger and Baltes, 1994), but showed worse performance than older adults in verbal knowledge (measured by the Spot-A-Word test, Lindenberger and Baltes, 1994) as previously reported."
+  },
+  {
+    "construct": "value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Q-learning model",
+    "population": "younger and older adults",
+    "setting": "probabilistic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also applied a Q-learning model with choice performance as the dependent variable to investigate value beliefs of the choice options at each trial and the individual's exploitation-exploration tendency (also known as value sensitivity)."
+  },
+  {
+    "construct": "value beliefs",
+    "normalized_construct": null,
+    "measured_by": "Q-learning model",
+    "population": "younger and older adults",
+    "setting": "probabilistic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, the model estimates the value belief of each choice option based on a series of the participants' choices and received outcomes."
+  },
+  {
+    "construct": "choice performance",
+    "normalized_construct": null,
+    "measured_by": "probabilistic decision-making task",
+    "population": "younger and older adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy of selecting the higher rewarded options was computed as the number of trials in which the participant correctly selected the higher reward option divided by the number of valid trials in each of the three choice pairs."
+  },
+  {
+    "construct": "task-related pupil dilations",
+    "normalized_construct": null,
+    "measured_by": "Tobii TX 300 eye-tracker",
+    "population": "younger and older adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' pupil size was continuously recorded during the task using a Tobii TX 300 eye-tracker (Tobii Technologies, Dandyred, Sweden) with a sampling rate of 300 Hz."
+  },
+  {
+    "construct": "LC-MRI contrast",
+    "normalized_construct": null,
+    "measured_by": "structural MRI",
+    "population": "younger and older adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To obtain the LC-MRI contrast ratio, we applied the binarized LC and pontine reference masks to individual's brainstem scans (that were moved to their whole brain native space) to extract the maximal signal intensity values in the masked regions across the rostrocaudal extent of the LC for each session (3 FLASH brainstem scan sessions in total)."
+  }
+]

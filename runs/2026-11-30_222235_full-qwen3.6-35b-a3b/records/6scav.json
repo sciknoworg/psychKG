@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "sequence average estimation",
+    "normalized_construct": null,
+    "measured_by": "analog ruler",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "r=0.75, SD=0.12",
+    "reliability": null,
+    "justification": "Once the sequence terminated, the participants were required to estimate the sequence's mean value using an analog ruler that was displayed and ranged from 1 to 100 (see Figure 2)."
+  },
+  {
+    "construct": "sequence relative variance",
+    "normalized_construct": null,
+    "measured_by": "3 category scale",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "r=.74, SD=0.1, p<.001",
+    "reliability": null,
+    "justification": "participants were asked to evaluate the \"spread of the sequence\" on a 3 category scale: i) small, ii) medium, iii) large (the participants were shown 2 example sequences of each kind at the beginning of the experiment)."
+  },
+  {
+    "construct": "confidence in the average estimation",
+    "normalized_construct": null,
+    "measured_by": "1-4 scale",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "SD=0.18,p<.001",
+    "reliability": null,
+    "justification": "after evaluating the average, the participants were instructed to rate their confidence rate on a 1-4 scale."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "semicircle shaped scale",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "F(3,69)=6.8; p<.001",
+    "reliability": null,
+    "justification": "The reason we changed the scale from a ruler to a semicircle was so we could measure more precisely the reaction time of the average estimation without introducing anchoring bias."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "reading ability",
+    "normalized_construct": null,
+    "measured_by": "cognitive and literacy measures",
+    "population": "80 British English children aged 7-12 years",
+    "setting": "remote via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, cognitive and literacy measures were administered included (1) word reading accuracy, (2) one-minute word and (3) pseudoword reading, (4) phoneme deletion, and rapid automatised naming of (5) letters and (6) digits, administered via Microsoft Teams' screen-sharing function."
+  },
+  {
+    "construct": "paired associate learning skill",
+    "normalized_construct": null,
+    "measured_by": "paired associate learning (PAL) task",
+    "population": "80 British English children aged 7-12 years",
+    "setting": "remote via Gorilla Experiment Builder",
+    "statistic": "odds ratio: 1.54:1, βReadingAbility = 0.43 [0.11, 0.78], SE = 0.16, p = .008",
+    "reliability": null,
+    "justification": "In this study, we specifically probed young readers' ability to associate consistently paired character and pseudoword items in a PAL task."
+  },
+  {
+    "construct": "decision making processes",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking procedures",
+    "population": "80 British English children aged 7-12 years",
+    "setting": "remote via Gorilla Experiment Builder",
+    "statistic": "βReadingAbility = -0.07 [-0.09, -0.04], SE = 0.01, p < .001",
+    "reliability": null,
+    "justification": "Here, we made novel use of mouse tracking procedures to provide a window into children's cognitive processes as they completed a paired associate learning task."
+  }
+]

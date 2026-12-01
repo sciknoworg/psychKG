@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice task",
+    "population": "college students and a representative sample of the general English-speaking population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report three experiments investigating the within-subject context sensitivity of loss aversion in a two-alternative forced-choice task."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "prospect theory model",
+    "population": "college students and a representative sample of the general English-speaking population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Individual λ estimates were obtained from a hierarchical-Bayesian application of this prospect theory model."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "trustworthiness perceptions",
+    "normalized_construct": null,
+    "measured_by": "seven-point scale",
+    "population": "56 students from the University of Zurich",
+    "setting": "laboratory",
+    "statistic": "M = 2.89, SD = 0.44",
+    "reliability": null,
+    "justification": "After completing the 31 rounds of the trust game, participants saw the photographs of the trustees again and rated them on various characteristics, including trustworthiness, on a seven-point scale (for a more detailed description of the procedure, see Jaeger, Oud, et al., 2020)."
+  },
+  {
+    "construct": "trustworthiness perceptions",
+    "normalized_construct": null,
+    "measured_by": "scale ranging from 0 to 100",
+    "population": "435 U.S. American participants recruited from Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "M = 55.50, SD = 10.25",
+    "reliability": null,
+    "justification": "After indicating their trust decisions, participants saw each face again and were asked to rate how trustworthy the person in the photo is on a scale ranging from 0 (not trustworthy at all) to 100 (extremely trustworthy)."
+  },
+  {
+    "construct": "trust decisions",
+    "normalized_construct": null,
+    "measured_by": "trust game",
+    "population": "56 students from the University of Zurich",
+    "setting": "laboratory",
+    "statistic": "55.49%",
+    "reliability": null,
+    "justification": "Participants played 31 rounds in the role of the trustor with different counterparts. In each round, participants received an endowment of 10 CHF and saw a photo of their interaction partner. They decided whether to transfer nothing or 10 CHF."
+  },
+  {
+    "construct": "trust decisions",
+    "normalized_construct": null,
+    "measured_by": "trust game",
+    "population": "435 U.S. American participants recruited from Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "76%",
+    "reliability": null,
+    "justification": "Participants first learned the rules of the trust game and then played a series of 32 rounds in the role of the trustor. Participants did not receive feedback on their interaction partners' behavior. In each round, participants saw a photo of their supposed interaction partner next to the decision tree."
+  }
+]

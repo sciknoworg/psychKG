@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ)-9",
+    "population": "adults (≥18 years) at Rochester Center for Behavioral Medicine",
+    "setting": "online pre-visit survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pre-visit surveys screened for depression, anxiety, and ADHD using the Patient Health Questionnaire (PHQ)-9, [15] Generalized Anxiety Disorder (GAD) scale-2, [16] and the ADHD Symptom and Side Effect Tracking Scale (ASSET), respectively. [17]"
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder (GAD) scale-2",
+    "population": "adults (≥18 years) at Rochester Center for Behavioral Medicine",
+    "setting": "online pre-visit survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pre-visit surveys screened for depression, anxiety, and ADHD using the Patient Health Questionnaire (PHQ)-9, [15] Generalized Anxiety Disorder (GAD) scale-2, [16] and the ADHD Symptom and Side Effect Tracking Scale (ASSET), respectively. [17]"
+  },
+  {
+    "construct": "ADHD symptoms",
+    "normalized_construct": null,
+    "measured_by": "ADHD Symptom and Side Effect Tracking Scale (ASSET)",
+    "population": "adults (≥18 years) at Rochester Center for Behavioral Medicine",
+    "setting": "online pre-visit survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pre-visit surveys screened for depression, anxiety, and ADHD using the Patient Health Questionnaire (PHQ)-9, [15] Generalized Anxiety Disorder (GAD) scale-2, [16] and the ADHD Symptom and Side Effect Tracking Scale (ASSET), respectively. [17]"
+  },
+  {
+    "construct": "illness severity",
+    "normalized_construct": null,
+    "measured_by": "Clinical Global Impressions-Severity (CGI-S) scale",
+    "population": "adults (≥18 years) at Rochester Center for Behavioral Medicine",
+    "setting": "clinician assessment at each visit",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, clinicians completed the Clinical Global Impressions-Severity (CGI-S) scale for patients at each visit to determine whether quantitative measurements taken during treatment visits reflect changes in treatment response for the patients. [14]"
+  }
+]

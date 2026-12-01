@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "choice perseveration",
+    "normalized_construct": null,
+    "measured_by": "value-based decision game",
+    "population": "80 participants",
+    "setting": null,
+    "statistic": "F(1,79) = 75.77, p < .001, η 2 = .49",
+    "reliability": null,
+    "justification": "We ran a repeated measures ANOVA on participants' percentage of LF choices with the factors Direction and Distance (for ITI = 0 s; see Figure 5, left panel). As expected, we found a significant main effect of Direction, F(1,79) = 75.77, p < .001, η 2 = .49, indicating that choice behavior depended on the sequence direction, indicating choice perseveration."
+  },
+  {
+    "construct": "subjective values",
+    "normalized_construct": null,
+    "measured_by": "value-based decision game",
+    "population": "80 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the choice data of this measurement block to estimate participants' subjective values in the form of indifference points."
+  },
+  {
+    "construct": "reward discounting",
+    "normalized_construct": null,
+    "measured_by": "value-based decision game",
+    "population": "80 participants",
+    "setting": null,
+    "statistic": "F(11,869) = 248.73, p < .001, η 2 = .76",
+    "reliability": null,
+    "justification": "The analysis also revealed a significant main effect of Distance, F(11,869) = 248.73, p < .001, η 2 = .76, indicating that participants discounted the rewards by their distance, as has been shown before (Scherbaum et al., 2013)."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "behavioral learning performance",
+    "normalized_construct": null,
+    "measured_by": "adapted computerized learning paradigm",
+    "population": "typically developing 12-15-year-old adolescents",
+    "setting": "laboratory visit",
+    "statistic": "B = 6.42, 95% CrI = [-1.42, 14.22], d = 0.22",
+    "reliability": null,
+    "justification": "A summation of points across the three response types (for descriptives, see supplemental Figure S2) was used to index overall performance, where higher scores indicate more 'optimal' performance."
+  },
+  {
+    "construct": "cognitive learning processes",
+    "normalized_construct": null,
+    "measured_by": "Reward-Punishment Model for Multiple-Block Probabilistic Reversal Learning",
+    "population": "typically developing 12-15-year-old adolescents",
+    "setting": "laboratory visit",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we applied the Reward-Punishment Model for Multiple-Block Probabilistic Reversal Learning (prl_rp_multipleB function using default parameters) where block = stimulus image, choice = press (1), no press (2), outcome = reward (1), neutral (0), punishment (-1). This model estimates three parameters: (1) punishment learning rate, (2) reward learning rate, and (3) inverse temperature."
+  },
+  {
+    "construct": "psychophysiological engagement",
+    "normalized_construct": null,
+    "measured_by": "detrended fluctuation analysis (DFA)",
+    "population": "typically developing 12-15-year-old adolescents",
+    "setting": "laboratory visit",
+    "statistic": "B = 0.22, 95% CrI = [0.09, 0.35], β = .29",
+    "reliability": null,
+    "justification": "Specifically, an index of cardiac complexity was estimated using detrended fluctuation analysis (DFA; Peng et al., 1995) fit to each subject's extracted IBI time-series measured during each version of the task."
+  }
+]

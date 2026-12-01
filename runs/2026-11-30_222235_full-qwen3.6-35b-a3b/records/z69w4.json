@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "anhedonia",
+    "normalized_construct": null,
+    "measured_by": "SHAPS",
+    "population": null,
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed anhedonia using the SHAPS 71"
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "AES",
+    "population": null,
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Apathy was assessed with the AES70 ."
+  },
+  {
+    "construct": "major depressive disorder",
+    "normalized_construct": null,
+    "measured_by": "M.I.N.I.",
+    "population": null,
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, we screened participants for meeting diagnostic criteria for current, past, or recurrent MDD using the M.I.N.I.76 ."
+  },
+  {
+    "construct": "circadian rhythm",
+    "normalized_construct": null,
+    "measured_by": "MEQ",
+    "population": null,
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two questionnaires targeted circadian rhythm: the MEQ 11 and the MCTQ74 ."
+  },
+  {
+    "construct": "circadian rhythm",
+    "normalized_construct": null,
+    "measured_by": "MCTQ",
+    "population": null,
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two questionnaires targeted circadian rhythm: the MEQ 11 and the MCTQ74 ."
+  },
+  {
+    "construct": "effort-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "effort-expenditure task",
+    "population": null,
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a new effort-expenditure task that allowed us to assess effortbased decision-making in a remote seding; this task was also tested in-person to assess test-retest reliability."
+  },
+  {
+    "construct": "physical activity",
+    "normalized_construct": null,
+    "measured_by": "International Physical Activity Questionnaire (IPAQ)",
+    "population": null,
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the International Physical Activity Questionnaire (IPAQ)116 was included for exploratory investigations of physical activity."
+  },
+  {
+    "construct": "metabolic disease risk",
+    "normalized_construct": null,
+    "measured_by": "FINDRISC",
+    "population": null,
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, the FINDRISC 75 was used to calculate individual risk scores for metabolic disease."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "information-seeking",
+    "normalized_construct": null,
+    "measured_by": "Becker-DeGroot-Marschak auction",
+    "population": null,
+    "setting": "online computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To do so, participants placed a bid corresponding to the maximum cost they would be willing to pay in order to see the extra information (BDM auction [27]) -between 0 cents and 5 cents in 1-cent increments."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "continuous confidence rating scale",
+    "population": null,
+    "setting": "online computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this, they provided a confidence rating corresponding to how likely they believed their choice was to be correct on a continuous scale ranging from 0 to 100."
+  }
+]

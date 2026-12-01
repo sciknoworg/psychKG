@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "knowledge about cue importance",
+    "normalized_construct": null,
+    "measured_by": "insight questions",
+    "population": "78 participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block, participants answered insight questions where they reported their knowledge about the cue importance on simple Likert scale (Lagnado, Newell, Kahan, & Shanks, 2006;Rakow et al., 2004;Speekenbrink & Shanks, 2010)."
+  },
+  {
+    "construct": "criterion value prediction",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "78 participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The estimation task was comprised of 40 trials, where in each trial participants saw the cues characterizing a single option and their goal was to predict the criterion value of the presented option ( Figure 1b)."
+  },
+  {
+    "construct": "choice performance",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "78 participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' performance in the choice task as the mean rank of options chosen in each block of 40 trials in the task."
+  }
+]

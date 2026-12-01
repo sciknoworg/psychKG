@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choosing the high information option in the unequal condition quantifies baseline uncertainty preference in horizon 1, while the change in p(high info) in horizon 6 quantifies directed exploration."
+  },
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choosing the low mean reward options in the equal condition quantifies baseline behavioral variability in horizon 1, while the change in (low mean) in horizon 6 quantifies random exploration."
+  },
+  {
+    "construct": "uncertainty preference",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choosing the high information option in the unequal condition quantifies baseline uncertainty preference in horizon 1, while the change in p(high info) in horizon 6 quantifies directed exploration."
+  },
+  {
+    "construct": "behavioral variability",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choosing the low mean reward options in the equal condition quantifies baseline behavioral variability in horizon 1, while the change in (low mean) in horizon 6 quantifies random exploration."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a simple measure of performance on the Horizon Task, we computed accuracy as the frequency with which participants chose the objectively correct option (i.e., the option with the higher generative mean, Figure 2A, B)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to accuracy, we also quantified response times on the Horizon Task."
+  }
+]

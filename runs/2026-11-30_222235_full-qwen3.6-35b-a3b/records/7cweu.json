@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "task preparation",
+    "normalized_construct": null,
+    "measured_by": "task transform paradigm",
+    "population": "first-year Psychology students",
+    "setting": "computerized task",
+    "statistic": "β = -8.889, SE = 1.898, p < .001",
+    "reliability": null,
+    "justification": "To this end, we developed a new paradigm where participants need to prepare for one of nine tasks on each trial."
+  },
+  {
+    "construct": "task uncertainty",
+    "normalized_construct": null,
+    "measured_by": "task transform paradigm",
+    "population": "first-year Psychology students",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Crucially, while participants received a new task cue on each trial, we induced time-evolving uncertainty about whether they would actually perform this task, or switch to another one before stimulus onset."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "task transform paradigm",
+    "population": "first-year Psychology students",
+    "setting": "computerized task",
+    "statistic": "β = -8.889, SE = 1.898, p < .001",
+    "reliability": null,
+    "justification": "The analysis revealed a significant main effect of CTI, β = -8.889, SE = 1.898, p < .001, with longer CTIs yielding faster responses, indicating that, in general, participants actively prepared for the task during the CTI window."
+  },
+  {
+    "construct": "congruency effects",
+    "normalized_construct": null,
+    "measured_by": "task transform paradigm",
+    "population": "first-year Psychology students",
+    "setting": "computerized task",
+    "statistic": "β = 22.738, SE = 3.825, p < .001",
+    "reliability": null,
+    "justification": "In addition to the CTI effect predicted above, we also looked for potential modulation of congruency effects as another indicator of whether increased task uncertainty would destabilize the current task under preparation."
+  }
+]

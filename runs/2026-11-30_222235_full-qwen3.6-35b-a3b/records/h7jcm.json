@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "flexible behavior",
+    "normalized_construct": null,
+    "measured_by": "computerized probabilistic reversal learning (PRL) task",
+    "population": "children, adolescents, and adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we used a developmental approach and examined flexible behavior on a probabilistic reversal learning task in 572 children, adolescents and adults (ASD N=321; typical development, TD; N=251)."
+  },
+  {
+    "construct": "Full-scale IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler scales",
+    "population": "children, adolescents, and adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Full-scale IQ was measured using the Wechsler scales (see [41])."
+  },
+  {
+    "construct": "RRB symptom severity",
+    "normalized_construct": null,
+    "measured_by": "Autism Diagnostic Interview-Revised (ADI-R)",
+    "population": "individuals with ASD",
+    "setting": "structured parent/caregiver interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two measures were used to assess RRB symptom severity in ASD: (i) The Autism Diagnostic Interview-Revised (ADI-R, [44]) is a structured parent/caregiver interview comprising 93 questions assessing most severe/early developmental ASD symptoms, which yields an algorithm score for RRB based on 12 items;"
+  },
+  {
+    "construct": "RRB symptom severity",
+    "normalized_construct": null,
+    "measured_by": "Repetitive Behavior Scale-Revised (RBS-R)",
+    "population": "individuals with ASD",
+    "setting": "parent-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(ii) The Repetitive Behavior Scale-Revised (RBS-R; [61]) is a 43-item parent-report questionnaire tapping current RRB, which typically yields a total score and five subscales [62]. Here we use the Ritualistic-Sameness and Stereotyped Behavior subscales as the best indices of behavioral rigidity"
+  },
+  {
+    "construct": "Social-communication difficulties",
+    "normalized_construct": null,
+    "measured_by": "Social Responsiveness Scale-2 nd Edition (SRS-2)",
+    "population": "individuals with ASD",
+    "setting": "parent-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reciprocal Social Interaction were included, as were T-scores for the Social Communication Index on the Social Responsiveness Scale-2 nd Edition (SRS-2; [63]) -a parent-report questionnaire assessing current social-communication difficulties."
+  },
+  {
+    "construct": "ADHD symptoms",
+    "normalized_construct": null,
+    "measured_by": "DSM-5 rating scale of ADHD",
+    "population": "individuals with ASD",
+    "setting": "parent-report and self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DSM-5 rating scale of ADHD [64] and the Beck Anxiety Inventory (BAI; [65]) were used to assess associated symptoms. For ADHD symptoms, parents of all ASD participants completed the parent-report form and in addition, ASD adults completed the self-report form."
+  },
+  {
+    "construct": "Anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Anxiety Inventory (BAI)",
+    "population": "ASD adults",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For anxiety, adult participants completed the BAI in self-report form, while adolescents completed the self-report version of the anxiety subscale of the Beck Youth Inventories (BYI-II; [66]). Parents/caregivers of children completed the same BYI-II subscale in parent-report form."
+  },
+  {
+    "construct": "Anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Youth Inventories (BYI-II)",
+    "population": "ASD adolescents and children",
+    "setting": "self-report and parent-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For anxiety, adult participants completed the BAI in self-report form, while adolescents completed the self-report version of the anxiety subscale of the Beck Youth Inventories (BYI-II; [66]). Parents/caregivers of children completed the same BYI-II subscale in parent-report form."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Callous-unemotional traits",
+    "normalized_construct": null,
+    "measured_by": "Inventory of Callous-Unemotional Traits",
+    "population": "87 adolescents (12-14 years)",
+    "setting": "self-report measure",
+    "statistic": null,
+    "reliability": "α = 0.78",
+    "justification": "CU traits was assessed using the 24-item self-report measure Inventory of Callous-Unemotional Traits (ICU; Frick, 2004). Two items are commonly removed because they demonstrate poor psychometric properties (Kimonis et al., 2015) and removing these items still had adequate reliability in our current sample (α = 0.78)."
+  },
+  {
+    "construct": "Conduct problems",
+    "normalized_construct": null,
+    "measured_by": "Strengths and Difficulties Questionnaire",
+    "population": "87 adolescents (12-14 years)",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.86",
+    "justification": "The Strengths and Difficulties Questionnaire (SDQ) was used to assess conduct problems (Goodman, 1997;Goodman et al., 2003). The SDQ is a brief behavioral screening demonstrating test-retest reliability, internal consistency, and cross-informant correlation. We used the five-item conduct problem subscale, which demonstrated adequate reliability in our current sample (α = 0.86)."
+  },
+  {
+    "construct": "Prosocial behavior",
+    "normalized_construct": null,
+    "measured_by": "Altruistic/antisocial (AlAn's) game",
+    "population": "87 adolescents (12-14 years)",
+    "setting": "online behavioral paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A costly helping behavioral paradigm called the altruistic/antisocial or AlAn's game (Sakai et al., 2019) was used to assess prosocial behavior."
+  }
+]

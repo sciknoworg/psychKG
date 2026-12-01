@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "Belief bias",
+    "normalized_construct": null,
+    "measured_by": "Belief-bias syllogisms task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .79",
+    "justification": "Belief-bias syllogisms tasks pit the believability of a conclusion against its logical validity."
+  },
+  {
+    "construct": "Four-card selection bias",
+    "normalized_construct": null,
+    "measured_by": "Four-card selection task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .86",
+    "justification": "We had four different tasks based on the ones introduced by Wason (1966, 1968) that all had the same structure."
+  },
+  {
+    "construct": "Base-rate neglect",
+    "normalized_construct": null,
+    "measured_by": "Base-rate neglect task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .93",
+    "justification": "The participants were presented with four different problems where the description of a person was contrasted to the base-rate information."
+  },
+  {
+    "construct": "Causal base-rate neglect",
+    "normalized_construct": null,
+    "measured_by": "Causal base-rate task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .55",
+    "justification": "Here, participants are provided with two conflicting pieces of information: one is statistical and favors one decision while another is based on personal, case-based experience and favors another decision."
+  },
+  {
+    "construct": "Gambler's fallacy",
+    "normalized_construct": null,
+    "measured_by": "Gambler's fallacy task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .76",
+    "justification": "We measured gambler's fallacy with four items."
+  },
+  {
+    "construct": "Availability bias",
+    "normalized_construct": null,
+    "measured_by": "Availability bias task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .77",
+    "justification": "In this study, we followed a paradigm introduced by Lichtenstein, Slovic, Fischhoff, Layman and Combs (1978) and asked the participants which of the four pairs of lethal events is more common."
+  },
+  {
+    "construct": "Sunk cost effect",
+    "normalized_construct": null,
+    "measured_by": "Sunk cost task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .56",
+    "justification": "We measured the susceptibility to sunk cost using four different scenarios describing situations where a person had to choose between an option reflecting unrecoverable past expenditure (sunk-cost) and a more beneficial option in a given situation (normative option)."
+  },
+  {
+    "construct": "Attribute framing",
+    "normalized_construct": null,
+    "measured_by": "Attribute framing task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .35",
+    "justification": "Framing problems assess the degree to which a judgment is affected by irrelevant variations in problem descriptions."
+  },
+  {
+    "construct": "Risk framing",
+    "normalized_construct": null,
+    "measured_by": "Risk framing task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .24",
+    "justification": "Risk framing (Tversky & Kahneman, 1981), similar to attribute framing, measures the degree to which a judgment is affected by irrelevant variations in problem descriptions."
+  },
+  {
+    "construct": "Outcome bias",
+    "normalized_construct": null,
+    "measured_by": "Outcome bias task",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .65",
+    "justification": "Our final CB task was the outcome bias task (Baron & Hershey, 1988) that was, similarly to framing problems, composed of two parallel and relatively equivalent scenarios, one with a positive and the other with a negative outcome"
+  },
+  {
+    "construct": "Fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource (ICAR)",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .83",
+    "justification": "We measured fluid intelligence with a 16 items version of the International Cognitive Ability Resource (ICAR; for details see icar-project.com and Condon and Revelle, 2014)."
+  },
+  {
+    "construct": "Numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin numeracy test",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .64",
+    "justification": "We used the Berlin numeracy test (Cokely, Galesic, Schulz, Ghazal, & Garcia-Retamero, 2012) as a measure of numeracy."
+  },
+  {
+    "construct": "Actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "Actively open-minded thinking scale",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .85",
+    "justification": "We used a 15-item AOT scale. The items were taken from Stanovich and West (2007) 41-item scale and these specific 15 items were first used in Campitelli and Gerrans (2014)."
+  },
+  {
+    "construct": "Superstitious thinking",
+    "normalized_construct": null,
+    "measured_by": "Superstitious thinking questionnaire",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Superstitious thinking was assessed using items from Toplak et al. (2011). The scale consisted of 13 items in total, and the participants rated their level of agreement with each of the items on a six-point scale."
+  },
+  {
+    "construct": "Conspiracy thinking",
+    "normalized_construct": null,
+    "measured_by": "Generic conspiracist beliefs scale",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured conspiracy beliefs with 12 items taken from the Generic conspiracist beliefs scale developed by Brotherton, French, and Pickering (2013)."
+  },
+  {
+    "construct": "Decision outcomes",
+    "normalized_construct": null,
+    "measured_by": "Decision-outcome inventory",
+    "population": "undergraduate University of Zagreb students",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .62",
+    "justification": "It presents a list of negative outcomes, ranging from mild (e.g. throwing out food or groceries you had bought or destroying clothes because you did not follow the washing instructions on the label) to more serious ones (e.g. participation in a fight or experience of breaking a bone because you fell, slipped, or misstepped)."
+  },
+  {
+    "construct": "Actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "Actively open-minded thinking SJT",
+    "population": "community sample",
+    "setting": "computer-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .23",
+    "justification": "We developed a three-item construct-driven SJT (Lievens, 2017) for measuring actively open-minded thinking in realistic work situations."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "pre-motor time",
+    "normalized_construct": null,
+    "measured_by": "electromyogram (EMG)",
+    "population": "16 students at Aix-Marseille University",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RT s of every trial were decomposed into pre-motor and motor times (PMT and MT ), based on muscle activity onsets revealed by the electromyogram (EMG) of the responding hand (Figure 2a; see also Burle, Possamaï, Vidal, Bonnet, & Hasbroucq, 2002)."
+  },
+  {
+    "construct": "motor time",
+    "normalized_construct": null,
+    "measured_by": "electromyogram (EMG)",
+    "population": "16 students at Aix-Marseille University",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RT s of every trial were decomposed into pre-motor and motor times (PMT and MT ), based on muscle activity onsets revealed by the electromyogram (EMG) of the responding hand (Figure 2a; see also Burle, Possamaï, Vidal, Bonnet, & Hasbroucq, 2002)."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model",
+    "population": "16 students at Aix-Marseille University",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Drift diffusion models were then fitted on reaction times, and on pre-motor times."
+  }
+]

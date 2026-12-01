@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "memory accuracy",
+    "normalized_construct": null,
+    "measured_by": "memory task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After eight encoding trials and a 15 sec distractor task, participants were then shown the boards again and asked to recall the move that was played on each board."
+  },
+  {
+    "construct": "memory confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each recall, they also rated their confidence about the move on a scale of 1 to 9 (with 9 being most confident) by pressing the keyboard."
+  },
+  {
+    "construct": "prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "real-time eye-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After a move is generated, the move probability for the particular move is extracted from the probability distribution, and prediction accuracy is evaluated based on duration of pre-move fixations on the square where the move appeared ( Figure 2b)."
+  },
+  {
+    "construct": "schema-based retrieval strategy",
+    "normalized_construct": null,
+    "measured_by": "real-time eye-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also derived a model-based measure of schema-based eye movements at retrieval. The fixations during the retrieval period were extracted and converted to heatmaps as described above. For each move, fixations on empty squares were extracted and normalized to sum to 1."
+  }
+]

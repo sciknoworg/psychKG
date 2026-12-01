@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "attitudes",
+    "normalized_construct": null,
+    "measured_by": "feeling thermometer",
+    "population": "US-based participants",
+    "setting": null,
+    "statistic": "r = 0.523, p = 4.102e-14",
+    "reliability": null,
+    "justification": "For convergent validity, we used two instruments to assess the participants' attitudes: (1) a feeling thermometer and (2) a generative narrative survey."
+  },
+  {
+    "construct": "attitudes",
+    "normalized_construct": null,
+    "measured_by": "generative narrative survey",
+    "population": "US-based participants",
+    "setting": null,
+    "statistic": "r = 0.523, p = 4.102e-14",
+    "reliability": null,
+    "justification": "For convergent validity, we used two instruments to assess the participants' attitudes: (1) a feeling thermometer and (2) a generative narrative survey."
+  },
+  {
+    "construct": "political views",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "US-based participants",
+    "setting": null,
+    "statistic": "p = 0.0002",
+    "reliability": null,
+    "justification": "The survey required participants to self-report their political views from extremely liberal to extremely conservative on a 7-point Likert scale, with higher scores indicating more conservative views."
+  }
+]

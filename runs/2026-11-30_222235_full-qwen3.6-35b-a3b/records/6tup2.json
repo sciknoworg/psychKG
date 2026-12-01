@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Widespread pain index and symptom severity",
+    "normalized_construct": null,
+    "measured_by": "Patient Self-report Survey for the Assessment of Fibromyalgia",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "online screening form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Volunteers interested in participating first completed an online screening form capturing data on basic demographics (including information on sex, age, and number of years of formal education), medical history, including the Patient Self-report Survey for the Assessment of Fibromyalgia, which provides widespread pain index (WPI; a measure of the extent of widespread pain throughout the body) and symptom severity scale (SSS; a measure of the intensity and impact of various symptoms) [14,62], smoking, and hormonal status (female participants only)."
+  },
+  {
+    "construct": "Socioeconomic status",
+    "normalized_construct": null,
+    "measured_by": "MacArthur 10-step self-anchoring socio-economic status scale",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "online screening form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, self-reported socioeconomic status (SES) was evaluated using the MacArthur 10-step self-anchoring socio-economic status scale [2]. Participants ranked their social standing on the 10-rung ladder, with those at the top frequently described as those who have the most money, the highest amount of schooling, and the jobs that bring the most respect."
+  },
+  {
+    "construct": "Positive and negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive Affect/Negative Affect Scale (PANAS)",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's α ≥ 0.084",
+    "justification": "Positive Affect/Negative Affect Scale (PANAS) [59] was completed to capture current emotional state before completion of the discounting tasks. PANAS is a 20-item measure of self-reported positive (PA), and negative affect (NA) experienced at the present moment. PANAS is characterised by high reliability (Cronbach's α ≥ 0.084) and high convergent validity [17]."
+  },
+  {
+    "construct": "Depression, anxiety, and stress",
+    "normalized_construct": null,
+    "measured_by": "DASS",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha ≥ 0.87",
+    "justification": "[34] is a self-report scale designed to measure the negative emotional states of depression, anxiety and stress. The three scales of the DASS have been shown to have high internal consistency (Cronbach's alpha ≥ 0.87) [5]."
+  },
+  {
+    "construct": "General impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale (BIS)",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's α ≥ 0.79",
+    "justification": "The Barratt Impulsivity Scale (BIS) [42] was used to assess general impulsivity levels. The scale consists of 30 items, broken into three subfactors: (in)attention (the (in)ability to focus on the tasks at hand and cognitive instability); motor (acting on the spur of the moment and perseverance); and non-planning (\"self-control\" and cognitive complexity) impulsivity. Responses are rated on a four-point Likert scale ranging from 1 = rarely/never to 4 = almost always/always."
+  },
+  {
+    "construct": "Central nervous system sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Central Sensitization Inventory (CSI), Part A",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Central Sensitization Inventory (CSI), Part A, [38] identifies key symptoms associated with increased sensitivity of the central nervous system, and quantifies the degree of these symptoms [1]. The Inventory consists of 25 statements related to current health symptoms. Each of these items is measured on a 5-point temporal Likert scale, ranging from never (0) to always (4)."
+  },
+  {
+    "construct": "Current pain intensity",
+    "normalized_construct": null,
+    "measured_by": "11-point Visual Rating Scale",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "CSI Current pain intensity was assessed using an 11-point Visual Rating Scale [46]. The scale was anchored from \"0, no pain at all\" to \"10, worst pain possible\". Ratings were completed twice: directly before completion of the tasks and at the very end of the study."
+  },
+  {
+    "construct": "Willingness to expend effort for larger rewards",
+    "normalized_construct": null,
+    "measured_by": "Effort discounting questionnaire for physical effort",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a version of the effort discounting questionnaire for physical effort [40], modified to allow for individualisation of effort. Participants first indicated what they would deem a hard effort defined as the amount of activity that would be difficult to perform and would either require them to breathe hard during the activity or would result in significant fatigue following the activity (i.e., equivalent to Borg's rate of perceived exertion level 16 [9]). Several examples were provided for participants to choose from (e.g., 'a slow walk (at your own pace) for 1 km' or 'a fast jog for 1 km') and a free text option was available making it possible for participants to indicate their own personal example."
+  },
+  {
+    "construct": "Delay discounting",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "test-retest reliability (correlations) of r = 0.71 across 1 year",
+    "justification": "Delay Discounting: The Monetary Choice Questionnaire (MCQ) [28] was used to evaluate delay discounting. It asks a series of 27 hypothetical forced-choice questions offering a choice between a smaller reward available immediately versus a larger reward at some time in the future, e.g., \"Would you prefer to receive $31 today, or to receive $85 in seven days?\". The dependent variable is the proportion of larger-delayed choices selected (out of 27 questions)."
+  },
+  {
+    "construct": "Depression and anxiety",
+    "normalized_construct": null,
+    "measured_by": "PROMIS depression and anxiety subscales",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "good internal reliability",
+    "justification": "Depression and anxiety over the past 7 days were assessed using the 4-item PROMIS depression and anxiety subscales [12], with items scored on a 5-point Likert scale from \"Never\" (1) to \"Always\" (5), giving a range of scores from 4 to 20, with higher scores reflecting greater depression/anxiety. The scale shows good internal reliability as well as strong convergent validity in chronic pain populations [31]."
+  },
+  {
+    "construct": "Attention to pain",
+    "normalized_construct": null,
+    "measured_by": "Pain Vigilance and Awareness Questionnaire (PVAQ)",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.86",
+    "justification": "The pain vigilance and awareness questionnaire (PVAQ) [39] indexes attention to pain. The PVAQ consists of 16 items. Respondents are asked to consider their behaviour over the last two weeks and to indicate how frequently, on a six-point scale from zero (never) to five (always), each item is a true description of their behaviour. The PVAQ shows good internal consistency (Cronbach's alpha = 0.86) and adequate test-retest reliability (r = 0.80)."
+  },
+  {
+    "construct": "Consequences of pain on life",
+    "normalized_construct": null,
+    "measured_by": "PROMIS Pain Interference instrument Short Form 6b V1.0",
+    "population": "individuals with fibromyalgia and pain-free controls",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "excellent internal consistency, high test-retest reliability",
+    "justification": "PROMIS Pain Interference instrument Short Form 6b V1.0 [4] is a 5-point scale measuring the self-reported consequences of pain on relevant aspects of a person's life and the extent to which pain hinders engagement with social, cognitive, emotional, physical, and recreational activities over a 7-day recall period. The instrument shows excellent internal consistency, high test-retest reliability, and strong construct validity[20]."
+  }
+]

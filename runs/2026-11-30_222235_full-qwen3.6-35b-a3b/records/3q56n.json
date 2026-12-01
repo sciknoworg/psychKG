@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "general trust",
+    "normalized_construct": null,
+    "measured_by": "General Trust Scale",
+    "population": "students enrolled in a social psychology course at a private university in Japan",
+    "setting": "computer",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the General Trust Scale (Yamagishi, 1986)."
+  },
+  {
+    "construct": "altruism and equality parameters",
+    "normalized_construct": null,
+    "measured_by": "Task to Measure SVO Parameters",
+    "population": "students enrolled in a social psychology course at a private university in Japan",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure individual altruism and equality parameters, we used the method outlined by Mizuno & Shimizu (2023). Participants chose their preferred option from two choices regarding the distribution of rewards between themselves and others. Based on their responses, individual values for altruism and equality were calculated."
+  },
+  {
+    "construct": "personal and social orientation",
+    "normalized_construct": null,
+    "measured_by": "Personal and Social Orientation Scale",
+    "population": "students enrolled in a social psychology course at a private university in Japan",
+    "setting": "computer",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first answered the General Trust Scale (Yamagishi, 1986) and the Personal and Social Orientation Scale (Ito, 1993) via the computer."
+  }
+]

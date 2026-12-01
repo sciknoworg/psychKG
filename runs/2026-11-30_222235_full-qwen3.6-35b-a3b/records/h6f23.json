@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "moral choice",
+    "normalized_construct": null,
+    "measured_by": "4CONFiDE moral set",
+    "population": "30 women",
+    "setting": "fMRI study",
+    "statistic": "z = 10.08, p < 0.001",
+    "reliability": null,
+    "justification": "The main dependent variable was the type of moral choice made, which could be utilitarian, if participants decided to execute harmful actions in order to save people, or deontological, if participants decided not to cause harm, even if the harm is meant for a greater good 19,31 ."
+  },
+  {
+    "construct": "odor perception",
+    "normalized_construct": null,
+    "measured_by": "10-point computerized VAS",
+    "population": "30 women",
+    "setting": "inside the scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptual ratings for odor intensity, pleasantness, and familiarity were collected on a 10-point computerized VAS, ranging from \"not at all\" to \"very much\"."
+  }
+]

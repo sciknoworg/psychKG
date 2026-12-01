@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "severity of moral condemnation",
+    "normalized_construct": null,
+    "measured_by": "moral judgment task",
+    "population": "healthy community members",
+    "setting": "in the scanner",
+    "statistic": "F(1, 48) = 217.778, p < 0.001, pη 2 = 0.819",
+    "reliability": null,
+    "justification": "After reading each story, participants provided two types of moral judgments following prior work 1 , presented in randomized order across trials for each participant: Each question was presented on the screen for 6 s, and participants could provide judgments using a 7-point Likert scale, on which the cursor could be moved using two fingers. Since these two judgments were highly correlated (neutral: r = 0.875, accidental: r = 0.863, attempted: r = 0.889, intentional: r = 0.617), they were averaged to form a single moral judgment per condition, indexing severity of moral condemnation."
+  }
+]

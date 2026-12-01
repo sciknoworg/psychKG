@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 75.5
+    },
+    "record": {
+      "construct": "Resource allocation for voter turnout",
+      "normalized_construct": null,
+      "measured_by": "Volunteer and percentage allocation tasks",
+      "population": "White U.S. citizens",
+      "setting": "university sample",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants also indicated where to send volunteers to boost voter turnout: a predominantly-Black community 1 or a predominantly-Asian community (0), as well as what percentage of time should be spent in each community's get-out-the-vote effort (total percentage needed to equal 100)."
+    }
+  }
+]

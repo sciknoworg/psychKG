@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "trait worry",
+    "normalized_construct": null,
+    "measured_by": "unidimensional Penn State Worry Questionnaire",
+    "population": "Prolific participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .96",
+    "justification": "Trait worry was measured using the unidimensional Penn State Worry Questionnaire (Meyer et al., 1990). Responses were measured on a 5-point Likert scale (1 = Not at all typical of me, 5 = Very typical of me)."
+  },
+  {
+    "construct": "trait anger",
+    "normalized_construct": null,
+    "measured_by": "10-item scale developed by Lerner and Keltner (2001)",
+    "population": "Prolific participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "We measured trait anger using a 10-item scale developed by Lerner and Keltner (2001). This scale has also been used in studies examining risky judgment and decision making (e.g., Lerner & Keltner, 2001;Mayiwar & Björklund, 2021). The scale demonstrated good reliability (α = .87)."
+  },
+  {
+    "construct": "frame preference",
+    "normalized_construct": null,
+    "measured_by": "frame selection task",
+    "population": "Prolific participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each scenario, participants were asked to choose one of two frames to communicate the decision to their manager: framing the decision in terms of its failure (e.g., \"there is a 20% chance of failure\") or in terms of its success (e.g., \"there is an 80% chance of success\"). Next, we asked them to rate their preference for one frame over the other on a 13-point scale (-6 = Strongly prefer Option A, i.e., negative frame, 0 = No preference, 6 = Strongly prefer Option B, i.e., positive frame)."
+  },
+  {
+    "construct": "risk perception",
+    "normalized_construct": null,
+    "measured_by": "seven-point scale",
+    "population": "Prolific participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also told participants that management decided to hire the candidate/invest in the medical treatment and asked them how risky they perceived each decision, again using a seven-point scale."
+  },
+  {
+    "construct": "willingness to recommend",
+    "normalized_construct": null,
+    "measured_by": "seven-point scale",
+    "population": "Prolific participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, we asked them to indicate their willingness to recommend the applicant/treatment on a seven-point scale."
+  }
+]

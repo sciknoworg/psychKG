@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "Lipkus et al.'s (2001) 11-item numeracy scale",
+    "population": "undergraduate students",
+    "setting": "paper and pencil",
+    "statistic": "mean was 9.22 (SD = 1.33, range = 6 - 11, skewness = -0.60)",
+    "reliability": null,
+    "justification": "Two short numeracy scales were also administered to all participants to assess their general skills with number."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "Weller, Dieckmann, Tusler, Mertz, Burns, and Peters' (2013) 8-item abbreviated numeracy scale",
+    "population": "undergraduate students",
+    "setting": "paper and pencil",
+    "statistic": "mean was 5.37 (SD = 1.44, range = 2 - 8, skewness = -0.30)",
+    "reliability": null,
+    "justification": "Two short numeracy scales were also administered to all participants to assess their general skills with number."
+  },
+  {
+    "construct": "probability distortion",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "undergraduate students",
+    "setting": "computer in the laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adult participants were assigned to either a full-range (probabilities from 0-100%), upper-range (50-100%), or lower-range (0-50%) condition, where they indicated certainty equivalents for 176 hypothetical monetary gambles (e.g., \"a 50% chance of $100, otherwise $0\")."
+  }
+]

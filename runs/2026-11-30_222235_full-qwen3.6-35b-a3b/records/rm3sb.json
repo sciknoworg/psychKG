@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "willingness to grant refugee status",
+    "normalized_construct": null,
+    "measured_by": "questionnaire with visual analog scale",
+    "population": "civil servants at the Swedish Migration Agency",
+    "setting": "self-report survey",
+    "statistic": "M = 52.6, SD = 26.6, on the fifth scenario (S5) M = 43.4, SD = 24.1 and on the final scenario (S8) M = 40.7, SD = 22.3",
+    "reliability": null,
+    "justification": "To test this, we administered a questionnaire containing brief presentations of asylum seekers and asked participants to judge how likely they would be to give refugee status to the person."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test",
+    "population": "civil servants at the Swedish Migration Agency",
+    "setting": "self-report survey",
+    "statistic": "23% of participants scored 0, 30% scored 1, 26% scored 2, and 21% scored 3",
+    "reliability": null,
+    "justification": "In the second wave of data collection, an additional 3-item standard Cognitive Reflection Test (Frederick, 2005) was added."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "pre-valuation bias",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion model",
+    "population": "49 participants (age: mean = 22.55, SD = 6.10; 67.3% female)",
+    "setting": "laboratory",
+    "statistic": "OPQQ = 0.88, G(47) = 12.49, K < 0.001",
+    "reliability": null,
+    "justification": "The DDM measure of pre-valuation bias (z) has a strictly negative 95% credible interval in this experiment, indicating an overall pre-valuation bias towards rejection among our participants."
+  },
+  {
+    "construct": "fixed utility bias",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion model",
+    "population": "49 participants (age: mean = 22.55, SD = 6.10; 67.3% female)",
+    "setting": "laboratory",
+    "statistic": "posterior mean around 0",
+    "reliability": null,
+    "justification": "The other drift rate mechanism, the fixed utility bias (mu), has a posterior mean around 0."
+  }
+]

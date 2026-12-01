@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "advice taking",
+    "normalized_construct": null,
+    "measured_by": "Harvey and Fischer's (1997) weight of advice (WOA) index",
+    "population": "university students",
+    "setting": "online using SoSci Survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our main dependent variable was Harvey and Fischer's (1997) weight of advice (WOA) index, which is calculated as the ratio of the distance between participants' final and initial judgments to the distance between ChatGPT's advice and participants' initial judgment."
+  },
+  {
+    "construct": "experience with numerical estimation tasks",
+    "normalized_construct": null,
+    "measured_by": "5point Likert scales",
+    "population": "university students",
+    "setting": "online using SoSci Survey",
+    "statistic": "M = 1.77, SD = 0.91",
+    "reliability": null,
+    "justification": "After entering the study and giving their informed consent to participate, participants were first asked to rate their experience with numerical estimation tasks (M = 1.77, SD = 0.91) and with using ChatGPT (M = 1.61, SD = 1.24) on 5point Likert scales ranging from 0 (\"no experience\") to 4 (\"much experience\")."
+  },
+  {
+    "construct": "experience with using ChatGPT",
+    "normalized_construct": null,
+    "measured_by": "5point Likert scales",
+    "population": "university students",
+    "setting": "online using SoSci Survey",
+    "statistic": "M = 1.61, SD = 1.24",
+    "reliability": null,
+    "justification": "After entering the study and giving their informed consent to participate, participants were first asked to rate their experience with numerical estimation tasks (M = 1.77, SD = 0.91) and with using ChatGPT (M = 1.61, SD = 1.24) on 5point Likert scales ranging from 0 (\"no experience\") to 4 (\"much experience\")."
+  }
+]

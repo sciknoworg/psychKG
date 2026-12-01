@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "simple diffusion model",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied the simple diffusion model (M. Stone, 1960) to estimate the cognitive constructs of interest: drift rate (task ability and effort; v), decision threshold (response caution; a), and non-decision time (encoding and motor time; ter), due to its reliable measurement properties (Lerche & Voss, 2016)."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "simple diffusion model",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied the simple diffusion model (M. Stone, 1960) to estimate the cognitive constructs of interest: drift rate (task ability and effort; v), decision threshold (response caution; a), and non-decision time (encoding and motor time; ter), due to its reliable measurement properties (Lerche & Voss, 2016)."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "simple diffusion model",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied the simple diffusion model (M. Stone, 1960) to estimate the cognitive constructs of interest: drift rate (task ability and effort; v), decision threshold (response caution; a), and non-decision time (encoding and motor time; ter), due to its reliable measurement properties (Lerche & Voss, 2016)."
+  }
+]

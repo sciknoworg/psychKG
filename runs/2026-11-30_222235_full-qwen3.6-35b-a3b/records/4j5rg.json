@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "change-detection task",
+    "population": "174 Prolific workers",
+    "setting": "online sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we estimated individuals' working memory capacity using a well-known change-detection task (Balaban et al., 2019;Luck & Vogel, 1997)."
+  },
+  {
+    "construct": "outcome-irrelevant learning",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning task",
+    "population": "174 individuals",
+    "setting": "online sessions",
+    "statistic": "posterior median =0.09, HDI95% between 0.03 and 0.16; probability of direction (pd) 99.75%; 0% in ROPE (-0.013 -0.013) and Bayes Factor (BF) of 7.66 against the null and of 7.29 against the modified ROPE",
+    "reliability": null,
+    "justification": "Outcome-irrelevant learning was estimated in a reinforcement learning task where only stimulus' visual features predicted reward, but not the response keys used to indicate one's selection."
+  }
+]

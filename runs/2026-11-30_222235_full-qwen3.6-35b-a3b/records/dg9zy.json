@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "average speed of information uptake",
+    "normalized_construct": null,
+    "measured_by": "diffusion decision model",
+    "population": "14 participants",
+    "setting": "color discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each of the DDM's four core parameters corresponds to a specific psychological construct: (i) the drift rate v signifies the average speed of information uptake; (ii) the threshold a serves as a proxy for decision caution; (iii) the relative starting point β represents a priori decision preferences; and (iv) the additional constant τ accounts for the duration of all processes taking place prior and following a decision, such as stimulus encoding or motor action (but see Verdonck et al., 2021)."
+  },
+  {
+    "construct": "decision caution",
+    "normalized_construct": null,
+    "measured_by": "diffusion decision model",
+    "population": "14 participants",
+    "setting": "color discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each of the DDM's four core parameters corresponds to a specific psychological construct: (i) the drift rate v signifies the average speed of information uptake; (ii) the threshold a serves as a proxy for decision caution; (iii) the relative starting point β represents a priori decision preferences; and (iv) the additional constant τ accounts for the duration of all processes taking place prior and following a decision, such as stimulus encoding or motor action (but see Verdonck et al., 2021)."
+  },
+  {
+    "construct": "duration of non-decisional processes",
+    "normalized_construct": null,
+    "measured_by": "diffusion decision model",
+    "population": "14 participants",
+    "setting": "color discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each of the DDM's four core parameters corresponds to a specific psychological construct: (i) the drift rate v signifies the average speed of information uptake; (ii) the threshold a serves as a proxy for decision caution; (iii) the relative starting point β represents a priori decision preferences; and (iv) the additional constant τ accounts for the duration of all processes taking place prior and following a decision, such as stimulus encoding or motor action (but see Verdonck et al., 2021)."
+  }
+]

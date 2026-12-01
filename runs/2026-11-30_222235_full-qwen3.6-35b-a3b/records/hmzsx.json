@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "preferential choice",
+    "normalized_construct": null,
+    "measured_by": "risky choice between three lotteries with two equiprobable outcomes each",
+    "population": "undergraduate psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experimental task was either a risky choice between three lotteries with two equiprobable outcomes each or a perceptual length-discrimination task."
+  },
+  {
+    "construct": "perceptual choice",
+    "normalized_construct": null,
+    "measured_by": "perceptual length-discrimination task",
+    "population": "undergraduate psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experimental task was either a risky choice between three lotteries with two equiprobable outcomes each or a perceptual length-discrimination task."
+  }
+]

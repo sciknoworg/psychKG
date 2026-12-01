@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "looking time",
+    "normalized_construct": null,
+    "measured_by": "self-paced viewing task",
+    "population": "adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The time participants spent exploring the exemplars served as the adult proxy for looking time."
+  },
+  {
+    "construct": "curiosity",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Curiosity condition, participants were asked to rate \"How curious are you about the creature?\" on a 5-point Likert scale."
+  },
+  {
+    "construct": "perceptual complexity",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To check if our complexity manipulation was successful, at the end of the eight blocks, participants were asked to rate the complexity of creatures they encountered on a 7-point Likert scale."
+  },
+  {
+    "construct": "recognition memory",
+    "normalized_construct": null,
+    "measured_by": "forced-choice recognition question",
+    "population": "adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Memory condition, a forced-choice recognition question followed each block (\"Have you seen this creature before?\" showing either a creature presented in the preceding block or a novel creature matched in complexity)."
+  },
+  {
+    "construct": "math performance",
+    "normalized_construct": null,
+    "measured_by": "simple arithmetic question",
+    "population": "adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Math condition, the participants were asked a simple arithmetic question (\"What is 5 + 7?\") in a multiple-choice format."
+  }
+]

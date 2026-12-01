@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "trait emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire",
+    "population": "breast cancer patients",
+    "setting": null,
+    "statistic": "t(111.9) = -2.38, p = .019",
+    "reliability": null,
+    "justification": "In additional to the pre-registered analyses, we also examined trait emotion regulation reported in the Emotion Regulation Questionnaire (ERQ). Consistent with our hypothesis, we found that BMX recipients reported less use of cognitive reappraisal (i.e. the regulation strategy in the task) to regulate emotion in their daily life than non-BMXs, t(111.9) = -2.38, p = .019 ( Figure S4B)."
+  },
+  {
+    "construct": "emotional reactivity",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Task",
+    "population": "breast cancer patients and healthy controls",
+    "setting": "fMRI scanner",
+    "statistic": "r = .24, p = .002",
+    "reliability": null,
+    "justification": "The BC-IAPS differential neural reactivity in the vmPFC and PCC clusters was significantly positively correlated with participants' self-report of BC-IAPS differential reactivity (vmPFC: r = .24, p = .002, Figure 3B; PCC: r = .20, p = .012, Figure 3C), supporting the idea that neural activation in these regions was related to emotional reactivity."
+  },
+  {
+    "construct": "negative emotion",
+    "normalized_construct": null,
+    "measured_by": "1-5 self-report scale",
+    "population": "women with unilateral breast cancer and healthy controls",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Particularly, it the end of a trial, participants selfreported how negative they were feeling at the moment on a scale of 1-5 (1-not at all negative, 3-moderately negative, 5-very much negative) using a response pad."
+  }
+]

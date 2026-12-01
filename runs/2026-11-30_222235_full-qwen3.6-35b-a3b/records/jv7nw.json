@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "speed-accuracy trade-off preference",
+    "normalized_construct": null,
+    "measured_by": "visual perception task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first performed a visual perception task alone, allowing us to estimate their individual drift rates and decision thresholds, the key cognitive determinants of speedaccuracy trade-off preferences."
+  },
+  {
+    "construct": "speed-accuracy trade-off preference",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' behavior was analyzed using the drift-diffusion model (DDM) [46][47][48], which allowed us to estimate participants' decision threshold-that is, how much information they require to make a decision-which directly governs their speed-accuracy trade-off preference (Figure 1b)."
+  },
+  {
+    "construct": "social information weighting",
+    "normalized_construct": null,
+    "measured_by": "social drift-diffusion model (SDDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured how strongly participants weighted the social information they received (i.e., their partner's response) by applying a social DDM [26,27,31] (SDDM; Figure 1c)."
+  },
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The personal drift rate can be interpreted as perceptual sensitivity [49]."
+  }
+]

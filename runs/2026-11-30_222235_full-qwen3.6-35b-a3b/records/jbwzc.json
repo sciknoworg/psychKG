@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "verdict",
+    "normalized_construct": null,
+    "measured_by": "forced-choice binary",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The two dependant measures were verdict (forced-choice binary) and confidence rating (Likert scale)."
+  },
+  {
+    "construct": "confidence in verdict",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the burglary case they were asked to state if they felt the defendant was \"guilty\" or \"not guilty\", state how confident they were in their verdict (using a 5-point Likert scale) and specify which type of evidence they relied on to make the decision phrased as \"Which type of evidence did you rely on most when making your decision?\" (Options: Eyewitness Account, Large Sum of Money Found, Fingerprint Evidence)."
+  },
+  {
+    "construct": "preferred evidence type",
+    "normalized_construct": null,
+    "measured_by": "multiple choice question",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the burglary case they were asked to state if they felt the defendant was \"guilty\" or \"not guilty\", state how confident they were in their verdict (using a 5-point Likert scale) and specify which type of evidence they relied on to make the decision phrased as \"Which type of evidence did you rely on most when making your decision?\" (Options: Eyewitness Account, Large Sum of Money Found, Fingerprint Evidence)."
+  },
+  {
+    "construct": "television viewing habits",
+    "normalized_construct": null,
+    "measured_by": "post-test question",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this, they were asked how often they watched crime-based television shows."
+  },
+  {
+    "construct": "awareness of evidence types",
+    "normalized_construct": null,
+    "measured_by": "post-test question",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were asked to state if they were aware of the concepts of the following type of evidence: DNA, fingerprint analysis, hair fiber analysis, eyewitness testimony and circumstantial evidence."
+  },
+  {
+    "construct": "perceived reliability of evidence",
+    "normalized_construct": null,
+    "measured_by": "post-test question",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on their answers, they were then asked how reliable they felt that type of evidence was."
+  }
+]

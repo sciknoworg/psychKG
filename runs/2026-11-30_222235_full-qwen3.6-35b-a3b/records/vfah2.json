@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "alcohol dependence",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Test (AUDIT)",
+    "population": "healthy social drinkers",
+    "setting": "self-report questionnaire",
+    "statistic": "9.17 (5.65)",
+    "reliability": null,
+    "justification": "The AUDIT, developed by the World Health Organisation (Babor, Higgins-Biddle, Saunders, & Monteiro, 2001) as a brief assessment of alcohol misuse for use in primary care and by researchers, was chosen to asses alcohol dependence."
+  },
+  {
+    "construct": "binge drinking",
+    "normalized_construct": null,
+    "measured_by": "Binge Drinking Scale (BDS)",
+    "population": "healthy social drinkers",
+    "setting": "self-report questionnaire",
+    "statistic": "6.62 (3.86)",
+    "reliability": null,
+    "justification": "Additionally, the BDS was chosen to measure the level of binge drinking amongst the sample."
+  },
+  {
+    "construct": "alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "unit/week questionnaire",
+    "population": "healthy social drinkers",
+    "setting": "self-report questionnaire",
+    "statistic": "17.95 (17.31)",
+    "reliability": null,
+    "justification": "Average alcohol use (units/week) was assessed through a single question 'how many units do you typically consume in a week? Please note you cannot just count each drink as a unit of alcohol."
+  },
+  {
+    "construct": "depression and anxiety",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire for Depression and Anxiety (PHQ-4)",
+    "population": "healthy social drinkers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To be sure this was the case, participants also completed the Patient Health Questionnaire for Depression and Anxiety (PHQ-4; Kroenke, Spitzer, Williams, & Löwe, 2009) as a secondary screening for depression and anxiety"
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "healthy social drinkers",
+    "setting": "self-report questionnaire",
+    "statistic": "Attentional: 17.03 (4.02), Motor: 23.26 (3.56), Nonplanning: 23.21 (4.96)",
+    "reliability": null,
+    "justification": "The BIS-11 was chosen as it has been validated to have good psychometric properties in both research and clinical environments when quantifying the construct of impulsivity."
+  },
+  {
+    "construct": "sensation seeking",
+    "normalized_construct": null,
+    "measured_by": "Arnett Inventory of Sensation Seeking (AISS)",
+    "population": "healthy social drinkers",
+    "setting": "self-report questionnaire",
+    "statistic": "Novelty: 27.69 (3.26), Intensity: 27.69 (3.26)",
+    "reliability": null,
+    "justification": "Likewise, we employed the AISS to measure sensation seeking -an individual tendency closely related to both trait impulsivity and risk-taking (Magid, MacLean, & Colder, 2007)."
+  },
+  {
+    "construct": "implicit impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Stop-Signal computer task (SST)",
+    "population": "healthy social drinkers",
+    "setting": "computer task",
+    "statistic": "Mean RT: 360.66 (95.03), Omission errors: 36.95 (15.92), Commission errors: 3.03 (3.79)",
+    "reliability": null,
+    "justification": "Implicit impulsivity was assessed using a Stop-Signal computer task (SST; Logan, Schachar, & Tannock, 1997)."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "healthy social drinkers",
+    "setting": "computer task",
+    "statistic": "25.17 (13.98)",
+    "reliability": null,
+    "justification": "The Balloon Analogue Risk Task (BART; Lejuez et al., 2002) was used as an assessment of real-world risk taking."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "healthy social drinkers",
+    "setting": "computer task",
+    "statistic": "0.44 (39.06)",
+    "reliability": null,
+    "justification": "Decision making was assessed using the Iowa Gambling Task (IGT; Bechara, Damasio, Damasio, & Anderson, 1994)."
+  },
+  {
+    "construct": "explicit craving",
+    "normalized_construct": null,
+    "measured_by": "Desires for Alcohol Questionnaire (DAQ)",
+    "population": "healthy social drinkers",
+    "setting": "self-report questionnaire",
+    "statistic": "pre: 35.87 (17.16), post: 39.89 (21.68)",
+    "reliability": null,
+    "justification": "Explicit craving was assessed using a 14-item version of the Desires for Alcohol Questionnaire (DAQ; Kramer et al., 2010)."
+  },
+  {
+    "construct": "implicit craving",
+    "normalized_construct": null,
+    "measured_by": "approach-avoidance task (AAT)",
+    "population": "healthy social drinkers",
+    "setting": "computer task",
+    "statistic": "pre: .02 (0.7), post: .03 (.08)",
+    "reliability": null,
+    "justification": "Implicit craving was assessed using an approach-avoidance task (AAT; Rinck & Becker, 2007;Wiers, Rinck, Kordts, Houben, & Strack, 2010; see Fig 1)."
+  },
+  {
+    "construct": "incentive motivation for alcohol",
+    "normalized_construct": null,
+    "measured_by": "progressive ratio schedule task (PRS)",
+    "population": "healthy social drinkers",
+    "setting": "computer task",
+    "statistic": "2.87 (3.61)",
+    "reliability": null,
+    "justification": "Incentive motivation for alcohol was assessed using a progressive ratio schedule task (PRS; Vezina, 2004;Ward, Läck, Morgan, & Roberts, 2006)."
+  },
+  {
+    "construct": "drink enjoyment",
+    "normalized_construct": null,
+    "measured_by": "15-point Likert scale",
+    "population": "healthy social drinkers",
+    "setting": "computer task",
+    "statistic": "9.09 (2.46)",
+    "reliability": null,
+    "justification": "After each drink, participants rated pleasantness on a 15-point Likert scale (1 = 'Very unpleasant': 15 = 'Very pleasant')."
+  }
+]

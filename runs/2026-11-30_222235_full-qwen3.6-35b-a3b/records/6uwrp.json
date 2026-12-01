@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Socioeconomic Status",
+    "normalized_construct": null,
+    "measured_by": "questionnaire regarding economic status, education, and the difficulty of acquiring basic needs",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The accompanying primary caregiver was interviewed in a separate room and asked to complete a questionnaire regarding economic status, education, and the difficulty of acquiring basic needs such as food, healthcare, and housing (Bornstein et al., 2003)."
+  },
+  {
+    "construct": "Pubertal development and body-mass index",
+    "normalized_construct": null,
+    "measured_by": "pubertal development scale",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adolescents had their height and weight measured and completed a pubertal development scale (Carskadon and Acebo, 1993) to measure body-mass index (BMI) and physical changes with age at each wave."
+  },
+  {
+    "construct": "Risk for future adverse outcomes and future violence proneness",
+    "normalized_construct": null,
+    "measured_by": "revised Drug Use Screening Inventory",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk for future adverse outcomes (i.e., substance abuse, mood disorders, delinquent behavior) and future violence proneness was measured with the revised Drug Use Screening Inventory (DUSI-R; 153 items) in waves one through three (Tarter et al., 1994)."
+  },
+  {
+    "construct": "verbal and performance IQ",
+    "normalized_construct": null,
+    "measured_by": "Kaufman Brief Intelligence Test",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants were also assessed for verbal and performance IQ using the Kaufman Brief Intelligence Test (KBIT), (Kaufman, 2004)."
+  },
+  {
+    "construct": "appetitive and avoidant behavioral tendencies",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition System/Behavioral Activation System Scale",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, adolescents completed The Behavioral Inhibition System/Behavioral Activation System (BIS/BAS) Scale to provide a measure of appetitive and avoidant behavioral tendencies (Carver and White, 1994)."
+  },
+  {
+    "construct": "impulsivity and inhibitory control of reflexive actions",
+    "normalized_construct": null,
+    "measured_by": "Continuous Performance Task",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The continuous performance task was used to measure impulsivity and inhibitory control of reflexive actions (Horn et al., 2003)."
+  },
+  {
+    "construct": "propensity of risk-taking and gambling strategies",
+    "normalized_construct": null,
+    "measured_by": "Wheel of Fortune task",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A modified version of the Wheel of Fortune (WOF) task was administered to test propensity of risk-taking and gambling strategies (Ernst et al., 2004)."
+  },
+  {
+    "construct": "emotional face recognition",
+    "normalized_construct": null,
+    "measured_by": "Emotional Face Recognition Task",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Emotional Face Recognition and Temporal Discounting tasks were completed outside of the scanner on a laptop in a private behavioral testing room in the first three waves. The Facial Emotion Recognition Task was administered with E-Prime 1.2."
+  },
+  {
+    "construct": "reward discounting preference",
+    "normalized_construct": null,
+    "measured_by": "Temporal Delay Discounting Task",
+    "population": "early adolescent youth",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Individual preference between small, immediate vs. large, delayed rewards was tested by offering participants a forced choice between two options: \"Would you rather have $X now or $X + Y in Z days?\""
+  }
+]

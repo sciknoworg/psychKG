@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "NEO-FFI",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "NEO-FFI 28,29 -a self-report questionnaire in which an individual rates how well each of the 60-items describes his/her behaviors, feelings, experiences and beliefs. In combination, these ratings indicate the degree to which the individual exhibits each of these 5 personality traits: extraversion, neuroticism, openness, conscientiousness, and agreeableness."
+  },
+  {
+    "construct": "implicit associations between self-identity and pro-sociality",
+    "normalized_construct": null,
+    "measured_by": "Pro-social Implicit Association Task (IAT)",
+    "population": null,
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pro-social Implicit Association Task (IAT): a version of the standard implicit association test 8 that assesses implicit associations between self-identity (ME/THEY words) and pro-sociality (SERVICE/PROFIT words)."
+  },
+  {
+    "construct": "evaluative implicit associations with different races",
+    "normalized_construct": null,
+    "measured_by": "Multi-race Affective Misattribution Procedure (AMP)",
+    "population": null,
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Multi-race Affective Misattribution Procedure (AMP): this adaptation of the Multi-race Affect Misattribution Procedure 10 assesses evaluative (PLEASANT/UNPLEASANT) implicit associations with different races (Asian, Black, and White)."
+  },
+  {
+    "construct": "cooperation and self-interest and group cohesion",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": null,
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Public Goods Game 13 : a standard task from behavioral economics that assesses the tension between self-interest and group cohesion in an anonymous group fund-sharing scenario."
+  }
+]

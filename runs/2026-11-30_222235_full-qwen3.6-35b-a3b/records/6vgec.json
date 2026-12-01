@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "solidarity",
+    "normalized_construct": null,
+    "measured_by": "10-item Likert scale",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a 10-item Likert scale, we asked participants if they agreed with the statement \"I do not care about how much money I have; what concerns me is that there are people who have less (more, for envy) money than I have\"."
+  },
+  {
+    "construct": "envy",
+    "normalized_construct": null,
+    "measured_by": "10-item Likert scale",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a 10-item Likert scale, we asked participants if they agreed with the statement \"I do not care about how much money I have; what concerns me is that there are people who have less (more, for envy) money than I have\"."
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Prisoner's Dilemma Game",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": "p = 0.024",
+    "reliability": null,
+    "justification": "To check the external validity of the procedure, we ran a framed Prisoner's Dilemma experiment."
+  }
+]

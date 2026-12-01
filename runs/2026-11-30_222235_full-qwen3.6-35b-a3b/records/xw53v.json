@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "digit span test (forward and backward)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Working memory was assessed with the digit span test (forward and backward) (Wechsler, 1997), verbal intelligence was assessed with the Spot-A-Word test (Lindenberger, Mayr, & Kliegl, 1993), processing speed was assessed with the Identical Pictures test (Lindenberger et al., 1993) and need for cognition was assessed with the German Need for Cognition short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994)."
+  },
+  {
+    "construct": "verbal intelligence",
+    "normalized_construct": null,
+    "measured_by": "Spot-A-Word test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Working memory was assessed with the digit span test (forward and backward) (Wechsler, 1997), verbal intelligence was assessed with the Spot-A-Word test (Lindenberger, Mayr, & Kliegl, 1993), processing speed was assessed with the Identical Pictures test (Lindenberger et al., 1993) and need for cognition was assessed with the German Need for Cognition short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994)."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Identical Pictures test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Working memory was assessed with the digit span test (forward and backward) (Wechsler, 1997), verbal intelligence was assessed with the Spot-A-Word test (Lindenberger, Mayr, & Kliegl, 1993), processing speed was assessed with the Identical Pictures test (Lindenberger et al., 1993) and need for cognition was assessed with the German Need for Cognition short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994)."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "German Need for Cognition short-scale",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Working memory was assessed with the digit span test (forward and backward) (Wechsler, 1997), verbal intelligence was assessed with the Spot-A-Word test (Lindenberger, Mayr, & Kliegl, 1993), processing speed was assessed with the Identical Pictures test (Lindenberger et al., 1993) and need for cognition was assessed with the German Need for Cognition short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994)."
+  },
+  {
+    "construct": "cognitive impairment",
+    "normalized_construct": null,
+    "measured_by": "Montreal Cognitive Assessment",
+    "population": "older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data from 17 older adults were excluded because of sub-threshold performance in a dementia screening test (Montreal Cognitive Assessment with a threshold of 26 points; Nasreddine et al., 2005)."
+  },
+  {
+    "construct": "model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "sequential decision-making task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this cross-sectional study, we tested younger and older adults in a sequential decision-making task that dissociates model-free and model-based strategies."
+  }
+]

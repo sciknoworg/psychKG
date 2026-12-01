@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "clinical input, holistic input, clinical collaboration, pathology, radiology and management plan",
+    "normalized_construct": null,
+    "measured_by": "MODe-Lite",
+    "population": "44 tumor boards members",
+    "setting": "video recorded tumor boards",
+    "statistic": null,
+    "reliability": "The Cronbach's Alpha, measuring how closely related each set of MODe items is as a domain of MODe-Lite, was good for pathology, radiology, and management plan, and somewhat weaker for the clinical, holistic inputs and clinical collaboration warranting further testing on a larger sample.",
+    "justification": "A final set of 6 domains, measuring clinical input, holistic input, clinical collaboration, pathology, radiology and management plan were integrated into MODe-Lite."
+  },
+  {
+    "construct": "case complexity",
+    "normalized_construct": null,
+    "measured_by": "Measure of case-Discussion Complexity (MeDiC)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, the aim was also to externally validate MODe-Lite against case complexity as measured by the previously validated Measure of case-Discussion Complexity (MeDiC)."
+  }
+]

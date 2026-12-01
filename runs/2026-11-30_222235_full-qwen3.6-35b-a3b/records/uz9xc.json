@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "eating disorder symptoms",
+    "normalized_construct": null,
+    "measured_by": "Eating Disorder Examination Questionnaire (EDE-Q)",
+    "population": "disordered eaters and typical eaters",
+    "setting": "online screener",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The screener included the EDE Questionnaire (EDE-Q; , which asked participants to rate the frequency of eating disorder symptoms and behaviors from 0 ('No days') to 6 ('Every day') as well as selfreports of eating-related and non-eating-related psychiatric disorders."
+  },
+  {
+    "construct": "binge-eating behavior",
+    "normalized_construct": null,
+    "measured_by": "Eating Attitudes Test (EAT-26)",
+    "population": "disordered eaters",
+    "setting": "self-report questionnaire",
+    "statistic": "Β = -0.25, z = -3.40, p < 0.001",
+    "reliability": null,
+    "justification": "Specifically, we found that greater binge-eating behavior in DE participants (reported in the last 6 months; EAT-26 questionnaire: , predicted less of a post-arousal change in learning bias (Β = -0.25, z = -3.40, p < 0.001; Figure 4A)."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "reward-learning task",
+    "population": "typical eaters and disordered eaters",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether food biases influence reward learning and decision-making, we designed a novel reward learning paradigm ( Figure 1A)."
+  },
+  {
+    "construct": "alertness",
+    "normalized_construct": null,
+    "measured_by": "self-report Likert scale",
+    "population": "typical eaters and disordered eaters",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Throughout the learning task, participants rated their current state on four measures: arousal (denoted as 'alertness' to avoid semantic confusion or a specific positive/negative valence), happiness, hunger, and thirst on Likert scales ranging from 1 through 6."
+  },
+  {
+    "construct": "depression, anxiety, and stress",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety, and Stress Scale-21 (DASS-21)",
+    "population": "disordered eaters and typical eaters",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "social anxiety",
+    "normalized_construct": null,
+    "measured_by": "Liebowitz Social Anxiety Scale (LSAS)",
+    "population": "disordered eaters and typical eaters",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "obsessive-compulsive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Obsessive-Compulsive Inventory (OCI)",
+    "population": "disordered eaters and typical eaters",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "behavioral inhibition and activation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Activation and Behavioral Inhibition Scale (BIS/BAS)",
+    "population": "disordered eaters and typical eaters",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "pleasure",
+    "normalized_construct": null,
+    "measured_by": "Snaith-Hamilton-Pleasure Scale (SHAPS)",
+    "population": "disordered eaters and typical eaters",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  }
+]
