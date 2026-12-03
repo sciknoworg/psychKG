@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": "324 participants recruited via Prolific",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After story reading, all participants were asked to recall the story in as much as detail as possible, by typing in a customized text box (see Methods)."
+  },
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "multiple-choice recognition test",
+    "population": "324 participants recruited via Prolific",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the Romance story only, a multiple-choice recognition test was administered after free recall."
+  },
+  {
+    "construct": "semantic centrality",
+    "normalized_construct": null,
+    "measured_by": "Universal Sentence Encoder",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For semantic narrative network analysis, each event was converted into an embedding vector using the Universal Sentence Encoder (USE 40 ). Semantic centrality, a measure of how strongly interconnected a given event was with other events in the narrative via shared meaning, was calculated for each event by averaging its embedding cosine similarity with all other events in the story path."
+  },
+  {
+    "construct": "causal centrality",
+    "normalized_construct": null,
+    "measured_by": "human raters",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For causal narrative network analysis, independent human raters judged which pairs of events were causally linked in a given story path (Adventure: 1 rater per path; Romance: average of 3 raters per path; see Methods). Causal centrality, a measure of an event's causal connectedness to other events within a narrative, was calculated for each event by averaging across its causal connections with all other events in the story path."
+  },
+  {
+    "construct": "neighbor encoding effect",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined whether recall performance for a given event could be predicted by whether its neighboring events at encoding were recalled, which we term the \"neighbor encoding effect\". First, for each participant and for each event, we calculated the average of the recall scores for the immediately previous and next events at encoding (the neighbors); for the first and last event, there were neighbors on only one side, and thus these entries consisted merely of recall performance for the next and previous event, respectively."
+  },
+  {
+    "construct": "temporal violation rate",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine temporal order effects during recall in our data, we calculated the temporal violation rate as the frequency with which each participant recalled events out of order. For each participant, recall was divided into segments (brief sentences). We counted the number of times that a recall segment referred to an event that occurred earlier in the story than the events referred to by the previous recall segment; this was then divided by the participant's total number of recall segments."
+  },
+  {
+    "construct": "memory divergence",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each Free participant's memory divergence score was calculated as one minus the Pearson correlation between their recall performance vector and the group averaged recall performance vector. In other words, the more different their memory performance vector was from the group average, the higher their memory divergence score."
+  },
+  {
+    "construct": "inter-participant memory similarity",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the memory similarity across participants, we computed the inter-participant correlation (ISC), i.e., the Pearson correlation between each pair of participants' recall performance vectors, i.e., \"Recall ISC\"."
+  },
+  {
+    "construct": "inter-participant choice similarity",
+    "normalized_construct": null,
+    "measured_by": "choose-your-own-adventure stories",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The option that was selected (1 or 2) at each of the 15 choice-points in the shared story sections was extracted for each Free and Yoked participant (Passive participants made no choices), composing a vector of choice selections. To assess the choice similarity across participants, we computed the interparticipant (Pearson) correlation between each pair of participants' choice selection vectors, i.e., \"Choice ISC\"."
+  }
+]

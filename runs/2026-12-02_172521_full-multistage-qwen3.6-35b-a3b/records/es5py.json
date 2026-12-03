@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "50 non-patient adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants responded to the question, \"How much do you like this item?\" using a horizontal slider scale to indicate their value rating for the item (from \"I hate it!\" to \"I love it!\", with \"I don't care.\" at the center of the scale)."
+  },
+  {
+    "construct": "certainty",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "50 non-patient adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question, \"What degree of certainty do you have?\" by expanding a solid bar symmetrically around the cursor of the slider scale to indicate their uncertainty about the value rating they had just provided."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "50 non-patient adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question, \"Are you sure about your choice?\" using a horizontal slider scale (from \"Not at all\" to \"Absolutely\"). This provided a subjective measure of choice confidence."
+  },
+  {
+    "construct": "mental effort",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "50 non-patient adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants responded to the question, \"To what extent did you think about this choice?\" using a horizontal slider scale (from \"Not at all\" to \"Really a lot\"). This provided a subjective measure of mental effort expenditure to supplement the objective effort proxy of response time."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "Choice",
+    "population": "50 non-patient adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistency refers to choices that are congruent with preferences inferred from pre-choice value ratings."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Choice",
+    "population": "50 non-patient adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Third, we tested how response time (RT) related to dVa."
+  },
+  {
+    "construct": "value refinement",
+    "normalized_construct": null,
+    "measured_by": "Rating",
+    "population": "50 non-patient adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we tested how value refinement related to dVa. Value refinement refers to how value estimates change from pre-to post-choice ratings and is thought to relate to mental effort and information processing during choice deliberation (Lee & Daunizeau, 2020."
+  },
+  {
+    "construct": "spreading of alternatives",
+    "normalized_construct": null,
+    "measured_by": "Rating",
+    "population": "50 non-patient adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we examined the spreading of alternatives (SoA; (Brehm, 1956)), which is the post-minus prechoice value difference between the chosen and unchosen options (here we averaged the values of the two unchosen options in each triplet)."
+  }
+]

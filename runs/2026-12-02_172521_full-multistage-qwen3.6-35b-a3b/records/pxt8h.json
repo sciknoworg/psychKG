@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Preference for algorithm decision-making",
+    "normalized_construct": null,
+    "measured_by": "1 to 5 scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants answered the question on a 1 (\"Definitely the hospital where the human doctor makes triage decisions\") to 5 (\"Definitely the hospital where an AI-based algorithm makes triage decisions\") scale (see Longoni et al., 2019, for a similar measurement) 3 ."
+  },
+  {
+    "construct": "SES",
+    "normalized_construct": null,
+    "measured_by": "MacArthur subjective SES scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first completed the MacArthur subjective SES scale (Adler et al., 2000), which is an established measure of SES widely used in social psychology (e.g., Dubois et al., 2015;Piff et al., 2012)."
+  },
+  {
+    "construct": "Authority",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .73",
+    "justification": "After the threat of inequality manipulation participants answered three items measuring how they perceive the authority of doctors, modified from the Moral Foundations Questionnaire (Graham et al., 2011) on a 1 (Strongly disagree) to 5 (Strongly agree) scale: \"Respect for the authority of doctors is something all kids should learn,\" \"I am completely comfortable submitting to the authority of doctors,\" and \"As a patient, if I disagree with a doctor's orders, I should still obey anyway because that is my duty,\" Cronbach's α = .73."
+  }
+]

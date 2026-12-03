@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "behavioral trust",
+    "normalized_construct": null,
+    "measured_by": "Weight on Advice (WoA)",
+    "population": "171 participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we measure participants' Weight on Advice (WoA), which tells us how much an individual relies on the AI's advice."
+  },
+  {
+    "construct": "self-reported trust",
+    "normalized_construct": null,
+    "measured_by": "single-question item asking participants to indicate their current level of trust in the AI system",
+    "population": "171 participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We ask participants to indicate their level of trust after every legal case. This is done with a single-question item asking participants to indicate their current level of trust in the AI system (1 = no trust at all, 10 = full trust)."
+  },
+  {
+    "construct": "law expertise",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert scale",
+    "population": "171 participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We ask participants to indicate their level of law expertise (10-point Likert scale: 1 = no expertise at all; 10 = very high)."
+  },
+  {
+    "construct": "prosocialness",
+    "normalized_construct": null,
+    "measured_by": "Prosocial Behavioral Intentions Scale",
+    "population": "171 participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": "α = .81",
+    "justification": "Following the assumption that personality traits affect trust behavior, as done before [62], we propose to measure whether prosocialness influences trust in AI, we apply the Prosocial Behavioral Intentions Scale [4] ( = .81)."
+  },
+  {
+    "construct": "affinity for technology",
+    "normalized_construct": null,
+    "measured_by": "Affinity for Technology Interaction Short Scale (ATI-S)",
+    "population": "171 participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "Finally, we ask study participants to indicate their affinity for technology, using the 4-item Affinity for Technology Interaction Short Scale (ATI-S, = .87) from Wessel et al. [70]."
+  },
+  {
+    "construct": "perceived level of intelligence of the AI system",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert scale",
+    "population": "171 participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Testing whether manipulations of the conditions were recognized, we asked participants to estimate system intelligence (based on the different explanations) and system accuracy of the AI system on a 10-point Likert scale."
+  },
+  {
+    "construct": "perceived level of accuracy of the AI system",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert scale",
+    "population": "171 participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Testing whether manipulations of the conditions were recognized, we asked participants to estimate system intelligence (based on the different explanations) and system accuracy of the AI system on a 10-point Likert scale."
+  }
+]

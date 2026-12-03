@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Loyalty",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire (MFQ)",
+    "population": "398 Remain supporting participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .68",
+    "justification": "398 Remain supporting participants 6 undertook an abbreviated 7 Moral Foundations Questionnaire (MFQ) and received MFT-based arguments tailored to the foundations of Loyalty and Fairness."
+  },
+  {
+    "construct": "Fairness",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire (MFQ)",
+    "population": "398 Remain supporting participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .60",
+    "justification": "398 Remain supporting participants 6 undertook an abbreviated 7 Moral Foundations Questionnaire (MFQ) and received MFT-based arguments tailored to the foundations of Loyalty and Fairness."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "BFI",
+    "population": "395 Remain supporting participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "Both MFQ and BFI were shortened such that participants only answered the questions pertaining to Loyalty (α = .68) and Fairness (α = .60) and Conscientiousness (α = .84) and Openness, (α = .81) respectively."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "BFI",
+    "population": "395 Remain supporting participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .81",
+    "justification": "Both MFQ and BFI were shortened such that participants only answered the questions pertaining to Loyalty (α = .68) and Fairness (α = .60) and Conscientiousness (α = .84) and Openness, (α = .81) respectively."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "expected performance",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "cognitive psychologists",
+    "setting": "survey",
+    "statistic": "Bayes Factor > 100, 95% credible interval = (-0.85, -0.50)",
+    "reliability": null,
+    "justification": "Expected performance was measured by asking respondents to indicate how they expected participants to perform on the task on a 7-point scale ranging from \"extremely poorly\" to \"extremely well\"."
+  },
+  {
+    "construct": "expected response caution",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "cognitive psychologists",
+    "setting": "survey",
+    "statistic": "BF > 100, CI = (-0.80, -0.41)",
+    "reliability": null,
+    "justification": "Expected caution was measured by asking respondents to indicate how cautiously they expected the hypothetical participants to respond, with low caution meaning sacrificing accuracy in order to respond quickly and high caution meaning sacrificing speed in order to respond accurately."
+  },
+  {
+    "construct": "efficiency of information processing",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator (LBA) model",
+    "population": "local, credit, local, paid, and online, paid participants",
+    "setting": "computational modeling",
+    "statistic": "none of the Bayes Factors for these comparisons were greater than one",
+    "reliability": null,
+    "justification": "The difference in the rates of evidence accumulation for the correct and incorrect response alternatives captures the efficiency of information processing."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator (LBA) model",
+    "population": "local, credit, local, paid, and online, paid participants",
+    "setting": "computational modeling",
+    "statistic": "strong evidence for the predicted difference in response caution between local, credit and local, paid participants in the brightness discrimination task",
+    "reliability": null,
+    "justification": "The response threshold quantifies the degree of caution. Higher threshold reflect more caution as they require more evidence before a decision is made."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Linear Ballistic Accumulator (LBA) model",
+    "population": "local, credit, local, paid, and online, paid participants",
+    "setting": "computational modeling",
+    "statistic": "moderate evidence we found for a difference between local, paid and online, paid participants in the motion discrimination task",
+    "reliability": null,
+    "justification": "The LBA also includes a non-decision time parameter (t 0 ) that captures the component of the response time attributable to processes other than the decision process (e.g., encoding the stimulus and manually executing the response)."
+  },
+  {
+    "construct": "task focus",
+    "normalized_construct": null,
+    "measured_by": "mixture modeling approach",
+    "population": "local, credit, local, paid, and online, paid participants",
+    "setting": "computational modeling",
+    "statistic": "extreme evidence for a difference in guessing rates among online, paid participants compared to each of the other groups in the motion discrimination task",
+    "reliability": null,
+    "justification": "In other words, p guess quantifies the (in)consistency in task focus for each participant."
+  }
+]

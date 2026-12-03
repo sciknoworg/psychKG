@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Eating attitudes",
+    "normalized_construct": null,
+    "measured_by": "Eating Attitudes Test (EAT-26)",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online questionnaire",
+    "statistic": "M ED =34.33, M HC =3.13",
+    "reliability": null,
+    "justification": "In the first stage, prospective participants completed the Eating Attitudes Test (EAT-26;Garner et al., 1982), where higher scores indicate greater concerns about eating."
+  },
+  {
+    "construct": "Appearance anxiety",
+    "normalized_construct": null,
+    "measured_by": "Appearance Anxiety Inventory (AAI)",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online questionnaire",
+    "statistic": "M ED =22.56, SD ED =8.28, M HC =8.29, SD HC =6.43, t=9.7, p<0.001",
+    "reliability": null,
+    "justification": "These included the EAT-26 (Garner et al., 1982), Eating Disorder Examination Questionnaire (EDE-Q) (Fairburn & Beglin, 2008), Appearance Anxiety Inventory (AAI) (Veale et al., 2014), Clinical Impairment Assessment (CIA) (Bohn & Fairburn, 2008), State-Trait Anxiety Inventory (STAI) (Spielberger, 1983), Beck Depression Inventory (BDI-II) (Beck et al., 1996), Intolerance for Uncertainty Scale (IUS) (Buhr & Dugas, 2002), and the Obsessive-Compulsive Inventory (OCI) (Foa et al., 2002)."
+  },
+  {
+    "construct": "Clinical impairment",
+    "normalized_construct": null,
+    "measured_by": "Clinical Impairment Assessment (CIA)",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These included the EAT-26 (Garner et al., 1982), Eating Disorder Examination Questionnaire (EDE-Q) (Fairburn & Beglin, 2008), Appearance Anxiety Inventory (AAI) (Veale et al., 2014), Clinical Impairment Assessment (CIA) (Bohn & Fairburn, 2008), State-Trait Anxiety Inventory (STAI) (Spielberger, 1983), Beck Depression Inventory (BDI-II) (Beck et al., 1996), Intolerance for Uncertainty Scale (IUS) (Buhr & Dugas, 2002), and the Obsessive-Compulsive Inventory (OCI) (Foa et al., 2002)."
+  },
+  {
+    "construct": "Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online questionnaire",
+    "statistic": "M ED =55.35, SD ED =9.45, M HC =41.68, SD HC =11.51, t=6.65, p<0.001",
+    "reliability": null,
+    "justification": "These included the EAT-26 (Garner et al., 1982), Eating Disorder Examination Questionnaire (EDE-Q) (Fairburn & Beglin, 2008), Appearance Anxiety Inventory (AAI) (Veale et al., 2014), Clinical Impairment Assessment (CIA) (Bohn & Fairburn, 2008), State-Trait Anxiety Inventory (STAI) (Spielberger, 1983), Beck Depression Inventory (BDI-II) (Beck et al., 1996), Intolerance for Uncertainty Scale (IUS) (Buhr & Dugas, 2002), and the Obsessive-Compulsive Inventory (OCI) (Foa et al., 2002)."
+  },
+  {
+    "construct": "Depression",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory (BDI-II)",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online questionnaire",
+    "statistic": "M ED =18.44, SD ED =8.9, M HC =7.09, SD HC =7.19, t=7.07, p<0.001",
+    "reliability": null,
+    "justification": "These included the EAT-26 (Garner et al., 1982), Eating Disorder Examination Questionnaire (EDE-Q) (Fairburn & Beglin, 2008), Appearance Anxiety Inventory (AAI) (Veale et al., 2014), Clinical Impairment Assessment (CIA) (Bohn & Fairburn, 2008), State-Trait Anxiety Inventory (STAI) (Spielberger, 1983), Beck Depression Inventory (BDI-II) (Beck et al., 1996), Intolerance for Uncertainty Scale (IUS) (Buhr & Dugas, 2002), and the Obsessive-Compulsive Inventory (OCI) (Foa et al., 2002)."
+  },
+  {
+    "construct": "Intolerance for uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance for Uncertainty Scale (IUS)",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online questionnaire",
+    "statistic": "M ED =62.54, SD ED =16.26, M HC =47.39, SD HC =14.98, t=4.91, p<0.001",
+    "reliability": null,
+    "justification": "These included the EAT-26 (Garner et al., 1982), Eating Disorder Examination Questionnaire (EDE-Q) (Fairburn & Beglin, 2008), Appearance Anxiety Inventory (AAI) (Veale et al., 2014), Clinical Impairment Assessment (CIA) (Bohn & Fairburn, 2008), State-Trait Anxiety Inventory (STAI) (Spielberger, 1983), Beck Depression Inventory (BDI-II) (Beck et al., 1996), Intolerance for Uncertainty Scale (IUS) (Buhr & Dugas, 2002), and the Obsessive-Compulsive Inventory (OCI) (Foa et al., 2002)."
+  },
+  {
+    "construct": "Obsessive-compulsive tendencies",
+    "normalized_construct": null,
+    "measured_by": "Obsessive-Compulsive Inventory (OCI)",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online questionnaire",
+    "statistic": "M ED =23.38, SD ED =12.77, M HC =10.27, SD HC =9.16, t=5.92, p<0.001",
+    "reliability": null,
+    "justification": "These included the EAT-26 (Garner et al., 1982), Eating Disorder Examination Questionnaire (EDE-Q) (Fairburn & Beglin, 2008), Appearance Anxiety Inventory (AAI) (Veale et al., 2014), Clinical Impairment Assessment (CIA) (Bohn & Fairburn, 2008), State-Trait Anxiety Inventory (STAI) (Spielberger, 1983), Beck Depression Inventory (BDI-II) (Beck et al., 1996), Intolerance for Uncertainty Scale (IUS) (Buhr & Dugas, 2002), and the Obsessive-Compulsive Inventory (OCI) (Foa et al., 2002)."
+  },
+  {
+    "construct": "Response vigour",
+    "normalized_construct": null,
+    "measured_by": "Foraging task",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online decision task",
+    "statistic": "B ED-HC =-3.15e-04, SEM=4.92e-05, z ratio =6.406, p<.0001",
+    "reliability": null,
+    "justification": "This increase in motor vigour correlated with the severity of eating disorder symptoms and total rewards earned."
+  },
+  {
+    "construct": "Patch residence time",
+    "normalized_construct": null,
+    "measured_by": "Foraging task",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online decision task",
+    "statistic": "M ED =13.17s, SD ED =5.07, M HC =13.72s, SD HC =4.94, X 2 (1, N=104)=0. 51, p=0.475",
+    "reliability": null,
+    "justification": "Behavioural persistence was measured as the number of seconds spent exploiting each option."
+  },
+  {
+    "construct": "Decision threshold",
+    "normalized_construct": null,
+    "measured_by": "Foraging task",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online decision task",
+    "statistic": "M ED =37.40 points, SD ED =12.09, M HC =37.83 points, SD HC =13.96, X 2 (1, N=104)=0.001, p=0.973",
+    "reliability": null,
+    "justification": "Decision thresholds were measured when deciding to move on, as the counterfactual reward that would have been received for an exploit action."
+  },
+  {
+    "construct": "Reward earned",
+    "normalized_construct": null,
+    "measured_by": "Foraging task",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online decision task",
+    "statistic": "R ED =44058, R HC =42530, X 2 (1, N =104) = 2.03, p=0.15",
+    "reliability": null,
+    "justification": "After an exploit decision, reward feedback appeared showing the number of gold medallions earned."
+  },
+  {
+    "construct": "Restrictive eating symptoms",
+    "normalized_construct": null,
+    "measured_by": "Eating Attitudes Test (EAT-26)",
+    "population": "104 adults recruited online (48 ED, 56 HC)",
+    "setting": "online questionnaire",
+    "statistic": "mean=34.33",
+    "reliability": null,
+    "justification": "Participants were separated into groups based on scores from the Eating Attitudes Test (EAT-26) (Garner et al., 1982), where higher scores indicate greater concerns about eating."
+  }
+]

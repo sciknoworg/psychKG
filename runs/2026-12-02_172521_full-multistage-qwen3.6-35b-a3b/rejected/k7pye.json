@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 79.6
+    },
+    "record": {
+      "construct": "risky choice",
+      "normalized_construct": null,
+      "measured_by": "choice task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "In the choice phase of the experiment, participants had 8 blocks. Participants saw two lotteries, one to the left and one to the right of the browser. To choose either of the lotteries, participants were recommended to use the keyboard and pressed <F> for the left and <J> for the right lottery."
+    }
+  }
+]

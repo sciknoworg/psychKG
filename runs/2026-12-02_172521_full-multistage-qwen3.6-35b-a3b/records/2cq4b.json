@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "verbal and performance IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scales of Intelligence (WASI-2)",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For inclusion in the dataset, children had to have normal or corrected-to-normal visual acuity (measured using a Snellen acuity chart) and verbal and performance IQ scores above 70 (measured using the Wechsler Abbreviated Scales of Intelligence [WASI-2]; Wechsler 2011)."
+  },
+  {
+    "construct": "social communication",
+    "normalized_construct": null,
+    "measured_by": "Social Communication Questionnaire (SCQ)",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parents of all children were asked to complete the Social Communication Questionnaire (SCQ; Rutter et al., 2003)."
+  },
+  {
+    "construct": "autism symptoms",
+    "normalized_construct": null,
+    "measured_by": "Autism Diagnostic Observation Schedule (ADOS-2)",
+    "population": "autistic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, autistic children were assessed with the Autism Diagnostic Observation Schedule (ADOS-2; Lord et al., 2012), to quantify autism symptoms."
+  },
+  {
+    "construct": "literacy",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Individual Achievement Test (WIAT-III) spelling subtest",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The standard scores from the Wechsler Individual Achievement Test (WIAT-III; Wechsler, 2017) spelling subtest and the Test of Word Reading Efficiency (TOWRE-2;Torgesen, et al., 2012) Phonemic Decoding Efficiency (PDE) subtest were averaged to form a literacy composite score."
+  },
+  {
+    "construct": "literacy",
+    "normalized_construct": null,
+    "measured_by": "Test of Word Reading Efficiency (TOWRE-2) Phonemic Decoding Efficiency (PDE) subtest",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The standard scores from the Wechsler Individual Achievement Test (WIAT-III; Wechsler, 2017) spelling subtest and the Test of Word Reading Efficiency (TOWRE-2;Torgesen, et al., 2012) Phonemic Decoding Efficiency (PDE) subtest were averaged to form a literacy composite score."
+  },
+  {
+    "construct": "N2 peak amplitude",
+    "normalized_construct": null,
+    "measured_by": "high-density EEG",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we assessed group differences in N2 peak amplitude (previously proposed as a marker of motion-specific processing) in typically developing (n = 57), autistic (n = 29) and dyslexic children (n = 44) aged 6 to 14 years, in two global motion tasks. High-density EEG data were collected while children judged the direction of global motion stimuli as quickly and accurately as possible, following a period of random motion."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "motion coherence task",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We investigated group differences in accuracy and median response times of correct trials using repeated-measures ANOVAs with difficulty level as a within-participants factor and group as a betweenparticipants factor. For accuracy in the motion coherence task, there were no significant effects of group..."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "direction integration task",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the direction integration task, there was no significant effect of group on accuracy, F(2,124) = 1.86, p = .16, η 2 = .03, but there was a significant effect of difficulty level..."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "motion coherence task",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, there was a significant group effect on response time in the motion coherence task, F(2,127) = 3.27, p = .04, η 2 = .05, with planned simple contrasts revealing that dyslexic children were significantly slower than typically developing children..."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "direction integration task",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Although Figure 2 shows that dyslexic children had a slightly higher mean of median response times compared to typically developing and autistic children, as in the motion coherence task, we found no overall effect of group on response times in this task, F(2,124), = 2.75, p = .07, η 2 = .04, and no interaction between group and difficulty level, F(2,124) = .98, p = .38, η 2 < .01."
+  },
+  {
+    "construct": "global motion processing",
+    "normalized_construct": null,
+    "measured_by": "motion coherence task",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Global motion processing is most commonly assessed using the motion coherence threshold -the minimum proportion of coherently moving dots needed to perceive the overall direction of motion, amidst randomly moving noise dots (Newsome & Paré, 1998)."
+  },
+  {
+    "construct": "global motion processing",
+    "normalized_construct": null,
+    "measured_by": "direction integration task",
+    "population": "typically developing, autistic and dyslexic children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We administered two tasks: a motion coherence task, where a proportion of dots moved coherently amidst randomly moving dots, and a direction integration task where all the dot directions were sampled from a Gaussian distribution and difficulty was manipulated by varying the standard deviation of this distribution."
+  }
+]

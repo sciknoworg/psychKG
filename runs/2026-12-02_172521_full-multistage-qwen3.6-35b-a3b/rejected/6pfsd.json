@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.3
+    },
+    "record": {
+      "construct": "confidence",
+      "normalized_construct": null,
+      "measured_by": "confidence scale",
+      "population": "human participants",
+      "setting": "online task",
+      "statistic": "F(1, 42), 55.95, p < .001",
+      "reliability": null,
+      "justification": "A horizontal scale appeared below the prompt, consisting of a bar divided into two halves, one blue and the other pink. When participants hovering their mouse cursor over the scale, an integer appeared, ranging from 50 at the center, representing total uncertainty regarding which deck provided a higher average reward, to 100 at either extreme, indicating complete confidence in the corresponding deck."
+    }
+  }
+]

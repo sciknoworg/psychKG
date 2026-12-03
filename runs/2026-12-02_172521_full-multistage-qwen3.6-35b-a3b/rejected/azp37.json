@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.1
+    },
+    "record": {
+      "construct": "risk preferences",
+      "normalized_construct": null,
+      "measured_by": "computer-based task",
+      "population": "University of Alberta psychology participant pool",
+      "setting": "individual rooms",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants played a computer-based task to earn points that were exchanged for money. The primary dependent variable was the proportion of risky choices in the final 3 blocks, after participants had had the chance to experience and learn the relevant contingencies."
+    }
+  }
+]

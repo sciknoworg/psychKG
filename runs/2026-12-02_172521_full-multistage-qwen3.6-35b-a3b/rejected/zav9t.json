@@ -1,0 +1,78 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.6
+    },
+    "record": {
+      "construct": "maximizing as a goal",
+      "normalized_construct": null,
+      "measured_by": "MTS-7 -7-item Maximizing Tendency Scale",
+      "population": "480 subjects from the general population in Slovakia",
+      "setting": "face-to-face and online questionnaire",
+      "statistic": null,
+      "reliability": "McDonald's ω = 0.85; α = 0.77",
+      "justification": "The 7-item Maximizing Tendency Scale (MTS-7; Dalal et al., 2015) was used to measure the tendency of maximizing as a goal (Cheek & Schwartz, 2016)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.8
+    },
+    "record": {
+      "construct": "maximizing as a strategy",
+      "normalized_construct": null,
+      "measured_by": "MI -Maximization Inventory (alternative search subscale)",
+      "population": "480 subjects from the general population in Slovakia",
+      "setting": "face-to-face and online questionnaire",
+      "statistic": null,
+      "reliability": "McDonald's ω = 0.88; α = 0.85",
+      "justification": "The Maximization Inventory (MI; Schwartz et al., 2002) and its subscale -the alternative search subscale (Turner et al., 2012) was used to measure the tendency of maximizing as a strategy (Cheek & Schwartz, 2016)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 75.0
+    },
+    "record": {
+      "construct": "happiness",
+      "normalized_construct": null,
+      "measured_by": "Lyubomirsky & Lepper (1999) scale",
+      "population": "480 subjects from the general population in Slovakia",
+      "setting": "face-to-face and online questionnaire",
+      "statistic": null,
+      "reliability": "McDonald's ω = 0.87; α = 0.82",
+      "justification": "The Subjective Happiness Scale (SHS; Lyubomirsky & Lepper, 1999) was used to measure happiness."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.8
+    },
+    "record": {
+      "construct": "depression",
+      "normalized_construct": null,
+      "measured_by": "BDI-II -Beck Depression Inventory",
+      "population": "480 subjects from the general population in Slovakia",
+      "setting": "face-to-face and online questionnaire",
+      "statistic": null,
+      "reliability": "McDonald's ω = 0.93; α = 0.92",
+      "justification": "The Beck Depression Inventory-II (BDI-II; Beck et al., 1996) measures the presence and severity of depressive symptoms."
+    }
+  }
+]

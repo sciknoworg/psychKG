@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Decision-making under ambiguity",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "45 opiate users in early remission, 68 in sustained remission, and 68 control participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "F(2,172) = 4.43, p = 0.013, ηp 2 = 0.049",
+    "reliability": null,
+    "justification": "The Iowa Gambling Task (IGT) [22, 73] is a computerized neurocognitive task that examines decision-making under ambiguity and involves learning by trial-and-error."
+  },
+  {
+    "construct": "Decision-making under risk",
+    "normalized_construct": null,
+    "measured_by": "Cambridge Gambling Task (CGT)",
+    "population": "45 opiate users in early remission, 68 in sustained remission, and 68 control participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "H(2) = 10.45, p = 0.005, ε 2 = 0.059",
+    "reliability": null,
+    "justification": "The Cambridge Gambling Task (CGT) [23] is a computerized neurocognitive task that measures decision-making under risk and does not require learning."
+  },
+  {
+    "construct": "Delay discounting",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "45 opiate users in early remission, 68 in sustained remission, and 68 control participants",
+    "setting": "self-report questionnaire",
+    "statistic": "H(2) = 14.30, p = 0.001, ε 2 = 0.079",
+    "reliability": null,
+    "justification": "The Monetary Choice Questionnaire (MCQ) [21] is a self-report instrument that examines delay discounting."
+  },
+  {
+    "construct": "Impulsive action",
+    "normalized_construct": null,
+    "measured_by": "Stop Signal Task (SST)",
+    "population": "45 opiate users in early remission, 68 in sustained remission, and 68 control participants",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Impulsive action is the first subdomain of neurocognitive impulsivity, associated with deficits in rapid response inhibition [13]. It is usually measured by Stop Signal Tasks (SST) [14,15] involving cancellation of an already initiated motor response (i.e., action cancellation), and/or Go/No-Go paradigms (GNG) [16], requiring the inhibition of a dominant behavioral reaction (i.e., action inhibition) [10]."
+  },
+  {
+    "construct": "Impulsive action",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go Task (GNG)",
+    "population": "45 opiate users in early remission, 68 in sustained remission, and 68 control participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "H(2) = 8.36, p = 0.015, ε 2 = 0.048",
+    "reliability": null,
+    "justification": "Impulsive action is the first subdomain of neurocognitive impulsivity, associated with deficits in rapid response inhibition [13]. It is usually measured by Stop Signal Tasks (SST) [14,15] involving cancellation of an already initiated motor response (i.e., action cancellation), and/or Go/No-Go paradigms (GNG) [16], requiring the inhibition of a dominant behavioral reaction (i.e., action inhibition) [10]."
+  },
+  {
+    "construct": "Response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Stop Signal Task (SST)",
+    "population": "45 opiate users in early remission, 68 in sustained remission, and 68 control participants",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response inhibition was examined with the Stop Signal Task (SST), and the Go/No-Go Task (GNG)."
+  },
+  {
+    "construct": "Response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go Task (GNG)",
+    "population": "45 opiate users in early remission, 68 in sustained remission, and 68 control participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "H(2) = 8.36, p = 0.015, ε 2 = 0.048",
+    "reliability": null,
+    "justification": "The Go/No-Go Task (GNG)[16] is a computerized measure of response inhibition in conditions of varying difficulty (i.e., automatic inhibition)."
+  },
+  {
+    "construct": "Fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "Raven's Standard Progressive Matrices (RSPM)",
+    "population": "45 opiate users in early remission, 68 in sustained remission, and 68 control participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "ps < 0.01",
+    "reliability": null,
+    "justification": "The Raven's Standard Progressive Matrices (RSPM) [70] were used to measure fluid intelligence."
+  }
+]

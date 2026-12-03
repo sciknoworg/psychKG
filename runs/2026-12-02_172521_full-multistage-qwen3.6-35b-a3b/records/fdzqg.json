@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "compensation likelihood",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "participants from Prolific",
+    "setting": "online survey",
+    "statistic": "b = 0.31, SE = 0.087, t = 3.52, p < .001",
+    "reliability": null,
+    "justification": "Participants rated the likelihood of providing hypothetical monetary compensation in response to each complaint on a scale from 1 (Not likely at all ) to 7 (Extremely likely), and this response served as the main dependent measure of the experiment."
+  },
+  {
+    "construct": "intent to improve linguistic features",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": "participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants read one complaint at a time, and for each complaint, they answered the study's main dependent measure, consisting of 10 items, each with a 5-point scale of disagreement or agreement: \"For this complaint, I would ask ChatGPT to make the complaint...(1) more polite, (2) more coherent, (3) more fact-based, (4) more persuasive, (5) more clear, (6) more professional, (7) more assertive, (8) more concise, less repetitive, and (10) less emotional (1 = Strongly Disagree, 5 = Strongly Agree).\""
+  }
+]

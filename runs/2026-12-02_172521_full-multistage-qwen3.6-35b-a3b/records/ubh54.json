@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "goal-directed motivation",
+    "normalized_construct": null,
+    "measured_by": "farm simulation task",
+    "population": "undergraduates at the University of Queensland",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The paradigm involved a farm simulation task. The task was broken down into a series of trials, which each represented an independent goal pursuit episode."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "prioritization decisions",
+    "population": "undergraduates at the University of Queensland",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 1, we used a revealed preference paradigm, where participants make choices about which of two goals to prioritize."
+  },
+  {
+    "construct": "approach goals",
+    "normalized_construct": null,
+    "measured_by": "farm simulation task",
+    "population": "undergraduates at the University of Queensland",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In approach trials (see left-hand panel of Figure 2), participants had to manage two out of three possible crops (wheat, corn, or rice). Their objective was to ensure that, for as many crops as possible, the height of the crop was above a threshold height by the end the crop's growing season."
+  },
+  {
+    "construct": "avoidance goals",
+    "normalized_construct": null,
+    "measured_by": "farm simulation task",
+    "population": "undergraduates at the University of Queensland",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In avoidance trials (see right-hand panel of Figure 2, participants had to manage two out of three possible weeds (thistle, nettle, or lantana). Their objective was to ensure that, for as many weeds as possible, the height of the weed was below a threshold height by the end the weed's growing season."
+  },
+  {
+    "construct": "distance to goal",
+    "normalized_construct": null,
+    "measured_by": "farm simulation task",
+    "population": "undergraduates at the University of Queensland",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Distance to goal is operationalized as the difference between the height of the crop and the target height."
+  },
+  {
+    "construct": "time to deadline",
+    "normalized_construct": null,
+    "measured_by": "farm simulation task",
+    "population": "undergraduates at the University of Queensland",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Time to deadline is operationalized as the amount of time left in the growing season."
+  },
+  {
+    "construct": "rate of progress",
+    "normalized_construct": null,
+    "measured_by": "farm simulation task",
+    "population": "undergraduates at the University of Queensland",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The x-axis for these panels represents the rate of progress required to reach the goal, which corresponds to the ratio of the distance to goal and time to deadline."
+  },
+  {
+    "construct": "goal-directed motivation",
+    "normalized_construct": null,
+    "measured_by": "starters' on-court time",
+    "population": "professional basketball teams",
+    "setting": "field setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we operationalize the coach's motivation to expend effort as the proportion of the five starters that are on court at a given point in time."
+  },
+  {
+    "construct": "distance to goal",
+    "normalized_construct": null,
+    "measured_by": "NBA play-by-play data",
+    "population": "professional basketball teams",
+    "setting": "field setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The distance to the goal can be expressed as the absolute value of the difference between the the teams' scores (see the analysis of professional ice hockey data by Beck, Schmidt, and Natali, 2019, for a similar operationalization of distance to goal)."
+  },
+  {
+    "construct": "time to deadline",
+    "normalized_construct": null,
+    "measured_by": "NBA play-by-play data",
+    "population": "professional basketball teams",
+    "setting": "field setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The time to the deadline can be expressed as the number of minutes remaining in the game."
+  },
+  {
+    "construct": "rate of progress",
+    "normalized_construct": null,
+    "measured_by": "NBA play-by-play data",
+    "population": "professional basketball teams",
+    "setting": "field setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The distance to goal and time to deadline variables were operationalized as the absolute value of the score difference and the number of minutes remaining, respectively, at the start of that minute of play."
+  },
+  {
+    "construct": "goal importance",
+    "normalized_construct": null,
+    "measured_by": "NBA play-by-play data",
+    "population": "professional basketball teams",
+    "setting": "field setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The effects of goal importance can be examined by comparing the motivational dynamics in games played during the 82-game \"regular season\" to those from preseason and playoff games."
+  }
+]

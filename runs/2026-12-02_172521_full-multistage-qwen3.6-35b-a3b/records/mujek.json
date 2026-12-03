@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk-preference",
+    "normalized_construct": null,
+    "measured_by": "marble task",
+    "population": "61 subjects aged 18-26",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task consisted of 144 trials in each of which, subjects were asked to decide between a risky and a safe option."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "marble task",
+    "population": "61 subjects aged 18-26",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to experimentally manipulate uncertainty and social influence we developed the marble task."
+  },
+  {
+    "construct": "social influence",
+    "normalized_construct": null,
+    "measured_by": "marble task",
+    "population": "61 subjects aged 18-26",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to experimentally manipulate uncertainty and social influence we developed the marble task."
+  }
+]

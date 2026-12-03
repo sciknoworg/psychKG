@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "classification accuracy",
+    "normalized_construct": null,
+    "measured_by": "medical image decision-making task",
+    "population": "undergraduate students and medical professionals",
+    "setting": null,
+    "statistic": "mean accuracy was 66.1% (SD=8.8, IQR 60.1% − 71.5%) and 66.5% (SD=10.7, IQR 59.5% − 74.8%)",
+    "reliability": null,
+    "justification": "Participants made classification decisions (cancerous versus non-cancerous) and confidence judgments on a series of cell images, viewing and classifying each image twice."
+  },
+  {
+    "construct": "confidence judgments",
+    "normalized_construct": null,
+    "measured_by": "confidence rating scale (50-100%)",
+    "population": "undergraduate students and medical professionals",
+    "setting": null,
+    "statistic": "confidence was higher for accurate responses",
+    "reliability": null,
+    "justification": "In addition to making a choice on each trial, participants were also instructed to report how confident they were that they selected the correct response on a scale ranging from 50% (guessing) to 100% (certain correct)."
+  },
+  {
+    "construct": "metacognitive ability",
+    "normalized_construct": null,
+    "measured_by": "maximum confidence slating algorithm",
+    "population": "undergraduate students and medical professionals",
+    "setting": null,
+    "statistic": "accuracy significantly increased by 1.3% to 67.4%... by resolving 54.5% of the inconsistencies",
+    "reliability": null,
+    "justification": "We first examined whether it is possible to improve individual-level performance by using the maximum confidence slating algorithm (Koriat, 2012b), which leverages metacognitive ability by using the most confident response for an image as the 'final response'."
+  },
+  {
+    "construct": "intra-rater disagreement",
+    "normalized_construct": null,
+    "measured_by": "medical image decision-making task",
+    "population": "undergraduate students and medical professionals",
+    "setting": null,
+    "statistic": "30.2% (Exp. 1a), 23.5% (Exp. 1b), 22.3% (Exp. 2)",
+    "reliability": null,
+    "justification": "Since participants made two responses on each image, we calculated the rate at which both of these responses were different. The intra-rater disagreement rate was significantly higher (t(63) = 2.34, p = 0.022) in Experiment 1a (30.2%) than Experiment 1b (23.5%)."
+  },
+  {
+    "construct": "inter-rater disagreement",
+    "normalized_construct": null,
+    "measured_by": "medical image decision-making task",
+    "population": "undergraduate students and medical professionals",
+    "setting": null,
+    "statistic": "41.1% (Exp. 1a), 40.9% (Exp. 1b), 40.7% (Exp. 2)",
+    "reliability": null,
+    "justification": "To this end, we calculated the inter-rater disagreement by pairing the participants randomly and calculating the inter-rater disagreement with their first responses. We repeated this process and report the mean inter-rater disagreement."
+  },
+  {
+    "construct": "diagnostic accuracy",
+    "normalized_construct": null,
+    "measured_by": "wisdom of the crowd (WoC) algorithms",
+    "population": "undergraduate students and medical professionals",
+    "setting": null,
+    "statistic": "accuracy of groups of novices reaching that of individual experts",
+    "reliability": null,
+    "justification": "Building on these results, we show that aggregation algorithms based on confidence weighting scale to larger groups of participants, dramatically improving diagnostic accuracy, with the performance of groups of novices reaching that of individual experts."
+  },
+  {
+    "construct": "classification accuracy",
+    "normalized_construct": null,
+    "measured_by": "wisdom of the inner crowd (WoIC) algorithms",
+    "population": "undergraduate students and medical professionals",
+    "setting": null,
+    "statistic": "accuracy significantly increased by 1.3% to 67.4%... by resolving 54.5% of the inconsistencies",
+    "reliability": null,
+    "justification": "We find maximum confidence slating improves individual classification accuracy for both novices and experts."
+  }
+]

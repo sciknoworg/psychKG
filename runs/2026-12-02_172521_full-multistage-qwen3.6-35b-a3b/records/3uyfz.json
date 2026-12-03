@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "recall likelihood",
+    "normalized_construct": null,
+    "measured_by": "list-learning paradigm",
+    "population": "US residents recruited from Prolific Academic",
+    "setting": "online data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our experimental task is based on the list-learning paradigm (Klein, Addis, & Kahana, 2005;Ward, Tan, & Grenfell-Essam, 2010) commonly used in memory research, and generates free recall data that can be analyzed using many of the established theoretical and statistical tools in memory research, including computational memory models (e.g., Howard & Kahana, 2002;Polyn, Norman, & Kahana, 2009)."
+  },
+  {
+    "construct": "recall likelihood",
+    "normalized_construct": null,
+    "measured_by": "standard recall condition",
+    "population": "US residents recruited from Prolific Academic",
+    "setting": "online data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the list, participants in the standard recall condition were asked to list the presented items in the order in which they came to their minds."
+  },
+  {
+    "construct": "recall likelihood",
+    "normalized_construct": null,
+    "measured_by": "choice-directed recall condition",
+    "population": "US residents recruited from Prolific Academic",
+    "setting": "online data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in the choice-directed recall condition, in contrast, were told to imagine that they had to make a choice involving something to eat (Experiment 1) or giving someone a gift (Experiment 2). They were then asked to list the presented items in the order in which they came to their minds, as they deliberated about the decision."
+  },
+  {
+    "construct": "desirability",
+    "normalized_construct": null,
+    "measured_by": "scale from -50 to 50",
+    "population": "US residents recruited from Prolific Academic",
+    "setting": "online data collection",
+    "statistic": "r's >.45, p's <.001",
+    "reliability": null,
+    "justification": "Next, each participant rated the desirability of each item for eating or giving as a gift and indicated how frequently they consumed/gifted each item on a scale from -50 to 50."
+  },
+  {
+    "construct": "frequency of consumption",
+    "normalized_construct": null,
+    "measured_by": "scale from -50 to 50",
+    "population": "US residents recruited from Prolific Academic",
+    "setting": "online data collection",
+    "statistic": "r's >.45, p's <.001",
+    "reliability": null,
+    "justification": "Specifically, each participant rated the desirability of each item for eating or giving as a gift on a scale from -50 to 50. Participants also rated how frequently they consumed/gifted each of the items on a scale from -50 to 50."
+  },
+  {
+    "construct": "temporal clustering",
+    "normalized_construct": null,
+    "measured_by": "Polyn et al. (2009) method",
+    "population": "US residents recruited from Prolific Academic",
+    "setting": "online data collection",
+    "statistic": "β =-0.03, 95% CI = [-0.05, -0.007], p =.012",
+    "reliability": null,
+    "justification": "To systematically compare these effects in standard and choice-directed recall, we computed temporal and semantic clustering scores with the method developed by Polyn et al. (2009)."
+  },
+  {
+    "construct": "semantic clustering",
+    "normalized_construct": null,
+    "measured_by": "Polyn et al. (2009) method",
+    "population": "US residents recruited from Prolific Academic",
+    "setting": "online data collection",
+    "statistic": "β =0.008, 95% CIs = [-0.01, 0.03], p >.40",
+    "reliability": null,
+    "justification": "To systematically compare these effects in standard and choice-directed recall, we computed temporal and semantic clustering scores with the method developed by Polyn et al. (2009)."
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "computational memory model",
+    "population": "US residents recruited from Prolific Academic",
+    "setting": "online data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine all five of the memory regularities simultaneously, we used a computational memory model 4 ."
+  }
+]

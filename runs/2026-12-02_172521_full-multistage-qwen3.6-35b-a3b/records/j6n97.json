@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cognitive and behavioral patterns",
+    "normalized_construct": null,
+    "measured_by": "semi-structured interviews",
+    "population": "patients in Budapest, Hungary",
+    "setting": "semi-structured interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our inquiry pre-supposes that patient cognitive and behavioral patterns can be accessed via semi-structured interviews and their scrutiny."
+  },
+  {
+    "construct": "therapy choice",
+    "normalized_construct": null,
+    "measured_by": "semi-structured interviews",
+    "population": "patients in Budapest, Hungary",
+    "setting": "semi-structured interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each interview we registered the following: interview date, interviewer ID, interviewee ID, interviewee sex, age, and level of education, diagnosis type (D1-4), specific illness, comorbidities, illness onset, time of diagnosis, and therapy choice (treatment type concerning primary diagnosis: biomedicine only, complementary use of non-conventional medicine, alternative use of non-conventional medicine)."
+  },
+  {
+    "construct": "CAM use",
+    "normalized_construct": null,
+    "measured_by": "semi-structured interviews",
+    "population": "patients in Budapest, Hungary",
+    "setting": "semi-structured interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For CAM users we also registered type of CAM use (product and/or practitioner, for details see \"Sampling\" below), attendance in CAM-related courses, disclosure of CAM use to conventional physician and the employed CAM modalities (inductively coded)."
+  }
+]

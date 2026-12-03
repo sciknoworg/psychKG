@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.7
+    },
+    "record": {
+      "construct": "beliefs about peer preferences",
+      "normalized_construct": null,
+      "measured_by": "Risky Decision Making Task",
+      "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+      "setting": "online testing session on Qualtrics and Zoom",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In the B) Friend Predicted condition, participants predicted what their friend will choose. ( Figure 1B). The Friend Predicted condition is meant to capture participants' beliefs about their friend's risk preferences."
+    }
+  }
+]

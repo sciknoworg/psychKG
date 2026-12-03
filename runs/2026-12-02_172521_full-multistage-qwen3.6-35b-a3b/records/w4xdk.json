@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "judgment accuracy",
+    "normalized_construct": null,
+    "measured_by": "general knowledge questions",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We presented 65 difficult general knowledge questions such as \"How tall is the Eiffel Tower?\" or \"When was Leonardo da Vinci born?\" to the participants."
+  },
+  {
+    "construct": "judgment accuracy",
+    "normalized_construct": null,
+    "measured_by": "geographic maps",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Instead of general knowledge questions, participants were presented with geographic maps on which they had to locate the positions of different cities."
+  },
+  {
+    "construct": "change probability",
+    "normalized_construct": null,
+    "measured_by": "sequential-collaboration questionnaire",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this prediction, we only considered data of participants completing the sequential-collaboration questionnaire who could decide whether to change or maintain a presented judgment (position 2, 3, or 4 in a sequential chain)."
+  },
+  {
+    "construct": "change magnitude",
+    "normalized_construct": null,
+    "measured_by": "sequential-collaboration questionnaire",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Again, we only used judgments from the sequential-collaboration questionnaire (chain positions 2, 3, and 4) and excluded all trials in which participants did not change the presented judgment of a previous participant."
+  },
+  {
+    "construct": "accuracy of estimates",
+    "normalized_construct": null,
+    "measured_by": "sequential-collaboration questionnaire",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For sequential collaboration, the estimate for each chain is the judgment at the last chain position (position 4). Accuracy of these estimates is defined as the absolute standardized error of the last judgment in a sequential chain."
+  },
+  {
+    "construct": "accuracy of estimates",
+    "normalized_construct": null,
+    "measured_by": "independent-judgments questionnaire",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the unweighted-averaging condition, 155 participants completed the independent-judgments questionnaire and their judgments were then averaged."
+  }
+]

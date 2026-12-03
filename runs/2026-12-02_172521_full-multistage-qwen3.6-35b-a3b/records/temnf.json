@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "urgency to act",
+    "normalized_construct": null,
+    "measured_by": "Voluntary action only task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": null,
+    "statistic": "p = 0.01, partial η2 = 0.22",
+    "reliability": null,
+    "justification": "Voluntary action only task: participants were asked to watch the clock hand rotation (Fig. 1A). After the clock hand started rotating, they could press the 'zero' key on a computer keyboard when they felt the urge to press; in other words, at a time of their own choice."
+  },
+  {
+    "construct": "action initiation",
+    "normalized_construct": null,
+    "measured_by": "Voluntary action only task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": null,
+    "statistic": "p = 0.01, partial η2 = 0.22",
+    "reliability": null,
+    "justification": "To assess the effect of distance on action initiation, we calculated mean action initiation times for each task, defined as the elapsed time between the clock's rotation onset and the key press."
+  },
+  {
+    "construct": "action initiation",
+    "normalized_construct": null,
+    "measured_by": "Action baseline task",
+    "population": "22 participants (19 females, age = 27.14 ± 4.81 years old)",
+    "setting": null,
+    "statistic": "F(1,21) = 0.89, p = 0.36, partial η² = 0.04",
+    "reliability": null,
+    "justification": "To assess the effect of distance on action initiation, we calculated mean action initiation times for each task, defined as the elapsed time between the clock's rotation onset and the key press."
+  },
+  {
+    "construct": "action initiation",
+    "normalized_construct": null,
+    "measured_by": "Action operant task",
+    "population": "22 participants (19 females, age = 27.14 ± 4.81 years old)",
+    "setting": null,
+    "statistic": "F(1,21) = 0.89, p = 0.36, partial η² = 0.04",
+    "reliability": null,
+    "justification": "To assess the effect of distance on action initiation, we calculated mean action initiation times for each task, defined as the elapsed time between the clock's rotation onset and the key press."
+  },
+  {
+    "construct": "temporal awareness of decision to act",
+    "normalized_construct": null,
+    "measured_by": "Decision baseline task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": null,
+    "statistic": "F(1,25) = 4.75, p = 0.039, partial η² = 0.16",
+    "reliability": null,
+    "justification": "Decision baseline task: building upon the Voluntary action only task, participants were additionally asked to verbally report at the end of the trial where the rotating hand was when they first became aware of their decision to press the button."
+  },
+  {
+    "construct": "temporal awareness of decision to act",
+    "normalized_construct": null,
+    "measured_by": "Decision operant task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": null,
+    "statistic": "F(1,25) = 4.75, p = 0.039, partial η² = 0.16",
+    "reliability": null,
+    "justification": "Decision operant task: similar to the Decision baseline, except that a tone followed the key press after a 250 ms delay, allowing us to study the effect of predictable auditory consequences on decision reporting"
+  },
+  {
+    "construct": "temporal awareness of action execution",
+    "normalized_construct": null,
+    "measured_by": "Action baseline task",
+    "population": "22 participants (19 females, age = 27.14 ± 4.81 years old)",
+    "setting": null,
+    "statistic": "F(1,21) = 5.03, p = 0.036, partial η² = 0.193",
+    "reliability": null,
+    "justification": "Action baseline task: Participants estimated the timing of their key press, focusing on the action execution time."
+  },
+  {
+    "construct": "temporal awareness of action execution",
+    "normalized_construct": null,
+    "measured_by": "Action operant task",
+    "population": "22 participants (19 females, age = 27.14 ± 4.81 years old)",
+    "setting": null,
+    "statistic": "F(1,21) = 5.03, p = 0.036, partial η² = 0.193",
+    "reliability": null,
+    "justification": "Action operant task: Similar to the Action baseline, but an auditory tone was played 250 ms after the key press to explore the influence of predictable auditory consequences on action timing reports."
+  },
+  {
+    "construct": "temporal binding",
+    "normalized_construct": null,
+    "measured_by": "Decision baseline task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": null,
+    "statistic": "t (25) = 0.50, p = 0.62",
+    "reliability": null,
+    "justification": "To examine distance effects on temporal binding, we calculated the binding effect by subtracting the estimated decision time in the Baseline task from that in the Operant task for each distance."
+  },
+  {
+    "construct": "temporal binding",
+    "normalized_construct": null,
+    "measured_by": "Decision operant task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": null,
+    "statistic": "t (25) = 0.50, p = 0.62",
+    "reliability": null,
+    "justification": "To examine distance effects on temporal binding, we calculated the binding effect by subtracting the estimated decision time in the Baseline task from that in the Operant task for each distance."
+  },
+  {
+    "construct": "temporal binding",
+    "normalized_construct": null,
+    "measured_by": "Action baseline task",
+    "population": "22 participants (19 females, age = 27.14 ± 4.81 years old)",
+    "setting": null,
+    "statistic": "t(21) = 0.37, p = 0.72",
+    "reliability": null,
+    "justification": "Temporal binding effects were calculated by subtracting estimated action times in the Baseline task from those in the Operant task."
+  },
+  {
+    "construct": "temporal binding",
+    "normalized_construct": null,
+    "measured_by": "Action operant task",
+    "population": "22 participants (19 females, age = 27.14 ± 4.81 years old)",
+    "setting": null,
+    "statistic": "t(21) = 0.37, p = 0.72",
+    "reliability": null,
+    "justification": "Temporal binding effects were calculated by subtracting estimated action times in the Baseline task from those in the Operant task."
+  }
+]

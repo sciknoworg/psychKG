@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "simple perceptual discrimination task",
+    "population": "319 adults recruited via Prolific",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects (N=319) performed a simple perceptual discrimina_on task and in different condi_ons provided confidence, or incorporated expecta_on or reward cues."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating",
+    "population": "319 adults recruited via Prolific",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects first made their perceptual decision using an un_med buwon press. Immediately ager, they reported their confidence level on a binary scale: low confidence (i.e., 50-75% probability of being correct) or high confidence (75-100% probability of being correct)."
+  },
+  {
+    "construct": "computational noise",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Computa_onal noise for the biased criteria can be quan_fied as the drop in s_mulus sensi_vity (d') compared to the s_mulus sensi_vity for the unbiased criterion (Shekhar & Rahnev, 2021b)."
+  },
+  {
+    "construct": "metacognitive noise",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Metacogni_ve noise manifests as a decrease in sensi_vity (d') when computed based on confidence criteria compared to the decision criterion."
+  }
+]

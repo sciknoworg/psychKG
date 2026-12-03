@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Risk Propensity Scale",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": "M = 3.61 and SD = 1.86",
+    "reliability": "Cronbach's alpha = 0.90",
+    "justification": "The questionnaires we consider are the Risk Propensity Scale (RPS: Meertens & Lion, 2008), the Risk Taking Index (RTI: Nicholson, Soane, Fenton-O'Creevy, & Willman, 2005), and the Domain Specific Risk Taking scale (DOSPERT: Blais & Weber, 2006). These three questionnaires have been used in a variety of contexts and have been found to be reliable in measuring people's risk propensity (Harrison, Young, Butow, Salkeld, & Solomon, 2005)."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Risk Taking Index",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.84",
+    "justification": "The Risk Taking Index (RTI) assesses overall risk propensity in six domains: recreation, health, career, finance, safety, and social."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk Taking Scale",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.92",
+    "justification": "The overall DOSPERT risk taking score is the mean of each subscale score for the risk taking assessment. Similarly, the overall DOSPERT risk perception score is the mean of each subscale score for the risk perception assessment. Therefore, each of the scores can potentially range from 6 to 42, where higher scores indicate higher risk propensity."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "computerized decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Balloon Analogue Risk Task is a well-established and widelyused decision-making task for measuring risk propensity (Lejuez, Aklin, Jones, et al., 2003;Lighthall, Mather, & Gorlick, 2009;Rao, Korczykowski, Pluta, Hoang, & Detre, 2008;Aklin, Lejuez, Zvolensky, Kahler, & Gwadz, 2005)."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "preferential choice gambling task",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "computerized decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision-making tasks we consider are the BART, the preferential choice gambling task, the optimal stopping problem (Goldstein, McAfee, Suri, & Wright, 2020;Guan, Lee, & Vandekerckhove, 2015;Guan & Lee, 2018;Lee, 2006;Seale & Rapoport, 2000), and the bandit problem (Lee, Zhang, Munro, & Steyvers, 2011;Steyvers, Lee, & Wagenmakers, 2009;Zhang & Lee, 2010b). All four of these decision-making tasks involve risk and uncertainty, and have corresponding cognitive models with parameters that can be interpreted as measuring some form of risk propensity."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "optimal stopping problem",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "computerized decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision-making tasks we consider are the BART, the preferential choice gambling task, the optimal stopping problem (Goldstein, McAfee, Suri, & Wright, 2020;Guan, Lee, & Vandekerckhove, 2015;Guan & Lee, 2018;Lee, 2006;Seale & Rapoport, 2000), and the bandit problem (Lee, Zhang, Munro, & Steyvers, 2011;Steyvers, Lee, & Wagenmakers, 2009;Zhang & Lee, 2010b). All four of these decision-making tasks involve risk and uncertainty, and have corresponding cognitive models with parameters that can be interpreted as measuring some form of risk propensity."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "bandit problem",
+    "population": "56 participants recruited through Amazon Mechanical Turk",
+    "setting": "computerized decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision-making tasks we consider are the BART, the preferential choice gambling task, the optimal stopping problem (Goldstein, McAfee, Suri, & Wright, 2020;Guan, Lee, & Vandekerckhove, 2015;Guan & Lee, 2018;Lee, 2006;Seale & Rapoport, 2000), and the bandit problem (Lee, Zhang, Munro, & Steyvers, 2011;Steyvers, Lee, & Wagenmakers, 2009;Zhang & Lee, 2010b). All four of these decision-making tasks involve risk and uncertainty, and have corresponding cognitive models with parameters that can be interpreted as measuring some form of risk propensity."
+  }
+]

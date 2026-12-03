@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision-making time",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "p < .001",
+    "reliability": null,
+    "justification": "To test the generalizability of the results from Experiment 1, I moved from a 6-response, 2-outcome game (Dice Dual) to a 3-response, 3-outcome game (Rock, Paper, Scissors; RPS)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "p < .001",
+    "reliability": null,
+    "justification": "Median RTs at trial n+1 as a function of win rate condition (25%, 50%, 75%) and trial outcome at trial n (win, loss) for each participant were run through a two-way repeated-measures ANOVA (see Table 2 and Figure 1d) 1 ."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "p < .001",
+    "reliability": null,
+    "justification": "Median RTs at trial n+1 as a function of direct feedback (present, absent) and trial outcome at trial n (win, loss) for each participant were run through a two-way repeated-measure ANOVA (see Table 3 and Figure 2d)."
+  }
+]

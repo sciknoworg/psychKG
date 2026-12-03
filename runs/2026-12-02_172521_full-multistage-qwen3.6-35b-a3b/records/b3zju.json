@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "self-reported ratings",
+    "population": "native English speakers",
+    "setting": "in-lab",
+    "statistic": "d = 0.116",
+    "reliability": null,
+    "justification": "The primary source of data collected and analyzed across these experiments was participants' self-reported ratings of the experience or their emotional state."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "enjoyment questions",
+    "population": "online participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": "alpha = .832",
+    "justification": "To account for differences in scale ranges in the several different types of enjoyment questions participants answered (S1 Table), all enjoyment ratings were standardized and combined into a composite score before being submitted to further analysis (alpha = .832)."
+  },
+  {
+    "construct": "motivation to share experiences",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Task",
+    "population": "native English speakers",
+    "setting": "in-lab",
+    "statistic": "d = 1.07",
+    "reliability": null,
+    "justification": "In addition to rating their enjoyment of each video, participants concurrently completed a Monetary Choice Task [30] to measure the value that individuals placed on sharing experiences."
+  },
+  {
+    "construct": "social connection",
+    "normalized_construct": null,
+    "measured_by": "connection questions",
+    "population": "dyads of friends",
+    "setting": "in-lab",
+    "statistic": "Cohen's d = 0.22",
+    "reliability": "alpha = .819",
+    "justification": "All connection questions were combined into a composite before analysis (alpha = .819)."
+  },
+  {
+    "construct": "emotional amplification",
+    "normalized_construct": null,
+    "measured_by": "self-reported ratings",
+    "population": "college students",
+    "setting": "in-lab",
+    "statistic": "d = 0.14",
+    "reliability": "alpha = .826",
+    "justification": "The primary source of data collected and analyzed across these experiments was participants' self-reported ratings of the experience or their emotional state."
+  },
+  {
+    "construct": "hedonic value",
+    "normalized_construct": null,
+    "measured_by": "Scenarios",
+    "population": "native English speakers",
+    "setting": "online",
+    "statistic": "d = 0.73",
+    "reliability": null,
+    "justification": "Each participant was presented with one of three scenarios. The scenarios described experiences that mirrored Studies 2a-c. Each scenario was designed to probe three questions about why people share experiences, respectively: (1) why do people choose to share experiences? (2) why do people think other people choose to share experiences? and (3) how much do people think they would enjoy shared and solo experiences."
+  }
+]

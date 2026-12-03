@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "mate preferences",
+    "normalized_construct": null,
+    "measured_by": "mate choice task",
+    "population": "heterosexual students at East China Normal University",
+    "setting": "experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the mate choice task, participants made binary choices in pairs of potential romantic partners' profiles."
+  },
+  {
+    "construct": "transitivity",
+    "normalized_construct": null,
+    "measured_by": "mate choice task",
+    "population": "heterosexual students at East China Normal University",
+    "setting": "experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested the transitivity of mate preferences by systematically comparing four prominent transitive models with four models that allow for intransitive preferences on the choice data."
+  },
+  {
+    "construct": "physical attractiveness",
+    "normalized_construct": null,
+    "measured_by": "rank-ordering task",
+    "population": "heterosexual students at East China Normal University",
+    "setting": "experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Since people might judge physical attractiveness differently (Hehman et al., 2017), we asked participants to rank the face images on physical attractiveness and then paired the image faces with the annual income adaptively for each participant (denoted as A, B, C, D, and E, with A as the most attractive and E the least attractive)."
+  }
+]

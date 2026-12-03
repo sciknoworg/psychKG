@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "social discounting",
+    "normalized_construct": null,
+    "measured_by": "social discounting task",
+    "population": "altruists and matched controls",
+    "setting": "during fMRI",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Altruists and matched controls (N=77) completed a social discounting task during fMRI;"
+  },
+  {
+    "construct": "generosity",
+    "normalized_construct": null,
+    "measured_by": "social discounting task",
+    "population": "altruists and matched controls",
+    "setting": "during fMRI",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We compared altruists to demographically matched typical adults as they completed a social discounting task in which they had the opportunity to make selfish or costly, generous choices (21,22) during fMRI scanning."
+  },
+  {
+    "construct": "subjective value of others' welfare",
+    "normalized_construct": null,
+    "measured_by": "social discounting task",
+    "population": "altruists and controls",
+    "setting": "during fMRI",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The amount people are willing to sacrifice (v) is thought to reflect variation in the subjective value respondents place on others' welfare (21,22)."
+  },
+  {
+    "construct": "decision difficulty",
+    "normalized_construct": null,
+    "measured_by": "post-scan questionnaire",
+    "population": "all participants",
+    "setting": "post-scan questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following MRI scanning, all participants rated how difficult each decision they had made was on a scale from 1 (very easy) to 7 (very difficult)."
+  },
+  {
+    "construct": "emotional closeness",
+    "normalized_construct": null,
+    "measured_by": "pen/paper questionnaire",
+    "population": "participants",
+    "setting": "pen/paper questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To validate that groups ranked people similarly across social distances, we administered a pen/paper questionnaire that evaluated their emotional closeness towards each nominated social other (#1, #2, #5, #10, #20, #50) and for two strangers of the opposite sex (#100) using a Likert scale (\"How emotionally close do you feel with this person?\" 1 = Not at all; 9 = Very much)."
+  },
+  {
+    "construct": "relationship types",
+    "normalized_construct": null,
+    "measured_by": "pen/paper questionnaire",
+    "population": "participants",
+    "setting": "pen/paper questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also described their relationship with each person nominated via a free response prompt, which were coded according to thematic analysis (81)."
+  }
+]

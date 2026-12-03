@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "planning",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row Task",
+    "population": "8 to 25 year olds",
+    "setting": "online",
+    "statistic": "B = 58.46, p = 8.55 • 10 −8",
+    "reliability": null,
+    "justification": "Participants (8-25 year olds) completed a planning task called Four-in-a-row."
+  },
+  {
+    "construct": "planning depth",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row Task",
+    "population": "8 to 25 year olds",
+    "setting": "online",
+    "statistic": "B = 0.83, p = 1.45•10 −6",
+    "reliability": null,
+    "justification": "We estimated the depth of planning from a participant's moves using the computational model in (van Opheusden et al., 2021)."
+  },
+  {
+    "construct": "heuristic quality",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row Task",
+    "population": "8 to 25 year olds",
+    "setting": "online",
+    "statistic": "linear B = 0.03, p= 5.37•10 −7",
+    "reliability": null,
+    "justification": "Heuristic quality was defined as the correlation between V (s, w) and the objective value (1 for wins, −1 for losses, 0 for draws), across a pre-generated set of observed game states s."
+  },
+  {
+    "construct": "attentional oversights",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row Task",
+    "population": "8 to 25 year olds",
+    "setting": "online",
+    "statistic": "B = 0.00, p = 0.884",
+    "reliability": null,
+    "justification": "First, before constructing the decision tree, we randomly drop features at specific locations and orientations with a probability δ; these features are omitted during the calculation of V (s). This mechanism is intended to account for attentional oversights."
+  },
+  {
+    "construct": "fluid reasoning",
+    "normalized_construct": null,
+    "measured_by": "Matrix Reasoning Item Bank (MaRs-IB)",
+    "population": "8 to 25 year olds",
+    "setting": "online",
+    "statistic": "Spearman's ρ = 0.301, p = 1.80•10 −4",
+    "reliability": null,
+    "justification": "Participants first completed the Four-in-a-row Task, then individual differences in fluid reasoning, daily life impulsive choices and orientation towards future events were assessed using the Matrix Reasoning Item Bank (MaRs-IB (Chierchia et al., 2019)), Barratt Impulsiveness Scale -Brief (BIS-Brief (Steinberg, Sharp, Stanford, & Tharp, 2013)), and the Future Orientation Scale (FOS (Steinberg et al., 2009)), respectively."
+  },
+  {
+    "construct": "daily life impulsive choices",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale -Brief (BIS-Brief)",
+    "population": "8 to 25 year olds",
+    "setting": "online",
+    "statistic": "ρ = -0.177, p = 0.027",
+    "reliability": null,
+    "justification": "Participants first completed the Four-in-a-row Task, then individual differences in fluid reasoning, daily life impulsive choices and orientation towards future events were assessed using the Matrix Reasoning Item Bank (MaRs-IB (Chierchia et al., 2019)), Barratt Impulsiveness Scale -Brief (BIS-Brief (Steinberg, Sharp, Stanford, & Tharp, 2013)), and the Future Orientation Scale (FOS (Steinberg et al., 2009)), respectively."
+  },
+  {
+    "construct": "orientation towards future events",
+    "normalized_construct": null,
+    "measured_by": "Future Orientation Scale (FOS)",
+    "population": "8 to 25 year olds",
+    "setting": "online",
+    "statistic": "ρ = 0.374, p = 1.661•10 −6",
+    "reliability": null,
+    "justification": "Participants first completed the Four-in-a-row Task, then individual differences in fluid reasoning, daily life impulsive choices and orientation towards future events were assessed using the Matrix Reasoning Item Bank (MaRs-IB (Chierchia et al., 2019)), Barratt Impulsiveness Scale -Brief (BIS-Brief (Steinberg, Sharp, Stanford, & Tharp, 2013)), and the Future Orientation Scale (FOS (Steinberg et al., 2009)), respectively."
+  }
+]

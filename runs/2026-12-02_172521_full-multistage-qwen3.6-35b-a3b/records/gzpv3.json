@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Phenotypic IQ",
+    "normalized_construct": null,
+    "measured_by": "Composite cognitive function score",
+    "population": "nationally representative English sample of participants aged over 50",
+    "setting": "ELSA survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha is 0.78",
+    "justification": "From these twelve cognitive function scores, we created a general IQ factor (i.e., composite score) which we refer to as 'Phenotypic IQ'."
+  },
+  {
+    "construct": "Forecasting errors",
+    "normalized_construct": null,
+    "measured_by": "Subjective survival expectations question",
+    "population": "nationally representative English sample of participants aged over 50",
+    "setting": "ELSA survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, to measure we utilize responses to a probabilistic question on survival asked in every wave of ELSA. Specifically, ELSA asks all survey participants \"What are the chances that you will live to be or more?\" Where is a target age depending on the age of the respondent."
+  },
+  {
+    "construct": "Belief miscalibration",
+    "normalized_construct": null,
+    "measured_by": "Subjective survival expectations question",
+    "population": "nationally representative English sample of participants aged over 50",
+    "setting": "ELSA survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In short, our measure of belief miscalibration in the analyses that follows is based upon, = − . Where is the subjective survival probability for each individual, , at Wave, and is the statistically derived true expected value based upon population life tables."
+  },
+  {
+    "construct": "Noise in forecast errors",
+    "normalized_construct": null,
+    "measured_by": "Standard deviation of repeated forecast errors",
+    "population": "nationally representative English sample of participants aged over 50",
+    "setting": "ELSA survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In answering this question, we replicate the analysis in Tables 2 and 3, but = √ 1 ∑ ( * − * ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ ) 2 =1(4)"
+  },
+  {
+    "construct": "Genotypic IQ",
+    "normalized_construct": null,
+    "measured_by": "Polygenic score for IQ (PGS IQ)",
+    "population": "nationally representative English sample of participants aged over 50",
+    "setting": "ELSA survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We refer to the MR estimate of the effect of IQ on forecast error as the effect of \"genotypic IQ,\" as opposed to the effect of \"phenotypic IQ\" obtained without using an instrument."
+  },
+  {
+    "construct": "Polygenic score for educational attainment",
+    "normalized_construct": null,
+    "measured_by": "Polygenic score for educational attainment (PGS EA)",
+    "population": "nationally representative English sample of participants aged over 50",
+    "setting": "ELSA survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our PGS for IQ and educational attainment are based on the large GWAS summary statistics provided by Savage et al. 2018and Lee et al. (2018), respectively."
+  }
+]

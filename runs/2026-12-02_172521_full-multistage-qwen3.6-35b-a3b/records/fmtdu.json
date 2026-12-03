@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Social value orientation",
+    "normalized_construct": null,
+    "measured_by": "Ring Task",
+    "population": "student participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants worked on two consecutive SVO tasks: first, the Ring Task (Liebrand, 1984; and then the Slider Task (Murphy, Ackermann, & Handgraaf, 2011)."
+  },
+  {
+    "construct": "Social value orientation",
+    "normalized_construct": null,
+    "measured_by": "Slider Task",
+    "population": "student participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants worked on two consecutive SVO tasks: first, the Ring Task (Liebrand, 1984; and then the Slider Task (Murphy, Ackermann, & Handgraaf, 2011)."
+  },
+  {
+    "construct": "controlled information acquisition",
+    "normalized_construct": null,
+    "measured_by": "Mouselab",
+    "population": "student participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Due to the effort Mouselab entails for acquiring information in terms of time and the necessity to actively move the cursor from box to box, it is particularly well-suited for assessing controlled information acquisition (as compared to more automatic acquisitions assessed by eye-tracking, for example; Glöckner & Betsch, 2008;Norman & Schulte-Mecklenbeck, 2010)."
+  }
+]

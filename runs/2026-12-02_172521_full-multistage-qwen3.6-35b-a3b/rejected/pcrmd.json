@@ -1,0 +1,15 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "T2 preference strength",
+      "measured_by": "6-point Likert scale",
+      "population": "US Americans",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

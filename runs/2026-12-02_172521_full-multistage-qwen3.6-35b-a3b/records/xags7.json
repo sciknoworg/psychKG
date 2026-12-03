@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "self-referential processing",
+    "normalized_construct": null,
+    "measured_by": "Self-referent encoding task (SRET)",
+    "population": "adults aged 18-35 recruited from the Austin community",
+    "setting": "computer-based task in a laboratory",
+    "statistic": "drift rate for negative words: S-carriers M = 1.80, SD = 1.22; LALA M = -2.49, SD = 1.32",
+    "reliability": "Cronbach's alpha = .87, 95% CI [.85, .9] for positive words and .85, 95% CI [.82, .87] for negative words",
+    "justification": "The self-referent encoding task (SRET) was used to measure self-referential processing of positive and negative adjectives."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Center for epidemiologic studies - depression scale (CESD)",
+    "population": "adults aged 18-35 recruited from the Austin community",
+    "setting": "secure online server",
+    "statistic": "M = 6.52, SD = 4.25",
+    "reliability": "Cronbach's alpha = .86, 95% CI [.83, .88]",
+    "justification": "The CESD [28] is a 20-item, self-report scale designed to assess the presence and severity of depressive symptoms over the past week."
+  }
+]

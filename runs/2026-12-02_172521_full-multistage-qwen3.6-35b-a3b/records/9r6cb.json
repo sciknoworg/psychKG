@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "student coping skills use",
+    "normalized_construct": null,
+    "measured_by": "daily surveys",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dashboard is designed to use daily surveys taken by students in each classroom."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "daily surveys",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dashboard is designed to use daily surveys taken by students in each classroom."
+  },
+  {
+    "construct": "feelings about school",
+    "normalized_construct": null,
+    "measured_by": "daily surveys",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dashboard is designed to use daily surveys taken by students in each classroom."
+  },
+  {
+    "construct": "feelings about friends",
+    "normalized_construct": null,
+    "measured_by": "daily surveys",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dashboard is designed to use daily surveys taken by students in each classroom."
+  },
+  {
+    "construct": "student wellbeing",
+    "normalized_construct": null,
+    "measured_by": "daily surveys",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dashboard is designed to use daily surveys taken by students in each classroom."
+  }
+]

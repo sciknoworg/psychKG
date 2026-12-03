@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "sensitivity to outliers",
+    "normalized_construct": null,
+    "measured_by": "Florida-And-Georgia (FLAG) gambling task",
+    "population": "170 young adult college students",
+    "setting": "online implemented in jsPsych",
+    "statistic": "M = .52, SD = .58 for gains; M = .30, SD = .43 for losses",
+    "reliability": null,
+    "justification": "To summarize, in this article, we demonstrate the ability of our newly designed FLAG task to identify and isolate the influence of various cognitive biases, including sensitivity to outliers (curvature), loss aversion, and primacy-recency bias, on decision making."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Florida-And-Georgia (FLAG) gambling task",
+    "population": "170 young adult college students",
+    "setting": "online implemented in jsPsych",
+    "statistic": "M = -1.26, SD = 3.73",
+    "reliability": null,
+    "justification": "To summarize, in this article, we demonstrate the ability of our newly designed FLAG task to identify and isolate the influence of various cognitive biases, including sensitivity to outliers (curvature), loss aversion, and primacy-recency bias, on decision making."
+  },
+  {
+    "construct": "primacy-recency bias",
+    "normalized_construct": null,
+    "measured_by": "Florida-And-Georgia (FLAG) gambling task",
+    "population": "170 young adult college students",
+    "setting": "online implemented in jsPsych",
+    "statistic": "M = 1.28, SD = 1.47",
+    "reliability": null,
+    "justification": "To summarize, in this article, we demonstrate the ability of our newly designed FLAG task to identify and isolate the influence of various cognitive biases, including sensitivity to outliers (curvature), loss aversion, and primacy-recency bias, on decision making."
+  }
+]

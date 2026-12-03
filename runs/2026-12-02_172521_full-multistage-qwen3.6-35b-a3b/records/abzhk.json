@@ -1,0 +1,382 @@
+[
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "reversal learning task (RL-Rev)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RL-ARD we used for the RL-Rev has six free parameters (α, V 0 , δ, Σ, b, t 0 )."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, our MSIT model comprised 8 parameters (v F lank , v Simon , δ, start pos 1 , start pos 2 , V 0 , B, t 0 )."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, our RDM for the RB comprised 10 parameters (V 0,type−trans 1 V 0,type−trans 2 , δ resp 1 ,type 1 , δ resp 2 ,type1 , δ resp 1 ,type 2 , δ resp 2 ,type2 , b stim−trans 1 , b stim−trans 2 , t 0 )."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, the model we used for the RL-SAT was a RL-ARD with eight free parameters (α, V 0,spd , V 0,acc , δ, Σ, b spd , b acc , t 0 )."
+  },
+  {
+    "construct": "threshold",
+    "normalized_construct": null,
+    "measured_by": "reversal learning task (RL-Rev)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RL-ARD we used for the RL-Rev has six free parameters (α, V 0 , δ, Σ, b, t 0 )."
+  },
+  {
+    "construct": "threshold",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, our MSIT model comprised 8 parameters (v F lank , v Simon , δ, start pos 1 , start pos 2 , V 0 , B, t 0 )."
+  },
+  {
+    "construct": "threshold",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, our RDM for the RB comprised 10 parameters (V 0,type−trans 1 V 0,type−trans 2 , δ resp 1 ,type 1 , δ resp 2 ,type1 , δ resp 1 ,type 2 , δ resp 2 ,type2 , b stim−trans 1 , b stim−trans 2 , t 0 )."
+  },
+  {
+    "construct": "threshold",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, the model we used for the RL-SAT was a RL-ARD with eight free parameters (α, V 0,spd , V 0,acc , δ, Σ, b spd , b acc , t 0 )."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "reversal learning task (RL-Rev)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RL-ARD we used for the RL-Rev has six free parameters (α, V 0 , δ, Σ, b, t 0 )."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, our MSIT model comprised 8 parameters (v F lank , v Simon , δ, start pos 1 , start pos 2 , V 0 , B, t 0 )."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, our RDM for the RB comprised 10 parameters (V 0,type−trans 1 V 0,type−trans 2 , δ resp 1 ,type 1 , δ resp 2 ,type1 , δ resp 1 ,type 2 , δ resp 2 ,type2 , b stim−trans 1 , b stim−trans 2 , t 0 )."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In total, the model we used for the RL-SAT was a RL-ARD with eight free parameters (α, V 0,spd , V 0,acc , δ, Σ, b spd , b acc , t 0 )."
+  },
+  {
+    "construct": "information processing ability",
+    "normalized_construct": null,
+    "measured_by": "reversal learning task (RL-Rev)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, for each task we reparameterized the drift rate as a combination of an evidence dependent part of the accumulation process, which is characterized by information processing ability, and an evidence independent part of the accumulation process, which can be characterized as urgency (Trueblood et al., 2021)."
+  },
+  {
+    "construct": "information processing ability",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, for each task we reparameterized the drift rate as a combination of an evidence dependent part of the accumulation process, which is characterized by information processing ability, and an evidence independent part of the accumulation process, which can be characterized as urgency (Trueblood et al., 2021)."
+  },
+  {
+    "construct": "information processing ability",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, for each task we reparameterized the drift rate as a combination of an evidence dependent part of the accumulation process, which is characterized by information processing ability, and an evidence independent part of the accumulation process, which can be characterized as urgency (Trueblood et al., 2021)."
+  },
+  {
+    "construct": "information processing ability",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, for each task we reparameterized the drift rate as a combination of an evidence dependent part of the accumulation process, which is characterized by information processing ability, and an evidence independent part of the accumulation process, which can be characterized as urgency (Trueblood et al., 2021)."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "reversal learning task (RL-Rev)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both urgency and response caution allow decision-makers to strategically adjust their response speed, however, they have unique contributions to the decision-process."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both urgency and response caution allow decision-makers to strategically adjust their response speed, however, they have unique contributions to the decision-process."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both urgency and response caution allow decision-makers to strategically adjust their response speed, however, they have unique contributions to the decision-process."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both urgency and response caution allow decision-makers to strategically adjust their response speed, however, they have unique contributions to the decision-process."
+  },
+  {
+    "construct": "urgency",
+    "normalized_construct": null,
+    "measured_by": "reversal learning task (RL-Rev)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, for each task we reparameterized the drift rate as a combination of an evidence dependent part of the accumulation process, which is characterized by information processing ability, and an evidence independent part of the accumulation process, which can be characterized as urgency (Trueblood et al., 2021)."
+  },
+  {
+    "construct": "urgency",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, for each task we reparameterized the drift rate as a combination of an evidence dependent part of the accumulation process, which is characterized by information processing ability, and an evidence independent part of the accumulation process, which can be characterized as urgency (Trueblood et al., 2021)."
+  },
+  {
+    "construct": "urgency",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, for each task we reparameterized the drift rate as a combination of an evidence dependent part of the accumulation process, which is characterized by information processing ability, and an evidence independent part of the accumulation process, which can be characterized as urgency (Trueblood et al., 2021)."
+  },
+  {
+    "construct": "urgency",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, for each task we reparameterized the drift rate as a combination of an evidence dependent part of the accumulation process, which is characterized by information processing ability, and an evidence independent part of the accumulation process, which can be characterized as urgency (Trueblood et al., 2021)."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "reversal learning task (RL-Rev)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This entails that the difference between reward r and the current expected value Q t is scaled by the learning rate α to determine how much the current value representation is updated to form the new expected value representation following feedback Q t+1 ."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This entails that the difference between reward r and the current expected value Q t is scaled by the learning rate α to determine how much the current value representation is updated to form the new expected value representation following feedback Q t+1 ."
+  },
+  {
+    "construct": "sum of perceived values",
+    "normalized_construct": null,
+    "measured_by": "reversal learning task (RL-Rev)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Third, the sum of the perceived values of all options (van Ravenzwaaij et al., 2019)."
+  },
+  {
+    "construct": "sum of perceived values",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Third, the sum of the perceived values of all options (van Ravenzwaaij et al., 2019)."
+  },
+  {
+    "construct": "Flanker support",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify the evidence in support for each choice, we described the drift rate for choice A as a combination of possible Flanker support, Simon support, and target support (the correct response)."
+  },
+  {
+    "construct": "Simon support",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify the evidence in support for each choice, we described the drift rate for choice A as a combination of possible Flanker support, Simon support, and target support (the correct response)."
+  },
+  {
+    "construct": "start position",
+    "normalized_construct": null,
+    "measured_by": "multi-source interference task (MSIT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We therefore modified the starting point of the accumulator corresponding to the target, based on position of the target."
+  },
+  {
+    "construct": "type transition urgency",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also estimated an urgency term that differs for type transitions, e.g. repetitions in trial type or switches in trial type."
+  },
+  {
+    "construct": "response-specific drift",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This entails that the δ parameter varied depending on each combination of what would be the correct response (\"same\" or \"different\"; same choices are generally easier) and trial type (\"reference\" or \"comparison\"; comparison trials are generally easier)."
+  },
+  {
+    "construct": "stimulus transition threshold",
+    "normalized_construct": null,
+    "measured_by": "reference-back task (RB)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, the winning model comprised a difference in threshold between repetitions in stimulus-identity and switches in stimulus-identity."
+  },
+  {
+    "construct": "speed urgency",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Miletić et al. (2021) found that such SAT manipulations are best described by both drift rate adjustments (in this case separate urgency components, V 0,spd V 0,acc ), as well as threshold adjustments (different thresholds b spd and b acc ;Miletić et al., 2021)."
+  },
+  {
+    "construct": "accuracy urgency",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Miletić et al. (2021) found that such SAT manipulations are best described by both drift rate adjustments (in this case separate urgency components, V 0,spd V 0,acc ), as well as threshold adjustments (different thresholds b spd and b acc ;Miletić et al., 2021)."
+  },
+  {
+    "construct": "speed threshold",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Miletić et al. (2021) found that such SAT manipulations are best described by both drift rate adjustments (in this case separate urgency components, V 0,spd V 0,acc ), as well as threshold adjustments (different thresholds b spd and b acc ;Miletić et al., 2021)."
+  },
+  {
+    "construct": "accuracy threshold",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning speed - accuracy trade-off task (RL-SAT)",
+    "population": "students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Miletić et al. (2021) found that such SAT manipulations are best described by both drift rate adjustments (in this case separate urgency components, V 0,spd V 0,acc ), as well as threshold adjustments (different thresholds b spd and b acc ;Miletić et al., 2021)."
+  }
+]

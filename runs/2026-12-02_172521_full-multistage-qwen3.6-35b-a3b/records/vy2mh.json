@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Lévy Flights (LF) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Evidence accumulation in the LF model can therefore be written as, X(t + ∆t) = X(t) + v • ∆t + Stable(α, β = 0, γ = 1 √ 2 , δ = 0) • ∆t 1 α ."
+  },
+  {
+    "construct": "decision stability",
+    "normalized_construct": null,
+    "measured_by": "Lévy Flights (LF) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For now, we think it is prudent to conclude that the α parameter in LF models can be interpreted as reflecting a psychologically meaningful construct (viz. decision stability)."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "Lévy Flights (LF) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychologically, the boundary separation parameter, a, characterizes response caution, with more widely separated boundaries reflecting more cautious responding (i.e., a greater quantity of evidence is required to trigger a response)."
+  },
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "Lévy Flights (LF) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The start-point parameter, z, is interpreted psychologically as characterizing response bias, and varies uniformly with mean z and range sz."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Lévy Flights (LF) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychologically, the drift rate is determined by the quality of the stimulus."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Lévy Flights (LF) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the DDM, these components of non-decision time are described by the parameter, t0 (also written as Ter)."
+  },
+  {
+    "construct": "strategy instability",
+    "normalized_construct": null,
+    "measured_by": "Lévy Flights (LF) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our analysis suggests that jumps in the LF model might be capturing strategy instability exhibited by relatively inexperienced observers early on in task performance."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "motion discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Evans and Brown 2017, we removed participants with accuracy less than 70%, yielding 30 participants with data that we modeled (i.e., 10 participants in the 'low information' condition, nine in the 'medium information' condition, and 11 in the 'high information' condition)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "motion discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Wieschen et al. (2020) found high positive correlations between response time (RT) and the α parameter, as well as between overall accuracy (ACC) and the α parameter: the shorter the response time (or the faster the response), the smaller the α parameter, which implies that sudden jumps in evidence accumulation contributed to these faster decisions."
+  },
+  {
+    "construct": "reward rate",
+    "normalized_construct": null,
+    "measured_by": "motion discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Figure 5 illustrates the pattern of correlation between α and the reward rate, defined as the proportion of correct responses divided by the mean correct response time."
+  },
+  {
+    "construct": "fast errors",
+    "normalized_construct": null,
+    "measured_by": "motion discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, Voss et al. (2019) showed that LF models can provide highly accurate accounts of fast error patterns in data."
+  }
+]

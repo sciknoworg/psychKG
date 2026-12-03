@@ -15,6 +15,7 @@ variable (``api_key_env``), which may be set in a ``.env`` file.
 from __future__ import annotations
 
 import os
+import re
 from pathlib import Path
 from typing import Any, Literal, Optional
 
@@ -47,12 +48,21 @@ class _Section(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
 
+class StagePrompts(_Section):
+    """Instruction templates for the three calls of multi-stage extraction."""
+    entities: Path
+    relations: Path
+    evidence: Path
+
+
 class DomainConfig(_Section):
     name: str = Field(description="Short domain name, used in prompts and run metadata.")
     description: str = Field(description="One-line description of what is extracted.")
     record_schema: str = Field(description="Import path 'module:Class' of the record schema.")
     system_prompt: Path
     user_prompt: Path
+    stage_prompts: Optional[StagePrompts] = Field(
+        None, description="Needed when extraction.mode is multi_stage.")
 
 
 class PathsConfig(_Section):
@@ -119,6 +129,46 @@ class ValidationConfig(_Section):
     )
 
 
+class ExtractionConfig(_Section):
+    mode: Literal["single_pass", "multi_stage"] = Field(
+        "single_pass",
+        description="single_pass: one call per paper returns full records. "
+                    "multi_stage: three calls - entities, then relations + context, then evidence.",
+    )
+
+
+class RetrievalConfig(_Section):
+    """RAG: give the LLM the most relevant chunks of a paper instead of the whole text."""
+    enabled: bool = False
+    index_dir: Path = Path("data/processed/index")
+    chunk_chars: int = Field(1200, gt=200, description="Target chunk size in characters.")
+    chunk_overlap: int = Field(150, ge=0, description="Characters repeated between neighbouring chunks.")
+    top_k: int = Field(8, gt=0, description="Chunks retrieved per query.")
+    max_chunks: int = Field(40, gt=0, description="Chunks passed to the prompt at most.")
+    max_context_chars: int = Field(24000, gt=0, description="Prompt budget for chunk text.")
+    include_abstract: bool = Field(True, description="Always pass the abstract chunk(s).")
+    rrf_k: int = Field(60, gt=0, description="Reciprocal-rank-fusion constant for merging queries.")
+    section_pattern: Optional[str] = Field(
+        None, description="Regex on section headings whose retrieved chunks get section_boost.")
+    section_boost: float = Field(0.02, ge=0, description="Added to the fused score (one top-1 "
+                                                         "hit is ~0.016 with rrf_k=60).")
+    queries: list[str] = Field(default_factory=list,
+                               description="Search queries; each retrieves top_k chunks.")
+
+    @model_validator(mode="after")
+    def _check(self) -> "RetrievalConfig":
+        if self.enabled and not self.queries:
+            raise ValueError("retrieval.enabled needs at least one entry in retrieval.queries")
+        if self.chunk_overlap >= self.chunk_chars // 2:
+            raise ValueError("retrieval.chunk_overlap must be less than half of chunk_chars")
+        if self.section_pattern:
+            try:
+                re.compile(self.section_pattern)
+            except re.error as exc:
+                raise ValueError(f"retrieval.section_pattern is not a valid regex: {exc}") from None
+        return self
+
+
 class RunConfig(_Section):
     save_prompts: bool = False
 
@@ -128,9 +178,18 @@ class Config(_Section):
     domain: DomainConfig
     paths: PathsConfig
     llm: LLMConfig
+    extraction: ExtractionConfig = ExtractionConfig()
+    retrieval: RetrievalConfig = RetrievalConfig()
     prompt: PromptConfig = PromptConfig()
     validation: ValidationConfig = ValidationConfig()
     run: RunConfig = RunConfig()
+
+    @model_validator(mode="after")
+    def _check_mode(self) -> "Config":
+        if self.extraction.mode == "multi_stage" and self.domain.stage_prompts is None:
+            raise ValueError("extraction.mode=multi_stage needs domain.stage_prompts "
+                             "(entities, relations, evidence templates)")
+        return self
 
     def resolve(self, path: Path) -> Path:
         return path if path.is_absolute() else (self.project_root / path).resolve()

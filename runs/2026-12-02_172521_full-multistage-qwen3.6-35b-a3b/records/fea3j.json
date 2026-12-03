@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "unfamiliar face identification",
+    "normalized_construct": null,
+    "measured_by": "Kent Face Matching Test (KFMT)",
+    "population": "white young adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the short version of the Kent Face Matching Test (KFMT), which comprises 20 match and 20 mismatch face pairings (Fysh & Bindemann, 2018)."
+  },
+  {
+    "construct": "face-matching decisions",
+    "normalized_construct": null,
+    "measured_by": "Kent Face Matching Test (KFMT)",
+    "population": "white young adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed 44 trials of the task (i.e., 40 KFMT trials and four attention-check trials)."
+  },
+  {
+    "construct": "decision-making criterion",
+    "normalized_construct": null,
+    "measured_by": "Kent Face Matching Test (KFMT)",
+    "population": "white young adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For our primary analyses, we converted these data into the signal detection measures of d′ and criterion using hits (defined here as correct 'same' responses on match trials) and false alarms (defined here as incorrect 'same' responses on mismatch trials)."
+  },
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Kent Face Matching Test (KFMT)",
+    "population": "white young adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with our hypothesis that the framing of response options should not affect sensitivity, we found that d′ was comparable across all conditions, F(2, 87) = 0.71, p = 0.49, η 2 = 0.02, BF10 = 0.17."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Kent Face Matching Test (KFMT)",
+    "population": "white young adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a preliminary analysis, we analysed the proportion of correct responses for the three experimental conditions (Same/Different, Same/Not-Same, Same/Proceed-to-Next-Trial)."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "Kent Face Matching Test (KFMT)",
+    "population": "white young adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we analysed the RTs across conditions to investigate whether the framing of response options affected the speed with which face pairs were classified."
+  }
+]

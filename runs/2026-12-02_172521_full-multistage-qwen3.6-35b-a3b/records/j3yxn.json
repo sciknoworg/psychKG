@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "anxiety ratings",
+    "population": "adults recruited from university and community",
+    "setting": "computerized 5-point rating scale",
+    "statistic": "β = 0.22, t(20.9) = 4.99, p < 0.001",
+    "reliability": null,
+    "justification": "In Phase 3, participants viewed each choice set again and rated each of the following in separate blocks: (1) how stressed/anxious they had felt when facing each set, (2) how confident they were with the choice they had made, and (3) how much they liked the set as a whole."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": "adults recruited from university and community",
+    "setting": "computerized 5-point rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Phase 3, participants viewed each choice set again and rated each of the following in separate blocks: (1) how stressed/anxious they had felt when facing each set, (2) how confident they were with the choice they had made, and (3) how much they liked the set as a whole."
+  },
+  {
+    "construct": "set liking",
+    "normalized_construct": null,
+    "measured_by": "set liking ratings",
+    "population": "adults recruited from university and community",
+    "setting": "computerized 5-point rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Phase 3, participants viewed each choice set again and rated each of the following in separate blocks: (1) how stressed/anxious they had felt when facing each set, (2) how confident they were with the choice they had made, and (3) how much they liked the set as a whole."
+  },
+  {
+    "construct": "decision time",
+    "normalized_construct": null,
+    "measured_by": "response time",
+    "population": "adults recruited from university and community",
+    "setting": "computerized choice task",
+    "statistic": "β = 0.07, t(20.8) = 2.66, p = 0.015",
+    "reliability": null,
+    "justification": "Using a similar regression model to examine response time, we found that participants took longer to decide when facing more salient choice sets (β = 0.07, t(20.8) = 2.66, p = 0.015), even when controlling for effects of the value spread and the average value of the set (both of which led to faster decision times; value spread: β = -0.20, t(19.9) = -8.61, p < 0.001, set value: β = -0.11, t(17.2) = -3.58, p = 0.002)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "visual analog liking scale",
+    "population": "adults recruited from university and community",
+    "setting": "computerized rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They evaluated each product on a computerized visual analog liking scale, anchored at 0 ('not at all') and 10 ('a great deal')."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "bipolar rating scale",
+    "population": "adults recruited from university and community",
+    "setting": "computerized rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Phase 1 participants rated each product on a bipolar scale anchored at -10 ('dislike a great deal) and 10 ('like a great deal'), rather than Study 1's unipolar (0 to 10) scale."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "willingness to pay (WTP) procedure",
+    "population": "adults recruited from university and community",
+    "setting": "computerized rating procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, the Phase 4 evaluation consisted of indicating their willingness to pay (WTP) for each item. Participants were asked to imagine that each trial was an independent event in which they had $20.00 to spend. They were asked to indicate how much of this money they would give up to obtain that trial's product, assuming that they would keep any unspent money."
+  },
+  {
+    "construct": "neural activity",
+    "normalized_construct": null,
+    "measured_by": "fMRI",
+    "population": "adults recruited from university and community",
+    "setting": "fMRI scanner",
+    "statistic": "β = 0.14, t(137.9) = 5.09, p < 0.001",
+    "reliability": null,
+    "justification": "To explore this more directly, in Study 4 we scanned participants using fMRI and tested whether anxiety-related regions of the brain would reflect the quadratic pattern observed in self-reported anxiety, and whether these regions selectively responded to salient options when a choice was required."
+  }
+]

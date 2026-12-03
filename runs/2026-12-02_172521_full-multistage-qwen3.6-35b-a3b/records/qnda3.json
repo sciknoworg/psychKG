@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "belief in defendant's guilt",
+    "normalized_construct": null,
+    "measured_by": "\"Is Harrison guilty of theft?\" question",
+    "population": null,
+    "setting": null,
+    "statistic": "93% of prosecutors said that the defendant was guilty, compared to just 55% of defense attorneys",
+    "reliability": null,
+    "justification": "Participants answered a series of nine yes-or-no questions including the target question: \"Is Harrison guilty of theft?\""
+  },
+  {
+    "construct": "belief in defendant's guilt",
+    "normalized_construct": null,
+    "measured_by": "\"Did Harrison steal the jewelry?\" question",
+    "population": null,
+    "setting": null,
+    "statistic": "defense attorneys responded 'no' to the critical question 19% of the time compared to 2% for the control questions",
+    "reliability": null,
+    "justification": "The other change was to the critical dependent measure. This was changed from \"Is Harrison guilty?\" to \"Did Harrison steal the jewelry?\" Whereas the former could be interpreted as a question about whether Harrison was or should be found guilty, the latter question pertains only to factual guilt."
+  },
+  {
+    "construct": "certainty of guilt",
+    "normalized_construct": null,
+    "measured_by": "Likert scale from −3 to 3",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 2.69, SD = 0.93; M = 0.46, SD = 2.56",
+    "reliability": null,
+    "justification": "Participants indicated the extent to which they agreed or disagreed with the following statements: \"I'm 100% certain that Harrison is guilty of theft\" and \"Given the evidence, I should be 100% certain that Harrison is guilty of theft.\" Responses were on a Likert scale from −3 (\"Strongly disagree\") to 3 (\"Strongly agree\")."
+  },
+  {
+    "construct": "certainty of guilt",
+    "normalized_construct": null,
+    "measured_by": "free response item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants explained their answers on a free response item."
+  },
+  {
+    "construct": "belief in defendant's guilt",
+    "normalized_construct": null,
+    "measured_by": "mouse cursor trajectories",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then we asked \"Is the defendant guilty?\" and recorded mouse cursor trajectories as participants clicked a button labeled 'yes' or 'no'."
+  },
+  {
+    "construct": "plausibility of absurd theories",
+    "normalized_construct": null,
+    "measured_by": "rating scale from 0% to 100%",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 6.51, SE = 1.94, t = 3.35, p < 0.001",
+    "reliability": null,
+    "justification": "Participants rated the probability that each theory was true, from 0% to 100%."
+  },
+  {
+    "construct": "plausibility of absurd theories",
+    "normalized_construct": null,
+    "measured_by": "dropdown list of probabilities",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 0.82, SE = 0.36, z = 2.29, p = 0.022",
+    "reliability": null,
+    "justification": "We addressed this in Study 6 by replacing the slider scale with a dropdown list of probabilities. Participants could indicate the probability of each theory being true by selecting one of 24 options: 0% (coded in the data as \"1\"), Greater than 0% but no greater than 1%, Greater than 1% but no greater than 5%, Greater than 5% but no greater than 10%, Greater than 10% but no greater than 15%, ..., Greater than 95% but less than 100%, 100% (coded in the data as \"24\")."
+  },
+  {
+    "construct": "global evaluations of defendant",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 0.56, SE = 0.20, t = 2.37, p = 0.02",
+    "reliability": null,
+    "justification": "Participants responded to each question on a 7-point scale."
+  },
+  {
+    "construct": "subjective probability of guilty verdict",
+    "normalized_construct": null,
+    "measured_by": "guess the probability of the jury finding the defendant guilty",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 1.25, SE = 0.25, t = 4.94, p < 0.001",
+    "reliability": null,
+    "justification": "Then came a dependent measure: participants guessed the probability of the jury finding the defendant guilty."
+  },
+  {
+    "construct": "reservation point in plea negotiation",
+    "normalized_construct": null,
+    "measured_by": "reservation point scale (one to fourteen years)",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 1.53, SE = 0.37, t = 4.14, p < 0.001",
+    "reliability": null,
+    "justification": "The response scale ranged from one to fourteen years. Answers constituted participants' reservation points--the least attractive offers they found acceptable."
+  },
+  {
+    "construct": "advocacy goals",
+    "normalized_construct": null,
+    "measured_by": "advocacy game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For our studies, we developed an \"advocacy game\" to capture this essential ingredient of advocacy goals."
+  },
+  {
+    "construct": "advocacy goals",
+    "normalized_construct": null,
+    "measured_by": "\"Attorney at Law\" game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For instance, in the instructions for the \"Attorney at Law\" game, participants were told that \"To disprove a piece of [exonerating / incriminating] evidence, you must type the phrase ['Stole the jewelry!' / 'Didn't steal the jewelry!'] as soon as you see Harrison.\""
+  }
+]

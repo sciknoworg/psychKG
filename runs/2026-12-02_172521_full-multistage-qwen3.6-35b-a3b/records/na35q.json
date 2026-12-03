@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Random Dot Motion (RDM) task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As the coherence in both directions increased, the average log response time decreased."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Random Dot Motion (RDM) task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As the difference in coherence between the left and right directions increased, participants responded with greater accuracy, B=1.296, 95% CI [1.132, 1.458], p<0.001."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "grating stimuli task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with Experiment 1, as the contrast between each grating stimulus and the background increased, the average log response time decreased."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "grating stimuli task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with Experiment 1, as the difference in contrast between the left and right gratings increased, participants responded with greater accuracy, B=4.731, 95% CI [4.272,5.191], p<0.001."
+  }
+]

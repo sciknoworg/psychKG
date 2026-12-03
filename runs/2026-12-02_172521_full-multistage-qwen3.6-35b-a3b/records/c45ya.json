@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Support for climate adaptation",
+    "normalized_construct": null,
+    "measured_by": "58-item scale for support for specific urban adaptation measures",
+    "population": "urban population aged 18-60 in large cities in Czechia, Hungary, Poland, and Slovakia",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α =.92-.94",
+    "justification": "Support of climate adaptation in cities was assessed with 58 items eliciting support for specific urban adaptation measures (see Appendix for details of items); an example of an item: \"Installation of roofs designed to capture and reuse rainwater on public buildings.\""
+  },
+  {
+    "construct": "Intention to engage in climate mitigation behavior",
+    "normalized_construct": null,
+    "measured_by": "58-item scale for intention to engage in specific climate mitigation actions",
+    "population": "urban population aged 18-60 in large cities in Czechia, Hungary, Poland, and Slovakia",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α =.79-.81",
+    "justification": "Intention to engage in climate mitigation behavior was assessed with 58 items eliciting individual intention to engage in specific climate mitigation actions over the next year."
+  },
+  {
+    "construct": "Biospheric value",
+    "normalized_construct": null,
+    "measured_by": "Environmental Portrait Value Questionnaire (E-PVQ)",
+    "population": "urban population aged 18-60 in large cities in Czechia, Hungary, Poland, and Slovakia",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .90-.91",
+    "justification": "Social dilemma preferences were assessed using biospheric (four items), egoistic (five items), and altruistic (five items) subscales from the Environmental Portrait Value Questionnaire (E-PVQ, Bouman et al., 2018)."
+  },
+  {
+    "construct": "Egoistic value",
+    "normalized_construct": null,
+    "measured_by": "Environmental Portrait Value Questionnaire (E-PVQ)",
+    "population": "urban population aged 18-60 in large cities in Czechia, Hungary, Poland, and Slovakia",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .74-.79",
+    "justification": "Social dilemma preferences were assessed using biospheric (four items), egoistic (five items), and altruistic (five items) subscales from the Environmental Portrait Value Questionnaire (E-PVQ, Bouman et al., 2018)."
+  },
+  {
+    "construct": "Altruistic value",
+    "normalized_construct": null,
+    "measured_by": "Environmental Portrait Value Questionnaire (E-PVQ)",
+    "population": "urban population aged 18-60 in large cities in Czechia, Hungary, Poland, and Slovakia",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = 79-84",
+    "justification": "Social dilemma preferences were assessed using biospheric (four items), egoistic (five items), and altruistic (five items) subscales from the Environmental Portrait Value Questionnaire (E-PVQ, Bouman et al., 2018)."
+  },
+  {
+    "construct": "Focus on future consequences",
+    "normalized_construct": null,
+    "measured_by": "Consideration of Future Consequences scale (CFC)",
+    "population": "urban population aged 18-60 in large cities in Czechia, Hungary, Poland, and Slovakia",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .67-.74",
+    "justification": "Temporal dilemma preferences were assessed with the Consideration of Future Consequences scale (CFC, Strathman et al., 1994). Five items from this scale captured focus on future consequences (CFC-F); an example of an item: \"I consider how things might be in the future.\""
+  },
+  {
+    "construct": "Focus on immediate consequences",
+    "normalized_construct": null,
+    "measured_by": "Consideration of Future Consequences scale (CFC)",
+    "population": "urban population aged 18-60 in large cities in Czechia, Hungary, Poland, and Slovakia",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = 80 -.84",
+    "justification": "Another seven items captured focus on immediate consequences (CFC-I); an example of an item: \"I mainly act to satisfy my immediate concerns, figuring the future will take care of itself.\""
+  }
+]

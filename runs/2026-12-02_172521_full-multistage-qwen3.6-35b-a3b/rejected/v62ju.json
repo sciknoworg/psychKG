@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.9
+    },
+    "record": {
+      "construct": "drift rate",
+      "normalized_construct": null,
+      "measured_by": "Hierarchical Drift Diffusion Model (HDDM)",
+      "population": "deaf signers, hearing signers and hearing non-signers",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "The psychological processes underlying the observed RT and error distributions were modeled using the Hierarchical Drift Diffusion Model (HDDM) developed by Wiecki et al. (2013). The three parameters being modelled -decision bound (a), drift rate (v) and nondecision time (t) -were allowed to vary as a function of both group (deaf signer, hearing non signer, hearing signer) and visual hemifield (inferior, superior)."
+    }
+  }
+]

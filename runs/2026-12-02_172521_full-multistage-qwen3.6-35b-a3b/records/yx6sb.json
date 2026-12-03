@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "Trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory trait scale (STAI-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We administered two trait anxiety scales to capture its multidimensionality: State-Trait Anxiety Inventory trait scale (STAI-T; Spielberger, 1983) and State-Trait Inventory for Cognitive and Somatic Anxiety trait scale (STICSA-T; Ree et al., 2008), which were filled out after the behavioral task (other scales administered were reported in Supplementary Methods)."
+  },
+  {
+    "construct": "Trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety trait scale (STICSA-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We administered two trait anxiety scales to capture its multidimensionality: State-Trait Anxiety Inventory trait scale (STAI-T; Spielberger, 1983) and State-Trait Inventory for Cognitive and Somatic Anxiety trait scale (STICSA-T; Ree et al., 2008), which were filled out after the behavioral task (other scales administered were reported in Supplementary Methods)."
+  },
+  {
+    "construct": "Somatic Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory trait scale (STAI-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extract latent factors of trait anxiety and reduce dimensionality, we conducted an exploratory factor analysis (EFA) on all items from STICSA-T and STAI-T (N = 82)."
+  },
+  {
+    "construct": "Somatic Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety trait scale (STICSA-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extract latent factors of trait anxiety and reduce dimensionality, we conducted an exploratory factor analysis (EFA) on all items from STICSA-T and STAI-T (N = 82)."
+  },
+  {
+    "construct": "Cognitive Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory trait scale (STAI-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extract latent factors of trait anxiety and reduce dimensionality, we conducted an exploratory factor analysis (EFA) on all items from STICSA-T and STAI-T (N = 82)."
+  },
+  {
+    "construct": "Cognitive Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety trait scale (STICSA-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extract latent factors of trait anxiety and reduce dimensionality, we conducted an exploratory factor analysis (EFA) on all items from STICSA-T and STAI-T (N = 82)."
+  },
+  {
+    "construct": "Negative Affect",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory trait scale (STAI-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extract latent factors of trait anxiety and reduce dimensionality, we conducted an exploratory factor analysis (EFA) on all items from STICSA-T and STAI-T (N = 82)."
+  },
+  {
+    "construct": "Negative Affect",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety trait scale (STICSA-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extract latent factors of trait anxiety and reduce dimensionality, we conducted an exploratory factor analysis (EFA) on all items from STICSA-T and STAI-T (N = 82)."
+  },
+  {
+    "construct": "Low Self-esteem",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory trait scale (STAI-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extract latent factors of trait anxiety and reduce dimensionality, we conducted an exploratory factor analysis (EFA) on all items from STICSA-T and STAI-T (N = 82)."
+  },
+  {
+    "construct": "Low Self-esteem",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety trait scale (STICSA-T)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extract latent factors of trait anxiety and reduce dimensionality, we conducted an exploratory factor analysis (EFA) on all items from STICSA-T and STAI-T (N = 82)."
+  },
+  {
+    "construct": "Directed exploration",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed 30 blocks of a two-armed bandit task adapted from Gershman (2019)."
+  },
+  {
+    "construct": "Random exploration",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed 30 blocks of a two-armed bandit task adapted from Gershman (2019)."
+  },
+  {
+    "construct": "Undirected exploration",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed 30 blocks of a two-armed bandit task adapted from Gershman (2019)."
+  }
+]

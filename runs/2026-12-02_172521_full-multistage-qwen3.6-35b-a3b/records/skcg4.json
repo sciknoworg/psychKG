@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "priors",
+    "normalized_construct": null,
+    "measured_by": "number-to-position mapping task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We propose that the number-to-position mapping task with finger tracking is a powerful paradigm to investigate fine-grained aspects of priors in a simple decision-making scenario."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "number-to-position mapping task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We propose that the number-to-position mapping task with finger tracking is a powerful paradigm to investigate fine-grained aspects of priors in a simple decision-making scenario."
+  },
+  {
+    "construct": "priors",
+    "normalized_construct": null,
+    "measured_by": "finger tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We show how this prior replacement, with its two processing stages, can be captured with a simple behavioral method: tracking the finger movement as participants point to a response location."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "finger tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We show how this prior replacement, with its two processing stages, can be captured with a simple behavioral method: tracking the finger movement as participants point to a response location."
+  },
+  {
+    "construct": "priors",
+    "normalized_construct": null,
+    "measured_by": "number-line task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We propose that the number-to-position mapping task with finger tracking is a powerful paradigm to investigate fine-grained aspects of priors in a simple decision-making scenario."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "number-line task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We propose that the number-to-position mapping task with finger tracking is a powerful paradigm to investigate fine-grained aspects of priors in a simple decision-making scenario."
+  },
+  {
+    "construct": "finger movement",
+    "normalized_construct": null,
+    "measured_by": "finger tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We show how this prior replacement, with its two processing stages, can be captured with a simple behavioral method: tracking the finger movement as participants point to a response location."
+  }
+]

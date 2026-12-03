@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "semi-continuous confidence scale",
+    "population": "N = 46 volunteers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participant expresses his/her opinion on a semi-continuous confidence scale ranging from \"100% sure left\" to \"100% sure right\"."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "explicit trust ratings questionnaire",
+    "population": "N = 46 volunteers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After every two experimental blocks, participants answered a brief questionnaire about their explicit opinions about the four advisers. Four questions asked participants to directly rate on a scale from 1 (Not at all) to 50 (Extremely) how much they thought each adviser was accurate (Q1), confident (Q2), trustworthy (Q3) and influential on their own choices (Q4) (see SI for complete description)."
+  },
+  {
+    "construct": "advice influence",
+    "normalized_construct": null,
+    "measured_by": "implicit advice influence measure",
+    "population": "N = 46 volunteers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Figure 2B plots averaged advisor influence, the implicit measure of learning about advice reliability. Influence was quantified as the signed difference between post and pre-advice confidence (Equation 3, Supplementary Information) and represents the shift in confidence observed after social information."
+  },
+  {
+    "construct": "advisor calibration",
+    "normalized_construct": null,
+    "measured_by": "Type 2 ROC (A ROC)",
+    "population": null,
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Calibration is a term used in metacognitive studies indicating the strength of co-variation between confidence judgments and accuracy. Here we quantify calibration as Type 2 A ROC (A ROC ), a method which does not make assumptions about the gen-erative model of confidence (Fleming & Lau, 2014"
+  },
+  {
+    "construct": "advisor reliability",
+    "normalized_construct": null,
+    "measured_by": "judge-advisor system paradigm",
+    "population": "N = 46 volunteers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Much of this literature employs the judge-advisor system (JAS) paradigm (Bonaccio & Dalal, 2006;Rader et al., 2017;Sniezek & Buckley, 1989;Yaniv & Kleinberger, 2000), in which a participant (\"judge\") is typically asked to give a first answer to a question and is then presented with the opinions of one or more advisors whose advice can then be used to update the initial judgment."
+  },
+  {
+    "construct": "advisor accuracy",
+    "normalized_construct": null,
+    "measured_by": "dot-count comparison task",
+    "population": "N = 46 volunteers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The perceptual task used is a dot-count comparison task already described in Boldt and Yeung (2015), in which participants are asked to judge which of two boxes contains more dots ( Figure 1A)."
+  }
+]

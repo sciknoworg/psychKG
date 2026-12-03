@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "gaze behavior",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 desk-mounted eye tracker",
+    "population": "Forty participants (45.16% female, mean age = 23.19, SD = 2.95)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye-movements were recorded with an EyeLink 1000 desk-mounted eye tracker (SR Research, Ontario, Canada), which has a reported average accuracy between .25 and .50° of visual angle and RMS resolution of .01° (www.sr-research.com)."
+  },
+  {
+    "construct": "information acquisition",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 desk-mounted eye tracker",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye-movements were recorded with an EyeLink 1000 desk-mounted eye tracker (SR Research, Ontario, Canada), which has a reported average accuracy between .25 and .50° of visual angle and RMS resolution of .01° (www.sr-research.com)."
+  },
+  {
+    "construct": "decision processes",
+    "normalized_construct": null,
+    "measured_by": "strategy check",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each choice in a gamble problem, we implemented a strategy check, that is, participants had to indicate properties of the previous gamble problem of which they should only be aware if they applied the demanded strategy."
+  },
+  {
+    "construct": "cognitive processes",
+    "normalized_construct": null,
+    "measured_by": "strategy check",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each choice in a gamble problem, we implemented a strategy check, that is, participants had to indicate properties of the previous gamble problem of which they should only be aware if they applied the demanded strategy."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "risky gamble problems",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then presented with the 21 risky gamble problems in within-block randomized order and asked to choose the correct gamble option (A, B) given the instructed strategy."
+  }
+]

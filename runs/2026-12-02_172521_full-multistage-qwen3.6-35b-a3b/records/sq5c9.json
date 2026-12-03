@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "beliefs about treatment efficacy",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After responding to these questions, participants were then asked on a five-point Likert scale whether they believe B-12 injections are an effective medical treatment (1 = \"Not effective at all\", 5 = \"Extremely effective\")."
+  },
+  {
+    "construct": "willingness to try treatment",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, participants were asked how likely it was they would try B-12 injections on a five-point Likert scale."
+  },
+  {
+    "construct": "willingness to give treatment to child",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, participants were asked how likely it was they would try B-12 injections on a five-point Likert scale. Second, they were asked how likely they were to give B-12 injections to their child (if applicable)."
+  },
+  {
+    "construct": "familiarity with treatment",
+    "normalized_construct": null,
+    "measured_by": "pretest questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, participants answered a brief questionnaire examining their familiarity with B-12 injections (Yes/No), then they indicated whether they are currently receiving or have received B-12 injections (Yes/No), and finally they indicated whether they are currently considering receiving B-12 injections as a medical treatment (Yes/No)."
+  },
+  {
+    "construct": "attitudes about preventative health treatments",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After responding to these pretest questions, participants were then asked on a five-point Likert scale whether they believe these were effective preventative health treatments (1 = \"Not effective at all\", 5 = \"Extremely effective\")."
+  },
+  {
+    "construct": "medical skepticism beliefs",
+    "normalized_construct": null,
+    "measured_by": "individual differences measures",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing this portion of the study, participants completed individual differences measures related to beliefs in medical skepticism, holistic medicine, and finally demographic questions."
+  },
+  {
+    "construct": "holistic medicine beliefs",
+    "normalized_construct": null,
+    "measured_by": "individual differences measures",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing this portion of the study, participants completed individual differences measures related to beliefs in medical skepticism, holistic medicine, and finally demographic questions."
+  }
+]

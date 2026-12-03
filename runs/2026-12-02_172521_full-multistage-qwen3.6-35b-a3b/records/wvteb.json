@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "cortical arousal",
+    "normalized_construct": null,
+    "measured_by": "Critical Flicker Fusion task",
+    "population": "well-trained junior athletes",
+    "setting": "dark and quiet room",
+    "statistic": "β = .37, SE = .13, p = .028",
+    "reliability": null,
+    "justification": "We also decided to assess overall central nervous system arousal through a visual sensory-discrimination task called critical flicker fusion task (CFF) [18]."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Simon task",
+    "population": "well-trained junior athletes",
+    "setting": "while cycling on an ergometer",
+    "statistic": "β = .11, SE = .0019, p < .001",
+    "reliability": null,
+    "justification": "Among the diversity of cognitive processes involved in sporting performance, we decided to focus on decision-making and executive control through the Simon task achievement [17]."
+  },
+  {
+    "construct": "executive control",
+    "normalized_construct": null,
+    "measured_by": "Simon task",
+    "population": "well-trained junior athletes",
+    "setting": "while cycling on an ergometer",
+    "statistic": "β = .11, SE = .0019, p < .001",
+    "reliability": null,
+    "justification": "Among the diversity of cognitive processes involved in sporting performance, we decided to focus on decision-making and executive control through the Simon task achievement [17]."
+  },
+  {
+    "construct": "information processing efficiency",
+    "normalized_construct": null,
+    "measured_by": "Simon task",
+    "population": "well-trained junior athletes",
+    "setting": "while cycling on an ergometer",
+    "statistic": "β = .11, SE = .0019, p < .001",
+    "reliability": null,
+    "justification": "Efficiency rate was defined by accuracy (\"accuracy\" takes a value of 1 if the trial is correct, and 0 otherwise) divided by RT (expressed in seconds)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Simon task",
+    "population": "well-trained junior athletes",
+    "setting": "while cycling on an ergometer",
+    "statistic": "β = -.0057, SE = .0014, p < 0.001",
+    "reliability": null,
+    "justification": "First, performance was evaluated by response accuracy (error rate), speed (reaction time, RT) as well as efficiency rate and coefficient of variation of reaction time."
+  },
+  {
+    "construct": "response accuracy",
+    "normalized_construct": null,
+    "measured_by": "Simon task",
+    "population": "well-trained junior athletes",
+    "setting": "while cycling on an ergometer",
+    "statistic": "β = .143 SE = .068, p =.050",
+    "reliability": null,
+    "justification": "First, performance was evaluated by response accuracy (error rate), speed (reaction time, RT) as well as efficiency rate and coefficient of variation of reaction time."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Simon task",
+    "population": "well-trained junior athletes",
+    "setting": "while cycling on an ergometer",
+    "statistic": "all ps > .51",
+    "reliability": null,
+    "justification": "Secondly, the impulsivity level was evaluated by the Error Location Index (ELI), which measures the proportion of fast errors that are located among the fastest trials."
+  },
+  {
+    "construct": "inhibition",
+    "normalized_construct": null,
+    "measured_by": "Simon task",
+    "population": "well-trained junior athletes",
+    "setting": "while cycling on an ergometer",
+    "statistic": "all ps > .13",
+    "reliability": null,
+    "justification": "Finally, inhibition ability was evaluated by the Interference Dynamics Index (IDI), which measures the concentration of the interference effect (i.e., the difference between RTs of IN and CO trials) among the fastest trials [23]."
+  },
+  {
+    "construct": "perceived exertion",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "well-trained junior athletes",
+    "setting": "during exercise",
+    "statistic": "β = -0.58, SE = 0.26, p =.05",
+    "reliability": null,
+    "justification": "The participant's perceived exertion (RPE) was assessed using a visual analogue scale since it has shown a good reproducibility and sensitivity to assess the perceived exertion during exercise [21]."
+  }
+]

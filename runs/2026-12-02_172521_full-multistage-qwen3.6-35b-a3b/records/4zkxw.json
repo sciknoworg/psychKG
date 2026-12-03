@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "information-seeking behaviour",
+    "normalized_construct": null,
+    "measured_by": "Becker-DeGroot-Marschak auction (BDM auction)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To gauge participants' interest in receiving information from an additional source (which was always reliable) using a BDM auction procedure, before they chose which lottery outcome they believed to occur."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "binary lottery task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A one-way repeated-measures ANOVA showed significant differences in choice accuracy (i.e., frequency of choosing the winning colour) between winprobability difference levels F (2, 330) = 109.81, p < .001, η 2 = .107, indicating that choice accuracy indeed increased with the difference in win-probability between colours (Figure 2A)."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this, they were asked to provide a confidence rating corresponding to how likely they believed their chosen colour was to win. This rating was made on a continuous scale ranging from 0 to 100."
+  }
+]

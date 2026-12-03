@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "Gambling Disorder",
+    "normalized_construct": null,
+    "measured_by": "Mini-International Neuropsychiatric Interview-Plus [MINI]",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "structured psychiatric interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All subjects underwent a structured psychiatric interview [Mini-International Neuropsychiatric Interview-Plus] (Sheehan et al., 1998), which further confirmed criteria for DSM-5 Gambling Disorder in the GD group, or the lack thereof in HCs."
+  },
+  {
+    "construct": "Nicotine dependence",
+    "normalized_construct": null,
+    "measured_by": "Fagerstrom Test for Nicotine Dependence [FTND]",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On day one, participants completed the MINI interview, the Fagerstrom Test for Nicotine Dependence [FTND] (Heatherton et al., 1991) and the Alcohol Use Disorders Identification Test [AUDIT] (Saunders et al., 1993)."
+  },
+  {
+    "construct": "Alcohol use",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test [AUDIT]",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On day one, participants completed the MINI interview, the Fagerstrom Test for Nicotine Dependence [FTND] (Heatherton et al., 1991) and the Alcohol Use Disorders Identification Test [AUDIT] (Saunders et al., 1993)."
+  },
+  {
+    "construct": "Verbal IQ",
+    "normalized_construct": null,
+    "measured_by": "Dutch Adult Reading Test",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "cognitive assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the second day, we tested participants' verbal IQ (using the Dutch Adult Reading Test (Schmand et al., 1991) and working memory (using the digit span, part of the Wechsler Adult Intelligence Scale; (Wechsler, 1981)."
+  },
+  {
+    "construct": "Working memory",
+    "normalized_construct": null,
+    "measured_by": "digit span, part of the Wechsler Adult Intelligence Scale",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "cognitive assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the second day, we tested participants' verbal IQ (using the Dutch Adult Reading Test (Schmand et al., 1991) and working memory (using the digit span, part of the Wechsler Adult Intelligence Scale; (Wechsler, 1981)."
+  },
+  {
+    "construct": "Gambling-related problems",
+    "normalized_construct": null,
+    "measured_by": "Problem Gambling Severity Index [PGSI]",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experience of gambling-related problems was assessed using the past-12-month Problem Gambling Severity Index [PGSI] (Ferris & Wynne, 2001) and the Gamblers' Beliefs Questionnaire [GBQ] (Steenbergh et al., 2002)."
+  },
+  {
+    "construct": "Gambling-related distortions",
+    "normalized_construct": null,
+    "measured_by": "Gamblers' Beliefs Questionnaire [GBQ]",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experience of gambling-related problems was assessed using the past-12-month Problem Gambling Severity Index [PGSI] (Ferris & Wynne, 2001) and the Gamblers' Beliefs Questionnaire [GBQ] (Steenbergh et al., 2002)."
+  },
+  {
+    "construct": "Acute psychosocial stress",
+    "normalized_construct": null,
+    "measured_by": "Socially Evaluated Cold-Pressor Test [SECPT]",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To induce acute psychosocial stress, subjects underwent the Socially Evaluated Cold-Pressor Test [SECPT], a well-validated method for stress induction (Schwabe et al., 2008)."
+  },
+  {
+    "construct": "Cortisol levels",
+    "normalized_construct": null,
+    "measured_by": "Salivettes®",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "saliva sampling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Saliva samples were taken using Salivettes® (Sarstedt, Germany) to measure cortisol levels before (at -15 min) and after (three times: at +10, +60 and +80 minutes) stress induction (t=0)."
+  },
+  {
+    "construct": "Subjective stress",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "self-report rating",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, subjects rated how unpleasant, stressful and difficult to sustain they had experienced the procedure on a 7-point Likert scale immediately after the SECPT or control manipulation."
+  },
+  {
+    "construct": "Model-free control",
+    "normalized_construct": null,
+    "measured_by": "Two-step Markov decision task",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed 201 trials of the two-step Markov decision task (Daw et al., 2011), designed to distinguish between model-free and model-based learning strategies ( Figure 1A)."
+  },
+  {
+    "construct": "Model-based control",
+    "normalized_construct": null,
+    "measured_by": "Two-step Markov decision task",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed 201 trials of the two-step Markov decision task (Daw et al., 2011), designed to distinguish between model-free and model-based learning strategies ( Figure 1A)."
+  },
+  {
+    "construct": "Goal-directed decision making",
+    "normalized_construct": null,
+    "measured_by": "Two-step Markov decision task",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed 201 trials of the two-step Markov decision task (Daw et al., 2011), designed to distinguish between model-free and model-based learning strategies ( Figure 1A)."
+  },
+  {
+    "construct": "Habitual decision making",
+    "normalized_construct": null,
+    "measured_by": "Two-step Markov decision task",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed 201 trials of the two-step Markov decision task (Daw et al., 2011), designed to distinguish between model-free and model-based learning strategies ( Figure 1A)."
+  },
+  {
+    "construct": "Balance between model-based and model-free control",
+    "normalized_construct": null,
+    "measured_by": "Two-step Markov decision task",
+    "population": "Gambling disorder patients and healthy controls",
+    "setting": "behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed 201 trials of the two-step Markov decision task (Daw et al., 2011), designed to distinguish between model-free and model-based learning strategies ( Figure 1A)."
+  }
+]

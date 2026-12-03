@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "2-armed bandit task",
+    "population": "human participants",
+    "setting": "online MTurk platform",
+    "statistic": "t(78)= 3.56, p<.001",
+    "reliability": null,
+    "justification": "In a 2-armed bandit task, the reverse feedback reveals to participants only the outcome of the unchosen alternative. In a behavioral experiment, human participants were incentivized to maximize their per-trial reward while exploring the reward-distribution associated with two alternatives. Randomly assigning participants to a specific type of feedback, we find that participants in the partial and reverse feedback condition demonstrated behavior consistent with risk aversion and risk seeking."
+  }
+]

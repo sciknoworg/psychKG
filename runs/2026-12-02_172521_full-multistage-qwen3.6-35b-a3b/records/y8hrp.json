@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "Broad Autism Phenotype Questionnaire (BAPQ)",
+    "population": "1001 online participants aged 18-75+",
+    "setting": "online platform Prolific",
+    "statistic": "rho=-0.1166, p=0.0002",
+    "reliability": null,
+    "justification": "We capitalize on this approach to uncover the relationship between autistic traits as measured by the Broad Autism Phenotype Questionnaire (BAPQ) and explore-exploit balance in a three-armed restless bandit decision making task in a large (1001 participants) sample."
+  },
+  {
+    "construct": "broad autism phenotypes",
+    "normalized_construct": null,
+    "measured_by": "Broad Autism Phenotype Questionnaire (BAPQ)",
+    "population": "1001 online participants aged 18-75+",
+    "setting": "online platform Prolific",
+    "statistic": "rho=-0.1166, p=0.0002",
+    "reliability": null,
+    "justification": "The BAPQ was developed to measure broad autism phenotypes (BAP) in non-autistic relatives of autistic individuals, with high sensitivity for detecting BAP when comparing relatives of autistic individuals to non-autistic controls (22,38)."
+  },
+  {
+    "construct": "executive function",
+    "normalized_construct": null,
+    "measured_by": "three-armed restless bandit task",
+    "population": "1001 online participants aged 18-75+",
+    "setting": "online platform Prolific",
+    "statistic": "rho=-0.135, p<0.001",
+    "reliability": null,
+    "justification": "In this study, we aimed to examine how executive function, as measured through latent cognitive strategies employed to navigate an uncertain environment, relates to broad autism phenotypes across social and nonsocial behavioral domains in a large online sample (n=1001)."
+  },
+  {
+    "construct": "cognitive flexibility",
+    "normalized_construct": null,
+    "measured_by": "three-armed restless bandit task",
+    "population": "1001 online participants aged 18-75+",
+    "setting": "online platform Prolific",
+    "statistic": "rho=-0.1166, p=0.0002",
+    "reliability": null,
+    "justification": "One way to measure cognitive flexibility is to examine shift behavior (24,25). We calculated the probability of shifting to a different option on a given trial and examined whether this shifting behavior correlated with BAPQ total or subscale scores."
+  },
+  {
+    "construct": "exploration-exploitation balance",
+    "normalized_construct": null,
+    "measured_by": "three-armed restless bandit task",
+    "population": "1001 online participants aged 18-75+",
+    "setting": "online platform Prolific",
+    "statistic": "rho=-0.135, p<0.001",
+    "reliability": null,
+    "justification": "Balancing exploration and exploitation, collectively a \"strategy\", is essential for adapting to changing environments and sustaining long-term reward. Examining individual strategy allows us to link latent cognitive axes of decision making with autism-related phenotypes across behavioral domains. We used a variant of a classic bandit task, the three-armed restless bandit, to examine how individuals learn and explore in an uncertain environment."
+  }
+]

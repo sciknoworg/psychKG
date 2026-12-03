@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "7-point scales",
+    "population": "Participants (N = 198)",
+    "setting": "informal study conducted as part of a class project",
+    "statistic": null,
+    "reliability": "α > .81",
+    "justification": "On 7-point scales, they rated both players on the adjectives competent, intelligent, and rational, as well as on the adjectives moral, benevolent, and principled."
+  },
+  {
+    "construct": "morality",
+    "normalized_construct": null,
+    "measured_by": "7-point scales",
+    "population": "Participants (N = 198)",
+    "setting": "informal study conducted as part of a class project",
+    "statistic": null,
+    "reliability": "α > .78",
+    "justification": "On 7-point scales, they rated both players on the adjectives competent, intelligent, and rational, as well as on the adjectives moral, benevolent, and principled."
+  },
+  {
+    "construct": "power",
+    "normalized_construct": null,
+    "measured_by": "7-point scales",
+    "population": "Participants (N = 198)",
+    "setting": "informal study conducted as part of a class project",
+    "statistic": "d = .19",
+    "reliability": null,
+    "justification": "Despite the apparent advantages for row, respondents did not perceive a strong power differential between row (M = 4.16) and column (M = 4.00), d = .09, on 7-point scales."
+  },
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "7-point scales",
+    "population": "students (N = 373)",
+    "setting": "general power game",
+    "statistic": "d = .24",
+    "reliability": null,
+    "justification": "They did, however, consider row (M = 4.13) to be happier than column (M = 3.74), d = .24."
+  },
+  {
+    "construct": "self-enhancement",
+    "normalized_construct": null,
+    "measured_by": "self-ratings",
+    "population": "Participants (N = 198)",
+    "setting": "informal study conducted as part of a class project",
+    "statistic": "d = 1.10",
+    "reliability": null,
+    "justification": "We estimated the statistical relationship between self-enhancement and social projection in two data sets. Each data set comprised judgments from about 200 respondents, which we separated into 10 equally large subsamples, computed self-enhancement as the difference between average self-ratings and average ratings of the average other, and social projection as the correlation between self-ratings and other ratings over respondents."
+  },
+  {
+    "construct": "social projection",
+    "normalized_construct": null,
+    "measured_by": "self-ratings",
+    "population": "Participants (N = 198)",
+    "setting": "informal study conducted as part of a class project",
+    "statistic": "mean r = .26",
+    "reliability": null,
+    "justification": "Social projection was captured by the correlations-across respondents-between self-ratings and ratings of others (mean r = .26)."
+  },
+  {
+    "construct": "role preference",
+    "normalized_construct": null,
+    "measured_by": "ultimatum game",
+    "population": "Participants (N = 198)",
+    "setting": "ultimatum game",
+    "statistic": "56% opted for the proposer role",
+    "reliability": null,
+    "justification": "When asked which role they themselves would prefer to play, a slight (and marginally significant) majority of 56% opted for the proposer role."
+  }
+]

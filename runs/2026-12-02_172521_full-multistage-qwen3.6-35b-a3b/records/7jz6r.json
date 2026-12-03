@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "risk level prescribed",
+    "normalized_construct": null,
+    "measured_by": "standard gambles",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our outcome is the risk level prescribed for the self and for others by age group, respectively, i.e. the risk level (9 categories including 50%, 40%, 30%, 20%, 10%, 5%, 3%, 1%, and 0.1%) at which the participant switched from (A) not prescribing the pill and having two years of guaranteed restrictions to (B) prescribing the pill and having no restrictions for themselves and for everyone in their community."
+  },
+  {
+    "construct": "motivations behind choices",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Importantly, after playing these standard gambles, participants were asked about their motivations behind their choices."
+  },
+  {
+    "construct": "integral emotions",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our first observation is that a non-trivial share of participants stated to be motivated to choose the option (i.e. prescribe the risk level) for others that he or she \"feels the least uneasy\" with, which we take as evidence for an integral emotion elicited by the prompt to make a choice and hence as first evidence for affective paternalism."
+  },
+  {
+    "construct": "incidental emotions",
+    "normalized_construct": null,
+    "measured_by": "autobiographical recall",
+    "population": "UK participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, which had a sample of 915 UK participants, we randomised agents into either a control condition or two mood induction treatments, one of which elicited incidental happiness, the other incidental sadness, using autobiographical recall as a proven induction procedure (cf. Jallais & Gilet, 2010;Siedlecka & Denson, 2019)."
+  },
+  {
+    "construct": "death anxiety",
+    "normalized_construct": null,
+    "measured_by": "Death Anxiety Scale",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The mortality salience manipulation failed to deliver the expected result (as evidenced by insignificant impacts on the Death Anxiety Scale, cf. Templer, 1970, and questions related to thoughts about own death)."
+  },
+  {
+    "construct": "thoughts about own death",
+    "normalized_construct": null,
+    "measured_by": "questions related to thoughts about own death",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The mortality salience manipulation failed to deliver the expected result (as evidenced by insignificant impacts on the Death Anxiety Scale, cf. Templer, 1970, and questions related to thoughts about own death)."
+  },
+  {
+    "construct": "current life evaluation",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After answering basic demographic and attitudinal questions, including age, gender, education, general life evaluation, and perceived burden of Covid-19 restrictions and motivation to comply with them,"
+  },
+  {
+    "construct": "perceived risk of catching Covid-19",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After again answering basic demographic and attitudinal questions, including age, gender, education, general life evaluation, and perceived risk of catching Covid-19 and the health consequences thereof, participants were randomly allocated into three groups:"
+  },
+  {
+    "construct": "health consequences thereof",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After again answering basic demographic and attitudinal questions, including age, gender, education, general life evaluation, and perceived risk of catching Covid-19 and the health consequences thereof, participants were randomly allocated into three groups:"
+  },
+  {
+    "construct": "willingness to give up social distancing",
+    "normalized_construct": null,
+    "measured_by": "hypothetical questions about their Covid-19 compliance behaviour",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were then asked several hypothetical questions about their Covid-19 compliance behaviour (i.e. about their willingness to give up social distancing, face-mask wearing, and their willingness to spend more time under strict lockdown conditions, if deemed necessary)."
+  },
+  {
+    "construct": "willingness to spend more time under strict lockdown conditions",
+    "normalized_construct": null,
+    "measured_by": "hypothetical questions about their Covid-19 compliance behaviour",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were then asked several hypothetical questions about their Covid-19 compliance behaviour (i.e. about their willingness to give up social distancing, face-mask wearing, and their willingness to spend more time under strict lockdown conditions, if deemed necessary)."
+  },
+  {
+    "construct": "mortality salience",
+    "normalized_construct": null,
+    "measured_by": "mortality salience prime",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first group was exposed to a mortality salience prime, the second to a neutral prime. Both primes followed the literature and adopted the standard mortality salience manipulation (i.e. asking participants to write down feelings that come to mind when thinking about their own death and the process of dying as opposed to the feelings and process of watching television, cf. Burke et al., 2010)."
+  },
+  {
+    "construct": "paternalistic decision-making",
+    "normalized_construct": null,
+    "measured_by": "standard gambles",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In particular, they had to decide, for different risk levels of side effects ranging from 50% to 0.1%, whether (or not) to prescribe the pill, for themselves (one gamble) and for three other age groups (three separate gambles), which mimicked the risk profile of Covid-19, namely: the young (less than 35 years of age), the middle-aged (between 35 and 59), and the elderly (above 60)."
+  },
+  {
+    "construct": "affect",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We shed light on some of these phenomena by using novel surveys and a randomised experiment in which we ask participants to make paternalistic decisions whilst also asking them about their affective reactions and randomly manipulating their affective states."
+  },
+  {
+    "construct": "weak paternalism",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "1. \"I think those above 60 would choose this\" (weak paternalism motivation, i.e. the agent satisfies the preferences of targets, hereafter labelled \"Would\")"
+  },
+  {
+    "construct": "strong paternalism",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "2. \"I think those over 60 should choose this\" (strong paternalism motivation, i.e. the agent projects ideal preferences onto targets, hereafter labelled \"Should\")"
+  },
+  {
+    "construct": "affective paternalism",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "UK participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "4. \"I feel the least uneasy by choosing this\" (affective paternalism motivation, i.e. the agent's choice for targets is motivated by integral emotions elicited by the prompt to make a choice, hereafter labelled \"Feel\")"
+  }
+]

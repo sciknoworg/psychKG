@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "serial bias",
+    "normalized_construct": null,
+    "measured_by": "orientation delayed estimation task",
+    "population": "college students between the ages of 18 and 30",
+    "setting": "laboratory task",
+    "statistic": "M = -1.17º, t(26) = -3, 95% CI = [-1.96º, -.37º], p = .006, Cohen's d = -.58",
+    "reliability": null,
+    "justification": "Following previous studies (Bae & Luck, 2017, we assigned a positive sign to response errors away from the previous trial and negative sign to response errors toward the previous trial, and the magnitude of the serial bias was quantified by computing the average of the signed response error for orientation differences less than 90° (excluding 0°)."
+  },
+  {
+    "construct": "serial bias",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking",
+    "population": "college students between the ages of 18 and 30",
+    "setting": "laboratory task",
+    "statistic": "M = 128.06º, t(26) = 5.45, 95% CI = [79.79º, 176.34º], p < .001, Cohen's d = 1.05",
+    "reliability": null,
+    "justification": "Methodologically, our mouse tracking analysis provides an efficient approach to investigate the nature of biases in visual information processing beyond the serial bias effect."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Stroop task",
+    "population": "college students between the ages of 18 and 30",
+    "setting": "laboratory task",
+    "statistic": "97.36% vs 94.44%, t(26) = 4.56, 95% CI = [1.6%, 4.23%], p < .001, Cohen's d = .88",
+    "reliability": null,
+    "justification": "To test this hypothesis, we used a dual-task approach where participants performed an intervening Stroop task during the delay period of an orientation delayed estimation task (Figure 1a)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "children aged 5-11 years",
+    "setting": "school in Greater London",
+    "statistic": "mean corrected reward for children was significantly higher than chance (t(84) = 3.20, d = .35, p = .002)",
+    "reliability": null,
+    "justification": "Like many other studies investigating model-based decision-making in humans, these prior studies used a common sequential decision-making paradigm, often called the \"two-step\" task."
+  },
+  {
+    "construct": "model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "dual-systems reinforcement-learning model",
+    "population": "children aged 5-11 years",
+    "setting": "laboratory task",
+    "statistic": "mean model-based contribution of 0.52 (SD = .17)",
+    "reliability": null,
+    "justification": "We used an established dual-systems reinforcement learning model, which has been tested previously (e.g. Daw et al., 2011;Kool et al., 2016Kool et al., , 2017, to estimate the parameter solutions used to determine the degree of model-based decision making in the behavior of the participants."
+  },
+  {
+    "construct": "model-free decision making",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "children aged 5-11 years",
+    "setting": "school in Greater London",
+    "statistic": "mean corrected reward for children was significantly higher than chance (t(84) = 3.20, d = .35, p = .002)",
+    "reliability": null,
+    "justification": "Crucially, in the traditional version of the two-step task (Daw et al., 2011), using modelbased decision making does not yield more reward than model-free decision making (Akam et al., 2015;Kool et al., 2016)."
+  },
+  {
+    "construct": "model-free decision making",
+    "normalized_construct": null,
+    "measured_by": "dual-systems reinforcement-learning model",
+    "population": "children aged 5-11 years",
+    "setting": "laboratory task",
+    "statistic": "mean model-based contribution parameter of 0.28 (SD = .02) from these model-free simulations",
+    "reliability": null,
+    "justification": "We used an established dual-systems reinforcement learning model, which has been tested previously (e.g. Daw et al., 2011;Kool et al., 2016Kool et al., , 2017, to estimate the parameter solutions used to determine the degree of model-based decision making in the behavior of the participants."
+  },
+  {
+    "construct": "metacontrol",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "children aged 5-11 years",
+    "setting": "school in Greater London",
+    "statistic": "no significant difference in model-based decision making between the low-stake (M = .52, SD = .13), and high-stake (M = .52, SD = .13) trials (t(84) = -.25, d = -.03, p = .803)",
+    "reliability": null,
+    "justification": "We used a modified version of the novel task developed by Kool et al. (2017), which was designed to be more conducive to model-based decision making and to allow testing for the presence of metacontrol via low and high-stake manipulation that was more salient for children."
+  },
+  {
+    "construct": "metacontrol",
+    "normalized_construct": null,
+    "measured_by": "dual-systems reinforcement-learning model",
+    "population": "children aged 5-11 years",
+    "setting": "laboratory task",
+    "statistic": "no significant difference in model-based decision making between the low-stake (M = .52, SD = .13), and high-stake (M = .52, SD = .13) trials (t(84) = -.25, d = -.03, p = .803)",
+    "reliability": null,
+    "justification": "Metacontrol was calculated as a difference score in the degree of model-based decision-making expressed during the low-and high-stake trials. The degree of model-based decision making was measured via a weighting parameter, whereby a value closer to 1 indicated more model-based control, and a value closer to 0 as more model-free control. Using a model with two weighing parameters, one for each stake condition, we measured the difference in the values between the two parameters."
+  }
+]

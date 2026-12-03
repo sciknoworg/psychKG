@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "decision trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risky choice was calculated as the proportion of choices of the risky option on decision trials (i.e., on the trials in which the choice was between a fixed and a risky option of equal expected value)."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "decision trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because the expected value of these doors was equal, these trials provided a measure of risk preference independent of expected-value maximization."
+  },
+  {
+    "construct": "memory for outcomes",
+    "normalized_construct": null,
+    "measured_by": "first-outcome-reported test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first-outcome-reported test always preceded the frequency-judgement test, and the presentation sequence of the doors in each memory test was randomly determined for each participant."
+  },
+  {
+    "construct": "memory for outcomes",
+    "normalized_construct": null,
+    "measured_by": "frequency-judgement test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second test was a frequency judgement test, which assessed whether there were any distortions in the remembered frequency of the outcomes."
+  }
+]

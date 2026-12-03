@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence rating scale",
+    "population": "participants from three datasets in the Confidence Database",
+    "setting": "computer keyboard task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All datasets featured 2-choice perceptual decisions with 4-point confidence ratings given with separate button presses."
+  },
+  {
+    "construct": "confidence response time",
+    "normalized_construct": null,
+    "measured_by": "confidence response times (cRT)",
+    "population": "participants from three datasets in the Confidence Database",
+    "setting": "computer keyboard task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we searched for datasets that (1) included confidence ratings with up to 4-point scales, (2) recorded cRTs, and (3) had at least 75 subjects who each completed at least 200 trials per task."
+  },
+  {
+    "construct": "decision response time",
+    "normalized_construct": null,
+    "measured_by": "decision response times (RT)",
+    "population": "participants from three datasets in the Confidence Database",
+    "setting": "computer keyboard task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each subject in each of the three datasets, we excluded trials with RTs outside mean ± 3 × SDs or cRTs outside mean ± 3 × SDs before conducting any data analyses."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "2-choice perceptual decision tasks",
+    "population": "participants from three datasets in the Confidence Database",
+    "setting": "computer keyboard task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All datasets featured 2-choice perceptual decisions with 4-point confidence ratings given with separate button presses."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "prosocial tendencies",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "M=33.57%, SD=28.40%",
+    "reliability": null,
+    "justification": "Prosocial tendencies were computed for each participant by computing their mean level of cooperation (i.e., the proportion of trials they decided to give)."
+  },
+  {
+    "construct": "prosocial tendencies",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an independent measure of prosociality, participants played two dictator games upon exiting the scanner: one with a student from the prosocial school and one with a student from the antisocial school. Participants could allocate anywhere from $0.00 -$1.00 to each student using a slider bar. The amount given to both groups was averaged into an overall measure of prosociality."
+  },
+  {
+    "construct": "norm-detection",
+    "normalized_construct": null,
+    "measured_by": "Explicit Estimation",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "M=22.62%, SD=33.77%",
+    "reliability": null,
+    "justification": "Using a slider bar, participants estimated the percentage of students that cooperated from each school. We took the difference between these scores for each participant to compute a measure of norm-detection (i.e., the extent to which students from the prosocial school cooperated more often than the antisocial school)."
+  },
+  {
+    "construct": "norm-compliance",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "r(40)=.36, bootstrapped 95% CI: [.12, .55]",
+    "reliability": null,
+    "justification": "Moreover, norm-compliance (i.e., preferential cooperation with the prosocial versus antisocial school) was associated with norm-detection (M=22.62%, SD=33.77%; r(40)=.36, bootstrapped 95% CI: [.12, .55]): participants who correctly recalled greater cooperation from the prosocial school were more cooperative towards the prosocial school."
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "M=33.57%, SD=28.40%",
+    "reliability": null,
+    "justification": "Prosocial tendencies were computed for each participant by computing their mean level of cooperation (i.e., the proportion of trials they decided to give)."
+  },
+  {
+    "construct": "emotional ratings",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two survey measures were collected and analyzed for exploratory analyses reported in the supplement: emotional ratings for each PGG outcome (see Supplementary Sec. S1) and group identification with each university (Van Bavel & Cunningham, 2012) (see Supplementary Sec. S2)."
+  },
+  {
+    "construct": "group identification",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two survey measures were collected and analyzed for exploratory analyses reported in the supplement: emotional ratings for each PGG outcome (see Supplementary Sec. S1) and group identification with each university (Van Bavel & Cunningham, 2012) (see Supplementary Sec. S2)."
+  },
+  {
+    "construct": "expectations of cooperation",
+    "normalized_construct": null,
+    "measured_by": "computational model",
+    "population": "university students",
+    "setting": "computational modeling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fit a computational model that estimated participants' trial-bytrial expectations about the number of expected givers on each round."
+  }
+]

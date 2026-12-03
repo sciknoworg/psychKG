@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.6
+    },
+    "record": {
+      "construct": "preference for the bold prospect",
+      "normalized_construct": null,
+      "measured_by": "questionnaire",
+      "population": "126 twelfth-grade students at two upscale high schools in Jerusalem",
+      "setting": "questionnaire",
+      "statistic": "r = -0.92 and r = -0.93",
+      "reliability": null,
+      "justification": "The data set for this study consists of responses to a questionnaire obtained from a sample of 126 twelfth-grade students at two upscale high schools in Jerusalem. The questionnaire included 44 simple binary choice problems, 22 gain problems and 22 loss problems. For every choice problem, vi, two variables were recorded: i. The Challenge Index, CI(vi), as computed by equation 3; ii. The percentage, Pb(vi), of respondents who choose the bold prospect."
+    }
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "goal persistence",
+    "normalized_construct": null,
+    "measured_by": "Suits task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We further investigated temporal persistence patterns with regard to suit selection. Although overall goal selection is biased toward the retrospective suit, we further aimed to determine whether we could find evidence of a bias toward temporal persistence once a suit is selected. For this, we calculated the proportion of rounds in which participants switched away from the selected option in the subsequent round."
+  },
+  {
+    "construct": "goal selection",
+    "normalized_construct": null,
+    "measured_by": "Suits task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyze goal selection patterns in human participants influenced by the current context (suit probabilities in a block) and slot configuration. In a given round, participants can choose to collect the dominant suit (with the highest probability of receiving tokens), or choose to pursue the suit with the most progress (max progress suit) according to their slot configuration."
+  },
+  {
+    "construct": "retrospective bias",
+    "normalized_construct": null,
+    "measured_by": "Suits task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In summary, the patterns of goal selection in human participants reveal a retrospective bias for accrued progress in the task."
+  },
+  {
+    "construct": "momentum",
+    "normalized_construct": null,
+    "measured_by": "Suits task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We formalized momentum as a measure of the goal value that drives persistence and is defined as the product of progress made toward the goal and its speed toward the goal."
+  }
+]

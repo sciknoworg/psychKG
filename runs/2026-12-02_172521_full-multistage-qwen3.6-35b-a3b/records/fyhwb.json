@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "insight",
+    "normalized_construct": null,
+    "measured_by": "self-report",
+    "population": "60 participants",
+    "setting": "laboratory task",
+    "statistic": "t(58) = 12.6, p < .001, d = 1.64",
+    "reliability": null,
+    "justification": "Aside from the warmth measure, another popular contemporary measure of insight is self-report (e.g. Aziz-Zadeh et al., 2009;Bowden et al., 2005;Danek et al., 2014a;Salvi et al., 2015;Salvi, Beeman, et al., 2020, 2020a, 2020b."
+  },
+  {
+    "construct": "insight",
+    "normalized_construct": null,
+    "measured_by": "dynamometer",
+    "population": "60 participants",
+    "setting": "laboratory task",
+    "statistic": "t(57) = 9.22, p < .001, d = 1.21",
+    "reliability": null,
+    "justification": "Here we suggest that a new tool, which captures both the cognitive and affective dimensions of insight, in real-time, as well as the intensity of the insight experience, can help to extend on previous work and to affirm the robust finding that Aha moments tend to be correct."
+  },
+  {
+    "construct": "Aha experience",
+    "normalized_construct": null,
+    "measured_by": "self-report",
+    "population": "60 participants",
+    "setting": "laboratory task",
+    "statistic": "t(58) = 12.6, p < .001, d = 1.64",
+    "reliability": null,
+    "justification": "Capturing Aha moments via selfreports usually involves the administration of a set of problems where, after a solution is provided, the participant indicates whether that particular solution was accompanied by an Aha experience."
+  },
+  {
+    "construct": "Aha experience",
+    "normalized_construct": null,
+    "measured_by": "dynamometer",
+    "population": "60 participants",
+    "setting": "laboratory task",
+    "statistic": "t(57) = 9.22, p < .001, d = 1.21",
+    "reliability": null,
+    "justification": "They were told to do this up until they arrive at a solution, at which point they give the device a full-strength squeeze if they experienced an Aha moment."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "self-report",
+    "population": "60 participants",
+    "setting": "laboratory task",
+    "statistic": "t(58) = 14.4, p < .001, d = 1.87",
+    "reliability": null,
+    "justification": "They were then asked to rate their confidence in their answer from 1 to 12, 1 being \"not at all confident\" and 12 is \"very confident.\""
+  },
+  {
+    "construct": "Aha intensity",
+    "normalized_construct": null,
+    "measured_by": "self-report",
+    "population": "60 participants",
+    "setting": "laboratory task",
+    "statistic": "b = 0.514, R 2 = .549, t = 14.7",
+    "reliability": null,
+    "justification": "Participants were asked to report whether an Aha moment occurred (yes or no), and if yes, how intense the experience was on a 12-point scale where 1 is mild and 12 is intense."
+  },
+  {
+    "construct": "Aha intensity",
+    "normalized_construct": null,
+    "measured_by": "dynamometer",
+    "population": "60 participants",
+    "setting": "laboratory task",
+    "statistic": "b = 0.189, R 2 = .481, t = 12.4",
+    "reliability": null,
+    "justification": "Participants naturally (i.e. without instruction) squeezed the dynamometer harder for more intense Aha experiences."
+  },
+  {
+    "construct": "perceived progress",
+    "normalized_construct": null,
+    "measured_by": "dynamometer",
+    "population": "60 participants",
+    "setting": "laboratory task",
+    "statistic": "b = −1.026, z = −6.66, odd ratios = 0.358",
+    "reliability": null,
+    "justification": "Thus, we explored whether dynamometer derived perceived progress was predictive of accuracy separately for \"creative\" problems (collapsing over CRA and insight problems) and analytic problems using GLMM (see Figure 5 below)."
+  }
+]

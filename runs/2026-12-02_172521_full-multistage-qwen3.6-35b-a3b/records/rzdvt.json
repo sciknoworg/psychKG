@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "trait mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Mindful Awareness Attention Scale (MAAS)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r = 0.28",
+    "reliability": "α = 0.92",
+    "justification": "Hafenbrack, Kinias, & Barsade (Study 1, 2014) obtained a positive correlation between trait mindfulness, assessed by the Mindful Awareness Attention Scale (MAAS, which focuses on present-moment awareness, Brown & Ryan, 2003) and resistance to sunk-costs, assessed using the Resistance to Sunk Costs subscale of the Adult Decision Making Competence index (RSC, Bruine et al., 2007)."
+  },
+  {
+    "construct": "trait mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire (FFMQ)",
+    "population": "mTurk participants",
+    "setting": "online survey",
+    "statistic": "r = 0.23",
+    "reliability": "α > 0.83 for all subscales",
+    "justification": "To better assess mindfulness in general, participants in Study 3 also completed another measure of mindfulness, the Five Facet Mindfulness Questionnaire (FFMQ, Baer, 2003)."
+  },
+  {
+    "construct": "escalation of commitment",
+    "normalized_construct": null,
+    "measured_by": "Sunk-cost Fallacy Questionnaire (SCFQ)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r = -0.16",
+    "reliability": "α = 0.86",
+    "justification": "Therefore, the participants' average rating across the sixteen SCFQ scenarios (including both the no/low-and high investment framing) was used as a measure of escalation of commitment."
+  },
+  {
+    "construct": "escalation of commitment",
+    "normalized_construct": null,
+    "measured_by": "Resistance to Sunk Costs subscale of the Adult Decision Making Competence index (RSC)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r = 0.28",
+    "reliability": "α = 0.42",
+    "justification": "Rather than sunk-costs, responses to questions of this type are better measures of escalation of commitment: an individual's willingness to continue or increase their allocation of resources (e.g. funds, time) to a course of action which is no longer advantageous (Staw, 1981)."
+  },
+  {
+    "construct": "sunk-cost bias",
+    "normalized_construct": null,
+    "measured_by": "Sunk-cost Fallacy Questionnaire (SCFQ)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r = -0.06",
+    "reliability": "α = 0.86",
+    "justification": "Participants complete both versions of each scenario, and those who indicate they would be more willing to continue a behavior after making a high investment (of time or resources) compared to no-or low-investment, are considered to be susceptible to the sunk-cost fallacy."
+  },
+  {
+    "construct": "sunk-cost bias",
+    "normalized_construct": null,
+    "measured_by": "Resistance to Sunk Costs subscale of the Adult Decision Making Competence index (RSC)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r = 0.28",
+    "reliability": "α = 0.42",
+    "justification": "Participants who indicate their willingness to continue eating are judged by this measure to be susceptible to the sunk-cost bias."
+  },
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-Esteem Scale (SE)",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r = 0.45",
+    "reliability": "α = 0.94",
+    "justification": "In order, participants completed the MAAS, the SCFQ scenarios (4 presented with the high-investment framing language, and 4 presented with the low/no-investment framing language), the Rosenberg self-esteem scale (SE), a filler questionnaire measuring aggressive perceptions of actions (created as part of a class activity for an undergraduate research methodology course), and then the SCFQ scenarios for a second time (with the alternate wording for each scenario), ending with demographic information (gender, age, and ethnicity)."
+  },
+  {
+    "construct": "aggression",
+    "normalized_construct": null,
+    "measured_by": "filler questionnaire assessing attitudes toward aggression",
+    "population": "mTurk participants and undergraduate students",
+    "setting": "online survey",
+    "statistic": "r = -0.19",
+    "reliability": null,
+    "justification": "SCF scores were not correlated with any other measure, except the aggression survey included as a filler (r(148) = -0.19, p = 0.023)."
+  }
+]

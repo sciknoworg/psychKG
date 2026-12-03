@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "cognitive processes",
+    "normalized_construct": null,
+    "measured_by": "Protocol Analysis",
+    "population": "44 fingerprint experts and 44 novices",
+    "setting": "verbal protocol analysis",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Protocol Analysis provides an alternative to introspective methods, aiming to capture real-time cognitive processes with greater scientific rigour (Ericsson & Simon, 1980, 1993, Fox et al., 2011."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "think-aloud protocols",
+    "population": "44 fingerprint experts and 44 novices",
+    "setting": "think-aloud procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Think Aloud technique to investigate the evolving thought processes of experts and novices as they engaged in fingerprint analysis. This method, proposed by Ericsson and Simon (1980), allows for the capture of sequential thought processes as participants verbalise their decision-making process."
+  },
+  {
+    "construct": "attentional focus",
+    "normalized_construct": null,
+    "measured_by": "think-aloud protocols",
+    "population": "44 fingerprint experts and 44 novices",
+    "setting": "think-aloud procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our analysis of think-aloud protocols revealed clear differences between experts' and novices' cognitive processes and strategies."
+  },
+  {
+    "construct": "planning",
+    "normalized_construct": null,
+    "measured_by": "think-aloud protocols",
+    "population": "44 fingerprint experts and 44 novices",
+    "setting": "think-aloud procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we analysed the think-aloud data. We identified 12 codes covering four general dimensions within the verbal protocols: feature search and comparison, planning and knowledge application, problem representation, and decision-making processes"
+  },
+  {
+    "construct": "knowledge application",
+    "normalized_construct": null,
+    "measured_by": "think-aloud protocols",
+    "population": "44 fingerprint experts and 44 novices",
+    "setting": "think-aloud procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we analysed the think-aloud data. We identified 12 codes covering four general dimensions within the verbal protocols: feature search and comparison, planning and knowledge application, problem representation, and decision-making processes"
+  },
+  {
+    "construct": "problem representation",
+    "normalized_construct": null,
+    "measured_by": "think-aloud protocols",
+    "population": "44 fingerprint experts and 44 novices",
+    "setting": "think-aloud procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we analysed the think-aloud data. We identified 12 codes covering four general dimensions within the verbal protocols: feature search and comparison, planning and knowledge application, problem representation, and decision-making processes"
+  },
+  {
+    "construct": "decision-making processes",
+    "normalized_construct": null,
+    "measured_by": "think-aloud protocols",
+    "population": "44 fingerprint experts and 44 novices",
+    "setting": "think-aloud procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we analysed the think-aloud data. We identified 12 codes covering four general dimensions within the verbal protocols: feature search and comparison, planning and knowledge application, problem representation, and decision-making processes"
+  },
+  {
+    "construct": "fingerprint expertise",
+    "normalized_construct": null,
+    "measured_by": "fingerprint identification task",
+    "population": "44 fingerprint experts and 44 novices",
+    "setting": "experimental session",
+    "statistic": "experts (M = 93%, SD = 11%) and novices (M = 71%, SD = 22%), t(62.73) = -5.87, p < .001, d = -1.25",
+    "reliability": null,
+    "justification": "A between-groups t-test revealed that experts' performance was significantly better than novices' on this fingerprint identification task, t(62.73) = -5.87, p < .001, d = -1.25, suggesting that experts excel compared to novices at determining whether two prints belong to the same person."
+  }
+]

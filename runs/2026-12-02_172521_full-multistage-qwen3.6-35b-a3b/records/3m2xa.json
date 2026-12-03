@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "accessibility of episodic future thoughts",
+    "normalized_construct": null,
+    "measured_by": "event fluency task",
+    "population": "171 U.S./U.K. residents, first language English, mean age 44",
+    "setting": "online experiment via Gorilla experiment builder",
+    "statistic": "t(169) = 4.15, p < .001, d = 0.64",
+    "reliability": null,
+    "justification": "The accessibility of future thoughts was then assessed using an event fluency task (see e.g., Coste et al., 2015;D'Argembeau et al., 2010;MacLeod & Byrne, 1996)."
+  },
+  {
+    "construct": "modes of production of episodic future thoughts",
+    "normalized_construct": null,
+    "measured_by": "word cueing paradigm",
+    "population": "93 Belgian residents, first language French, mean age 28",
+    "setting": "online experiment via Gorilla experiment builder",
+    "statistic": "b = -0.625, SE = 0.2798, Z = -2.232, p = .026",
+    "reliability": null,
+    "justification": "All participants then completed a task assessing the prevalence of direct and generative modes of production of past and future events (Jeunehomme & D'Argembeau, 2016)."
+  },
+  {
+    "construct": "belief in occurrence",
+    "normalized_construct": null,
+    "measured_by": "word cueing paradigm",
+    "population": "93 Belgian residents, first language French, mean age 28",
+    "setting": "online experiment via Gorilla experiment builder",
+    "statistic": "b = -0.22, SE = 0.10, t = -2.16, p = .034",
+    "reliability": null,
+    "justification": "Finally, participants were asked to estimate the temporal distance of the event (in hours, days, weeks, months, and years), and to rate its personal importance (from 1 = not at all important, to 7 = extremely important), the frequency with which they had previously thought about it (from 1 = never, to 7 = very often), its affective valence (from -3 = very negative, to +3 = very positive), and their belief that the event actually happened in the past or will actually happen in the future (from 1 = not at all, to 7 = very strong)."
+  },
+  {
+    "construct": "personal importance",
+    "normalized_construct": null,
+    "measured_by": "word cueing paradigm",
+    "population": "93 Belgian residents, first language French, mean age 28",
+    "setting": "online experiment via Gorilla experiment builder",
+    "statistic": "b = -0.98, SE = 0.11, t = -8.82, p < .001",
+    "reliability": null,
+    "justification": "Finally, participants were asked to estimate the temporal distance of the event (in hours, days, weeks, months, and years), and to rate its personal importance (from 1 = not at all important, to 7 = extremely important), the frequency with which they had previously thought about it (from 1 = never, to 7 = very often), its affective valence (from -3 = very negative, to +3 = very positive), and their belief that the event actually happened in the past or will actually happen in the future (from 1 = not at all, to 7 = very strong)."
+  },
+  {
+    "construct": "emotional valence",
+    "normalized_construct": null,
+    "measured_by": "word cueing paradigm",
+    "population": "93 Belgian residents, first language French, mean age 28",
+    "setting": "online experiment via Gorilla experiment builder",
+    "statistic": "b = -0.27, SE = 0.11, t = -2.49, p = .014",
+    "reliability": null,
+    "justification": "Finally, participants were asked to estimate the temporal distance of the event (in hours, days, weeks, months, and years), and to rate its personal importance (from 1 = not at all important, to 7 = extremely important), the frequency with which they had previously thought about it (from 1 = never, to 7 = very often), its affective valence (from -3 = very negative, to +3 = very positive), and their belief that the event actually happened in the past or will actually happen in the future (from 1 = not at all, to 7 = very strong)."
+  },
+  {
+    "construct": "temporal distance",
+    "normalized_construct": null,
+    "measured_by": "word cueing paradigm",
+    "population": "93 Belgian residents, first language French, mean age 28",
+    "setting": "online experiment via Gorilla experiment builder",
+    "statistic": "b = 1113, SE = 187, t = 5.96, p < .001",
+    "reliability": null,
+    "justification": "Finally, participants were asked to estimate the temporal distance of the event (in hours, days, weeks, months, and years), and to rate its personal importance (from 1 = not at all important, to 7 = extremely important), the frequency with which they had previously thought about it (from 1 = never, to 7 = very often), its affective valence (from -3 = very negative, to +3 = very positive), and their belief that the event actually happened in the past or will actually happen in the future (from 1 = not at all, to 7 = very strong)."
+  },
+  {
+    "construct": "frequency of previous thoughts",
+    "normalized_construct": null,
+    "measured_by": "word cueing paradigm",
+    "population": "93 Belgian residents, first language French, mean age 28",
+    "setting": "online experiment via Gorilla experiment builder",
+    "statistic": "b = -0.84, SE = 0.09, t = -9.19, p < .001",
+    "reliability": null,
+    "justification": "Finally, participants were asked to estimate the temporal distance of the event (in hours, days, weeks, months, and years), and to rate its personal importance (from 1 = not at all important, to 7 = extremely important), the frequency with which they had previously thought about it (from 1 = never, to 7 = very often), its affective valence (from -3 = very negative, to +3 = very positive), and their belief that the event actually happened in the past or will actually happen in the future (from 1 = not at all, to 7 = very strong)."
+  }
+]

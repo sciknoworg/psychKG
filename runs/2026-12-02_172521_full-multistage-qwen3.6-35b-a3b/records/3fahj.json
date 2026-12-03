@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "liking ratings",
+    "normalized_construct": null,
+    "measured_by": "rating task",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, in the rating task, participants were asked to rate how much they would like to eat each food \"right now\" (Fig. 4A). The rating scale ranged from to 100, corresponding to ratings from \"Not at all\" to \"Very much!\"."
+  },
+  {
+    "construct": "preference similarity",
+    "normalized_construct": null,
+    "measured_by": "Association network",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We call our version \"preference similarity\", because it is derived from preference data. Using network-based approaches, we leverage a suite of well-developed quantitative tools from graph theory and network science to capture relationships between items based on correlations in their liking ratings (Siew et al., 2019)."
+  },
+  {
+    "construct": "similarity judgments",
+    "normalized_construct": null,
+    "measured_by": "subjective similarity task",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To validate this argument, in the second part, we had participants perform a subjective similarity task. We then tested whether our model's preference-similarity estimate correlated with the observed subjective similarity (Zelma, 2022)."
+  },
+  {
+    "construct": "preference similarity",
+    "normalized_construct": null,
+    "measured_by": "preference similarity rating task",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, in Set-Choice Studies 2-3, participants were asked to assess preference similarity for 100 sets of six items (Fig. 4C). For each set, participants were asked: \"if someone likes one of the foods, how likely is it that they also similarly like the other foods?\" The rating scale ranged from 1 to 100, corresponding to ratings from \"Not at all likely\" to \"Very likely\"."
+  },
+  {
+    "construct": "centrality",
+    "normalized_construct": null,
+    "measured_by": "Principal component analysis",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given the range of possible measures available, we used a principal component analysis rather than relying solely on any single measure of centrality. Since Principal Components (PCs) PC1 and PC2 jointly account for more than 80% of the total variances in centrality measures under consideration, these two PCs act as our network scores for our behavioral analysis."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Initially, we used the set-level scores from the association network to assess the impact of set similarity (as determined by set-level network measures) on participants' choices and response times (RT)."
+  }
+]

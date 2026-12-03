@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.8
+    },
+    "record": {
+      "construct": "compromise effect",
+      "normalized_construct": null,
+      "measured_by": "choice task",
+      "population": "40 participants (mean age 27.2)",
+      "setting": "laboratory task",
+      "statistic": "mean RST = 0.53",
+      "reliability": null,
+      "justification": "We tested the presence of the attraction and compromise effects by first computing the relative choice share of the target alternative (RST) 31 for each individual, and separately for attraction and compromise trials."
+    }
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "depression risk",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiological Studies Depression Scale (CES)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach α = 0.938",
+    "justification": "The Center for Epidemiological Studies Depression Scale (CES) [28] was first developed by Radloff in 1977 [29], Jie made its adaptation in Chinese in 2010 [28], and was used to measure the risk of depression."
+  },
+  {
+    "construct": "subjective well-being",
+    "normalized_construct": null,
+    "measured_by": "Subjective Well-Being Questionnaire (SWB)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The subjective well-being questionnaire (SWB) consisted of the positive affect and negative affect scale (PANAS) [30] and the life satisfaction scale [31]."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "positive affect and negative affect scale (PANAS)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach α = 0.902",
+    "justification": "It included 20-item in two dimensions: positive affect (PA: 10 items, which were items 1, 3, 5, 9, 10, 12, 14, 16, 17, and 19, e.g.,\" Interested\") and negative affect (NA: 10 items, which were items 2, 4, 5, 9, 10, 12, 14, 16, 17, and 19, e.g., \"fidgety\") to describe the attitude toward life."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "positive affect and negative affect scale (PANAS)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach α = 0.890",
+    "justification": "It included 20-item in two dimensions: positive affect (PA: 10 items, which were items 1, 3, 5, 9, 10, 12, 14, 16, 17, and 19, e.g.,\" Interested\") and negative affect (NA: 10 items, which were items 2, 4, 5, 9, 10, 12, 14, 16, 17, and 19, e.g., \"fidgety\") to describe the attitude toward life."
+  },
+  {
+    "construct": "life satisfaction",
+    "normalized_construct": null,
+    "measured_by": "life satisfaction scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach α = 0.836",
+    "justification": "The Chinese version life satisfaction scale was developed by Xiong and Xu [33] as a 7point Likert scale, including five items (e.g.,\" My life is basically close to my ideal\")."
+  },
+  {
+    "construct": "coping style",
+    "normalized_construct": null,
+    "measured_by": "Ways of Coping Questionnaire (WCQ)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach α = 0.90",
+    "justification": "The coping style questionnaire was based on the Ways of Coping Questionnaire (WCQ) by Folkman and Lazarus [34] and then simplified and modified by Jie [35] to be suitable for Chinese participants."
+  },
+  {
+    "construct": "positive coping",
+    "normalized_construct": null,
+    "measured_by": "Ways of Coping Questionnaire (WCQ)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach α = 0.711",
+    "justification": "The simplified WCQ included 20 items of two dimensions: positive coping (PC: composed items 1-12, e.g.,\" Escape through work, study or some other activities\",) and negative coping (NC: composed items 13-20, e.g.,\" Try to take a rest or vacation, and put aside problems (troubles) temporarily\")."
+  },
+  {
+    "construct": "negative coping",
+    "normalized_construct": null,
+    "measured_by": "Ways of Coping Questionnaire (WCQ)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach α = 0.848",
+    "justification": "The simplified WCQ included 20 items of two dimensions: positive coping (PC: composed items 1-12, e.g.,\" Escape through work, study or some other activities\",) and negative coping (NC: composed items 13-20, e.g.,\" Try to take a rest or vacation, and put aside problems (troubles) temporarily\")."
+  },
+  {
+    "construct": "emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach α = 0.710",
+    "justification": "The Chinese version of the Emotion Regulation Questionnaire (ERQ) [36] was used to collect emotion regulation strategies in this study."
+  },
+  {
+    "construct": "cognitive reappraisal",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "It included two subscales: a cognitive reappraisal (6 items: 1, 3, 5, 7, 8, and 10, (e.g., \"When I am in a bad mood, I will think of some happy things\")) and expression suppression (4 items: 2, 4, 6, and 9, (e.g., \"Others' criticism will make me sad for a long time\"))."
+  },
+  {
+    "construct": "expression suppression",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "It included two subscales: a cognitive reappraisal (6 items: 1, 3, 5, 7, 8, and 10, (e.g., \"When I am in a bad mood, I will think of some happy things\")) and expression suppression (4 items: 2, 4, 6, and 9, (e.g., \"Others' criticism will make me sad for a long time\"))."
+  }
+]

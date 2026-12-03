@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "non-technical skills",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS behavioural marker systems",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The HeliNOTS behavioural marker systems represent a significant step towards a nuanced approach to training and assessment of helicopter flight crews' non-technical skills and are the first publicly available systems tailored to these distinct mission types."
+  },
+  {
+    "construct": "situation awareness",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (O)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both systems share the same four core categories: Communication, Leadership and Teamwork, Situation Awareness, and Decisionmaking."
+  },
+  {
+    "construct": "situation awareness",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (SAR)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both systems share the same four core categories: Communication, Leadership and Teamwork, Situation Awareness, and Decisionmaking."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (O)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both systems share the same four core categories: Communication, Leadership and Teamwork, Situation Awareness, and Decisionmaking."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (SAR)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both systems share the same four core categories: Communication, Leadership and Teamwork, Situation Awareness, and Decisionmaking."
+  },
+  {
+    "construct": "communication",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (O)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both systems share the same four core categories: Communication, Leadership and Teamwork, Situation Awareness, and Decisionmaking."
+  },
+  {
+    "construct": "communication",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (SAR)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both systems share the same four core categories: Communication, Leadership and Teamwork, Situation Awareness, and Decisionmaking."
+  },
+  {
+    "construct": "leadership and teamwork",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (O)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both systems share the same four core categories: Communication, Leadership and Teamwork, Situation Awareness, and Decisionmaking."
+  },
+  {
+    "construct": "leadership and teamwork",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (SAR)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both systems share the same four core categories: Communication, Leadership and Teamwork, Situation Awareness, and Decisionmaking."
+  },
+  {
+    "construct": "cognitive readiness",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (SAR)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "System (SAR) includes the unique category of Cognitive Readiness, highlighting this skill's fundamental importance in relation to the SAR environment."
+  },
+  {
+    "construct": "workload management",
+    "normalized_construct": null,
+    "measured_by": "HeliNOTS (O)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "System (O) includes a fifth category of Workload Management which was considered to be essential for OT operations."
+  }
+]

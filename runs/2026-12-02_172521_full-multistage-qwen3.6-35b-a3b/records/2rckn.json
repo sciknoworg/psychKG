@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "facial expressions",
+    "normalized_construct": null,
+    "measured_by": "Affectiva",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Videos of the faces of both participants can then be analysed with specialized tools such as Affectiva, a face recognition software from iMotions, or other machine learning tools (Ballesteros et al., 2024), to automate recognition of specific facial expressions."
+  },
+  {
+    "construct": "non-linguistic vocalizations",
+    "normalized_construct": null,
+    "measured_by": "Hume AI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Software, such as Hume AI (Hume AI Inc., 2024), can automatically identify and classify non-verbal utterances that appear in recordings of longer duration into 24 distinct emotional dimensions."
+  },
+  {
+    "construct": "linguistic vocalizations",
+    "normalized_construct": null,
+    "measured_by": "OpenAI Whisper",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recent advances in AI, e.g., OpenAI Whisper (Radford et al., 2023), can be incorporated to automate speech transcription, allowing researchers to time lock speech to the temporal properties of stimulus presentation and response timing."
+  },
+  {
+    "construct": "gaze behavior",
+    "normalized_construct": null,
+    "measured_by": "mobile eyetracking",
+    "population": "children between 4-to 5-years of age",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For example, we integrated mobile eyetracking with the DIP (here, DIPc) in children between 4-to 5-years of age, enabling the assessment of the timing and accuracy of children's visual attention to stimuli on screen or their interaction partner behind the screen, as well as the modulation of their visual attention in response to visual or auditory stimuli presented via the loudspeaker in real-time."
+  },
+  {
+    "construct": "gaze behavior",
+    "normalized_construct": null,
+    "measured_by": "head-mounted eyetrackers",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Modern binocular head-mounted eyetrackers allow researchers to collect participants' gaze behaviour in the real world, i.e., beyond the limitations of content displayed on the screen."
+  },
+  {
+    "construct": "peripheral physiology",
+    "normalized_construct": null,
+    "measured_by": "iPPG",
+    "population": "human subjects and rhesus macaques",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Imagebased photoplethysmography (iPPG) overcomes these challenges, allowing the extraction of pulse information from videos of a subjects face."
+  },
+  {
+    "construct": "peripheral physiology",
+    "normalized_construct": null,
+    "measured_by": "EMG",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For instance, EMG recordings of facial muscle movement serve as indicators of expressions of positive and negative valence."
+  },
+  {
+    "construct": "neural activity",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "EEG is a non-invasive and cost-effective method that can be used to map neural processes with very high temporal resolution and is easily extendable to a hyperscanning setup (Czeszumski et al., 2020)."
+  },
+  {
+    "construct": "neural activity",
+    "normalized_construct": null,
+    "measured_by": "MEG",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Magnetoencephalography (MEG) has found applications in neuroscience despite its serious cost compared to EEG, because it offers certain advantages over EEG with respect to source localization of neural activity."
+  },
+  {
+    "construct": "neural activity",
+    "normalized_construct": null,
+    "measured_by": "iEEG",
+    "population": "nonhuman primates and human epilepsy patients",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This approach can be used in nonhuman primate experiments (Chang, 2017;Isoda et al., 2018), and in human epilepsy patients undergoing intracranial EEG (iEEG) monitoring with subdural grid electrocorticography (ECoG) or stereotactic depth electrodes (Parvizi and Kastner, 2018)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "transparent Bach-or-Stravinsky (BoS) game",
+    "population": "humans and rhesus macaques",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To study dynamic value-based interactions in humans and rhesus macaques, we implemented a transparent face-to-face version of the iterated Bach-or-Stravinsky (BoS) game (Moeller et al., 2023)."
+  },
+  {
+    "construct": "cooperation/competition strategies",
+    "normalized_construct": null,
+    "measured_by": "Competitive Foraging task",
+    "population": "adult human subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a purely competitive foraging task, we tested adult human subjects to explore how the proximity of a competitor to a target influences their spatial choices."
+  },
+  {
+    "construct": "cooperation/competition strategies",
+    "normalized_construct": null,
+    "measured_by": "Cooperation-Competition Foraging (CCF) game",
+    "population": "human dyads",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this Cooperation-Competition Foraging (CCF) game, across many continuous interaction cycles, dyads decide between collecting \"joint targets\" together or \"single targets\" alone, allowing to elucidate behavioural mechanisms arbitrating between cooperative and competitive strategies."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "Continuous Perceptual Report (CPR) paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We have recently developed a powerful new approach to studying social information integration using a continuous perceptual report (CPR) paradigm (Schneider et al., 2024)."
+  }
+]

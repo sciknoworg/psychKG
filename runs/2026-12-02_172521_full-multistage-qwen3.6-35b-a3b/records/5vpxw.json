@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "reputation",
+    "normalized_construct": null,
+    "measured_by": "composite of three items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .894",
+    "justification": "We measured reputation using the same three-item composite from Study 1 (α = .853)."
+  },
+  {
+    "construct": "instrumental value",
+    "normalized_construct": null,
+    "measured_by": "composite of three items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .930",
+    "justification": "Instrumental value was also measured using a composite of three items on a 1 (strongly disagree) to 7 (strongly agree) scale (α = .930): \"[The Decision-Maker's / The Target would believe my] choice in the Decision Game promotes important norms\", \"[The Decision-Maker's / The Target would believe my] choice in the Decision Game is valuable to Receiver B's well-being\", and \"[The Decision-Maker's / The Target would believe my] choice in the Decision Game helps create fairness broadly\"."
+  },
+  {
+    "construct": "willingness to perform the necessary evil",
+    "normalized_construct": null,
+    "measured_by": "single item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we asked participants in the three Decision-Maker conditions (Control, General-Knowledge, Specific-Knowledge) to indicate their willingness to perform the necessary evil (i.e., give a pay cut) using a single item on a 1 (not willing at all) to 7 (very willing) scale: \"How willing are you to give a pay cut to the employee?\"."
+  }
+]

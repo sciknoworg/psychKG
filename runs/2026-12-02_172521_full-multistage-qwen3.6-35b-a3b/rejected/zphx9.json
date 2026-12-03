@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.3
+    },
+    "record": {
+      "construct": "ability to understand probabilities",
+      "normalized_construct": null,
+      "measured_by": "Delavande test (DL)",
+      "population": "teenagers (12-16 years old)",
+      "setting": "online questionnaire and lab-in-the-field experiment in classrooms",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Additionally, participants also answered in the third wave the Delavande test (DL) of Estepa et al. (2021) inspired by the original work of Delavande and Kohler (2009) to measure the ability of teenagers to understand probabilities 8 ."
+    }
+  }
+]

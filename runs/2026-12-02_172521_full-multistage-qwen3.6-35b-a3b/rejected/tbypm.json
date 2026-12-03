@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.7
+    },
+    "record": {
+      "construct": "booked alignment",
+      "normalized_construct": null,
+      "measured_by": "7-point scale",
+      "population": "professional wrestling fans",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "One other item assessed the booked alignment of the targets, with higher scores reflecting a greater likelihood of booking the target as a babyface (1= Heel; 4=Tweener; 7=Babyface)."
+    }
+  }
+]

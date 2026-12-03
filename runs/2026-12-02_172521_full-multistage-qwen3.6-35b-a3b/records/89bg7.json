@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "novel task",
+    "population": "21 human subjects (12 females; age range: 18-35)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We designed a novel task requiring subjects to make decisions based on multi-dimensional WM content, with four levels of ambiguity associated with each dimension of WM features."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "novel task",
+    "population": "21 human subjects (12 females; age range: 18-35)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We designed a novel task requiring subjects to make decisions based on multi-dimensional WM content, with four levels of ambiguity associated with each dimension of WM features."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "probabilistic model",
+    "population": "21 human subjects (12 females; age range: 18-35)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then used a probabilistic model to capture human decisions with the premise that WM probabilistically integrates dual inputs (Figure 1d)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "probabilistic model",
+    "population": "21 human subjects (12 females; age range: 18-35)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Through computational modeling, we found that a probabilistic model, which integrates WM uncertainty, outperformed deterministic models."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "deterministic models",
+    "population": "21 human subjects (12 females; age range: 18-35)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed three types of deterministic models to explore whether working memory process information probabilistically or deterministically."
+  },
+  {
+    "construct": "task representation",
+    "normalized_construct": null,
+    "measured_by": "game",
+    "population": "21 human subjects (12 females; age range: 18-35)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A game was designed as the behavioral paradigm."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "feeding procedure",
+    "population": "21 human subjects (12 females; age range: 18-35)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first observed two cues on the appearance (color) and location (orientation) of food, using this information to judge the correct animal to feed based on provided feedback (Figure 1b)."
+  }
+]

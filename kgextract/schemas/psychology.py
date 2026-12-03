@@ -19,6 +19,10 @@ warnings.filterwarnings("ignore", message='Field name "construct"', category=Use
 
 
 class PsychMeasurementRecord(ExtractionRecord):
+    # Multi-stage extraction: stage 1 finds these entities, stage 2 links them
+    # and fills population/setting/statistic/reliability, stage 3 quotes evidence.
+    entity_fields = ("construct", "measured_by")
+
     construct: str = Field(
         description="The psychological construct, trait, state or topic that was measured, "
                     "as a short noun phrase.",

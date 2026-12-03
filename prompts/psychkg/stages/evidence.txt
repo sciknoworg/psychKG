@@ -1,0 +1,27 @@
+<Task-Description>
+Step 3 of 3: evidence. In step 2 the measurement relations below were found in the <Article> above. For each relation, copy the passage from the article that best shows that the construct was measured with this instrument. Return one item per relation in an "evidence" array.
+</Task-Description>
+
+<Relations>
+$relations
+</Relations>
+
+<Required-Fields>
+- relation_id: The relation_id from <Relations> that the quote supports.
+$evidence_spec
+</Required-Fields>
+
+<Critical-Rules>
+1. VERBATIM: The quote must be copied VERBATIM from the article: 1-3 consecutive sentences, no paraphrasing, no shortening inside a sentence, no merging of text from different places. Quotes that cannot be found word for word in the article are discarded.
+2. BEST PASSAGE: Prefer the sentence that names both the construct and the instrument (often in a Method or Measures section).
+3. ONE PER RELATION: Give one item per relation_id, using only relation_id values from <Relations>.
+</Critical-Rules>
+
+<Default>
+Leave a relation out if the article contains no passage that supports it. Never write a quote yourself.
+</Default>
+
+<Response-Format>
+Return JSON only, no prose, in exactly this format:
+$output_example
+</Response-Format>

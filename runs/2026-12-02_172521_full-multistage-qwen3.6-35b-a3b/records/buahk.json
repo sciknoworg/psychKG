@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "meta-d'/d' (Mratio)",
+    "population": null,
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Metacognitive efficiency was estimated by computing the measure meta-d'/d', also known as Mratio, developed by Maniscalco & Lau (2012)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": null,
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both tasks began with a fixation period (500 ms) and were followed by stimulus presentation (500 ms), untimed perceptual judgment, and untimed confidence rating provided on a 4-point scale ( Figure 2)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "11-point scale",
+    "population": null,
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All trials began with a fixation period for 1,000 ms, followed by 300-ms stimulus presentation, untimed perceptual judgment period, and untimed confidence rating provided on an 11-point scale."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Task 1",
+    "population": null,
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then excluded subjects who had resulting accuracy lower than 55% correct or higher than 95% right."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Task 2",
+    "population": null,
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then excluded subjects who had resulting accuracy lower than 55% correct or higher than 95% right."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Task 3",
+    "population": null,
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then excluded subjects who had resulting accuracy lower than 55% correct or higher than 95% right."
+  },
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Task 1",
+    "population": null,
+    "setting": "online",
+    "statistic": "r = 0.15, p = 0.002",
+    "reliability": null,
+    "justification": "For example, the correlation between confidence and Mratio in our data is of the same approximate magnitude as the correlation between perceptual sensitivity (d') and confidence (Task 1: r = 0.15, p = 0.002; Task 2: r = -0.06, p = 0.25; Task 3: r = 0.2, p = 7.1 x 10 -5 ; Supplementary Figure 1)."
+  },
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Task 2",
+    "population": null,
+    "setting": "online",
+    "statistic": "r = -0.06, p = 0.25",
+    "reliability": null,
+    "justification": "For example, the correlation between confidence and Mratio in our data is of the same approximate magnitude as the correlation between perceptual sensitivity (d') and confidence (Task 1: r = 0.15, p = 0.002; Task 2: r = -0.06, p = 0.25; Task 3: r = 0.2, p = 7.1 x 10 -5 ; Supplementary Figure 1)."
+  },
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Task 3",
+    "population": null,
+    "setting": "online",
+    "statistic": "r = 0.2, p = 7.1 x 10^-5",
+    "reliability": null,
+    "justification": "For example, the correlation between confidence and Mratio in our data is of the same approximate magnitude as the correlation between perceptual sensitivity (d') and confidence (Task 1: r = 0.15, p = 0.002; Task 2: r = -0.06, p = 0.25; Task 3: r = 0.2, p = 7.1 x 10 -5 ; Supplementary Figure 1)."
+  }
+]

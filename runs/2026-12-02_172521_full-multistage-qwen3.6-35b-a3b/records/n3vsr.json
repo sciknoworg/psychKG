@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "valence biases in reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "risk-sensitive reinforcement learning (RL) task",
+    "population": "participants ages 8-27",
+    "setting": null,
+    "statistic": "Mean AI was -.22 (SD = .50)",
+    "reliability": null,
+    "justification": "In Experiment 1 of the present study, we assessed whether valence asymmetries in reinforcement learning varied from childhood to adulthood, using a risk-sensitive reinforcement learning task (Niv et al., 2012) in which probabilistic and deterministic choice options have equal expected value, making no particular learning asymmetry optimal."
+  },
+  {
+    "construct": "subsequent memory",
+    "normalized_construct": null,
+    "measured_by": "surprise memory test",
+    "population": "participants ages 8-27",
+    "setting": null,
+    "statistic": "Mean d' was .93 (SD = .48)",
+    "reliability": null,
+    "justification": "Next, participants completed a surprise memory test, in which all 183 images presented during the task and 183 novel images were presented in random order ( Figure 1C)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "risk-sensitive reinforcement learning (RL) task",
+    "population": "participants ages 8-27",
+    "setting": null,
+    "statistic": "37% of trials (SD = 21%)",
+    "reliability": null,
+    "justification": "A primary goal of this study was to examine participants' tendency to choose probabilistic versus deterministic machines when EV was equivalent."
+  },
+  {
+    "construct": "explicit knowledge",
+    "normalized_construct": null,
+    "measured_by": "risk-sensitive reinforcement learning (RL) task",
+    "population": "participants ages 8-27",
+    "setting": null,
+    "statistic": "M = .85 and M = .84",
+    "reliability": null,
+    "justification": "Following the learning task, we probed participants' explicit knowledge about the point machines."
+  },
+  {
+    "construct": "self-reported risk taking",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk Taking (DOSPERT) scale",
+    "population": "participants ages 8-27",
+    "setting": null,
+    "statistic": "b = -0.42, 95% CI [-0.69, -0.15], t(59) = -3.09, p = .003, f 2 = 0.16, 95% CI [0, 0.44]",
+    "reliability": null,
+    "justification": "To assess the predictive validity of our findings for real-world risk taking, participants completed the Domain-Specific Risk Taking Scale (DOSPERT) (Blais & Weber, 2006)."
+  }
+]

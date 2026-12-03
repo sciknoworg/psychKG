@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "social judgment bias",
+    "normalized_construct": null,
+    "measured_by": "academic decision-making task",
+    "population": "undergraduate and online samples",
+    "setting": "computer-based task",
+    "statistic": "d = .45",
+    "reliability": "α = .71 for criterion on White candidates, α = .73 for criterion on Black candidates, and α = .55 for the criterion bias difference score",
+    "justification": "We created a paradigm where participants make accept and reject decisions for applicants that are either qualified or unqualified (see Axt, Nguyen & Nosek, 2015 for more information), and applied it to assess social judgment biases in an academic context toward Blacks compared to Whites."
+  },
+  {
+    "construct": "explicit racial attitudes",
+    "normalized_construct": null,
+    "measured_by": "Symbolic Racism 2000 scale",
+    "population": "White undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the nine-item Symbolic Racism 2000 scale (Henry & Sears, 2002) followed by a single-item measure of preferences for Black compared to White people that used a 7-point scale ranging from \"I strongly prefer Black people to White people\" (-3) to \"I strongly prefer White people to Black people\" (+3)."
+  },
+  {
+    "construct": "racial preferences",
+    "normalized_construct": null,
+    "measured_by": "single-item measure of preferences for Black compared to White people",
+    "population": "White participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the nine-item Symbolic Racism 2000 scale (Henry & Sears, 2002) followed by a single-item measure of preferences for Black compared to White people that used a 7-point scale ranging from \"I strongly prefer Black people to White people\" (-3) to \"I strongly prefer White people to Black people\" (+3)."
+  },
+  {
+    "construct": "implicit racial attitudes",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": "White undergraduates",
+    "setting": "computer-based task",
+    "statistic": "M = 0.46, SD = .37",
+    "reliability": null,
+    "justification": "Implicit Racial Attitudes. Participants completed a seven-block Implicit Association Test (IAT; Greenwald et al., 1998; measuring the strength of the association between the concepts \"Pleasant\" and \"Unpleasant\" and the categories \"White American\" and \"Black American\"."
+  },
+  {
+    "construct": "implicit racial attitudes",
+    "normalized_construct": null,
+    "measured_by": "Brief Implicit Association Test (BIAT)",
+    "population": "White participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 0.30, SD = .44",
+    "reliability": null,
+    "justification": "Implicit racial attitudes. Participants completed a four-block, good-focal Brief Implicit Association Test (BIAT; Sriram & Greenwald, 2009) measuring the strength of the association between the concepts \"Good\" and \"Bad\" and the categories \"White people\" and \"Black people\"."
+  },
+  {
+    "construct": "internal motivation to control prejudice",
+    "normalized_construct": null,
+    "measured_by": "Internal and External Motivation to Control Prejudice scale",
+    "population": "White participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Explicit racial attitudes and motivations. Participants completed the same single-item racial preference item as in Study 1, the 10-item Internal and External Motivation to Control Prejudice scale (Plant & Devine, 1998), and two items assessing attitudes toward affirmative action."
+  },
+  {
+    "construct": "external motivation to control prejudice",
+    "normalized_construct": null,
+    "measured_by": "Internal and External Motivation to Control Prejudice scale",
+    "population": "White participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Explicit racial attitudes and motivations. Participants completed the same single-item racial preference item as in Study 1, the 10-item Internal and External Motivation to Control Prejudice scale (Plant & Devine, 1998), and two items assessing attitudes toward affirmative action."
+  },
+  {
+    "construct": "attitudes toward affirmative action",
+    "normalized_construct": null,
+    "measured_by": "items assessing attitudes toward affirmative action",
+    "population": "White participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Explicit racial attitudes and motivations. Participants completed the same single-item racial preference item as in Study 1, the 10-item Internal and External Motivation to Control Prejudice scale (Plant & Devine, 1998), and two items assessing attitudes toward affirmative action."
+  },
+  {
+    "construct": "perceived performance",
+    "normalized_construct": null,
+    "measured_by": "items regarding perceived performance",
+    "population": "White participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptions of performance. Participants completed two items regarding their performance on the task. In the first item, participants rated their perceived performance on the task using a seven-point scale ranging from \"I was extremely easier on Black applicants and tougher on White applicants\" (-3) to \"I was extremely easier on White applicants and tougher on Black applicants\" (+3), and a neutral midpoint of \"I treated both Black and White applicants equally\" (0)."
+  },
+  {
+    "construct": "desired performance",
+    "normalized_construct": null,
+    "measured_by": "items regarding desired performance",
+    "population": "White participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants reported how they wanted to perform on the task using a similar seven-point scale ranging from \"I wanted to be extremely easier on Black applicants and tougher on White applicants\" (-3) to \"I wanted to be extremely easier on White applicants and tougher on Black applicants\" (+3) and a neutral midpoint of \"I wanted to treat both Black and White applicants equally\" (0)."
+  }
+]

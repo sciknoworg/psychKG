@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Hunger",
+    "normalized_construct": null,
+    "measured_by": "Visual analogue scales (VAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The effectiveness of the hunger manipulation was assessed with the help of visual analogue scales (VAS; \"How hungry are you right now?\"), ranging from 0 (\"Not at all\") to 100 (\"Hungriest I have ever been\"), where participants needed to score higher on hunger in the hungry than the sated condition (see below)."
+  },
+  {
+    "construct": "Thirst",
+    "normalized_construct": null,
+    "measured_by": "Visual analogue scales (VAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additional VAS assessed thirst (\"How thirsty are you right now?\") and perceived alertness (\"How alert do you feel?\") as potential confounds to the hunger manipulation."
+  },
+  {
+    "construct": "Perceived alertness",
+    "normalized_construct": null,
+    "measured_by": "Visual analogue scales (VAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additional VAS assessed thirst (\"How thirsty are you right now?\") and perceived alertness (\"How alert do you feel?\") as potential confounds to the hunger manipulation."
+  },
+  {
+    "construct": "Smell dysfunction",
+    "normalized_construct": null,
+    "measured_by": "16-item cued odour identification subtest of the Sniffin' Sticks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were tested for smell dysfunction with the 16-item cued odour identification subtest of the Sniffin' Sticks (Hummel et al., 1997) with an inclusion cutoff of 11 correct identifications."
+  },
+  {
+    "construct": "Taste identification",
+    "normalized_construct": null,
+    "measured_by": "Taste sprays",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Taste identification was assessed based on taste sprays for sweet, sour, salty and bitter, where all needed to be labelled correctly (Vennemann et al., 2008)."
+  },
+  {
+    "construct": "Nasal obstruction",
+    "normalized_construct": null,
+    "measured_by": "Nasal Obstruction Symptom Evaluation (NOSE) assessment",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the Nasal Obstruction Symptom Evaluation (NOSE) assessment (Stewart et al., 2004) and were excluded if they showed severe or extreme (scores 55-100) obstruction (Lipan & Most, 2013)."
+  },
+  {
+    "construct": "Perceptual dominance",
+    "normalized_construct": null,
+    "measured_by": "Computerised odour perception and decision-making task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A computerised odour perception and decision-making task comprised the main part of this study and was implemented in PsychoPy (Peirce et al., 2019)."
+  },
+  {
+    "construct": "Odour pleasantness",
+    "normalized_construct": null,
+    "measured_by": "Visual analogue scales (VAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants recorded their answers on VAS ranging from 1 to 5, with corresponding labels ranging from \"very weak\" to \"very strong\" and \"strong dislike\" to \"like very much\" for intensity and pleasantness, respectively."
+  },
+  {
+    "construct": "Odour intensity",
+    "normalized_construct": null,
+    "measured_by": "Visual analogue scales (VAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants recorded their answers on VAS ranging from 1 to 5, with corresponding labels ranging from \"very weak\" to \"very strong\" and \"strong dislike\" to \"like very much\" for intensity and pleasantness, respectively."
+  },
+  {
+    "construct": "Response time",
+    "normalized_construct": null,
+    "measured_by": "Computerised odour perception and decision-making task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, response and response time were recorded."
+  }
+]

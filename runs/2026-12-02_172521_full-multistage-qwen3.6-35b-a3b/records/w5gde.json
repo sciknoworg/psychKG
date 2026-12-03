@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "value-based choice task",
+    "population": "97 participants (61 females, mean age 33.03)",
+    "setting": "online experiment via Qualtrics.com",
+    "statistic": "β = .66, df = 1, SE = .06, p < .001, OR = 1.93 95%CI [1.71, 2.18]",
+    "reliability": null,
+    "justification": "In this study, we investigate the impact of presentation order and presentation modality (simultaneous or sequential) on the elicitation of the effect in a valuebased choice task."
+  },
+  {
+    "construct": "preferences",
+    "normalized_construct": null,
+    "measured_by": "value-based choice task",
+    "population": "97 participants (61 females, mean age 33.03)",
+    "setting": "online experiment via Qualtrics.com",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Value-based choices are decisions where individuals evaluate alternatives based on subjective preferences, with no objectively correct option (Busemeyer et al., 2019), unlike perceptual tasks where a clear right answer is always present (Dutilh & Rieskamp, 2016)."
+  }
+]

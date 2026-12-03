@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "logistic model of choice probability",
+    "population": "40 participants",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used VBA to fit a basic logistic model of choice probability for each participant and we examined the best-fit α values for each participant."
+  },
+  {
+    "construct": "risky decisions",
+    "normalized_construct": null,
+    "measured_by": "risky choice task",
+    "population": "40 participants",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To help resolve the inconsistencies of the studies mentioned above and to further adjudicate amongst integrate-then-compare, compare-then-integrate, and combined-comparison models of decision-making, we designed a risky choice task that parametrically varied not only the EVs of different options (as in previous studies), but also the relative salience of the attributes."
+  },
+  {
+    "construct": "expected value",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model",
+    "population": "40 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To further examine the issue of whether the decision process that guides risky choices is driven by calculations of expected value (i.e., the monetary amount on offer multiplied by the probability of receiving the payoff, if that option is chosen) or independently by the magnitudes of the individual attributes (monetary amount and probability), and to adjudicate between integrate-then-compare, compare-then-integrate, and combined-comparison models, we consider several variants of the drift-diffusion model (DDM) that formalize the alternative hypotheses (Ratcliff, 1978;Ratcliff & McKoon, 2008;Ratcliff & Rouder, 1998)."
+  },
+  {
+    "construct": "attribute salience",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model",
+    "population": "40 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the above-defined models, we also included variants in which the rates of evidence accumulation can differ as a function of salience condition (Model 4: expected value DDM plus salience or evDDM+sal, Model 5: multi-attribute DDM plus salience or maDDM+sal, Model 6: expected value plus multi-attribute DDM plus salience or ev+maDDM+sal)."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "risky choice task",
+    "population": "40 participants",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our task, participants used a computer mouse to make a series of risky choices between two options (lotteries) characterized by two dimensions: the amount of money to be won and the probability of winning it."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model",
+    "population": "40 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DDM is an evidence accumulation-to-bound model, with evidence referring to a moment-by-moment estimate of the relative value of one option compared to the other."
+  }
+]

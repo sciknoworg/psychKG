@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "childhood socioeconomic position",
+    "normalized_construct": null,
+    "measured_by": "survey question",
+    "population": "12,951 adults from 61 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Childhood socioeconomic position was measured by participants' self-report responses to a survey question asking them to assess their financial circumstances growing up."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "adjusting binary choice sets",
+    "population": "12,951 adults from 61 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess temporal discounting, participants were presented with a series of hypothetical, adjusting binary choice sets framed across three different baseline scenarios (gain-frame, loss-frame, and high-magnitude gain-frame) followed by four additional questions about specific choice anomalies (present bias, sub-additivity, delay-speedup)."
+  },
+  {
+    "construct": "recent economic change",
+    "normalized_construct": null,
+    "measured_by": "survey question",
+    "population": "12,951 adults from 61 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similar to childhood socioeconomic position, recent economic change was measured subjectively by asking participants to reflect on their recent financial status. The question asked, \"Overall, and considering the global pandemic, how did your financial situation change during 2020?\"."
+  }
+]

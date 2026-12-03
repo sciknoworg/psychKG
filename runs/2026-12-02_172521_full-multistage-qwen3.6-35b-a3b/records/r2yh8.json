@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Word Recall",
+    "population": "nationally representative sample of 6,366 individuals from 3,183 heterosexual couples",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scores from the immediate and delayed word recall task are then summed together resulting in a measure of cognitive function which we refer to as 'Word Recall'."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Verbal Fluency",
+    "population": "nationally representative sample of 6,366 individuals from 3,183 heterosexual couples",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This provides us with another measure of cognitive function which we refer to as 'Verbal Fluency'."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Subtraction Test",
+    "population": "nationally representative sample of 6,366 individuals from 3,183 heterosexual couples",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of correct responses out of a maximum of five was recorded, giving us a measure of cognitive function, referred to here as 'Subtraction Test'."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Fluid Reasoning",
+    "population": "nationally representative sample of 6,366 individuals from 3,183 heterosexual couples",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The final score is based on the correct responses from the two sets of questions-whilst accounting for the difficulty level of the second set of problems-giving us a measure of cognitive function, 'Fluid Reasoning'."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Numerical Reasoning",
+    "population": "nationally representative sample of 6,366 individuals from 3,183 heterosexual couples",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This provides us with our final measure of cognitive function referred to as 'Numerical Reasoning'."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Ability",
+    "population": "nationally representative sample of 6,366 individuals from 3,183 heterosexual couples",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha is 0.71",
+    "justification": "From these residualized scores we also create a composite measure of cognitive function which we refer to as 'Cognitive Ability'. This composite measure standardizes and then combines the residualized scores from each of the five cognitive tasks."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "short 15-item Big-Five inventory (BFI-15)",
+    "population": "nationally representative sample of 6,366 individuals from 3,183 heterosexual couples",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Personality traits-openness, neuroticism, extraversion, conscientiousness and agreeableness-are measured using the short 15-item Big-Five inventory (BFI-15)."
+  },
+  {
+    "construct": "Voting behavior",
+    "normalized_construct": null,
+    "measured_by": "Understanding Society (USoc) survey",
+    "population": "nationally representative sample of 6,366 individuals from 3,183 heterosexual couples",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Waves 10, 11 and 12 of USoc, participants were asked: \"Did you vote in the EU referendum held on June 23rd, 2016?\". Participants who reported voting were then asked: \"How did you vote?\" [Remain a member of the European Union; Leave the European Union]."
+  }
+]

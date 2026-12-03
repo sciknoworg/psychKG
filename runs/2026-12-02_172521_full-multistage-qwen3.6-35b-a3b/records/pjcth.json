@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "defendant danger",
+    "normalized_construct": null,
+    "measured_by": "The defendant seems dangerous",
+    "population": "mTurk workers",
+    "setting": "hypothetical scenario",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The cases were presented one at a time, and while considering each one, the participants rated their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The defendant seems dangerous, the defendant is likely guilty, there is enough evidence to go to trial, and the prosecutor would have a good case."
+  },
+  {
+    "construct": "defendant guilt",
+    "normalized_construct": null,
+    "measured_by": "the defendant is likely guilty",
+    "population": "mTurk workers",
+    "setting": "hypothetical scenario",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The cases were presented one at a time, and while considering each one, the participants rated their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The defendant seems dangerous, the defendant is likely guilty, there is enough evidence to go to trial, and the prosecutor would have a good case."
+  },
+  {
+    "construct": "case strength",
+    "normalized_construct": null,
+    "measured_by": "there is enough evidence to go to trial",
+    "population": "mTurk workers",
+    "setting": "hypothetical scenario",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The cases were presented one at a time, and while considering each one, the participants rated their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The defendant seems dangerous, the defendant is likely guilty, there is enough evidence to go to trial, and the prosecutor would have a good case."
+  },
+  {
+    "construct": "prosecutor case strength",
+    "normalized_construct": null,
+    "measured_by": "the prosecutor would have a good case",
+    "population": "mTurk workers",
+    "setting": "hypothetical scenario",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The cases were presented one at a time, and while considering each one, the participants rated their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The defendant seems dangerous, the defendant is likely guilty, there is enough evidence to go to trial, and the prosecutor would have a good case."
+  },
+  {
+    "construct": "prisoner rehabilitation",
+    "normalized_construct": null,
+    "measured_by": "The prisoner does not seem reformed",
+    "population": "mTurk workers",
+    "setting": "hypothetical scenario",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each case, the participants were asked to rate their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The prisoner does not seem reformed, the prisoner would be a threat to society, the prisoner does not seem repentant, and the board should not grant parole."
+  },
+  {
+    "construct": "prisoner threat to society",
+    "normalized_construct": null,
+    "measured_by": "the prisoner would be a threat to society",
+    "population": "mTurk workers",
+    "setting": "hypothetical scenario",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each case, the participants were asked to rate their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The prisoner does not seem reformed, the prisoner would be a threat to society, the prisoner does not seem repentant, and the board should not grant parole."
+  },
+  {
+    "construct": "prisoner repentance",
+    "normalized_construct": null,
+    "measured_by": "the prisoner does not seem repentant",
+    "population": "mTurk workers",
+    "setting": "hypothetical scenario",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each case, the participants were asked to rate their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The prisoner does not seem reformed, the prisoner would be a threat to society, the prisoner does not seem repentant, and the board should not grant parole."
+  },
+  {
+    "construct": "likelihood of parole",
+    "normalized_construct": null,
+    "measured_by": "the board should not grant parole",
+    "population": "mTurk workers",
+    "setting": "hypothetical scenario",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While considering each case, the participants were asked to rate their agreement with four statements (1 = strongly disagree; 5 = strongly agree): The prisoner does not seem reformed, the prisoner would be a threat to society, the prisoner does not seem repentant, and the board should not grant parole."
+  }
+]

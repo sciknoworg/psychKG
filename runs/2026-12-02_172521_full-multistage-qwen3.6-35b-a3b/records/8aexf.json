@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck's Depression Inventory (BDI)",
+    "population": "patients with a diagnosis of a depressive disorder",
+    "setting": "clinical and demographic surveys",
+    "statistic": "Median BDI score in our sample was = 22.0 (Mean: 24.28, standard deviation: 11.34, range: 7-50",
+    "reliability": null,
+    "justification": "After completing the game, patients filled out several clinical and demographic surveys, including the Beck's Depression Inventory (BDI, Beck et al., 1988) which will be used in the current analysis to group patients into high-and low depressed individuals."
+  }
+]

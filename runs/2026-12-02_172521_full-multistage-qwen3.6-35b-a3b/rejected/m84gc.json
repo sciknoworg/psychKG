@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.2
+    },
+    "record": {
+      "construct": "control",
+      "normalized_construct": null,
+      "measured_by": "7-point rating scale",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "How much control did she have over believing that she did well on the exam?\" (1: no control at all, 7: complete control; underlining included in the original materials), and (2) \"How much do you agree with the following statement: If she had wanted to, she could have not believed that she did well on the exam?\" (1: completely disagree, 7: completely agree). All questions used a 7-point rating scale, and were presented in a random order for each item."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.4
+    },
+    "record": {
+      "construct": "intentionality",
+      "normalized_construct": null,
+      "measured_by": "7-point rating scale",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "\"Did she intentionally believe that she did well on the exam?\" (1: definitely not intentionally, 7: definitely intentionally), and (4) \"Did she choose to believe that she did well on the exam?\" (1: definitely did not choose, 7: definitely chose). All questions used a 7-point rating scale, and were presented in a random order for each item."
+    }
+  }
+]

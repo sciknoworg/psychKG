@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Obsessive-Compulsive traits",
+    "normalized_construct": null,
+    "measured_by": "Padua Inventory",
+    "population": "undergraduates",
+    "setting": "questionnaire",
+    "statistic": "M = 55.7, SD = 25.8",
+    "reliability": null,
+    "justification": "Participants filled out 3 scales measuring individual differences in Obsessive-Compulsive (OC) traits (41 item Padua Inventory; Van Oppen, Hoekstra & Emmelkamp, 1995; validated in Turkish by Beşiroğlu et al., 2005), trait anxiety (STAI; State-Trait Anxiety Inventory trait form; Spielberger, Gorsuch & Lushene, 1970; validated in Turkish by Öner & Le Compte, 1985), and perfectionism (Frost Multidimensional Perfectionism Scale -FMPS;Frost, Marten, Lahart, & Rosenblate, 1990; validated in Turkish by Kağan, 2011)."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory trait form (STAI)",
+    "population": "undergraduates",
+    "setting": "questionnaire",
+    "statistic": "M = 44.1, SD = 8.67",
+    "reliability": null,
+    "justification": "Participants filled out 3 scales measuring individual differences in Obsessive-Compulsive (OC) traits (41 item Padua Inventory; Van Oppen, Hoekstra & Emmelkamp, 1995; validated in Turkish by Beşiroğlu et al., 2005), trait anxiety (STAI; State-Trait Anxiety Inventory trait form; Spielberger, Gorsuch & Lushene, 1970; validated in Turkish by Öner & Le Compte, 1985), and perfectionism (Frost Multidimensional Perfectionism Scale -FMPS;Frost, Marten, Lahart, & Rosenblate, 1990; validated in Turkish by Kağan, 2011)."
+  },
+  {
+    "construct": "perfectionism",
+    "normalized_construct": null,
+    "measured_by": "Frost Multidimensional Perfectionism Scale (FMPS)",
+    "population": "undergraduates",
+    "setting": "questionnaire",
+    "statistic": "M = 32.6, SD = 9.05",
+    "reliability": null,
+    "justification": "Participants filled out 3 scales measuring individual differences in Obsessive-Compulsive (OC) traits (41 item Padua Inventory; Van Oppen, Hoekstra & Emmelkamp, 1995; validated in Turkish by Beşiroğlu et al., 2005), trait anxiety (STAI; State-Trait Anxiety Inventory trait form; Spielberger, Gorsuch & Lushene, 1970; validated in Turkish by Öner & Le Compte, 1985), and perfectionism (Frost Multidimensional Perfectionism Scale -FMPS;Frost, Marten, Lahart, & Rosenblate, 1990; validated in Turkish by Kağan, 2011)."
+  }
+]

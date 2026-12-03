@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "visual attention",
+    "normalized_construct": null,
+    "measured_by": "visual search task",
+    "population": "deaf signers, hearing signers and hearing non-signers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we report a prospective and statistically powered assessment of the spatial distribution of attention to inferior and superior visual fields in signers-both deaf and hearing-in a visual search task."
+  },
+  {
+    "construct": "spatial distribution of attention",
+    "normalized_construct": null,
+    "measured_by": "visual search task",
+    "population": "deaf signers, hearing signers and hearing non-signers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim of the present study was to prospectively detect inferior-superior VF asymmetry as a function of SL experience. More precisely, we used a visual search task that is likely to reveal such a VF asymmetry (Carlei & Kerzel, 2015;Previc & Blume, 1993;Rezec & Dobkins, 2004), testing early deaf signers, hearing signers and, hearing non-signers."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Model (HDDM)",
+    "population": "deaf signers, hearing signers and hearing non-signers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "DDM models estimate two decision-related parameters for each participant (a threshold and a drift rate) and one parameter representing non-decisional processes. The threshold (a) corresponds to the amount of information necessary for the individual to make a decision -a high value representing a conservative criterion, and a low value a more liberal criterion."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Model (HDDM)",
+    "population": "deaf signers, hearing signers and hearing non-signers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the non-decisional parameter (t) corresponds to components of the response not related to decision making, for example, sensory encoding, motor planning, or motor execution once a decision has been made."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "visual search task",
+    "population": "deaf signers, hearing signers and hearing non-signers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' response times (for both accurate and inaccurate trials) were analyzed using a diffusion decision model framework (DDM; Ratcliff & McKoon, 2008)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "visual search task",
+    "population": "deaf signers, hearing signers and hearing non-signers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participant's task was to report as quickly and as accurately as possible, without moving their eyes from the central fixation point, the orientation of the white line inside the singleton shape."
+  }
+]

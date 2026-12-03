@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "relationship quality",
+    "normalized_construct": null,
+    "measured_by": "IPPA",
+    "population": "young adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Sample 1: Parent α = .94; Friend α = .91; Sample 2: Parent α = .95; Friend α = .90",
+    "justification": "The IPPA has been frequently used as a metric of subjective relationship quality (Branje, Hale, Frijns, & Meeus, 2010;Fanti, Henrich, Brookmeyer, & Kuperminc, 2008) and was initially developed for use in young adult populations."
+  },
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task",
+    "population": "young adults",
+    "setting": "experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a modified version of the \"hot\" Columbia Card Task to assess how participants weighed parents and friends during decision making (CCT; Figner, Mackinlay, Wilkening, & Weber, 2009). The \"hot\" CCT is a widely used experimental paradigm that measures risky decision making in an incremental, step-wise fashion."
+  },
+  {
+    "construct": "perceived obligation",
+    "normalized_construct": null,
+    "measured_by": "Family Obligation Scale",
+    "population": "college-aged individuals",
+    "setting": "online survey",
+    "statistic": "MParent Obligation = 3.37, MFriend Obligation = 3.42; t(59) = -0.54, p > .250",
+    "reliability": "Parent α = 0.88, Friend α = 0.65",
+    "justification": "MTurk participants for Sample 1 adjectives/phrases also completed two modified versions of the Respect for Family Subscale of the Family Obligation Scale (Fuligni & Tseng, 2008)."
+  },
+  {
+    "construct": "certain decision making",
+    "normalized_construct": null,
+    "measured_by": "Donations Task",
+    "population": "Sample 2 participants",
+    "setting": "experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As noted in the main document, an additional, less imminent aim of our study was to also characterize how young adults prioritized parents and peers in trade-offs that were certain in nature (as opposed to uncertain). To this end, Sample 2 participants also completed an adapted version of a family assistance task (Telzer, Masten, Berkman, Lieberman, & Fuligni, 2010;Moll et al., 2006). In our version of the task (referred to as the Donations Task), individuals were instructed to make choices about point allocation proposals that had conflicting outcomes for their nominated parent and friend."
+  }
+]

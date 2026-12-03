@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "digital health literacy",
+    "normalized_construct": null,
+    "measured_by": "four items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ω u = 0.82 representing the proportion of total-score variance due to a common single factor (Cronbach´s α = 0.80)",
+    "justification": "We assessed digital health-literacy with four items asking their subjective ability to browse, search and find as well as assess the quality and trustworthiness of digital health-related content."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "10-point continuum",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 3.49, SD = 2.33",
+    "reliability": null,
+    "justification": "Additionally, we asked participants to rate their political orientation on a continuum (ranging from 1-10): \"Many people use the terms \"left\" and \"right\" when they want to describe different political views. Thinking of your own political views, where would you place these on this scale¿'."
+  },
+  {
+    "construct": "injunctive norms",
+    "normalized_construct": null,
+    "measured_by": "single-item measures",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In study 2, we assessed subjective descriptive and injunctive norms with one item each after each trial."
+  },
+  {
+    "construct": "descriptive norms",
+    "normalized_construct": null,
+    "measured_by": "single-item measures",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In study 2, we assessed subjective descriptive and injunctive norms with one item each after each trial."
+  },
+  {
+    "construct": "inter-group bias",
+    "normalized_construct": null,
+    "measured_by": "positive and negative traits",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In study 3, we assessed inter-group bias on positive and negative traits after each trial as well as their overall in-group-identification post-assessment."
+  },
+  {
+    "construct": "in-group identification",
+    "normalized_construct": null,
+    "measured_by": "three-item scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ω u = 0.83 representing the proportion of total-score variance due to a common single factor (Cronbach´s α = 0.83)",
+    "justification": "Additionally, participants were asked to answer whether they agreed with three statements regarding their in-group-identification post-assessment on a seven-point scale (e.g., \"I am similar to others who have opinions on COVID-19 similar to mine\", Leach et al. (2008)). The three-item scale exhibited good reliability with ω u = 0.83 representing the proportion of total-score variance due to a common single factor (Cronbach´s α = 0.83)."
+  }
+]

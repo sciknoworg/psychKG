@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "human exploration",
+    "normalized_construct": null,
+    "measured_by": "novel experimental task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we use a novel experimental task that goes beyond the bandit task to study human exploration."
+  },
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "maze task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the hypothesis that human exploration is sensitive to the long-term consequences of actions, we conducted an experiment that formalizes the intuition presented in the Introduction (see Figure 1a). In the experiment (denoted as \"Experiment 1\"), participants were instructed to explore a novel environment, a maze of rooms, by navigating through the doors connecting those rooms ( Figure 1b)."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Experiment 1",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically considering Experiment 1 and 2, we do not expect any bias in S (p R = 0.5) in the beginning of the task, because participants are naive and are unaware of the different long-term consequences of the two actions. With time and learning, we expect participants to favor M R over M L (p R > 0.5). This prediction holds either if participants are driven by the goal of reducing the (long-term) uncertainty associated with M R , or by the goal of optimizing some exploration objective, such as to match the choices per door in M R and M L ."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Experiment 2",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We hypothesized that similar temporal discounting will manifest in evaluating the exploratory \"usefulness\" of actions. To test this prediction, we conducted Experiment 2 on a new set of participants."
+  },
+  {
+    "construct": "learning speed",
+    "normalized_construct": null,
+    "measured_by": "Experiment 1",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall, humans learned considerably faster than the model, even with a large learning-rate. On average participants exhibited a bias as soon as the 3 rd episode, which is faster than the theoretical limit possible for the TD(0) model in this task."
+  }
+]

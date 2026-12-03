@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "thought listing",
+    "normalized_construct": null,
+    "measured_by": "query theory experimental paradigm",
+    "population": "adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following query theory's experimental paradigm (illustrated in Figure 1), each trial presented participants with a decision prompt (e.g., \"Is nuclear power safe?\"), and then asked them to list the thoughts that came to their minds as they deliberated."
+  },
+  {
+    "construct": "support ratings",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After this, participants made their response, and then rated each of their listed thoughts in terms of support for the two response options, on a 7-point Likert scale from \"Supported {choice 1} a great deal\" to \"Supported {choice 2} a great deal\"."
+  },
+  {
+    "construct": "deliberation length",
+    "normalized_construct": null,
+    "measured_by": "decision task",
+    "population": "adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our framework is tractable, and the parameters that characterize memory-based decisions can be recovered using thought-listing and choice data from existing experimental tasks, and in turn be used to make quantitative predictions regarding choice probability, length of deliberation, retrieved thoughts, and the effects of decision context."
+  },
+  {
+    "construct": "choice probability",
+    "normalized_construct": null,
+    "measured_by": "decision task",
+    "population": "adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our framework is tractable, and the parameters that characterize memory-based decisions can be recovered using thought-listing and choice data from existing experimental tasks, and in turn be used to make quantitative predictions regarding choice probability, length of deliberation, retrieved thoughts, and the effects of decision context."
+  },
+  {
+    "construct": "retrieved thoughts",
+    "normalized_construct": null,
+    "measured_by": "thought-listing task",
+    "population": "adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our framework is tractable, and the parameters that characterize memory-based decisions can be recovered using thought-listing and choice data from existing experimental tasks, and in turn be used to make quantitative predictions regarding choice probability, length of deliberation, retrieved thoughts, and the effects of decision context."
+  },
+  {
+    "construct": "semantic congruence",
+    "normalized_construct": null,
+    "measured_by": "thought-listing task",
+    "population": "adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Memory models are able to describe the effect of semantic similarity, temporal contiguity, and source congruence on the dynamics of word recall, and can, for this reason, also be used to characterize the effect of semantic congruence and decision congruence on thought cluster sampling."
+  },
+  {
+    "construct": "decision congruence",
+    "normalized_construct": null,
+    "measured_by": "thought-listing task",
+    "population": "adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Memory models are able to describe the effect of semantic similarity, temporal contiguity, and source congruence on the dynamics of word recall, and can, for this reason, also be used to characterize the effect of semantic congruence and decision congruence on thought cluster sampling."
+  },
+  {
+    "construct": "memory-based decision making",
+    "normalized_construct": null,
+    "measured_by": "decision task",
+    "population": "adults from Prolific Academic",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our framework is tractable, and the parameters that characterize memory-based decisions can be recovered using thought-listing and choice data from existing experimental tasks, and in turn be used to make quantitative predictions regarding choice probability, length of deliberation, retrieved thoughts, and the effects of decision context."
+  }
+]

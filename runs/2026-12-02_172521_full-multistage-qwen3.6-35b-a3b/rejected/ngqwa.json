@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.9
+    },
+    "record": {
+      "construct": "model-free control",
+      "normalized_construct": null,
+      "measured_by": "two-step task",
+      "population": "161 younger adults",
+      "setting": "online",
+      "statistic": null,
+      "reliability": null,
+      "justification": "This task distinguishes between model-based and model-free strategies, since only a modelbased decision maker generalizes experiences from one starting state to all other starting states. A model-free agent, on the other hand, learns through action-reward associations and will only become more likely to choose that same action in the same first-stage state, not transferring experiences from one first-stage state to the others [18,25]."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.1
+    },
+    "record": {
+      "construct": "memory precision",
+      "normalized_construct": null,
+      "measured_by": "surprise memory test",
+      "population": "161 younger adults",
+      "setting": "online",
+      "statistic": "t = 2.29, p = 0.0234",
+      "reliability": null,
+      "justification": "Participants also completed a surprise memory test where they were shown a pairing of a background image and a pair of objects ( Figure 1C). They were asked to indicate whether they saw this pairing before. To assess memory precision for the participants we used d   ."
+    }
+  }
+]

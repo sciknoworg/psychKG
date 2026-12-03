@@ -1,0 +1,212 @@
+[
+  {
+    "construct": "mood states",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "hopelessness",
+    "normalized_construct": null,
+    "measured_by": "Beck's Hopelessness Scale (BHS)",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "behavioral tendencies",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition System/Behavioral Activation System (BIS/BAS) Scale",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "locus of control",
+    "normalized_construct": null,
+    "measured_by": "Locus of Control Behavior (LCB) Scale",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition scale",
+    "population": "healthy adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questionnaires assessed participants' mood states (PANAS) and personality traits related to either exhibiting Pavlovian-type response tendencies in everyday life (BIS/BAS), their tendency to develop hopelessness under challenging situations (BHS), the attribution of controllability to internal or external sources (LCB) or the predisposition to implement cognitive effort in demanding tasks (NFC)."
+  },
+  {
+    "construct": "subjective level of outcome controllability",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale (VAS)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block of the task, participants were asked to rate their subjective level of outcome controllability (\"Please rate the degree to which you felt you could control the outcomes (points), by either picking or not picking up the cards!\") and success (\"Please rate how successful you think you were in collecting points!\"). In addition, two questions were used to measure mean and peak levels of perceived pain in each block (\"Please rate the maximum pain level you felt in this block!\", \"Please rate the average pain level you felt in this block!\"). These questions were answered by dragging an arrow across a visual analogue scale (VAS) ranging from 0 (absent) to 100 (maximal)."
+  },
+  {
+    "construct": "success",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale (VAS)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block of the task, participants were asked to rate their subjective level of outcome controllability (\"Please rate the degree to which you felt you could control the outcomes (points), by either picking or not picking up the cards!\") and success (\"Please rate how successful you think you were in collecting points!\"). In addition, two questions were used to measure mean and peak levels of perceived pain in each block (\"Please rate the maximum pain level you felt in this block!\", \"Please rate the average pain level you felt in this block!\"). These questions were answered by dragging an arrow across a visual analogue scale (VAS) ranging from 0 (absent) to 100 (maximal)."
+  },
+  {
+    "construct": "mean pain",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale (VAS)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block of the task, participants were asked to rate their subjective level of outcome controllability (\"Please rate the degree to which you felt you could control the outcomes (points), by either picking or not picking up the cards!\") and success (\"Please rate how successful you think you were in collecting points!\"). In addition, two questions were used to measure mean and peak levels of perceived pain in each block (\"Please rate the maximum pain level you felt in this block!\", \"Please rate the average pain level you felt in this block!\"). These questions were answered by dragging an arrow across a visual analogue scale (VAS) ranging from 0 (absent) to 100 (maximal)."
+  },
+  {
+    "construct": "peak pain",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale (VAS)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block of the task, participants were asked to rate their subjective level of outcome controllability (\"Please rate the degree to which you felt you could control the outcomes (points), by either picking or not picking up the cards!\") and success (\"Please rate how successful you think you were in collecting points!\"). In addition, two questions were used to measure mean and peak levels of perceived pain in each block (\"Please rate the maximum pain level you felt in this block!\", \"Please rate the average pain level you felt in this block!\"). These questions were answered by dragging an arrow across a visual analogue scale (VAS) ranging from 0 (absent) to 100 (maximal)."
+  },
+  {
+    "construct": "perceived pain",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale (VAS)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block of the task, participants were asked to rate their subjective level of outcome controllability (\"Please rate the degree to which you felt you could control the outcomes (points), by either picking or not picking up the cards!\") and success (\"Please rate how successful you think you were in collecting points!\"). In addition, two questions were used to measure mean and peak levels of perceived pain in each block (\"Please rate the maximum pain level you felt in this block!\", \"Please rate the average pain level you felt in this block!\"). These questions were answered by dragging an arrow across a visual analogue scale (VAS) ranging from 0 (absent) to 100 (maximal)."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "orthogonalized Go/NoGo task",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a modified version of the orthogonalized Go/NoGo task previously reported by and , available in two languages (English or Norwegian). The task was originally designed to investigate the neural correlates of Pavlovian bias over instrumental choices during RL (Guitart-Masip et al., 2011)."
+  },
+  {
+    "construct": "reinforcement learning performance",
+    "normalized_construct": null,
+    "measured_by": "orthogonalized Go/NoGo task",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a modified version of the orthogonalized Go/NoGo task previously reported by and , available in two languages (English or Norwegian). The task was originally designed to investigate the neural correlates of Pavlovian bias over instrumental choices during RL (Guitart-Masip et al., 2011)."
+  },
+  {
+    "construct": "response accuracy",
+    "normalized_construct": null,
+    "measured_by": "orthogonalized Go/NoGo task",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "With respect to response accuracy, mean accuracy calculated for each participant, block and card type was entered as dependent variable into rmANOVA, with within-subject factors Block (1-3), card Valence (Win, Avoid) and card Congruence (Congruent, Conflict), and between-subject factors iTBS (active, sham) and EHP (warm, pain)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "orthogonalized Go/NoGo task",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Analysis of reaction times (RTs) was restricted to correct responses (Go-trials) only. Median RTs were calculated for each participant, block and card type separately, and assessed via rmANOVA with Block and card Congruence as within-, and iTBS and EHP as between-subject factors."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian Performance Index (PPI)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the analysis of the change in Pavlovian bias across task blocks and groups was done via calculating the Pavlovian Performance Index (PPI) as the mean of two measures, Reward-Based Invigoration (RBI; the number of Go responses on Win trials/total number of Go) and Punishment-Based Suppression (PBS; the number of NoGo responses on Avoid trials/total number of NoGo)."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied a computational model to our data to estimate if latent parameters of RL were influenced by CRLM, EHP and/or iTBS. This approach provided a more nuanced view on the effects of our interventions than that obtained via our pre-registered analysis of response accuracy, RT and PPI, since parameters of Pavlovian bias (π), go-bias (b), learning rate (α) and exploration/temperature (β) were estimated by taking into account the global learning process on a trial-by-trial level."
+  },
+  {
+    "construct": "go-bias",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The go-bias (parameter b) was increased in the Sham-Warm group during CRLM in block 2(MC = 0.839 [0.479, 1.196], p(MC>0) > .999, ER + = ∞), but it did not carry over to block 3 (MC = -0.041[-0.362, 0.263], p(MC<0) = .591, ER -= 1.44;Figure 6B)."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Relative to the baseline block, learning rate (parameter α) was increased both during and after CRLM in the Sham-Warm group (block 2: MC = 0.531 [0.358, 0.728], p(MC>0) > .999, ER + = ∞; block 3: MC = 0.652 [0.439, 0.849], p(MC>0) > .999, ER + = ∞; Figure 6C)."
+  },
+  {
+    "construct": "exploration tendency",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our participants' tendency to deviate from their reinforcement history and make exploratory choices (parameter β) increased both in block 2 (MC = 0.313 [0.077, 0.547], p(MC>0) = .995, ER + = 213.29) and block 3 (MC = 0.318 [0.092, 0.529], p(MC>0) = .998, ER + = 427.57; Figure 6D) in the Sham-Warm group."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "Reward-Based Invigoration (RBI)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the analysis of the change in Pavlovian bias across task blocks and groups was done via calculating the Pavlovian Performance Index (PPI) as the mean of two measures, Reward-Based Invigoration (RBI; the number of Go responses on Win trials/total number of Go) and Punishment-Based Suppression (PBS; the number of NoGo responses on Avoid trials/total number of NoGo)."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "Punishment-Based Suppression (PBS)",
+    "population": "healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the analysis of the change in Pavlovian bias across task blocks and groups was done via calculating the Pavlovian Performance Index (PPI) as the mean of two measures, Reward-Based Invigoration (RBI; the number of Go responses on Win trials/total number of Go) and Punishment-Based Suppression (PBS; the number of NoGo responses on Avoid trials/total number of NoGo)."
+  }
+]

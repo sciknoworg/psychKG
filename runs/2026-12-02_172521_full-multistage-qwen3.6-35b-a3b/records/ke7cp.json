@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "introversion-extraversion",
+    "normalized_construct": null,
+    "measured_by": "introversion-extraversion IAT",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we re-assessed the test-retest reliability of Race and introversion-extraversion IATs administered twice over a one to two month interval."
+  },
+  {
+    "construct": "internal motivation to respond without prejudice",
+    "normalized_construct": null,
+    "measured_by": "Internal Motivation to Respond without Prejudice scale",
+    "population": "volunteers from the Project Implicit website",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Internal Motivation to Respond without Prejudice scale was originally developed to understand how internal and external motivation influenced people's race-related attitudes and behaviors (Plant & Devine, 1998)."
+  },
+  {
+    "construct": "prior intergroup contact",
+    "normalized_construct": null,
+    "measured_by": "prior interpersonal contact measures",
+    "population": "volunteers from the Project Implicit website",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The race and sexuality prior interpersonal contact measures each include five items adapted from commonly used items in previous research (Pettigrew & Tropp, 2006) and are especially relevant because it is the available criterion measure that most closely approximates actual real-world behavior."
+  }
+]

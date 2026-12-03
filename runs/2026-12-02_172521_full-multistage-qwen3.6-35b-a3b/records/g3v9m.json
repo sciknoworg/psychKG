@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "choice repetition bias",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper, we investigate if the choice repetition bias exist in intertemporal choice tasks and how this is reflected in attentional processes indicated by eye movements."
+  },
+  {
+    "construct": "intertemporal choice",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The intertemporal choice task consisted of a binary choice between one option that was smaller in value, but available sooner (small/soon option) and one option that was larger in value, but available later (large/late option)."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The intertemporal choice task was split into two parts: A measurement part intended to measure participants' individual temporal discounting and a choice bias part with individually tailored trials intended to induce choice biases."
+  },
+  {
+    "construct": "attentional processes",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We further use eye-tracking to gain insights into the underlying attentional processes and to replicate some of the attentional effects reported in the literature (see below)."
+  },
+  {
+    "construct": "attentional processes",
+    "normalized_construct": null,
+    "measured_by": "Eyelink 1000 desk-mounted system",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For eye-tracking, we used an Eyelink 1000 desk-mounted system (SR Research, Ontario, Canada) to track the right pupil with a sample rate of 500 Hz."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "willingness to trust strangers",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Game",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we quantify the evolution of the willingness to trust strangers across age 14 to 25."
+  },
+  {
+    "construct": "trust behavior",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Game",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Some of these studies have suggested that trust behaviour (investing in an unknown partner with hope of reciprocity) is modulated by the amounts endowed to the investor before reciprocation (which determines 'socio-economic exchange risk') and by sex (female adolescents tending on average to invest less in unknown others), but these effects are not seen in all studies (compare van den Bos et al, 2010)."
+  },
+  {
+    "construct": "theory of mind",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Game",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To gain detailed insight into this question, we use our novel computational model to dissociate latent factors contributing to decision-making in this task (namely, theory of mind, planning, social risk aversion, inequality aversion, Irritability, Irritation belief), in order to link them to our inter-individual variables of interest (age, IQ, sex and socioeconomic status)."
+  },
+  {
+    "construct": "planning",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Game",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next comes parameter ∈ {1,2,3,4}, which quantifies the number of future exchanges to be taken into account in thinking forward. This is called the subject's planning horizon and for the investor it has two main effects (detailed in Hula et al, 2015): longer planning horizons allow for the execution of consistent gameplay strategies and allows to pre-empt exploitation by the partner by realizing initial cooperation might be succeeded by exploitation of the obtained reputation of trust worthiness (in particular taking the form of the trustee no longer repaying fair splits)."
+  },
+  {
+    "construct": "social risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Game",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A related parameter ω ∈ {0.4,0.6,0.8,1.0, 1.2,1.4,1.6,1.8} quantifies the risk aversion of an investor, i.e. the relative value they accord to the (certain) amount that they keep and do not invest."
+  },
+  {
+    "construct": "inequality aversion",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Game",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We start with positive inequality aversion or guilt, ∈ {0, 0.4, 1}. This quantifies how sensitive a subject is to advantageous unequal outcomes (see Fehr et al, 1999), i.e. how much they prefer an equal outcome."
+  },
+  {
+    "construct": "Irritability",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Game",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parameter ∈{0,0.25,0.5,0.75,1}, called irritability, which provides a model of punishment actions, i.e. sudden investments or repayment close to 0, after an action by the partner that did not satisfy the expectations of an agent."
+  },
+  {
+    "construct": "Irritation belief",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Game",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, subjects may be able to infer, whether their partner might be irritable. This is realized via approximate Bayesian inference on the partner's irritability parameter based on 5 possible initial belief distributions: Parameter (ζ) ∈ {0,1,2,3, 4}, called \"irritation awareness\", governs (in a monotonically increasing manner) how sensitive agents are to the possibility of partner irritability (see Hula et al, 2018 for further details), i.e. a subject starts out with different prior weights on the 5 possible values of the partner's ζ, which correspond to \"never irritable\", \"unlikely to be irritable\", \"possibly irritable\", \"likely irritable\" and \"certainly irritable\"."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence (WASI)",
+    "population": "adolescents and young adults (n=784)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also collected basic demographic variables (age and self-reported sex, referred to as sex), Socio-Economic status (Neighbourhood 'households in poverty index' of the Office of National Statistics 2014) and IQ (Wechsler Abbreviated Scale of Intelligence (WASI) Score, see Weiss et al, 2010 )."
+  }
+]

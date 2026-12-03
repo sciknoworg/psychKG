@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.0
+    },
+    "record": {
+      "construct": "decision time",
+      "normalized_construct": null,
+      "measured_by": "Drift Diffusion Model (DDM)",
+      "population": "students at Aix-Marseille University",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In most decision making models, T D is defined within the evidence accumulation framework, as the time elapsing from the start of the accumulation of evidence to the time at which the accumulated evidence reaches a decision threshold (Brown & Heathcote, 2005;Heathcote & Love, 2012;Ratcliff, 1978;Ratcliff & Rouder, 1998;Stone, 1960;Usher & McClelland, 2001, see Stine, Zylberberg, Ditterich, & Shadlen, 2020, for recent alternatives)."
+    }
+  }
+]

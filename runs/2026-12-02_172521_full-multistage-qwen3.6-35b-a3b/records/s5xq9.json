@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "social learning",
+    "normalized_construct": null,
+    "measured_by": "Social Iowa Gambling Task (S-IGT)",
+    "population": "undergraduate students",
+    "setting": "in-person and online task administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the influence of facial cues on social learning and decision making, we developed the Social Iowa Gambling Task (S-IGT), an adaptation of the well-established Iowa Gambling Task (IGT; Bechara et al., 1994)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Social Iowa Gambling Task (S-IGT)",
+    "population": "undergraduate students",
+    "setting": "in-person and online task administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study introduces the S-IGT as a means of measuring differences in social learning and decision making."
+  },
+  {
+    "construct": "satisficing",
+    "normalized_construct": null,
+    "measured_by": "Social Iowa Gambling Task (S-IGT)",
+    "population": "undergraduate students",
+    "setting": "in-person and online task administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The novel Social Iowa Gambling Task (S-IGT), introduced in this paper, allows for differentiation between these cognitive processes, advancing understanding of decision making in social contexts."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "Social Iowa Gambling Task (S-IGT)",
+    "population": "undergraduate students",
+    "setting": "in-person and online task administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this novel social variant of the IGT, participants are presented with social (face) stimuli, wherein the trustworthiness of these facial cues is experimentally manipulated to examine its impact on decision making."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "undergraduate students",
+    "setting": "in-person and online task administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The standard IGT was originally developed to measure integrative emotional-cognitive decision making, specifically exploring the somatic marker hypothesis in individuals with prefrontal neurological damage."
+  }
+]

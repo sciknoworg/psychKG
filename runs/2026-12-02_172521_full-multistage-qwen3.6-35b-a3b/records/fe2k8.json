@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "cognate processing",
+    "normalized_construct": null,
+    "measured_by": "semantic relatedness task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, the experiments we present here use a semantic relatedness judgement task to study the processing of cognates and interlingual homographs."
+  },
+  {
+    "construct": "interlingual homograph processing",
+    "normalized_construct": null,
+    "measured_by": "semantic relatedness task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the two experiments presented here, participants were asked to judge whether a target word -either a cognate (e.g. \"wolf\"), interlingual homograph (\"angel\") or English control (\"carrot\") -was semantically related to a subsequent probe."
+  },
+  {
+    "construct": "semantic processing",
+    "normalized_construct": null,
+    "measured_by": "semantic relatedness task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim of Experiment 1 was to examine semantic processing of cognates and interlingual homographs and to determine whether the cognate facilitation effect and the interlingual homograph inhibition effect observed in lexical decision are a result of how these words are stored in the bilingual lexicon or whether they are merely (lexical decision) task artefacts."
+  },
+  {
+    "construct": "cross-lingual long-term priming",
+    "normalized_construct": null,
+    "measured_by": "semantic relatedness task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "And second, given the successful use of a semantic relatedness task in the monolingual domain to replicate effects of long-term priming with homonyms (Gilbert et al., 2018), to attempt once again to replicate the cross-lingual long-term priming effect demonstrated by Poort et al. (2016)."
+  },
+  {
+    "construct": "language proficiency",
+    "normalized_construct": null,
+    "measured_by": "LexTALE",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experiment comprised two (for the monolinguals) or three (for the bilinguals) separate tasks: (1) the English semantic relatedness task, (2) the English version of the LexTALE (Lemhöfer & Broersma, 2012) and, for the bilingual participants only, (3) the Dutch version of the LexTALE (Lemhöfer & Broersma, 2012)."
+  },
+  {
+    "construct": "language proficiency",
+    "normalized_construct": null,
+    "measured_by": "self-report language background survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, the participants completed a self-report language background survey (in Dutch for the bilinguals or English for the monolinguals). The answers to these questions were used to verify eligibility (see the Participants section)."
+  }
+]

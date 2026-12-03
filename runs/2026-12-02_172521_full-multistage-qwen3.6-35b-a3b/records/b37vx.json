@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "reciprocal reputation",
+    "normalized_construct": null,
+    "measured_by": "Trust Game (TG)",
+    "population": "39 Chinese adults",
+    "setting": "behavioral experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the fMRI experiment, they were informed that their partners from our previous experiment were categorized into four groups based on their likelihood of reciprocal behaviors in the TG."
+  },
+  {
+    "construct": "cooperative decisionmaking",
+    "normalized_construct": null,
+    "measured_by": "modified Public Goods Game (PGG)",
+    "population": "39 Chinese adults",
+    "setting": "fMRI experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The present study aimed to bridge the gap between these previous findings and the effects (behavioral and neural) of partners' prior reciprocal reputation on individuals' cooperative decisions in both gain and loss contexts. To achieve this goal, we adopted a two-session game paradigm. Participants first played as Trustee in a Trust Game (TG), interacting with several investors, and then continued to a modified Public Goods Game (PGG)."
+  }
+]

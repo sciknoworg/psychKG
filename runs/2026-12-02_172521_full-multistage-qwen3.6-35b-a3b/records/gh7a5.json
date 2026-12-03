@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "predictive inference",
+    "normalized_construct": null,
+    "measured_by": "gaze-based predictive inference paradigm",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we used a gaze-based predictive inference paradigm to show that (1) predictive inference manifested in spontaneous gaze dynamics;"
+  },
+  {
+    "construct": "predictive uncertainty",
+    "normalized_construct": null,
+    "measured_by": "spatial prediction task",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a gaze-based spatial prediction task to test whether spontaneous eye movements carried information about the central tendency and width of internal predictive probability distributions."
+  },
+  {
+    "construct": "predictive precision",
+    "normalized_construct": null,
+    "measured_by": "spatial prediction task",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a gaze-based spatial prediction task to test whether spontaneous eye movements carried information about the central tendency and width of internal predictive probability distributions."
+  },
+  {
+    "construct": "belief updating",
+    "normalized_construct": null,
+    "measured_by": "spatial prediction task",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For analyses of belief updating, the dependent variable was the trial-to-trial change in predictive gaze position, and each explanatory factor was tested in terms of its multiplicative interaction with the previous prediction error."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "spatial prediction task",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We next tested whether participants showed evidence of adaptive learning, as distinct from a simple, non-adaptive strategy such as merely leaving their eyes at the location of the previous digit."
+  },
+  {
+    "construct": "spatial prediction",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking task",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We created an eye-tracking task that implicitly incentivized participants to anticipate the spatial locations of visual targets."
+  }
+]

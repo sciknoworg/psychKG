@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "risk of violent reoffending",
+    "normalized_construct": null,
+    "measured_by": "Oxford Risk of Recidivism (OxRec) tool",
+    "population": "1,770 people released from prison in England",
+    "setting": "routinely collected police data",
+    "statistic": "AUCs of 0.71 (95% CI 0.69-0.74 [1 year]; 0.68-0.74 [2 years])",
+    "reliability": null,
+    "justification": "We aimed to externally validate the Oxford Risk of Recidivism (OxRec) tool to estimate 1-and 2-year risk of violent reoffending in people released from prison in England."
+  }
+]

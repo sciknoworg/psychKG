@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "motor sequence learning",
+    "normalized_construct": null,
+    "measured_by": "dance-step Discrete Sequence Production (DS-DSP) task",
+    "population": "adults aged 18 to 35",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The goal of this manuscript was to facilitate researchers that are interested in motor sequence learning and performance, of the implementation of a whole-body version of a usual DSP task, coined here as the DS-DSP task."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "E-Prime®",
+    "population": "adults aged 18 to 35",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The basic setup only requires a stimulus presentation PC that can run E-Prime® and record behavioural variables including step-level accuracy and response times of participants."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "E-Prime®",
+    "population": "adults aged 18 to 35",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used E-Prime® as our stimulus presentation software due to its consistency in collecting reliable behavioural data (RT and accuracy) and relative ease in programming."
+  },
+  {
+    "construct": "subjective physical demand and effort",
+    "normalized_construct": null,
+    "measured_by": "NASA-TLX",
+    "population": "adults aged 18 to 35",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We captured subjective physical demand and effort via the commonly administered NASA-TLX (Hart & Staveland, 1988), to check if participants were overly fatigued from each training block before continuing."
+  },
+  {
+    "construct": "centre of mass displacement",
+    "normalized_construct": null,
+    "measured_by": "Xsens MTw Awinda",
+    "population": "adults aged 18 to 35",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Combined with the attached MVN Analyze software, precise estimations of segment/ sensor displacement (x, y, z axes), velocity and angular acceleration can be acquired and extracted to add a richness to movement aspects of motor sequence learning built upon the knowledge from the key-press DSP (KP-DSP) task."
+  },
+  {
+    "construct": "centre of mass velocity",
+    "normalized_construct": null,
+    "measured_by": "Xsens MTw Awinda",
+    "population": "adults aged 18 to 35",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Combined with the attached MVN Analyze software, precise estimations of segment/ sensor displacement (x, y, z axes), velocity and angular acceleration can be acquired and extracted to add a richness to movement aspects of motor sequence learning built upon the knowledge from the key-press DSP (KP-DSP) task."
+  }
+]

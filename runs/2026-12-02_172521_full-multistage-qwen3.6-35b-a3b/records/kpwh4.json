@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome source memory task",
+    "population": "undergraduate students and Prolific participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, in the source memory retrieval task, participants were cued with the words for 1500 ms, and then indicated the recalled location by a moving the mouse from the starting point in the center of the circle to a point on the circumference of the response circle."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "Old/New confidence scale",
+    "population": "undergraduate students and Prolific participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the recognition phase, participants were shown a shuffled list of 10 previously studied items and 10 foils and asked to rate each item on a six-point Old/New confidence scale."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome source memory task",
+    "population": "undergraduate students and Prolific participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response time was measured from the first movement of the mouse beyond a calibration marker, which was a circle with a radius of 8 pixels in the center of the screen."
+  },
+  {
+    "construct": "response error",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome source memory task",
+    "population": "undergraduate students and Prolific participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The distributions of response error in both conditions are characteristically leptokurtic in shape, with tall central peaks and heavy tails ( Figure 4)."
+  }
+]

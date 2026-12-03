@@ -1,0 +1,28 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "regulatory success",
+      "measured_by": "free-response",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "strategy forecasting",
+      "measured_by": "free-response",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

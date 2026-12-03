@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "Risky Choice (RISK)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The key behavioral economic parameters of interest, then, are α which is risk tolerance, and β which is ambiguity tolerance."
+  },
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "Risky and Ambiguous Choice (AMB)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The key behavioral economic parameters of interest, then, are α which is risk tolerance, and β which is ambiguity tolerance."
+  },
+  {
+    "construct": "ambiguity tolerance",
+    "normalized_construct": null,
+    "measured_by": "Risky and Ambiguous Choice (AMB)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The key behavioral economic parameters of interest, then, are α which is risk tolerance, and β which is ambiguity tolerance."
+  },
+  {
+    "construct": "discount factor",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal Choice (ITC)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The key behavioral economic parameter of interest is k which is the individual's discount factor."
+  }
+]

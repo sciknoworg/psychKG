@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.5
+    },
+    "record": {
+      "construct": "decision-making",
+      "normalized_construct": null,
+      "measured_by": "apriori algorithm",
+      "population": "security agents",
+      "setting": "referral reports",
+      "statistic": null,
+      "reliability": null,
+      "justification": "An algorithm designed to extract the behaviors from the referral reports was executed prior to obtain the transaction data. For launching the analysis, Arules (Hahsler, Grun, Hornik, 2005) was used. Arules is the implementation of the apriori algorithm in R."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.6
+    },
+    "record": {
+      "construct": "decision-making",
+      "normalized_construct": null,
+      "measured_by": "Arules",
+      "population": "security agents",
+      "setting": "referral reports",
+      "statistic": null,
+      "reliability": null,
+      "justification": "For launching the analysis, Arules (Hahsler, Grun, Hornik, 2005) was used."
+    }
+  }
+]

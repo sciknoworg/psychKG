@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "social exclusion",
+    "normalized_construct": null,
+    "measured_by": "Ostracism Experience Scale for Adolescents (OES-A)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.85",
+    "justification": "To this end, we recruited a large number of participants and measured their long-term social exclusion using the Ostracism Experience Scale for Adolescents (OES-A, Cronbach's alpha = 0.85, Gilman et al., 2013;Zhang et al., 2018)."
+  },
+  {
+    "construct": "self-control resource",
+    "normalized_construct": null,
+    "measured_by": "The Self-Control Resources Scale",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we measured self-control resource using The Self-Control Resources Scale (Finkel et al., 2006)."
+  },
+  {
+    "construct": "intertemporal decision-making",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal Choice Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Intertemporal Choice Task. In all experiments, the IC task was adopted from Wang & Dvorak (2010)."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal Choice Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This is a modified version of the IC task based on the paradigm as implemented in Kirby & Marakovic (1996) and Kirby (Kirby, 2009), which assesses temporal discounting with seven pairs of choice options."
+  }
+]

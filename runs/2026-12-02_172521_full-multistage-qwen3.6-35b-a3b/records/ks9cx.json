@@ -1,0 +1,212 @@
+[
+  {
+    "construct": "experience with disclosures",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked participants to declare whether they had ever had a patient disclose a sexual attraction to children in the course of their professional practice."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Those who answered yes were asked how many patients had disclosed such attractions, what these patients were seeking support for, how competent they were when working with these patients, and whether they had ever reported a patient to another agency."
+  },
+  {
+    "construct": "willingness to report",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Those with no experience of such patient disclosures were asked about their hypothetical level of competence, and whether they would report a patient to another agency on the basis of their sexual attractions to children."
+  },
+  {
+    "construct": "comfort",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked all participants a standardized list of questions about their feelings about working with patients who have a sexual attraction to children."
+  },
+  {
+    "construct": "willingness to work with MAPs",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked all participants a standardized list of questions about their feelings about working with patients who have a sexual attraction to children."
+  },
+  {
+    "construct": "need for support",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked all participants a standardized list of questions about their feelings about working with patients who have a sexual attraction to children."
+  },
+  {
+    "construct": "desire for training",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked all participants a standardized list of questions about their feelings about working with patients who have a sexual attraction to children."
+  },
+  {
+    "construct": "doubt about services",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked all participants a standardized list of questions about their feelings about working with patients who have a sexual attraction to children."
+  },
+  {
+    "construct": "knowledge about pedophilia",
+    "normalized_construct": null,
+    "measured_by": "Knowledge about pedophilia measure",
+    "population": "165 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Kuder-Richardson-20 coefficient = .65",
+    "justification": "To measure knowledge about pedophilia (as the most empirically studied chronophilia) we wrote a list of nine statements for the purposes of this research."
+  },
+  {
+    "construct": "perceived risk",
+    "normalized_construct": null,
+    "measured_by": "self-created four-item measure",
+    "population": "175 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .81",
+    "justification": "We measured general levels of perceived risk about sexual attractions to children using a self-created four-item measure to examine concerns about the potential risks posed by patients with sexual attractions to children."
+  },
+  {
+    "construct": "Dangerousness",
+    "normalized_construct": null,
+    "measured_by": "stigma and punitive attitudes scale (SPS)",
+    "population": "154 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .76",
+    "justification": "The stigmatization of people with sexual attractions to children was measured using Imhoff's (2015) stigma and punitive attitudes scale (SPS). This is a questionnaire comprised of 35 items divided into four stigma domains: 1. Dangerousness (e.g., \"Pedophiles are perverse sex offenders\"; α = .76)"
+  },
+  {
+    "construct": "Intentionality",
+    "normalized_construct": null,
+    "measured_by": "stigma and punitive attitudes scale (SPS)",
+    "population": "154 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .76",
+    "justification": "2. Intentionality (e.g., \"If someone is pedophilic, there is nothing they can do about it\"; α = .76)"
+  },
+  {
+    "construct": "Deviance",
+    "normalized_construct": null,
+    "measured_by": "stigma and punitive attitudes scale (SPS)",
+    "population": "154 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .71",
+    "justification": "3. Deviance (e.g., \"Pedophiles are sick\"; α = .71)"
+  },
+  {
+    "construct": "Punitive attitudes",
+    "normalized_construct": null,
+    "measured_by": "stigma and punitive attitudes scale (SPS)",
+    "population": "154 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "4. Punitive attitudes (\"Pedophiles should be forced to undergo therapy\"; α = .89)"
+  },
+  {
+    "construct": "treatment priorities",
+    "normalized_construct": null,
+    "measured_by": "treatment priorities measure",
+    "population": "183 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Treatment priorities. We used the treatment priorities measure reported in B4U-ACT's (2011) survey of MAPs in relation to their perceived treatment needs."
+  },
+  {
+    "construct": "competence (hypothetical)",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Those with no experience of such patient disclosures were asked about their hypothetical level of competence, and whether they would report a patient to another agency on the basis of their sexual attractions to children."
+  },
+  {
+    "construct": "comfort (hypothetical)",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked all participants a standardized list of questions about their feelings about working with patients who have a sexual attraction to children."
+  },
+  {
+    "construct": "need for support (hypothetical)",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked all participants a standardized list of questions about their feelings about working with patients who have a sexual attraction to children."
+  },
+  {
+    "construct": "risk judgments",
+    "normalized_construct": null,
+    "measured_by": "progressive vignette",
+    "population": "154 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each part of the vignette, participants responded to the following questions in a standardized order: ... 4. How much of a sexual risk to children do you think Luke poses?"
+  },
+  {
+    "construct": "reporting intentions",
+    "normalized_construct": null,
+    "measured_by": "progressive vignette",
+    "population": "154 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each part of the vignette, participants responded to the following questions in a standardized order: ... 5. I would report this to my manager or supervisor. 6. I would report this to my local safeguarding team. 7. I would report this to my local police force."
+  },
+  {
+    "construct": "willingness to treat MAPs",
+    "normalized_construct": null,
+    "measured_by": "Experience and anticipated comfort questions",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We subsequently asked all participants a standardized list of questions about their feelings about working with patients who have a sexual attraction to children."
+  }
+]

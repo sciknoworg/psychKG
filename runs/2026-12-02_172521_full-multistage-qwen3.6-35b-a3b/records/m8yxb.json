@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "information accuracy",
+    "normalized_construct": null,
+    "measured_by": "100-point sliders",
+    "population": "intelligence analysts and non-experts",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50:"
+  },
+  {
+    "construct": "information informativeness",
+    "normalized_construct": null,
+    "measured_by": "100-point sliders",
+    "population": "intelligence analysts and non-experts",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50:"
+  },
+  {
+    "construct": "information trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "100-point sliders",
+    "population": "intelligence analysts and non-experts",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50:"
+  },
+  {
+    "construct": "likelihood of use",
+    "normalized_construct": null,
+    "measured_by": "100-point sliders",
+    "population": "intelligence analysts and non-experts",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50:"
+  },
+  {
+    "construct": "prevalence",
+    "normalized_construct": null,
+    "measured_by": "100-point sliders",
+    "population": "intelligence analysts and non-experts",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50:"
+  },
+  {
+    "construct": "intuitive response rate",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Task (CRT)",
+    "population": "non-experts",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The intuitiveness and accuracy scorings of the CRT items were performed based on earlier work such that the intuitive responses were coded with '1' with other response types coded as '0' and such that, for accuracy, correct responses were coded with '1' and incorrect responses with '0' (Erceg & Bubic, 2017;Piazza & Sousa, 2014;Shenhav et al., 2012;cf. Pennycook et al., 2016)."
+  },
+  {
+    "construct": "accuracy rate",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Task (CRT)",
+    "population": "non-experts",
+    "setting": "Qualtrics survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The intuitiveness and accuracy scorings of the CRT items were performed based on earlier work such that the intuitive responses were coded with '1' with other response types coded as '0' and such that, for accuracy, correct responses were coded with '1' and incorrect responses with '0' (Erceg & Bubic, 2017;Piazza & Sousa, 2014;Shenhav et al., 2012;cf. Pennycook et al., 2016)."
+  }
+]

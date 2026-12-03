@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "subjective confidence rating",
+    "population": "30 university students",
+    "setting": "touchscreen",
+    "statistic": "β = 0.48 (S.E.M. = .03)",
+    "reliability": null,
+    "justification": "Immediately after each trial, participants rated retrospectively their subjective confidence about their decision (i.e. the probability of the decision being correct) on a continuous vertical scale (top = \"I'm sure\"; middle = \"I have no idea\"; bottom = \"I'm sure I was wrong\")."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "finger kinematics",
+    "population": "30 university students",
+    "setting": "touchscreen",
+    "statistic": "t(28) = 6.4, one-tailed p < .001, mean β = 0.08",
+    "reliability": null,
+    "justification": "Analysis of finger kinematics indicated that subjects kept separate online records of evidence and confidence: finger deviation continuously reflected the ongoing accumulation of evidence, whereas finger speed continuously reflected the momentary degree of confidence."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "finger movement tracking",
+    "population": "30 university students",
+    "setting": "touchscreen",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we show how an elementary behavioral measurementtracking the participants' finger movement during decision makingcan be used to analyze the decision-making process and obtain separate implicit measures of a prospective decision and the associated confidence."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice task",
+    "population": "30 university students",
+    "setting": "touchscreen",
+    "statistic": null,
+    "reliability": null,
+    "justification": "30 human adults performed a simple two-alternative forced-choice task on a touchscreen. On each trial, 1, 3, or 5 arrows, each pointing leftward or rightward, were presented sequentially, and participants were asked to decide whether most arrows pointed to the left or to the right."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice task",
+    "population": "30 university students",
+    "setting": "touchscreen",
+    "statistic": null,
+    "reliability": null,
+    "justification": "30 human adults performed a simple two-alternative forced-choice task on a touchscreen. On each trial, 1, 3, or 5 arrows, each pointing leftward or rightward, were presented sequentially, and participants were asked to decide whether most arrows pointed to the left or to the right."
+  }
+]

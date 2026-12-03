@@ -1,0 +1,28 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "recollection",
+      "measured_by": "6point likert scale",
+      "population": "young adults",
+      "setting": "recognition memory task",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "recollection",
+      "measured_by": "recognition memory task",
+      "population": "young adults",
+      "setting": "recognition memory task",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

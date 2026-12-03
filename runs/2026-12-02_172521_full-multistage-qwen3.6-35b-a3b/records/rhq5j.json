@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "playing strength",
+    "normalized_construct": null,
+    "measured_by": "Elo ratings",
+    "population": null,
+    "setting": "laboratory context and large-scale mobile data",
+    "statistic": "β = 21 ± 4.6, p < 0.001",
+    "reliability": null,
+    "justification": "To estimate a player's playing strength from games against computer opponents, we use Elo ratings[45], implemented using the publicly available program Bayeselo[57]."
+  },
+  {
+    "construct": "planning depth",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row game",
+    "population": null,
+    "setting": "laboratory context and large-scale mobile data",
+    "statistic": "β = 0.255 ± 0.061, p < 0.001",
+    "reliability": null,
+    "justification": "The planning depth is defined as the length of the principal variation in the tree, and roughly corresponds to the number of steps one thinks ahead."
+  },
+  {
+    "construct": "feature drop rate",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row game",
+    "population": null,
+    "setting": "laboratory context and large-scale mobile data",
+    "statistic": "β = −0.0119 ± 0.0028, p < 0.001",
+    "reliability": null,
+    "justification": "The feature drop rate is defined as the attentional lapse probability, a model parameter."
+  },
+  {
+    "construct": "heuristic quality",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row game",
+    "population": null,
+    "setting": "laboratory context and large-scale mobile data",
+    "statistic": "β = −0.0067 ± 0.0020, p = 0.0012",
+    "reliability": null,
+    "justification": "Finally, the heuristic quality is defined as the correlation between heuristic and objective value, and therefore measures the \"correctness\" of the feature weights."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row game",
+    "population": null,
+    "setting": "laboratory context",
+    "statistic": "ρ = 0.351 ± 0.029, t(39) = 11.66, p < 0.001",
+    "reliability": null,
+    "justification": "We tested the model's ability to predict process data by analyzing response times and eye movements."
+  },
+  {
+    "construct": "eye movements",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "ρ = 0.535 ± 0.024, t(9) = 21, p < 0.001",
+    "reliability": null,
+    "justification": "To analyze eye movements, we conducted an experiment in which 10 participants played against computer opponents while we tracked their eye movements with an infra-red videobased eye tracker (section S11)."
+  },
+  {
+    "construct": "expertise",
+    "normalized_construct": null,
+    "measured_by": "learning experiment",
+    "population": null,
+    "setting": "laboratory context",
+    "statistic": "β = 21 ± 4.6, p < 0.001",
+    "reliability": null,
+    "justification": "The cognitive model allows us to investigate how expert players differ from novices. To do so, we performed a learning experiment in which 30 participants play against computer opponents for 5 sessions, each spaced no more than 2 days apart."
+  },
+  {
+    "construct": "pattern recognition",
+    "normalized_construct": null,
+    "measured_by": "memory and reconstruction experiment",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "β = 0.015 ± 0.004, p < 0.001",
+    "reliability": null,
+    "justification": "Previous chess literature has framed the superior performance of experts in terms of pattern recognition [9], often operationally defined through reconstruction experiments [2,8]. We conducted a memory and reconstruction experiment with participants in the expertise experiment (See section S16), which shows that experts are better at reconstructing specifically those feature that our model relies on for evaluations."
+  },
+  {
+    "construct": "selective attention",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row game",
+    "population": null,
+    "setting": "laboratory context and large-scale mobile data",
+    "statistic": "β = −0.0119 ± 0.0028, p < 0.001",
+    "reliability": null,
+    "justification": "We model selective attention by randomly dropping features (at specific locations and orientations) before constructing the decision tree, which are then omitted during the calculation of V (s) anywhere in the tree."
+  }
+]

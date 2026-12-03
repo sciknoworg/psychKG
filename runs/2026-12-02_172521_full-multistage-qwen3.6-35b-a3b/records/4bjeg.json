@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "discounting behavior",
+    "normalized_construct": null,
+    "measured_by": "staircase trials",
+    "population": "students and staff of University of Aizu, and from the general population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each task, individual subjects' measures of discounting behavior were calculated using the data from the staircase trials (discounting behavior in the MCQ trials was not analyzed)."
+  },
+  {
+    "construct": "discounting behavior",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "students and staff of University of Aizu, and from the general population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each of the two tasks, the subjects completed 47 trials, which included 27 items of the Monetary Choice Questionnaire (MCQ; Kirby et al., 1999), and 20 staircase trials (O'Hora et al., 2016)."
+  },
+  {
+    "construct": "decision dynamics",
+    "normalized_construct": null,
+    "measured_by": "walking task",
+    "population": "students and staff of University of Aizu, and from the general population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In analyzing decision dynamics, we considered two independent variables characterizing each decision: the final choice (binary categorical variable, SS or LL), and λ, per-day added value provided by the LL option (continuous variable), λ = log amount LL − amount SS delay LL ."
+  },
+  {
+    "construct": "decision dynamics",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": "students and staff of University of Aizu, and from the general population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In analyzing decision dynamics, we considered two independent variables characterizing each decision: the final choice (binary categorical variable, SS or LL), and λ, per-day added value provided by the LL option (continuous variable), λ = log amount LL − amount SS delay LL ."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "walking task",
+    "population": "students and staff of University of Aizu, and from the general population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We expected that this may result in systematic differences in the expressed preference between the tasks."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": "students and staff of University of Aizu, and from the general population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We expected that this may result in systematic differences in the expressed preference between the tasks."
+  },
+  {
+    "construct": "intertemporal choice",
+    "normalized_construct": null,
+    "measured_by": "walking task",
+    "population": "students and staff of University of Aizu, and from the general population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We devised a new experimental paradigm, in which a decision maker indicates their choice by physically walking towards a preferred option; the continuous movement trajectory is recorded by a motion capture system."
+  },
+  {
+    "construct": "intertemporal choice",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": "students and staff of University of Aizu, and from the general population",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our subjects also completed a mouse-tracking task, which offered the same choices and similar task geometry."
+  }
+]

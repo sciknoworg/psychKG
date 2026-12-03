@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "fMRI choice task",
+    "population": "near-daily cannabis users",
+    "setting": "inpatient laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each condition, participants were exposed to cues before an fMRI scan during which they repeatedly chose between 0-6 cannabis puffs/snacks and a set monetary amount, with randomly-selected choices implemented. The SV signal was operationalized as the neural correlates of the strength of preference for cannabis/snack choices."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "decision strength ratings",
+    "population": "near-daily cannabis users",
+    "setting": "inpatient laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision strength ratings provided a behavioral measure of the participant's SV for that cannabis/snack option relative to the monetary option (6,32), and was subsequently used for parametric modulation in analyses."
+  },
+  {
+    "construct": "cannabis craving",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scales (VAS)",
+    "population": "near-daily cannabis users",
+    "setting": "inpatient laboratory",
+    "statistic": "Z=3.062, p=0.002",
+    "reliability": null,
+    "justification": "We also collected VAS data for I want cannabis and I want a snack."
+  },
+  {
+    "construct": "snack craving",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scales (VAS)",
+    "population": "near-daily cannabis users",
+    "setting": "inpatient laboratory",
+    "statistic": "F3,60=4.505, p=0.012",
+    "reliability": null,
+    "justification": "We also collected VAS data for I want cannabis and I want a snack."
+  },
+  {
+    "construct": "subjective mood state",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scales (VAS)",
+    "population": "near-daily cannabis users",
+    "setting": "inpatient laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective mood state in response to the reinforcers (cannabis and snacks) and the cues was measured with Visual Analogue Scales (VAS)."
+  },
+  {
+    "construct": "arousal",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scales (VAS)",
+    "population": "near-daily cannabis users",
+    "setting": "inpatient laboratory",
+    "statistic": "F3,57=4.181, p=0.019",
+    "reliability": null,
+    "justification": "Subjective responses to cues were assessed with 3 VAS measuring ratings of I want cannabis, I want a snack and aroused."
+  },
+  {
+    "construct": "indifference point",
+    "normalized_construct": null,
+    "measured_by": "behavioral choice task",
+    "population": "near-daily cannabis users",
+    "setting": "inpatient laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The behavioral choice tasks served to determine the fixed, individualized monetary alternative for that day's fMRI choice task, which was calculated as the estimated indifference point for 3 cannabis puffs or 3 snacks i.e., the monetary value equivalent to the worth of 3 puffs/snacks for that participant on that day (see Supplement)."
+  },
+  {
+    "construct": "depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory",
+    "population": "near-daily cannabis users",
+    "setting": "screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression symptoms were measured with the Beck Depression Inventory (3) total score."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety",
+    "population": "near-daily cannabis users",
+    "setting": "screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Anxiety symptoms were measured using the State-Trait Inventory for Cognitive and Somatic Anxiety (4) total score."
+  },
+  {
+    "construct": "exposure to traumatic events",
+    "normalized_construct": null,
+    "measured_by": "Trauma Assessment for Adults",
+    "population": "near-daily cannabis users",
+    "setting": "screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Exposure to traumatic events was measured using the Trauma Assessment for Adults (5) total score."
+  },
+  {
+    "construct": "problematic cannabis consumption",
+    "normalized_construct": null,
+    "measured_by": "Cannabis Problems Questionnaire",
+    "population": "near-daily cannabis users",
+    "setting": "screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Problematic cannabis consumption was measured using the 21-item Cannabis Problems Questionnaire (7) and the Marijuana Problem Scale (8)."
+  },
+  {
+    "construct": "problematic cannabis consumption",
+    "normalized_construct": null,
+    "measured_by": "Marijuana Problem Scale",
+    "population": "near-daily cannabis users",
+    "setting": "screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Problematic cannabis consumption was measured using the 21-item Cannabis Problems Questionnaire (7) and the Marijuana Problem Scale (8)."
+  },
+  {
+    "construct": "problematic alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Short Michigan Alcohol Screening Test",
+    "population": "near-daily cannabis users",
+    "setting": "screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Problematic alcohol consumption was measured using the Short Michigan Alcohol Screening Test (9)."
+  },
+  {
+    "construct": "cannabis use frequency",
+    "normalized_construct": null,
+    "measured_by": "structured interview",
+    "population": "near-daily cannabis users",
+    "setting": "screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cannabis use was quantified via structured interview as: days/week of cannabis consumption, 'joints'/day on days when cannabis was used, and amount spent weekly on cannabis (USD)."
+  },
+  {
+    "construct": "alcohol and tobacco smoking frequency",
+    "normalized_construct": null,
+    "measured_by": "structured interview",
+    "population": "near-daily cannabis users",
+    "setting": "screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Alcohol consumption and tobacco smoking were measured with days/week of use."
+  }
+]

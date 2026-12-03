@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.3
+    },
+    "record": {
+      "construct": "political orientation",
+      "normalized_construct": null,
+      "measured_by": "demographic information",
+      "population": "adults recruited via Prolific Academic",
+      "setting": null,
+      "statistic": "b = −0.27, 95% CI [−0.42, −0.13]",
+      "reliability": null,
+      "justification": "Participants were then asked to provide additional information, including their political orientation, voting intention, and the importance they personally placed on sharing only accurate information."
+    }
+  }
+]

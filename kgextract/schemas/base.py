@@ -14,6 +14,11 @@ stored as ``None`` until that later step fills them.
 Every schema must have an evidence field (``evidence_field``, by default
 ``justification``) holding a verbatim quote; validation checks that the
 quote occurs in the paper.
+
+For multi-stage extraction a schema also names its entity fields
+(``entity_fields``): the fields whose values are knowledge-graph nodes
+(e.g. ``construct`` and ``measured_by``). Every other LLM field except the
+evidence field is a context field of the relation between those entities.
 """
 
 from __future__ import annotations
@@ -27,10 +32,19 @@ NULL_STRINGS = {"", "n/a", "na", "none", "null", "not reported", "not specified"
                 "not stated", "not mentioned", "unknown", "-"}
 
 
+def normalise_nulls(data: Any) -> Any:
+    """Turn 'N/A', 'not reported', '' etc. into None (dicts only)."""
+    if isinstance(data, dict):
+        return {k: (None if isinstance(v, str) and v.strip().lower() in NULL_STRINGS else v)
+                for k, v in data.items()}
+    return data
+
+
 class ExtractionRecord(BaseModel):
     model_config = ConfigDict(extra="ignore", str_strip_whitespace=True)
 
     evidence_field: ClassVar[str] = "justification"
+    entity_fields: ClassVar[tuple[str, ...]] = ()   # needed only for multi-stage extraction
 
     @classmethod
     def __pydantic_init_subclass__(cls, **kwargs: Any) -> None:
@@ -39,17 +53,15 @@ class ExtractionRecord(BaseModel):
             raise TypeError(
                 f"{cls.__name__} must define the evidence field '{cls.evidence_field}'"
             )
+        unknown = [f for f in cls.entity_fields if f not in cls.model_fields]
+        if unknown:
+            raise TypeError(f"{cls.__name__}.entity_fields names unknown fields: {unknown}")
 
     @model_validator(mode="before")
     @classmethod
     def _normalise_nulls(cls, data: Any) -> Any:
         """Turn 'N/A', 'not reported', '' etc. into None before validation."""
-        if isinstance(data, dict):
-            data = {
-                k: (None if isinstance(v, str) and v.strip().lower() in NULL_STRINGS else v)
-                for k, v in data.items()
-            }
-        return data
+        return normalise_nulls(data)
 
     # ---- LLM-facing view -------------------------------------------------
     @classmethod
@@ -60,11 +72,19 @@ class ExtractionRecord(BaseModel):
         ]
 
     @classmethod
-    def llm_model(cls) -> type[BaseModel]:
-        """A copy of the schema containing only the fields the LLM fills."""
-        fields = {n: (cls.model_fields[n].annotation, cls.model_fields[n])
-                  for n in cls.llm_field_names()}
-        return create_model(f"{cls.__name__}LLM", __config__=ConfigDict(extra="ignore"), **fields)
+    def context_field_names(cls) -> list[str]:
+        """LLM fields that are neither entities nor evidence (multi-stage, stage 2)."""
+        return [n for n in cls.llm_field_names()
+                if n not in cls.entity_fields and n != cls.evidence_field]
+
+    @classmethod
+    def llm_model(cls, fields: list[str] | None = None) -> type[BaseModel]:
+        """A copy of the schema containing only the fields the LLM fills
+        (or only ``fields``, a subset of them)."""
+        names = fields if fields is not None else cls.llm_field_names()
+        spec = {n: (cls.model_fields[n].annotation, cls.model_fields[n]) for n in names}
+        suffix = "LLM" if fields is None else "Part"
+        return create_model(f"{cls.__name__}{suffix}", __config__=ConfigDict(extra="ignore"), **spec)
 
     @classmethod
     def from_llm(cls, item: dict) -> "ExtractionRecord":

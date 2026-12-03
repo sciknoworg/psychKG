@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "overprecision",
+    "normalized_construct": null,
+    "measured_by": "quadratic scoring rule",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "I scored calibration using the quadratic scoring rule (Selten, 1998)."
+  },
+  {
+    "construct": "overprecision",
+    "normalized_construct": null,
+    "measured_by": "slider on a 0-100% scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The response scale was a slider on a 0-100% scale."
+  },
+  {
+    "construct": "overprecision",
+    "normalized_construct": null,
+    "measured_by": "dot images",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then saw five dot images, selected at random (with replacement) from a set of 40. Each image appeared for ten seconds. The dot counts on the images came from a uniform distribution between 1 and 1000."
+  },
+  {
+    "construct": "overprecision",
+    "normalized_construct": null,
+    "measured_by": "Watson system",
+    "population": null,
+    "setting": null,
+    "statistic": "t(332110) = 12.2, p < 10 -16 , d = .021",
+    "reliability": null,
+    "justification": "When programmers at IBM built the Watson system to play the game show Jeopardy, Watson needed confidence estimates to determine whether to buzz in on a round (Ferrucci, 2012)"
+  },
+  {
+    "construct": "overprecision",
+    "normalized_construct": null,
+    "measured_by": "Jeopardy clues",
+    "population": null,
+    "setting": null,
+    "statistic": "Watson's hit rate on these guesses is 1.03%.",
+    "reliability": null,
+    "justification": "Seeking more data, I reached out to IBM and received a (proprietary) file listing 332,111 guesses to 3477 Jeopardy clues."
+  }
+]

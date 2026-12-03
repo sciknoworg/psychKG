@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.5
+    },
+    "record": {
+      "construct": "peripheral physiology",
+      "normalized_construct": null,
+      "measured_by": "ECG",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Physiological and emotional state changes, mediated by sympathetic and parasympathetic systems, can be reflected in electrodermal activity (EDA) and the heart rate, measured by ECG or pulse-oximetry."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.5
+    },
+    "record": {
+      "construct": "peripheral physiology",
+      "normalized_construct": null,
+      "measured_by": "EDA",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Physiological and emotional state changes, mediated by sympathetic and parasympathetic systems, can be reflected in electrodermal activity (EDA) and the heart rate, measured by ECG or pulse-oximetry."
+    }
+  }
+]

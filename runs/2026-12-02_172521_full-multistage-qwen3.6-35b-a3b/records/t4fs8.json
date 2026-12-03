@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "holistic face perception",
+    "normalized_construct": null,
+    "measured_by": "composite face paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Holistic processing is inferred from a Congruency × Alignment interaction on sensitivity (d', Richler, Cheung, & Gauthier, 2011a,2011b."
+  },
+  {
+    "construct": "analytic encoding",
+    "normalized_construct": null,
+    "measured_by": "composite face paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "By contrast, the misaligned conditions should show a tendency toward analytic encoding with a value of the pmod parameter closer to 0 and the absence of parallel processing and process facilitations."
+  },
+  {
+    "construct": "face perception",
+    "normalized_construct": null,
+    "measured_by": "composite face paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The composite task has become a standard paradigm in face processing research, applied to various areas such as tracking face recognition development, studying abnormal face recognition development, and evaluating computational models (Cassia et al., 2009;Le Grand et al., 2006;Dailey & Cottrell, 1999)."
+  },
+  {
+    "construct": "analytic encoding",
+    "normalized_construct": null,
+    "measured_by": "part-to-whole paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, MSPN's ability to fit non-holistic stimuli, such as inverted faces and houses, indicates that all stimuli in this experiment can be accounted for by highly analytic processing."
+  },
+  {
+    "construct": "face perception",
+    "normalized_construct": null,
+    "measured_by": "part-to-whole paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the part/whole task (Tanaka & Sengco, 1997), participants initially study a whole face and then are tested on their memory of individual parts presented both in isolation and within the context of the whole face."
+  },
+  {
+    "construct": "other-race effect",
+    "normalized_construct": null,
+    "measured_by": "face categorization task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined the group differences in face categorization's mean correct RT and accuracy rates, in the following mixed ANOVA design: Participants' race (Asian, Caucasian) × Face Race (Asian, Caucasian) as between-subject and within-subject factors, correspondingly."
+  }
+]

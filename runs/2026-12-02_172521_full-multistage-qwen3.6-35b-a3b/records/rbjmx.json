@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "aliveness",
+    "normalized_construct": null,
+    "measured_by": "Aliveness classification task",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "average accuracy of 82% (range 75 -92)",
+    "reliability": null,
+    "justification": "Participants were presented with a single word in the centre of the screen and asked to indicate whether it was alive or not by pressing the 'F' or 'J' key on their keyboard ( Figure 1A)."
+  },
+  {
+    "construct": "familiarity",
+    "normalized_construct": null,
+    "measured_by": "Familiarity task",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "89.03/100",
+    "reliability": null,
+    "justification": "For the familiarity task, participants were asked to rate “…how familiar you are with each word” ( Figure 1B)."
+  },
+  {
+    "construct": "imageability",
+    "normalized_construct": null,
+    "measured_by": "Imageability task",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "80.44/100",
+    "reliability": null,
+    "justification": "For the imageability task, participants were asked to rate “…how easy each thing is to visualise, or how well you are able to picture an example of the thing in your mind's eye” ( Figure 1C)."
+  },
+  {
+    "construct": "movement characteristics",
+    "normalized_construct": null,
+    "measured_by": "Movement ratings",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To answer these questions, we gathered ratings of several movement characteristics. Participants answered eight questions relating to how each item was able to move, shown in Table 2."
+  },
+  {
+    "construct": "recall",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "18.74 words (8-39)",
+    "reliability": null,
+    "justification": "First, there was an open text box and participants were asked to “type any words that you can remember from the experiment”. They were not informed in advance that they would be asked to recall the words."
+  }
+]

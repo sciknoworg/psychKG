@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Eriksen-Flanker paradigm",
+    "population": "high school students",
+    "setting": "online classroom task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prominent examples include The Eriksen-Flanker paradigm (Eriksen & Eriksen, 1974;Stoffels & van der Molen, 1988), the Stroop paradigm (Stroop, 1935) and the Continuous Performance Tasks (Rosvold et al., 1956)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Stroop paradigm",
+    "population": "high school students",
+    "setting": "online classroom task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prominent examples include The Eriksen-Flanker paradigm (Eriksen & Eriksen, 1974;Stoffels & van der Molen, 1988), the Stroop paradigm (Stroop, 1935) and the Continuous Performance Tasks (Rosvold et al., 1956)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Continuous Performance Tasks",
+    "population": "high school students",
+    "setting": "online classroom task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prominent examples include The Eriksen-Flanker paradigm (Eriksen & Eriksen, 1974;Stoffels & van der Molen, 1988), the Stroop paradigm (Stroop, 1935) and the Continuous Performance Tasks (Rosvold et al., 1956)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "mobile EEG system (EMOTIV EPOC+)",
+    "population": "high school students",
+    "setting": "in-school neuroscience laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this purpose, we use a mobile EEG system (EMOTIV EPOC+) that can be easily setup in class."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "mobile eye-tracking devices",
+    "population": "high school students",
+    "setting": "in-school neuroscience laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As part of our RPP, a classroom has been converted to an in-school neuroscience laboratory, where we conduct experiments with students using behavioral tasks, mobile EEG, and mobile eye-tracking devices."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "online surveys",
+    "population": "high school students",
+    "setting": "classroom",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To demonstrate the concept of neurodiversity,and to connect the topic to students' organic classroom experience we perform an (anonymous) online survey among students asking about the level of their attention \"right now\"."
+  }
+]

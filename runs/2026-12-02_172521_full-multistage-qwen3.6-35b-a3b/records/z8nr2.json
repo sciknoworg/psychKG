@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "preferences for information processing style",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI-10)",
+    "population": "MTurk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the potential role of individual differences in the choice to use or dismiss the WoC, participants completed a short version of the Rational-Experiential Inventory (REI-10, Epstein et al., 1996) that assesses preferences for information processing style, a short version of the Narcissistic Personality Inventory (NPI-16, Ames et al., 2006), and a single self-criticism item (\"I tend to be very self-critical\"), scored on a scale from 1 (strongly agree) to 7 (strongly disagree)."
+  },
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI-10)",
+    "population": "MTurk participants",
+    "setting": "online questionnaire",
+    "statistic": "t(104) = -0.435, p = 0.664, Cohen's d = 0.089, BF10 = 0.234",
+    "reliability": null,
+    "justification": "The Rational-Experiential Inventory is composed of two sub scales -Need for Cognition (NFC) and Faith in Intuition (FI)."
+  },
+  {
+    "construct": "Faith in Intuition",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI-10)",
+    "population": "MTurk participants",
+    "setting": "online questionnaire",
+    "statistic": "t(104) = 1.620, p = 0.108, Cohen's d = 0.332, BF10 = 0.683",
+    "reliability": null,
+    "justification": "The Rational-Experiential Inventory is composed of two sub scales -Need for Cognition (NFC) and Faith in Intuition (FI)."
+  },
+  {
+    "construct": "narcissistic tendencies",
+    "normalized_construct": null,
+    "measured_by": "Narcissistic Personality Inventory (NPI-16)",
+    "population": "MTurk participants",
+    "setting": "online questionnaire",
+    "statistic": "t(104) = 1.254, p = 0.213, Cohen's d = 0.257, BF10 = 0.431",
+    "reliability": null,
+    "justification": "To test the potential role of individual differences in the choice to use or dismiss the WoC, participants completed a short version of the Rational-Experiential Inventory (REI-10, Epstein et al., 1996) that assesses preferences for information processing style, a short version of the Narcissistic Personality Inventory (NPI-16, Ames et al., 2006), and a single self-criticism item (\"I tend to be very self-critical\"), scored on a scale from 1 (strongly agree) to 7 (strongly disagree)."
+  },
+  {
+    "construct": "self-criticism",
+    "normalized_construct": null,
+    "measured_by": "self-criticism item",
+    "population": "MTurk participants",
+    "setting": "online questionnaire",
+    "statistic": "mean = 4.24 vs. 3.33, respectively, t(104) = 2.642, p = 0.009, d = 0.542",
+    "reliability": null,
+    "justification": "To test the potential role of individual differences in the choice to use or dismiss the WoC, participants completed a short version of the Rational-Experiential Inventory (REI-10, Epstein et al., 1996) that assesses preferences for information processing style, a short version of the Narcissistic Personality Inventory (NPI-16, Ames et al., 2006), and a single self-criticism item (\"I tend to be very self-critical\"), scored on a scale from 1 (strongly agree) to 7 (strongly disagree)."
+  }
+]

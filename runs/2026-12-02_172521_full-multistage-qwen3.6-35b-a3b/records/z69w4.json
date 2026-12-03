@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Snaith Hamilton Pleasure Scale (SHAPS)",
+    "population": "general population sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed anhedonia using the SHAPS 71"
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale (AES)",
+    "population": "general population sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Apathy was assessed with the AES70 ."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Mini-International Neuropsychiatric Interview (M.I.N.I.)",
+    "population": "general population sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, we screened participants for meeting diagnostic criteria for current, past, or recurrent MDD using the M.I.N.I.76 ."
+  },
+  {
+    "construct": "chronotype",
+    "normalized_construct": null,
+    "measured_by": "Morningness-Eveningness Questionnaire (MEQ)",
+    "population": "general population sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Early chronotype was defined as meeting criteria for \"morning types\" on the MEQ (MEQ sum score > 58) 11 and having a midpoint of sleep on free days"
+  },
+  {
+    "construct": "chronotype",
+    "normalized_construct": null,
+    "measured_by": "Munich Chronotype Questionnaire (MCTQ)",
+    "population": "general population sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We implemented a screening study comprising the MEQ 11 and MCTQ 74 . Taking the chronotyping approach described above, subjects with an early or late chronotype were identified."
+  },
+  {
+    "construct": "effort-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "effort-expenditure task",
+    "population": "general population sample",
+    "setting": "gamified online task",
+    "statistic": null,
+    "reliability": "moderate to excellent reliability for all parameters (i.e., all intraclass correlation coefficients >0.4, all p<.01)",
+    "justification": "We developed a new effort-expenditure task that allowed us to assess effortbased decision-making in a remote seding; this task was also tested in-person to assess test-retest reliability."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Listening Span Task",
+    "population": "100 healthy young adults",
+    "setting": null,
+    "statistic": "4.8 (1.1)",
+    "reliability": null,
+    "justification": "The listening span test (Daneman and Carpenter, 1980;Salthouse and Babcock, 1991) was administered at the beginning of the second test session to obtain an estimate of participants' working memory capacity, as a putative proxy of baseline dopamine synthesis capacity."
+  },
+  {
+    "construct": "trait impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "100 healthy young adults",
+    "setting": null,
+    "statistic": "62.0 (8.5)",
+    "reliability": null,
+    "justification": "Trait impulsivity was assessed with the Barratt Impulsiveness Scale (BIS-11) (Patton et al., 1995)."
+  },
+  {
+    "construct": "motivational control",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian-to-instrumental transfer task",
+    "population": "100 healthy young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a double-blind, placebo-controlled, crossover design, we assessed the effect of MPH on motivational control using a previously established Pavlovian-to-instrumental transfer task (Huys et al., 2011;Geurts et al., 2013) in 100 healthy subjects (see Methods)."
+  },
+  {
+    "construct": "digit span",
+    "normalized_construct": null,
+    "measured_by": "Digit span",
+    "population": "100 healthy young adults",
+    "setting": null,
+    "statistic": "Forward: 16.8 (3.6), Backward: 14.4 (3.1)",
+    "reliability": null,
+    "justification": "Digit span** |  |  |  |  | Forward | 16.8 (3.6) | 10 -26 | 0 -28"
+  },
+  {
+    "construct": "social support",
+    "normalized_construct": null,
+    "measured_by": "MDSPSS",
+    "population": "100 healthy young adults",
+    "setting": null,
+    "statistic": "70.5 (9.6)",
+    "reliability": null,
+    "justification": "Social support | MDSPSS: total | 70.5 (9.6) | 43 -84 | 12 -84"
+  },
+  {
+    "construct": "social status",
+    "normalized_construct": null,
+    "measured_by": "BSMSS",
+    "population": "100 healthy young adults",
+    "setting": null,
+    "statistic": "48.0 (12.7)",
+    "reliability": null,
+    "justification": "Social status | BSMSS: total | 48.0 (12.7) 14.5-66 | 8 -66"
+  },
+  {
+    "construct": "social dominance",
+    "normalized_construct": null,
+    "measured_by": "SADQ",
+    "population": "100 healthy young adults",
+    "setting": null,
+    "statistic": "4.1 (0.9)",
+    "reliability": null,
+    "justification": "Social dominance SADQ: social | 4.1 (0.9) | 2.1 -5.9 | 1 -7"
+  }
+]

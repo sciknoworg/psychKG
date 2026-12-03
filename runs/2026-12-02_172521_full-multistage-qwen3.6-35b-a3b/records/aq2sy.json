@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "106 adults",
+    "setting": "online testing platform",
+    "statistic": "β = -.34, p = .002, 95% CI [-.55, -.12]",
+    "reliability": null,
+    "justification": "In 24 randomly-selected trials (balanced across angular disparity and blocks), participants rated their levels of anxiety, confidence, and motivation for the preceding trial using a 7-point Likert scale (i.e., \"How anxious/confident/motivated were you on the previous trial?\"; 1 = not at all, 7 = extremely)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "106 adults",
+    "setting": "online testing platform",
+    "statistic": "β = .60, p < .001, 95% CI [.44, .77]",
+    "reliability": null,
+    "justification": "In 24 randomly-selected trials (balanced across angular disparity and blocks), participants rated their levels of anxiety, confidence, and motivation for the preceding trial using a 7-point Likert scale (i.e., \"How anxious/confident/motivated were you on the previous trial?\"; 1 = not at all, 7 = extremely)."
+  },
+  {
+    "construct": "motivation",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "106 adults",
+    "setting": "online testing platform",
+    "statistic": "β = .60, p = .011, 95% CI [.06, .45]",
+    "reliability": null,
+    "justification": "In 24 randomly-selected trials (balanced across angular disparity and blocks), participants rated their levels of anxiety, confidence, and motivation for the preceding trial using a 7-point Likert scale (i.e., \"How anxious/confident/motivated were you on the previous trial?\"; 1 = not at all, 7 = extremely)."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI-T)",
+    "population": "106 adults",
+    "setting": "online testing platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the MRT, general (trait) anxiety was assessed by the trait subscale (STAI-T) of the State-Trait Anxiety Inventory (Spielberger et al., 1983)."
+  }
+]

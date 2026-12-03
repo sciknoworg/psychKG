@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "willingness to grant refugee status",
+    "normalized_construct": null,
+    "measured_by": "questionnaire containing eight fictional scenarios",
+    "population": "civil servants at the Swedish Migration Agency",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this, we administered a questionnaire containing brief presentations of asylum seekers and asked participants to judge how likely they would be to give refugee status to the person."
+  },
+  {
+    "construct": "willingness to grant refugee status",
+    "normalized_construct": null,
+    "measured_by": "visual analog scale",
+    "population": "civil servants at the Swedish Migration Agency",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both questions were answered through a visual analog scale stretching the width of the questionnaire paper. The scale was anchored in both ends with \"not likely at all\" and \"very likely\"."
+  },
+  {
+    "construct": "cognitive reflection ability",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "civil servants at the Swedish Migration Agency",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the second wave of data collection, an additional 3-item standard Cognitive Reflection Test (Frederick, 2005) was added."
+  },
+  {
+    "construct": "judgment consistency",
+    "normalized_construct": null,
+    "measured_by": "questionnaire containing eight fictional scenarios",
+    "population": "civil servants at the Swedish Migration Agency",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We therefore opted for a repeated measures design by creating a questionnaire containing practically identical cases at the beginning, middle and end."
+  }
+]

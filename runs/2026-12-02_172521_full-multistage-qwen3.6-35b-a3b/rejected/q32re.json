@@ -1,0 +1,41 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "certainty equivalent",
+      "measured_by": "gambling task",
+      "population": "undergraduate students",
+      "setting": "computer in the laboratory",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "numeracy",
+      "measured_by": "Lipkus et al. (2001) scale",
+      "population": "undergraduate students",
+      "setting": "paper and pencil",
+      "statistic": "M = 9.22, SD = 1.33",
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "numeracy",
+      "measured_by": "Weller et al. (2013) scale",
+      "population": "undergraduate students",
+      "setting": "paper and pencil",
+      "statistic": "M = 5.37, SD = 1.44",
+      "reliability": null
+    }
+  }
+]

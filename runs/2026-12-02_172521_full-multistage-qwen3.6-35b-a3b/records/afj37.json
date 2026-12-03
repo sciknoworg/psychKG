@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "math anxiety",
+    "normalized_construct": null,
+    "measured_by": "short Mathematics Anxiety Rating Scale (sMARS)",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's αs = .97 for both Studies 1 and 2",
+    "justification": "To measure math anxiety, we administered the short Mathematics Anxiety Rating Scale (sMARS; (Alexander & Martray, 1989)). Participants responded to questions about how anxious they would feel in different math-related situations (e.g., \"signing up for a math course\", \"studying for a math test\") on a 5-point Likert scale (1 = not at all, 2 = a little, 3 = a fair amount, 4 = much, 5 = very much)."
+  },
+  {
+    "construct": "reading anxiety",
+    "normalized_construct": null,
+    "measured_by": "short Reading Anxiety Rating Scale (sRARS)",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "αs = .97 for both studies",
+    "justification": "To isolate math-specific component of math anxiety, we also used an adaptation of the sMARS designed to measure anxiety about reading (e.g., \"signing up for an English course\" and \"studying for an English test\"), dubbed the short Reading Anxiety Rating Scale (sRARS; αs = .97 for both studies)."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "αs = .96 for both Studies 1 and 2",
+    "justification": "Trait anxiety was assessed using the trait component of the State-Trait Anxiety Inventory (Spielberger, 1983), in which participants rated how frequently they experienced feelings of anxiety and calmness (e.g., \"I feel nervous and restless\" and \"I make decisions easily\")."
+  },
+  {
+    "construct": "test anxiety",
+    "normalized_construct": null,
+    "measured_by": "Test Anxiety Inventory",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "αs = .96 for both Studies 1 and 2",
+    "justification": "Test anxiety was assessed using the Test Anxiety Inventory (Spielberger, 1980), in which participants rated how anxious they feel in 20 test-related situations.(e.g., \"during tests I feel very tense\" and \"I feel confident and relaxed while taking tests\")."
+  },
+  {
+    "construct": "social desirability",
+    "normalized_construct": null,
+    "measured_by": "Marlowe-Crowne social desirability scale",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .89 for Study 1 and α = .88 for Study 2",
+    "justification": "Social desirability was measured using the Marlowe-Crowne social desirability scale ( (Crowne & Marlowe, 1960); α = .89 for Study 1 and α = .88 for Study 2) to check the underreporting of anxiety (Weinberger, Schwartz, & Davidson, 1979)."
+  },
+  {
+    "construct": "math effort avoidance",
+    "normalized_construct": null,
+    "measured_by": "Choose-and-Solve Task (CAST)",
+    "population": null,
+    "setting": "online behavioral task",
+    "statistic": "Pearson's r(140) = -.34, 95% CI [-.48, -.19], p < .001",
+    "reliability": null,
+    "justification": "The critical dependent measures in the CAST were the hard math and word choice probabilities (math and word HCPs; i.e., probability of choosing the hard choice cards that offer more than 3 cents) because choosing the hard choice cards that offer more than 3 cents was always in the participants' best financial interest (see Fig. 1C)."
+  },
+  {
+    "construct": "word effort avoidance",
+    "normalized_construct": null,
+    "measured_by": "Choose-and-Solve Task (CAST)",
+    "population": null,
+    "setting": "online behavioral task",
+    "statistic": "r(140) = -.01, 95% CI [-.18, .15], p = .86",
+    "reliability": null,
+    "justification": "We obtained both math and word HCPs from each participant as the CAST included both math and word trials."
+  },
+  {
+    "construct": "math performance",
+    "normalized_construct": null,
+    "measured_by": "Choose-and-Solve Task (CAST)",
+    "population": null,
+    "setting": "online behavioral task",
+    "statistic": "Pearson's r(134) = -.30, 95% CI [-.45, -.14], p < .001",
+    "reliability": null,
+    "justification": "Through the adaptive difficulty manipulation ( Fig. 2A), we obtained the average difficulty level (ADL) of the hard problems that each participant encountered, which might closely track their performance. Thus, we used math ADL to test the well-known negative association between math anxiety and math performance (Ashcraft & Kirk, 2001;Dowker, Sarkar, & Looi, 2016;Foley et al., 2017)."
+  },
+  {
+    "construct": "word performance",
+    "normalized_construct": null,
+    "measured_by": "Choose-and-Solve Task (CAST)",
+    "population": null,
+    "setting": "online behavioral task",
+    "statistic": "r(330) = -.16, 95% CI [-.27, -.06], p = .003",
+    "reliability": null,
+    "justification": "Through the adaptive difficulty manipulation ( Fig. 2A), we obtained the average difficulty level (ADL) of the hard problems that each participant encountered, which might closely track their performance."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Choose-and-Solve Task (CAST)",
+    "population": null,
+    "setting": "online behavioral task",
+    "statistic": "r(330) = -.18, 95% CI [-.29, -.07], p = .001",
+    "reliability": null,
+    "justification": "Moreover, we found that math anxiety was negatively correlated with the amount of time spent on solving hard math problems (i.e, the higher the math anxiety, the shorter the problem-solving time for hard math), r(330) = -.18, 95% CI [-.29, -.07], p = .001 ( Fig. S3C)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Choose-and-Solve Task (CAST)",
+    "population": null,
+    "setting": "online behavioral task",
+    "statistic": "Pearson's r(330) = -.23, 95% CI [-.33, -.13], p < .001",
+    "reliability": null,
+    "justification": "As a result, the accuracy of the difficulty-adapted hard problems was around 70% (Study 1, math: 64.3±17.5%, M±SD, word: 68.8±9.3%; Study 2, math: 65.3±12.4%, word: 68.5±6.1%; Fig. 2B), and the accuracy of the easy problems, which were all drawn from the easiest level of our sorting paradigm, was above 90% (Study 1, math: 95.4±6.0%, M±SD, word: 93.7±6.3%; Study 2, math: 93.2±6.9%, word: 92.5±7.2%)."
+  }
+]

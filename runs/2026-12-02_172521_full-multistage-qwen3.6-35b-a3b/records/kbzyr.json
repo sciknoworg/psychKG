@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Eye placement bias",
+    "normalized_construct": null,
+    "measured_by": "feature assembly task",
+    "population": "N = 124 participants across three age groups (3-5, 10-11, and adults)",
+    "setting": "laboratory task",
+    "statistic": "M = 0.61, 95% CI [0.60, 0.63]",
+    "reliability": null,
+    "justification": "To eliminate the potential confound of developmental differences in drawing ability affecting EPR the current study moved away from the traditionally used drawing tasks in favour of a feature assembly task."
+  },
+  {
+    "construct": "Mouth placement",
+    "normalized_construct": null,
+    "measured_by": "Mouth Placement Ratio (MPR) measurement",
+    "population": "N = 124 participants across three age groups (3-5, 10-11, and adults)",
+    "setting": "laboratory task",
+    "statistic": "M = 0.21, 95% CI [0.21, 0.22]",
+    "reliability": null,
+    "justification": "Mouth placement ratio (MPR) was obtained by measuring the distance from chin to a precise and equal point on each model's mouth (MPR = 0.21) and dividing it by the total height of the face."
+  },
+  {
+    "construct": "Feature recall accuracy",
+    "normalized_construct": null,
+    "measured_by": "photograph coding",
+    "population": "N = 124 participants across three age groups (3-5, 10-11, and adults)",
+    "setting": "laboratory task",
+    "statistic": "median of three (out of three)",
+    "reliability": null,
+    "justification": "To determine accuracy of feature recollection, photographs of each recreation were coded with respect to correct features; one mark was given for each feature that matched the model: eyes, nose, and mouth."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "digit span test (forward and backward)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Working memory was assessed with the digit span test (forward and backward) (Wechsler, 1997), verbal intelligence was assessed with the Spot-A-Word test (Lindenberger, Mayr, & Kliegl, 1993), processing speed was assessed with the Identical Pictures test (Lindenberger et al., 1993) and need for cognition was assessed with the German Need for Cognition short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994)."
+  },
+  {
+    "construct": "verbal intelligence",
+    "normalized_construct": null,
+    "measured_by": "Spot-A-Word test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Working memory was assessed with the digit span test (forward and backward) (Wechsler, 1997), verbal intelligence was assessed with the Spot-A-Word test (Lindenberger, Mayr, & Kliegl, 1993), processing speed was assessed with the Identical Pictures test (Lindenberger et al., 1993) and need for cognition was assessed with the German Need for Cognition short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994)."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Identical Pictures test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Working memory was assessed with the digit span test (forward and backward) (Wechsler, 1997), verbal intelligence was assessed with the Spot-A-Word test (Lindenberger, Mayr, & Kliegl, 1993), processing speed was assessed with the Identical Pictures test (Lindenberger et al., 1993) and need for cognition was assessed with the German Need for Cognition short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994)."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "German Need for Cognition short-scale",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Working memory was assessed with the digit span test (forward and backward) (Wechsler, 1997), verbal intelligence was assessed with the Spot-A-Word test (Lindenberger, Mayr, & Kliegl, 1993), processing speed was assessed with the Identical Pictures test (Lindenberger et al., 1993) and need for cognition was assessed with the German Need for Cognition short-scale (Bless, Fellhauer, Bohner, & Schwarz, 1994)."
+  },
+  {
+    "construct": "model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "sequential decision-making task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyzed the behavior of 62 younger adults (age range: 18-30 years, mean age: 22.7 years) and 62 older adults (age range: 57-80 years, mean age: 70.2 years) in a sequential decision-making task that dissociates model-free and model-based decision making."
+  },
+  {
+    "construct": "model-free decision making",
+    "normalized_construct": null,
+    "measured_by": "sequential decision-making task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyzed the behavior of 62 younger adults (age range: 18-30 years, mean age: 22.7 years) and 62 older adults (age range: 57-80 years, mean age: 70.2 years) in a sequential decision-making task that dissociates model-free and model-based decision making."
+  },
+  {
+    "construct": "metacontrol of decision-making strategies",
+    "normalized_construct": null,
+    "measured_by": "sequential decision-making task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to investigate how aging affects the metacontrol of decision-making strategies, we compared the dynamic regulation of decision-making strategies between younger and older adults."
+  }
+]

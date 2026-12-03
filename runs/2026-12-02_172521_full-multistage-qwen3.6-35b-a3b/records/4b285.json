@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "decision time",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory on campus",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded the chosen pizza delivery option and the time taken to respond on each trial, where the RT indicated the time from stimulus onset until the participant pressed a \"this one\" button."
+  },
+  {
+    "construct": "subjective valuation",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory on campus",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We made standard and simple assumptions to learn the subjective value of the product attributes in individual participant choices."
+  },
+  {
+    "construct": "preferences",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory on campus",
+    "statistic": null,
+    "reliability": null,
+    "justification": "DCEs are a quantitative tool used to capture consumer preferences for products or services (Mangham, Hanson, & McPake, 2009)."
+  },
+  {
+    "construct": "choice outcomes",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory on campus",
+    "statistic": null,
+    "reliability": null,
+    "justification": "choice outcomes didn't substantively change across the three deadlines despite strong evidence the time taken to make those choices differed."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory on campus",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Differences in decision thresholds of the RDM appear to explain the pattern of observed choices and RTs across deadline conditions."
+  },
+  {
+    "construct": "caution",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory on campus",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This suggests participants adapted to the response deadlines by adjusting their level of caution, where more lenient deadlines led to more cautious decisions."
+  },
+  {
+    "construct": "utility",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory on campus",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The accumulation processes themselves are driven by the utility (preference strength) of the options, where options with higher utility are chosen more often than options with lower utility, on average."
+  }
+]

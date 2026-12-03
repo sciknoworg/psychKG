@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence questions",
+    "population": "181 individuals",
+    "setting": "online study",
+    "statistic": "M = 4.62, SD = 1.42",
+    "reliability": "Cronbach's alpha = .89",
+    "justification": "For the degree of confidence in judged safety, participants answered three questions following the general statement \"Regarding your judgments of the avalanche risk…\": 1) \"Are you confident in your assessment of the avalanche risk?\"2) \"Do you doubt your judgment of the avalanche danger?\" (reverse-coded), and 3) \"Are you confident in your judgment of the safety of the snowpack?\" On a 7-point scale labeled \"Not at all\" and \"Very much\" at the extreme points."
+  },
+  {
+    "construct": "judged safety",
+    "normalized_construct": null,
+    "measured_by": "judged safety questions",
+    "population": "181 individuals",
+    "setting": "online study",
+    "statistic": "M = 3.18, SD = 1.44",
+    "reliability": "Cronbach's alpha = .92",
+    "justification": "For judged safety, participants answered three questions following the general statement \"Regarding the avalanche risk…\": 1) \"Is it safe to ski the slope in these conditions?\" 2) \"Is it dangerous to ski the slope in these conditions?\" (reverse-coded), and 3) \"Is the snowpack stable enough to ski this slope?\" On a 7-point scale labeled \"Not at all\" and \"Very much\" at the extreme points."
+  },
+  {
+    "construct": "scenario liking",
+    "normalized_construct": null,
+    "measured_by": "scenario liking questions",
+    "population": "181 individuals",
+    "setting": "online study",
+    "statistic": "M = 5.11, SD = 1.53",
+    "reliability": "Cronbach's alpha = .90",
+    "justification": "For the degree of liking the scenario, following the general statement \"Regarding your desire to ski this slope, the slope appears…\" participants in Studies 2, 3, and 4 rated the scenario according to the following three adjectives: 1) \"Attractive\", 2) \"Uninteresting\" (reverse-coded), and 3) \"Enjoyable\" on a 7-point scale labeled \"Not at all\" and \"Very much\" at the extreme points."
+  },
+  {
+    "construct": "participant experience",
+    "normalized_construct": null,
+    "measured_by": "experience questions",
+    "population": "181 individuals",
+    "setting": "online study",
+    "statistic": "M = 4.46, SD = 1.55",
+    "reliability": "Cronbach's alpha = .83",
+    "justification": "Participants then reported their skiing ability, avalanche training, years of backcountry skiing experience, and average number of backcountry skiing days per season, each of which was measured on a 7point scale."
+  }
+]

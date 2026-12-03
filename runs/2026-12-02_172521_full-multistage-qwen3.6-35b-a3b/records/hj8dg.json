@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "investment decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to make investment decisions about businesses, based upon ratings from two financial advisors."
+  },
+  {
+    "construct": "compromise effect",
+    "normalized_construct": null,
+    "measured_by": "investment decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "There were four options used to examine the compromise effect: two focal options and two compromise decoys (C x and C y )."
+  },
+  {
+    "construct": "similarity effect",
+    "normalized_construct": null,
+    "measured_by": "investment decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "There were four options used to examine the similarity effect: two focal options and two similarity decoys (S x and S y )."
+  },
+  {
+    "construct": "context effects",
+    "normalized_construct": null,
+    "measured_by": "investment decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to make investment decisions about businesses, based upon ratings from two financial advisors."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "investment decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to make investment decisions about businesses, based upon ratings from two financial advisors."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we develop a continuous approximation of the full model that permits fitting of choices and response times."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "similarity judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before making their choice on each trial, all participants completed a similarity judgment task (see Figure 8 for an example)."
+  }
+]

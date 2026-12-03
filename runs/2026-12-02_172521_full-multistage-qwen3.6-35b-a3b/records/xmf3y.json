@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "planning depth cost",
+    "normalized_construct": null,
+    "measured_by": "Mouselab-MDP paradigm",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To make it possible to infer individual differences in the cost of planning from their behavior, we developed a generative model linking the cost of planning that an individual experiences to their planning behavior in the Mouselab-MDP paradigm."
+  },
+  {
+    "construct": "mental effort cost",
+    "normalized_construct": null,
+    "measured_by": "Mouselab-MDP paradigm",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To make it possible to infer individual differences in the cost of planning from their behavior, we developed a generative model linking the cost of planning that an individual experiences to their planning behavior in the Mouselab-MDP paradigm."
+  },
+  {
+    "construct": "propensity to plan into the future",
+    "normalized_construct": null,
+    "measured_by": "Mouselab-MDP paradigm",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we introduce a method for objectively quantifying people's propensity to plan into the future. Our method combines a process-tracing method with Bayesian inverse reinforcement learning to measure how prone an individual is to plan multiple steps ahead."
+  },
+  {
+    "construct": "planning behavior",
+    "normalized_construct": null,
+    "measured_by": "Mouselab-MDP paradigm",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will use the Mouselab-MDP paradigm to measure human planning."
+  }
+]

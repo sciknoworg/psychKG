@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.7
+    },
+    "record": {
+      "construct": "objective comprehension",
+      "normalized_construct": null,
+      "measured_by": "Main icons, Secondary icons, Combined icons, Evidence rating 1 (Early Impact Foundation), Evidence rating 2 (EIF), Effectiveness percentage",
+      "population": "expert and public samples",
+      "setting": "online survey",
+      "statistic": "expert comprehension M (SD) = 50.6% (12.6), was slightly higher than public comprehension, M (SD) = 48.0% (10.9)",
+      "reliability": null,
+      "justification": "Main icons (n = 9) tested comprehension. 'What does this graphic represent? Please guess.' Secondary icons (n = 18) tested comprehension within key concepts."
+    }
+  }
+]

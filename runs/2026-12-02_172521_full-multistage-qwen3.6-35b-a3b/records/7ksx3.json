@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "value-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "mixed lottery choice task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These constituted the EVs [win probability*magnitude + (1 -win probability) * (−magnitude)] in the range of -94 to 97 (mean = 0 ± 44) of value-based decision-making that was performed either with (decision-aid condition) or without the decision-aid (control condition)."
+  },
+  {
+    "construct": "expected value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "mixed lottery choice task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "individual's value sensitivity was estimated by the slopes of logistic regression across the whole range of EVs."
+  },
+  {
+    "construct": "reward probability",
+    "normalized_construct": null,
+    "measured_by": "starting time drift diffusion model (stDDM)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where and indicate the weighting strengths given to the reward magnitude and probability attribute, respectively, in the current trial."
+  },
+  {
+    "construct": "reward magnitude",
+    "normalized_construct": null,
+    "measured_by": "starting time drift diffusion model (stDDM)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where and indicate the weighting strengths given to the reward magnitude and probability attribute, respectively, in the current trial."
+  },
+  {
+    "construct": "accumulated reward",
+    "normalized_construct": null,
+    "measured_by": "starting time drift diffusion model (stDDM)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the third (M3) model, we hypothesized that the previously accumulated reward would influence the drift rate parameter together with the reward probability and magnitude on the current trial."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "starting time drift diffusion model (stDDM)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where ( ) indicates the evidence accumulation at time t, ( ) indicates the drift rate or speed of the accumulation process over time,"
+  },
+  {
+    "construct": "boundary separation",
+    "normalized_construct": null,
+    "measured_by": "starting time drift diffusion model (stDDM)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "older relative to younger adults in the present study exhibited higher boundary separation and longer non-decision times in the stDDM."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "starting time drift diffusion model (stDDM)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "older relative to younger adults in the present study exhibited higher boundary separation and longer non-decision times in the stDDM."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "starting time drift diffusion model (stDDM)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where ( ) indicates the evidence accumulation at time t, ( ) indicates the drift rate or speed of the accumulation process over time,"
+  },
+  {
+    "construct": "starting time",
+    "normalized_construct": null,
+    "measured_by": "starting time drift diffusion model (stDDM)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we used a time-varying drift diffusion model that includes starting time parameters (henceforth starting time DDM, stDDM) that denote how much earlier (or quicker) one attribute begins to affect the evidence accumulation process relative to the other(s) (Lombardi & Hare, 2021)."
+  }
+]

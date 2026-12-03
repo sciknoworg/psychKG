@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "perceived importance",
+    "normalized_construct": null,
+    "measured_by": "one item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line with previous research (Krosnick, 1989), perceived importance of the self-generated attitude object was assessed with one item to control for potential non-target effects of variation in attitude importance by different topics: \"To what extent is the topic important to you?\""
+  },
+  {
+    "construct": "potential ambivalence",
+    "normalized_construct": null,
+    "measured_by": "two split semantic differential scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed two split semantic differential scales (Kaplan, 1972) Table 1 for means)."
+  },
+  {
+    "construct": "felt ambivalence",
+    "normalized_construct": null,
+    "measured_by": "Felt Ambivalence Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .66",
+    "justification": "The Felt Ambivalence Questionnaire (Priester & Petty, 1996) measured metacognitive awareness of ambivalence about the self-generated topic."
+  },
+  {
+    "construct": "perceived recurrence",
+    "normalized_construct": null,
+    "measured_by": "three-item scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .81",
+    "justification": "A three-item scale measured the perceived extent to which experiences of ambivalence about the self-generated topic recur."
+  },
+  {
+    "construct": "motivation for effortful coping",
+    "normalized_construct": null,
+    "measured_by": "scale to measure whether individuals explicitly want to engage in effortful coping",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "We devised a scale to measure whether individuals explicitly want to engage in effortful coping, in line with previous research (DeMarree et al., 2014)."
+  },
+  {
+    "construct": "future orientation",
+    "normalized_construct": null,
+    "measured_by": "Consideration of Future Consequences scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .77",
+    "justification": "We employed the subscale Concern with Future Consequences from a revised two-factor solution of the of Consideration of Future Consequences scale (Joireman et al., 2012;Strathman et al., 1994)."
+  },
+  {
+    "construct": "recurrence-induced negative affect",
+    "normalized_construct": null,
+    "measured_by": "two items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subsequently, we assessed the valence of affective reactions to recurrence on two items, i.e., \"negative\" and \"positive\" (Diener et al., 2010), anchored by the question: \"When you consider the frequency of you thinking about the topic, to what extent do you feel…\"."
+  }
+]

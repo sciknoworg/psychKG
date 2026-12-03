@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "willingness to dine at a restaurant",
+    "normalized_construct": null,
+    "measured_by": "slider with responses ranging between 0 (Definitely not) to 100 (Enthusiastic)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "survey-based experiment on the Qualtrics platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each participant saw one of the stimuli described below, and indicated to their friends their endorsement of visiting that restaurant using a slider with responses ranging between 0 (Definitely not) to 100 (Enthusiastic)."
+  },
+  {
+    "construct": "likelihood of hiring a service provider",
+    "normalized_construct": null,
+    "measured_by": "slider [-100, 100] with seven labels ranging from extremely unlikely to extremely likely",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "survey-based experiment on the Qualtrics platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This likelihood was elicited using a slider [-100, 100] with seven labels ranging from extremely unlikely to extremely likely."
+  },
+  {
+    "construct": "recall of withheld information",
+    "normalized_construct": null,
+    "measured_by": "recall questions",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "survey-based experiment on the Qualtrics platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then progressed to a new page without the restaurant information and answered recall questions about the restaurant. One question checked participants' recall of the SIG (or its absence)."
+  },
+  {
+    "construct": "reasoning for judgment",
+    "normalized_construct": null,
+    "measured_by": "open-response question",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "survey-based experiment on the Qualtrics platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked to explain the reasoning behind their responses in an open-response question."
+  }
+]

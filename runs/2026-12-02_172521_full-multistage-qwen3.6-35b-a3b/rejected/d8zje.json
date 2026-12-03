@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "reinforcement learning",
+      "normalized_construct": null,
+      "measured_by": "Queen's Gambit",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "We begin by using the Queen's Gambit as a case study, and show across 480, 932 games that players' choices are influenced by both prior outcomes as predicted by the reinforcement learning literature and moves made by their opponents as predicted by the social learning literature."
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "depression severity",
+    "normalized_construct": null,
+    "measured_by": "PHQ-9",
+    "population": "smartphone users",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The PHQ-9 (Kroenke et al., 2001) was used to measure depression severity by assessing problems experienced in the last two weeks on a 4-point Likert scale ranging from 'not at all' (0) to 'several days' (3)."
+  },
+  {
+    "construct": "negative urgency",
+    "normalized_construct": null,
+    "measured_by": "UPPS-P",
+    "population": "smartphone users",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The UPPS-P (Cyders et al., 2014) was used to measure impulsivity, including the sub-facet of negative urgency."
+  }
+]

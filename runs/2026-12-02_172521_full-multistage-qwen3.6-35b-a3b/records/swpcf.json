@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "quality of life self-reported questionnaire",
+    "population": "healthy Spanish-speaking adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the morning session, questions were (in Spanish): 'How have you felt this morning?' (mood), 'How did you sleep last night?' (sleep), 'How did you enjoy your last meal/snack?' (food), and 'How did you feel about your personal and working problems this morning?' (stress)."
+  },
+  {
+    "construct": "stress level",
+    "normalized_construct": null,
+    "measured_by": "quality of life self-reported questionnaire",
+    "population": "healthy Spanish-speaking adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the morning session, questions were (in Spanish): 'How have you felt this morning?' (mood), 'How did you sleep last night?' (sleep), 'How did you enjoy your last meal/snack?' (food), and 'How did you feel about your personal and working problems this morning?' (stress)."
+  },
+  {
+    "construct": "sleep quality",
+    "normalized_construct": null,
+    "measured_by": "quality of life self-reported questionnaire",
+    "population": "healthy Spanish-speaking adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the morning session, questions were (in Spanish): 'How have you felt this morning?' (mood), 'How did you sleep last night?' (sleep), 'How did you enjoy your last meal/snack?' (food), and 'How did you feel about your personal and working problems this morning?' (stress)."
+  },
+  {
+    "construct": "food enjoyment",
+    "normalized_construct": null,
+    "measured_by": "quality of life self-reported questionnaire",
+    "population": "healthy Spanish-speaking adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the morning session, questions were (in Spanish): 'How have you felt this morning?' (mood), 'How did you sleep last night?' (sleep), 'How did you enjoy your last meal/snack?' (food), and 'How did you feel about your personal and working problems this morning?' (stress)."
+  },
+  {
+    "construct": "self-confidence",
+    "normalized_construct": null,
+    "measured_by": "proportion of opt-out responses",
+    "population": "healthy Spanish-speaking adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We inferred the level of self-confidence by tracking how often subjects chose an opt-out option, available in a fraction of the visual task trials, which allowed avoiding to report the perceived stimulus."
+  },
+  {
+    "construct": "self-confidence",
+    "normalized_construct": null,
+    "measured_by": "median reaction time in correct non-optout trials",
+    "population": "healthy Spanish-speaking adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used another implicit measurement of the level of participant confidence on each session: the reaction time in trials without opt-out option (non-optout trial), which is known to be larger for uncertain decisions (Moreno-Bote, 2010; Urai et al., 2017;Vickers, 1979)."
+  },
+  {
+    "construct": "overconfidence",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT) framework",
+    "population": "healthy Spanish-speaking adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We introduced a normative estimation of overconfidence that assesses how much participants resort to the opt-out option compared to what would be optimal given their level of perceptual noise (Moore & Healy, 2008). The definition is based on the framework of signal detection theory (Barrett et al., 2013;Massoni et al., 2014)."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "visual discrimination task",
+    "population": "healthy Spanish-speaking adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the difference between the proportion of opt-out responses in the DO and SO stages in a single session as a direct index of risk aversion."
+  }
+]

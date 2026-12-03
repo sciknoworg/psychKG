@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "restrictive eating",
+    "normalized_construct": null,
+    "measured_by": "Eating Disorders Examination Questionnaire (EDE-Q)",
+    "population": "non-clinical and clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha for the present study samples ranged from 0.85 to 0.95",
+    "justification": "In the above samples, we measured the extent of restrictive eating (using the EDE-Q; see Measures) and analysed how risk taking varies when reward is coupled with desired or undesired body outcomes (see Experimental Task)."
+  },
+  {
+    "construct": "body image disturbances and concerns",
+    "normalized_construct": null,
+    "measured_by": "Body Image Disturbance Questionnaire (BIDQ)",
+    "population": "non-clinical and clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The BIDQ comprises quantifies body image impairment in terms of body dissatisfaction, distress and dysfunction."
+  },
+  {
+    "construct": "impulsiveness",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale Version 11 (BIS-11)",
+    "population": "non-clinical and clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The BIS-11 is a widely used, selfreported assessment of impulsiveness, which has also been linked to other personality traits including risk-taking propensity and compulsiveness 77 ."
+  },
+  {
+    "construct": "obsessive-compulsive behaviours",
+    "normalized_construct": null,
+    "measured_by": "Obsessive-Compulsive Inventory (short version, OCI-R)",
+    "population": "non-clinical and clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The OCI-R is a selfreport questionnaire designed to assess a variety of obsessions and compulsions, including obsessing, washing, hoarding, ordering, checking and neutralizing behaviours."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Depression Anxiety Stress Scales -21-Item Version (DASS-21)",
+    "population": "non-clinical and clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DASS-21 is a set of three self-report scales designed to measure depression, anxiety and stress."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Depression Anxiety Stress Scales -21-Item Version (DASS-21)",
+    "population": "non-clinical and clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DASS-21 is a set of three self-report scales designed to measure depression, anxiety and stress."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "Depression Anxiety Stress Scales -21-Item Version (DASS-21)",
+    "population": "non-clinical and clinical samples",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DASS-21 is a set of three self-report scales designed to measure depression, anxiety and stress."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "Balloon and Body Analogue Risk Task (B-BART)",
+    "population": "non-clinical and clinical samples",
+    "setting": "computerized laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed the Balloon and Body Analogue Risk Task (B-BART) by adapting a wellestablished behavioural measure of risk-taking, i.e. the Balloon Analogue Risk Task (BART 38 ; see also 74,75 for a similar adaptation of the BART)."
+  },
+  {
+    "construct": "hesitancy",
+    "normalized_construct": null,
+    "measured_by": "Balloon and Body Analogue Risk Task (B-BART)",
+    "population": "non-clinical and clinical samples",
+    "setting": "computerized laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "2) as an implicit measure of risk taking behaviour we recorded behavioural uncertainty (i.e. the amount of time (ms) between the last pump and collecting the accumulated money from the trial; also referred to as hesitancy in collecting earnings)."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Exponential-Weight Model (EW model)",
+    "population": "non-clinical and clinical samples",
+    "setting": "computational modelling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk aversion (ρ) indicates an individual's sensitivity to the value of reward change, such that individuals with higher risk avoidance take less risk to get the same amount of reward."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Exponential-Weight Model (EW model)",
+    "population": "non-clinical and clinical samples",
+    "setting": "computational modelling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Loss-aversion (λ) indicates an individual's sensitivity to negative outcomes, such that potential loss is perceived as more severe at higher λ."
+  },
+  {
+    "construct": "loss belief",
+    "normalized_construct": null,
+    "measured_by": "Exploration-Exploitation model",
+    "population": "non-clinical and clinical samples",
+    "setting": "computational modelling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both phases, the participant is assumed to have a fixed belief about the probability of reaching the maximum (loss) limit each time they click (hereafter referred to as 'loss belief'), providing two parameters: Prior Probability of Loss Belief (loss belief during Exploration) and the Posterior Probability of Loss Belief (loss belief during Exploitation)."
+  }
+]

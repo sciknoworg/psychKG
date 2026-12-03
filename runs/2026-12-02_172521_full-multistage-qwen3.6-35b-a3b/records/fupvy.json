@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "policy complexity",
+    "normalized_construct": null,
+    "measured_by": "Hutter estimator",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following prior work (Gershman & Bhui, 2020;, we estimated the policy complexity of each participant in each ITI condition using the Hutter estimator, which computes the posterior mean value of mutual information under a symmetric Dirichlet prior (Hutter, 2001)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "keyboard response task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, participants were presented with one image (state) and responded by pressing one of several possible keyboard keys (actions; Figure 2A)."
+  },
+  {
+    "construct": "perceived difficulty",
+    "normalized_construct": null,
+    "measured_by": "block difficulty ranking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the whole experiment, participants ranked the perceived difficulty for each block."
+  },
+  {
+    "construct": "perseveration",
+    "normalized_construct": null,
+    "measured_by": "keyboard response task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perseveration, as predicted, decreased as a function of ITI (t(96) = 4.09, p < 10 −4 ; Figure 3E)."
+  },
+  {
+    "construct": "action stochasticity",
+    "normalized_construct": null,
+    "measured_by": "keyboard response task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Action stochasticity similarly decreased in longer ITI blocks as policies became concentrated on one action for each state (t(96) = 4.39, p < 10 −4 ; Figure 3D)."
+  },
+  {
+    "construct": "time-averaged reward",
+    "normalized_construct": null,
+    "measured_by": "binary reward feedback",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After making a response, participants were given immediate feedback for 0.3s-either a green border around the image to indicate reward or a gray border to indicate no reward."
+  },
+  {
+    "construct": "trial-averaged reward",
+    "normalized_construct": null,
+    "measured_by": "binary reward feedback",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with prior results, participants achieve near maximal trial-averaged reward as a function of policy complexity ( Figure 3A; Bari & Gershman, 2023;Gershman, 2020;Lai & Gershman, 2024)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice task",
+    "population": "425 participants recruited via Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": "M = 0.28, SD = 0.24",
+    "reliability": null,
+    "justification": "We used a two-alternative forced choice task to measure individuals' sensitivity to risks and benefits when serving as a physician hypothetically deciding whether to recommend a treatment for cognitive dysfunction."
+  },
+  {
+    "construct": "benefit sensitivity",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice task",
+    "population": "425 participants recruited via Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": "M = 0.32, SD = 0.25",
+    "reliability": null,
+    "justification": "We used a two-alternative forced choice task to measure individuals' sensitivity to risks and benefits when serving as a physician hypothetically deciding whether to recommend a treatment for cognitive dysfunction."
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "ethical judgment paradigm",
+    "population": "425 participants recruited via Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": "M = 0.28, SD = 0.24",
+    "reliability": null,
+    "justification": "To address this gap, we examined whether risk & benefit sensitivity could (1) be detected in an ethical judgment paradigm involving a simple choice between two options -to treat or not -and (2) varied across seven different cognitive domains that are frequently affected in clinical syndromes."
+  },
+  {
+    "construct": "benefit sensitivity",
+    "normalized_construct": null,
+    "measured_by": "ethical judgment paradigm",
+    "population": "425 participants recruited via Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": "M = 0.32, SD = 0.25",
+    "reliability": null,
+    "justification": "To address this gap, we examined whether risk & benefit sensitivity could (1) be detected in an ethical judgment paradigm involving a simple choice between two options -to treat or not -and (2) varied across seven different cognitive domains that are frequently affected in clinical syndromes."
+  }
+]

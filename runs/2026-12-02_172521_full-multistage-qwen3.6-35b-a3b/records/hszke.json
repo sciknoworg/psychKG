@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Dynamically Optimized Sequential Experimentation (DOSE) task",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This adaptive procedure allowed to estimate a 3-parameter risk preference model (loss aversion, risk aversion, and choice temperature)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Dynamically Optimized Sequential Experimentation (DOSE) task",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This adaptive procedure allowed to estimate a 3-parameter risk preference model (loss aversion, risk aversion, and choice temperature)."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "Dynamically Optimized Sequential Experimentation (DOSE) task",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This adaptive procedure allowed to estimate a 3-parameter risk preference model (loss aversion, risk aversion, and choice temperature)."
+  },
+  {
+    "construct": "propensity to choose the gamble",
+    "normalized_construct": null,
+    "measured_by": "Dynamically Optimized Sequential Experimentation (DOSE) task",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As secondary outcome variables, the propensity to choose the gamble over the certain reward option was calculated for each participant."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Worry Domains Questionnaire (WDQ)",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Hamilton Anxiety Rating Scale (HAM-A)",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait-Anxiety-Inventory (STAI)",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Montgomery-Asberg Depression Rating Scale (MADRS)",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Beck's Depression Inventory (BDI)",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Hamilton Depression Rating Scale (HAM-D)",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a series of self-report psychiatric questionnaires assessing depression using Montgomery-Asberg Depression Rating Scale (MADRS; Montgomery & Asberg, 1979), Beck's Depression Inventory (BDI;Beck et al., 1961), and Hamilton Depression Rating Scale (HAM-D; Hamilton, 1960), anxiety using Hamilton Anxiety Rating Scale (HAM-A; Hamilton, 1959) and the trait version of State-Trait-Anxiety-Inventory (STAI; Spielberger, 1983), and worry using Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990) and the Worry Domains Questionnaire (WDQ; Tallis et al., 1992)."
+  },
+  {
+    "construct": "discomfort levels",
+    "normalized_construct": null,
+    "measured_by": "worry induction",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "worry induction procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both patient groups exhibited higher levels of discomfort prior to the induction (t = 4.54, p<.001), spent more time worrying (t = 3.65, p<.001) than HC, and at a trend level, indicated a higher number of steps for the disaster scenario to unfold (t = 1.84, p=.07)."
+  },
+  {
+    "construct": "time spent worrying",
+    "normalized_construct": null,
+    "measured_by": "worry induction",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "worry induction procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both patient groups exhibited higher levels of discomfort prior to the induction (t = 4.54, p<.001), spent more time worrying (t = 3.65, p<.001) than HC, and at a trend level, indicated a higher number of steps for the disaster scenario to unfold (t = 1.84, p=.07)."
+  },
+  {
+    "construct": "probability of happening",
+    "normalized_construct": null,
+    "measured_by": "worry induction",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "worry induction procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similarly, no significant differences were found among the three groups regarding their estimated probability of the negative event occurring (t = 1.51, p=.14, see Table 1)."
+  },
+  {
+    "construct": "number of steps",
+    "normalized_construct": null,
+    "measured_by": "worry induction",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "worry induction procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both patient groups exhibited higher levels of discomfort prior to the induction (t = 4.54, p<.001), spent more time worrying (t = 3.65, p<.001) than HC, and at a trend level, indicated a higher number of steps for the disaster scenario to unfold (t = 1.84, p=.07)."
+  },
+  {
+    "construct": "importance",
+    "normalized_construct": null,
+    "measured_by": "worry induction",
+    "population": "MDD patients with/without GA symptoms and healthy controls",
+    "setting": "worry induction procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nevertheless, the three groups significantly differed when it came to the perceived importance of these worries."
+  }
+]

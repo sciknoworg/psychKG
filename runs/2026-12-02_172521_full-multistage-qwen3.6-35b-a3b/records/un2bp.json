@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "willingness to return to workspaces",
+    "normalized_construct": null,
+    "measured_by": "willingness to return to workspaces scale",
+    "population": "energy workers",
+    "setting": "self-administered electronic survey",
+    "statistic": null,
+    "reliability": "α = .73",
+    "justification": "The dependent variable of interest was respondents' willingness to return to workspaces and consists of five items (α = .73). The items in Figure 2 were reversecoded and an additional item (\"If my workplace reopens for business in the next month, I will gladly return to work\") was also included. Items were developed based on the extant research on workplace turnover and employee decisions to stay."
+  },
+  {
+    "construct": "Network Exposure to COVID-19",
+    "normalized_construct": null,
+    "measured_by": "Network Exposure to COVID-19 scale",
+    "population": "energy workers",
+    "setting": "self-administered electronic survey",
+    "statistic": null,
+    "reliability": "α = .70",
+    "justification": "Three items were used to measure the extent to which individuals in an employees' personal or work network were infected, hospitalized, or died due to COVID-19 (α = .70). Sample items include, \"Someone I am close to has been hospitalized with symptoms.\" Response scales ranged from 1 (strongly disagree) to 5 (strongly agree)."
+  },
+  {
+    "construct": "Anticipated Organizational COVID-19 Transmission Control Strategies",
+    "normalized_construct": null,
+    "measured_by": "Anticipated Organizational COVID-19 Transmission Control Strategies scale",
+    "population": "energy workers",
+    "setting": "self-administered electronic survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the anticipated organizational COVID-19 transmission control strategies, respondents indicated the anticipated likelihood that their employer would use the organizational strategy to control COVID-19 infection. The strategies included daily health scans, disinfection protocols, discouragement of presenteeism, and provisions of personal protective equipment. Response scales ranged from 1 (strongly disagree) to 5 (strongly agree)."
+  }
+]

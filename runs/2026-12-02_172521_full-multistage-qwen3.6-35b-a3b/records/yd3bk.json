@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "radiobutton responses",
+    "population": "adults recruited from Prolific",
+    "setting": "crowd-sourcing platform Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questions were then presented in the form of radiobutton responses. For example, in context 1, the intelligence question is first presented as two radio-buttons:"
+  },
+  {
+    "construct": "dominance",
+    "normalized_construct": null,
+    "measured_by": "radiobutton responses",
+    "population": "adults recruited from Prolific",
+    "setting": "crowd-sourcing platform Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In context 3 trustworthiness and dominance were co-measured using the following response format:"
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "radiobutton responses",
+    "population": "adults recruited from Prolific",
+    "setting": "crowd-sourcing platform Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the response has been recorded, the trustworthiness question is then presented:"
+  },
+  {
+    "construct": "confidence ratings",
+    "normalized_construct": null,
+    "measured_by": "radiobutton responses",
+    "population": "adults recruited from Prolific",
+    "setting": "crowd-sourcing platform Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, confidence ratings, qualitative impressions of the face, and demographic details were collected."
+  },
+  {
+    "construct": "qualitative impressions of the face",
+    "normalized_construct": null,
+    "measured_by": "radiobutton responses",
+    "population": "adults recruited from Prolific",
+    "setting": "crowd-sourcing platform Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, confidence ratings, qualitative impressions of the face, and demographic details were collected."
+  }
+]

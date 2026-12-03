@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "visual working memory",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recent studies using continuous-outcome tasks to study retrieval from visual working memory (VWM) have raised new questions about the memory and decision processes that determine the speed and accuracy of retrieval."
+  },
+  {
+    "construct": "visual working memory",
+    "normalized_construct": null,
+    "measured_by": "eye-movement decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiments 1 and 2 followed and used an eye-movement decision task, in which subjects made saccadic eye movements from a central home position to points on the color wheel to indicate their decisions;"
+  },
+  {
+    "construct": "visual working memory",
+    "normalized_construct": null,
+    "measured_by": "mouse-movement decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiments 3 and 4 used mouse movements, in which subjects moved a mouse from a home position to points on the color wheel."
+  },
+  {
+    "construct": "memory precision",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "VWM precision followed either an inverse square-root law or power law in set size, depending on saturation, as predicted by sample-size and attention-weighted sample-size models, respectively."
+  },
+  {
+    "construct": "decision times",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CDM provided a good account of the marginal and joint distributions of response times and response errors and the anisotropies of stimuli in different parts of the color space across all experiments."
+  },
+  {
+    "construct": "decision times",
+    "normalized_construct": null,
+    "measured_by": "eye-movement decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As described in Appendix A, RT was defined as the first time that the eyes made an excursion of more than 90% of the distance from a central home circle to the surrounding color wheel."
+  },
+  {
+    "construct": "decision times",
+    "normalized_construct": null,
+    "measured_by": "mouse-movement decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RT was defined as the first time the mouse crossed the inner border of the color wheel and the response was defined as the point of the inner border crossing."
+  },
+  {
+    "construct": "response errors",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Unlike two-choice tasks, which yield a single error proportion in each condition, continuous-outcome tasks yield entire distributions of errors, which characterize the distance between the true stimulus value and the value recalled by the subject on each trial as a function of memory load."
+  },
+  {
+    "construct": "response errors",
+    "normalized_construct": null,
+    "measured_by": "eye-movement decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The response was defined as the location of the first corrective eye movement after the initial saccade."
+  },
+  {
+    "construct": "response errors",
+    "normalized_construct": null,
+    "measured_by": "mouse-movement decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The response was defined as the point of the inner border crossing."
+  }
+]

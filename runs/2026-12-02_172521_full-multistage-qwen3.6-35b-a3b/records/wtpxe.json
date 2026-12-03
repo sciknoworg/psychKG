@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "optimality",
+    "normalized_construct": null,
+    "measured_by": "Relative Optimality (RO)",
+    "population": "right-handed participants",
+    "setting": "laboratory task",
+    "statistic": "\"RO = 1\" fell within the 99% confidence interval",
+    "reliability": null,
+    "justification": "To analyze the individual optimality, we adopted the Relative Optimality (RO) [6] , October 7, 2020 10/24 that is, the observed mean point p obs divided by the corresponding optimal point p opt : RO = p obs p opt(9)"
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Bayesian decision-making model",
+    "population": "right-handed participants",
+    "setting": "laboratory task",
+    "statistic": "mean = -0.0043, CI = [-0.0394, 0.0311], d = -0.0885",
+    "reliability": null,
+    "justification": "By equalizing the optimal speed, the risk sensitivity (i.e., risk-neutral, risk-aversive and risk-seeking) for each participant could be assessed by varying the payoff variance."
+  },
+  {
+    "construct": "timing variance",
+    "normalized_construct": null,
+    "measured_by": "Bayesian decision-making model",
+    "population": "right-handed participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The timing variance of each participant was estimated using the dataset excluding the first 10 trials to avoid the effect of warming-up."
+  },
+  {
+    "construct": "temporal decision-making",
+    "normalized_construct": null,
+    "measured_by": "temporal decision-making task",
+    "population": "right-handed participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here in the present study, we designed a temporal decision-making task to investigate the strategies with three types of gain functions (symmetric, risk-after and risk-before conditions)."
+  },
+  {
+    "construct": "movement direction",
+    "normalized_construct": null,
+    "measured_by": "temporal decision-making task",
+    "population": "right-handed participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, movement direction r defines the risk-return control of this task, that is, a larger value of r (moving leftward) brings low-risk and low-return whilst a smaller value of r (mover rightward) brings high-risk and high-return, and the participant could determine the risk-return configuration by adjusting the movement direction trial-by-trial."
+  },
+  {
+    "construct": "risk-return trade-off",
+    "normalized_construct": null,
+    "measured_by": "Bayesian decision-making model",
+    "population": "right-handed participants",
+    "setting": "laboratory task",
+    "statistic": "t(49.98) = 2.662, p = .0104",
+    "reliability": null,
+    "justification": "Bayesian optimal decision-making theory predicted a risk-return trade-off regarding the movement direction: individuals with high timing accuracy would prefer a small value in movement direction (high-risk high-return); otherwise, individuals would end up accepting a large value (low-risk low return) if the corresponding timing responses remained unstable"
+  }
+]

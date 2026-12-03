@@ -1,0 +1,262 @@
+[
+  {
+    "construct": "computational phenotype",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We chose the Go/No-Go task (Figure 3 and Figure 4) because this task has the richest computational phenotype (6 parameters), and it illustrates all of the dynamic effects (practice and mood) found in other tasks."
+  },
+  {
+    "construct": "computational phenotype",
+    "normalized_construct": null,
+    "measured_by": "Change detection",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Change Detection task, participants had to indicate whether two consecutively presented images depicting colored squares were identical. We modeled this task using the absolute difference model (MAD) introduced by Wilken and Ma [45], which assumes that participants compare each pair of corresponding squares in the two images independently based on noise-corrupted representations."
+  },
+  {
+    "construct": "computational phenotype",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal choice",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Intertemporal choice task, participants were asked to choose between a small, but immediate amount of money or a larger amount, but temporally delayed. For modeling participants' behavior, we adopted a model introduced by Kirby & Maraković [50] where the tendency to prefer delayed rewards is represented by the discount rate parameter (k)."
+  },
+  {
+    "construct": "computational phenotype",
+    "normalized_construct": null,
+    "measured_by": "Numerosity comparison",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the numerosity comparison task, participants indicated which of two presented clusters of golden coins contained more coins. To model participants' responses, we assumed that the number of coins in each cluster is encoded as a noisy estimate that follows a normal distribution centered around the true value a, with a magnitude-dependent noise a 2 w 2 [53]."
+  },
+  {
+    "construct": "affective valence",
+    "normalized_construct": null,
+    "measured_by": "personal survey",
+    "population": "90 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "PC1 -Affective valence: This PC loaded positively on items assessing positive emotions (e.g., enthusiasm, happiness, relaxation) and negatively on items assesing negative emotions (e.g., nervousness, being upset, irritation, sadness, loneliness, hostility)."
+  },
+  {
+    "construct": "affective arousal",
+    "normalized_construct": null,
+    "measured_by": "personal survey",
+    "population": "90 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "PC2 -Affective arousal: This PC loaded positively on all items assessing affective state, as well as on items assessing stress, energy levels, being active, sleeping well, and eating healthy."
+  },
+  {
+    "construct": "risk attitude",
+    "normalized_construct": null,
+    "measured_by": "Lottery ticket",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a risk-sensitive utility function [49] to estimate the perceived expected value of each ticket, which was governed by the risk attitude parameter (ρ)."
+  },
+  {
+    "construct": "risk attitude",
+    "normalized_construct": null,
+    "measured_by": "DOSPERT scale",
+    "population": "90 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first session of the experiment, participants also completed a survey about their demographic data and personality traits, including Barratt Impulsiveness Scale [80] and the DOSPERT scale for domain-specific risk-attitude [81]."
+  },
+  {
+    "construct": "discount rate",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal choice",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For modeling participants' behavior, we adopted a model introduced by Kirby & Maraković [50] where the tendency to prefer delayed rewards is represented by the discount rate parameter (k)."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The instrumental and Pavlovian learning processes are jointly controlled by a learning rate parameter (ε) and the \"effective size\" (ρ) of different outcome types."
+  },
+  {
+    "construct": "inverse temperature",
+    "normalized_construct": null,
+    "measured_by": "Lottery ticket",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a softmax probability function to model participants' choices, with the inverse temperature parameter (β) as a free parameter."
+  },
+  {
+    "construct": "inverse temperature",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal choice",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adapted the original hyperbolic function model with a softmax probability function to model participants' choice stochasticity, governed by the inverse temperature parameter (β) [51]"
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Random dot motion",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the drift diffusion model, evidence accumulation is controlled by the drift rate parameter δ."
+  },
+  {
+    "construct": "boundary separation",
+    "normalized_construct": null,
+    "measured_by": "Random dot motion",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The threshold for decision is controlled by the decision boundary α."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Random dot motion",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, the reaction times are modeled as the sum of the evidence accumulation time and the non-decision time τ , which captures processes such as stimulus encoding and motor response."
+  },
+  {
+    "construct": "detection threshold",
+    "normalized_construct": null,
+    "measured_by": "Change detection",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The noise in the image representation is acounted for by a sensitivity parameter σ, and the decision threshold is controlled by the detection threshold θ."
+  },
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Change detection",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The noise in the image representation is acounted for by a sensitivity parameter σ, and the decision threshold is controlled by the detection threshold θ."
+  },
+  {
+    "construct": "Weber fraction",
+    "normalized_construct": null,
+    "measured_by": "Numerosity comparison",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The parameter w is the Weber fraction, which controls the magnitude-dependence of noise."
+  },
+  {
+    "construct": "lapse rate",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, noise in the action selection process is controlled by a lapse rate parameter (ξ) that captures the probability of random responses."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The strengths of the \"Go\" biases are controlled by two parameters: b for the unlearned (instrumental) bias and π for the learned (Pavlovian) bias."
+  },
+  {
+    "construct": "Go bias",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The strengths of the \"Go\" biases are controlled by two parameters: b for the unlearned (instrumental) bias and π for the learned (Pavlovian) bias."
+  },
+  {
+    "construct": "effective reward/punishment size",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The instrumental and Pavlovian learning processes are jointly controlled by a learning rate parameter (ε) and the \"effective size\" (ρ) of different outcome types."
+  },
+  {
+    "construct": "effective neutral outcome size",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fit a separate ρ parameter for neutral outcomes to accommodate their distinct role in governing participants' performance."
+  },
+  {
+    "construct": "weight of estimated value difference",
+    "normalized_construct": null,
+    "measured_by": "Two-armed bandit",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Exploitative choices are promoted by the weight of the estimated value difference of the two machines (w V )."
+  },
+  {
+    "construct": "weight of relative uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Two-armed bandit",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Directed exploration is governed by the weight of the relative uncertainty between the two machines (w RU )."
+  },
+  {
+    "construct": "weight of signed total uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Two-armed bandit",
+    "population": "90 participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Random exploration is controlled by the weight of the signed total uncertainty (w sign(V )/T U )."
+  }
+]

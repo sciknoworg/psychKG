@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "psychosis proneness",
+    "normalized_construct": null,
+    "measured_by": "Peters et al. Delusions Inventory (PDI)",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the experimental tasks of both Experiment 1 and 2, participants completed two validated questionnaires measuring psychosis proneness, the Peters et al. Delusions Inventory, PDI 45 , and the Cardiff Anomalous Perceptions Scale, CAPS 46 ."
+  },
+  {
+    "construct": "psychosis proneness",
+    "normalized_construct": null,
+    "measured_by": "Cardiff Anomalous Perceptions Scale (CAPS)",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the experimental tasks of both Experiment 1 and 2, participants completed two validated questionnaires measuring psychosis proneness, the Peters et al. Delusions Inventory, PDI 45 , and the Cardiff Anomalous Perceptions Scale, CAPS 46 ."
+  },
+  {
+    "construct": "delusion proneness",
+    "normalized_construct": null,
+    "measured_by": "Peters et al. Delusions Inventory (PDI)",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While the PDI measures an individual's proneness to delusional ideation, the CAPS assesses the tendency for hallucinatory experiences."
+  },
+  {
+    "construct": "hallucination proneness",
+    "normalized_construct": null,
+    "measured_by": "Cardiff Anomalous Perceptions Scale (CAPS)",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While the PDI measures an individual's proneness to delusional ideation, the CAPS assesses the tendency for hallucinatory experiences."
+  }
+]

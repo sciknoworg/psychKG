@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "eye-tracking data quality",
+    "normalized_construct": null,
+    "measured_by": "fixation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The quality of the eye-tracking data and influence factors on data quality were measured in the fixation task (Figureb) (Semmelmann & Weigelt, 2018;Yang & Krajbich, 2020)."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For Study Aim 2 we used a binary choice task to test the relationship between choice behavior and eye-tracking data collected using an online eye-tracker."
+  },
+  {
+    "construct": "intertemporal choice behavior",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The intertemporal choice task (Figurec) was adapted from the replication study of Amasino et al. (2019)."
+  },
+  {
+    "construct": "gaze distribution",
+    "normalized_construct": null,
+    "measured_by": "Webgazer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Webgazer is an advancement of prior webcam-based eyetrackers (Huang et al., 2012;Lu et al., 2012;Xu et al., 2015) in such that it works remotely, requires a low amount of calibration, and focuses on predicting gaze points."
+  },
+  {
+    "construct": "intertemporal discounting",
+    "normalized_construct": null,
+    "measured_by": "hyperbolic discounting model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line of the replication efforts for the choice task and for manipulation checks, we fitted a participant-specific discounting parameter k based on the participants choice behavior in a hyperbolic discounting model, using maximum likelihood estimation."
+  },
+  {
+    "construct": "head movements",
+    "normalized_construct": null,
+    "measured_by": "fixation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The quality of the eye-tracking data and influence factors on data quality were measured in the fixation task (Figureb) (Semmelmann & Weigelt, 2018;Yang & Krajbich, 2020)."
+  },
+  {
+    "construct": "visual aids",
+    "normalized_construct": null,
+    "measured_by": "demographic questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, the participants answered demographic questions and provided information about the visual aids (perfect sight, glasses, contact lenses, not corrected), the kind of visual impairments (not corrected, near sighted, far sighted, and progressive)..."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "functions of future thinking",
+    "normalized_construct": null,
+    "measured_by": "Functions of Future Thinking Scale (FoFTS)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim of this study was to develop and psychometrically validate a self-report tool to measure the frequency of future thinking for various functions, henceforth referred as the Functions of Future Thinking Scale (FoFTS)."
+  },
+  {
+    "construct": "optimism",
+    "normalized_construct": null,
+    "measured_by": "Life Orientation Test (LOT-R)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .85",
+    "justification": "The LOT-R was used to assess optimism, as defined by the tendency to hold positive generalized outcome expectancies."
+  },
+  {
+    "construct": "self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "New General Self-Efficacy Scale (NGSE)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .93",
+    "justification": "NGSE was used to assess self-efficacy, which has relevance for a range of emotional disorders and is considered a modifiable factor in mental health and interventions (Barlow et al., 2017)."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .90",
+    "justification": "A three-item short form of the PSWQ was used to assess the tendency to worry."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale (PANAS)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .88",
+    "justification": "The self-report, five-item positive affect subscale from the PANAS was used to assess positive affect, for which alterations are observed in many disorders (Carl, Soskin, Kerns, & Barlow, 2013)."
+  },
+  {
+    "construct": "attitudes towards future thinking",
+    "normalized_construct": null,
+    "measured_by": "Zimbardo Time Perspective Scale (ZTPS)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "future negative McDonald's ω = .83, future positive McDonald's ω = .68",
+    "justification": "Three-item versions of the future negative and future positive subscales from the self-report ZTPS were used to assess how negative or positively-valenced people judged their future thinking as being (Košťál, Klicperová-Baker, Lukavská, & Lukavský, 2016)."
+  },
+  {
+    "construct": "clarity of future thought",
+    "normalized_construct": null,
+    "measured_by": "Future Selves Questionnaire (FSQ)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .85",
+    "justification": "The clarity subscale of the FSQ was used to assess the clarity with which people have thoughts about themselves in the future (e.g., 'When I picture my future, I see clear and vivid images')."
+  },
+  {
+    "construct": "functions of autobiographical memory",
+    "normalized_construct": null,
+    "measured_by": "Thinking About Life Experiences Scale (TALE)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "self-function McDonald's ω = .88, directive-behavioural MacDonald's ω = .86, social bonding McDonald's ω = .87",
+    "justification": "The TALE is a self-report 15 item measure of how frequently people use their autobiographical memory for specific functions."
+  },
+  {
+    "construct": "probable depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire - 9 item version (PHQ-9)",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .93",
+    "justification": "To determine probable major depression, a cutoff of 11 points or higher on the Patient Health Questionnaire -9 item version (PHQ-9; Kroenke et al., 2010) was used."
+  }
+]

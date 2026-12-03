@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "internal decisional evidence",
+    "normalized_construct": null,
+    "measured_by": "fine-scale orientation categorization task",
+    "population": "13 subjects (Experiment 1)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 1 demonstrated that in a highcontrast fine-discrimination task (Figure 2A), orientation is linearly transformed into internal evidence such that stimulus sensitivity is proportionate to the magnitude of the stimulus' tilt away from the decision boundary."
+  },
+  {
+    "construct": "internal decisional evidence",
+    "normalized_construct": null,
+    "measured_by": "coarse-scale orientation categorization task",
+    "population": "12 subjects (Experiment 2)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 2 showed that a low-contrast coarsediscrimination task ( Figure 2B) produces a very different relationship with orientation having little influence on the internal evidence."
+  }
+]

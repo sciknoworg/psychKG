@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "functional generalization",
+    "normalized_construct": null,
+    "measured_by": "feature-based multi-armed bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first preregistered experiment assessed functional generalization by introducing a novel option with features that indicated either low or high rewards."
+  },
+  {
+    "construct": "functional uncertainty guidance",
+    "normalized_construct": null,
+    "measured_by": "feature-based multi-armed bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second preregistered experiment investigated functional uncertainty guidance, i.e. whether people explore options to improve their functional knowledge, thereby preferring novel options with higher predictive uncertainty."
+  },
+  {
+    "construct": "expected rewards",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the estimation task, two text input boxes appeared below each option, one to estimate the expected reward and one to rate confidence in the estimate (Figure 2)."
+  },
+  {
+    "construct": "functional knowledge",
+    "normalized_construct": null,
+    "measured_by": "functional knowledge task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To distinguish those who learned the function from those who only tracked rewards, participants in the FMAB conditions completed a functional knowledge task immediately after the main bandit task. Achieving good performance in this task required participants to generalize functional knowledge they had acquired during the bandit task. Thus, we expected those participants who had learned the function well to achieve better-thanchance performance in this task."
+  }
+]

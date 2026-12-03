@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "sequential decision making",
+    "normalized_construct": null,
+    "measured_by": "ticket-shopping task",
+    "population": "404 participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked 129 participants to solve a computer-based optimal stopping problem following the ticket-shopping task described above."
+  },
+  {
+    "construct": "sequential decision making",
+    "normalized_construct": null,
+    "measured_by": "computer-based optimal stopping problem",
+    "population": "129 participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked 129 participants to solve a computer-based optimal stopping problem following the ticket-shopping task described above."
+  },
+  {
+    "construct": "optimal stopping behavior",
+    "normalized_construct": null,
+    "measured_by": "ticket-shopping task",
+    "population": "404 participants",
+    "setting": "computer-based task",
+    "statistic": "17.1 points (SD: 4.2)",
+    "reliability": null,
+    "justification": "We asked 129 participants to solve a computer-based optimal stopping problem following the ticket-shopping task described above."
+  },
+  {
+    "construct": "optimal stopping behavior",
+    "normalized_construct": null,
+    "measured_by": "computer-based optimal stopping problem",
+    "population": "129 participants",
+    "setting": "computer-based task",
+    "statistic": "17.1 points (SD: 4.2)",
+    "reliability": null,
+    "justification": "We asked 129 participants to solve a computer-based optimal stopping problem following the ticket-shopping task described above."
+  },
+  {
+    "construct": "search length",
+    "normalized_construct": null,
+    "measured_by": "ticket-shopping task",
+    "population": "404 participants",
+    "setting": "computer-based task",
+    "statistic": "F (2, 268) = 11.5, p < .0001",
+    "reliability": null,
+    "justification": "Moreover, it accurately predicts participants' search length, and how they adapt it to different environments."
+  },
+  {
+    "construct": "search length",
+    "normalized_construct": null,
+    "measured_by": "computer-based optimal stopping problem",
+    "population": "129 participants",
+    "setting": "computer-based task",
+    "statistic": "F (2, 268) = 11.5, p < .0001",
+    "reliability": null,
+    "justification": "Moreover, it accurately predicts participants' search length, and how they adapt it to different environments."
+  }
+]

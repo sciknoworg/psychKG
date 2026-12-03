@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "11-point confidence scale",
+    "population": "Sixty-six healthy volunteers",
+    "setting": "laboratory task",
+    "statistic": "confidence increased across phase 2 (5.75 ± 0.04 [s.e.m.]; LMM: z = 3.12, p = 0.002)",
+    "reliability": null,
+    "justification": "The choice movement activated a 11-point confidence scale that appeared under the chosen CS. The confidence scale consisted of 11 bars of increasing height (maximum height for maximum confidence)."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "value-based decision making task",
+    "population": "Sixty-six healthy volunteers",
+    "setting": "laboratory task",
+    "statistic": "positive effect of CS pair repetition number (GLMM: z = 1.85, p = 0.064)",
+    "reliability": null,
+    "justification": "The experimental paradigm was structured in the logic of a standard value -based decision making task in which participants had to learn about the values of initially neutral conditioned stimuli (CS)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "Sixty-six healthy volunteers",
+    "setting": "laboratory task",
+    "statistic": "LMM: z = 0.64, p = 0.522",
+    "reliability": null,
+    "justification": "Before and after phase 2, a rating scale appeared in which participants rated the subjective value of each CS in the current block on a continuous scale."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "conspiracy theory beliefs",
+    "normalized_construct": null,
+    "measured_by": "Generic Conspiracist's Belief Scale (GCBS)",
+    "population": "69 participants",
+    "setting": "online survey",
+    "statistic": "M = 2.15; SD = 0.86",
+    "reliability": "Cronbach's alpha = .88",
+    "justification": "The Generic Conspiracist's Belief Scale (GCBS) is used to estimate conspiracy theory beliefs and a web-based aversive learning task consisting of two blocks, i.e. stable and volatile, is designed to objectively assess individuals' ability to adapt their learning to changes in environmental volatility."
+  },
+  {
+    "construct": "adaptive learning to contingency volatility",
+    "normalized_construct": null,
+    "measured_by": "Aversive Learning Task (ALT)",
+    "population": "69 participants",
+    "setting": "web-based task",
+    "statistic": "r(37) = −0.48, P = 0.002",
+    "reliability": null,
+    "justification": "In order to assess humans' sensitivity to negative outcomes and how they respond to the changes in the underlying structure of the simulating environment in naturalistic settings, we developed a web-based aversive version of the learning task. To maintain the interest and enthusiasm of the participants, the task is modified into a more entertaining, leprechaun-themed game, which will be referred to as the Aversive Learning Task (ALT) in the following."
+  }
+]

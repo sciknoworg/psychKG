@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "collective error",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By employing a simple bootstrapping resampling method, we estimated the collective error of differentlysized groups for both the wisdom of crowds and the wisdom of extremized crowds ( Fig. 2A)."
+  },
+  {
+    "construct": "collective error",
+    "normalized_construct": null,
+    "measured_by": "forecasting task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Again, as in Experiments 1 and 2, we observed that the collective error was lower for the extremized crowd for all group sizes compared to the non-extremized wisdom of crowds (Fig. 4A)."
+  },
+  {
+    "construct": "predictive diversity",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This collective error reduction was due to an increase in predictive diversity (Fig. 2B, unpaired t-test: t(998)=54.8, p<10 -200 ; effect size: Cohen's d = 3.3 ± 0.1, 95% CL) that was higher than the increase in mean individual error ( Fig. 2B, unpaired t-test: t(998)=24.2, p=5x10 -102 ; effect size: Cohen's d = 1.4 ± 0.1, 95% CL)."
+  },
+  {
+    "construct": "predictive diversity",
+    "normalized_construct": null,
+    "measured_by": "forecasting task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that the decrease in collective error (specifically, for the largest crowd size N=100, unpaired t-test: t(998)=16.4, p=7x10 -54 ; effect size: Cohen's d = 1.04 ± 0.09, 95% CL) was due to an increase in predictive diversity (crowd size N=100, unpaired t-test: t(998)=37.6, p=7x10 -193 ; effect size: Cohen's d = 2.5 ± 0.1, 95% CL)."
+  },
+  {
+    "construct": "mean individual error",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This collective error reduction was due to an increase in predictive diversity (Fig. 2B, unpaired t-test: t(998)=54.8, p<10 -200 ; effect size: Cohen's d = 3.3 ± 0.1, 95% CL) that was higher than the increase in mean individual error ( Fig. 2B, unpaired t-test: t(998)=24.2, p=5x10 -102 ; effect size: Cohen's d = 1.4 ± 0.1, 95% CL)."
+  },
+  {
+    "construct": "mean individual error",
+    "normalized_construct": null,
+    "measured_by": "forecasting task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This increase in predictive diversity was in turn greater than the increase in mean individual error (Fig. 4B, crowd size N=100, unpaired t-test: t(998)=18.1, p=1x10 -64 ; effect size: Cohen's d = 1.2 ± 0.1, 95% CL)."
+  },
+  {
+    "construct": "individual accuracy",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Estimation accuracy was incentivized by rewarding a bonus payment of 0.5 USD to the top 10% most accurate respondents."
+  },
+  {
+    "construct": "anchoring effect",
+    "normalized_construct": null,
+    "measured_by": "anchoring procedure",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": "Pearson correlation coefficient, r=-0.56, p=3x10 -6",
+    "reliability": null,
+    "justification": "We suggest doing so by using the anchoring effect: before estimating the relevant variable, individuals are first asked to consider either an extremely low or high value."
+  },
+  {
+    "construct": "estimation accuracy",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Estimation accuracy was incentivized by rewarding a bonus payment of 0.5 USD to the top 10% most accurate respondents."
+  },
+  {
+    "construct": "forecasting accuracy",
+    "normalized_construct": null,
+    "measured_by": "forecasting task",
+    "population": "adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "to incentivize forecasting accuracy, we paid a bonus of 2.0 USD to the top 10% performers."
+  }
+]

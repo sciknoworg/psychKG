@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "description-based decisions (DBDs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In these situations, in the absence of prior experience and where probabilities are explicitly described (description-based decisions or DBDs), people appear to act as if they overestimate or overweight low probability events."
+  },
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "experience-based decisions (EBDs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, people act as if they underweight low probabilities when they are learned through experience (experience-based decision or EBD), a paradoxical reversal of traditional probability weighting bias now termed the description-experience gap"
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "Cumulative Prospect Theory (CPT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "CPT assumes that people subjectively weight the probability of each outcome such that:"
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Cumulative Prospect Theory (CPT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, CPT assumes that payoff values are evaluated non-linearly such that the subjective utility of , is given by where values for < 1 indicate risk-aversion (i.e., insensitivity to differences between largemagnitude values), and values for > 1 indicate risk-seeking behavior."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Cumulative Prospect Theory (CPT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Loss-aversion is captured by > 1 (i.e. losses are weighted more heavily than gains), whereas loss-seeking is captured by < 1."
+  },
+  {
+    "construct": "asymmetric learning",
+    "normalized_construct": null,
+    "measured_by": "RL-CPT model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, the RL-CPT includes a pair of learning rates to account for asymmetric learning of positive versus negative predictions errors (e.g., Mihatsch, & Neuneier, 2002;Niv, Edlund, Dayan, & O'Doherty, 2012), whereas the abovementioned models contain only a single learning or memory decay mechanism."
+  },
+  {
+    "construct": "memory decay",
+    "normalized_construct": null,
+    "measured_by": "IB-CPT model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a competing mechanism to strength-based updating rule in the RL-CPT, we also developed an instance-based memory and CPT hybrid model (IB-CPT) that estimates the probability ( , ) for each choice outcome in EBDs using the memory decay plus normalization step described in the introduction (see Equation 3)."
+  },
+  {
+    "construct": "choice sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Cumulative Prospect Theory (CPT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The choice sensitivity parameter (0 < < ∞) controls how deterministically (larger ) versus randomly (smaller ) an individual makes choices according to the subjective value of each gamble."
+  },
+  {
+    "construct": "probability elevation",
+    "normalized_construct": null,
+    "measured_by": "Cumulative Prospect Theory (CPT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where (0 < < +∞) is an added probability elevation parameter that is often interpreted as optimism ( > 1) versus pessimism ( < 1) toward probabilistic outcomes."
+  }
+]

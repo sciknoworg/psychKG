@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "ternary choice task",
+    "population": "2293 participants from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyze the attraction effect using the relative choice share of the target (RST) determined by the ternary choice sets (Berkowitsch et al., 2014)."
+  },
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "2293 participants from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Apart from the ternary trials mentioned above, to observe choice proportions between the target and the competitor in the absence of the decoy option, we decided to include binary choice trials."
+  },
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "Relative Share of Target (RST)",
+    "population": "2293 participants from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RST is defined as the ratio of the number of times the target has been selected to the number of times the target and the competitor have been selected: If the RST is significantly greater than 0.5, then there is evidence of an attraction effect."
+  }
+]

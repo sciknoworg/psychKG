@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "physiognomic beliefs",
+    "normalized_construct": null,
+    "measured_by": "physiognomic belief scale",
+    "population": "Dutch, British, and Nigerian participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 4.17, SD = 1.08 (Study 1); M = 3.92, SD = 1.23 (Study 2); M = 3.86, SD = 1.42 (Study 3); M = 4.12, SD = 1.18 (Study 4)",
+    "reliability": "ω = 0.66 (Study 1); ω = 0.86 (Study 2); ω = 0.78 (Study 3); ω = 0.78 (Study 4)",
+    "justification": "We measured lay beliefs in physiognomy with the physiognomic belief scale (Jaeger et al., 2020, 2022)."
+  },
+  {
+    "construct": "belief in biological determinism of personality traits",
+    "normalized_construct": null,
+    "measured_by": "belief in biological determinism of personality traits scale",
+    "population": "Dutch, British, and Nigerian participants",
+    "setting": "online questionnaire",
+    "statistic": "r(2622) = .353, p < .001 (Study 1); r(227) = .172, p = .009 (Study 2)",
+    "reliability": "ω = .92 (Study 1); ω = 0.93 (Study 2)",
+    "justification": "Following previous investigations (Haslam et al., 2004; Suzuki et al., 2017), we measured belief in biological determinism of personality traits by showing participants a list of nine personality traits-the same nine personality traits representing evaluations of sociability, morality, and competence that are used for the physiognomic belief scale (ω = .92)."
+  },
+  {
+    "construct": "belief in the entity theory of personality",
+    "normalized_construct": null,
+    "measured_by": "entity theory of personality scale",
+    "population": "Dutch, British, and Nigerian participants",
+    "setting": "online questionnaire",
+    "statistic": "r(2622) = .025, p = .192 (Study 1); r(227) = .093, p = .16 (Study 2)",
+    "reliability": "ω = .83 (Study 1); ω = 0.95 (Study 2)",
+    "justification": "Belief in the entity theory of personality was measured with eight items (e.g., \"The kind of person someone is, is something basic about them, and it can't be changed very much\"; ω = .83) adapted from Levy and colleagues (1998)."
+  },
+  {
+    "construct": "belief in a just world",
+    "normalized_construct": null,
+    "measured_by": "belief in a just world scale",
+    "population": "British participants",
+    "setting": "online questionnaire",
+    "statistic": "r(227) = .154, p = .020",
+    "reliability": "ω = 0.91",
+    "justification": "Belief in a just world was measured with seven items (e.g., \"I feel that people get what they deserve\"; ω = 0.91) adapted from Lipkus (1991)."
+  },
+  {
+    "construct": "faith in intuition",
+    "normalized_construct": null,
+    "measured_by": "faith in intuition scale",
+    "population": "British, Nigerian, and Dutch participants",
+    "setting": "online questionnaire",
+    "statistic": "r(227) = .409, p < .001 (Study 2); r(145) = .351, p < .001 (Study 3); r(386) = .405, p < .001 (Study 4)",
+    "reliability": "ω = 0.90 (Study 2); ω = 0.87 (Study 3); ω = 0.82 (Study 4)",
+    "justification": "Faith in intuition was measured with twelve items (e.g., \"I trust my initial feelings about people\"; ω = 0.90) adapted from Epstein and colleagues (1996)."
+  },
+  {
+    "construct": "need to evaluate",
+    "normalized_construct": null,
+    "measured_by": "need to evaluate scale",
+    "population": "British participants",
+    "setting": "online questionnaire",
+    "statistic": "r(227) = .125, p = .058",
+    "reliability": "ω = 0.88",
+    "justification": "The need to evaluate was measured with sixteen items (e.g., \"I form opinions about everything\"; ω = 0.88) adapted from Jarvis and Petty (1996)."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "cognitive reflection test (CRT)",
+    "population": "British participants",
+    "setting": "online questionnaire",
+    "statistic": "r(227) = -.048, p = .46",
+    "reliability": "ω = 0.76",
+    "justification": "Cognitive reflection was measured with the seven-item cognitive reflection test (CRT; e.g., \"If you are in a race and you pass the person in second place, what place are you in?\"; ω = 0.76) adapted from Thomson and Oppenheimer (2016)."
+  },
+  {
+    "construct": "confidence in facial impressions",
+    "normalized_construct": null,
+    "measured_by": "facial impression confidence rating task",
+    "population": "Dutch university students",
+    "setting": "laboratory task",
+    "statistic": "r(386) = .260, p < .001",
+    "reliability": "ω = 0.97",
+    "justification": "To measure confidence in facial impressions, we showed participants 20 facial photographs of individuals with neutral expressions (10 male, 10 female) taken from the Radboud Faces Database (Langner et al., 2010). The images were displayed in a randomized order. On each trial participants were first asked to rate how trustworthy they think the person in the photo is on a scale from 1 (not at all) to 9 (extremely)."
+  }
+]

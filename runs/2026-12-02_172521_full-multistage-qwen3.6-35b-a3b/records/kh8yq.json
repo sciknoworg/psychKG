@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index (AMI)",
+    "population": "online participants (n=114)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included the following self-report questionnaires: the Apathy Motivation Index (AMI), which measures three facets of apathy (Ang et al., 2017);"
+  },
+  {
+    "construct": "social motivation",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index (AMI)",
+    "population": "online participants (n=114)",
+    "setting": "self-report survey",
+    "statistic": "ρ = −.28, pFDR = .024",
+    "reliability": null,
+    "justification": "Further non-pre-registered analyses with other self-report questionnaires revealed one significant (FDR-corrected) correlation between the social motivation subscale of AMI and SVPF+ ( = −.28, /01 = .024; see Table S3 for full results)."
+  },
+  {
+    "construct": "symptoms of depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ-9)",
+    "population": "online participants (n=114)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Patient Health Questionnaire (PHQ-9), for symptoms of depression (Kroenke et al., 2001);"
+  },
+  {
+    "construct": "intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "intolerance of uncertainty scale (IUS-12)",
+    "population": "online participants (n=114)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "the intolerance of uncertainty scale (IUS-12), as an additional measure of aversion to the uncertainty that accompanies the absence of progress feedback (Carleton et al., 2007);"
+  },
+  {
+    "construct": "emotional volatility",
+    "normalized_construct": null,
+    "measured_by": "next Big Five Inventory (BFI-2)",
+    "population": "online participants (n=114)",
+    "setting": "self-report survey",
+    "statistic": "ρ = −.02, p = .585",
+    "reliability": null,
+    "justification": "and 12 items from the Energy level, Anxiety, and Emotional Volatility facets of the next Big Five Inventory (BFI-2; Soto & John, 2017)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "next Big Five Inventory (BFI-2)",
+    "population": "online participants (n=114)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "and 12 items from the Energy level, Anxiety, and Emotional Volatility facets of the next Big Five Inventory (BFI-2; Soto & John, 2017)."
+  },
+  {
+    "construct": "energy",
+    "normalized_construct": null,
+    "measured_by": "next Big Five Inventory (BFI-2)",
+    "population": "online participants (n=114)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "and 12 items from the Energy level, Anxiety, and Emotional Volatility facets of the next Big Five Inventory (BFI-2; Soto & John, 2017)."
+  },
+  {
+    "construct": "preference for progress feedback",
+    "normalized_construct": null,
+    "measured_by": "Ore mining task",
+    "population": "online participants (n=114)",
+    "setting": "online task",
+    "statistic": "t(113) = 2.30, p = .012",
+    "reliability": null,
+    "justification": "To this end, we developed an online physical effort task that can quantify the value of progress feedback for each individual, measure the subjective experience of effort, and obtain continuous movement features during effort exertion."
+  },
+  {
+    "construct": "subjective experience of effort",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "online participants (n=114)",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used a visual analogue scale ranging from 0, \"Not at all effortful\", to 100, \"Maximally effortful\"."
+  },
+  {
+    "construct": "effort exertion",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "online participants (n=114)",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed mouse-tracking as a novel method for measuring continuous effort exertion in an online experiment."
+  },
+  {
+    "construct": "movement features",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "online participants (n=114)",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mouse-tracking is uniquely positioned to measure any effects on efficiency, since it can capture continuous movement data that allows us to assess movement smoothness and movement variability."
+  }
+]

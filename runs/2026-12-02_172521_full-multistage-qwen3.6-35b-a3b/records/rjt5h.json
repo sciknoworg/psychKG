@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Attitudes towards individuals with sexual convictions",
+    "normalized_construct": null,
+    "measured_by": "Attitudes to Sexual Offenders Scale (ATS-21)",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = 0.94",
+    "justification": "The ATS-21 is a shortened version of the original ATS tool (Hogue, 1993) that consists of 21 statements related to individuals with sexual convictions."
+  },
+  {
+    "construct": "Risk judgments",
+    "normalized_construct": null,
+    "measured_by": "Risk Judgements with Confidence Rating",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = 0.81",
+    "justification": "Our key outcome variable (risk assessment) was measured using an eight-item scale that was purpose-created for this study."
+  },
+  {
+    "construct": "Confidence in risk judgments",
+    "normalized_construct": null,
+    "measured_by": "Risk Judgements with Confidence Rating",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, participants were asked to rate their confidence in their risk judgements using one item which could range from 0 (not at all confident) to 5 (extremely confident)."
+  },
+  {
+    "construct": "Sentencing and Management",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of Sex Offenders Scale (PSO)",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = 0.92",
+    "justification": "The scale consists of 20 statements pertaining to respondents' views about 'Sentencing and Management' of individuals with sexual convictions (e.g., \"People who commit sex offences should be subject to harsh restrictions on their liberty for the rest of their lives\"; α = 0.92), 'Stereotype Endorsement' (e.g., \"Most sex offenders do not have close friends\"; α = 0.84), and 'Risk Perception' (e.g., \"People are far too on edge about the risks posed by sex offenders\"; α = 0.72)."
+  },
+  {
+    "construct": "Stereotype Endorsement",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of Sex Offenders Scale (PSO)",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = 0.84",
+    "justification": "The scale consists of 20 statements pertaining to respondents' views about 'Sentencing and Management' of individuals with sexual convictions (e.g., \"People who commit sex offences should be subject to harsh restrictions on their liberty for the rest of their lives\"; α = 0.92), 'Stereotype Endorsement' (e.g., \"Most sex offenders do not have close friends\"; α = 0.84), and 'Risk Perception' (e.g., \"People are far too on edge about the risks posed by sex offenders\"; α = 0.72)."
+  },
+  {
+    "construct": "Risk Perception",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of Sex Offenders Scale (PSO)",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = 0.72",
+    "justification": "The scale consists of 20 statements pertaining to respondents' views about 'Sentencing and Management' of individuals with sexual convictions (e.g., \"People who commit sex offences should be subject to harsh restrictions on their liberty for the rest of their lives\"; α = 0.92), 'Stereotype Endorsement' (e.g., \"Most sex offenders do not have close friends\"; α = 0.84), and 'Risk Perception' (e.g., \"People are far too on edge about the risks posed by sex offenders\"; α = 0.72)."
+  }
+]

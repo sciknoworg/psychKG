@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "16-item short version of the German NFC scale",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's > .80",
+    "justification": "Need for Cognition was assessed with the 16-item short version of the German NFC scale (Bless, Wänke, Bohner, Fellhauer, & Schwarz, 1994)."
+  },
+  {
+    "construct": "Intellect",
+    "normalized_construct": null,
+    "measured_by": "Intellect scale",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": ".94 for the total Intellect score",
+    "justification": "Likewise, the shared variance of NFC and the conceptually related Intellect scale by Mussel (2013) gave rise to a first-order factor Cognitive Motivation."
+  },
+  {
+    "construct": "Self-Control",
+    "normalized_construct": null,
+    "measured_by": "short form of the German Self-Control Scale (SCS-K-D)",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's ~ .80",
+    "justification": "Self-Control was measured using the short form of the German Self-Control Scale (SCS-K-D; Bertrams & Dickhäuser, 2009b) that comprises 13 items (e.g., \"I am able to work effectively toward long-term goals\") with a 5-point Likert scale ranging from -2 (completely disagree) to +2 (completely agree)."
+  },
+  {
+    "construct": "Effortful Control",
+    "normalized_construct": null,
+    "measured_by": "German Adult Temperament Questionnaire (ATQ)",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's = .74",
+    "justification": "Effortful Control was assessed with the respective scale of the German Adult Temperament Questionnaire (ATQ; Wiltink, Vogelsang, & Beutel, 2006) that comprises 19 items on executive control in everyday life."
+  },
+  {
+    "construct": "Demand Avoidance",
+    "normalized_construct": null,
+    "measured_by": "Demand Selection Task (DST)",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "Cronbach's between .85 and .93",
+    "justification": "Two versions of the Demand Selection Task (DST) as introduced by Kool et al. (2010) were used."
+  },
+  {
+    "construct": "Cognitive Functioning",
+    "normalized_construct": null,
+    "measured_by": "Trail-Making Test A",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "5-week retest reliabilities were substantial, C ≥ .63",
+    "justification": "In the Trail Making Test A, 25 numbers scattered across a sheet of paper are to be connected in ascending order."
+  },
+  {
+    "construct": "Cognitive Functioning",
+    "normalized_construct": null,
+    "measured_by": "Trail-Making Test B",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "5-week retest reliabilities were substantial, C ≥ .63",
+    "justification": "In version B, the task is to connect numbers and letters in alternating order (i.e., 1-A-2-B etc.)."
+  },
+  {
+    "construct": "Perceived Task Load",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index (NASA-TLX)",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the personality questionnaires, we employed a measure of perceived task load, the NASA Task Load Index (NASA-TLX; Hart & Staveland, 1988) that was administered after the behavioral tasks (see Procedure)."
+  },
+  {
+    "construct": "Handedness",
+    "normalized_construct": null,
+    "measured_by": "Edinburgh Handedness Inventory (EHI)",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both appointments had the same setup and measures except for the first measurement occasion, when participants had their color vision tested and were asked to complete a short sociodemographic questionnaire as well as the EHI to determine handedness."
+  }
+]

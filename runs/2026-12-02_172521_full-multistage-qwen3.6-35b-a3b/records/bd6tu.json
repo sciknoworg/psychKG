@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "mental fatigue",
+    "normalized_construct": null,
+    "measured_by": "n-back task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The modeling and estimation method was tested using a simulated n-back task under a free choice paradigm, with model parameters fine-tuned from past studies."
+  },
+  {
+    "construct": "effort allocation",
+    "normalized_construct": null,
+    "measured_by": "free choice paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested the estimation method via a simulated n-back task under a free choice paradigm with model parameters fine-tuned from the published literature."
+  },
+  {
+    "construct": "mental effort",
+    "normalized_construct": null,
+    "measured_by": "n-back task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested the estimation method via a simulated n-back task under a free choice paradigm with model parameters fine-tuned from the published literature."
+  }
+]

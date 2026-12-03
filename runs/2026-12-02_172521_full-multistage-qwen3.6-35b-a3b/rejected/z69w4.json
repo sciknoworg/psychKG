@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.4
+    },
+    "record": {
+      "construct": "anhedonia",
+      "normalized_construct": null,
+      "measured_by": "Dimensional Anhedonia Rating Scale (DARS)",
+      "population": "general population sample",
+      "setting": "self-report questionnaire",
+      "statistic": null,
+      "reliability": null,
+      "justification": "We assessed anhedonia using the SHAPS 71 , as well as the DARS73 ."
+    }
+  }
+]

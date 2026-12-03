@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "risk-preference trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk-preference trials. These trials provided a choice between options that had equal expected value (i.e., in effort levels or in monetary amounts) but that differed in risk."
+  },
+  {
+    "construct": "effort preferences",
+    "normalized_construct": null,
+    "measured_by": "value-preference trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the effortbased experiments, we cannot assume that people prefer the higher or the lower effort options. Instead, we use these value-preference trials to calculate the proportion of times a person chooses the high-magnitude option and classify them as high-or low-effort choosers."
+  },
+  {
+    "construct": "value preferences",
+    "normalized_construct": null,
+    "measured_by": "value-preference trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Value-preference trials. These trials provided a choice between options with different expected values. There were 16 value-preference trials: for increases and 8 for decreases."
+  }
+]

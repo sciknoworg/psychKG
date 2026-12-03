@@ -1,0 +1,35 @@
+<Task-Description>
+Step 2 of 3: relations and context. In step 1 the entities below were found in the <Article> above. Now link them: create one record for every construct that THIS study measured with an instrument, and fill in the context of that measurement. Return the records in a "records" array.
+</Task-Description>
+
+<Entities>
+$entities
+</Entities>
+
+<Required-Fields>
+Extract these for every record. A record that lacks any of them is discarded.
+$required_fields
+</Required-Fields>
+
+<Conditional-Fields>
+Extract these ONLY when the article explicitly states them for this measurement. If not stated, use null. Do NOT guess, and do not infer values from other studies or prior knowledge.
+$conditional_fields
+</Conditional-Fields>
+
+<Critical-Rules>
+1. USE THE LIST: Use the entity names from <Entities>, spelled exactly as listed. Only add a new name if the article clearly shows a construct–instrument pair whose entity is missing from the list.
+2. ONE RECORD PER PAIR: If one construct was measured with two instruments, create two records. If one instrument measured several constructs (e.g. subscales), create one record per construct.
+3. NO DUPLICATES: List each construct–instrument pair only ONCE. Never repeat a record.
+4. VERBATIM VALUES: statistic and reliability are copied exactly as written in the article, numbers and symbols included.
+5. TABLES: Tables may be used as the source of statistic and reliability values; prefer exact values from table cells.
+6. NO MEASUREMENT: If no entity pair forms a measurement, return {"records": []}.
+</Critical-Rules>
+
+<Default>
+For conditional fields, always prefer null over guessing when the article does not state the value.
+</Default>
+
+<Response-Format>
+Return JSON only, no prose, in exactly this format:
+$output_example
+</Response-Format>

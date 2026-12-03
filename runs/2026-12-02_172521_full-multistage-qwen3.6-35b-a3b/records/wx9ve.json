@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "familiarity",
+    "normalized_construct": null,
+    "measured_by": "familiarity judgment phase",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this decision phase, participants were asked to use their mouse to rate their familiarity for each image on a continuous scale from 1-5, with labels of 'sure new,' 'unsure' and 'sure old' at the 1, 3 and 5 positions, respectively ( Figure 1d)."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "source judgment phase",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "If participants indicated that they believed that the item was 'old' (i.e. a familiarity rating greater than 3), then participants were given 10 s to respond to an additional query about the source of the image (Figure 1e). Participants were presented with the image to the left of a small gray 2 x 2 grid representing the same grid from the encoding phase. They were asked to click the location in which the image had previously appeared during encoding."
+  },
+  {
+    "construct": "source confidence",
+    "normalized_construct": null,
+    "measured_by": "source confidence judgment",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then asked to rate their confidence in this source judgment on a continuous scale from 1-5, with labels 'not at all,' 'somewhat' and 'very sure' at the 1, 3 and 5 positions ( Figure 1f)."
+  },
+  {
+    "construct": "value-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "memory-based gambling task",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a memory-based gambling task where participants could attempt to recollect trial-unique source information about a prior encounter with a stimulus in order to determine the probability of a bet being rewarded."
+  },
+  {
+    "construct": "risk-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "risky-decision task",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants were asked to complete a risky-decision task where the values of options depended on information that had to be retrieved from memory ( Figure 1c)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "memory-based betting task",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that familiarity, manipulated by the number of presentations during encoding, increased subjective value during memory-based decisionmaking."
+  },
+  {
+    "construct": "recollection",
+    "normalized_construct": null,
+    "measured_by": "source judgment phase",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "If participants indicated that they believed that the item was 'old' (i.e. a familiarity rating greater than 3), then participants were given 10 s to respond to an additional query about the source of the image (Figure 1e)."
+  },
+  {
+    "construct": "subjective probability of reward",
+    "normalized_construct": null,
+    "measured_by": "memory-based betting task",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This model included fixed effects parameters for standardized familiarity and source confidence ratings, as well as the standardized probability of reward associated with the source location that participants chose during the source judgment phase of the trial (i.e., the 'subjective probability of reward')."
+  },
+  {
+    "construct": "recognition memory",
+    "normalized_construct": null,
+    "measured_by": "incidental encoding task",
+    "population": "MTurk online and in-laboratory adults",
+    "setting": "online and in-laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first completed an encoding task where they saw 256 photos of scenes (Konkle et al., 2010) in four quadrants of a 2 x 2 grid and were asked to complete the incidental encoding task of classifying these images as indoors or outdoors ( Figure 1a)."
+  }
+]

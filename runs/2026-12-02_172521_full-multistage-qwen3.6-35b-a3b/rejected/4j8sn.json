@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.8
+    },
+    "record": {
+      "construct": "intergenerational concern",
+      "normalized_construct": null,
+      "measured_by": "Impartial Intergenerational Beneficence Inventory (IIBI)",
+      "population": "U.S. American participants",
+      "setting": null,
+      "statistic": null,
+      "reliability": "all as ≥ 0.97",
+      "justification": "In supplementary analyses and Study 2, we used the continuous average across all items, rendering a composite metric capturing intergenerational concern (IC)."
+    }
+  }
+]

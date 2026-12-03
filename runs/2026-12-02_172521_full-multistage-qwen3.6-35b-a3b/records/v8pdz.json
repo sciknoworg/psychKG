@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "trait mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire (FFMQ)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, they completed the 15-item Mindful Attention and Awareness Scale (MAAS), followed by the 39-item Five Facet Mindfulness Questionnaire (FFMQ, Baer et al., 2006), and ending with demographics questions (gender [binary choice between female or male], age, and race/ethnicity)."
+  },
+  {
+    "construct": "trait mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Mindful Attention and Awareness Scale (MAAS)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, they completed the 15-item Mindful Attention and Awareness Scale (MAAS), followed by the 39-item Five Facet Mindfulness Questionnaire (FFMQ, Baer et al., 2006), and ending with demographics questions (gender [binary choice between female or male], age, and race/ethnicity)."
+  },
+  {
+    "construct": "Observing",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire (FFMQ)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the relationship between SOA and accuracy, we also replicated the finding that the Observing facet was related to accuracy on temporal judgment task."
+  },
+  {
+    "construct": "Describe",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire (FFMQ)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ANCOVAs additionally revealed a significant main effect by the Nonreactivity facet (F(1, 110) = 10.9, p = 0.001,  2 = 0.090), and a non-significant trend for the Describe facet (F(1, 110) = 3.2, p = 0.077,  2 = 0.028), which in both cases was also due to a positive relationship between trait mindfulness and accuracy on the temporal judgment task."
+  },
+  {
+    "construct": "Acting with Awareness",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire (FFMQ)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Examining the FFMQ subscales, Acting with Awareness was negatively related to SINS scores (r(167) = -0.20, p = 0.008) and positively related to insight problem solving (r(167) = 0.21, p = 0.007)."
+  },
+  {
+    "construct": "Non-reactivity",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire (FFMQ)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Anicha and colleagues (2012) reported that for the log transformed reaction times, the Non-reactivity facet of the FFMQ was related to Stroop performance, and critically to the threeway interaction of Non-reactivity × Target × Prime in a GLM analysis."
+  },
+  {
+    "construct": "Non-judging",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire (FFMQ)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The main effect by the Acting with Awareness and Non-judging facets were not significant (Fs < 1.2, ps > 0.28, 2 s < 0.01)."
+  },
+  {
+    "construct": "decentering",
+    "normalized_construct": null,
+    "measured_by": "Experiences Questionnaire",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Inappropriate Negotiation Strategies Scale (SINS,Ruedy & Schweitzer, 2010), 11-item Experiences Questionnaire (assessed with the 11-item Experiences Questionnaire,Fresco et al., 2007), 20-item Center for Epidemiological Studies Depression Scale Revised (CESD-R, Eaton,"
+  },
+  {
+    "construct": "perceptual accuracy",
+    "normalized_construct": null,
+    "measured_by": "Temporal judgment task",
+    "population": "undergraduate males and online participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess perceptual abilities, participants completed a temporal judgment task (based on Anicha et al., 2012)."
+  },
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "Stroop task",
+    "population": "undergraduate males and online participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also hypothesized that cognitive control (measured through a Stroop task) would interact with scores on the Non-reactivity facet, and be unrelated to the other facets;"
+  },
+  {
+    "construct": "insight problem solving",
+    "normalized_construct": null,
+    "measured_by": "insight problems",
+    "population": "undergraduate males and online participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After this, participants completed three insight problems (Schooler et al., 1993), followed by a recognition memory test for the DRM task."
+  },
+  {
+    "construct": "non-insight problem solving",
+    "normalized_construct": null,
+    "measured_by": "non-insight problems",
+    "population": "undergraduate males and online participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then completed two non-insight problems (Schooler, Ohlsson, & Brooks, 1993), followed by a second repetition of the ten DRM lists."
+  },
+  {
+    "construct": "ethical decision-making",
+    "normalized_construct": null,
+    "measured_by": "Inappropriate Negotiation Strategies Scale (SINS)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Inappropriate Negotiation Strategies Scale (SINS,Ruedy & Schweitzer, 2010), 11-item Experiences Questionnaire (assessed with the 11-item Experiences Questionnaire,Fresco et al., 2007), 20-item Center for Epidemiological Studies Depression Scale Revised (CESD-R, Eaton,"
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "Perceived Stress Scale (PSS)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, they completed the 16-item Self-reported Meyer, Miller, Metzger, & Borkovec, 1990), and 10item version of the Perceived Stress Scale (10-item version of the Perceived Stress Scale, PSS, Cohen & Williamson, 1988)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiological Studies Depression Scale Revised (CESD-R)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Inappropriate Negotiation Strategies Scale (SINS,Ruedy & Schweitzer, 2010), 11-item Experiences Questionnaire (assessed with the 11-item Experiences Questionnaire,Fresco et al., 2007), 20-item Center for Epidemiological Studies Depression Scale Revised (CESD-R, Eaton,"
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": "undergraduate males and online participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "decentering was negatively related to measures of stress, worry, and depression (i.e., PSS, PSWQ, and CESD-R)."
+  }
+]

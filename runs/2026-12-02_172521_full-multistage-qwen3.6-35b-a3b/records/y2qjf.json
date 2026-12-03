@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Identical Picture test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, younger adults showed better performance than older adults in processing speed (measured by the Identical Picture test, Lindenberger and Baltes, 1994), but showed worse performance than older adults in verbal knowledge (measured by the Spot-A-Word test, Lindenberger and Baltes, 1994) as previously reported."
+  },
+  {
+    "construct": "verbal knowledge",
+    "normalized_construct": null,
+    "measured_by": "Spot-A-Word test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, younger adults showed better performance than older adults in processing speed (measured by the Identical Picture test, Lindenberger and Baltes, 1994), but showed worse performance than older adults in verbal knowledge (measured by the Spot-A-Word test, Lindenberger and Baltes, 1994) as previously reported."
+  },
+  {
+    "construct": "choice performance",
+    "normalized_construct": null,
+    "measured_by": "probabilistic decision-making task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": "F(1,93) = 24.71, p < 0.001, partial η 2 = 0.21",
+    "reliability": null,
+    "justification": "Accuracy of selecting the higher rewarded options was computed as the number of trials in which the participant correctly selected the higher reward option divided by the number of valid trials in each of the three choice pairs."
+  },
+  {
+    "construct": "value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Q-learning model",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": "Mann-Whitney-U = 1805, p < 0.001, r = 0.60",
+    "reliability": null,
+    "justification": "Adult age differences in value sensitivity (β parameter values from the Q-learning model) were examined using Mann-Whitney U test."
+  },
+  {
+    "construct": "learning rates",
+    "normalized_construct": null,
+    "measured_by": "Q-learning model",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": "F(1, 93) = 81.61, p < 0.001, partial η = 0.47",
+    "reliability": null,
+    "justification": "Moreover, the learning rates of gain and loss were submitted to a 2 (age group) × 2 (learning rate) aligned rank transform ANOVA."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "task-related pupil dilations",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": "Kendall's τ = 0.38, p < 0.001",
+    "reliability": null,
+    "justification": "In the choice phase, smaller value differences between the paired choice options elicited larger pupil dilations. This effect may reflect the uncertainty to the value comparison between the two paired choice options."
+  },
+  {
+    "construct": "reward prediction error",
+    "normalized_construct": null,
+    "measured_by": "task-related pupil dilations",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": "Kendall's τ = 0.05, p = 0.63",
+    "reliability": null,
+    "justification": "Lower-than-expected outcomes elicited larger pupil dilations, indicating a surprise due to negative RPE (Lavín et al., 2014;Preuschoff et al., 2011;Van Slooten et al., 2018)."
+  },
+  {
+    "construct": "LC-NE functioning",
+    "normalized_construct": null,
+    "measured_by": "task-related pupil dilations",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In vivo pupillometry has been demonstrated as a non-invasive readout of the LC activity (Joshi et al., 2016;Privitera et al., 2020)."
+  },
+  {
+    "construct": "LC-NE functioning",
+    "normalized_construct": null,
+    "measured_by": "LC-MRI contrast",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": "F(1, 342) = 4.99, p = 0.03, η 2 = 0.01",
+    "reliability": null,
+    "justification": "The LC-MRI contrast may be a window to indicate age-related LC-NE functioning during reward-based learning."
+  },
+  {
+    "construct": "LC structure",
+    "normalized_construct": null,
+    "measured_by": "LC-MRI contrast",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": "F(1, 342) = 4.99, p = 0.03, η 2 = 0.01",
+    "reliability": null,
+    "justification": "Our evidence with the LC-MRI contrast further showed the age-related decline of the LC structure in modulating value representations during reward-based learning."
+  }
+]

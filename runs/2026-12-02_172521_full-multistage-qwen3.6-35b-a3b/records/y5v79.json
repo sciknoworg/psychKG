@@ -1,0 +1,182 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper, we take the first steps toward an integrated theory of subjective value by uniting descriptive theory and dynamic cognitive process models to accommodate preferences as they are expressed in both binary choice and price elicitation procedures."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The price at which a person would buy, sell, or equate each prospect offers another measure of subjective value that may diverge from multi-attribute choice."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The choice model uses choices and their corresponding response times to estimate the cognitive parameters involved in subjective valuation outlined above, including the utility / risk aversion parameter α, the probability weight b, and the discounting rate k."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The price model uses price responses and response times to estimate many of the same cognitive parameters outlined in the choice model (α, k, b, and τ)."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The choice model uses choices and their corresponding response times to estimate the cognitive parameters involved in subjective valuation outlined above, including the utility / risk aversion parameter α, the probability weight b, and the discounting rate k."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The price model uses price responses and response times to estimate many of the same cognitive parameters outlined in the choice model (α, k, b, and τ)."
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The choice model uses choices and their corresponding response times to estimate the cognitive parameters involved in subjective valuation outlined above, including the utility / risk aversion parameter α, the probability weight b, and the discounting rate k."
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The price model uses price responses and response times to estimate many of the same cognitive parameters outlined in the choice model (α, k, b, and τ)."
+  },
+  {
+    "construct": "anchoring",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision-making process begins by anchoring on a start point. This start point is determined by the maximum payoff for a given prospect alongside the weight that this anchor carries in determining the final response."
+  },
+  {
+    "construct": "payoff sensitivity",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While mechanisms like delay discounting and risk aversion are common to both models, our results suggest that anchoring and payoff sensitivity diverged between pricing and choice."
+  },
+  {
+    "construct": "payoff sensitivity",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While mechanisms like delay discounting and risk aversion are common to both models, our results suggest that anchoring and payoff sensitivity diverged between pricing and choice."
+  },
+  {
+    "construct": "choice-price preference reversals",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When comparing preference for each prospect, we find choice-price preference reversals in four of the 22 option pairs in both gains and losses (see Figure 5), somewhat lower than the rates at which these reversals occur in risky-only or intertemporal-only domains (Kvam & Busemeyer, 2020;Kvam et al., 2021;)."
+  },
+  {
+    "construct": "choice-price preference reversals",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When comparing preference for each prospect, we find choice-price preference reversals in four of the 22 option pairs in both gains and losses (see Figure 5), somewhat lower than the rates at which these reversals occur in risky-only or intertemporal-only domains (Kvam & Busemeyer, 2020;Kvam et al., 2021;)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Unlike typical accounts of loss aversion where the subjective value of a loss in a mixed gamble is multiplied by the coefficient λ as a free parameter (Kahneman & Tversky, 1979), we instead compare preferences and prices for the same prospects when they are presented as a pair of gains or a pair of losses."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Unlike typical accounts of loss aversion where the subjective value of a loss in a mixed gamble is multiplied by the coefficient λ as a free parameter (Kahneman & Tversky, 1979), we instead compare preferences and prices for the same prospects when they are presented as a pair of gains or a pair of losses."
+  },
+  {
+    "construct": "endowment effect",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Beyond simple valence, differences in the prices assigned to buying a prospect compared to selling a prospect, referred to as the endowment effect (Thaler, 1980), have commonly been thought of as an example of loss aversion (Kahneman et al., 1991)."
+  },
+  {
+    "construct": "time pressure",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "During Choice trials, participants had 3.5 s to respond."
+  },
+  {
+    "construct": "time pressure",
+    "normalized_construct": null,
+    "measured_by": "price task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "During Buy and Sell trials, participants had 7.5 s to respond."
+  }
+]

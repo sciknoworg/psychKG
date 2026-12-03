@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Running Span task",
+    "population": "community sample (n=127)",
+    "setting": "laboratory task",
+    "statistic": "p=0.0003",
+    "reliability": null,
+    "justification": "Participants completed a Running Span task to assess working memory."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiological Studies Depression Scale (CES-D)",
+    "population": "community sample (n=127)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine whether motivation and pleasure had a unique relationship to learning strategies, beyond depression symptoms, we assessed depression symptoms using the Center for Epidemiological Studies Depression Scale(CES-D; Radloff, 1977)."
+  }
+]

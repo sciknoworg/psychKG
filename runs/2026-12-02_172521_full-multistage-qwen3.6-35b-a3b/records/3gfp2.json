@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "difficulty context",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We operationalized self-efficacy by inducing (statistical) expectations that task performance will be high versus low, learned over the course of a block. In other words, we manipulated difficulty context so that participants performed blocks where either most of trials were relatively easy (easy context, i.e. high self-efficacy), or most were relatively difficult (hard context, i.e. low selfefficacy)."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "vertical visual analogue scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately following the motion direction report, a vertical visual analogue scale appeared identical to that used in Experiment 1. Participants rated their decision confidence on a 50-point 50-100% scale by moving a slider with the up and down arrow keys ( Fig. 1D)."
+  },
+  {
+    "construct": "objective performance",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory (SDT) measure d'",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify objective performance we used the Signal Detection Theory (SDT) measure d' (Green & Swets, 1966). This represents the degree to which people can discriminate between two stimulus classes, S1 and S2 (e.g. left/right) when they make a binary report, R1 or R2."
+  },
+  {
+    "construct": "metacognitive performance",
+    "normalized_construct": null,
+    "measured_by": "m-ratio",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify metacognitive performance we used the measure m-ratio, which reflects the SDToptimality of participants' type 2 (metacognitive) performance. Higher values of m-ratio correspond to better metacognition."
+  }
+]

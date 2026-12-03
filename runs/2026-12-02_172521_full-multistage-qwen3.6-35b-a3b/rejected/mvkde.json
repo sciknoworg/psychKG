@@ -1,0 +1,28 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "self-esteem",
+      "measured_by": "Rosenberg Self-Esteem Scale (SES)",
+      "population": "healthy young people",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "digit span",
+      "measured_by": "digit span task from the WAIS-III",
+      "population": "healthy young people",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

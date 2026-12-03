@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Non-selective superiority bias (NSSB)",
+    "normalized_construct": null,
+    "measured_by": "comparative questions",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Henceforth, this dissertation will refer to these questions as \"comparative questions\". Then, participants repeated this procedure until they finished evaluating all the group members of their group. NSSB is calculated as the average of their answers to the comparative questions."
+  },
+  {
+    "construct": "Non-selective inferiority bias (NSIB)",
+    "normalized_construct": null,
+    "measured_by": "comparative questions",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, participants answered four comparative questions. Characteristics in this study were negative: \"revolting,\" \"yucky,\" \"disgusting\" and \"sickening.\" As previous NSIB research has shown, in negative (e.g., disliked) groups, group member are generally judged as being more negative than the others in the group."
+  },
+  {
+    "construct": "Perceived within-group similarity",
+    "normalized_construct": null,
+    "measured_by": "Perceived within-group similarity question",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": "r= .230, p< 0.05",
+    "reliability": null,
+    "justification": "Perceived within-group similarity question. Participants were also asked \"To what extent are all group members perceived as similar or different from each other?\" using a 5-point Likert scale, ranging from 1 (\"the four group members are very different from each other\") to 5 (\"the four group members are very similar to each other\")."
+  },
+  {
+    "construct": "Perceived group liking",
+    "normalized_construct": null,
+    "measured_by": "Perceived group liking scale",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived group liking scale was ranging from \"like it very much\" to \"dislike it very much\", and perceived group valence was ranging from \"highly appraised as a good group\" to \"highly appraised as a bad group\"."
+  },
+  {
+    "construct": "Perceived group valence",
+    "normalized_construct": null,
+    "measured_by": "Perceived group valence",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived group valence was ranging from \"highly appraised as a good group\" to \"highly appraised as a bad group\"."
+  },
+  {
+    "construct": "Bias magnitude",
+    "normalized_construct": null,
+    "measured_by": "comparative questions",
+    "population": "TAU students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "NSSB is calculated as the average of their answers to the comparative questions."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "social information search",
+    "normalized_construct": null,
+    "measured_by": "Gambling Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To study the effect of group identity, participants could search the decisions of 20 previous participants by clicking on a series of boxes ( Figure 1B); they either all belonged to their in-or outgroup (between-subjects)."
+  },
+  {
+    "construct": "social information search",
+    "normalized_construct": null,
+    "measured_by": "Election Prediction Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants could then sample up to 20 decisions made by other participants on the same trial, after which they had to provide a revised prediction and confidence ( Figure 1D)."
+  },
+  {
+    "construct": "social information use",
+    "normalized_construct": null,
+    "measured_by": "Election Prediction Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Study 4 focused on social information use."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "11-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first rated their prediction (i.e., Democratic or Republican) and then indicated their associated level of confidence using an 11-point scale (low to high; Figure 1C)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "two-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also stated their confidence in their initial prediction (low; high; Figure 1G)."
+  },
+  {
+    "construct": "partisan group identity",
+    "normalized_construct": null,
+    "measured_by": "Topical Social Survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, a Topical Social Survey was used to prime and establish participants' in-or outgroup partisan identity."
+  },
+  {
+    "construct": "partisan group identity",
+    "normalized_construct": null,
+    "measured_by": "Inclusion of Other in the Self scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants were presented with a group of 20 individuals who were either matched (i.e., ingroup) or were diametrically opposed (i.e., outgroup) to their own profile, and had to indicate how strongly they identified with both groups, using the 7-point \"Inclusion of Other in the Self\" scale (Aron et al., 1992)."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "11-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported lower initial confidence levels (higher uncertainty) when predicting the outcomes of high uncertainty states (beta = .15, 95% CI = [.13, .17]). Hence, we used participants' initial confidence level as a measure of the uncertainty in their predictions."
+  }
+]

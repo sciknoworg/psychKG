@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "exploration task",
+    "population": "children, adolescents, and adults (ages 8-27 years, N = 122)",
+    "setting": "child-friendly decision-making task",
+    "statistic": "exploration decreased with increasing age.",
+    "reliability": null,
+    "justification": "Here, using an adapted version of the task introduced in Cockburn et al. (2022) with a large age-continuous developmental sample, we asked how the influence of novelty and uncertainty on exploratory choice changes from middle childhood to early adulthood."
+  },
+  {
+    "construct": "novelty",
+    "normalized_construct": null,
+    "measured_by": "exploration task",
+    "population": "children, adolescents, and adults (ages 8-27 years, N = 122)",
+    "setting": "child-friendly decision-making task",
+    "statistic": "OR = 1.34 [1.28, 1.41]",
+    "reliability": null,
+    "justification": "Stimulus novelty was determined by taking the variance of a different beta distribution, where = the number of times participants had seen the choice option before throughout the entire task + 1 and = 1."
+  },
+  {
+    "construct": "reward uncertainty",
+    "normalized_construct": null,
+    "measured_by": "exploration task",
+    "population": "children, adolescents, and adults (ages 8-27 years, N = 122)",
+    "setting": "child-friendly decision-making task",
+    "statistic": "OR = .89 [.83, .95]",
+    "reliability": null,
+    "justification": "Here, we use novelty to refer to the extent to which choice options have been previously encountered and uncertainty to refer to the variance in the distributions of rewards that they yield."
+  },
+  {
+    "construct": "expected value",
+    "normalized_construct": null,
+    "measured_by": "exploration task",
+    "population": "children, adolescents, and adults (ages 8-27 years, N = 122)",
+    "setting": "child-friendly decision-making task",
+    "statistic": "OR = 3.22 [2.82, 3.67]",
+    "reliability": null,
+    "justification": "Expected value was defined as the mean of the beta distribution specified according to the win and loss history of each choice option (hiding spot) within the block:"
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "surprise memory test",
+    "population": "children, adolescents, and adults (ages 8-27 years, N = 122)",
+    "setting": "surprise memory test",
+    "statistic": "Mean = .25; SE = .01; t(119) = 4.02, p < .001",
+    "reliability": null,
+    "justification": "After the exploration task, participants completed a surprise memory test in which they were shown each of the ten creatures, one at a time, and asked to select its favorite hiding spot from an array of five options."
+  }
+]

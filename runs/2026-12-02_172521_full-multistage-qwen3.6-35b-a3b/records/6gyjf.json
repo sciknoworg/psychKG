@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "response correctness",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice (2AFC) task",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The datasets were selected based on the following criteria: two-alternative forced-choice (2AFC) task design, availability of both RT and confidence data, and constant task difficulty (or stimulus strength) across trials within a single experimental condition (Bang et al., 2019;Rahnev & Fleming, 2019)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Type-2 ROC analysis has been almost exclusively conducted with confidence ratings (or related subjective measures, such as visibility ratings), making it a widely used indicator of metacognitive accuracy (e.g., Maniscalco & Lau, 2012)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "response time (RT)",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "ROC analyses are commonly applied when binary classification responses (hereafter referred to as primary responses) are accompanied by secondary numerical variables, such as confidence, response time (RT), and neural firing rate (e.g., Britten et al., 1992;Peters et al., 2017;Weidemann & Kahana, 2016;Wixted, 2007)."
+  },
+  {
+    "construct": "metacognitive accuracy",
+    "normalized_construct": null,
+    "measured_by": "type-2 ROC analysis",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": "disattenuated Pearson correlation: 0.776",
+    "reliability": null,
+    "justification": "Type-2 ROC analysis has been almost exclusively conducted with confidence ratings (or related subjective measures, such as visibility ratings), making it a widely used indicator of metacognitive accuracy (e.g., Maniscalco & Lau, 2012)."
+  },
+  {
+    "construct": "response correctness",
+    "normalized_construct": null,
+    "measured_by": "mixed logistic regression",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To extend the analyses above, we conducted mixed logistic regression for each dataset to predict trial-by-trial response correctness based on RT and confidence."
+  },
+  {
+    "construct": "response correctness",
+    "normalized_construct": null,
+    "measured_by": "type-2 ROC analysis",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A counterpart to this approach is type-2 ROC analysis, which quantifies the diagnostic power of the secondary variable in discriminating the trial-by-trial correctness of primary responses ( Figure A2; Clarke et al., 1959;Galvin et al., 2003;Maniscalco & Lau, 2012)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "type-2 ROC analysis",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Type-2 ROC analysis has been almost exclusively conducted with confidence ratings (or related subjective measures, such as visibility ratings), making it a widely used indicator of metacognitive accuracy (e.g., Maniscalco & Lau, 2012)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "type-2 ROC analysis",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To the best of our knowledge, this study is the first to leverage type-2 ROC analysis to characterize the interrelations among RT, confidence, and response correctness."
+  },
+  {
+    "construct": "metacognitive accuracy",
+    "normalized_construct": null,
+    "measured_by": "meta-SDT model",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": "meta-d′confidence (M = 0.94, SE = 0.032), meta-d′RT (M = 0.62, SE = 0.028)",
+    "reliability": "split-half reliability of 0.602, split-half reliability of 0.741",
+    "justification": "For each dataset, we first constructed confidence-based ROCs for individuals and analyzed them using a meta-SDT model (Maniscalco & Lau, 2012). This model provides d′-an index of primary response accuracy-and meta-d′-an index that quantifies the diagnostic value of the secondary variable (confidence in this case) regarding primary response correctness."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice (2AFC) task",
+    "population": "539 individuals",
+    "setting": "perceptual decision-making datasets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted type-2 ROC analyses on datasets of perceptual decision-making selected from the Confidence Database (Rahnev et al., 2020). The datasets were selected based on the following criteria: two-alternative forced-choice (2AFC) task design, availability of both RT and confidence data, and constant task difficulty (or stimulus strength) across trials within a single experimental condition (Bang et al., 2019;Rahnev & Fleming, 2019)."
+  }
+]

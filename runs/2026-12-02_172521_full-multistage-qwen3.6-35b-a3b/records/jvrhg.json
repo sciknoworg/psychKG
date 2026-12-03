@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "prescription of optimism",
+    "normalized_construct": null,
+    "measured_by": "original wording",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual computer terminals",
+    "statistic": "M = 0.37, SD = 0.60",
+    "reliability": null,
+    "justification": "Half of the participants always saw prescription questions that used the original wording from Armor et al. (2008): Under the circumstances described in this story, would it be best for [Lisa] what is the ideal prediction for [Lisa] to make? In the light of the situation that she is in, it would be best to be:"
+  },
+  {
+    "construct": "likelihood estimation",
+    "normalized_construct": null,
+    "measured_by": "estimation wording",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual computer terminals",
+    "statistic": "M = -0.23, SD = 0.48",
+    "reliability": null,
+    "justification": "The other half of the participants saw prescription questions that used the new \"estimation wording,\" focusing more on likelihood estimates: wording omitted the positively-valence terms \"best\" and \"ideal\" that were in the original wording (both here and in Armor et al., 2008)."
+  }
+]

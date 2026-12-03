@@ -15,7 +15,11 @@ domain:
   description: psychological constructs and the instruments used to measure them
   record_schema: kgextract.schemas.psychology:PsychMeasurementRecord
   system_prompt: prompts/psychkg/system.txt
-  user_prompt: prompts/psychkg/user.txt
+  user_prompt: prompts/psychkg/user.txt          # single_pass mode
+  stage_prompts:                                 # multi_stage mode (one per call)
+    entities: prompts/psychkg/stages/entities.txt
+    relations: prompts/psychkg/stages/relations.txt
+    evidence: prompts/psychkg/stages/evidence.txt
 
 # ----------------------------------------------------------------- paths ---
 paths:
@@ -50,9 +54,51 @@ llm:
 #   device_map: auto
 #   torch_dtype: bfloat16
 
+# ------------------------------------------------------------ extraction ---
+# single_pass  one call per paper returns complete records (default)
+# multi_stage  three calls per paper: 1) entities  2) relations + context
+#              3) verbatim evidence per relation. Same validation afterwards.
+extraction:
+  mode: single_pass
+
+# ------------------------------------------------------------- retrieval ---
+# RAG: instead of the whole paper, pass the chunks that best match the queries
+# below, each labelled [chunk_id | section]. Works with both extraction modes.
+# Accepted records then carry the chunk_id their justification came from.
+retrieval:
+  enabled: false
+  index_dir: data/processed/index   # one BM25 index per paper, rebuilt when the paper changes
+  chunk_chars: 1200             # target chunk size (split on sentence boundaries)
+  chunk_overlap: 150            # characters shared by neighbouring chunks
+  top_k: 8                      # chunks per query
+  max_chunks: 40                # chunks in the prompt at most
+  max_context_chars: 24000      # prompt budget for chunk text (~6k tokens); 32000 finds ~3 points more
+  include_abstract: true        # always pass the abstract
+  # retrieved chunks under Method-like headings get a small bonus
+  section_pattern: "method|measure|material|procedure|participant|instrument|questionnaire|task|design|stimul|apparatus|assessment|variables|scale|survey|study \\d|experiment \\d"
+  section_boost: 0.02
+  queries:                      # one ranking per query, merged by reciprocal rank fusion
+    # what a record needs: sample, setting, reliability, statistics
+    - participants sample recruited students adults age gender
+    - measures questionnaire scale inventory items rated Likert
+    - construct assessed measured using task paradigm procedure
+    - Cronbach alpha omega reliability internal consistency test-retest
+    - results correlation regression effect size mean SD
+    - online survey laboratory experiment administered
+    # phrased like the measurement sentences that become justifications
+    - was measured with the scale
+    - participants completed the questionnaire
+    - was assessed using the test
+    - participants rated on a point scale from to
+    - task in which participants were asked to indicate
+    - items such as example item
+    - we measured
+    - self-report measure of
+    - subscale score computed averaging items
+
 # ---------------------------------------------------------------- prompt ---
 prompt:
-  max_paper_chars: 130000       # paper text beyond this is cut (logged per paper)
+  max_paper_chars: 130000       # paper text beyond this is cut (logged per paper); not used with retrieval
   include_tables: true          # table/figure captions and cell text
   include_back_matter: true     # appendices etc. (never the reference list)
 

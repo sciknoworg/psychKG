@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "younger and older adults",
+    "setting": "fMRI session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants undergoing fMRI first completed an iterated trust game task in the role of 'investor', modified from prior work 2 with three different 'investees'--a close friend, a stranger (i.e., confederate) or a computer (i.e., non-social control condition)."
+  },
+  {
+    "construct": "shared reward processing",
+    "normalized_construct": null,
+    "measured_by": "Shared Reward Task",
+    "population": "younger and older adults",
+    "setting": "fMRI session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also performed a second task--a card guessing game for shared monetary outcomes (cf. 1 )--with three partners: the same close friend that accompanied them to the experimental session from the trust game, the same confederate, and the computer."
+  },
+  {
+    "construct": "perceptions of and responses to (un)fair offers",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "younger and older adults",
+    "setting": "fMRI session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Last, we administered an iterated Ultimatum Game task in order to assess perceptions of and responses to (un)fair offers from others."
+  },
+  {
+    "construct": "cognitive status",
+    "normalized_construct": null,
+    "measured_by": "Telephone Interview for Cognitive Status",
+    "population": "older adults",
+    "setting": "in-person appointment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Older adults were screened to rule out dementia using the Telephone Interview for Cognitive Status, with a score under 30 meeting exclusion criteria 20 ."
+  },
+  {
+    "construct": "functional activities",
+    "normalized_construct": null,
+    "measured_by": "Functional Activities Questionnaire (FAQ)",
+    "population": "older adults",
+    "setting": "in-person appointment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the first appointment, older participants completed a brief neuropsychological test battery including the Functional Activities Questionnaire (FAQ) for exclusion purposes (FAQ > 9)."
+  }
+]

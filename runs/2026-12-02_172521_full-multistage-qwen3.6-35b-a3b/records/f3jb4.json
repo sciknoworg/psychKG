@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "compensation",
+    "normalized_construct": null,
+    "measured_by": "101-point slider scale from $0 to $100",
+    "population": "workers from Prolific",
+    "setting": "imagined scenario",
+    "statistic": "M = $33, SD = $14\" (AI), \"M = $47, SD = $8.5\" (No AI), t(301) = -10.70, p < .001, d = -1.23",
+    "reliability": null,
+    "justification": "Participants determined their hypothetical compensation for the graphic designer on a 101-point slider scale from $0 to $100 with $1 increments (and the slider button initially anchored at $0)."
+  },
+  {
+    "construct": "compensation",
+    "normalized_construct": null,
+    "measured_by": "51-point slider scale from $0 to $50",
+    "population": "workers from Prolific",
+    "setting": "imagined scenario",
+    "statistic": "M = $15, SD = $12\" (AI), \"M = $27, SD = $13\" (No AI), t(396) = 6.91, p < .001",
+    "reliability": null,
+    "justification": "Participants then answered the dependent measure of the study: \"What amount would you give the designer as a bonus?\" (followed by a 51-point slider scale from $0 to $50 in $1 increments with the slider button anchored at $0)."
+  },
+  {
+    "construct": "compensation",
+    "normalized_construct": null,
+    "measured_by": "slider scale from $0 to $150",
+    "population": "workers from Prolific",
+    "setting": "imagined scenario",
+    "statistic": "M = $76.10, SD = $27.48\" (AI), \"M = $95.71, SD = $27.31\" (No AI), t(394) = 5.03, p < .001",
+    "reliability": null,
+    "justification": "Finally, participants chose a bonus for the worker on a different scale ($50 to $150, rather than $0 to $50)."
+  },
+  {
+    "construct": "compensation",
+    "normalized_construct": null,
+    "measured_by": "ternary choice measure",
+    "population": "workers from Prolific",
+    "setting": "imagined scenario",
+    "statistic": "χ 2 (1) = 23.81, p < .001",
+    "reliability": null,
+    "justification": "Based on the abstract information alone, then, participants answered the dependent measure with three choices: \"Assuming that the current level of productivity [driven by the AI tools (this phrase was added only in the AI condition)] can be sustained next year, would you adjust the compensation for the [full-time / part-time] employees? That is, would you increase or decrease the compensation, or keep it the same? (Decrease the compensation / Keep the compensation the same / Increase the compensation).\""
+  },
+  {
+    "construct": "compensation",
+    "normalized_construct": null,
+    "measured_by": "numeric entry",
+    "population": "workers from Prolific",
+    "setting": "real monetary compensation",
+    "statistic": "M = $0.35, SD = $0.21\" (AI), \"M = $0.65, SD = $0.21\" (No AI), t(139) = -8.74, p < .001",
+    "reliability": null,
+    "justification": "After reviewing the four social media posts by four workers, each manager decided the amount of bonus to give to each worker by entering a number between 0 and 100 (representing $1.00 or 100 cents) in each of four text boxes (\"Bonus for Worker 1: ___; Bonus for Worker 2: ___; [and so on]\")."
+  },
+  {
+    "construct": "credit deservingness",
+    "normalized_construct": null,
+    "measured_by": "three items measuring the extent to which participants thought workers deserved credit for their work",
+    "population": "workers from Prolific",
+    "setting": "imagined scenario",
+    "statistic": "a × b = -6.33, SE = 1.22, 95% CI = [-8.81, -4.05], p < .001",
+    "reliability": "α = 0.94, average inter-item correlation = 0.85",
+    "justification": "After participants answered the dependent measure-their choice of the hypothetical payment amount for the designer-they answered three questions measuring the extent to which they thought the designer deserved credit for their work (credit deservingness):"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Negative and Positive Affect",
+    "population": "U.S. adults",
+    "setting": "self-report survey and daily diaries",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Negative and Positive Affect. Participants rated their current affective experience for five specific positively valenced (relief, amusement, affection, happiness, and interest) and six negatively valenced (disgust, sadness, fear, guilt, distress, and anger) emotion words on a likert scale (1 = \"None\" to 7 = \"Strong;\" Coifman et al., 2016). We created separate aggregate scores to index negative and positive emotions."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "Negative and Positive Affect",
+    "population": "U.S. adults",
+    "setting": "self-report survey and daily diaries",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Negative and Positive Affect. Participants rated their current affective experience for five specific positively valenced (relief, amusement, affection, happiness, and interest) and six negatively valenced (disgust, sadness, fear, guilt, distress, and anger) emotion words on a likert scale (1 = \"None\" to 7 = \"Strong;\" Coifman et al., 2016). We created separate aggregate scores to index negative and positive emotions."
+  },
+  {
+    "construct": "math anxiety",
+    "normalized_construct": null,
+    "measured_by": "Math Anxiety",
+    "population": "U.S. adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Math Anxiety. Participants rated their overall math anxiety (Ashcraft, 2002) and math anxiety about specific types of numbers--whole numbers, fractions, percentages and whole number frequencies--for five items on a scale ranging from 1 = \"Not anxious\" to 10 = \"Very anxious.\" We calculated an average math anxiety score across items."
+  },
+  {
+    "construct": "math attitudes",
+    "normalized_construct": null,
+    "measured_by": "Math Attitudes Questionnaire",
+    "population": "U.S. adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Math Attitudes Questionnaire. Participants answered 20 questions pertaining to their attitudes about math in general as well as their specific attitudes about whole numbers, fractions, and percentages. This math attitudes questionnaire involves subscales for perceived ability, preferences, frequency of use, and importance. We calculated an average math attitude score across items."
+  },
+  {
+    "construct": "math skills",
+    "normalized_construct": null,
+    "measured_by": "number line estimation tasks",
+    "population": "U.S. adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Math Skills. Math skills were measured with number line estimation tasks for fractions, whole number frequencies, and percentages. In three blocks separated by type of number, participants made estimates for one fraction at a time (0-5 range; Siegler et al., 2011), one whole number frequency at a time (0 out of 100 to 100 out of 100 range), or one percentage at a time (0% to 5% range)."
+  },
+  {
+    "construct": "whole number bias errors",
+    "normalized_construct": null,
+    "measured_by": "Strategy reports",
+    "population": "U.S. adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Strategy Reports and Coding. In addition to response choice, we collected strategy reports that would indicate WNB errors. Participants provided immediate retrospective strategy reports for each of the four decisionmaking problems (one at baseline, three post-intervention) by explaining their responses in a text box in response to the prompt, Please describe in as much detail as possible how you made your decision about… The coding scheme included three codes to assess instances of WNB error: numerator, denominator, and larger numbers (see Appendix F for the full list of codes and descriptions)."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition",
+    "population": "U.S. adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Need for Cognition. This scale consists of the average of six items assessing the extent to which people enjoy engaging in the process of thinking (Cacioppo & Petty, 1982;Coelho et al., 2018), given that computing and comparing ratios is cognitively demanding."
+  },
+  {
+    "construct": "health literacy",
+    "normalized_construct": null,
+    "measured_by": "Health Literacy",
+    "population": "U.S. adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Health Literacy. The health literacy measure (Chew et al., 2008) included three items (i.e., confidence in filling out medical forms on own, have someone help read health materials, or have problems learning about a medical condition because of a difficulty understanding written materials)."
+  },
+  {
+    "construct": "risk perceptions",
+    "normalized_construct": null,
+    "measured_by": "Risk Perceptions",
+    "population": "U.S. adults",
+    "setting": "self-report survey and daily diaries",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk Perceptions. Risk perceptions (adapted from Klein & Ferrer, 2018) were assessed as the perceived likelihood that oneself and close others would be infected with COVID-19 in the next year. Items assessing risk perceptions for oneself assessed absolute cognitive (\"Overall, how likely is it that you will be infected with COVID-19 in the next year?\"; 1 = \"not at all likely\" to 5 = \"extremely likely;\" 6 = \"do not know\"), comparative (\"Overall, how do you think your chance of being infected with COVID-19 in the next year compares to other women or men of your age in the United States?\"; 1 = \"much less likely\" to 5 = \"much more likely;\" 6 = \"do not know\"), and experiential risk (\"I feel very vulnerable to being infected with COVID-19 in the next year\"; 1 = \"strongly disagree\" to 5 = \"strongly agree;\" 6 = \"do not know\")."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "COVID-19 Worry",
+    "population": "U.S. adults",
+    "setting": "self-report survey and daily diaries",
+    "statistic": null,
+    "reliability": null,
+    "justification": "COVID-19 Worry. Worry (adapted from Taber et al., 2019 andWeinstein et al., 2007) was assessed as the extent of worry that oneself and close others would be infected with COVID-19. Worry for oneself was assessed with two items: \"How much do you worry about being infected with COVID-19?,\" and \"How anxious are you about being infected with COVID-19?\" (1 = \"not at all\" to 4 = \"a lot;\")."
+  },
+  {
+    "construct": "preventive health behaviors",
+    "normalized_construct": null,
+    "measured_by": "Preventive Health Behaviors",
+    "population": "U.S. adults",
+    "setting": "daily diaries",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Preventive Health Behaviors. Participants reported the frequency of 13 behaviors (e.g., social distancing, hand washing, wearing masks, avoiding group activities; Appendix G) recommended broadly by public health experts and agencies (e.g., CDC). We summed the number of recommended behaviors participants reported engaging in at each diary signal so that each participant had a daily score of behaviors, 0-13."
+  },
+  {
+    "construct": "objective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin numeracy scale",
+    "population": "U.S. adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "accuracy on an objective numeracy question (Berlin numeracy scale), X 2 (1) = 95.44, p < .0001, and accuracy on the baseline health decision-making question, X 2 (1) = 45.75, p < .0001."
+  }
+]

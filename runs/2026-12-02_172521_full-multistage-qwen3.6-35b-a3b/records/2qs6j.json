@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "invigoration",
+    "normalized_construct": null,
+    "measured_by": "effort allocation task",
+    "population": "81 individuals (47 women)",
+    "setting": "laboratory task",
+    "statistic": "b = -0.05, t(76) = -0.01, p = .989",
+    "reliability": null,
+    "justification": "Invigoration was estimated with the slope of the transition between relative frequency of button presses during a rest segment and their initial plateau during the following work segment (MATLAB findpeaks function)."
+  },
+  {
+    "construct": "effort maintenance",
+    "normalized_construct": null,
+    "measured_by": "effort allocation task",
+    "population": "81 individuals (47 women)",
+    "setting": "laboratory task",
+    "statistic": "b = -9.92, t(76) = -3.02, p = .003",
+    "reliability": null,
+    "justification": "Effort maintenance was the average frequency of button presses during a trial capturing how much effort participants produce over time."
+  },
+  {
+    "construct": "subjective wanting",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scales",
+    "population": "81 individuals (47 women)",
+    "setting": "laboratory task",
+    "statistic": "b = -9.62, t(76) = -2.64, p = .010",
+    "reliability": null,
+    "justification": "Participants were presented sequentially with two visual analogue scales inquiring about exertion and wanting of the reward at stake after every effort phase of each of the 48 trials comprised in the task."
+  },
+  {
+    "construct": "subjective exertion",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scales",
+    "population": "81 individuals (47 women)",
+    "setting": "laboratory task",
+    "statistic": "b = -7.95, t(76) = -1.82, p = .073",
+    "reliability": null,
+    "justification": "Participants were presented sequentially with two visual analogue scales inquiring about exertion and wanting of the reward at stake after every effort phase of each of the 48 trials comprised in the task."
+  },
+  {
+    "construct": "behavioral inhibition system (BIS)",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS scale",
+    "population": "81 individuals (47 women)",
+    "setting": "questionnaire",
+    "statistic": "t(79) = 2.14, p = .035",
+    "reliability": null,
+    "justification": "We used the German version of the BIS/BAS scale 21 , originally developed by Carver and White 19 . The BIS/BAS scale measures two motivational systems: the behavioral inhibition system (BIS), which corresponds to motivation to avoid aversive outcomes, and the behavioral activation system (BAS), which describes motivation to approach goal-oriented outcomes."
+  },
+  {
+    "construct": "behavioral activation system (BAS)",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS scale",
+    "population": "81 individuals (47 women)",
+    "setting": "questionnaire",
+    "statistic": "t(79) = 1.66, p = .101",
+    "reliability": null,
+    "justification": "We used the German version of the BIS/BAS scale 21 , originally developed by Carver and White 19 . The BIS/BAS scale measures two motivational systems: the behavioral inhibition system (BIS), which corresponds to motivation to avoid aversive outcomes, and the behavioral activation system (BAS), which describes motivation to approach goal-oriented outcomes."
+  },
+  {
+    "construct": "BAS Drive",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS scale",
+    "population": "81 individuals (47 women)",
+    "setting": "questionnaire",
+    "statistic": "t(79) = 2.41, p = .018",
+    "reliability": null,
+    "justification": "BAS Drive measures the motivation to pursuit desired goals, e.g., 'I go out of my way to get things I want'."
+  },
+  {
+    "construct": "BAS Fun Seeking",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS scale",
+    "population": "81 individuals (47 women)",
+    "setting": "questionnaire",
+    "statistic": "t(79) = -0.13, p = .894",
+    "reliability": null,
+    "justification": "BAS Fun Seeking comprises items that measure the motivation to approach new rewards spontaneously, e.g., 'I crave excitement and new sensations'."
+  },
+  {
+    "construct": "BAS Reward Responsiveness",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS scale",
+    "population": "81 individuals (47 women)",
+    "setting": "questionnaire",
+    "statistic": "t(79) = 1.55, p = .126",
+    "reliability": null,
+    "justification": "BAS Reward Responsiveness focuses on positive responses to pleasant reinforcers, e.g., 'When I'm doing well at something, I love to keep at it'."
+  },
+  {
+    "construct": "instrumental physical effort",
+    "normalized_construct": null,
+    "measured_by": "effort allocation task",
+    "population": "81 individuals (47 women)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we investigated sex differences in instrumental physical effort in humans using an effort allocation task, which captured the motivational phases invigoration and effort maintenance."
+  }
+]

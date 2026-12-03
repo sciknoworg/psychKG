@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "frame preferences",
+    "normalized_construct": null,
+    "measured_by": "Frame Selection Task (FST)",
+    "population": "141 adults from Amazon Mechanical Turk and 119 undergraduate students",
+    "setting": null,
+    "statistic": "M = 59%, t(114) = 5.98, p < 0.001, Cohen's d = 0.56",
+    "reliability": null,
+    "justification": "In order to investigate individuals' preference for making choices in either a gain or loss frame, we designed a new paradigm, the Frame Selection Task (FST)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Frame Selection Task (FST)",
+    "population": "141 adults from Amazon Mechanical Turk and 119 undergraduate students",
+    "setting": null,
+    "statistic": "M = 13%, t(114) = 7.77 p < 0.001, Cohen's d = 0.59",
+    "reliability": null,
+    "justification": "To examine the relationship between risk and frame preferences, we measured risk preference by solely analyzing risky choices made in the initial phase of the study."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "General Risk Propensity Scale (GRiPS)",
+    "population": "141 adults from Amazon Mechanical Turk and 119 undergraduate students",
+    "setting": "questionnaire",
+    "statistic": "r = 0.05, p = 0.62",
+    "reliability": null,
+    "justification": "At the end of the Frame Selection Phase, participants completed the General Risk Propensity Scale (GRiPS) (Zhang et al., 2019), an eight-question questionnaire, to assess their general risk propensity."
+  }
+]

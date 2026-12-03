@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.5
+    },
+    "record": {
+      "construct": "psychological distance",
+      "normalized_construct": null,
+      "measured_by": "Visual analog scale (VAS)",
+      "population": "Project Implicit's participant pool",
+      "setting": "online",
+      "statistic": "F(1, 116) = 264.70, p < .001, η 2 p = .70",
+      "reliability": null,
+      "justification": "They indicated their answers using a visual analog scale (VAS) that ranged from 0 to 100, and responses were recoded such that larger numbers indicated a stronger association with Slow or Far than with Fast or Near."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.5
+    },
+    "record": {
+      "construct": "speed",
+      "normalized_construct": null,
+      "measured_by": "Visual analog scale (VAS)",
+      "population": "Project Implicit's participant pool",
+      "setting": "online",
+      "statistic": "F(1, 127) = 9.14, p = . 003, η 2 p = .07",
+      "reliability": null,
+      "justification": "They indicated their answers using a visual analog scale (VAS) that ranged from 0 to 100, and responses were recoded such that larger numbers indicated a stronger association with Slow or Far than with Fast or Near."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.1
+    },
+    "record": {
+      "construct": "construal level",
+      "normalized_construct": null,
+      "measured_by": "Visual analog scale (VAS)",
+      "population": "Project Implicit's participant pool",
+      "setting": "online",
+      "statistic": "F(1, 226) = 11.21, p < .001, η 2 p = . 047",
+      "reliability": null,
+      "justification": "They indicated their answers using a visual analog scale ranging from Slow to Fast (we randomly assigned one of the concepts to the left side of the VAS and the other to the right, with the label Equal Association in the center)."
+    }
+  }
+]

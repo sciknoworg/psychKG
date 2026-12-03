@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "imagery vividness",
+    "normalized_construct": null,
+    "measured_by": "Vividness of Visual Imagery Questionnaire (VVIQ)",
+    "population": "general population",
+    "setting": "online",
+    "statistic": "b = 0.317, p = 0.233",
+    "reliability": null,
+    "justification": "Prior to the start of the main task, participants filled out the Vividness of Visual Imagery Questionnaire (VVIQ 71,72 ). The VVIQ measures people's general imagery vividness and also serves the purpose of clearly explaining the concept of mental imagery and the imagery vividness scale."
+  },
+  {
+    "construct": "imagery vividness",
+    "normalized_construct": null,
+    "measured_by": "within-task vividness ratings",
+    "population": "general population",
+    "setting": "online",
+    "statistic": "r = -0.2, p = 0.0007",
+    "reliability": null,
+    "justification": "We decided to use the mean vividness rating on the non-critical trials as a measure of participants' imagery vividness instead of the VVIQ because previous studies found that within-task measures were more predictive of task effects 35,45,[76][77][78][79] ."
+  },
+  {
+    "construct": "detection sensitivity",
+    "normalized_construct": null,
+    "measured_by": "forced-choice discrimination task",
+    "population": "general population",
+    "setting": "online",
+    "statistic": "d' M = 2.1, SD = 0.73",
+    "reliability": null,
+    "justification": "Therefore, after the main experiment participants performed a standard forced-choice discrimination task on the left and right-tilted gratings presented at the same contrast in the same dynamic noise schema for 40 trials."
+  },
+  {
+    "construct": "perceptual reality monitoring",
+    "normalized_construct": null,
+    "measured_by": "reality judgment question",
+    "population": "general population",
+    "setting": "online",
+    "statistic": "OR = 0.423, β = 0.860, SE = 0.279, p = 0.002",
+    "reliability": null,
+    "justification": "Participants' answers to this last question provided a direct, unbiased test of perceptual reality monitoring, in the absence of expectations or prior instructions that external stimuli might be presented."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "five-point confidence scale",
+    "population": "general population",
+    "setting": "online",
+    "statistic": "t(1) = 0.020, p = 0.984",
+    "reliability": null,
+    "justification": "After this, they were asked to rate their confidence in this decision on a five-point scale."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "positive recency",
+    "normalized_construct": null,
+    "measured_by": "field data from a casino",
+    "population": "6,625 baccarat gamblers",
+    "setting": "land-based casino",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To the best of our knowledge, no study has quantitatively examined baccarat gamblers' tendencies toward positive/negative recency for outcomes by directly analyzing their betting data."
+  },
+  {
+    "construct": "negative recency",
+    "normalized_construct": null,
+    "measured_by": "field data from a casino",
+    "population": "6,625 baccarat gamblers",
+    "setting": "land-based casino",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To the best of our knowledge, no study has quantitatively examined baccarat gamblers' tendencies toward positive/negative recency for outcomes by directly analyzing their betting data."
+  },
+  {
+    "construct": "gambler's fallacy",
+    "normalized_construct": null,
+    "measured_by": "field data from a casino",
+    "population": "6,625 baccarat gamblers",
+    "setting": "land-based casino",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we provide the first quantitative evidence for baccarat gamblers' tendency to bet with the trend rather than against it, using large-sized field data from a land-based casino."
+  },
+  {
+    "construct": "hot hand fallacy",
+    "normalized_construct": null,
+    "measured_by": "field data from a casino",
+    "population": "6,625 baccarat gamblers",
+    "setting": "land-based casino",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In baccarat, while the presence of the hot hand fallacy was partially supported by field data showing that baccarat gamblers in a casino tend to take riskier bets after consecutive wins (Abe et al., 2021), positive/negative recency for game outcomes (i.e., player wins, banker wins, and ties) has yet to be studied quantitatively."
+  },
+  {
+    "construct": "hot outcome fallacy",
+    "normalized_construct": null,
+    "measured_by": "field data from a casino",
+    "population": "6,625 baccarat gamblers",
+    "setting": "land-based casino",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Analysis 2 indicated that the finding from Analysis 1 cannot be attributed to the hot outcome fallacy by showing no systematic relationship between the likelihood of betting with the trend and the streak length once a streak was interrupted, highlighting the importance of consecutiveness over frequency."
+  },
+  {
+    "construct": "trend-following strategy",
+    "normalized_construct": null,
+    "measured_by": "field data from a casino",
+    "population": "6,625 baccarat gamblers",
+    "setting": "land-based casino",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The present study is the first to quantitatively analyze baccarat gamblers' adherence to the following trend strategy and their underlying beliefs about future outcomes via real casino data."
+  }
+]

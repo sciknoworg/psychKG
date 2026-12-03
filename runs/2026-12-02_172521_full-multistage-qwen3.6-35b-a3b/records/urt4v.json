@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "card game",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The present work explores how learners put two \"imperfect\" heads together to make utility-maximizing decisions. Participants played a simple card game analogous to the grocery line example above."
+  },
+  {
+    "construct": "advice-taking",
+    "normalized_construct": null,
+    "measured_by": "card game",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before making this decision, participants received advice from an advisor who saw some subset of the cards and recommended to \"stay\" or \"switch\"."
+  },
+  {
+    "construct": "mental-state reasoning",
+    "normalized_construct": null,
+    "measured_by": "Likelihood Estimation task",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a Likelihood Estimation task twice, before and after the main card game (Figure 4a). On each trial (8 trials total, randomized across all card values), participants saw the card game from Alice's perspective, with only the \"hidden\" card visible, and answered the question: \"What are the chances that Alice will say 'switch' ?\"."
+  }
+]

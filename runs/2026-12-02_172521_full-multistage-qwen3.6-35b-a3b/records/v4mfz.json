@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Label alignment",
+    "normalized_construct": null,
+    "measured_by": "\"Would you consider this content to be [term]?\" task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants were presented with text descriptions of 20 different kinds of content (each on its own page and in random order), and asked whether they would consider each piece of content to be [term]."
+  },
+  {
+    "construct": "Anticipated belief reduction",
+    "normalized_construct": null,
+    "measured_by": "\"If you saw an image or video online that was labeled <term>, to what extent would the label make you less likely to think that the events shown in the image/video actually occurred?\" 7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants randomly assigned to a term were first asked \"If you saw an image or video online that was labeled <term>, to what extent would the label make you less likely to think that the events shown in the image/video actually occurred?\" (Likert scale: 1 -I would definitely NOT think the events occurred to 7 -No effect on what I think about whether the event occurred), where [term] was the term from Table 1 to which the participant was randomly assigned."
+  },
+  {
+    "construct": "Subjective feelings toward content and poster",
+    "normalized_construct": null,
+    "measured_by": "\"How would it make you feel about the image/video?\" and \"How would it make you feel about the person/account who posted the image/video?\" 7-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants were asked two questions about how that label would make them feel about the image/video and about the person/account posting the content (Likert scale: 1 -Very negative … 4 -Neutral … 7 -Very positive)."
+  },
+  {
+    "construct": "Digital literacy",
+    "normalized_construct": null,
+    "measured_by": "Five multiple choice questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first completed two trivial attention screeners, demographics, and measures of digital literacy (five multiple choice questions; scored as number of correct answers) [16, 34] and familiarity with generative AI (two seven-point Likert scales asking about how much the participant has heard/read about, and used, generative AI)."
+  },
+  {
+    "construct": "Familiarity with generative AI",
+    "normalized_construct": null,
+    "measured_by": "Two seven-point Likert scales for familiarity with generative AI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first completed two trivial attention screeners, demographics, and measures of digital literacy (five multiple choice questions; scored as number of correct answers) [16, 34] and familiarity with generative AI (two seven-point Likert scales asking about how much the participant has heard/read about, and used, generative AI)."
+  },
+  {
+    "construct": "Perceived human involvement",
+    "normalized_construct": null,
+    "measured_by": "\"How much was a human involved in the creation of this content?\" 7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We note that another set of participants were not assigned a labeling term, and instead were asked: \"How much was a human involved in the creation of this content?\" (Likert scale: 1 -No human involvement whatsoever, to 7 -Completely human created) and \"How much was AI involved in the creation of this content?\" (1 -No AI involvement whatsoever, to 7 -Completely AI created)."
+  },
+  {
+    "construct": "Perceived AI involvement",
+    "normalized_construct": null,
+    "measured_by": "\"How much was AI involved in the creation of this content?\" 7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We note that another set of participants were not assigned a labeling term, and instead were asked: \"How much was a human involved in the creation of this content?\" (Likert scale: 1 -No human involvement whatsoever, to 7 -Completely human created) and \"How much was AI involved in the creation of this content?\" (1 -No AI involvement whatsoever, to 7 -Completely AI created)."
+  }
+]

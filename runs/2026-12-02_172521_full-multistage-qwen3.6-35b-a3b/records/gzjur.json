@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "zero-shot learning",
+    "normalized_construct": null,
+    "measured_by": "spatial task",
+    "population": "12 subjects (mean age = 21.08 years, SD = 2.47; 5 males, 7 females)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, there was no evidence to support an association between optimality on novel post-switch trials and task domain (results from chi-squared test for association: 2 (1) = 0.12, = .731), indicating that the ability to learn immediately how to act was general and not tied to any individual task. That is, our participants spontaneously generalised learned subgoal-goal associations to produce entirely novel and optimal sequences of behaviour, an observation which we refer to as zero-shot learning."
+  },
+  {
+    "construct": "zero-shot learning",
+    "normalized_construct": null,
+    "measured_by": "procedural task",
+    "population": "12 subjects (mean age = 21.08 years, SD = 2.47; 5 males, 7 females)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, there was no evidence to support an association between optimality on novel post-switch trials and task domain (results from chi-squared test for association: 2 (1) = 0.12, = .731), indicating that the ability to learn immediately how to act was general and not tied to any individual task. That is, our participants spontaneously generalised learned subgoal-goal associations to produce entirely novel and optimal sequences of behaviour, an observation which we refer to as zero-shot learning."
+  },
+  {
+    "construct": "hierarchical organisation of behaviour",
+    "normalized_construct": null,
+    "measured_by": "spatial task",
+    "population": "12 subjects (mean age = 21.08 years, SD = 2.47; 5 males, 7 females)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To formally verify that this zero-shot learning of novel behaviours is indeed evidence of a hierarchical system that included both sequencing and abstraction, we used computational modelling to explore the necessary cognitive components of this learning process. We found that we could only replicate zero-shot learning with a system that (1) organised behaviour hierarchically by sequencing lower-level parts to provide higher-level representations of ordered elements, (2) made use of relational high-level representations of action by abstracting over lower-level sequences, (3) abstracted learning about these relational representations over multiple states, and (4) directed exploration at appropriate hierarchical levels."
+  },
+  {
+    "construct": "hierarchical organisation of behaviour",
+    "normalized_construct": null,
+    "measured_by": "procedural task",
+    "population": "12 subjects (mean age = 21.08 years, SD = 2.47; 5 males, 7 females)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To formally verify that this zero-shot learning of novel behaviours is indeed evidence of a hierarchical system that included both sequencing and abstraction, we used computational modelling to explore the necessary cognitive components of this learning process. We found that we could only replicate zero-shot learning with a system that (1) organised behaviour hierarchically by sequencing lower-level parts to provide higher-level representations of ordered elements, (2) made use of relational high-level representations of action by abstracting over lower-level sequences, (3) abstracted learning about these relational representations over multiple states, and (4) directed exploration at appropriate hierarchical levels."
+  }
+]

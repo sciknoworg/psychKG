@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "social information use",
+    "normalized_construct": null,
+    "measured_by": "3D immersive-reality collective foraging paradigm",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We designed a 3D immersive-reality collective foraging paradigm to obtain fine-grained visual and spatial data from interacting groups and developed computational Social Hidden Markov Decision models to extract and understand strategic choices from naturalistic behavior."
+  },
+  {
+    "construct": "scrounging",
+    "normalized_construct": null,
+    "measured_by": "3D immersive-reality collective foraging paradigm",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": "0.44 [0.37,0.50], ER > 100 (group incentives); 0.48 [0.42,0.54], ER > 100 (individual incentives)",
+    "reliability": null,
+    "justification": "To account for the influence of participants' unique visual perspectives, we next computed scrounging rates as conditional probabilities for players to join a patch where they had observed one (or more) exploiting group member(s)."
+  },
+  {
+    "construct": "foraging performance",
+    "normalized_construct": null,
+    "measured_by": "3D immersive-reality collective foraging paradigm",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": "-0.05 [-8.9,8.1], ER = 1.05",
+    "reliability": null,
+    "justification": "Participants incentivized on the group level showed no difference in performance between environments (-0.05 [-8.9,8.1], ER = 1.05; Fig. 2a; Supplementary Table 1), whereas participants incentivized on the individual level performed worse in concentrated than distributed environments (-8.4 [-16.7, -0.5], ER = 20.7)."
+  },
+  {
+    "construct": "spatial proximity",
+    "normalized_construct": null,
+    "measured_by": "3D immersive-reality collective foraging paradigm",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": "-6.4 [-7.6, -5.3], ER > 100 (group incentives); -8.8 [-10.1, -7.6], ER > 100 (individual incentives)",
+    "reliability": null,
+    "justification": "Participants also stayed closer to group members (average distance to the other three players when focal player was not exploiting; group incentives: -6.4 [-7.6, -5.3], ER > 100; individual incentives: -8.8 [-10.1, -7.6], ER > 100; Supplementary Table 5)"
+  },
+  {
+    "construct": "individual exploration",
+    "normalized_construct": null,
+    "measured_by": "Social Hidden Markov Decision model",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our model uses time series of three state-dependent variables (on a one-second resolution; Fig.1d and Supplementary Fig. 7) to probabilistically assign participants to one of two latent states at each point in time: individual exploration or social relocation (see Methods)."
+  },
+  {
+    "construct": "social relocation",
+    "normalized_construct": null,
+    "measured_by": "Social Hidden Markov Decision model",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Individual exploration is characterized by irregular movement not directed towards successful peers, whereas social relocation is characterized by consistent, directed movement towards exploiting group members."
+  },
+  {
+    "construct": "collective success",
+    "normalized_construct": null,
+    "measured_by": "time-lagged Gaussian process regressions",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we used a time-lagged Gaussian-process regression model with binomial likelihood to estimate how spatial and visual organization at different times in the past t − τ (in steps of 5 seconds for up to three minutes, i.e., t − 5s, t − 10s, ..., t − 180s, as well as for each second for up to half a minute, i.e., t−1s, t−2s, ..., t−30s) predicted collective success (proportion of players exploiting) at time t."
+  },
+  {
+    "construct": "selectivity",
+    "normalized_construct": null,
+    "measured_by": "Social Hidden Markov Decision model",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": "participants were more likely to use social information if observed successful group members were close rather than farther away",
+    "reliability": null,
+    "justification": "Turning to the strategies participants used to integrate social information, we found that, across conditions, participants were more likely to use social information if observed successful group members were close rather than farther away, suggesting selective rather than indiscriminate use of social information (Fig. 3a, second row)."
+  },
+  {
+    "construct": "exploitation probabilities",
+    "normalized_construct": null,
+    "measured_by": "multilevel model with Bernoulli likelihood",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify how participants' performance changes over time, we used a multilevel model with Bernoulli likelihood to predict whether players are currently exploiting a patch on a one-second resolution."
+  },
+  {
+    "construct": "visual-spatial organization",
+    "normalized_construct": null,
+    "measured_by": "time-lagged Gaussian process regressions",
+    "population": "160 participants",
+    "setting": "3D immersive-reality collective foraging paradigm",
+    "statistic": "In distributed environments, groups of individuals who stayed farther away from each other were indeed more successful irrespective of time interval and incentive condition.",
+    "reliability": null,
+    "justification": "To examine such fine-grained collective dynamics, we quantify the changing relationships between groups' visual-spatial organization and collective foraging success for different time lags ( Fig. 5; Supplementary Fig. 11 shows results for up to 3-minute time lags in steps of 5 seconds)."
+  }
+]

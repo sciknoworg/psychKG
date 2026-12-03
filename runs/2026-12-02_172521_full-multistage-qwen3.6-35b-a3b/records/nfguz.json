@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "language performance",
+    "normalized_construct": null,
+    "measured_by": "AX auditory discrimination task",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we addressed the issue of the role of the striatum in language and explored whether this structure is directly involved in language processing or whether its role in decision-making has an indirect effect on language performance. We compared performance between individuals with pre-manifest HD, patients at early stages of HD and controls, in an auditory discrimination AX task with two contrasting tasks: a linguistic and a non-linguistic task."
+  },
+  {
+    "construct": "discriminability",
+    "normalized_construct": null,
+    "measured_by": "AX auditory discrimination task",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We calculated discriminability by computing same-different d-prime scores for each participant."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "AX auditory discrimination task",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy and response times were recorded after each trial."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical drift diffusion model (HDDM)",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the hierarchical drift diffusion model (HDDM) to analyze the participants' responses and to assess the decision-making and non-decision-making processes (linguistic or non-linguistic) separately."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical drift diffusion model (HDDM)",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "DDM analyses were used to extract four parameters (see Figure 2): (1) drift rate (v), the rate of evidence accumulation, which is determined by the quality of the evidence signal extracted from the stimulus; (2) the decision boundary (a), the threshold amount of evidence required for the participant to make a decision; (3) bias (zr), corresponding to an a priori bias in favor of one of the alternatives and (4) the non-decision time parameter (Ter), corresponding to the time required for nondecisional processes, such as stimulus processing, motor preparation and execution (Ratcliff et al., 2016)."
+  },
+  {
+    "construct": "decision boundary",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical drift diffusion model (HDDM)",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "DDM analyses were used to extract four parameters (see Figure 2): (1) drift rate (v), the rate of evidence accumulation, which is determined by the quality of the evidence signal extracted from the stimulus; (2) the decision boundary (a), the threshold amount of evidence required for the participant to make a decision; (3) bias (zr), corresponding to an a priori bias in favor of one of the alternatives and (4) the non-decision time parameter (Ter), corresponding to the time required for nondecisional processes, such as stimulus processing, motor preparation and execution (Ratcliff et al., 2016)."
+  },
+  {
+    "construct": "bias",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical drift diffusion model (HDDM)",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "DDM analyses were used to extract four parameters (see Figure 2): (1) drift rate (v), the rate of evidence accumulation, which is determined by the quality of the evidence signal extracted from the stimulus; (2) the decision boundary (a), the threshold amount of evidence required for the participant to make a decision; (3) bias (zr), corresponding to an a priori bias in favor of one of the alternatives and (4) the non-decision time parameter (Ter), corresponding to the time required for nondecisional processes, such as stimulus processing, motor preparation and execution (Ratcliff et al., 2016)."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical drift diffusion model (HDDM)",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "DDM analyses were used to extract four parameters (see Figure 2): (1) drift rate (v), the rate of evidence accumulation, which is determined by the quality of the evidence signal extracted from the stimulus; (2) the decision boundary (a), the threshold amount of evidence required for the participant to make a decision; (3) bias (zr), corresponding to an a priori bias in favor of one of the alternatives and (4) the non-decision time parameter (Ter), corresponding to the time required for nondecisional processes, such as stimulus processing, motor preparation and execution (Ratcliff et al., 2016)."
+  },
+  {
+    "construct": "linguistic processing",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical drift diffusion model (HDDM)",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the hierarchical drift diffusion model (HDDM) to analyze the participants' responses and to assess the decision-making and non-decision-making processes (linguistic or non-linguistic) separately."
+  },
+  {
+    "construct": "non-linguistic processing",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical drift diffusion model (HDDM)",
+    "population": "HD mutation carriers (premanifest and early stage) and controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the hierarchical drift diffusion model (HDDM) to analyze the participants' responses and to assess the decision-making and non-decision-making processes (linguistic or non-linguistic) separately."
+  }
+]

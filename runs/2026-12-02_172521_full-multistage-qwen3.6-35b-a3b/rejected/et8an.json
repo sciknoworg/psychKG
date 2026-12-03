@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.8
+    },
+    "record": {
+      "construct": "Comprehension of the Ultimatum Game rule",
+      "normalized_construct": null,
+      "measured_by": "Comprehension quizzes",
+      "population": "undergraduate students",
+      "setting": "computer-based task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants completed four quizzes to ensure their comprehension of the rule in a multiple-choice format. Each practice had follow-up feedback about whether they provided incorrect responses or not."
+    }
+  }
+]

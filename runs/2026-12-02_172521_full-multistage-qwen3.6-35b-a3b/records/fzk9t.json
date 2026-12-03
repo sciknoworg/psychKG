@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "Explicit valuation task",
+    "population": "adults and children",
+    "setting": "laboratory task",
+    "statistic": "Adults preferred secondary (M = 5.15 +-0.248) over primary (M = 4.28 +-0.21) rewards (t25 = 2.78, 95% CI [0.226, 1.52], p = 0.01) whereas children did not (M = 4.72 (0.249), M = 4.49 (0.31); (t22 = 0.62, 95% CI",
+    "reliability": null,
+    "justification": "Explicit valuation: In this task participants were shown either a picture of a juice carton indicating primary reward or a pound coin indicating secondary reward. Crucially, children were told that the pound coin corresponds to the points they will be able to earn and exchange for a reward and not actual money. Participants were asked to provide answers to three questions on a scale from 1 (least) to 6 (most): \"How pleasant do you find this reward? How much would you like to receive this reward? How happy would you feel right now about this reward?\""
+  },
+  {
+    "construct": "willingness to exert cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "Willingness to work task",
+    "population": "adults and children",
+    "setting": "laboratory task",
+    "statistic": "F(1, 92) = 9.09, p < .01",
+    "reliability": null,
+    "justification": "We developed a novel task for measuring willingness to work modelled on previous work studying temporal 61 and cognitive discounting of value 42,62 ."
+  },
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "Cognitive control task",
+    "population": "adults and children",
+    "setting": "laboratory task",
+    "statistic": "t25 = 4.73, p < .001",
+    "reliability": null,
+    "justification": "We used a standard go-no-go task as used previously (Brydges et al., 2013; Bunge. et al., 2002) with an instruction procedure that was modelled after 58 ."
+  },
+  {
+    "construct": "experienced cognitive load",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index",
+    "population": "adults and children",
+    "setting": "laboratory task",
+    "statistic": "children: F(3, 79) = 9.97, p < .001; adults: F(3, 91) = 2.9, p = 0.04",
+    "reliability": null,
+    "justification": "They were given unlimited time to solve the individual items and after each answer they were required to provide answers on the NASA Task Load Index 63 . We used the cognitive load question as an indicator of exerted cognitive effort."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "need for cognition scale",
+    "population": "adults and children",
+    "setting": "self-report survey",
+    "statistic": "Madults = 3.56, Mchildren = 3.35, t44.423 = 1.23, 95% CI [-0.14, 0.58], p = 0.23",
+    "reliability": null,
+    "justification": "We compared both groups on the need for cognition scale because we wanted to ensure that one group would not be inherently more willing to exert cognitive effort because they would find the exertion of cognitive effort rewarding in itself 69 ."
+  },
+  {
+    "construct": "thirst levels",
+    "normalized_construct": null,
+    "measured_by": "questions about thirst levels",
+    "population": "adults and children",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This was not done for the children participants due to ethical reasons, however we did control for thirst levels by asking participants at the beginning of the experiment how thirsty they are to be able to investigate whether thirst levels account for their subjective valuation (see Supplementary Materials)."
+  },
+  {
+    "construct": "perceived worth of juice",
+    "normalized_construct": null,
+    "measured_by": "questions about perceived worth of 20 ml of juice in pounds",
+    "population": "adults and children",
+    "setting": "self-report survey",
+    "statistic": "t44.27 = 1.12, p = 0.26",
+    "reliability": null,
+    "justification": "These involved a need for cognition scale, answering about their perceived worth of 20 ml of juice in pounds, and a control task estimating the cognitive effort participants reported when solving items of specific difficulty levels from the Wechsler Abbreviated Scale of Intelligence II."
+  },
+  {
+    "construct": "preference for go-no-go stimuli",
+    "normalized_construct": null,
+    "measured_by": "questions about liking fish stimuli",
+    "population": "adults and children",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We additionally gathered information on their preferences about the go-no-go stimuli which would be presented to them during the cognitive control task (fish stimuli) by asking how much they like them on a scale of 1-6."
+  }
+]

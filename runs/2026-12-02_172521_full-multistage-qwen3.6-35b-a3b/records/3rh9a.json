@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "predictive gaze",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recently developed an eye-tracking paradigm for measuring spontaneous belief updating amid spatial uncertainty via predictive gaze (Bakst & McGuire, 2021)."
+  },
+  {
+    "construct": "belief updating",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recently developed an eye-tracking paradigm for measuring spontaneous belief updating amid spatial uncertainty via predictive gaze (Bakst & McGuire, 2021)."
+  },
+  {
+    "construct": "spatial uncertainty",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recently developed an eye-tracking paradigm for measuring spontaneous belief updating amid spatial uncertainty via predictive gaze (Bakst & McGuire, 2021)."
+  },
+  {
+    "construct": "adaptive learning",
+    "normalized_construct": null,
+    "measured_by": "implicit spatial prediction paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used an implicit spatial prediction paradigm (Bakst & McGuire, 2021) across two experiments to evaluate how successfully people could learn through experience to interpret surprising events either as meaningful changes or random outliers ( Figure 1A)."
+  },
+  {
+    "construct": "metalearning",
+    "normalized_construct": null,
+    "measured_by": "implicit spatial prediction paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used an implicit spatial prediction paradigm (Bakst & McGuire, 2021) across two experiments to evaluate how successfully people could learn through experience to interpret surprising events either as meaningful changes or random outliers ( Figure 1A)."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "implicit spatial prediction paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Per-trial learning rate was empirically estimated as the gaze-based prediction update (from trial t to t+1) expressed as a proportion of the gaze-based prediction error (on trial t)."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "implicit spatial prediction paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The mean prediction error was 28.2º of angular distance (SD=4.7°) for peripheral trials, and 0.84º of visual angle (SD=0.53°) for central trials ( Figure 1E), with no significant differences between conditions (Wilcoxon rank sum, both p >= 0.230)."
+  }
+]

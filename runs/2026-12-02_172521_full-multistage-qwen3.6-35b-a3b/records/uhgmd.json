@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Social Value Orientation",
+    "normalized_construct": null,
+    "measured_by": "six primary item measure",
+    "population": "random sample of participants from the US and Canada through Prolific Academic",
+    "setting": "online",
+    "statistic": "Mean [SD]=27.9 [13.0], Min=-7.82, Max=46.0",
+    "reliability": null,
+    "justification": "To quantify participants' dispositional social preferences, we first measured their Social Value Orientation using the six primary item measure (SVO: Murphy et al., 2011) before they were randomly assigned to play either the Dictator (N=100) or Ultimatum Game (N=100)."
+  },
+  {
+    "construct": "dispositional social preferences",
+    "normalized_construct": null,
+    "measured_by": "six primary item measure",
+    "population": "random sample of participants from the US and Canada through Prolific Academic",
+    "setting": "online",
+    "statistic": "Mean [SD]=27.9 [13.0], Min=-7.82, Max=46.0",
+    "reliability": null,
+    "justification": "To quantify participants' dispositional social preferences, we first measured their Social Value Orientation using the six primary item measure (SVO: Murphy et al., 2011) before they were randomly assigned to play either the Dictator (N=100) or Ultimatum Game (N=100)."
+  },
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "Dictator game",
+    "population": "random sample of participants from the US and Canada through Prolific Academic",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test our predictions, we conducted a pre-registered experiment that measured participants' information search patterns and prosocial decisions in Dictator and Ultimatum games under different levels of time pressures."
+  },
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum game",
+    "population": "random sample of participants from the US and Canada through Prolific Academic",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test our predictions, we conducted a pre-registered experiment that measured participants' information search patterns and prosocial decisions in Dictator and Ultimatum games under different levels of time pressures."
+  },
+  {
+    "construct": "information search",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "random sample of participants from the US and Canada through Prolific Academic",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the experimental task, we measured participants' information search using mouse-tracking in addition to participants' choices and response times (see Fig 1)."
+  },
+  {
+    "construct": "information prioritization",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "random sample of participants from the US and Canada through Prolific Academic",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the experimental task, we measured participants' information search using mouse-tracking in addition to participants' choices and response times (see Fig 1)."
+  }
+]

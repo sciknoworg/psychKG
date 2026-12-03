@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ-9)",
+    "population": "T1000 study",
+    "setting": "screening assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were 18-55 years of age, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (32)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (33)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (34)) score > 3."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Overall Anxiety Severity and Impairment Scale (OASIS)",
+    "population": "T1000 study",
+    "setting": "screening assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were 18-55 years of age, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (32)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (33)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (34)) score > 3."
+  },
+  {
+    "construct": "substance use disorders",
+    "normalized_construct": null,
+    "measured_by": "Drug Abuse Screening Test (DAST-10)",
+    "population": "T1000 study",
+    "setting": "screening assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were 18-55 years of age, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (32)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (33)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (34)) score > 3."
+  },
+  {
+    "construct": "psychiatric diagnoses",
+    "normalized_construct": null,
+    "measured_by": "Mini International Neuropsychiatric Inventory (MINI)",
+    "population": "T1000 study",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were grouped based on DSM-IV or DSM-5 diagnosis using the Mini International Neuropsychiatric Inventory (MINI) (46), and current analyses focused on groups of individuals with major depressive and/or co-morbid anxiety disorders (social anxiety, generalized anxiety, panic, and/or posttraumatic stress disorder; N=260), SUDs (recreational drugs excluding alcohol and nicotine, with or without comorbid depression and anxiety disorders; N=159), and HCs with no mental health diagnoses (N=59)."
+  },
+  {
+    "construct": "decision uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Approach-avoidance conflict (AAC) task",
+    "population": "T1000 study",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a relatively large sample comprising healthy controls (HCs) without psychiatric symptomatology and a transdiagnostic sample of patients with depression and anxiety (DEP/ANX) and/or SUDs, we estimate model parameters reflecting decision uncertainty and emotional conflict using an affect-based AAC task (11,12,30)."
+  },
+  {
+    "construct": "emotional conflict",
+    "normalized_construct": null,
+    "measured_by": "Approach-avoidance conflict (AAC) task",
+    "population": "T1000 study",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a relatively large sample comprising healthy controls (HCs) without psychiatric symptomatology and a transdiagnostic sample of patients with depression and anxiety (DEP/ANX) and/or SUDs, we estimate model parameters reflecting decision uncertainty and emotional conflict using an affect-based AAC task (11,12,30)."
+  },
+  {
+    "construct": "approach-avoidance behavior",
+    "normalized_construct": null,
+    "measured_by": "Approach-avoidance conflict (AAC) task",
+    "population": "T1000 study",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess group differences in approach/avoidance behavior, we also conducted similar ANCOVAs with the dependent variable being the standard descriptive task variables, including mean chosen runway positions during the AV, APP, and CONF trial types (higher values indicate stronger approach behavior toward the points; note: in the AV condition, higher values indicate positions closer to the positive stimulus)."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "Approach-avoidance conflict (AAC) task",
+    "population": "T1000 study",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavioral variables consisted of both chosen avatar position and reaction times (RTs; i.e., time to initial button press) during each trial."
+  },
+  {
+    "construct": "self-reported anxiety",
+    "normalized_construct": null,
+    "measured_by": "Post-Task Self-Report Questions",
+    "population": "T1000 study",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Higher EC also corresponded to higher self-reported anxiety during the task."
+  },
+  {
+    "construct": "self-reported difficulty making decisions",
+    "normalized_construct": null,
+    "measured_by": "Post-Task Self-Report Questions",
+    "population": "T1000 study",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "β correlated most strongly with self-reported difficulty making decisions on the task and (reduced) motivations to move towards reward."
+  },
+  {
+    "construct": "within-subject choice variability",
+    "normalized_construct": null,
+    "measured_by": "Approach-avoidance conflict (AAC) task",
+    "population": "T1000 study",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Although not analyzed in previous studies of this AAC task, our decision uncertainty results suggested the presence of differences in within-subject decision variability."
+  },
+  {
+    "construct": "premorbid IQ",
+    "normalized_construct": null,
+    "measured_by": "Wide Range Achievement Test (WRAT)",
+    "population": "T1000 study",
+    "setting": "screening assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the R statistical software package to conduct analyses of covariance (ANCOVAs) to identify possible group differences in each parameter, while accounting for individual differences in age, sex, and the Wide Range Achievement Test reading score (WRAT; a common measure of premorbid IQ (63)), and the interaction between group and each of these factors."
+  },
+  {
+    "construct": "anxiety sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Anxiety Sensitivity Index (ASI)",
+    "population": "T1000 study",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We performed post-hoc within-group Pearson correlations between model parameters and symptom severity measures available within the T1000 dataset, including the DAST, PHQ-9, and OASIS, as well as scales from the Patient Reported Outcomes Measurement Information System (PROMIS) assessing depression and anxiety (41) and the Anxiety Sensitivity Index (ASI) (42)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Reported Outcomes Measurement Information System (PROMIS)",
+    "population": "T1000 study",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We performed post-hoc within-group Pearson correlations between model parameters and symptom severity measures available within the T1000 dataset, including the DAST, PHQ-9, and OASIS, as well as scales from the Patient Reported Outcomes Measurement Information System (PROMIS) assessing depression and anxiety (41) and the Anxiety Sensitivity Index (ASI) (42)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Patient Reported Outcomes Measurement Information System (PROMIS)",
+    "population": "T1000 study",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We performed post-hoc within-group Pearson correlations between model parameters and symptom severity measures available within the T1000 dataset, including the DAST, PHQ-9, and OASIS, as well as scales from the Patient Reported Outcomes Measurement Information System (PROMIS) assessing depression and anxiety (41) and the Anxiety Sensitivity Index (ASI) (42)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "T1000 study",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "No significant relationships were observed within each group between model parameters and the continuous clinical measures tested (i.e., DAST, PHQ, OASIS, PROMIS anxiety and depression scales, STAI, and ASI)."
+  }
+]

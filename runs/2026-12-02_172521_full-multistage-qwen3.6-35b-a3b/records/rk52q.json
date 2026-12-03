@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "belief updating",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied a Reinforcement Learning (RL) framework to ascertain how individuals learn from reward feedback in contexts involving misinformation (20,39)."
+  },
+  {
+    "construct": "source bias learning",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a novel \"biased\" variant of a popular multi-armed bandit RL task, mimicking scenarios where people form beliefs based on information from potentially biased sources."
+  },
+  {
+    "construct": "value learning",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate this further, we developed a family of computational models in which the latent value of each painting/bandit (represented as a Q-value) was updated based on source feedback."
+  },
+  {
+    "construct": "choice repetition",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested this in a binomial logistic mixed-effects model, regressing choice repetition (i.e., whether participants repeated their choice of a painting when it is offered on the next trial n+1, coded as 1 for repeat and 0 for non-repeat) on source-bias type (unfavorable, neutral, or favorable) at the current trial n (see Methods for model specifications)."
+  },
+  {
+    "construct": "classification accuracy",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Classification accuracy rates ( Figure 3a) exceeded chance-level (0.333) for all sources (unfavorable: mean = 0.71, t(187) = 18.59; neutral: mean = 0.62, t(187) = 15.63; favorable: mean = 0.69, t(187) = 16.18; all p's < .001)."
+  },
+  {
+    "construct": "debiasing",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During each trial's feedback stage (on Phase 2), the source feedback was corrected by subtracting a source-specific debias parameter:"
+  },
+  {
+    "construct": "reward acquisition",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our simulations revealed that (compared to hypothetically ignoring source-bias) prioritizing bias learning in Phase 1 significantly reduced the accuracy rate (mean difference = -0.078, t(199) = -13.14, p < 0.001) and reward acquisition (mean difference = -0.4, t(199) = -7.38, p < 0.001) during that phase (Figure 6a-b, green bars), without yielding a compensatory improvement in Phase 2 performance..."
+  },
+  {
+    "construct": "task performance",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Strikingly, participants prioritized learning about source biases over value learning, resulting in reduced task performance."
+  },
+  {
+    "construct": "classification sensitivity",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fitted this model to participant data separately for each of the two classification times (i.e., following Phase-1 of Phase-2), and then regressed, in a linear mixed-effects models, the individual maximum likelihood (ML) sensitivity parameters on classification-time (coded as: first rating = -0.5, second rating = 0.5) and the source's true bias (coded as: unfavorable = -0.5, favorable = 0.5)."
+  },
+  {
+    "construct": "contrastive classification",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This analysis revealed a significant positive interaction between rating time and the counterparts' type (b = 0.73, t(1499) = 3.51, p < 0.001), indicating that the influence of the partner source on neutral-source classifications differed between task phases."
+  },
+  {
+    "construct": "contrastive debiasing",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Contrastive debiasing was quantified as the average of the 1) difference between the favorable and the neutral-favorable debias parameters and, 2) the difference between the neutral-unfavorable and unfavorable debias parameters."
+  },
+  {
+    "construct": "source bias",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were not instructed about the agencies' bias but instead could estimate these based on a comparison of true outcomes with the agent's feedback, allowing them to acquire knowledge of each agency's bias."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "multi-armed reinforcement learning task",
+    "population": "200 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a linear mixed-effects model, that regressed ML learning rate parameters on source type, we found no significant differences in learning rate between sources (F(597,2) = 0.57, p = 0.57) (Figure 2e; see Figure S2c for debias parameters in this extended model)."
+  }
+]

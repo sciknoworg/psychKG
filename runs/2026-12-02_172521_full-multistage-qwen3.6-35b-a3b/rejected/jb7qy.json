@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.7
+    },
+    "record": {
+      "construct": "looking time",
+      "normalized_construct": null,
+      "measured_by": "self-paced visual presentation task",
+      "population": "adult participants",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "The experiment was a web-based, self-paced visual presentation task. Participants were instructed to look at a sequence of animated creatures at their own pace and answer some questions throughout. The time participants spent exploring the exemplars served as the adult proxy for looking time."
+    }
+  }
+]

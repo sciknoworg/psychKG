@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 66.2
+    },
+    "record": {
+      "construct": "mindfulness",
+      "normalized_construct": null,
+      "measured_by": "Five-Facets Mindfulness Questionnaire",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Five-Facets Mindfulness Questionnaire (FFMQ; Baer et al., 2006) The FFMQ consists of five mindfulness subscales: i) Observingnoticing or attending to internal and external experiences (12 items), ii) Describingthe ability to label mental experiences with words (8 items), iii) Acting with awareness (8 items), iv) Non-Judginga non-judgmental stance towards one's thoughts and feelings (8 items), and v) Non-Reactivityallowing thoughts and feelings to come and go. (7 items)."
+    }
+  }
+]

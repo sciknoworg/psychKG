@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.7
+    },
+    "record": {
+      "construct": "Conscientiousness",
+      "normalized_construct": null,
+      "measured_by": "International Personality Item Pool",
+      "population": "participants with hiring experience (N = 308)",
+      "setting": null,
+      "statistic": null,
+      "reliability": "α = .96",
+      "justification": "We measured each of the six conscientiousness facets within the NEO framework with 10 items from the International Personality Item Pool (https://ipip.ori.org/newNEOFacetsKey.htm)."
+    }
+  }
+]

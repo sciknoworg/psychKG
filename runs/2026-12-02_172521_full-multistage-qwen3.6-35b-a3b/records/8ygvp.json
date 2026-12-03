@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "binary choice between monetary gambles",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All datasets were further screened to meet the following criteria: 1. Individual-level choice data with at least 50 choice problems for each participant (as described in the request email); 2. Binary choice between monetary gambles (with explicit descriptions for both probabilities and payoffs); 3. At most two possible monetary outcomes for each gamble."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "risky choice datasets",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We evaluated the models with a wide range of datasets from experimental studies."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "10-fold cross-validation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To control for flexibility, we used 10-fold cross-validation and evaluated the models' out-of-sample predictive performance."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "Logit choice rule",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to fit stochastic choice data, we applied the Logit choice rule to models that generate utilities or choice propensities on a cardinal scale."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "trembling-hand choice rule",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For models that generate choice propensities on an ordinal scale (e.g. heuristics), for which the Logit rule was not applicable, a trembling-hand (i.e. constant-error) choice rule was applied to accommodate choice stochasticity."
+  }
+]

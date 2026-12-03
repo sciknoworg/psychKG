@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Mood and Anxiety Symptom Questionnaire (MASQ), Penn State Worry Questionnaire (PSWQ), State Trait Anxiety Inventory - Trait version (STAI-T)",
+    "population": "UC Berkeley students and Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires from left to right: Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ;"
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Mood and Anxiety Symptom Questionnaire (MASQ), State Trait Anxiety Inventory - Trait version (STAI-T), Beck Depression Inventory (BDI)",
+    "population": "UC Berkeley students and Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mood and Anxiety Symptom Questionnaire (MASQ) 25 anxious arousal (AA) and anhedonic depression (AD) subscales; Penn State Worry Questionnaire (PSWQ) 52 ; the State Trait Anxiety Inventory -Trait version (STAI-T) 53 anxiety (Anx.) and depression (Dep.) subscales 54 ; the Beck Depression Inventory 55 somatic (Som.) and cognitive (Cog.) subscales;"
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy and Motivation Index (AMI)",
+    "population": "UC Berkeley students and Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We augmented a questionnaire battery used in previous research 49 (see Methods) to include measures of anticipatory anhedonia (the Temporal Experience of Pleasure anticipatory hedonia subscale 50 ) and apathy (the Apathy and Motivation Index behavioral subscale 23 )."
+  },
+  {
+    "construct": "anticipatory anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Temporal Experience of Pleasure (TEPS)",
+    "population": "UC Berkeley students and Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We augmented a questionnaire battery used in previous research 49 (see Methods) to include measures of anticipatory anhedonia (the Temporal Experience of Pleasure anticipatory hedonia subscale 50 ) and apathy (the Apathy and Motivation Index behavioral subscale 23 )."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": "UC Berkeley students and Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Penn State Worry Questionnaire (PSWQ) 52"
+  },
+  {
+    "construct": "effort-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "Effort-based decision-making (EBDM) task",
+    "population": "UC Berkeley students and local community",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In-lab participants (n=50) completed the questionnaire battery and performed reward and aversive versions of the EBDM task in counterbalanced sessions conducted on different days (see Methods)."
+  }
+]

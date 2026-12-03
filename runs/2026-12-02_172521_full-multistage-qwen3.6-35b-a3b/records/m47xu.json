@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "incidental anger",
+    "normalized_construct": null,
+    "measured_by": "anger scale",
+    "population": "working adults and business school students",
+    "setting": "self-report survey",
+    "statistic": "M = 4.18, SD = 1.52",
+    "reliability": "α = .89",
+    "justification": "Participants indicated on a 7-point Likert scale (1 = not at all, 7 = very much) the extent to which they felt fearful, worried, anxious, angry, outraged, and irritated during their recall of the anger-related vs. fear-related event. We averaged the first three items into a fear scale and the last three into an anger scale. Both demonstrated good reliability (αfear = .85, αanger = .89)."
+  },
+  {
+    "construct": "incidental fear",
+    "normalized_construct": null,
+    "measured_by": "fear scale",
+    "population": "working adults and business school students",
+    "setting": "self-report survey",
+    "statistic": "M = 3.38, SD = 1.62",
+    "reliability": "α = .85",
+    "justification": "Participants indicated on a 7-point Likert scale (1 = not at all, 7 = very much) the extent to which they felt fearful, worried, anxious, angry, outraged, and irritated during their recall of the anger-related vs. fear-related event. We averaged the first three items into a fear scale and the last three into an anger scale. Both demonstrated good reliability (αfear = .85, αanger = .89)."
+  },
+  {
+    "construct": "perceived distance",
+    "normalized_construct": null,
+    "measured_by": "perceived distance item",
+    "population": "working adults and business school students",
+    "setting": "self-report survey",
+    "statistic": "M = 4.24, SD = 1.52",
+    "reliability": null,
+    "justification": "Finally, we tested whether participants in the distanced condition perceived greater distance from the recalled emotional event we asked them to write about during the first part of the experiment. Participants responded to the item \"How far did you feel from the event you wrote about?\" on a 7-point Likert scale (1 = very near, 7 = very distant)."
+  },
+  {
+    "construct": "affective decision-making under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task",
+    "population": "working adults and business school students",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, they completed a task that is commonly used to measure affective decision-making under uncertainty, the Iowa Gambling Task."
+  }
+]

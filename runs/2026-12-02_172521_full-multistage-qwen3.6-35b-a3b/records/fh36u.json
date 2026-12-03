@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "objective statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test (BNT)",
+    "population": "volunteers",
+    "setting": "online study",
+    "statistic": "1.126 with SD of 1.24",
+    "reliability": null,
+    "justification": "We used the BNT to measure objective statistical numeracy and risk literacy."
+  },
+  {
+    "construct": "risk literacy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test (BNT)",
+    "population": "volunteers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the BNT to measure objective statistical numeracy and risk literacy."
+  },
+  {
+    "construct": "objective statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "3-item numeracy scale",
+    "population": "volunteers",
+    "setting": "online study",
+    "statistic": "3.27 (SD = 2)",
+    "reliability": null,
+    "justification": "We used the 3-item numeracy scale developed by Schwartz et al. (1997) and the BNT scale together to measure objective statistical numeracy and risk literacy."
+  },
+  {
+    "construct": "risk literacy",
+    "normalized_construct": null,
+    "measured_by": "3-item numeracy scale",
+    "population": "volunteers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the 3-item numeracy scale developed by Schwartz et al. (1997) and the BNT scale together to measure objective statistical numeracy and risk literacy."
+  },
+  {
+    "construct": "adaptive strategy selection",
+    "normalized_construct": null,
+    "measured_by": "choice problems",
+    "population": "volunteers",
+    "setting": "online study",
+    "statistic": "M = 0.85, SD = 0.14",
+    "reliability": null,
+    "justification": "In the first experiment, we aim to test adaptive strategy selection between highly numerate and less numerate individuals with more evenly-distributed choice problems."
+  }
+]

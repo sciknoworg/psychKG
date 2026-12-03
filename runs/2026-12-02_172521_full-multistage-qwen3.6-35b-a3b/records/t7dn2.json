@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "optional stopping",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "One solution to these problems is to move beyond psychophysical tasks to examine optional stopping in a different class of paradigm, an expanded judgment task, in which samples arrive in sequence as discrete sensory pulses of information (Brunton et al., 2013;Cheadle et al., 2014;de Lange et al., 2010;Drugowitsch et al., 2016;Kira et al., 2015;Tickle et al., 2016)."
+  },
+  {
+    "construct": "decision latencies",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thirdly, we measured the resulting decision latencies in terms of number of samples. This allowed us to quantify precisely the available information at each point during decision formation, and to model decisions in a manner that is uncontaminated by variation in motor selection and execution times."
+  },
+  {
+    "construct": "choice certainty",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we employed an expanded judgement paradigm that allowed us to quantify the exact level of decision evidence available on a sample-by-sample basis."
+  },
+  {
+    "construct": "urgency signal",
+    "normalized_construct": null,
+    "measured_by": "electroencephalographic (EEG) recordings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This further allowed us to measure, using a singletrial analysis approach, how scalp electroencephalographic (EEG) signals accompanying each discrete sample covaried with both time and evidence during the formation of decisions."
+  }
+]

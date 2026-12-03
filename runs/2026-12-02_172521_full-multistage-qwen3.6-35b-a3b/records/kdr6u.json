@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "deception",
+    "normalized_construct": null,
+    "measured_by": "deception judgement",
+    "population": "undergraduate students and crowdsourced participants",
+    "setting": "online questionnaire",
+    "statistic": "d = 0.39 (95% CI: 0.02; 0.76)",
+    "reliability": null,
+    "justification": "Judging deception, participants were asked to evaluate \"How truthful is this statement?\", on a scale from \"totally deceitful\" (-100) to \"totally truthful\" (+100), explaining that \"A truthful statement is a statement that is true, honest and adheres the fact of the situation\"."
+  },
+  {
+    "construct": "verifiability",
+    "normalized_construct": null,
+    "measured_by": "verifiability judgement",
+    "population": "undergraduate students and crowdsourced participants",
+    "setting": "online questionnaire",
+    "statistic": "d = 1.23 (95% CI: 0.95; 1.50)",
+    "reliability": null,
+    "justification": "Judging verifiability, participants were asked to evaluate \"How verifiable is this statement?\", on a scale from \"totally unverifiable\" (-100) to \"totally verifiable\" (+100), explaining that \"Verifiable activities are activities that are recorded (e.g. a security camera), documented (e.g. payment with a debit card or using a smartphone) or an activity with an identifiable witness present\"."
+  },
+  {
+    "construct": "richness in detail",
+    "normalized_construct": null,
+    "measured_by": "detailedness judgement",
+    "population": "undergraduate students and crowdsourced participants",
+    "setting": "online questionnaire",
+    "statistic": "d = 1.15 (95% CI: 0.83; 1.46)",
+    "reliability": null,
+    "justification": "Two groups of crowdsourced participants evaluated only a single cue -either verifiability or richness in detail."
+  }
+]

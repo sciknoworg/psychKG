@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Japanese version of the Ten-Item Personality Inventory (TIPI-J)",
+    "population": "Japanese-speaking adults",
+    "setting": "online cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Big Five personality traits were assessed using the Japanese version of the Ten-Item Personality Inventory (TIPI-J) (Gosling et al., 2003;Oshio et al., 2012)."
+  },
+  {
+    "construct": "regulatory focus",
+    "normalized_construct": null,
+    "measured_by": "Japanese version of the Promotion/Prevention Focus Scale",
+    "population": "Japanese-speaking adults",
+    "setting": "online cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two types of regulatory focus (promotion and prevention) were measured using the Japanese version of the Promotion/Prevention Focus Scale (Lockwood et al., 2002;Ozaki & Karasawa, 2011)."
+  },
+  {
+    "construct": "self-control",
+    "normalized_construct": null,
+    "measured_by": "Japanese version of the Brief Self-Control Scale (BSCS-J)",
+    "population": "Japanese-speaking adults",
+    "setting": "online cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-control was measured using the Japanese version of the Brief Self-Control Scale (BSCS-J) (Tangney et al., 2004;Ozaki et al., 2016)."
+  },
+  {
+    "construct": "physical activity",
+    "normalized_construct": null,
+    "measured_by": "Japanese version of the International Physical Activity Questionnaire Short Form (IPAQ-SF)",
+    "population": "Japanese-speaking adults",
+    "setting": "online cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "PA levels were assessed using the Japanese version of the International Physical Activity Questionnaire Short Form (IPAQ-SF) (Craig et al., 2003;Murase, N et al., 2002)."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "pandemic boredom",
+    "normalized_construct": null,
+    "measured_by": "Epistemically-Related Emotion Scales (EES)",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "0.862",
+    "justification": "To assess the experience of boredom we used three adjectives representing pandemic boredom (i.e., bored, dull, monotonous) taken from the Epistemically-Related Emotion Scales (EES) of Pekrun et al. (2017)."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "0.835",
+    "justification": "We additionally included the short form of the Positive and Negative Affect Schedule (Mackinnon et al. 1999), which consists of 5 positive (i.e., alert, inspired, enthusiastic, excited, determined) and 5 negative items (i.e., distressed, afraid, nervous, upset, scared)."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "0.901",
+    "justification": "We additionally included the short form of the Positive and Negative Affect Schedule (Mackinnon et al. 1999), which consists of 5 positive (i.e., alert, inspired, enthusiastic, excited, determined) and 5 negative items (i.e., distressed, afraid, nervous, upset, scared)."
+  },
+  {
+    "construct": "boredom proneness",
+    "normalized_construct": null,
+    "measured_by": "Boredom Proneness Scale-Short Form",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "0.911",
+    "justification": "We administered the Boredom Proneness Scale-Short Form (Struk et al., 2017), which is a short questionnaire used to investigate trait boredom (8 items, e.g., \"I often find myself at 'loose ends,' not knowing what to do\")."
+  },
+  {
+    "construct": "avoiding traveling and gathering",
+    "normalized_construct": null,
+    "measured_by": "Harris Poll",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "0.779",
+    "justification": "Based on a questionnaire of the Harris Poll (Owens and Baker 2020) we adapted two items to investigate whether participants avoided traveling and gathering with those who do not live in their home over thanksgiving (i.e., \"over thanksgiving I avoided traveling\" and \"over thanksgiving I avoided gathering with those who do not live in my home\") and how likely they are to do so for the winter holidays (i.e., \"over the winter holidays I will avoid traveling\" and \"over the winter holidays I will avoid gathering with those who do not live in my home\")."
+  },
+  {
+    "construct": "perceived value",
+    "normalized_construct": null,
+    "measured_by": "Harris Poll",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "0.935",
+    "justification": "Next, it was assessed whether avoiding to travel and to gather was considered valuable over thanksgiving (e.g., \"over thanksgiving, avoiding to travel was worth it for me,\" \"over thanksgiving, avoiding to travel was worthwhile for slowing the spread of COVID-19;\" see Appendix A for the complete list of items) and whether it will be valuable over the winter holidays (e.g., \"avoiding to gather with those who do not live in my home over the upcoming winter holidays will be worth it for me\" and \"avoiding to gather with those who do not live in my home over the upcoming winter holidays will be worthwhile for slowing the spread of COVID-19;\" see Appendix A for the complete list of items)."
+  },
+  {
+    "construct": "perceived effort",
+    "normalized_construct": null,
+    "measured_by": "Harris Poll",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "0.777",
+    "justification": "We further investigated whether avoiding to travel and to gather was perceived as effortful over thanksgiving and whether it will be effortful over the winter holidays (e.g., \"avoiding to travel over the upcoming winter holidays will require effort from me\" and \"avoiding to gather with those who do not live in my home over the upcoming winter holidays will require effort from me;\" see Appendix A for the complete list of items)."
+  },
+  {
+    "construct": "subjective perception of restrictions",
+    "normalized_construct": null,
+    "measured_by": "Harris Poll",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "0.901",
+    "justification": "Then the subjective perception of restrictions was assessed with four items (i.e., \"Do the current regional restrictions permit that you travel over the winter holidays\" and \"Do the current regional COVID-19 restrictions permit that you gather with those who do not live in your home over the winter holidays;\" see Appendix A for the complete list of items)."
+  }
+]

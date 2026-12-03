@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "feelings of guilt",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale (PANAS)",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Those who remained (n = 83) completed a post-decision questionnaire where they reported feelings of \"guilt\" and \"shame\" using 1 item each randomly presented as part of the 20item Positive and Negative Affect Scale (PANAS; Watson et al., 1988) on on 5-point Likert scales (1 = Very slightly or not at all to 5 = Extremely), as well as other exploratory items reported in the Supplemental Materials."
+  },
+  {
+    "construct": "feelings of shame",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale (PANAS)",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Those who remained (n = 83) completed a post-decision questionnaire where they reported feelings of \"guilt\" and \"shame\" using 1 item each randomly presented as part of the 20item Positive and Negative Affect Scale (PANAS; Watson et al., 1988) on on 5-point Likert scales (1 = Very slightly or not at all to 5 = Extremely), as well as other exploratory items reported in the Supplemental Materials."
+  },
+  {
+    "construct": "self-perceived culpability",
+    "normalized_construct": null,
+    "measured_by": "single-item",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "PI participants reported ratings of self-perceived culpability (1 = completely innocent to 7 = completely guilty) that were not significantly different from those of Guilty participants, t(51.9) = -1.74, p = .199, dcohen = -0.48 [-1.14, 0.06]), but that were significantly greater than ratings in the Innocent condition (t(40.4) = 2.51, p = .041; dcohen = 0.65 [0.12, 1.21])."
+  },
+  {
+    "construct": "deservingness of punishment",
+    "normalized_construct": null,
+    "measured_by": "2-items",
+    "population": "students",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "Deservingness measured using 2-items (α = .89) in which labeled endpoints of Likert scales indicated that a rating of 1 was a low value (e.g., not at all deserving) and that a rating of 6 was a high value (very deserving)."
+  },
+  {
+    "construct": "deservingness of punishment",
+    "normalized_construct": null,
+    "measured_by": "6 questions adapted from Feather et al. (2011)",
+    "population": "U.S., Canadian, and UK student participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "State Beliefs About Deservingness. To assess whether participants felt they deserved to be punished, we asked 6 questions adapted from Feather et al. (2011; α = .93) such as \"I deserve to be punished for my actions during the research session\" (1 = strongly disagree, 5 = strongly agree; α = .97 [.97, .98])."
+  },
+  {
+    "construct": "fairness of the plea deal",
+    "normalized_construct": null,
+    "measured_by": "3-item summed and averaged composite score",
+    "population": "U.S., Canadian, and UK student participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .84 [.82, .86]",
+    "justification": "Fairness. We assessed how fair participants thought the plea deal was relative to their alleged misconduct, their actual misconduct, to the consequences of their alleged misconduct, and to the potential consequences of being found guilty by the AIB using a 3-item summed and averaged composite score (1 = not at all fair, 4 = neutral, 7 = very fair; α = .84 [.82, .86])."
+  },
+  {
+    "construct": "just world beliefs",
+    "normalized_construct": null,
+    "measured_by": "General Just World Belief scale (GBJW)",
+    "population": "students",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .79",
+    "justification": "Then, participants rated how deserving they were of their predicament and the fairness of the outcome (α = .89) and completed the General Just World Belief scale (GBJW: α = .79)."
+  },
+  {
+    "construct": "state hostility",
+    "normalized_construct": null,
+    "measured_by": "Hostility subscale from the PANAS-X",
+    "population": "U.S., Canadian, and UK student participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .90 [.89, .91]",
+    "justification": "To measure anger, we used the 6-item Hostility subscale from the PANAS-X, which comprises self-report ratings of state emotions of hostility (e.g.\"angry\", \"irritable\") uses a five-point Likert scale (1 = Very slightly or not at all, 5 = Extremely) (α = .90 [.89, .91])."
+  },
+  {
+    "construct": "estimated likelihood of conviction",
+    "normalized_construct": null,
+    "measured_by": "single-item",
+    "population": "U.S., Canadian, and UK student participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then presented with the same Study 1 plea offer (see Figure 8), decided to accept or reject the plea deal, were then asked to explain their choice and rated the perceived strength of the exculpatory and of the inculpatory evidence (1 = not at all strong to 7 = very strong), their estimated likelihood of being found guilty (0% to 100%), the severity of the misconduct they committed (if not innocent), and the severity of the misconduct of which they were accused (1 = not at all serious to 7 = very serious)."
+  },
+  {
+    "construct": "perceived strength of evidence",
+    "normalized_construct": null,
+    "measured_by": "single-item",
+    "population": "U.S., Canadian, and UK student participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then presented with the same Study 1 plea offer (see Figure 8), decided to accept or reject the plea deal, were then asked to explain their choice and rated the perceived strength of the exculpatory and of the inculpatory evidence (1 = not at all strong to 7 = very strong), their estimated likelihood of being found guilty (0% to 100%), the severity of the misconduct they committed (if not innocent), and the severity of the misconduct of which they were accused (1 = not at all serious to 7 = very serious)."
+  }
+]

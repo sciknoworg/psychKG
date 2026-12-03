@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience task",
+    "population": "adults aged 18-65",
+    "setting": "online",
+    "statistic": "24.9 ± 6.9% [M±95%CI] more risk seeking for the high-compared to the low-value gambles",
+    "reliability": null,
+    "justification": "Experiments 1a and 1b use a decisions-from-experience task (Ludvig et al., 2014) where participants choose between pairs of risky and safe coloured doors, which lead to different reward outcomes."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "preferential tasks",
+    "population": "adults aged 18-65",
+    "setting": "online",
+    "statistic": "22.9 ± 6.8% more riskseeking for the high-compared to the low-value gambles",
+    "reliability": null,
+    "justification": "In two preferential tasks, people were more risk seeking for high-value than low-value options, choosing as though they overweighted the outcomes from more extreme ranges."
+  },
+  {
+    "construct": "memory recall",
+    "normalized_construct": null,
+    "measured_by": "recall task",
+    "population": "adults aged 18-65",
+    "setting": "online",
+    "statistic": "R p (82) = -0.53, p <.001",
+    "reliability": null,
+    "justification": "For the low-value decisions in Experiment 1a, there was a strong relationship between recall and risky choice: the more low-value outcomes people reported in the recall task the less risk seeking they were (R p (82) = -0.53, p <.001)."
+  },
+  {
+    "construct": "memory recall",
+    "normalized_construct": null,
+    "measured_by": "memory test",
+    "population": "adults aged 18-65",
+    "setting": "online",
+    "statistic": "72.6 ± 5.0% of recalls being consistent",
+    "reliability": null,
+    "justification": "For the memory test, participants could only be included if they recalled at least one item for each cell in the corresponding analysis."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience task",
+    "population": "adults aged 18-65",
+    "setting": "online",
+    "statistic": "24.9 ± 6.9% [M±95%CI] more risk seeking for the high-compared to the low-value gambles",
+    "reliability": null,
+    "justification": "Based on our results and previous findings, we would predict that when choice involves repeated exposure to similar outcomes people rely on gist-based memory strategies but that when particular outcomes are made salient it is possible to shift risk preferences (Bornstein et al., 2017;Cherkasova et al., 2018;Ludvig et al., 2015;Spetch, Madan, Liu, & Ludvig, 2020)."
+  }
+]

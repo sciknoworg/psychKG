@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "problem solving",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": "30 participants from social media",
+    "setting": "survey",
+    "statistic": "t(27) = 9.22, p < 0.001, d = 1.7427",
+    "reliability": null,
+    "justification": "Then, using Likert scales, evaluators judged the following questions: problem solving skills, decision making, strategic making."
+  },
+  {
+    "construct": "strategic thinking",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": "30 participants from social media",
+    "setting": "survey",
+    "statistic": "t(27) = 10.06, p < .001, d = 1.82",
+    "reliability": null,
+    "justification": "Then, using Likert scales, evaluators judged the following questions: problem solving skills, decision making, strategic making."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": "30 participants from social media",
+    "setting": "survey",
+    "statistic": "t(27) = 8.44, p < 0.001, d = 1.543",
+    "reliability": null,
+    "justification": "Then, using Likert scales, evaluators judged the following questions: problem solving skills, decision making, strategic making."
+  },
+  {
+    "construct": "self efficacy",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": "30 participants from social media",
+    "setting": "survey",
+    "statistic": "t(27) = 2.9284, p < 0.005, d = 1.2754",
+    "reliability": null,
+    "justification": "Then we conduct a survey to recruit 30 participants from social media to evaluate the answer of both professor and Chat GPT like the first study, we also measure self efficacy (Bandura, A., Barbaranelli, C., Caprara, G. V., & Pastorelli, C. 2001)."
+  }
+]

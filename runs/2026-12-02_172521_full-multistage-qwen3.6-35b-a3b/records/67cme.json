@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Medial frontal negativity (MFN)",
+    "normalized_construct": null,
+    "measured_by": "Electroencephalography (EEG)",
+    "population": "Twenty healthy, unpaid volunteers (8 females, age 32.2±13.9 years)",
+    "setting": "EEG experiment",
+    "statistic": "F (2, 38) = 17.58, p < .0001, 2 = .48",
+    "reliability": null,
+    "justification": "Initial visual inspection of the MFN via grand average ERPs of fair and unfair conditions showed maximal negativity over the medial frontocentral to centroparietal cortex (Figure 3). To define the interval, we calculated the standardised difference between unfair and fair conditions, observing significant negativity from 290-470 ms. The MFN was measured as the mean activity within this window."
+  },
+  {
+    "construct": "Acceptance rate",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game (UG)",
+    "population": "Twenty healthy, unpaid volunteers (8 females, age 32.2±13.9 years)",
+    "setting": "EEG experiment",
+    "statistic": "F(1.22, 23.21) = 56.09, p < .0001, 2 = .75",
+    "reliability": null,
+    "justification": "For behaviour, we analysed the acceptance rate whereas for EEG, we analysed the MFN, additionally including electrode (FCz, Cz, CPz) as factor."
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "perceptual sensitivity",
+      "measured_by": "two-step confidence choice paradigm",
+      "population": "55 participants recruited from the online Prolific platform",
+      "setting": "online experiment",
+      "statistic": "0.65 ± 0.01 in Experiment 1 and 0.67 ± 0.02 in Experiment 2",
+      "reliability": null
+    }
+  }
+]

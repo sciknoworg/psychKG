@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "1-back task performance",
+    "normalized_construct": null,
+    "measured_by": "Auditory-verbal 1-back task",
+    "population": "native English speakers from the University of York",
+    "setting": "laboratory task",
+    "statistic": "M = 95.98% and 93.03%, SD = 3.65% and 4.69%; t(25) = 4.650, p < .001, Cohen's d = .912",
+    "reliability": null,
+    "justification": "There was no significant difference between the first and last 1-back blocks in accuracy (respectively, M = 95.41% and 96.54%; SD = 4.04% and 3.98%; t(25) = 1.746, p = .093, Cohen's d = .342). Consequently, we averaged participants' the mean proportion of accuracy across the two blocks, to obtain a unique index of 1-back performance without concurrent semantic task."
+  },
+  {
+    "construct": "semantic performance",
+    "normalized_construct": null,
+    "measured_by": "Semantic feature selection task",
+    "population": "native English speakers from the University of York",
+    "setting": "laboratory task",
+    "statistic": "b = .284, SE = .025, t = 11.515, p < .001",
+    "reliability": null,
+    "justification": "Second, we investigated the effect of the concomitant 1-back task on semantic performance, both in terms of accuracy and response times. Incorrect responses and omissions (RT > 10000 ms) were excluded from the RT analysis (6.64%). We logarithmically transformed the remaining RT data."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.7
+    },
+    "record": {
+      "construct": "individual accuracy",
+      "normalized_construct": null,
+      "measured_by": "estimation task",
+      "population": "German undergraduate students",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In line with [20][21][22], and for a given group in a given condition, we define: • the individual accuracy as the median of the absolute values of all individuals' estimates: Median i,q (|X i,q |)."
+    }
+  }
+]

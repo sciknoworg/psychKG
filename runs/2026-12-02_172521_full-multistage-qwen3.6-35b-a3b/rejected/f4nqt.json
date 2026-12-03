@@ -1,0 +1,28 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "subjective risk perception",
+      "measured_by": "subjective risk perception item",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "personal and social fear",
+      "measured_by": "Five items",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

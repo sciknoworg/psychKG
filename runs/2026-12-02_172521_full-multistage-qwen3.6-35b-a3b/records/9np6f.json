@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition (NFC) scale",
+    "population": "US participants on Amazon's Mechanical Turk",
+    "setting": "questionnaire",
+    "statistic": "M=62.03, SD= 17.90",
+    "reliability": null,
+    "justification": "Prior to the main task, participants completed the Need for Cognition (NFC) scale, an 18item questionnaire which measures participants' intrinsic motivation to engage in cognitively demanding activities (e.g., \"I prefer complex to simple problems\" and \"I prefer my life to be filled with puzzles I must solve\"; (Cacioppo et al., 1984), as well as the behavioral inhibition system / behavioral activation system scales (BIS/BAS; Carver & White, 1994)."
+  },
+  {
+    "construct": "Behavioral Inhibition System / Behavioral Activation System",
+    "normalized_construct": null,
+    "measured_by": "behavioral inhibition system / behavioral activation system scales (BIS/BAS)",
+    "population": "US participants on Amazon's Mechanical Turk",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior to the main task, participants completed the Need for Cognition (NFC) scale, an 18item questionnaire which measures participants' intrinsic motivation to engage in cognitively demanding activities (e.g., \"I prefer complex to simple problems\" and \"I prefer my life to be filled with puzzles I must solve\"; (Cacioppo et al., 1984), as well as the behavioral inhibition system / behavioral activation system scales (BIS/BAS; Carver & White, 1994)."
+  }
+]

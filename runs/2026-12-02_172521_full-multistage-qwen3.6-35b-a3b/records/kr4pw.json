@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "dishonesty",
+    "normalized_construct": null,
+    "measured_by": "message-sending task",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": "mean dishonesty rate is 38.2%",
+    "reliability": null,
+    "justification": "Here, we created two message-sending tasks where decisions involved honesty as truth-telling or dishonesty as untruthful-message-sending."
+  },
+  {
+    "construct": "honesty",
+    "normalized_construct": null,
+    "measured_by": "message-sending task",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": "61.8% truthful responses",
+    "reliability": null,
+    "justification": "In the experiment, we used a modified signaling game: a message task adopted from previous studies (Zhu et al., 2014). The game captures a core dilemma involved in honest behavior where the interests of the signaler conflict with those of the signal receiver."
+  },
+  {
+    "construct": "self-interest concern",
+    "normalized_construct": null,
+    "measured_by": "utility model",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": "r = 0.24, p = 0.033",
+    "reliability": null,
+    "justification": "As for the correlations among the modeling parameter and the RTs, we found a significant positive correlation between the self-interest concern parameter (alpha) and the RTs under the conflict-truthful response (r = 0.24, p = 0.033), indicating more concern about self-interest, the longer time is needed to make the truthful response in conflict trials"
+  },
+  {
+    "construct": "moral default",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall, our findings further support the individual difference in moral default, which can be manifested in behavioral indices in decisions."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model (DDM)",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": "t = 4.4739, p < 0.0001",
+    "reliability": null,
+    "justification": "With the individual Bayesian modeling of the task using DDM, we got the following parameters: alpha (boundary separation), beta (bias), drift rate for each condition, and tau (non-decision time)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": "F3151 = -2.036, p = 0.042",
+    "reliability": null,
+    "justification": "In experiment 1, we used mouse tracking (MT) to gain insight from movement trajectories and reaction time (RTs) of a forced-choice task with one fair default option."
+  },
+  {
+    "construct": "mouse trajectory indices",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": "t = -2.5392, p = 0.012",
+    "reliability": null,
+    "justification": "As our specific interest is the comparison between truthful and untruthful responses for conflict trials, we directly performed the t-test for the RTs and mouse trajectory indices (MAD and AUC) between the two conditions."
+  }
+]

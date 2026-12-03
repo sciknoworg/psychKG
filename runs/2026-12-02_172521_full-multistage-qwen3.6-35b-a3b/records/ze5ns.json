@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "speeded decision-making",
+    "normalized_construct": null,
+    "measured_by": "brightness discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychopy (Peirce, 2007), an open-source application for online experiments, was used to display stimuli and recording timing and choice data for the brightness discrimination task."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "brightness discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychopy (Peirce, 2007), an open-source application for online experiments, was used to display stimuli and recording timing and choice data for the brightness discrimination task."
+  },
+  {
+    "construct": "fast/slow errors",
+    "normalized_construct": null,
+    "measured_by": "brightness discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we investigate both the group-level patterns in fast/slow errors across three brightness discrimination experiments with speed and accuracy emphasis conditions, and the individual-level consistency in these patterns within each experiment."
+  }
+]

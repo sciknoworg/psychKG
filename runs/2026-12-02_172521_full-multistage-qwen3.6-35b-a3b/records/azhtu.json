@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "parent takeovers",
+    "normalized_construct": null,
+    "measured_by": "percentage of subtasks completed for the child",
+    "population": "60 parents and their 4-5year-old children",
+    "setting": "parent-child interaction task",
+    "statistic": "β = -1.06, 95% CI [-1.46, -.68], p < .001",
+    "reliability": null,
+    "justification": "Our key dependent variable was the percentage of subtasks (out of 11) that parents completed for their child while their child was getting dressed."
+  },
+  {
+    "construct": "beliefs about child skill",
+    "normalized_construct": null,
+    "measured_by": "self-report question",
+    "population": "60 parents and their 4-5year-old children",
+    "setting": "questionnaire",
+    "statistic": "β = -1.06, 95% CI [-1.46, -.68], p < .001",
+    "reliability": null,
+    "justification": "Parents' beliefs about their child's skill were measured by their response to the question asking how capable they think their child is at putting on clothes, on a scale from 1 (not at all capable) to 5 (extremely capable)."
+  }
+]

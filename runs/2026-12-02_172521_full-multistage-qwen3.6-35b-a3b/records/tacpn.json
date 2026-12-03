@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "approach emotions",
+    "normalized_construct": null,
+    "measured_by": "5-point emotional reaction scale",
+    "population": "English-speaking participants from Prolific",
+    "setting": "incentivized study",
+    "statistic": "Mapproach=3.34,SD=0.87",
+    "reliability": null,
+    "justification": "As a manipulation check, participants then rated their emotional reaction (\"how do you feel about the stock and its prospects\") on a scale from 1 (Very little or not at all) to 5 (Extremely) on four approach emotions (excited, optimistic, interested, confident) and three avoidance emotions (bored, pessimistic, disconnected)."
+  },
+  {
+    "construct": "avoidance emotions",
+    "normalized_construct": null,
+    "measured_by": "5-point emotional reaction scale",
+    "population": "English-speaking participants from Prolific",
+    "setting": "incentivized study",
+    "statistic": "Mavoid=2.56,SD=0.89",
+    "reliability": null,
+    "justification": "As a manipulation check, participants then rated their emotional reaction (\"how do you feel about the stock and its prospects\") on a scale from 1 (Very little or not at all) to 5 (Extremely) on four approach emotions (excited, optimistic, interested, confident) and three avoidance emotions (bored, pessimistic, disconnected)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "7-point argument rating scale",
+    "population": "English-speaking participants from Prolific",
+    "setting": "incentivized study",
+    "statistic": "F(1,292)=10.97, p<.001",
+    "reliability": null,
+    "justification": "Participants then rated two arguments (strong and weak) in random order, followed by a longer narrative containing both arguments as well as general positive information (mixed), on three dimensions on a scale from 1 (Strongly disagree) to 7 (Strongly agree): the positive effect of the argument on satisfaction with their investment, the positive effect on their confidence in the amount they invested, and the quality of the argument."
+  },
+  {
+    "construct": "perceived argument relevance",
+    "normalized_construct": null,
+    "measured_by": "7-point argument rating scale",
+    "population": "English-speaking participants from Prolific",
+    "setting": "incentivized study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then rated two arguments (strong and weak) in random order, followed by a longer narrative containing both arguments as well as general positive information (mixed), on three dimensions on a scale from 1 (Strongly disagree) to 7 (Strongly agree): the positive effect of the argument on satisfaction with their investment, the positive effect on their confidence in the amount they invested, and the quality of the argument."
+  },
+  {
+    "construct": "perceived argument strength",
+    "normalized_construct": null,
+    "measured_by": "7-point argument rating scale",
+    "population": "English-speaking participants from Prolific",
+    "setting": "incentivized study",
+    "statistic": "F(2,548)=323.68, p<.001",
+    "reliability": null,
+    "justification": "Participants then rated two arguments (strong and weak) in random order, followed by a longer narrative containing both arguments as well as general positive information (mixed), on three dimensions on a scale from 1 (Strongly disagree) to 7 (Strongly agree): the positive effect of the argument on satisfaction with their investment, the positive effect on their confidence in the amount they invested, and the quality of the argument."
+  },
+  {
+    "construct": "satisfaction with investment",
+    "normalized_construct": null,
+    "measured_by": "7-point argument rating scale",
+    "population": "English-speaking participants from Prolific",
+    "setting": "incentivized study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then rated two arguments (strong and weak) in random order, followed by a longer narrative containing both arguments as well as general positive information (mixed), on three dimensions on a scale from 1 (Strongly disagree) to 7 (Strongly agree): the positive effect of the argument on satisfaction with their investment, the positive effect on their confidence in the amount they invested, and the quality of the argument."
+  }
+]

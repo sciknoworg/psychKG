@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "sympathy",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "adults recruited via Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "αs > .88",
+    "justification": "They were then asked to rate their agreement with the following statements: \"I would feel sorry for the robot,\" \"I would feel sympathetic for the robot,\" \"I would wish for the person to stop hitting the robot\". The three items (αs > .88 in both studies) were presented in random order and rated on the same 7-point scale as the trust and appraisal measures (1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+  },
+  {
+    "construct": "gender bias in appraisals of capability",
+    "normalized_construct": null,
+    "measured_by": "explicit gender bias items",
+    "population": "adults recruited via Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3, individual differences in explicit gender bias in appraisals of capability were assessed according to two items (\"Please rate your feelings towards men\", \"Please rate your feelings towards women\") rated according to a 10-point Likert scale (1 = Extremely incapable; 10 = Extremely capable); the scores targeting women were then subtracted from the scores targeting men to create a bias difference score, such that higher [lower] scores indicate a greater bias favoring men [women]."
+  },
+  {
+    "construct": "high expectations in automated systems",
+    "normalized_construct": null,
+    "measured_by": "Perfect Automation Schema (PAS)",
+    "population": "adults recruited via Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "αs > .84",
+    "justification": "The PAS model, as operationalized by two subscales included within a seven-item scale (1=Strongly disagree; 2 =Disagree; 3=Somewhat disagree; 4=Neither agree nor disagree; 5=Somewhat agree; 6=Agree; 7=Strongly agree), is comprised of two distinct dimensions: High Expectations in automated systems (PAS-HE; four items, e.g., \"Automated systems rarely make mistakes\"; αs > .84 in both experiments), and All-or-None beliefs that automated systems that exhibit any performance errors are entirely unreliable (PAS-AN; three items, e.g., \"If an automated system makes a mistake, then it is completely useless\"; αs > .75 in both experiments)."
+  },
+  {
+    "construct": "all-or-none beliefs about automated systems",
+    "normalized_construct": null,
+    "measured_by": "Perfect Automation Schema (PAS)",
+    "population": "adults recruited via Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "αs > .75",
+    "justification": "The PAS model, as operationalized by two subscales included within a seven-item scale (1=Strongly disagree; 2 =Disagree; 3=Somewhat disagree; 4=Neither agree nor disagree; 5=Somewhat agree; 6=Agree; 7=Strongly agree), is comprised of two distinct dimensions: High Expectations in automated systems (PAS-HE; four items, e.g., \"Automated systems rarely make mistakes\"; αs > .84 in both experiments), and All-or-None beliefs that automated systems that exhibit any performance errors are entirely unreliable (PAS-AN; three items, e.g., \"If an automated system makes a mistake, then it is completely useless\"; αs > .75 in both experiments)."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "Inhibition Task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "gamified smartphone-based tasks",
+    "statistic": null,
+    "reliability": "test-retest reliability .70",
+    "justification": "Cognitive control was assessed with working memory (31) and a response inhibition task (32)."
+  },
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "Working memory task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "gamified smartphone-based tasks",
+    "statistic": null,
+    "reliability": "test-retest reliability .64",
+    "justification": "Cognitive control was assessed with working memory (31) and a response inhibition task (32)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Working memory task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "gamified smartphone-based tasks",
+    "statistic": null,
+    "reliability": "test-retest reliability .64",
+    "justification": "Cognitive control was assessed with working memory (31) and a response inhibition task (32)."
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Inhibition Task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "gamified smartphone-based tasks",
+    "statistic": null,
+    "reliability": "test-retest reliability .70",
+    "justification": "Cognitive control was assessed with working memory (31) and a response inhibition task (32)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Risk-taking task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "gamified smartphone-based tasks",
+    "statistic": null,
+    "reliability": "test-retest reliability .80",
+    "justification": "Decision-making was tested with a risk-taking (33) and an informationsampling task (34)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Information sampling task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "gamified smartphone-based tasks",
+    "statistic": null,
+    "reliability": "test-retest reliability .91",
+    "justification": "Decision-making was tested with a risk-taking (33) and an informationsampling task (34)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Risk-taking task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "gamified smartphone-based tasks",
+    "statistic": null,
+    "reliability": "test-retest reliability .80",
+    "justification": "Decision-making was tested with a risk-taking (33) and an informationsampling task (34)."
+  },
+  {
+    "construct": "information sampling",
+    "normalized_construct": null,
+    "measured_by": "Information sampling task",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "gamified smartphone-based tasks",
+    "statistic": null,
+    "reliability": "test-retest reliability .91",
+    "justification": "Decision-making was tested with a risk-taking (33) and an informationsampling task (34)."
+  },
+  {
+    "construct": "alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "EMA self-reports",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "daily self-report via smartphone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "EMA self-reports. Every two days, participants were asked how much alcohol they consumed the day before and two days before (\"Think about yesterday. What kind and how many alcoholic drinks did you consume?\")."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "self-reported stress",
+    "population": "participants diagnosed with mild to moderate alcohol use disorder (AUD)",
+    "setting": "daily self-report via smartphone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Stress refers to (mean) aggregated self-reported stress."
+  }
+]

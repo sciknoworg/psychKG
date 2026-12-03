@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Pavlovian learning profiles",
+    "normalized_construct": null,
+    "measured_by": "Gaze index",
+    "population": "60 volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this index, the top and bottom 50% of the participants were respectively categorized as sign-trackers and goal-trackers (sign-trackers gaze index: M = 0.88; SD = 0.09; goal-trackers gaze index: M = 0.35; SD = 0.25]."
+  },
+  {
+    "construct": "maladaptive decision-making",
+    "normalized_construct": null,
+    "measured_by": "modified version of the Pavlovian-to-Instrumental Transfer (PIT) paradigm",
+    "population": "60 volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this hypothesis, we implement a modified version of the Pavlovian-to-Instrumental Transfer paradigm (Badioli et al., 2024;Cartoni et al., 2016) which allowed to test optimal and suboptimal strategies of decision-making ."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "modified version of the Pavlovian-to-Instrumental Transfer (PIT) paradigm",
+    "population": "60 volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a modified version of the Pavlovian-to-Instrumental Transfer (PIT) paradigm, we tested 60 participants to investigate whether sign-trackers display a stronger maladaptive Pavlovian bias in decision-making compared to goal-trackers."
+  },
+  {
+    "construct": "incentive value attribution",
+    "normalized_construct": null,
+    "measured_by": "pupil dilation",
+    "population": "60 volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pupil dilation in response to CSs typically reflects the acquisition of incentive value by such stimuli (Manohar & Husain, 2015;Schad et al., 2020)."
+  },
+  {
+    "construct": "cue value updating",
+    "normalized_construct": null,
+    "measured_by": "computational model",
+    "population": "60 volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Computational modeling revealed that this maladaptive bias stems from slower Pavlovian cue value updating (Pavlovian α) among sign-trackers, a process further linked to their heightened incentive value attribution to cues (measured via pupil dilation)."
+  },
+  {
+    "construct": "explicit liking",
+    "normalized_construct": null,
+    "measured_by": "liking Likert scale",
+    "population": "60 volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before and after this phase, the same liking 9-point Likert scale was presented for each of the three CSs, with the question \"How much do you like this stimulus?\" to ensure (a) that the CSs had comparable at the beginning of the experiment, and (b) that the acquisition of Pavlovian learning was effective at the end of the phase."
+  },
+  {
+    "construct": "incentive salience",
+    "normalized_construct": null,
+    "measured_by": "pupil dilation",
+    "population": "60 volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pupil dilation is a reliable indicator of the incentive salience attributed to Pavlovian cues (Finke et al., 2021;Pietrock et al., 2019)."
+  }
+]

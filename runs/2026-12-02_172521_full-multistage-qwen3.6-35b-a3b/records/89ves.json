@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "partner choice",
+    "normalized_construct": null,
+    "measured_by": "partner choice paradigm",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a partner choice paradigm in which participants chose who to partner with in economic games (either prisoners' dilemma or stag-hunt)."
+  },
+  {
+    "construct": "certainty in decision planning",
+    "normalized_construct": null,
+    "measured_by": "decision time",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The current study aimed to investigate whether decision-time as a cue to the (un)certainty with which a decision was planned (Experiment 1) and movement smoothness and directness present in action execution as a cue to the (un)certainty with which a decision was implemented (Experiment 2) inform partner choice in an economic interaction."
+  },
+  {
+    "construct": "certainty in decision implementation",
+    "normalized_construct": null,
+    "measured_by": "movement kinematics",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Concerning action execution, spatial and temporal characteristics of an actor's hand movements may reveal the extent to which they are certain or uncertain about a decision (Slepian, Young, Rutchick & Ambady, 2013;Patel, Fleming & Kilner, 2012)."
+  },
+  {
+    "construct": "conflict during partner choice",
+    "normalized_construct": null,
+    "measured_by": "response times",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the participants' response times (RTs) when choosing between the two partners, as an exploratory index of how conflicted they were when making their choice."
+  }
+]

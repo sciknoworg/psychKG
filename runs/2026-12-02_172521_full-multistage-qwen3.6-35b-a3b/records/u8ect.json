@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "probability intuitions",
+    "normalized_construct": null,
+    "measured_by": "Preference test",
+    "population": "infants and preschoolers",
+    "setting": "quiet room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each child would undergo a preference test, followed by a probability condition and a baseline condition (within-subject design)."
+  },
+  {
+    "construct": "probability intuitions",
+    "normalized_construct": null,
+    "measured_by": "Probability condition",
+    "population": "infants and preschoolers",
+    "setting": "quiet room",
+    "statistic": "17 out of 34 (50%) infants selected the cup with the sample drawn out of the favourable population, no different form chance (binomial test, p = 1; 95% Confidence interval [32,68]). Eighteen out of 34 (53%) preschoolers selected the cup with the sample drawn out of the favourable population, no different form chance (binomial test, p = .86; 95% Confidence interval [35,70])",
+    "reliability": null,
+    "justification": "In the probability condition, we predicted that if children rely on a comparison of absolute quantities of preferred items to make predictions, they would choose the sample drawn out of the unfavourable population at above chance level as at this age, they can discriminate 2:3 ratios (Xu & Arriaga, 2007) and should therefore be able to distinguish that there are more blue eggs in the unfavourable population. If they rely on proportions to quantify probabilities, we predicted that children would choose the sample drawn out of the favourable population at above chance level."
+  },
+  {
+    "construct": "probability intuitions",
+    "normalized_construct": null,
+    "measured_by": "Baseline condition",
+    "population": "infants and preschoolers",
+    "setting": "quiet room",
+    "statistic": "18 out of 31 (58%) infants selected the cup with the sample drawn out of the favourable population, no different form chance (binomial test, p = .47; 95% Confidence interval [39,75]). Twenty-four out of 34 (71%) preschoolers selected the cup with the sample drawn out of the favourable population, significantly different form chance (binomial test, p = .02; 95% Confidence interval [53,85])",
+    "reliability": null,
+    "justification": "This condition was added to check whether children understood the procedure. If children failed in this condition, it could not be due to a lack of probability intuitions, as the outcomes of the drawing were certain."
+  }
+]

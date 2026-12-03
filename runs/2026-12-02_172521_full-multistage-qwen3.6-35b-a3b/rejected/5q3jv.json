@@ -1,0 +1,97 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 69.9
+    },
+    "record": {
+      "construct": "Extraversion",
+      "normalized_construct": null,
+      "measured_by": "Ten-Item Personality Inventory (TIPI)",
+      "population": "113,083 individuals across 164 countries",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": ".67",
+      "justification": "Personality trait. Based on the Ten-Item Personality Inventory (TIPI) (Gosling, Rentfrow, Swann, 2003). The Cronbach alphas (scale reliability coefficient) were .67, .3, .54, .65, and .4 for the Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience scales, with inter-item correlation of .5, .18, .37, .49, and .25, respectively."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 69.9
+    },
+    "record": {
+      "construct": "Agreeableness",
+      "normalized_construct": null,
+      "measured_by": "Ten-Item Personality Inventory (TIPI)",
+      "population": "113,083 individuals across 164 countries",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": ".3",
+      "justification": "Personality trait. Based on the Ten-Item Personality Inventory (TIPI) (Gosling, Rentfrow, Swann, 2003). The Cronbach alphas (scale reliability coefficient) were .67, .3, .54, .65, and .4 for the Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience scales, with inter-item correlation of .5, .18, .37, .49, and .25, respectively."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 69.9
+    },
+    "record": {
+      "construct": "Conscientiousness",
+      "normalized_construct": null,
+      "measured_by": "Ten-Item Personality Inventory (TIPI)",
+      "population": "113,083 individuals across 164 countries",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": ".54",
+      "justification": "Personality trait. Based on the Ten-Item Personality Inventory (TIPI) (Gosling, Rentfrow, Swann, 2003). The Cronbach alphas (scale reliability coefficient) were .67, .3, .54, .65, and .4 for the Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience scales, with inter-item correlation of .5, .18, .37, .49, and .25, respectively."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 69.9
+    },
+    "record": {
+      "construct": "Emotional Stability",
+      "normalized_construct": null,
+      "measured_by": "Ten-Item Personality Inventory (TIPI)",
+      "population": "113,083 individuals across 164 countries",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": ".65",
+      "justification": "Personality trait. Based on the Ten-Item Personality Inventory (TIPI) (Gosling, Rentfrow, Swann, 2003). The Cronbach alphas (scale reliability coefficient) were .67, .3, .54, .65, and .4 for the Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience scales, with inter-item correlation of .5, .18, .37, .49, and .25, respectively."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 69.9
+    },
+    "record": {
+      "construct": "Openness to Experience",
+      "normalized_construct": null,
+      "measured_by": "Ten-Item Personality Inventory (TIPI)",
+      "population": "113,083 individuals across 164 countries",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": ".4",
+      "justification": "Personality trait. Based on the Ten-Item Personality Inventory (TIPI) (Gosling, Rentfrow, Swann, 2003). The Cronbach alphas (scale reliability coefficient) were .67, .3, .54, .65, and .4 for the Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience scales, with inter-item correlation of .5, .18, .37, .49, and .25, respectively."
+    }
+  }
+]

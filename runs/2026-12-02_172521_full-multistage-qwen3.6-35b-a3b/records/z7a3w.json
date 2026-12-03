@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "prosocial behavior",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As the dependent variable in the Standard Dictator Game, we coded whether participants chose the prosocial option ( Figure 2d, Option B)."
+  },
+  {
+    "construct": "social norms",
+    "normalized_construct": null,
+    "measured_by": "incentivized coordination game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a third study, we showed that the opposing effects of outcome and impact uncertainty on prosocial behavior are paralleled at the level of beliefs about social norms, measured via an incentivized coordination game (see Supplementary Notes)."
+  },
+  {
+    "construct": "cognitive empathy",
+    "normalized_construct": null,
+    "measured_by": "QCAE",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha .915",
+    "justification": "These included a measure of cognitive and affective empathy with well-established psychometric properties, QCAE 42 and a measure of wise reasoning 43 ."
+  },
+  {
+    "construct": "affective empathy",
+    "normalized_construct": null,
+    "measured_by": "QCAE",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha .833",
+    "justification": "These included a measure of cognitive and affective empathy with well-established psychometric properties, QCAE 42 and a measure of wise reasoning 43 ."
+  },
+  {
+    "construct": "wise reasoning",
+    "normalized_construct": null,
+    "measured_by": "measure of wise reasoning",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .756 to .863",
+    "justification": "These included a measure of cognitive and affective empathy with well-established psychometric properties, QCAE 42 and a measure of wise reasoning 43 ."
+  },
+  {
+    "construct": "prosocial intention",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following their possibility judgment, participants proceeded to indicate whether they would go to work in the scenario they had read, or not, on a 7-point Likert scale from \"definitely not\" to \"definitely\"."
+  },
+  {
+    "construct": "possibility judgments",
+    "normalized_construct": null,
+    "measured_by": "possibility judgment",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then made two possibility judgments (possibility that co-workers are vulnerable; possibility to infect co-workers) presented in random order either under time pressure (implicit condition), or without time limit (explicit condition; see SI methods for exemplary instructions)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "phishing detection accuracy",
+    "normalized_construct": null,
+    "measured_by": "Phishing discrimination task",
+    "population": "Employees of a large Australian financial organization",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall accuracy in the task was calculated as the percentage of correct classifications across all legitimate and phish items."
+  },
+  {
+    "construct": "bias",
+    "normalized_construct": null,
+    "measured_by": "Phishing discrimination task",
+    "population": "Employees of a large Australian financial organization",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "bias = -.5[z(hit rate) + z(false alarm rate)] Note in this context negative bias values indicate a tendency to classify all emails as legitimate."
+  },
+  {
+    "construct": "propensity to morally disengage",
+    "normalized_construct": null,
+    "measured_by": "Propensity to Morally Disengage Scale",
+    "population": "Employees of a large Australian financial organization",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Propensity to Morally Disengage Scale. measures each of the eight strategies used to morally disengage proposed by Bandura (1996). from Strongly Disagree Strongly Agree three responses. We summed the scores of the eight subscales to obtain a total measure."
+  },
+  {
+    "construct": "general self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "New General Self Efficacy Scale",
+    "population": "Employees of a large Australian financial organization",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale has 8 items that assess the extent to which a person perceives themselves to be competent, and that that competence contributes to effective positive outcomes."
+  },
+  {
+    "construct": "employee satisfaction and loyalty",
+    "normalized_construct": null,
+    "measured_by": "Employee Satisfaction and Loyalty",
+    "population": "Employees of a large Australian financial organization",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure employee satisfaction and loyalty, we used the Employee Satisfaction and sati"
+  }
+]

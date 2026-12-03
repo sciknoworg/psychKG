@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Illness Perceptions",
+    "normalized_construct": null,
+    "measured_by": "Brief Illness Perception Questionnaire",
+    "population": "patients with essential hypertension",
+    "setting": "questionnaires",
+    "statistic": null,
+    "reliability": "alpha = 0.84",
+    "justification": "(1) Brief Illness Perception Questionnaire (Broadbent et al, 2006) consisting of eight items related to dimensions of IP, based on Common-Sense Model, rated on a 0-10 scale."
+  },
+  {
+    "construct": "Working Alliance",
+    "normalized_construct": null,
+    "measured_by": "Working Alliance Inventory-Short Revised",
+    "population": "patients with essential hypertension",
+    "setting": "questionnaires",
+    "statistic": null,
+    "reliability": "0.88 for all items",
+    "justification": "(2) Working Alliance Inventory-Short Revised (Munder et al, 2010) which was slightly modified to assess the physician-patient relationship, based on Bordin's (1979) model of WA, with three subscales included physicianpatient agreement on therapeutic goals, agreement on therapeutic tasks, and emotional bonds."
+  },
+  {
+    "construct": "Medication Adherence",
+    "normalized_construct": null,
+    "measured_by": "Medication Adherence Self-Efficacy Scale",
+    "population": "patients with essential hypertension",
+    "setting": "questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha of 0.93",
+    "justification": "(3) Medication Adherence Self-Efficacy Scale (Ogedegbe et al, 2003) for measuring the patients' adherence to antihypertensive This manuscript is accepted for publication by European Journal of Health Psychology on Feb 05, 2024 10 pharmacotherapy."
+  },
+  {
+    "construct": "Lifestyle Modification Adherence",
+    "normalized_construct": null,
+    "measured_by": "Therapeutic Adherence Scale for Hypertensive Patients for Lifestyle Modifications",
+    "population": "patients with essential hypertension",
+    "setting": "questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha value for the main study was 0.75",
+    "justification": "(4) Therapeutic Adherence Scale for Hypertensive Patients for Lifestyle Modifications (He, 2015) consisting of 11 items rated on a 1-5 scale to assess the patients' LMA behaviours in smoking and alcohol management, and daily life management including diet, exercise, and coping with stress."
+  }
+]

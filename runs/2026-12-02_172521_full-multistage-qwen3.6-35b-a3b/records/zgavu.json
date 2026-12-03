@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "gastrointestinal symptoms",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist (CBCL)",
+    "population": "LA, NYC, and HBN cohorts",
+    "setting": "parent reports",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all cohorts, we assessed child gastrointestinal (GI) symptomatology using parent reports from the CBCL for ages 1.5-5 and 4-18 years (Achenbach, 1991)."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "Screen for Child Anxiety Related Disorders-Parent version (SCARED-P)",
+    "population": "LA, NYC, and HBN cohorts",
+    "setting": "parent report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parent report: We measured anxiety-related behaviors in all cohorts using the Screen for Child Anxiety Related Disorders-Parent version (SCARED-P; Birmaher et al., 1997)."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "SCARED-C",
+    "population": "HBN cohort",
+    "setting": "youth self-report",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.94 (95% CI [0.94, 0.95)",
+    "justification": "Child report: In the HBN cohort only, youth reported on their own anxietyrelated behaviors using a child version of the SCARED scale (SCARED-C; ."
+  },
+  {
+    "construct": "anxiety diagnoses",
+    "normalized_construct": null,
+    "measured_by": "Kiddie Schedule for Affective Disorders and Schizophrenia-Children's version (KSADS)",
+    "population": "HBN cohort",
+    "setting": "computerized web-based version and semi-structured psychiatric interviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the HBN cohort, youth completed a computerized web-based version of the Kiddie Schedule for Affective Disorders and Schizophrenia-Children's version (KSADS; Kaufman et al., 1997), and both youth and parents completed semi-structured DSM-5-based psychiatric interviews with a licensed clinician (KSADS-COMP)."
+  },
+  {
+    "construct": "broader psychopathology",
+    "normalized_construct": null,
+    "measured_by": "Kiddie Schedule for Affective Disorders and Schizophrenia-Children's version (KSADS)",
+    "population": "HBN full dataset",
+    "setting": "computerized web-based version and semi-structured psychiatric interviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We constructed logistic regression models using summed GI symptoms as well as age and sex covariates to explore associations between GI symptoms and the likelihood of any diagnosis, as well as each respective KSADS DSM-5 diagnosis that occurred in more than 5% of participants."
+  }
+]

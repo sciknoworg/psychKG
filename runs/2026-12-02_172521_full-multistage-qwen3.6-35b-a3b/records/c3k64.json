@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "two-step reinforcement learning paradigm",
+    "population": "healthy individuals",
+    "setting": "computerized task",
+    "statistic": "Pearson correlation = 0.63, p = 001, 95%CI = [0.46, 0.75]",
+    "reliability": null,
+    "justification": "The players completed a two-step task designed by Kool, Cushman, & Gershman, 2016, [37]. This paradigm allowed us to distinguish the MB and MF behaviour among subjects."
+  },
+  {
+    "construct": "model-free control",
+    "normalized_construct": null,
+    "measured_by": "two-step reinforcement learning paradigm",
+    "population": "healthy individuals",
+    "setting": "computerized task",
+    "statistic": "Pearson correlation = -0.29, p = 013, 95%CI = [-0.49, -0.06]",
+    "reliability": null,
+    "justification": "The players completed a two-step task designed by Kool, Cushman, & Gershman, 2016, [37]. This paradigm allowed us to distinguish the MB and MF behaviour among subjects."
+  },
+  {
+    "construct": "social anxiety",
+    "normalized_construct": null,
+    "measured_by": "BFNE-II questionnaire",
+    "population": "players",
+    "setting": "online platform",
+    "statistic": "no significant correlation",
+    "reliability": null,
+    "justification": "Our participants played the game while their performance was being observed and evaluated by their teammate who had the observer role; therefore, we asked all players to fill the Bfne-II questionnaire (a brief fear of negative evaluation questionnaire [45]) on an online platform."
+  }
+]

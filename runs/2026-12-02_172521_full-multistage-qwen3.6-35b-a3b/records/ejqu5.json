@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "slider",
+    "population": "22 healthy participants",
+    "setting": null,
+    "statistic": "F(2, 42) = 66.31, p < .001, G2 = 0.703",
+    "reliability": null,
+    "justification": "To do so, a scale was presented for 3000ms and participants could move the slider with the ',<' and '.>' keys to reflect how they felt about their response."
+  },
+  {
+    "construct": "objective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "random-dot-motion discrimination task",
+    "population": "22 healthy participants",
+    "setting": null,
+    "statistic": "F(1, 21) = 65.18, p < .001, G2 = 0.167",
+    "reliability": null,
+    "justification": "Our experiment was designed to analyse both objective freedom of choice (i.e. the degree to which participants were truly able to decide independently of the stimulus) and subjective freedom of choice (i.e. the degree to which participants felt they were able to act freely of any influence by the stimulus)."
+  }
+]

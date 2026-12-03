@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "trust in ways of knowing",
+    "normalized_construct": null,
+    "measured_by": "Foundations of Knowledge Questionnaire",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper, we develop and validate the Foundations of Knowledge Questionnaire, a psychometric tool to measure trust in various ways of knowing."
+  },
+  {
+    "construct": "epistemic pluralism",
+    "normalized_construct": null,
+    "measured_by": "Epistemic Pluralism Scale",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .79",
+    "justification": "Epistemic pluralism refers to the idea that there are multiple ways of knowing."
+  },
+  {
+    "construct": "trust in science and scientists",
+    "normalized_construct": null,
+    "measured_by": "Trust in Science and Scientists Scale (TSSS)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "This is a self-report scale devised by Nadelson et al. (2014) to quantify trust in the scientific process and the credibility of scientists."
+  },
+  {
+    "construct": "rationalism",
+    "normalized_construct": null,
+    "measured_by": "Epistemic Orientation Short Scale (EOSS)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "It contains three subfactors: rationalism, intuitionism, and empiricism, which appear to conceptually resemble the Reason, Intuition and Personal Experience factors."
+  },
+  {
+    "construct": "intuitionism",
+    "normalized_construct": null,
+    "measured_by": "Epistemic Orientation Short Scale (EOSS)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "It contains three subfactors: rationalism, intuitionism, and empiricism, which appear to conceptually resemble the Reason, Intuition and Personal Experience factors."
+  },
+  {
+    "construct": "empiricism",
+    "normalized_construct": null,
+    "measured_by": "Epistemic Orientation Short Scale (EOSS)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "It contains three subfactors: rationalism, intuitionism, and empiricism, which appear to conceptually resemble the Reason, Intuition and Personal Experience factors."
+  },
+  {
+    "construct": "religious commitment",
+    "normalized_construct": null,
+    "measured_by": "Religious Commitment Inventory (RCI)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "This is a 10-item self-report measure created by Worthington et al. (2003) to measure adherence to religious values, beliefs, and practices."
+  },
+  {
+    "construct": "openness to experience",
+    "normalized_construct": null,
+    "measured_by": "HEXACO Openness to Experience Scale (OE)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "The Openness to Experience subscale assesses a preference for novel experiences and appreciation of art, emotion, adventure, and unusual ideas."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory: Need for Cognition and Faith in Intuition",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "The NFC subscale consists of 19 items capturing a preference for analytic thinking."
+  },
+  {
+    "construct": "faith in intuition",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory: Need for Cognition and Faith in Intuition",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "This is a self-report questionnaire devised by Epstein et al. (1996), extending on Cacioppo & Petty (1982), to measure analytic and intuitive thinking styles. These are measured independently via the Need for Cognition (NFC) and Faith in Intuition (FI) subscales."
+  },
+  {
+    "construct": "social desirability",
+    "normalized_construct": null,
+    "measured_by": "Social Desirability Scale (SDS)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "This scale measures a tendency to respond in a socially desirable way to survey questions."
+  },
+  {
+    "construct": "life satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Satisfaction with Life Scale (SWLS)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α range: .75 to .97",
+    "justification": "This scale measures global life satisfaction (Diener et al., 1985) and includes five items."
+  },
+  {
+    "construct": "problem solving",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CRT is a problem-solving task designed to measure the tendency to override immediate, intuitive but incorrect responses to a problem and reflect further to find a correct answer."
+  },
+  {
+    "construct": "religious engagement",
+    "normalized_construct": null,
+    "measured_by": "Behavioral frequency questions",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included three questions from Pennycook and colleagues' (2012) Religious Engagement Scale designed to index religious engagement and level of participation."
+  },
+  {
+    "construct": "cultural engagement",
+    "normalized_construct": null,
+    "measured_by": "Behavioral frequency questions",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first was designed to measure artistic and culture engagement and validate the Culture factor."
+  },
+  {
+    "construct": "first-hand engagement",
+    "normalized_construct": null,
+    "measured_by": "Behavioral frequency questions",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second adapted scale was designed to measure engagement in behaviour related to practicality and first-hand experience (first-hand engagement) and to validate the Personal Experience factor."
+  },
+  {
+    "construct": "persuasiveness of arguments",
+    "normalized_construct": null,
+    "measured_by": "Evidence evaluation task",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants read and rated the persuasiveness of each vignette in random order using scale from 0 (not at all persuasive) to 100 (completely persuasive)."
+  },
+  {
+    "construct": "belief in epistemically implausible claims",
+    "normalized_construct": null,
+    "measured_by": "Belief in Epistemically Implausible Claims (BEIC) Protocol",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were labelled as either believers or non-believers of implausible claims based on the Belief in Epistemically Implausible Claims (BEIC) Protocol (Martire et al., [2020])."
+  },
+  {
+    "construct": "belief in epistemically suspect claims",
+    "normalized_construct": null,
+    "measured_by": "Epistemically Suspect Belief Scale (ESBS)",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This scale is designed to measure belief in a range of epistemically suspect claims (Šrol, 2022)."
+  }
+]

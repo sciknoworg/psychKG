@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "binary lottery decision task",
+    "population": "students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure participant's degree of risk aversion, we utilized the lottery decision task employed by de Martino, Kumaran, Seymour, and Dolan (2006)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "students",
+    "setting": "virtual reality",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk preferences were measured using the decisions in the Balloon Analogue Risk Task (BART; Lejuez et al., 2002;White et al., 2008)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Bomb risk elicitation task (BRET)",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We utilized the bomb risk elicitation task (BRET), certainty equivalent method (CEM), multiple price list (MPL), and single choice lottery (SCL)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Certainty equivalent method (CEM)",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We utilized the bomb risk elicitation task (BRET), certainty equivalent method (CEM), multiple price list (MPL), and single choice lottery (SCL)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Multiple price list (MPL)",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We utilized the bomb risk elicitation task (BRET), certainty equivalent method (CEM), multiple price list (MPL), and single choice lottery (SCL)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Single choice list (SCL)",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We utilized the bomb risk elicitation task (BRET), certainty equivalent method (CEM), multiple price list (MPL), and single choice lottery (SCL)."
+  },
+  {
+    "construct": "emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": "participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured emotion regulation using the ERQ (Abler & Kessler, 2009) and personality using the NEO FFI (Borkenau & Ostendorf, 2008)."
+  },
+  {
+    "construct": "neuroticism",
+    "normalized_construct": null,
+    "measured_by": "NEO Five-Factor Inventory (NEO FFI)",
+    "population": "participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured emotion regulation with the ERQ (Abler & Kessler, 2009), Neuroticism with the NEO FFI (Borkenau & Ostendorf, 2008) for exploratory reasons."
+  },
+  {
+    "construct": "personality",
+    "normalized_construct": null,
+    "measured_by": "NEO Five-Factor Inventory (NEO FFI)",
+    "population": "participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured emotion regulation using the ERQ (Abler & Kessler, 2009) and personality using the NEO FFI (Borkenau & Ostendorf, 2008)."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "regulatory focus in sexuality",
+    "normalized_construct": null,
+    "measured_by": "Regulatory Focus in Sexuality Scale",
+    "population": "N = 742 sexually active adults from Portugal and Spain",
+    "setting": null,
+    "statistic": null,
+    "reliability": "a = .82",
+    "justification": "We used the measure developed by Rodrigues et al. (2019) and asked participants to indicate the extent to which their sexual motives and behaviors are focused on promotion (six items, a = .82; e.g., \"I am typically striving to fulfill my desires with my sex life\") or prevention (three reverse-scored items, a = .70; e.g., \"Not being careful enough with my sex life has gotten me into trouble at times\")."
+  },
+  {
+    "construct": "condom use expectancies",
+    "normalized_construct": null,
+    "measured_by": "Condom Use Expectancy Scale",
+    "population": "N = 742 sexually active adults from Portugal and Spain",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .93, α = .89, Spearman-Brown coefficient = .64",
+    "justification": "We adapted the measure developed by Nydegger et al. (2015) to assess different outcomes when using condoms with casual partners."
+  },
+  {
+    "construct": "condom use barriers",
+    "normalized_construct": null,
+    "measured_by": "Condom Barriers Scale",
+    "population": "N = 742 sexually active adults from Portugal and Spain",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .90, α = .89",
+    "justification": "We adapted the measure developed by Crosby et al. (2017) to assess different types of barriers related to condoms when having sex with casual partners."
+  }
+]

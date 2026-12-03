@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "uncertainty aversion",
+    "normalized_construct": null,
+    "measured_by": "Reward Uncertainty Decision-Making Task",
+    "population": "heavy marijuana users",
+    "setting": "laboratory task",
+    "statistic": "B=-1.33, 95% CI(B): [-1.57, -1.10], z=11.01, p<.001, OR=0.26",
+    "reliability": null,
+    "justification": "The Reward Uncertainty Decision-Making Task was a modified version of a task developed by Huettel and colleagues (2006)."
+  },
+  {
+    "construct": "marijuana withdrawal",
+    "normalized_construct": null,
+    "measured_by": "Marijuana Withdrawal Checklist",
+    "population": "heavy marijuana users",
+    "setting": "self-report questionnaire",
+    "statistic": "7.4 (6.4)",
+    "reliability": "α = 0.86",
+    "justification": "As expected, deprived users displayed significantly greater reported time since last use, reported greater withdrawal (Marijuana Withdrawal Checklist; Budney, Novy, & Hughes, 1999) and craving (Marijuana Craving Questionnaire; Heishman, Singleton, & Liguori, 2001) during the experimental session than did non-deprived users."
+  },
+  {
+    "construct": "craving",
+    "normalized_construct": null,
+    "measured_by": "Marijuana Craving Questionnaire",
+    "population": "heavy marijuana users",
+    "setting": "self-report questionnaire",
+    "statistic": "76.2 (11.6)",
+    "reliability": "α = 0.82",
+    "justification": "As expected, deprived users displayed significantly greater reported time since last use, reported greater withdrawal (Marijuana Withdrawal Checklist; Budney, Novy, & Hughes, 1999) and craving (Marijuana Craving Questionnaire; Heishman, Singleton, & Liguori, 2001) during the experimental session than did non-deprived users."
+  }
+]

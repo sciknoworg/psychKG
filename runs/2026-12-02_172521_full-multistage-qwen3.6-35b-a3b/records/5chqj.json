@@ -1,0 +1,182 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "orientation detection task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first study, the goal was to assess the patterns of accuracy and response times in a task where the options could shift during a trial. It used an orientation detection task where participants were asked to match a dynamic stimulus to a pair of response options."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "orientation detection task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first study, the goal was to assess the patterns of accuracy and response times in a task where the options could shift during a trial. It used an orientation detection task where participants were asked to match a dynamic stimulus to a pair of response options."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "orientation detection task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first study, the goal was to assess the patterns of accuracy and response times in a task where the options could shift during a trial. It used an orientation detection task where participants were asked to match a dynamic stimulus to a pair of response options."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "orientation detection task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first study, the goal was to assess the patterns of accuracy and response times in a task where the options could shift during a trial. It used an orientation detection task where participants were asked to match a dynamic stimulus to a pair of response options."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "orientation detection task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first study, the goal was to assess the patterns of accuracy and response times in a task where the options could shift during a trial. It used an orientation detection task where participants were asked to match a dynamic stimulus to a pair of response options."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "dots & location priming task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The stimulus used in Study 2 is shown in Figure 8A: participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip. Participants were asked to determine which box was most likely to have more dots in it after the end of a trial (i.e., on the next draw)."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "dots & location priming task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The stimulus used in Study 2 is shown in Figure 8A: participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip. Participants were asked to determine which box was most likely to have more dots in it after the end of a trial (i.e., on the next draw)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "dots & location priming task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The stimulus used in Study 2 is shown in Figure 8A: participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip. Participants were asked to determine which box was most likely to have more dots in it after the end of a trial (i.e., on the next draw)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "dots & location priming task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The stimulus used in Study 2 is shown in Figure 8A: participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip. Participants were asked to determine which box was most likely to have more dots in it after the end of a trial (i.e., on the next draw)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Gabor patch stimulus",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each stimulus consisted of a jittering Gabor patch whose orientation was updated every 17 ms (60Hz)."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "Gabor patch stimulus",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each stimulus consisted of a jittering Gabor patch whose orientation was updated every 17 ms (60Hz)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Gabor patch stimulus",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each stimulus consisted of a jittering Gabor patch whose orientation was updated every 17 ms (60Hz)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Gabor patch stimulus",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each stimulus consisted of a jittering Gabor patch whose orientation was updated every 17 ms (60Hz)."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "Gabor patch stimulus",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each stimulus consisted of a jittering Gabor patch whose orientation was updated every 17 ms (60Hz)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "flickering dots strips task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "flickering dots strips task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "flickering dots strips task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "flickering dots strips task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "structure learning ability",
+    "normalized_construct": null,
+    "measured_by": "Multimodal Bayesian model",
+    "population": "40 participants from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Whether a participant is better fit by a unimodal or a multimodal learner could be used as an individual difference metric reflecting either the participant's prior over environment complexity or their structure learning ability."
+  },
+  {
+    "construct": "structure learning ability",
+    "normalized_construct": null,
+    "measured_by": "Unimodal Bayesian model",
+    "population": "40 participants from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Whether a participant is better fit by a unimodal or a multimodal learner could be used as an individual difference metric reflecting either the participant's prior over environment complexity or their structure learning ability."
+  },
+  {
+    "construct": "decision strategy",
+    "normalized_construct": null,
+    "measured_by": "Multimodal Bayesian model",
+    "population": "40 participants from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "From model fits to behavior, we can identify an individual's structure learning ability and relate it to decision strategy."
+  },
+  {
+    "construct": "patch-leaving decisions",
+    "normalized_construct": null,
+    "measured_by": "planet residence times (PRT)",
+    "population": "40 participants from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To asses the effect of potential transitions to other galaxies on current stay/leave decisions, each subject's experienced transition probabilities between planet types and their PRT was correlated (Spearman rank) ( Figure 5)."
+  },
+  {
+    "construct": "foraging behavior",
+    "normalized_construct": null,
+    "measured_by": "serial stay/switch foraging task",
+    "population": "40 participants from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We investigated how humans learn in a serial stay/switch foraging task (Constantino & Daw, 2015) in which participants decide between staying to harvest a depleting patch of resources or incurring a time delay to switch to a replenished patch (Figure 1a)."
+  }
+]

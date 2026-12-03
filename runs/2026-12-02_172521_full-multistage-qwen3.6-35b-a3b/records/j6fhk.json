@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "moral decision-making",
+    "normalized_construct": null,
+    "measured_by": "moral dilemmas",
+    "population": "387 participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Moral decision-making is commonly studied using moral dilemmas involving two conflicting choices favored by two competing moral perspectives."
+  },
+  {
+    "construct": "moral learning",
+    "normalized_construct": null,
+    "measured_by": "moral RL task",
+    "population": "387 participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test these predictions, we fit our model to the data of an experiment on moral RL [27]."
+  },
+  {
+    "construct": "meta-control",
+    "normalized_construct": null,
+    "measured_by": "moral RL task",
+    "population": "387 participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One potential explanation is that only a subset of participants engaged in RL-based meta-control over the decision mechanism (CBR vs. following the rule), whereas other participants learned about which action (i.e., action vs. inaction) led to better outcomes through operant conditioning."
+  }
+]

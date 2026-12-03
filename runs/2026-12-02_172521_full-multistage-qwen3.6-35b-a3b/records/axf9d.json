@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "non-monetary skewed gambling task",
+    "population": "University of Texas at Dallas students",
+    "setting": "laboratory task",
+    "statistic": "M = .47, SD = .29",
+    "reliability": null,
+    "justification": "This novel task is comprised of two components including 1) a visual search task and 2) a risky decision-making task (Figure 1)."
+  },
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "monetary skewed gambling task",
+    "population": "University of Texas at Dallas students",
+    "setting": "laboratory task",
+    "statistic": "M = 0.44, SD = 0.35",
+    "reliability": null,
+    "justification": "Participants completed a monetary skewed gambling task based on Wu et al. (2011). The task had a series of 30 two-alternative forced-choice trials, where participants decided whether to take the risk (presented with chances of winning or losing as a pie chart) or not."
+  }
+]

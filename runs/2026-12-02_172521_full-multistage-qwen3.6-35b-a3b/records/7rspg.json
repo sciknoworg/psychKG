@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "shifted-Wald model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model parameters are the decision threshold α, the shift parameter θ, and the drift rate ξ."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "shifted-Wald model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model parameters are the decision threshold α, the shift parameter θ, and the drift rate ξ."
+  },
+  {
+    "construct": "shift parameter",
+    "normalized_construct": null,
+    "measured_by": "shifted-Wald model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model parameters are the decision threshold α, the shift parameter θ, and the drift rate ξ."
+  }
+]

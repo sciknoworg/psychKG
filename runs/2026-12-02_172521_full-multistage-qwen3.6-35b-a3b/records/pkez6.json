@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "transitional response times",
+    "normalized_construct": null,
+    "measured_by": "learning task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used variation in RT between pairs of trials (\"transitional RTs\") as an index of whether people were sensitive to the structure of the visuomotor mappings (Dykstra et al., 2022; see also Reitman & Rueter, 1980)."
+  },
+  {
+    "construct": "visuomotor mapping structure",
+    "normalized_construct": null,
+    "measured_by": "learning task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this initial experiment, we asked whether the structure of the visuomotor mapping was evident in transitional RTs."
+  },
+  {
+    "construct": "action preparation",
+    "normalized_construct": null,
+    "measured_by": "forced response task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then used a forced response time paradigm to show that when people traverse these learned visuomotor mappings during action selection, they sequentially potentiate multiple actions along the way in accordance with the structure of the mapping."
+  },
+  {
+    "construct": "error types",
+    "normalized_construct": null,
+    "measured_by": "forced response task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To visualize our results, we classified each response as either a top-, mid-, or low-level error based on shared features between the target stimulus and the stimulus associated with the response that the participant had made (Figure 4B)."
+  },
+  {
+    "construct": "motor preparation",
+    "normalized_construct": null,
+    "measured_by": "forced response task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We varied the time point at which the stimulus appeared on the screen during the beeps in order to manipulate the amount of motor preparation time participants had to make their responses on a trial-by-trial basis."
+  },
+  {
+    "construct": "action selection",
+    "normalized_construct": null,
+    "measured_by": "forced response task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then used a forced response time paradigm to show that when people traverse these learned visuomotor mappings during action selection, they sequentially potentiate multiple actions along the way in accordance with the structure of the mapping."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "forced response task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then used a forced response time paradigm to show that when people traverse these learned visuomotor mappings during action selection, they sequentially potentiate multiple actions along the way in accordance with the structure of the mapping."
+  },
+  {
+    "construct": "visuomotor decision-making",
+    "normalized_construct": null,
+    "measured_by": "forced response task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then used a forced response time paradigm to show that when people traverse these learned visuomotor mappings during action selection, they sequentially potentiate multiple actions along the way in accordance with the structure of the mapping."
+  }
+]

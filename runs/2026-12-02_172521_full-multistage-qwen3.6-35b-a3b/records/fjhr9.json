@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decisions from experience",
+    "normalized_construct": null,
+    "measured_by": "robot-sampling task",
+    "population": "UNSW students",
+    "setting": "computer booth",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Robot-sampling task A) Main design. Each trial was composed of two phases: a sampling phase (top row), and a choice phase (bottom row)."
+  },
+  {
+    "construct": "experience-based choice",
+    "normalized_construct": null,
+    "measured_by": "robot-sampling task",
+    "population": "UNSW students",
+    "setting": "computer booth",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The clear procedural advantage of using the sampling approach to study experience-based decision making is that learning and choosing are separated, because individuals do not face a tradeoff between exploration and exploitation."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "robot-sampling task",
+    "population": "UNSW students",
+    "setting": "computer booth",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Figure 2 displays the individual and group mean proportions of choices in favor of the risky alternative across conditions."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "one-shot choice or sampling paradigm",
+    "population": "UNSW students",
+    "setting": "computer booth",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present article, we focus on the alternative one-shot choice or sampling paradigm. Here, an individual freely samples outcomes from each alternative in an effort to learn the underlying distributions. After completing sampling, the individual makes one consequential choice and receives the resultant outcome."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "construct": "praiseworthiness",
+    "normalized_construct": null,
+    "measured_by": "Praiseworthiness scale",
+    "population": "200 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "M = -0.84, SD = 2.11; t(186) = -5.47, p < .001, d = -0.40",
+    "reliability": null,
+    "justification": "The main dependent measures were praiseworthiness (\"Which of these two acts do you think was more praiseworthy\"?) from -5 (\"Megan's volunteering\") to 5 (\"Kate's donation\");"
+  },
+  {
+    "construct": "emotional investment",
+    "normalized_construct": null,
+    "measured_by": "Emotional investment scale",
+    "population": "301 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "M = -1.63, SD = 1.58; t(229) = -15.60, p < .001, d = -1.03",
+    "reliability": "a = .88",
+    "justification": "emotional investment (a composite of three items, e.g. \"Who do you think feels a stronger personal connection with animals?\"; a = .88) from -5 (\"Megan\") to 5 (\"Kate\")"
+  },
+  {
+    "construct": "moral character",
+    "normalized_construct": null,
+    "measured_by": "Moral character scale",
+    "population": "301 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "M = -0.42, SD = 0.67; t(229) = -9.58, p < .001, d = -0.63",
+    "reliability": "a = .77",
+    "justification": "moral character (a composite of eight items, \"Based on the situation above, who do you think is better characterized by each of the following traits?\" including \"trustworthy,\" \"fair,\" \"kind,\" \"prudent,\" \"dishonest\" (R), \"unjust\" (R), \"mean\" (R), and \"irresponsible\" (R) from -5 (\"Megan\") to 5 (\"Kate\"), based on character traits studied by Dahlsgaard, Peterson, &Seligman, 2005 andused by Johnson &Ahn, 2020 to measure character; a = .77);"
+  },
+  {
+    "construct": "perceived benefit",
+    "normalized_construct": null,
+    "measured_by": "Perceived benefit scale",
+    "population": "200 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "M = 0.30, SD = 2.07; t(186) = 1.97, p = .051, d = 0.14",
+    "reliability": null,
+    "justification": "and benefit (\"Which of these two acts do you think resulted in greater benefit to animals\") and cost (\"Which of these two acts do you think required a greater sacrifice?\") from -5 (\"Megan's donation\") to 5 (\"Kate's volunteering\")."
+  },
+  {
+    "construct": "perceived cost",
+    "normalized_construct": null,
+    "measured_by": "Perceived cost scale",
+    "population": "301 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "M = -2.52, SD = 1.99; t(229) = -19.26, p < .001, d = 1.27",
+    "reliability": null,
+    "justification": "and cost (\"Which of these two acts do you think required a greater sacrifice?\") from -5 (\"Megan's donation\") to 5 (\"Kate's volunteering\")."
+  },
+  {
+    "construct": "time = self lay theory",
+    "normalized_construct": null,
+    "measured_by": "Time-Money Scale",
+    "population": "301 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "M = 2.04, SD = 1.24; t(229) = 24.97, p < .001, d = 1.65",
+    "reliability": "a = .66",
+    "justification": "The key measure was a novel scale, quantifying individual differences in the strength of the \"time = self\" versus \"money = self\" lay theories. This scale was composed of two sets of opposite statements, such as \"Our time is a deeper reflection of the self than our money\" vs. \"Our money is a deeper reflection of the self than our time\" (R); complete items are listed in Appendix B. Scale reliability was acceptable (a = .66)."
+  },
+  {
+    "construct": "utilitarianism",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "301 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an exploratory measure, participants also completed the Oxford Utilitarianism Scale (Kahane et al., 2018), which measures individual tendencies toward impartial beneficence (treating all people as of equal moral worth; e.g., \"From a moral perspective, people should care about the well-being of all human beings on the planet equally; they should not favor the well-being of people who are especially close to them either physically or emotionally\"; (a = .73) and toward instrumental sacrifice (being willing to sacrifice others for the greater good; e.g., \"It is permissible to torture an innocent person if this would be necessary to provide information to prevent a bomb going off that would kill hundreds of people\"; (a = .77)."
+  },
+  {
+    "construct": "impartial beneficence",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "301 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": "a = .73",
+    "justification": "As an exploratory measure, participants also completed the Oxford Utilitarianism Scale (Kahane et al., 2018), which measures individual tendencies toward impartial beneficence (treating all people as of equal moral worth; e.g., \"From a moral perspective, people should care about the well-being of all human beings on the planet equally; they should not favor the well-being of people who are especially close to them either physically or emotionally\"; (a = .73) and toward instrumental sacrifice (being willing to sacrifice others for the greater good; e.g., \"It is permissible to torture an innocent person if this would be necessary to provide information to prevent a bomb going off that would kill hundreds of people\"; (a = .77)."
+  },
+  {
+    "construct": "instrumental sacrifice",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "301 Americans from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": "a = .77",
+    "justification": "As an exploratory measure, participants also completed the Oxford Utilitarianism Scale (Kahane et al., 2018), which measures individual tendencies toward impartial beneficence (treating all people as of equal moral worth; e.g., \"From a moral perspective, people should care about the well-being of all human beings on the planet equally; they should not favor the well-being of people who are especially close to them either physically or emotionally\"; (a = .73) and toward instrumental sacrifice (being willing to sacrifice others for the greater good; e.g., \"It is permissible to torture an innocent person if this would be necessary to provide information to prevent a bomb going off that would kill hundreds of people\"; (a = .77)."
+  },
+  {
+    "construct": "morality",
+    "normalized_construct": null,
+    "measured_by": "morality traits scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.67, SE = 0.07, p < .001",
+    "reliability": "r = .80",
+    "justification": "For each profile, participants made two attitude judgments-morality (\"To what extent do you think this person is caring?\") and enjoyment (\"To what extent do you think this person is fun?\")-and rated their dating interest (\"How interested would you be in meeting this person for a date?\")."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "enjoyment scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.29, SE = 0.08, p < .001",
+    "reliability": null,
+    "justification": "For each profile, participants made two attitude judgments-morality (\"To what extent do you think this person is caring?\") and enjoyment (\"To what extent do you think this person is fun?\")-and rated their dating interest (\"How interested would you be in meeting this person for a date?\")."
+  },
+  {
+    "construct": "dating interest",
+    "normalized_construct": null,
+    "measured_by": "dating interest scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.47, SE = 0.08, p < .001",
+    "reliability": null,
+    "justification": "For each profile, participants made two attitude judgments-morality (\"To what extent do you think this person is caring?\") and enjoyment (\"To what extent do you think this person is fun?\")-and rated their dating interest (\"How interested would you be in meeting this person for a date?\")."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.23, SE = 0.07, p < .001",
+    "reliability": "r = -.76",
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.41, SE = 0.11, p < .001",
+    "reliability": "r = -.64",
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.07, SE = 0.15, p = .63",
+    "reliability": "r = -.51",
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "openness",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.16, SE = 0.05, p = .005",
+    "reliability": "r = -.64",
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "stability/neuroticism",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = -0.09, SE = 0.13, p = .47",
+    "reliability": "r = -.24",
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "employability",
+    "normalized_construct": null,
+    "measured_by": "employability scale",
+    "population": "200 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.33, SE = 0.04, p < .001",
+    "reliability": null,
+    "justification": "Finally, participants rated the employability of each applicant (\"Relative to other potential candidates, how seriously do you think this candidate should be considered for the position?\")."
+  },
+  {
+    "construct": "moral signaling motive",
+    "normalized_construct": null,
+    "measured_by": "signaling motive scale",
+    "population": "499 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "Ms = 8.52 vs 6.86; t(454) = 8.69, p < .001, d = 0.81",
+    "reliability": null,
+    "justification": "To measure (first-person) signaling motives, participants were then asked \"how important is it that you are perceived in the following ways tomorrow?\" with separate ratings of moral character (\"moral\"), power (\"powerful\"), and status (\"sophisticated\") on 0-10 scales."
+  },
+  {
+    "construct": "power signaling motive",
+    "normalized_construct": null,
+    "measured_by": "signaling motive scale",
+    "population": "499 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "Ms = 4.56 vs 8.92; t(454) = -25.23, p < .001, d = -2.36",
+    "reliability": null,
+    "justification": "To measure (first-person) signaling motives, participants were then asked \"how important is it that you are perceived in the following ways tomorrow?\" with separate ratings of moral character (\"moral\"), power (\"powerful\"), and status (\"sophisticated\") on 0-10 scales."
+  },
+  {
+    "construct": "status signaling motive",
+    "normalized_construct": null,
+    "measured_by": "signaling motive scale",
+    "population": "499 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "Ms = 6.48 vs 7.83; t(454) = -7.42, p < .001, d = -0.69",
+    "reliability": null,
+    "justification": "To measure (first-person) signaling motives, participants were then asked \"how important is it that you are perceived in the following ways tomorrow?\" with separate ratings of moral character (\"moral\"), power (\"powerful\"), and status (\"sophisticated\") on 0-10 scales."
+  },
+  {
+    "construct": "donation preference",
+    "normalized_construct": null,
+    "measured_by": "donation preference scale",
+    "population": "499 Americans from Mechanical Turk",
+    "setting": null,
+    "statistic": "M = 0.55, SD = 3.53 vs M = 1.59, SD = 3.42; t(454) = 3.21, p = .001, d = 0.30",
+    "reliability": null,
+    "justification": "Participants then rated which donation they were likelier to make on a scale from -5 to 5. The order of mentioning the time-and money-donations was counterbalanced, and the scale orientation adjusted to match. Responses were recoded so that negative numbers correspond to a time-donation preference for consistency with other studies."
+  }
+]

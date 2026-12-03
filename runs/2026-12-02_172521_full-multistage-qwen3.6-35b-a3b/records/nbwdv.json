@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Inhibitory control (inhibition of prepotent or automated responses)",
+    "normalized_construct": null,
+    "measured_by": "The Zoo Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We designed an adapted version of the task \"The Zoo Game\" by Lamm et al. (2012Lamm et al. ( , 2014 to evaluate the ability to inhibit prepotent or automatized responses based on the GO / No GO paradigm."
+  },
+  {
+    "construct": "Inhibitory control (suppression of interference by distractors)",
+    "normalized_construct": null,
+    "measured_by": "Catch the frog",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The suppression of interference from distractors is evaluated using a modified version of the \"The Flanker\" task (Traverso et al., 2015(Traverso et al., , 2018, which is based on the flanking paradigm of Eriksen and Eriksen (1974)."
+  },
+  {
+    "construct": "Updating of working memory",
+    "normalized_construct": null,
+    "measured_by": "The colored owls",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The colored owls. This task is an adapted version of the task developed by Robinson and Fuller (2004), based on the n-back paradigm used to assess the ability to update working memory."
+  },
+  {
+    "construct": "Set-shifting",
+    "normalized_construct": null,
+    "measured_by": "Find the way",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Find the way. To evaluate set-shifting ability, we designed a version of the \"Dimensional Change Card Sort\" task (Zelazo, 2006)."
+  },
+  {
+    "construct": "Delay of gratification",
+    "normalized_construct": null,
+    "measured_by": "Planes and Rewards",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Planes and Rewards. This is an adaptation of the task developed by Scheres et al. (2006Scheres et al. ( , 2014, based on the delay discounting paradigm designed to assess the ability to delay gratification."
+  },
+  {
+    "construct": "Decision making in a situation of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "The Hungry Donkey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Hungry Donkey. Decision-making in uncertain situations was evaluated through a version of the \"The Hungry Donkey\" task developed by Crone et al. (2005)."
+  },
+  {
+    "construct": "Affective reversal learning",
+    "normalized_construct": null,
+    "measured_by": "The Mechanic's Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Mechanic's Game. To evaluate affective reversal learning, we designed an adapted version of the \"Probabilistic Reversal Learning Task\" (D'Cruz et al., 2013), based on the probabilistic reversal learning paradigm (PRL)."
+  },
+  {
+    "construct": "Theory of mind",
+    "normalized_construct": null,
+    "measured_by": "Playing with Jack",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Playing with Jack. To assess the theory of mind, we adapted the \"Jack and Jill Task\" by Dennis et al. (2012)."
+  }
+]

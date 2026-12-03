@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "propensity for a 'risky' decision-making strategy",
+    "normalized_construct": null,
+    "measured_by": "Game of Dice",
+    "population": "youth from low-income households (<= 200% of the federal poverty level)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed the propensity for risky decisionmaking strategies using the Game of Dice at the 4-year follow-up visit."
+  },
+  {
+    "construct": "family conflict",
+    "normalized_construct": null,
+    "measured_by": "PhenX Family Environment Scale",
+    "population": "youth from low-income households (<= 200% of the federal poverty level)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Family conflict was measured using the family conflict subscale of the PhenX Family Environment Scale (PhenX Toolkit, 2024)."
+  },
+  {
+    "construct": "educational opportunities",
+    "normalized_construct": null,
+    "measured_by": "SEDA",
+    "population": "youth from low-income households (<= 200% of the federal poverty level)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For educational opportunities, we used SEDA, a dataset that provides standardized test scores from 3rd to 8th grade for schools across the nation (Reardon et al., 2021)."
+  },
+  {
+    "construct": "neighborhood economic opportunities",
+    "normalized_construct": null,
+    "measured_by": "Childhood Opportunity Index 2.0",
+    "population": "youth from low-income households (<= 200% of the federal poverty level)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Neighborhood economic opportunities were measured by the Childhood Opportunity Index 2.0 subindex for socioeconomic opportunities, comprised of economic indicators such as unemployment rates ."
+  }
+]

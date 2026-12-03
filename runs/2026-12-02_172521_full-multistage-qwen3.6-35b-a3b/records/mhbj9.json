@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence scale",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "R = .22",
+    "reliability": null,
+    "justification": "There was a lot of variability in the confidence scale used with 3-point, 4-point, and continuous scales being the most frequent."
+  }
+]

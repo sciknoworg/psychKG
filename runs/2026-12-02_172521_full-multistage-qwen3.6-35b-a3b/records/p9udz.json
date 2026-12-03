@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "promotion focus",
+    "normalized_construct": null,
+    "measured_by": "Regulatory Focus Questionnaire (RFQ)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α=.69",
+    "justification": "First, participants were given the Regulatory Focus Questionnaire (RFQ; Higgins et al., 2001; promotion focus, α=.69), with six items assessing promotion focus on a 1-5 scale from \"never or seldom\" to \"very often\" (e.g., \"I feel like I have made progress toward being successful in my life\")."
+  },
+  {
+    "construct": "assessment mode",
+    "normalized_construct": null,
+    "measured_by": "Regulatory Mode Scale (RMS)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α=.80",
+    "justification": "Next was the Regulatory Mode Scale (RMS; Kruglanski et al., 2000;assessment, α=.80), with 12 items evaluating assessment on a 1-6 scale from \"strongly disagree\" to \"strongly agree\" (e.g., \"I spend a great deal of time taking inventory of my positive and negative characteristics\")."
+  },
+  {
+    "construct": "high standards",
+    "normalized_construct": null,
+    "measured_by": "Maximization Scale (MS)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α=.68",
+    "justification": "Third, we included the original Maximization Scale (MS; Schwartz et al., 2002; high standards, α=.68; alternative search, α=.63; decision difficulty, α=.66), with 13 items (three for high standards, six for alternative search, and four for decision difficulty) on a 1-7 scale from \"strongly disagree\" to \"strongly agree\" (e.g., \"No matter what I do, I have the highest standards for myself\")."
+  },
+  {
+    "construct": "alternative search",
+    "normalized_construct": null,
+    "measured_by": "Maximization Scale (MS)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α=.63",
+    "justification": "Third, we included the original Maximization Scale (MS; Schwartz et al., 2002; high standards, α=.68; alternative search, α=.63; decision difficulty, α=.66), with 13 items (three for high standards, six for alternative search, and four for decision difficulty) on a 1-7 scale from \"strongly disagree\" to \"strongly agree\" (e.g., \"No matter what I do, I have the highest standards for myself\")."
+  },
+  {
+    "construct": "decision difficulty",
+    "normalized_construct": null,
+    "measured_by": "Maximization Scale (MS)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α=.66",
+    "justification": "Third, we included the original Maximization Scale (MS; Schwartz et al., 2002; high standards, α=.68; alternative search, α=.63; decision difficulty, α=.66), with 13 items (three for high standards, six for alternative search, and four for decision difficulty) on a 1-7 scale from \"strongly disagree\" to \"strongly agree\" (e.g., \"No matter what I do, I have the highest standards for myself\")."
+  },
+  {
+    "construct": "maximizing tendency",
+    "normalized_construct": null,
+    "measured_by": "Maximizing Tendency Scale (MTS)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α=.85",
+    "justification": "Finally, participants completed the Maximizing Tendency Scale (MTS; Diab et al., 2008;α=.85), with 9 items on a 1-7 scale from \"strongly disagree\" to \"strongly agree\" (e.g., \"I don't like having to settle for 'good enough'\")."
+  },
+  {
+    "construct": "task frustration",
+    "normalized_construct": null,
+    "measured_by": "hypothetical product choice task",
+    "population": "undergraduate participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After they chose the car they preferred, participants were asked on a 1-7 scale how frustrated they felt when making the choice."
+  },
+  {
+    "construct": "post-choice regret",
+    "normalized_construct": null,
+    "measured_by": "product choice task",
+    "population": "undergraduate participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α=.81",
+    "justification": "After they chose the car they preferred, participants responded on a 1-7 scale to several items measuring self-reported behaviors on the task: four items (α=.74) regarding whether they reconsidered options after eliminating them (e.g., \"I reconsidered an option that I had previously dismissed\"), five items (α=.81) about the regret they experienced (e.g., \"I regret that I had to pass up other good options\"), and three items (α=.86) about the extent to which they based their decision solely on the price of the option (e.g., \"If an option was outside my price range, I didn't even look at it further\")."
+  },
+  {
+    "construct": "reconsideration of options",
+    "normalized_construct": null,
+    "measured_by": "product choice task",
+    "population": "undergraduate participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α=.74",
+    "justification": "After they chose the car they preferred, participants responded on a 1-7 scale to several items measuring self-reported behaviors on the task: four items (α=.74) regarding whether they reconsidered options after eliminating them (e.g., \"I reconsidered an option that I had previously dismissed\"), five items (α=.81) about the regret they experienced (e.g., \"I regret that I had to pass up other good options\"), and three items (α=.86) about the extent to which they based their decision solely on the price of the option (e.g., \"If an option was outside my price range, I didn't even look at it further\")."
+  },
+  {
+    "construct": "evaluation of options",
+    "normalized_construct": null,
+    "measured_by": "product choice task",
+    "population": "undergraduate participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α=.67",
+    "justification": "Participants then responded to 10 items about the extent to which they engaged in exhaustive search (e.g., \"I didn't eliminate any options until the very end of the process\"). An exploratory factor analysis of this scale showed two factors, corresponding to the extent to which they examined dimensions (α=.71), and the extent to which they examined options (α=.67)."
+  },
+  {
+    "construct": "evaluation of dimensions",
+    "normalized_construct": null,
+    "measured_by": "product choice task",
+    "population": "undergraduate participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α=.71",
+    "justification": "Participants then responded to 10 items about the extent to which they engaged in exhaustive search (e.g., \"I didn't eliminate any options until the very end of the process\"). An exploratory factor analysis of this scale showed two factors, corresponding to the extent to which they examined dimensions (α=.71), and the extent to which they examined options (α=.67)."
+  },
+  {
+    "construct": "exhaustive search",
+    "normalized_construct": null,
+    "measured_by": "product choice task",
+    "population": "undergraduate participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to 10 items about the extent to which they engaged in exhaustive search (e.g., \"I didn't eliminate any options until the very end of the process\"). An exploratory factor analysis of this scale showed two factors, corresponding to the extent to which they examined dimensions (α=.71), and the extent to which they examined options (α=.67)."
+  },
+  {
+    "construct": "prevention focus",
+    "normalized_construct": null,
+    "measured_by": "Regulatory Focus Questionnaire (RFQ)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Although not the focus of our research, prevention focus and locomotion were measured in each of the studies as part of including the complete scales (Regulatory Focus Questionnaire and Regulatory Mode Scale)."
+  },
+  {
+    "construct": "locomotion mode",
+    "normalized_construct": null,
+    "measured_by": "Regulatory Mode Scale (RMS)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Although not the focus of our research, prevention focus and locomotion were measured in each of the studies as part of including the complete scales (Regulatory Focus Questionnaire and Regulatory Mode Scale)."
+  }
+]

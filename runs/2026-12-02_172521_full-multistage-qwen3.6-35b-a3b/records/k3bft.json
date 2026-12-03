@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "perceived goal conflict",
+    "normalized_construct": null,
+    "measured_by": "Goal Conflict Scale",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .73",
+    "justification": "The Goal Conflict Scale (α = .73) comprised three items (1 strongly disagree -5 strongly agree): \"Curative care is detrimental to palliative care;\" \"Palliative care is detrimental to curative care'\" and \"Palliative care and curative care are in conflict with one another.\""
+  },
+  {
+    "construct": "perceived goal complementarity",
+    "normalized_construct": null,
+    "measured_by": "Goal Complementarity Scale",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .68",
+    "justification": "The Goal Complementarity Scale (α = .68) comprised five items. Two were on a scale from 1 very harmful to 5 very helpful: \"Does being successful achieving palliative goals for a patient have a helpful, harmful, or no effect at all on achieving curative goals for a patient?\" and \"Does being successful achieving curative goals for a patient have a helpful, harmful, or no effect at all on achieving palliative goals for a patient?\" The other two were on a scale from 1 strongly disagree to 5 strongly agree: \"Curative care is helpful to palliative care\" and \"Palliative care is helpful to curative care.\""
+  },
+  {
+    "construct": "importance of palliative goals",
+    "normalized_construct": null,
+    "measured_by": "Palliative care is a strong priority",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Importance of palliative goals was assessed with one item: \"Palliative care is a strong priority\" (1 strongly disagree -7 strongly agree)."
+  },
+  {
+    "construct": "importance of curative goals",
+    "normalized_construct": null,
+    "measured_by": "Curative care is a strong priority",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Importance of curative care goals was assessed with one item: \"Curative care is a strong priority\" (1 strongly disagree -7 strongly agree)."
+  },
+  {
+    "construct": "palliative care willingness",
+    "normalized_construct": null,
+    "measured_by": "If a patient requested a palliative procedure or treatment instead of a curative treatment, I would be willing to fulfill that request (if possible) or support them in making the request of other medical personnel",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Palliative care willingness was assessed with one item: \"If a patient requested a palliative procedure or treatment instead of a curative treatment, I would be willing to fulfill that request (if possible) or support them in making the request of other medical personnel\" (1 strongly disagree -7 strongly agree)."
+  },
+  {
+    "construct": "curative care willingness",
+    "normalized_construct": null,
+    "measured_by": "If a patient requested a curative procedure or treatment that I did not believe would work, I would be willing to fulfill that request (if possible) or support them in making the request of other medical personnel",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Curative care willingness was also assessed with a single item: \"If a patient requested a curative procedure or treatment that I did not believe would work, I would be willing to fulfill that request (if possible) or support them in making the request of other medical personnel\" (1 strongly disagree -7 strongly agree)."
+  },
+  {
+    "construct": "positive other-directed emotion",
+    "normalized_construct": null,
+    "measured_by": "How much do you currently feel nurturing?",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Positive other-directed emotion was assessed with two items: \"How much do you currently feel nurturing?\" and \"How much do you currently feel compassionate?\" (1 not at all -7 extremely)."
+  },
+  {
+    "construct": "threat to medical identity",
+    "normalized_construct": null,
+    "measured_by": "I feel less competent when I am faced with a patient who has a medical problem that I cannot solve",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Threat to medical identity was assessed with a single item: \"I feel less competent when I am faced with a patient who has a medical problem that I cannot solve\" (1 strongly disagree -7 strongly agree)."
+  },
+  {
+    "construct": "interpersonal empathy gap",
+    "normalized_construct": null,
+    "measured_by": "The patients I see who are dealing with disease or illness feel it is important to seek:",
+    "population": "nationally representative U.S. healthcare providers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Empathy gap was operationalized as the difference between two counterbalanced items: \"The patients I see who are dealing with disease or illness feel it is important to seek:\" and \"If you were a patient dealing with disease or illness, you would feel it is important to seek:\" (1 curative care -7 palliative care)."
+  }
+]

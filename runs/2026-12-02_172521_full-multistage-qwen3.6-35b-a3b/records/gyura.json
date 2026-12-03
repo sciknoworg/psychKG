@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "Actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "10-item questionnaire",
+    "population": "managers",
+    "setting": null,
+    "statistic": null,
+    "reliability": "ωt = .76",
+    "justification": "Actively open-minded thinking. AOT was measured with a 10-item questionnaire (recommended at the time by the Society for Judgment and Decision-making; https://sjdm.org/) where participants rated their level of agreement with the statements (e.g. \"People should take into consideration evidence that goes against conclusions they favor\" or \"Changing your mind is a RUNNING HEAD: TESTING THE THEORY OF GOOD THINKING AND DECIDING IN MANAGEMENT sign of weakness\" [reverse-coded]) on a 5-point scale (1 = completely disagree, 5 = completely agree), and the final score was calculated by averaging these ratings 1 ."
+  },
+  {
+    "construct": "Actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "11-item scale",
+    "population": "managers",
+    "setting": null,
+    "statistic": null,
+    "reliability": "ωt = .71",
+    "justification": "AOT. This time we measured AOT with currently recommended 11-item scale available at https://sjdm.org/dmidi/Actively_Open-Minded_Thinking_Beliefs.html and scoring was similar as before -calculating average of the participants' ratings on a 5-point scale (1 = completely disagree, 5 = completely agree)."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "12 items version of the International Cognitive Ability Resource (ICAR)",
+    "population": "managers",
+    "setting": null,
+    "statistic": null,
+    "reliability": "ωt = .87",
+    "justification": "Cognitive ability. We measured cognitive ability with a 12 items version of the International Cognitive Ability Resource (ICAR; for details see icar-project.com and Condon and Revelle, 2014)."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "cognitive reflection test (CRT)",
+    "population": "managers",
+    "setting": null,
+    "statistic": null,
+    "reliability": "ωt = .70",
+    "justification": "Cognitive reflection test (CRT). As a measure of cognitive ability, this time we used the cognitive reflection test (CRT; Frederick, 2005)."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "managers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mini International Personality Item Pool questionnaire (Mini IPIP). Mini IPIP (Donnellan et al., 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "IPIP 50",
+    "population": "managers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "IPIP 50. This time we also decided to measure personality traits with more items than before to get a more reliable measure. To do that we used a Croatian translation of IPIP50 (Mlačić & Šakić, 2008) which captures each of the five factors with ten items."
+  },
+  {
+    "construct": "Manager's decision-making quality",
+    "normalized_construct": null,
+    "measured_by": "Manager's Decision-making quality scale (Wood, 2012)",
+    "population": "subordinates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Manager's Decision-making quality scale (Wood, 2012). This scale consisted of eight items assessing subordinates' perceptions of their managers' decision-making quality and success."
+  },
+  {
+    "construct": "Manager's decision-making quality",
+    "normalized_construct": null,
+    "measured_by": "scale used by Wood and Highhouse (2014)",
+    "population": "subordinates",
+    "setting": null,
+    "statistic": null,
+    "reliability": "ωt = .91",
+    "justification": "Manager's Decision-making quality. This time we opted for a similar, but a bit different scale used by Wood and Highhouse (2014). Instead of eight, this scale consists of five statements on which, again, subordinates rated their managers on a 5-point scale (1 = completely disagree, 5 = completely agree)."
+  },
+  {
+    "construct": "Manager's intellectual humility",
+    "normalized_construct": null,
+    "measured_by": "Expressed humility scale (Owens et al., 2013)",
+    "population": "subordinates",
+    "setting": null,
+    "statistic": null,
+    "reliability": "ωt = .96",
+    "justification": "Manager's Intellectual humility. Intellectual humility was measured with Expressed humility scale (Owens et al., 2013) consisting of nine items (e.g. \"This person actively seeks feedback even if it is critical\", or \"This person acknowledges when others have more knowledge and skills than him/herself\")."
+  },
+  {
+    "construct": "Job satisfaction",
+    "normalized_construct": null,
+    "measured_by": "single item",
+    "population": "subordinates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Job satisfaction. We measured subordinates' job satisfaction with a single item (a 5-point scale, ranging from 1 = very unsatisfied to 5 = very satisfied) assessing their satisfaction with their job, overall."
+  },
+  {
+    "construct": "Perceived organizational support",
+    "normalized_construct": null,
+    "measured_by": "Perceived organizational support (Eisenberger et al., 1986)",
+    "population": "subordinates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived organizational support (Eisenberger et al., 1986) was measured with eight statements (e.g. \"This organization really cares about my well-being\", or \"The organization does not value my extra effort\") for which participants indicated their level of agreement on a seven-point scale (1 = completely disagree, 7 = completely agree)."
+  },
+  {
+    "construct": "Manager's AOT perceptions",
+    "normalized_construct": null,
+    "measured_by": "two statements",
+    "population": "subordinates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The subordinates rated two statements about their superiors that we developed and that reflected the core of AOT (\"My superior looks for arguments and information that could be contrary to his/her existing views and initial decisions.\" and \"My superior changes his/her opinion if the circumstances change, that is, if there are good arguments for the change.\") using a seven-point scale (1 = completely disagree, 7 = completely agree)."
+  },
+  {
+    "construct": "Psychological safety",
+    "normalized_construct": null,
+    "measured_by": "7-items scale developed by Edmondson (1999)",
+    "population": "subordinates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychological safety. We measured psychological safety with a 7-items scale developed by Edmondson (1999)."
+  }
+]

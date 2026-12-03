@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "short form of the Hagen Matrices Test",
+    "population": "stratified national U.S. sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .65",
+    "justification": "To assess cognitive ability, we used the short form of the Hagen Matrices Test (Heydasch et al., 2013), a measure previously validated against a general measure of intelligence (Intelligence Structure Test: I-S-T 2000R)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate if participants perceived their estimations for complex lotteries as less precise, we aggregated confidence ratings within participants and conducted a one-sided paired Wilcoxon signed-rank test."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Answers were recorded on a 7-point Likert scale ranging from not sure at all to completely sure."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "looking time proportion",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine whether a possible difference between the elicitation formats could be due to the avoidance of cognitive effort in binary choices, we further implemented two process measures of cognitive effort, looking time proportion (i.e., time spent looking at the complex option divided by time spent looking at the simple option) and decision speed."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "decision speed",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine whether a possible difference between the elicitation formats could be due to the avoidance of cognitive effort in binary choices, we further implemented two process measures of cognitive effort, looking time proportion (i.e., time spent looking at the complex option divided by time spent looking at the simple option) and decision speed."
+  },
+  {
+    "construct": "complexity aversion",
+    "normalized_construct": null,
+    "measured_by": "valuation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the valuation task, participants indicated their minimum selling price by entering a number into an input field on the screen."
+  },
+  {
+    "construct": "complexity aversion",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the choice task, participants chose the lottery they preferred out of two options displayed on the left and right side of the screen (simple and complex)."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "valuation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the valuation task, participants indicated their minimum selling price by entering a number into an input field on the screen."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the choice task, participants chose the lottery they preferred out of two options displayed on the left and right side of the screen (simple and complex)."
+  },
+  {
+    "construct": "expected value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the choice task, we added five levels of expected value differences (-15%, -7.5%, 0%, +7,5%, +15%), resulting in 30 lottery pairs."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "valuation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the valuation task, participants indicated their minimum selling price by entering a number into an input field on the screen."
+  }
+]

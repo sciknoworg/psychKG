@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "cheating",
+    "normalized_construct": null,
+    "measured_by": "matrices task",
+    "population": "1,158 participants",
+    "setting": "online study",
+    "statistic": "M=0.45, SD=0.39",
+    "reliability": null,
+    "justification": "Participants were invited to a study about \"problem solving\" and were first given instructions about the main task they would perform: an online version of the matrices task (Mazar et al., 2008)."
+  },
+  {
+    "construct": "lawfulness",
+    "normalized_construct": null,
+    "measured_by": "Rule Orientation scale",
+    "population": "1,039 participants",
+    "setting": "follow-up survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.921",
+    "justification": "We asked participants to complete several questionnaires used in earlier research to measure the tendency to follow rules: Rule Orientation scale (Fine et al., 2016; 12 items, Cronbach's alpha = 0.921),"
+  },
+  {
+    "construct": "lawfulness",
+    "normalized_construct": null,
+    "measured_by": "Perceived Obligation to Obey the Law (POOL)",
+    "population": "1,039 participants",
+    "setting": "follow-up survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.827",
+    "justification": "Perceived Obligation to Obey the Law (POOL, Tyler, 2006;6 items, Cronbach's alpha = 0.827),"
+  },
+  {
+    "construct": "lawfulness",
+    "normalized_construct": null,
+    "measured_by": "General Neutralization Acceptance scale",
+    "population": "1,039 participants",
+    "setting": "follow-up survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.822",
+    "justification": "General Neutralization Acceptance scale (Esbensen and Osgood, 1999); 9 items, Cronbach's alpha = 0.822),"
+  },
+  {
+    "construct": "lawfulness",
+    "normalized_construct": null,
+    "measured_by": "Mechanisms of Moral Disengagement",
+    "population": "1,039 participants",
+    "setting": "follow-up survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.777",
+    "justification": "and Mechanisms of Moral Disengagement (Moore et al., 2012;8 items, Cronbach's alpha = 0.777)."
+  },
+  {
+    "construct": "lawfulness",
+    "normalized_construct": null,
+    "measured_by": "scenarios describing situations with temptations for unethical consumption",
+    "population": "1,039 participants",
+    "setting": "follow-up survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.762",
+    "justification": "Participants also read four scenarios (from Fine et al., 2016) describing situations with temptations for unethical consumption (e.g., buy an iPad on the black market, download a software program illegally)."
+  }
+]

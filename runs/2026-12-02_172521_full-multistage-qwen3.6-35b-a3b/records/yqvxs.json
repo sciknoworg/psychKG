@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision outcomes",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome random dot motion task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The continuous-outcome version of the task is of theoretical interest because it leads to a striking and unexpected pattern of findings that represents a challenge to the circular diffusion model -namely, it can result in bimodal distributions of decision outcomes."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome random dot motion task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This interest has led to the development of models of continuousoutcome decision processes like the circular diffusion model that predict joint distributions of decision outcomes and response times (RT)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome random dot motion task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "There were large individual differences in RT and accuracy in both experiments and in whether or not bimodal error distributions were obtained."
+  }
+]

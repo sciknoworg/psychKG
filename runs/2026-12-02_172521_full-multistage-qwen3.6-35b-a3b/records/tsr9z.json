@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "perceptual color averaging task",
+    "population": "human participants",
+    "setting": "laboratory task",
+    "statistic": "Mean accuracy was lowest for low confidence and highest for high confidence (M1 = 0.17, M2 = 0.39, M3 = 0.55, M4 = 0.73, M5 = 0.84, M6 = 0.91)",
+    "reliability": null,
+    "justification": "Across nine different experiments (total N = 176), participants performed a perceptual color averaging task. We asked participants to decide, as fast and accurately as possible, whether the average color of eight elements was red or blue ( Figure 1A) and to then indicate how confident they felt about having made the correct choice on a six-point scale running from (\"certainly wrong\") to 6 (\"certainly correct\")."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "six-point confidence scale",
+    "population": "human participants",
+    "setting": "laboratory task",
+    "statistic": "Mean accuracy was lowest for low confidence and highest for high confidence (M1 = 0.17, M2 = 0.39, M3 = 0.55, M4 = 0.73, M5 = 0.84, M6 = 0.91)",
+    "reliability": null,
+    "justification": "We asked participants to decide, as fast and accurately as possible, whether the average color of eight elements was red or blue ( Figure 1A) and to then indicate how confident they felt about having made the correct choice on a six-point scale running from (\"certainly wrong\") to 6 (\"certainly correct\")."
+  }
+]

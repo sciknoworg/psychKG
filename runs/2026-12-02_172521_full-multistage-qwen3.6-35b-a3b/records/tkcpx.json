@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Modality switching costs",
+    "normalized_construct": null,
+    "measured_by": "property verification task",
+    "population": "native speakers of English",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The behavioural study did not replicate previous findings, but showed that response time in the property verification task was not best explained by perceptual modality switching costs (i.e., loud *bright* takes longer than red *bright* because of switch from audition to vision); nor was it best explained by linguistic switch alone (i.e., switch from one linguistic dimension to another)."
+  },
+  {
+    "construct": "Modality switching costs",
+    "normalized_construct": null,
+    "measured_by": "Event-related EEG potentials (ERP)",
+    "population": "native speakers of English",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The present study sets out to test whether embodied and linguistic components both contribute to MSCs, and explore their activations during online processing using event-related EEG potentials (ERP)."
+  },
+  {
+    "construct": "Modality switching costs",
+    "normalized_construct": null,
+    "measured_by": "128-channel EEG net",
+    "population": "native speakers of English",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "High-density EEG was recorded continuously using Hydrocel instead of the conventional test of ANOVA which commits the language-as-fixed-e ect fallacy (Clark, 1973)."
+  },
+  {
+    "construct": "Modality switching costs",
+    "normalized_construct": null,
+    "measured_by": "EPrime 1.0",
+    "population": "native speakers of English",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Apparatus. Words were presented on a 19-inch CRT monitor operating at 100Hz refresh rate using EPrime 1.0, and behavioural responses were recorded using a QWERTY keyboard."
+  }
+]

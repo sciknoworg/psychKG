@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "context effects",
+    "normalized_construct": null,
+    "measured_by": "Relative Choice Share of the Target (RST)",
+    "population": "55 individuals (36 female, 19 male, age 18-35, M = 23.80, SD = 3.85), mainly students of psychology from the University of Freiburg",
+    "setting": "single-person lab room",
+    "statistic": "median of the RST was .481 (95% BCI: [.474, .487])",
+    "reliability": null,
+    "justification": "As our core behavioral measure, we relied on the relative choice share of the target (RST), a standard measure of context effects that controls for prior biases (perceptual condition) or risk attitudes (preferential condition):"
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "risky choice task",
+    "population": "55 individuals (36 female, 19 male, age 18-35, M = 23.80, SD = 3.85), mainly students of psychology from the University of Freiburg",
+    "setting": "single-person lab room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experimental task was either a risky choice between three lotteries with two equiprobable outcomes each or a perceptual length-discrimination task."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "perceptual length-discrimination task",
+    "population": "55 individuals (36 female, 19 male, age 18-35, M = 23.80, SD = 3.85), mainly students of psychology from the University of Freiburg",
+    "setting": "single-person lab room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experimental task was either a risky choice between three lotteries with two equiprobable outcomes each or a perceptual length-discrimination task."
+  },
+  {
+    "construct": "information-search strategies",
+    "normalized_construct": null,
+    "measured_by": "transition-based classification",
+    "population": "55 individuals (36 female, 19 male, age 18-35, M = 23.80, SD = 3.85), mainly students of psychology from the University of Freiburg",
+    "setting": "single-person lab room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We relied on a transition-based classification (Noguchi & Stewart, 2014) to classify the information-search strategies using a total of four different transition types (see also the Method section and Figure 3)."
+  },
+  {
+    "construct": "eye-movement patterns",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking device",
+    "population": "55 individuals (36 female, 19 male, age 18-35, M = 23.80, SD = 3.85), mainly students of psychology from the University of Freiburg",
+    "setting": "single-person lab room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, eye-movement data was recorded using an SMI RED500 eye-tracking device."
+  },
+  {
+    "construct": "repulsion effect",
+    "normalized_construct": null,
+    "measured_by": "Relative Choice Share of the Target (RST)",
+    "population": "55 individuals (36 female, 19 male, age 18-35, M = 23.80, SD = 3.85), mainly students of psychology from the University of Freiburg",
+    "setting": "single-person lab room",
+    "statistic": "median of the RST was .481 (95% BCI: [.474, .487]), corresponding to a medium-to-large effect size of d = 0.773 (95% CI: [0.468, 1.071])",
+    "reliability": null,
+    "justification": "If it is above 0 on the real line, then there is an attraction effect (i.e., RST > 1 2 ). If it is below 0 on the real line, then there is a repulsion effect (i.e., reversed attraction effect; RST < 1 2 )."
+  },
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "Relative Choice Share of the Target (RST)",
+    "population": "55 individuals (36 female, 19 male, age 18-35, M = 23.80, SD = 3.85), mainly students of psychology from the University of Freiburg",
+    "setting": "single-person lab room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "If it is above 0 on the real line, then there is an attraction effect (i.e., RST > 1 2 )."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "multiattribute linear ballistic accumulator model (MLBA)",
+    "population": "55 individuals (36 female, 19 male, age 18-35, M = 23.80, SD = 3.85), mainly students of psychology from the University of Freiburg",
+    "setting": "single-person lab room",
+    "statistic": "predictive accuracy of choices was somewhat poor for a majority of participants, ranging from 36% to a maximum of 62% (averaging at 45%, SD = 8%)",
+    "reliability": null,
+    "justification": "In order to obtain a more principled characterization of individuals' choice behavior and their associated latencies, we fitted the multiattribute linear ballistic accumulator model (MLBA;Trueblood et al., 2014)."
+  }
+]

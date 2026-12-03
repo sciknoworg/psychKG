@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "6point likert scale",
+    "population": "young adults",
+    "setting": "recognition memory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Importantly, in the recognition task, participants reported success of memory retrieval (i.e., \"I was shown this object during the encoding task\") or failure (i.e., \"I was not shown this object during the encoding task\") along with their decision confidence using 6point likert scale (\"Definitely old,\" \"Probably old,\" \"Maybe old,\" \"Maybe new,\" \"Probably new,\" \"Definitely new\")."
+  },
+  {
+    "construct": "recollection",
+    "normalized_construct": null,
+    "measured_by": "late posterior positivity (LPP)",
+    "population": "young adults",
+    "setting": "EEG recording",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Numerous studies have proposed that the late posterior positivity (or the LPP) is an electrophysiological marker of recollection-based recognition (Friedman & Johnson, 2000;Rugg & Curran, 2007)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "late posterior positivity (LPP)",
+    "population": "young adults",
+    "setting": "EEG recording",
+    "statistic": "r = -0.879, p < 0.001 in Dataset 1; r = 0.842, p < 0.001 in Dataset 2",
+    "reliability": null,
+    "justification": "Here, we show that the LPP is not a pure measure of recollection. Instead, it primarily tracks the evidence accumulation process for recognition decisions regardless of the presence of the episodic memory signal, striking a close parallel with the neural correlate of evidence accumulator for perceptual decision making."
+  },
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "late posterior positivity (LPP)",
+    "population": "young adults",
+    "setting": "EEG recording",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Past studies have proposed the late posterior positivity (or LPP) as an electrophysiological marker of recollection-based memory retrieval."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "recognition memory task",
+    "population": "young adults",
+    "setting": "recognition memory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Importantly, in the recognition task, participants reported success of memory retrieval (i.e., \"I was shown this object during the encoding task\") or failure (i.e., \"I was not shown this object during the encoding task\") along with their decision confidence using 6point likert scale (\"Definitely old,\" \"Probably old,\" \"Maybe old,\" \"Maybe new,\" \"Probably new,\" \"Definitely new\")."
+  }
+]

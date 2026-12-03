@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "choice impulsivity",
+    "normalized_construct": null,
+    "measured_by": "binary choice",
+    "population": "38 adults recruited through Prolific",
+    "setting": "online task via Qualtrics",
+    "statistic": "M(Pr choice (LL > SS)) = .32, 95% HDI = [.23, .42]",
+    "reliability": null,
+    "justification": "Across all participants, choice pairs, and trials, the decisions that participants made in the choice condition consistently favored the SS option, M(Pr choice (LL > SS)) = .32, 95% HDI = [.23, .42] indicating a general tendency toward choice impulsivity in our sample."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "binary choice",
+    "population": "38 adults recruited through Prolific",
+    "setting": "online task via Qualtrics",
+    "statistic": "log(k) = −0.04 (95% HDI = [−0.15, 0.10])",
+    "reliability": null,
+    "justification": "We fit a hyperbolic discounting model to the choice data and to the pricing data using a hierarchical Bayesian implementation of the hyperbolic discounting model (Molloy et al., 2020;Kvam et al., n.d.). For the choice data, the group-level estimate of the discounting rate was log(k) = −0.04 (95% HDI = [−0.15, 0.10])."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "willingness-to-pay judgments",
+    "population": "38 adults recruited through Prolific",
+    "setting": "online task via Qualtrics",
+    "statistic": "log(k) = −7.14 (95% HDI = [−7.96, −2.83])",
+    "reliability": null,
+    "justification": "We fit a hyperbolic discounting model to the choice data and to the pricing data using a hierarchical Bayesian implementation of the hyperbolic discounting model (Molloy et al., 2020;Kvam et al., n.d.). For the price data, the group-level estimate of the discounting rate was significantly lower, log(k) = −7.14 (95% HDI = [−7.96, −2.83])."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "construct": "eating disorder symptoms",
+    "normalized_construct": null,
+    "measured_by": "Eating Disorder Examination Questionnaire (EDE-Q)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The screener included the EDE Questionnaire (EDE-Q; , which asked participants to rate the frequency of eating disorder symptoms and behaviors from 0 ('No days') to 6 ('Every day') as well as selfreports of eating-related and non-eating-related psychiatric disorders."
+  },
+  {
+    "construct": "arousal",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, throughout the learning task, participants rated their current state on four measures: arousal (denoted as 'alertness' to avoid semantic confusion or a specific positive/negative valence), happiness, hunger, and thirst on Likert scales ranging from 1 through 6."
+  },
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, throughout the learning task, participants rated their current state on four measures: arousal (denoted as 'alertness' to avoid semantic confusion or a specific positive/negative valence), happiness, hunger, and thirst on Likert scales ranging from 1 through 6."
+  },
+  {
+    "construct": "hunger",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, throughout the learning task, participants rated their current state on four measures: arousal (denoted as 'alertness' to avoid semantic confusion or a specific positive/negative valence), happiness, hunger, and thirst on Likert scales ranging from 1 through 6."
+  },
+  {
+    "construct": "thirst",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, throughout the learning task, participants rated their current state on four measures: arousal (denoted as 'alertness' to avoid semantic confusion or a specific positive/negative valence), happiness, hunger, and thirst on Likert scales ranging from 1 through 6."
+  },
+  {
+    "construct": "perceived healthiness",
+    "normalized_construct": null,
+    "measured_by": "food-stimuli ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated each food item (randomized order) on the perceived healthiness on a 6-point scale ranging from 1 'very unhealthy' to 6 'very healthy'."
+  },
+  {
+    "construct": "calorie estimation",
+    "normalized_construct": null,
+    "measured_by": "food-stimuli ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They next estimated the total number of calories for 20 of the food items (10 low and 10 high-calorie items) and had a maximum of 15 seconds to answer."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "reward-learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether food biases influence reward learning and decision-making, we designed a novel reward learning paradigm ( Figure 1A)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "reward-learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether food biases influence reward learning and decision-making, we designed a novel reward learning paradigm ( Figure 1A)."
+  },
+  {
+    "construct": "binge-eating behavior",
+    "normalized_construct": null,
+    "measured_by": "Eating Attitudes Test (EAT-26)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "DE participants also engaged in more binge-eating and purge behaviors than the TE group in the last six months (all ps > 0.001, Figure S1B, measures from Eating Attitudes Test: ."
+  },
+  {
+    "construct": "purge behavior",
+    "normalized_construct": null,
+    "measured_by": "Eating Attitudes Test (EAT-26)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "DE participants also engaged in more binge-eating and purge behaviors than the TE group in the last six months (all ps > 0.001, Figure S1B, measures from Eating Attitudes Test: ."
+  },
+  {
+    "construct": "restraint behavior",
+    "normalized_construct": null,
+    "measured_by": "EDE-Q subscales",
+    "population": null,
+    "setting": null,
+    "statistic": "all ps > 0.001",
+    "reliability": null,
+    "justification": "As expected, we found DE participants to report higher eating, shape and weight concerns as well as restraint behavior, as calculated by EDE-Q subscales (all ps > 0.001, Figure S1A)."
+  },
+  {
+    "construct": "eating, shape and weight concerns",
+    "normalized_construct": null,
+    "measured_by": "EDE-Q subscales",
+    "population": null,
+    "setting": null,
+    "statistic": "all ps > 0.001",
+    "reliability": null,
+    "justification": "As expected, we found DE participants to report higher eating, shape and weight concerns as well as restraint behavior, as calculated by EDE-Q subscales (all ps > 0.001, Figure S1A)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Liebowitz Social Anxiety Scale (LSAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety, and Stress Scale-21 (DASS-21)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety, and Stress Scale-21 (DASS-21)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "obsessive-compulsive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Obsessive-Compulsive Inventory (OCI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "behavioral inhibition and activation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Activation and Behavioral Inhibition Scale (BIS/BAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "pleasure",
+    "normalized_construct": null,
+    "measured_by": "Snaith-Hamilton-Pleasure Scale (SHAPS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five questionnaires evaluated affective dispositions such as anxiety and depression: the Depression, Anxiety, and Stress Scale-21 ('DASS-21': Henry & Crawford, 2005), Liebowitz Social Anxiety Scale ('LSAS': Heimberg et al., 1999), Obsessive-Compulsive Inventory ('OCI': Foa et al., 2002), Behavioral Activation and Behavioral Inhibition Scale ('BIS/BAS': Carver & White, 1994), and the Snaith-Hamilton-Pleasure Scale ('SHAPS': Nakonezny et al., 2010)."
+  },
+  {
+    "construct": "interoceptive awareness",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Assessment of Interoceptive Awareness (MAIA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "One questionnaire examined interoceptive awareness: the Multidimensional Assessment of Interoceptive Awareness ('MAIA': Mehling et al., 2018)."
+  },
+  {
+    "construct": "power of food",
+    "normalized_construct": null,
+    "measured_by": "Power of Food Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This included two more questionnaires characterizing eating behavior: the Power of Food Scale (Cappelleri et al., 2009) and the Eating Attitudes Test (' EAT-26': Garner et al., 1982)."
+  },
+  {
+    "construct": "psychiatric disorders",
+    "normalized_construct": null,
+    "measured_by": "screener",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The screener included the EDE Questionnaire (EDE-Q; , which asked participants to rate the frequency of eating disorder symptoms and behaviors from 0 ('No days') to 6 ('Every day') as well as selfreports of eating-related and non-eating-related psychiatric disorders."
+  }
+]

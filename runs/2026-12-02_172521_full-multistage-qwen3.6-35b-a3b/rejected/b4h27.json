@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.8
+    },
+    "record": {
+      "construct": "intelligence",
+      "normalized_construct": null,
+      "measured_by": "Wechsler Test of Adult Reading (WTAR)",
+      "population": null,
+      "setting": null,
+      "statistic": "F(2,118) = 0.16; p = 0.854",
+      "reliability": null,
+      "justification": "After participants completed the task, they completed the WTAR, which involves pronouncing fifty irregularly spelled words. This vocabulary test is considered a measure of intelligence, and performance is thought to be unaffected by cognitive decline."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.0
+    },
+    "record": {
+      "construct": "social decision-making",
+      "normalized_construct": null,
+      "measured_by": "Decision task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Next, participants completed a decision task, with House and Face trials intermixed. Participants were instructed that, on Face trials, they would see two stimuli representing two different Player As and they would have to decide which Player A they would prefer to play with (i.e., who they would take a proposed split from)."
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "two-stage decision-making task",
+    "population": "140 participants",
+    "setting": "online",
+    "statistic": "t(128.97) = -2.374, p < .01",
+    "reliability": null,
+    "justification": "Because the choices between spaceships are equivalent between the first-stage states, this task allows us to distinguish between model-based and model-free strategies."
+  },
+  {
+    "construct": "model-free control",
+    "normalized_construct": null,
+    "measured_by": "two-stage decision-making task",
+    "population": "140 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because the choices between spaceships are equivalent between the first-stage states, this task allows us to distinguish between model-based and model-free strategies."
+  }
+]

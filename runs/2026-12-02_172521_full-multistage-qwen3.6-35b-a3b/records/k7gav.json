@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": "students",
+    "setting": "cross-domain experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both sessions the participants observe a sequence of evidence frames (presented at 2 Hz) and report their choice and confidence."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "free-response protocol",
+    "population": "students",
+    "setting": "cross-domain experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the free-response session, accuracy corresponds to the fraction of trials in which subjects selected the stream generated from the higher Gaussian."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "interrogation protocol",
+    "population": "students",
+    "setting": "cross-domain experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the interrogation session, accuracy corresponds to the selection of the alternative which received higher evidence in that trial, as selecting based on this is the best strategy a subject can adopt."
+  },
+  {
+    "construct": "metacognitive accuracy",
+    "normalized_construct": null,
+    "measured_by": "type-2 AUROC measure",
+    "population": "students",
+    "setting": "cross-domain experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three measures of confidence resolution were computed: i) the difference between the confidence of correct and error responses, ii) the trial by trial Gamma correlation between confidence and accuracy (Nelson, 1984), iii) the type-2 AUROC measure of metacognitive performance (Fleming & Lau, 2014)."
+  },
+  {
+    "construct": "metacognitive accuracy",
+    "normalized_construct": null,
+    "measured_by": "Gamma correlation",
+    "population": "students",
+    "setting": "cross-domain experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three measures of confidence resolution were computed: i) the difference between the confidence of correct and error responses, ii) the trial by trial Gamma correlation between confidence and accuracy (Nelson, 1984), iii) the type-2 AUROC measure of metacognitive performance (Fleming & Lau, 2014)."
+  },
+  {
+    "construct": "confidence resolution",
+    "normalized_construct": null,
+    "measured_by": "type-2 AUROC measure",
+    "population": "students",
+    "setting": "cross-domain experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Notably, the bias-free type 2 AUROC metric of metacognitive sensitivity revealed significantly increased confidence resolution in the interrogation condition despite first-order performance being lower in this condition."
+  },
+  {
+    "construct": "confidence resolution",
+    "normalized_construct": null,
+    "measured_by": "Gamma correlation",
+    "population": "students",
+    "setting": "cross-domain experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three measures of confidence resolution were computed: i) the difference between the confidence of correct and error responses, ii) the trial by trial Gamma correlation between confidence and accuracy (Nelson, 1984), iii) the type-2 AUROC measure of metacognitive performance (Fleming & Lau, 2014)."
+  }
+]

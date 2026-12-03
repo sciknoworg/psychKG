@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "automatic evaluations",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": "adult volunteers recruited from the Project Implicit educational website",
+    "setting": "online",
+    "statistic": "t(888) = 19.30, P < 0.0001, Cohen's d = 0.61, BF10 = 1.01 × 10 67",
+    "reliability": null,
+    "justification": "Following the learning phase of Experiment 1, participants first completed measures of (a) transition structure (4 items) and (b) choice (4 items), as well as (c) a standard 5-block Implicit Association Test (IAT) as a measure of automatic evaluations of the stage-1 stimuli (in the same fixed order)."
+  },
+  {
+    "construct": "deliberate evaluations",
+    "normalized_construct": null,
+    "measured_by": "self-report measure of deliberate evaluation",
+    "population": "adult volunteers recruited from the Project Implicit educational website",
+    "setting": "online",
+    "statistic": "F(2, 962) = 37.17, P < 0.0001, η 2 = 0.07, BF10 = 1.84 × 10 13",
+    "reliability": null,
+    "justification": "Following the IAT, participants completed two self-report measures of deliberate evaluation and four self-report measures of moral character judgements, in the same fixed order."
+  },
+  {
+    "construct": "morality judgements",
+    "normalized_construct": null,
+    "measured_by": "self-report measure of moral character",
+    "population": "adult volunteers recruited from the Project Implicit educational website",
+    "setting": "online",
+    "statistic": "t(734) = 2.57, P = 0.01, Cohen's d = 0.09, BF10 = 1.09",
+    "reliability": null,
+    "justification": "In Experiment 1, the self-report measures of moral character asked participants to indicate, using 9-point scales, to what extent each social group was good and moral vs. bad and immoral."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Perceived fairness",
+    "normalized_construct": null,
+    "measured_by": "a question",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 3.2, SD = 1.1",
+    "reliability": null,
+    "justification": "Perceived fairness (M = 3.2, SD = 1.1) was measured with a question based on past research (Araujo et al., 2020;Lee, 2018)."
+  },
+  {
+    "construct": "Trust in ADM",
+    "normalized_construct": null,
+    "measured_by": "a question",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 2.8, SD = 0.9",
+    "reliability": null,
+    "justification": "Trust in ADM (M = 2.8, SD = 0.9) was measured with a question based on previous research (Lee, 2018)."
+  },
+  {
+    "construct": "Negative emotion",
+    "normalized_construct": null,
+    "measured_by": "three questions",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 4.4, SD = 1.3",
+    "reliability": "α = 0.93",
+    "justification": "Negative emotion (M = 4.4, SD = 1.3, α = 0.93) was measured with three questions (Lee, 2018)."
+  },
+  {
+    "construct": "The tendency to question the outcome",
+    "normalized_construct": null,
+    "measured_by": "two statements",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 5.0, SD = 1.0",
+    "reliability": "α = 0.91",
+    "justification": "It was measured by asking participants to rate their agreement with each of the following two statements, \"This outcome is problematic.\" and \"This outcome is questionable.\" on a 7-point scale from 1 to 7."
+  },
+  {
+    "construct": "The perceived likelihood of the outcome",
+    "normalized_construct": null,
+    "measured_by": "a question",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 4.0, SD = 1.1",
+    "reliability": null,
+    "justification": "This variable (M = 4.0, SD = 1.1) was measured on a 7-point scale from 1 to 7 using a question: \"How likely is this outcome to happen in your everyday life?\""
+  }
+]

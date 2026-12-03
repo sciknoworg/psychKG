@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "wisdom",
+    "normalized_construct": null,
+    "measured_by": "Self-assessment wisdom scale",
+    "population": "students and working professionals",
+    "setting": null,
+    "statistic": null,
+    "reliability": "0.78",
+    "justification": "Self-assessment wisdom scale developed by Webster, J.D. The questionnaire conceptualizes five factors in wisdom as Experience, Emotional regulation, Reflection, Humor, and Openness. The reliability (alpha value) for the current sample is 0.78."
+  },
+  {
+    "construct": "action orientation",
+    "normalized_construct": null,
+    "measured_by": "Action orientation scale",
+    "population": "students and working professionals",
+    "setting": null,
+    "statistic": null,
+    "reliability": "0.95",
+    "justification": "Action orientation scale developed by McElory and Dowd. The scale measures the action orientation on three dimensions: Preoccupation vs. Disengagement, Hesitation vs. Initiative, and Volatility vs. Persistency. A higher score on scale denotes action orientation."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Share market task",
+    "population": "students and working professionals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Share market task by McElroy and Keith Dowd (2007) was used, followed by a reflective interview for the thought during the task. Participants had to choose between one of two company stock options which will make the most profit."
+  },
+  {
+    "construct": "regret",
+    "normalized_construct": null,
+    "measured_by": "Share market task",
+    "population": "students and working professionals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After every round of task, a visual analogue of regret on 100 point scale was taken."
+  }
+]

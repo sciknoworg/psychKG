@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "task persistence",
+    "normalized_construct": null,
+    "measured_by": "Persistence Task",
+    "population": "99 participants",
+    "setting": "in a 3T Siemens Magnetom Prisma MRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the Persistence Task, a new task created to assess nonincentivized decisions to persist on a challenging task, in a 3T Siemens Magnetom Prisma MRI scanner ( Figure 1)."
+  },
+  {
+    "construct": "path selection rationale",
+    "normalized_construct": null,
+    "measured_by": "Task Questionnaire",
+    "population": "98 participants",
+    "setting": "Outside of the scanner after the Persistence Task",
+    "statistic": "X 2 (1, N=97)=61.409, p<.001",
+    "reliability": null,
+    "justification": "Outside of the scanner after the Persistence Task, participants completed a questionnaire consisting of 13 questions regarding their choices and feelings about the Persistence Task. Three binary choice questions were analyzed for associations with decisions: path selection rationale, mental rotation enjoyment, and comparative task enjoyment."
+  },
+  {
+    "construct": "mental rotation enjoyment",
+    "normalized_construct": null,
+    "measured_by": "Task Questionnaire",
+    "population": "98 participants",
+    "setting": "Outside of the scanner after the Persistence Task",
+    "statistic": "X 2 (1, N=98)=1. 953",
+    "reliability": null,
+    "justification": "Outside of the scanner after the Persistence Task, participants completed a questionnaire consisting of 13 questions regarding their choices and feelings about the Persistence Task. Three binary choice questions were analyzed for associations with decisions: path selection rationale, mental rotation enjoyment, and comparative task enjoyment."
+  },
+  {
+    "construct": "comparative task enjoyment",
+    "normalized_construct": null,
+    "measured_by": "Task Questionnaire",
+    "population": "98 participants",
+    "setting": "Outside of the scanner after the Persistence Task",
+    "statistic": "X 2 (1, N=98)=15.424, p<.001",
+    "reliability": null,
+    "justification": "Outside of the scanner after the Persistence Task, participants completed a questionnaire consisting of 13 questions regarding their choices and feelings about the Persistence Task. Three binary choice questions were analyzed for associations with decisions: path selection rationale, mental rotation enjoyment, and comparative task enjoyment."
+  },
+  {
+    "construct": "challenge seeking",
+    "normalized_construct": null,
+    "measured_by": "Task Questionnaire",
+    "population": "98 participants",
+    "setting": "Outside of the scanner after the Persistence Task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Path selection rationale. Seventy-eight percent of participants who chose to persist (n=31 out of 40) reported that they chose Path A because it was more difficult whereas 100% off participants who chose to quit (n=57 out of 57) reported they chose Path B because it was less difficult (one participant who chose to quit reported \"neither\" as the decision reason and was excluded from this analysis)."
+  }
+]

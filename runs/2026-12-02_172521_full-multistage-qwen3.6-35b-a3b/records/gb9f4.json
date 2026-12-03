@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "Space Explorers task",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": "adolescent-emergent: β = .23, SE = .10, p = .023",
+    "reliability": null,
+    "justification": "We calculated metacognitive efficiency (meta-d'/d') using signal detection theory approach and maximum likelihood estimation using Matlab (Maniscalco & Lau, 2014; function provided by http://www.columbia.edu/~bsm2105/type2sdt/)."
+  },
+  {
+    "construct": "metacognitive bias",
+    "normalized_construct": null,
+    "measured_by": "Space Explorers task",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": "quadratic age: β = .26, SE = .12, p = .029",
+    "reliability": null,
+    "justification": "We calculated metacognitive bias by taking the mean confidence rating across all trials in which confidence ratings were given."
+  },
+  {
+    "construct": "resistance to false advice",
+    "normalized_construct": null,
+    "measured_by": "Space Explorers task",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": "adolescent-emergent: β = .20, SE = .10, p = .037",
+    "reliability": null,
+    "justification": "Resistance to false advice was calculated by taking the proportion of trials in which participants followed helpful advice i.e. were incorrect and switched to the advised correct choice (over total number of trials where participants were incorrect and the advisor disagreed) minus the proportion of trials in which participants followed false advice i.e. were correct and switched to the advised incorrect choice (over the total number of trials where participants were correct and the advisor disagreed)."
+  },
+  {
+    "construct": "propensity to follow advice",
+    "normalized_construct": null,
+    "measured_by": "Space Explorers task",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": "adolescent-emergent: β = -.26, SE = .09, p = .005",
+    "reliability": null,
+    "justification": "Overall propensity to follow advice was calculated by taking the proportion of trials that participants switched their choice when the advisor disagreed with them (over total number of trials where advisor disagreed) minus the proportion of trials that participants switched their choice when the advisor agreed with them (over total number of trials where the advisor agreed)."
+  },
+  {
+    "construct": "confidence ratings",
+    "normalized_construct": null,
+    "measured_by": "confidence slider",
+    "population": "children and adolescents (8-17 years)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants viewed a spaceship cockpit, within which were two display screens (one central for displaying choice, one to the side for displaying social advice) and a confidence slider (displayed only during confidence reports; Fig. 1B)."
+  }
+]

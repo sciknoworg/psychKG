@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "university students",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the modified IGT (52) and CGT (34) to assess risky decision-making."
+  },
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Criticism Gambling Task (CGT)",
+    "population": "university students",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the modified IGT (52) and CGT (34) to assess risky decision-making."
+  },
+  {
+    "construct": "nonsuicidal self-injury",
+    "normalized_construct": null,
+    "measured_by": "Self-Injurious Thoughts and Behaviours Interview-Revised (SITBI-R)",
+    "population": "university students",
+    "setting": "online self-report version",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed self-injurious behaviours with the online self-report version of the Self-Injurious Thoughts and Behaviours Interview-Revised (SITBI-R; 70)."
+  },
+  {
+    "construct": "depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient-Reported Outcomes Measurement Information System (PROMIS) depression item bank",
+    "population": "university students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "ω = .96",
+    "justification": "We assessed recent depression symptoms with items from the Patient-Reported Outcomes Measurement Information System (PROMIS; 71) depression item bank (Depression Short Form 6a; 72."
+  },
+  {
+    "construct": "trait self-criticism",
+    "normalized_construct": null,
+    "measured_by": "Self-Rating Scale (SRS)",
+    "population": "university students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "ω = .90",
+    "justification": "We assessed trait self-criticism with the Self-Rating Scale (SRS; 73)."
+  },
+  {
+    "construct": "trait impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Short UPPS-P Impulsive Behaviour Scale",
+    "population": "university students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "ω = .84",
+    "justification": "We assessed trait impulsivity with the Short UPPS-P Impulsive Behaviour Scale (S-UPPS-P; 77), a shortened version of the UPPS-P Impulsive Behaviour Scale (19)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "reluctance to benefit from others' misfortune",
+    "normalized_construct": null,
+    "measured_by": "Miljoenenjacht",
+    "population": "audience members in a television game show",
+    "setting": "field",
+    "statistic": "Mdiff = -59708.37 pre-deal vs Mdiff = 314964.50 post-deal, paired t(25) = 3.04, p = .0054, Cohen's d = .60, 95% CIdiff [121187, 628158.6]",
+    "reliability": null,
+    "justification": "In Study 1 we examined whether people are reluctant to benefit from the misfortunes of others. We examined this question in the context of the Dutch game show Miljoenenjacht, which was later adapted for American audiences as Deal or No Deal."
+  },
+  {
+    "construct": "reluctance to benefit from others' misfortune",
+    "normalized_construct": null,
+    "measured_by": "experimental betting tasks",
+    "population": "undergraduate students at the University of Toronto",
+    "setting": "laboratory task",
+    "statistic": "χ 2 (2, N = 104) = 24.45, p < .001, φ = .48",
+    "reliability": null,
+    "justification": "In five studies, examining real behavior of individuals in a television game show (Study 1) and using experimental betting tasks (Studies 2-5), we show that people are reluctant to benefit from the misfortunes of others."
+  },
+  {
+    "construct": "likelihood ratings",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate students at the University of Toronto",
+    "setting": "laboratory task",
+    "statistic": "M = 4.80, SD = 1.12, t(103) = 7.28, p < .001",
+    "reliability": null,
+    "justification": "Finally, participants indicated how likely they thought a red vs. white marble was to be drawn on a 7-point Likert scale (\"Did you think it was more likely that the player would draw a red marble or a white marble?\"; 1 = \"Red was much more likely,\" 4 = \"Both were equally likely,\" 7 = \"White was much more likely\")."
+  },
+  {
+    "construct": "avoidance of wicked desires",
+    "normalized_construct": null,
+    "measured_by": "index of avoidance of wicked desires",
+    "population": "students from Leiden University",
+    "setting": "laboratory task",
+    "statistic": "t(113) = 1.19, p = .24, Cohen's d = .22, CI [-.27 -1.08] (overall M = 3.71; SD = 1.83)",
+    "reliability": "α = .85",
+    "justification": "Participants' answers to the three statements were combined into an index of avoidance of wicked desires (α = .85)."
+  },
+  {
+    "construct": "magical beliefs",
+    "normalized_construct": null,
+    "measured_by": "index of magical beliefs",
+    "population": "students from Leiden University",
+    "setting": "laboratory task",
+    "statistic": "t(113) = 4.87, p < .001, Cohen's d = .91, 95% CI [.69 -1.65]",
+    "reliability": "α = .83",
+    "justification": "Participants' answers to the four statements were combined into an index of magical beliefs (α = .83)."
+  }
+]

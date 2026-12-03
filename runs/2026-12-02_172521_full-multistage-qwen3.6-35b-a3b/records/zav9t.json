@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "satisficing tendency",
+    "normalized_construct": null,
+    "measured_by": "less ambitious satisficing subscale",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online questionnaire",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.60; α = 0.56",
+    "justification": "In the present study the less ambitious satisficing subscale (Misuraca et al., 2015) was used to measure the satisficing tendency (Cheek & Schwartz, 2016)."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "extraversion subscale",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online questionnaire",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.91; α = 0.86",
+    "justification": "The subscales extraversion (e.g.: \"...is outgoing, sociable\"; McDonald's ω = 0.91; α = 0.86) and neuroticism (e.g.: \"...gets nervous easily\"; McDonald's ω = 0.89; α = 0.87) were used to measure personality traits."
+  },
+  {
+    "construct": "neuroticism",
+    "normalized_construct": null,
+    "measured_by": "neuroticism subscale",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online questionnaire",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.89; α = 0.87",
+    "justification": "The subscales extraversion (e.g.: \"...is outgoing, sociable\"; McDonald's ω = 0.91; α = 0.86) and neuroticism (e.g.: \"...gets nervous easily\"; McDonald's ω = 0.89; α = 0.87) were used to measure personality traits."
+  },
+  {
+    "construct": "self-rumination",
+    "normalized_construct": null,
+    "measured_by": "RRQ -Rumination-Reflection Questionnaire",
+    "population": "480 subjects from the general population in Slovakia",
+    "setting": "face-to-face and online questionnaire",
+    "statistic": null,
+    "reliability": "McDonald's ω = 0.93; α = 0.91",
+    "justification": "The Rumination-Reflection Questionnaire (RRQ; Trapnell & Campbell, 1999) measures selfreflection and self-rumination."
+  }
+]

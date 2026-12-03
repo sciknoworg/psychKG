@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "Individualism",
+    "normalized_construct": null,
+    "measured_by": "Individualism and Collectivism Scale",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "αoverall = .74, .64 ≤ αsite-specific < .82",
+    "justification": "Cultural orientation was assessed using the Individualism and Collectivism Scale (30) (e.g., 'I determine my own destiny' for individualism; 'In general, I accept the decisions made by my group' for collectivism)."
+  },
+  {
+    "construct": "Collectivism",
+    "normalized_construct": null,
+    "measured_by": "Individualism and Collectivism Scale",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "αoverall = .81, .70 ≤ αsite-specific < .85",
+    "justification": "Individualism and Collectivism. Participants completed the 22-item Individualism and Collectivism Scale developed by Oyserman (30). An example of an individualism item is \"I determine my own destiny\" and an example of a collectivism item is \"In general, I accept the decisions made by my group.\""
+  },
+  {
+    "construct": "Need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition Scale",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "Need for Cognition. The need for cognition refers to people's tendency to engage in and enjoy thinking (31). To assess individual differences in motivation to engage in effortful thinking, participants complete the 18-item Need for Cognition Scale. An example item is \"I would rather do something that requires little thought than something that is sure to challenge the thinking abilities.\""
+  },
+  {
+    "construct": "Reflective style",
+    "normalized_construct": null,
+    "measured_by": "Situated Wise Reasoning Scale",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "αoverall = .78, .67 ≤ αsite-specific < .84",
+    "justification": "Subsequently, they reported to what extent they reflected on the events from the perspective of an outsider (outsider view reflective style; 4 items; example item: \"Tried to see the conflict from the point of view of an uninvolved person\"), recognized diverse viewpoints and acknowledged limits of their knowledge (perspectival meta-cognition; 8 items; example item: \"I looked for alternative explanations before forming my opinion\"), and considered the possible solutions to the problem (conflict-solution-orientation; 9 items; example item: \"I looked for different solutions for this situation\")."
+  },
+  {
+    "construct": "Meta-cognition",
+    "normalized_construct": null,
+    "measured_by": "Situated Wise Reasoning Scale",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "αoverall = .80, .69 ≤ αsite-specific < .86",
+    "justification": "Subsequently, they reported to what extent they reflected on the events from the perspective of an outsider (outsider view reflective style; 4 items; example item: \"Tried to see the conflict from the point of view of an uninvolved person\"), recognized diverse viewpoints and acknowledged limits of their knowledge (perspectival meta-cognition; 8 items; example item: \"I looked for alternative explanations before forming my opinion\"), and considered the possible solutions to the problem (conflict-solution-orientation; 9 items; example item: \"I looked for different solutions for this situation\")."
+  },
+  {
+    "construct": "Problem-solution focus",
+    "normalized_construct": null,
+    "measured_by": "Situated Wise Reasoning Scale",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "αoverall = .82, .64 ≤ αsite-specific < .88",
+    "justification": "Subsequently, they reported to what extent they reflected on the events from the perspective of an outsider (outsider view reflective style; 4 items; example item: \"Tried to see the conflict from the point of view of an uninvolved person\"), recognized diverse viewpoints and acknowledged limits of their knowledge (perspectival meta-cognition; 8 items; example item: \"I looked for alternative explanations before forming my opinion\"), and considered the possible solutions to the problem (conflict-solution-orientation; 9 items; example item: \"I looked for different solutions for this situation\")."
+  },
+  {
+    "construct": "Decision preferences",
+    "normalized_construct": null,
+    "measured_by": "Decision scenarios",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading a scenario, participants indicated their personal preference, and chose the strategy they deemed wisest and the one most people from their cultural background are likely to use, serving as proxies for personal choice, prudential norm, and descriptive norm, respectively."
+  },
+  {
+    "construct": "Anticipated subjective utility",
+    "normalized_construct": null,
+    "measured_by": "Rating scales",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants rated the extent to which they anticipated each strategy would make them feel good about themselves (a proxy for subjective utility of each decision strategy; 1 = not at all; 2 = slightly; 3 = moderately; 4 = very; 5 = extremely)."
+  },
+  {
+    "construct": "Prudential norms",
+    "normalized_construct": null,
+    "measured_by": "Decision scenarios",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading a scenario, participants indicated their personal preference, and chose the strategy they deemed wisest and the one most people from their cultural background are likely to use, serving as proxies for personal choice, prudential norm, and descriptive norm, respectively."
+  },
+  {
+    "construct": "Descriptive norms",
+    "normalized_construct": null,
+    "measured_by": "Decision scenarios",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading a scenario, participants indicated their personal preference, and chose the strategy they deemed wisest and the one most people from their cultural background are likely to use, serving as proxies for personal choice, prudential norm, and descriptive norm, respectively."
+  },
+  {
+    "construct": "Cultural orientation",
+    "normalized_construct": null,
+    "measured_by": "Individualism and Collectivism Scale",
+    "population": "participants from samples spanning five continents (N=3,517), including Indigenous communities",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cultural orientation was assessed using the Individualism and Collectivism Scale (30) (e.g., 'I determine my own destiny' for individualism; 'In general, I accept the decisions made by my group' for collectivism)."
+  }
+]

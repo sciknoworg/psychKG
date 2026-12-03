@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "social distance",
+    "normalized_construct": null,
+    "measured_by": "indirect measure of social distance",
+    "population": "university students",
+    "setting": "screen and virtual environments",
+    "statistic": null,
+    "reliability": "posterior mean of McDonald's w = 0.809 (screen environment) and 0.881 (virtual reality environment)",
+    "justification": "The present study described in this article aims to evaluate the protocol for the use of an indirect measure of social distance, implemented by computers and specialized devices."
+  },
+  {
+    "construct": "attractiveness",
+    "normalized_construct": null,
+    "measured_by": "continuous visual scale",
+    "population": "university students",
+    "setting": "screen and virtual environments",
+    "statistic": null,
+    "reliability": "posterior mean of McDonald's w = 0.780 (screen environment) and 0.587 (virtual reality environment)",
+    "justification": "The measure of the attractiveness of the images was based on a score from 0 to 10, related to how attractive the participant found the image being evaluated. Although the participant received the feedback of the attributed score during the evaluation, for data registry, a continuous visual scale was used, which made it possible to register the intermediate values of the scale."
+  },
+  {
+    "construct": "perceived discrimination",
+    "normalized_construct": null,
+    "measured_by": "Scale of perception of discriminating/being discriminated against",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "1. Scale of perception of discriminating/being discriminated against. In the present study, we introduced a new measure of discrimination that refers to the degree to which the participant perceives having discriminated or being discriminated against by White and Black people."
+  },
+  {
+    "construct": "motivation for the control of prejudice",
+    "normalized_construct": null,
+    "measured_by": "Scale of motivation for the control of prejudice",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "## Scale of motivation for the control of prejudice. In the present research, two dimensions of the scale for the control of prejudice were used, one of internal motivation and one of external motivation."
+  },
+  {
+    "construct": "social dominance",
+    "normalized_construct": null,
+    "measured_by": "Summarized version of the scale of social dominance",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "## Summarized version of the scale of social dominance"
+  },
+  {
+    "construct": "need for closure",
+    "normalized_construct": null,
+    "measured_by": "Scale of the need for closure",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "4. Scale of the need for closure."
+  },
+  {
+    "construct": "essentialism",
+    "normalized_construct": null,
+    "measured_by": "Scale of essentialism (biological bases)",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "## Scale of essentialism (biological bases)."
+  }
+]

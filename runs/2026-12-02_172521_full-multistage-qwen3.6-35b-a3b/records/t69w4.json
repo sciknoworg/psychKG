@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "moral convictions",
+    "normalized_construct": null,
+    "measured_by": "moral conviction item",
+    "population": "healthy adults",
+    "setting": "online survey",
+    "statistic": "M = 3.320, SD = 0.555",
+    "reliability": "Cronbach's α = 0.887",
+    "justification": "Moral convictions were measured with the following item (Skitka and Morgan 2014): \"To what extent is your position on this a reflection of your core moral beliefs and convictions?\" (1 = \"Not at all\", 7 = \"Very much\"; Cronbach's α = 0.887, M = 3.320, SD = 0.555)."
+  },
+  {
+    "construct": "justice sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Justice Sensitivity Inventory (JSI)",
+    "population": "healthy adults",
+    "setting": "online survey",
+    "statistic": "M = 38.438, SD = 10.797",
+    "reliability": null,
+    "justification": "Finally, the survey also included the 40-item Justice Sensitivity Inventory (JSI) to measure trait sensitivity to injustices against oneself or others (Schmitt et al. 2010)."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "political orientation questions",
+    "population": "healthy adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall political orientation was calculated as the mean response to the following questions: \"How would you describe your political orientation with regard to social issues?\" and \"How would you describe your political orientation with regard to economic issues?\" (1 = \"Very liberal\", 7 = \"Very conservative\")."
+  },
+  {
+    "construct": "opinions on specific social and political issues",
+    "normalized_construct": null,
+    "measured_by": "Wilson-Patterson Inventory",
+    "population": "healthy adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Opinions on specific social and political issues (e.g., free speech, social justice) were assessed with an updated 30-item version of the Wilson-Patterson Inventory (adapted from Fessler et al., 2017; Appendix S1)."
+  },
+  {
+    "construct": "beliefs about the appropriateness of violence",
+    "normalized_construct": null,
+    "measured_by": "7-point appropriateness rating scale",
+    "population": "healthy adults",
+    "setting": "fMRI scanning task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each photograph, participants had 3 s to rate the appropriateness of the violence in the photograph along a 7-point scale (1 = \"Extremely inappropriate, 7 = \"Extremely appropriate\") using three buttons on a five-button box (pointer finger on the right hand to move the selection box left, ring finger to move it right, and middle finger to submit)."
+  }
+]

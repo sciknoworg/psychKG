@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "statistical reporting inconsistencies",
+    "normalized_construct": null,
+    "measured_by": "statcheck",
+    "population": "psychology articles",
+    "setting": "automated procedure",
+    "statistic": "9.3% inconsistent and 1.1% grossly inconsistent",
+    "reliability": null,
+    "justification": "We assessed the consistency of the reported statistical results through an automated procedure: an adapted version 3 of the R package \"statcheck\" (version 1.0.0; Epskamp & Nuijten, 2014 an inconsistency, and incongruent p-values that possibly change the statistical conclusion from significant to non-significant (and vice versa) are marked as a gross inconsistency."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "6-point confidence scale",
+    "population": "185 participants recruited through Prolific",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the mouse click, a confidence scale appears above the chosen CS on which participants have to indicate their confidence in the choice on a discrete 6-point scale, where 0 corresponds to \"guessing\" and 5 to \"100% sure about the choice\"."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "continuous scale",
+    "population": "185 participants recruited through Prolific",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately after these three choices, participants have to indicate on a continuous scale how valuable each of the six CS feels to them."
+  },
+  {
+    "construct": "instrumental decision making",
+    "normalized_construct": null,
+    "measured_by": "probe phase",
+    "population": "185 participants recruited through Prolific",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether hypothesized choice-induced changes in subjective value translate to instrumental decision making, choices of the probe phase will be analysed with a mixed regression model."
+  },
+  {
+    "construct": "choice revaluation",
+    "normalized_construct": null,
+    "measured_by": "instrumental conditioning paradigm",
+    "population": "185 participants recruited through Prolific",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To clarify the role of confidence in choice revaluation, we developed a paradigm based on instrumental conditioning that circumvents the flaw discovered by Chen and Risen (Chen, 2008;Chen and Risen, 2010)."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "interoceptive sensibility",
+    "normalized_construct": null,
+    "measured_by": "Body Perception Questionnaire (BPQ)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To gathered measures of interoceptive sensibility and awareness, we used the Body Perception Questionnaire (BPQ), a self-report measure of body awareness and autonomic reactivity [55] and the MAIA-2 [56]."
+  },
+  {
+    "construct": "interoceptive awareness",
+    "normalized_construct": null,
+    "measured_by": "MAIA-2",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To gathered measures of interoceptive sensibility and awareness, we used the Body Perception Questionnaire (BPQ), a self-report measure of body awareness and autonomic reactivity [55] and the MAIA-2 [56]."
+  },
+  {
+    "construct": "positive-negative affectivity",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative affectivity Scale (PANAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Positive and Negative affectivity Scale (PANAS) [57] have been used to measure the tendency the positively or negatively evaluate life events."
+  },
+  {
+    "construct": "depressive mood",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-Second Edition (BDI-II)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Beck Depression Inventory-Second Edition (BDI-II) [58] to evaluate state depressive mood."
+  },
+  {
+    "construct": "Heart Rate Variability (HRV)",
+    "normalized_construct": null,
+    "measured_by": "Bodyguard 2 (Firstbeat) HR monitor",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the completion of the mouse-tracking task, we collected a measure of 5-min restingstate Heart Rate Variability (HRV) recorded as beat-to-beat intervals in milliseconds with the Bodyguard 2 (Firstbeat) HR monitor [50]."
+  },
+  {
+    "construct": "similarity of emotional concepts",
+    "normalized_construct": null,
+    "measured_by": "similarity judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed a similarity judgment of emotional concepts and manipulated the contextual congruency of the responses along the two main affective dimensions of hedonic valence and physiological activation, respectively."
+  },
+  {
+    "construct": "decision uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Area under the Curve (AUC)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Moreover, in this study, we incorporated the Area under the Curve (AUC) -a mouse-tracking measure of response uncertainty and competition between response alternatives [44,45] -into the 'similarity index' between emotional concepts that we use to build 2D topographical maps (see below for more details on how the maps are built)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response Choice and Response Times (RT i.e., from when participants pressed /START/ until they reached and pressed the response button) were recorded, as the x and y coordinates of the mouse trajectories (sampling rate of approximately 70Hz)."
+  },
+  {
+    "construct": "trajectory curvature",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mousetracking allows recording and analyzing continuous measures of behavioral choice (e.g., trajectory curvature, direction change), in addition to more classical measures such as reaction times."
+  }
+]

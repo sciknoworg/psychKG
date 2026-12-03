@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "reaction time (RT)",
+    "normalized_construct": null,
+    "measured_by": "Gorilla Experiment Builder",
+    "population": "60 participants (21 males, age: 21.07 ± 2.52 years)",
+    "setting": "online experimental tool",
+    "statistic": "Post-hoc t-tests revealed significant differences between C1 versus C5 and C1 versus C15 (ps <.01)",
+    "reliability": null,
+    "justification": "Experiments were conducted using the online experimental tool Gorilla Experiment Builder (https://gorilla.sc)."
+  },
+  {
+    "construct": "aiming point",
+    "normalized_construct": null,
+    "measured_by": "Gorilla Experiment Builder",
+    "population": "60 participants (21 males, age: 21.07 ± 2.52 years)",
+    "setting": "online experimental tool",
+    "statistic": "RT tended to be shorter when there was only one chance, than in other conditions.",
+    "reliability": null,
+    "justification": "To evaluate how optimal the selected aiming points were (estimated as the mean RT), the maximizing expected gain (MEG) RT was estimated (detailed in the Methods section), and the distortion from the MEG RT was calculated ( Fig. 2)."
+  },
+  {
+    "construct": "motor variability",
+    "normalized_construct": null,
+    "measured_by": "Set-level mean-variance (SL-MV) model",
+    "population": "60 participants (21 males, age: 21.07 ± 2.52 years)",
+    "setting": "computational model fitting",
+    "statistic": "A paired t-test between the observed σ and estimated σ revealed a significant difference (t[55] = -2.305, d = -0.308, p =.025)",
+    "reliability": null,
+    "justification": "The represented motor variance estimated by the SL-MV model tended to be smaller than the actual variance."
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Set-level mean-variance (SL-MV) model",
+    "population": "60 participants (21 males, age: 21.07 ± 2.52 years)",
+    "setting": "computational model fitting",
+    "statistic": "A Wilcoxon signed-rank test on the estimated α compared to zero revealed a trending difference (t[55] = -1.953, d = -0.261, p =.056)",
+    "reliability": null,
+    "justification": "To explain participants' behavior, we developed a decision model (SL-MV model) that considers risk sensitivity."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Set-level mean-variance (SL-MV) model",
+    "population": "60 participants (21 males, age: 21.07 ± 2.52 years)",
+    "setting": "computational model fitting",
+    "statistic": "A Wilcoxon signed-rank test on the estimated α compared to zero revealed a trending difference (t[55] = -1.953, d = -0.261, p =.056), suggesting that the participants tended to engage in risk-averse behaviors.",
+    "reliability": null,
+    "justification": "Fitting the model to participants' observed data showed that participants tended to be risk-averse and to underestimate their motor variability in general."
+  }
+]

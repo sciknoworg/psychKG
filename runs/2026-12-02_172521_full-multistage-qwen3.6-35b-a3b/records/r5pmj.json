@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "efficacy beliefs",
+    "normalized_construct": null,
+    "measured_by": "pretest questionnaire",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After responding to these questions, participants were then asked on a five-point Likert scale whether they believe B-12 injections are an effective medical treatment (1 = \"Not effective at all\", 5 = \"Extremely effective\")."
+  },
+  {
+    "construct": "efficacy beliefs",
+    "normalized_construct": null,
+    "measured_by": "posttest questionnaire",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the intervention portion of the task, participants completed a posttest questionnaire in which they were asked whether they believed B-12 injections were an effective medical treatment."
+  },
+  {
+    "construct": "willingness to try B-12",
+    "normalized_construct": null,
+    "measured_by": "posttest questionnaire",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, participants were asked how likely it was they would try B-12 injections on a five-point Likert scale."
+  },
+  {
+    "construct": "willingness to give these injections to their children",
+    "normalized_construct": null,
+    "measured_by": "posttest questionnaire",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, they were asked how likely they were to give B-12 injections to their child (if applicable)."
+  },
+  {
+    "construct": "B12 beliefs",
+    "normalized_construct": null,
+    "measured_by": "posttest questionnaire",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested our predictions by fitting a Bayesian multivariate ordinal regression model regressing B-12 beliefs (i.e., efficacy beliefs, willingness to try B-12, and willingness to give these injections to their children) on Condition (Reference = Positive Anecdote condition) and pretest beliefs about the efficacy of B-12."
+  }
+]

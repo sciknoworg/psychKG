@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "operation span task",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online via Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first session, participants first completed the category learning and generalization blocks and then completed an operation span task (Turner & Engle, 1989) as a measure of working memory capacity."
+  },
+  {
+    "construct": "learning performance",
+    "normalized_construct": null,
+    "measured_by": "category learning task",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online via Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined the extent to which WM capacity, indexed by the OSPAN score, was associated with performance in the category learning task."
+  },
+  {
+    "construct": "generalization performance",
+    "normalized_construct": null,
+    "measured_by": "generalization task",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online via Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the generalization task, there was one block of 40 trials."
+  },
+  {
+    "construct": "evidence accumulation rate",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion modeling",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online via Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model estimates the evidence accumulation rate (i.e., drift) µ !,# and the decision threshold (i.e., boundary) !,# for each combination of decision response d and stimulus category s."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion modeling",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online via Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response caution is reflected in the decision threshold."
+  },
+  {
+    "construct": "maintenance of category knowledge",
+    "normalized_construct": null,
+    "measured_by": "category learning task",
+    "population": "adults ages 18-35 recruited from Prolific",
+    "setting": "online via Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By examining learning across several sessions separated by one and two months, respectively, we can assess the maintenance of categorization performance and category knowledge across time."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "choices",
+    "normalized_construct": null,
+    "measured_by": "multi-attribute choice task",
+    "population": "students from the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants were presented with a multi-attribute choice task in which they were asked to choose one out of two hypothetical movies, which they think will be more successful at the cinema box offices (Scheibehenne & von Helversen, 2014)."
+  },
+  {
+    "construct": "strategy selection",
+    "normalized_construct": null,
+    "measured_by": "multi-attribute choice task",
+    "population": "students from the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Since we were interested in studying the applied decision strategies, we balanced trials in which a non-compensatory heuristic (TTB) and a compensatory heuristic (WADD) made either the same or different predictions."
+  },
+  {
+    "construct": "information search behavior",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": "students from the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we recorded gaze data during the task with an eye tracker to study information search in memory."
+  },
+  {
+    "construct": "information search behavior",
+    "normalized_construct": null,
+    "measured_by": "Strategy Index (SI)",
+    "population": "students from the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": "BMCue = -.12, SE = .02, p < .001",
+    "reliability": null,
+    "justification": "We used the SI index to measure the amount of option-wiseas opposed to attribute-wisetransitions (Ettlin, Bröder, & Henninger, 2015;Payne, 1976)."
+  },
+  {
+    "construct": "memory availability",
+    "normalized_construct": null,
+    "measured_by": "retro-cue paradigm",
+    "population": "students from the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We therefore apply the retro-cueing paradigm to a multi-attribute binary choice task in which attribute information has to be retrieved from memory."
+  },
+  {
+    "construct": "attribute weights",
+    "normalized_construct": null,
+    "measured_by": "Adaptive Toolbox model",
+    "population": "students from the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": "γ = 1.11 (.21)",
+    "reliability": null,
+    "justification": "The original Toolbox model has two parameters: The mixing parameter θ, which indicates the probability of using the non-compensatory TTB strategy over the compensatory WADD strategy and the error parameter ε, which indicates the probability of guessing between the options. In order to describe the pattern of results that followed a retro-cue in the previously reported experiments, we propose two additional parameters: A parameter δ, which indicates the decreased use of non-compensatory decision strategies in the presence of a retro-cue and another parameter γ, which indicates the increased weight of the cued option if the retro-cue is not interpreted as distractive."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "starting point",
+    "normalized_construct": null,
+    "measured_by": "diffusion decision model (DDM)",
+    "population": "over 1,200 laboratory participants",
+    "setting": "university behavioral laboratory",
+    "statistic": "correlations greater than 0.94 in predicting individual-level changes to choice probabilities and RTs, and correlations greater than 0.97 in predicting aggregate changes to choice probabilities and RTs",
+    "reliability": null,
+    "justification": "We fit a hierarchical DDM to all participants assigned to a given behavioral intervention condition (~ 40 participants in each condition, with each participant completing 160 baseline trials and 160 intervention trials, see Methods for details). For each fit, we quantified the effect of the behavioral intervention in terms of how it shifted three key DDM parameters: the starting point, the drift rate, and the decision boundary. Changes in these three parameters have systematic effects on choice probability and RT."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "diffusion decision model (DDM)",
+    "population": "over 1,200 laboratory participants",
+    "setting": "university behavioral laboratory",
+    "statistic": "correlations greater than 0.94 in predicting individual-level changes to choice probabilities and RTs, and correlations greater than 0.97 in predicting aggregate changes to choice probabilities and RTs",
+    "reliability": null,
+    "justification": "We fit a hierarchical DDM to all participants assigned to a given behavioral intervention condition (~ 40 participants in each condition, with each participant completing 160 baseline trials and 160 intervention trials, see Methods for details). For each fit, we quantified the effect of the behavioral intervention in terms of how it shifted three key DDM parameters: the starting point, the drift rate, and the decision boundary. Changes in these three parameters have systematic effects on choice probability and RT."
+  },
+  {
+    "construct": "decision boundary",
+    "normalized_construct": null,
+    "measured_by": "diffusion decision model (DDM)",
+    "population": "over 1,200 laboratory participants",
+    "setting": "university behavioral laboratory",
+    "statistic": "correlations greater than 0.94 in predicting individual-level changes to choice probabilities and RTs, and correlations greater than 0.97 in predicting aggregate changes to choice probabilities and RTs",
+    "reliability": null,
+    "justification": "We fit a hierarchical DDM to all participants assigned to a given behavioral intervention condition (~ 40 participants in each condition, with each participant completing 160 baseline trials and 160 intervention trials, see Methods for details). For each fit, we quantified the effect of the behavioral intervention in terms of how it shifted three key DDM parameters: the starting point, the drift rate, and the decision boundary. Changes in these three parameters have systematic effects on choice probability and RT."
+  },
+  {
+    "construct": "choice probability",
+    "normalized_construct": null,
+    "measured_by": "diffusion decision model (DDM)",
+    "population": "over 1,200 laboratory participants",
+    "setting": "university behavioral laboratory",
+    "statistic": "correlations greater than 0.94 in predicting individual-level changes to choice probabilities and RTs, and correlations greater than 0.97 in predicting aggregate changes to choice probabilities and RTs",
+    "reliability": null,
+    "justification": "We fit a hierarchical DDM to all participants assigned to a given behavioral intervention condition (~ 40 participants in each condition, with each participant completing 160 baseline trials and 160 intervention trials, see Methods for details). For each fit, we quantified the effect of the behavioral intervention in terms of how it shifted three key DDM parameters: the starting point, the drift rate, and the decision boundary. Changes in these three parameters have systematic effects on choice probability and RT."
+  },
+  {
+    "construct": "response times (RTs)",
+    "normalized_construct": null,
+    "measured_by": "diffusion decision model (DDM)",
+    "population": "over 1,200 laboratory participants",
+    "setting": "university behavioral laboratory",
+    "statistic": "correlations greater than 0.94 in predicting individual-level changes to choice probabilities and RTs, and correlations greater than 0.97 in predicting aggregate changes to choice probabilities and RTs",
+    "reliability": null,
+    "justification": "We fit a hierarchical DDM to all participants assigned to a given behavioral intervention condition (~ 40 participants in each condition, with each participant completing 160 baseline trials and 160 intervention trials, see Methods for details). For each fit, we quantified the effect of the behavioral intervention in terms of how it shifted three key DDM parameters: the starting point, the drift rate, and the decision boundary. Changes in these three parameters have systematic effects on choice probability and RT."
+  }
+]

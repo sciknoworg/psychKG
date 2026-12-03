@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision task",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The primary measure used to explore how these decisions are made has been the time elapsing between the stimulation and the participant's overt reaction, or \"reaction time\" (RT )."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model (DDM)",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our research on the links between parameters and processes in decision making models focused on the \"residual\" non-decision time T 0 estimated in the Drift Diffusion Model (DDM, Ratcliff & Tuerlinckx, 2002b)."
+  },
+  {
+    "construct": "stimulus encoding",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model (DDM)",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DDM can thus be fitted either to RTs, to estimate T 0 as is usually done, or be fitted to PMTs, to provide a reasonable estimate of T encoding ."
+  },
+  {
+    "construct": "motor response execution",
+    "normalized_construct": null,
+    "measured_by": "electromyogram (EMG)",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Luce (1986, p. 97) and our own previous work (Weindel, Anders, Alario, & Burle, 2021), we assume that MT measures at least a sub-set of the time allocated to response execution, T response ."
+  },
+  {
+    "construct": "speed-accuracy trade-off",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision task",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The speed-accuracy trade-off (SAT) instruction was manipulated between blocks."
+  },
+  {
+    "construct": "pre-motor time",
+    "normalized_construct": null,
+    "measured_by": "electromyogram (EMG)",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pre-motor time (PMT ) was defined as the time between stimulus onset and the EMG burst onset."
+  },
+  {
+    "construct": "motor time",
+    "normalized_construct": null,
+    "measured_by": "electromyogram (EMG)",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In trials where a single EMG burst was detected, motor time (MT ) was defined as the time between the onset of EMG burst and the force threshold crossing recorded."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model (DDM)",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "T D is computed on the basis of at least three parameters represented in Figure 1: the boundaries (a), usually interpreted as the response caution of the participant, the drift (v), interpreted as the speed of evidence accumulation, and the bias (z), reflecting the starting point of the evidence accumulation process."
+  },
+  {
+    "construct": "boundary parameter",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model (DDM)",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The boundary parameter was affected by SAT, being smaller for the speed condition, and it was not reliably affected by Force in either SAT condition (see left panel in Figure 7)."
+  },
+  {
+    "construct": "starting point",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model (DDM)",
+    "population": "students at Aix-Marseille University",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The starting point parameter revealed no evidence for an effect of Force (with the provision that the corresponding CrI barely included 0; Table 1)."
+  }
+]

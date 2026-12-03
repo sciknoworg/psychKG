@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "identity synthesis",
+    "normalized_construct": null,
+    "measured_by": "Erikson Psychosocial Stage Inventory (EPSI)",
+    "population": "healthy undergraduate and graduate students",
+    "setting": "questionnaire",
+    "statistic": "18.78 (SD = 4.89)",
+    "reliability": "Cronbach's alpha = 0.80",
+    "justification": "Identity synthesis and confusion were assessed by the identity subscale of the Erikson Psychosocial Stage Inventory 46 (Japanese version validated by Hatano et al. 47 )."
+  },
+  {
+    "construct": "identity confusion",
+    "normalized_construct": null,
+    "measured_by": "Erikson Psychosocial Stage Inventory (EPSI)",
+    "population": "healthy undergraduate and graduate students",
+    "setting": "questionnaire",
+    "statistic": "17.82 (SD = 4.33)",
+    "reliability": "Cronbach's alpha = 0.68",
+    "justification": "Identity synthesis and confusion were assessed by the identity subscale of the Erikson Psychosocial Stage Inventory 46 (Japanese version validated by Hatano et al. 47 )."
+  },
+  {
+    "construct": "depressive tendency",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiological Studies Depression Scale (CES-D)",
+    "population": "healthy undergraduate and graduate students",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The degree of depressive tendency was measured using the Center for Epidemiological Studies Depression Scale (CES-D 50 ; Japanese version validated by Shima et al. 51 ) in order to confirm the external validity of identity synthesis and confusion."
+  }
+]

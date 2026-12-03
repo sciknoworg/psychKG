@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "moral judgment",
+    "normalized_construct": null,
+    "measured_by": "text session",
+    "population": "40 healthy participants",
+    "setting": null,
+    "statistic": "0.76 (SD = 0.32)",
+    "reliability": null,
+    "justification": "In the text session, the average proportion of judgments endorsing utilitarian outcome was 0.76 (SD = 0.32); while for the VR session, the average proportion of actions that endorsed utilitarian outcome was 0.95 (SD = 0.14) (see Figure 3)."
+  },
+  {
+    "construct": "moral behavior",
+    "normalized_construct": null,
+    "measured_by": "virtual reality (VR) session",
+    "population": "40 healthy participants",
+    "setting": null,
+    "statistic": "0.95 (SD = 0.14)",
+    "reliability": null,
+    "justification": "In the text session, the average proportion of judgments endorsing utilitarian outcome was 0.76 (SD = 0.32); while for the VR session, the average proportion of actions that endorsed utilitarian outcome was 0.95 (SD = 0.14) (see Figure 3)."
+  },
+  {
+    "construct": "autonomic arousal",
+    "normalized_construct": null,
+    "measured_by": "electrodermal activity recording",
+    "population": "40 healthy participants",
+    "setting": null,
+    "statistic": "F(1,33) = 65.15, p < 0.001, pη 2 = 0.67",
+    "reliability": null,
+    "justification": "While participants performed the task, their electrodermal responses were monitored as an index of arousal and somatic state activation (Dawson, Schell, & Filion, 2007)."
+  },
+  {
+    "construct": "emotional arousal",
+    "normalized_construct": null,
+    "measured_by": "skin conductance response (SCR)",
+    "population": "40 healthy participants",
+    "setting": null,
+    "statistic": "F(1,33) = 65.15, p < 0.001, pη 2 = 0.67",
+    "reliability": null,
+    "justification": "This dilemmatic emotional arousal was significantly higher for VR dilemmas (VR[experimental-control]) than text dilemmas (Text[experimental-control]): t(33) = 3.57, p = 0.001, Cohen's d = 1.24."
+  },
+  {
+    "construct": "decision recall",
+    "normalized_construct": null,
+    "measured_by": "recall questionnaire",
+    "population": "40 healthy participants",
+    "setting": null,
+    "statistic": "M = 0.77, SD = 0.77",
+    "reliability": null,
+    "justification": "At the end of the experiment, a recall questionnaire asked participants about how much could they remember about their decisions in the previous session."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "behavioral task",
+    "population": "40 healthy participants",
+    "setting": null,
+    "statistic": "VR (M = 0.72s, SD = 1.50) and text (M = 0.21s, SD = 1.33)",
+    "reliability": null,
+    "justification": "In the text session, the reaction time for the utilitarian decision was taken to be the time difference between the appearance of the question on the screen and participant's response, while in the VR session, it was the interval between the time at which the virtual scenarios started and the time at which response was given."
+  },
+  {
+    "construct": "judgment-behavior discrepancy",
+    "normalized_construct": null,
+    "measured_by": "discrepancy index",
+    "population": "40 healthy participants",
+    "setting": null,
+    "statistic": "Z = 2.98, p = 0.003",
+    "reliability": null,
+    "justification": "To further investigate the order effects, we computed a discrepancy index for each participant as the difference between proportion of utilitarian decisions taken in VR and text session."
+  }
+]

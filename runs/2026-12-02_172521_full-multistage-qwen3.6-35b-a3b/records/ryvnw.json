@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "decision similarity",
+    "normalized_construct": null,
+    "measured_by": "percentage agreement",
+    "population": "radiologists, dermatologists, forecasters, and participants",
+    "setting": "binary decision tasks",
+    "statistic": "Spearman's rank correlations: breast cancer: rs = 0.56, P < 0.001; skin cancer: rs = 0.83, P < 0.001; geopolitical events: rs = 0.84, P < 0.001; city demographics: rs = 0.84, P < 0.001",
+    "reliability": null,
+    "justification": "For this we used the percentage agreement, which ranges from 0 (never made the same decision for a case) to 1 (always made the same decision for all cases)."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "Brier score",
+    "population": "forecasters",
+    "setting": "online forecasting competition",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we calculated the average accuracy of each individual using the Brier score, where lower values indicate higher accuracy."
+  },
+  {
+    "construct": "collective accuracy",
+    "normalized_construct": null,
+    "measured_by": "majority rule",
+    "population": "groups of decision makers",
+    "setting": "binary decision tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To study the relationship between decision similarity of group members and collective accuracy, we randomly sampled, from each data set, 100 unique groups of n individuals (n = 3 and 9). For each group, we calculated the (i) average individual decision similarity (i.e., the average percentage agreement of all possible pairwise combinations of group members), (ii) average individual accuracy of the group members, and (iii) accuracy of the majority rule ( Fig. 5B-E, Fig. S7)."
+  },
+  {
+    "construct": "individual accuracy",
+    "normalized_construct": null,
+    "measured_by": "proportion correct",
+    "population": "forecasters and participants",
+    "setting": "online forecasting competition and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the forecasting and the general knowledge data set, we used proportion correct."
+  },
+  {
+    "construct": "individual accuracy",
+    "normalized_construct": null,
+    "measured_by": "balanced accuracy",
+    "population": "radiologists and dermatologists",
+    "setting": "computer viewing of medical images",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the medical data sets, we used balanced accuracy, defined as (Sensitivity + Specificity)/2."
+  }
+]

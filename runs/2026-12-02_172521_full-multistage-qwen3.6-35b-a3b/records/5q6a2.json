@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "decision reports",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted three experiments to test general predictions from GCDRS. Each of these experiments used a RS variant of the random dot motion task."
+  },
+  {
+    "construct": "response accuracy",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The primary measures of interest were (1) response accuracy, (2) the rate of partial muscle activation, (3) the premotor time (PMT), (4) the slope of muscle activation, and (5) the motor time (MT: latency between the onset of muscle activation and the response) 7 ."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both tasks, the response time (RT) in each trial corresponded to the sum of PMT and MT."
+  },
+  {
+    "construct": "premotor time",
+    "normalized_construct": null,
+    "measured_by": "electromyography",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In FR blocks, PMT was defined as the latency between stimulus onset and the onset of muscle activation."
+  },
+  {
+    "construct": "motor time",
+    "normalized_construct": null,
+    "measured_by": "electromyography",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mean MT increased as motion coherence decreased in FR blocks only."
+  },
+  {
+    "construct": "slope of muscle activation",
+    "normalized_construct": null,
+    "measured_by": "electromyography",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The slope of muscle activation (estimated using linear regression in the 100 ms window from the onset of muscle activation to the peak amplitude) and mean MT in each condition averaged across subjects are presented in Figure 2B and 2C respectively."
+  },
+  {
+    "construct": "rate of partial muscle activation",
+    "normalized_construct": null,
+    "measured_by": "electromyography",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rate of partial muscle activation for each condition and EMG channel averaged across subjects is shown in Figure 3A."
+  },
+  {
+    "construct": "temporal preparation",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the delay manipulation in Experiments 1 and 3 provides insight into temporal preparation mechanisms in RS tasks."
+  }
+]

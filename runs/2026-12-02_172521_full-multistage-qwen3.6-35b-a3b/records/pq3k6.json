@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "attribute framing",
+    "normalized_construct": null,
+    "measured_by": "attribute framing scenario",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The attribute framing scenario used in this study was a modified version of the ground beef scenario in ."
+  },
+  {
+    "construct": "goal framing",
+    "normalized_construct": null,
+    "measured_by": "goal framing scenario",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The goal framing scenario was adapted from Meyerowitz and Chaiken's (1987) Breast Self-Exam scenario."
+  },
+  {
+    "construct": "risky choice framing",
+    "normalized_construct": null,
+    "measured_by": "risky choice framing scenario",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, the risky choice framing scenario was a variation of Tversky and Kahneman's (1981) Asian Disease Problem."
+  },
+  {
+    "construct": "susceptibility to framing effect",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert-type scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each type of framing was represented by a specific health-decision scenario, and each scenario contained a uniquely coded Likert-type item from 1 to 6 ( Table 1)."
+  }
+]

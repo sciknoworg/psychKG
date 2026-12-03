@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "masked orientation discrimination task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyzed data from two visual discrimination tasks with confidence judgments. Both experiments involved a within-subject manipulation of stimulus discriminability. The first experiment was a masked orientation discrimination tasks where stimulus discriminability was manipulated by varying stimulus-onset-asynchrony."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "joystick",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants had to indicate the perceived orientation of the grating together with their confidence using a joystick that moved a mark to the scale of their choice and the position representing their degree of confidence."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "visual scale",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mean confidence increased in correct responses from 14.7% (SD = 8.63%) of the visual scale for the shortest SOA to 92.2% (SD = 2.39%) for the highest SOA."
+  }
+]

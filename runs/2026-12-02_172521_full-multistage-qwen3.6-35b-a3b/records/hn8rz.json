@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "underestimation bias",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "German undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The underestimation bias is a well-documented human tendency to underestimate large quantities in estimation tasks [20][21][22][23][24][25][26][27][28][29][30]."
+  },
+  {
+    "construct": "sensitivity to social influence",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "German undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We interpret a subject's second estimate X s as the weighted arithmetic mean (the arithmetic mean of the logs is equivalent to the log of the geometric mean) of their personal estimate X p and of the mean M = log(G) of the estimates received (G is the geometric mean of the actual estimates received): X s = (1 − S)X p + SM, where S is defined as the weight subjects assign to M, which we will call the sensitivity to social influence."
+  },
+  {
+    "construct": "collective accuracy",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "German undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line with [20][21][22], and for a given group in a given condition, we define: • the collective accuracy as the absolute value of the median of all individuals' estimates of all quantities in that group and condition: |Median i,q (X i,q )| (where i runs over individuals and q over quantities/questions);"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "punishment",
+    "normalized_construct": null,
+    "measured_by": "petition signing",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We define \"punishing\" as clicking the link to the petition and selfreporting signing."
+  },
+  {
+    "construct": "looking",
+    "normalized_construct": null,
+    "measured_by": "link-clicking behavior",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tracked subjects' link-clicking behavior and define \"looking\" as clicking at least one link to an opposing perspective article."
+  },
+  {
+    "construct": "overall positivity",
+    "normalized_construct": null,
+    "measured_by": "0-100 scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects then rated the Player 2 on overall positivity, and then, in random order, loyalty towards Black Lives Matter or Blue Lives Matter, competence, and fairness (on 0-to-100 scales)."
+  },
+  {
+    "construct": "fairness",
+    "normalized_construct": null,
+    "measured_by": "0-100 scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects then rated the Player 2 on overall positivity, and then, in random order, loyalty towards Black Lives Matter or Blue Lives Matter, competence, and fairness (on 0-to-100 scales)."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "0-100 scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects then rated the Player 2 on overall positivity, and then, in random order, loyalty towards Black Lives Matter or Blue Lives Matter, competence, and fairness (on 0-to-100 scales)."
+  },
+  {
+    "construct": "loyalty",
+    "normalized_construct": null,
+    "measured_by": "0-100 scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects then rated the Player 2 on overall positivity, and then, in random order, loyalty towards Black Lives Matter or Blue Lives Matter, competence, and fairness (on 0-to-100 scales)."
+  },
+  {
+    "construct": "money shared",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we introduced subjects to the Dictator Game involving the Actor. We told subjects that they (i.e., the Evaluator) would be \"Player 1\" and another subject (i.e., the Actor), of their same political affiliation, would be \"Player 2\". Furthermore, subjects learned that they would receive 50 cents, and decide how much to share with Player 2."
+  },
+  {
+    "construct": "strength of partisanship",
+    "normalized_construct": null,
+    "measured_by": "binary strength of partisanship measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects then answered a binary strength of partisanship measure, used in our moderation analyses (in which they were asked to identify as either \"a strong Democrat/Republican, who strongly supports the party\" or \"a weak Democrat/Republican, who only leans towards the party\")."
+  }
+]

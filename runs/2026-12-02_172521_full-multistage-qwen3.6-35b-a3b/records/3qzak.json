@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "obsessive-compulsive symptoms",
+    "normalized_construct": null,
+    "measured_by": "18-item revised Obsessive-Compulsive Inventory questionnaire (OCI-R)",
+    "population": "participants",
+    "setting": "online tool LimeSurvey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon completion of the decision-making task, participants were asked to fill out a demographic questionnaire (assessing birthday, gender, native language, handedness, educational attainment, and income) and the German versions of the 18-item revised Obsessive-Compulsive Inventory questionnaire (OCI-R) (Foa et al., 2002) and the 27-item Intolerance of Uncertainty scale (IUS) (Buhr & Dugas, 2002)."
+  },
+  {
+    "construct": "intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "27-item Intolerance of Uncertainty scale (IUS)",
+    "population": "participants",
+    "setting": "online tool LimeSurvey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon completion of the decision-making task, participants were asked to fill out a demographic questionnaire (assessing birthday, gender, native language, handedness, educational attainment, and income) and the German versions of the 18-item revised Obsessive-Compulsive Inventory questionnaire (OCI-R) (Foa et al., 2002) and the 27-item Intolerance of Uncertainty scale (IUS) (Buhr & Dugas, 2002)."
+  }
+]

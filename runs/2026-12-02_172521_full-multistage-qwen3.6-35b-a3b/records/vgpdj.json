@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "1-step lookahead variance",
+    "population": "online chess players",
+    "setting": "lichess.com online chess database",
+    "statistic": "F(9, 984600) = 704.3, p < 0.001",
+    "reliability": null,
+    "justification": "Specifically we measure risk of a given move as the variance of expected outcomes after the opponents immediate response. This 1-step lookahead variance is consistent with measures of risk from economics and finance that define risk as the variance around an expected value (Rothschild & Stiglitz, 1970;Damodaran, 2007)."
+  }
+]

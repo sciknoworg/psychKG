@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "Becker-DeGroot-Marschak (BDM) auction",
+    "population": "participants from the University of Melbourne",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each block, participants were asked to indicate their SPEs in two ways: a bid in a BDM auction, and a self-reported rating on a Likert scale."
+  },
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "self-reported performance ratings",
+    "population": "participants from the University of Melbourne",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each block, participants were asked to indicate their SPEs in two ways: a bid in a BDM auction, and a self-reported rating on a Likert scale."
+  },
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "Likert scale",
+    "population": "participants from the University of Melbourne",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each block, participants were asked to indicate their SPEs in two ways: a bid in a BDM auction, and a self-reported rating on a Likert scale."
+  }
+]

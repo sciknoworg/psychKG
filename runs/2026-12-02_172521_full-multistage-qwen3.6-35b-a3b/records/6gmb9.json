@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "temporal discounting task",
+    "population": "student population of George Mason University, ages 18-35",
+    "setting": "virtual reality environment",
+    "statistic": "Mean Temporal K = 0.818, ± 0.315 SE",
+    "reliability": null,
+    "justification": "A temporal discounting and spatial discounting task were administered, with order of presentation counterbalanced between subjects. For the temporal discounting task, subjects were presented with two boxes on the screen with a monetary reward and asked to choose between the two."
+  },
+  {
+    "construct": "spatial discounting",
+    "normalized_construct": null,
+    "measured_by": "spatial discounting task",
+    "population": "student population of George Mason University, ages 18-35",
+    "setting": "virtual reality environment",
+    "statistic": "Mean Spatial K = 0.96 ± 318",
+    "reliability": null,
+    "justification": "For the spatial discounting task, subjects were placed in the VR environment as described above. Two 3D boxes were again presented to the subject, but at variable distances."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "spatial and temporal discounting task",
+    "population": "student population of George Mason University, ages 18-35",
+    "setting": "virtual reality environment",
+    "statistic": "Mean Temporal K = 0.818, ± 0.315 SE",
+    "reliability": null,
+    "justification": "Here we present results from three studies, all of which employed a spatial and temporal discounting task in which subjects were immersed in a virtual reality environment and were presented with a choice between two monetary rewards, each reward varying in distance and duration."
+  },
+  {
+    "construct": "spatial discounting",
+    "normalized_construct": null,
+    "measured_by": "spatial and temporal discounting task",
+    "population": "student population of George Mason University, ages 18-35",
+    "setting": "virtual reality environment",
+    "statistic": "Mean Spatial K = 0.96 ± 318",
+    "reliability": null,
+    "justification": "Here we present results from three studies, all of which employed a spatial and temporal discounting task in which subjects were immersed in a virtual reality environment and were presented with a choice between two monetary rewards, each reward varying in distance and duration."
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "desire to share",
+    "normalized_construct": null,
+    "measured_by": "Scenario-based questions",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each scenario was accompanied by a measure of the desire to share on a scale from -5 (intense, overwhelming desire to withhold) to 5 (intense, overwhelming desire to share)."
+  },
+  {
+    "construct": "actual sharing",
+    "normalized_construct": null,
+    "measured_by": "Scenario-based questions",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "When a participant indicated that they had experienced a particular scenario, they were asked a series of follow-up questions about that experience, namely: how much they wanted to tell someone else about the incident, who if anyone they felt able to tell about it, the extent to which disclosing the information could have been damaging to them personally, whether they ultimately shared the information, and if so, with how many others."
+  },
+  {
+    "construct": "perceived damage",
+    "normalized_construct": null,
+    "measured_by": "Scenario-based questions",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated each scenario on the likelihood and magnitude of possible personal damage or negative reputational impact that might result from sharing the information, using a scale from 0 (\"Certainly Not at All Damaging\") to 10 (\"Certainly Very Damaging\")."
+  },
+  {
+    "construct": "self-enhancement motive",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each measure was developed by asking participants to indicate their level of agreement with various statements on a 10-point scale and then calculating an individual's average rating across statements related to each construct."
+  },
+  {
+    "construct": "rehearsal motive",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each measure was developed by asking participants to indicate their level of agreement with various statements on a 10-point scale and then calculating an individual's average rating across statements related to each construct."
+  },
+  {
+    "construct": "emotion regulation motive",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each measure was developed by asking participants to indicate their level of agreement with various statements on a 10-point scale and then calculating an individual's average rating across statements related to each construct."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trust is measured by how much a participant feels they are aptly characterized as trusting in the good intentions of others, using a 10-point scale."
+  },
+  {
+    "construct": "Future bias",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Future bias is measured by responses (on the same 10-point scale) for the following statement, taken from Falk et al. (2016): \"In comparison to others, I am a person who is generally willing to give up something today in order to benefit from it in the future.\""
+  },
+  {
+    "construct": "self-perceived sharing",
+    "normalized_construct": null,
+    "measured_by": "Self-perceived sharing scale",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to evaluate themselves across several metrics related to sharing. They were asked to indicate the extent to which the first three statements in Table 3 described them as a person using a scale from 0 (\"This statement does not describe me at all\") to 10 (\"This statement describes me perfectly\")."
+  },
+  {
+    "construct": "valence",
+    "normalized_construct": null,
+    "measured_by": "NRC Emotion Lexicon",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The analysis discussed in this section employs the NRC Emotion Lexicon 7 , which contains 14,182 words associated with eight emotions (anger, fear, anticipation, trust, surprise, sadness, joy, and disgust) and two sentiments (negative and positive)."
+  },
+  {
+    "construct": "valence",
+    "normalized_construct": null,
+    "measured_by": "LIWC analysis",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As is common practice, our text analysis began with the removal of all \"stopwords\" (e.g., \"a,\" \"for,\" \"but,\" etc. we restrict the present discussion to the NRC results, but a similar pattern holds for results from the LIWC analysis, which are presented in Figures A2 and A3 in the Appendix. 8"
+  },
+  {
+    "construct": "valence",
+    "normalized_construct": null,
+    "measured_by": "Researcher-coded categories",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To complement these results, open-ended descriptions were also reviewed and coded for overall valence by two independent coders tasked with recording each response as either \"Positive,\" \"Negative,\" or \"Unclear/Mixed Emotion.\" 10"
+  },
+  {
+    "construct": "domain",
+    "normalized_construct": null,
+    "measured_by": "Researcher-coded categories",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The open-ended descriptions of these events were coded for domain in the manner as described in the Methodology section above. Specifically, a codebook was developed by the researchers upon examination of the responses, with broad topic categories (e.g., work-related information) subdivided into more specific codes (e.g., job change, news about company/coworker, etc.)."
+  },
+  {
+    "construct": "novelty",
+    "normalized_construct": null,
+    "measured_by": "Scenario-based questions",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because respondents in this study were initially asked whether they had or had not experienced a given scenario, we have a somewhat crude measure of how common each experience is, in the form of the proportion of study respondents indicating that they had an experience over the total respondents presented with that particular scenario."
+  },
+  {
+    "construct": "self-relevance",
+    "normalized_construct": null,
+    "measured_by": "Researcher-coded categories",
+    "population": "university alumni",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To gather statistics about this dimension, each response was coded for self-relevance in addition to valence: Two independent coders determined whether the primary person involved in the event was the participant (\"Self\") or someone else (\"Other\")."
+  }
+]

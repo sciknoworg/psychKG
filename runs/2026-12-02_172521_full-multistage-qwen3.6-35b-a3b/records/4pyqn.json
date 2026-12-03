@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "emotional processing",
+    "normalized_construct": null,
+    "measured_by": "chimeric face procedure",
+    "population": "undergraduate students",
+    "setting": "remote online",
+    "statistic": "average effect size estimate of 0.262 [CI -/+ 95%: 0.177 -0.347]",
+    "reliability": null,
+    "justification": "Within the context of Cognitive Neuroscience, Levy, Heller, Banich & Burton (1983) discuss the potential lateralization of emotional processing, using a chimeric face procedure."
+  },
+  {
+    "construct": "visual search performance",
+    "normalized_construct": null,
+    "measured_by": "visual search paradigm",
+    "population": "undergraduate students",
+    "setting": "remote online",
+    "statistic": "average effect size estimate = 0.887 [CI -/+ 95%: 0.799 -0.976]",
+    "reliability": null,
+    "justification": "For the topic of Perception, the visual search paradigm and feature integration theory (FIT;Treisman, 1983) were introduced."
+  },
+  {
+    "construct": "intentional memory",
+    "normalized_construct": null,
+    "measured_by": "dual-task paradigm",
+    "population": "undergraduate students",
+    "setting": "remote online",
+    "statistic": "average effect size = -0.340 [CI -/+ 95%: -0.497 --0.182]",
+    "reliability": null,
+    "justification": "Specifically, participants were asked to monitor a telephone message and to note the names of individuals who would either definitely or probably be coming to a hypothetical party. In contrast to a single task Trivia (n = 572), g) RPS (n = 560), and, h) Rotate (n = 518), group, participants in another group (dual task group) were also asked to 'doodle' (fill in shapes) as they were listening to the message."
+  },
+  {
+    "construct": "perspective switching",
+    "normalized_construct": null,
+    "measured_by": "house narrative perspective task",
+    "population": "undergraduate students",
+    "setting": "remote online",
+    "statistic": "average effect size = -0.016 [CI -/+ 95%: -0.188 -0.155]",
+    "reliability": null,
+    "justification": "Furthermore, when participants were asked to switch rather Remote experiential learning and the replication crisis 12 than maintain perspectives, this 'unlocked' new information about the passage unavailable at the time of initial retrieval."
+  },
+  {
+    "construct": "long-term memory",
+    "normalized_construct": null,
+    "measured_by": "object recognition task",
+    "population": "undergraduate students",
+    "setting": "remote online",
+    "statistic": "average effect size estimate = 0.314 [CI -/+ 95%: 0.227 -0.400]",
+    "reliability": null,
+    "justification": "A perineal question regarding Long-Term Memory is its limit: exactly what level of detail is retained within memory, and, for how long? Brady et al. (2008) provided provocative data suggesting that high fidelity details regarding visual objects are retained within long-term memory, even when those objects are only viewed once."
+  },
+  {
+    "construct": "semantic memory",
+    "normalized_construct": null,
+    "measured_by": "trivia quiz",
+    "population": "undergraduate students",
+    "setting": "remote online",
+    "statistic": "average effect size = -0.951 [CI -/+ 95%: -1.072 --0.831]",
+    "reliability": null,
+    "justification": "Inspired by this comment, we asked whether providing the feedback labels of 'correct' and 'incorrect' would have similarly detrimental effects, relative to a no feedback condition in the context of updating trivia knowledge."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors game",
+    "population": "undergraduate students",
+    "setting": "remote online",
+    "statistic": "average effect size = 0.295 [CI -/+ 95%: 0.209 -0.382]",
+    "reliability": null,
+    "justification": "In our discussion of Decision Making, the class was introduced to how human decisions can be sub-optimal. To demonstrate this concept, the three-response zerosum game of Rock, Paper, Scissors was introduced."
+  },
+  {
+    "construct": "mental rotation",
+    "normalized_construct": null,
+    "measured_by": "mental rotation task",
+    "population": "undergraduate students",
+    "setting": "remote online",
+    "statistic": "average effect size = 1.039 [CI -/+ 95%: 1.009 -1.070]",
+    "reliability": null,
+    "justification": "A final, classic Cognitive Psychology finding relates to Visual Imagery and behavioural data consistent with the notion of mental rotation. From Cooper & Shepard (1973), participants were asked to categorize shapes with varying degrees of rotation, as either forwards-facing or backwards-facing letter Rs."
+  }
+]

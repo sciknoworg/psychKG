@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.0
+    },
+    "record": {
+      "construct": "decision time",
+      "normalized_construct": null,
+      "measured_by": "serial stay-switch task",
+      "population": "176 participants from Amazon Mechanical Turk",
+      "setting": "online task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "We tested the model's predictions with a novel variant of a serial stay-switch task ( Fig. 2A; (4, 14)). So, we next examined participants' reaction times (z-scored and logtransformed) for the decision following the first depletion on a planet."
+    }
+  }
+]

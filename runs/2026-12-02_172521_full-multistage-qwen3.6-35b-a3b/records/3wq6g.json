@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "random dot kinematograms",
+    "population": "undergraduate students",
+    "setting": "online experiment and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants made decisions about apparent motion in random dot kinematograms (Roitman & Shadlen, 2002;Evans & Brown, 2017), which is a standard task in decision-making studies."
+  },
+  {
+    "construct": "reward rate",
+    "normalized_construct": null,
+    "measured_by": "random dot kinematograms",
+    "population": "undergraduate students",
+    "setting": "online experiment and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, at the end of each block except the first three, participants were given feedback on their reward rate over the last 200 trials, or all trials completed to date if they had not yet completed 200 trials."
+  },
+  {
+    "construct": "decision speed",
+    "normalized_construct": null,
+    "measured_by": "random dot kinematograms",
+    "population": "undergraduate students",
+    "setting": "online experiment and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To induce a speed emphasis, participants were given instructions to respond speedily, both on screen and by the experimenter, before completing the task (see Evans, Rae, et al., 2017 for more details)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "random dot kinematograms",
+    "population": "undergraduate students",
+    "setting": "online experiment and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior to commencing data collection, we defined an exclusion criterion for the task based on decision accuracy of 60%, where participants scoring below this criterion would not be considered to have performed the task correctly"
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "random dot kinematograms",
+    "population": "undergraduate students",
+    "setting": "online experiment and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also excluded responses faster than 250ms or slower than 5,000ms."
+  }
+]

@@ -1,0 +1,25 @@
+<Task-Description>
+Step 1 of 3: entities. We are building a knowledge graph that links psychological constructs to the instruments used to measure them. In this step, list only the entities found in the <Article> above. Do not link them yet; that is the next step. Return them in an "entities" array.
+</Task-Description>
+
+<Entity-Types>
+Find every entity of these types ($entity_types) that THIS study measured or used for measurement:
+$entity_spec
+</Entity-Types>
+
+<Critical-Rules>
+1. OWN STUDY ONLY: Include a construct only if this study measured it with an identifiable instrument, scale, questionnaire, task or procedure. Include an instrument only if this study used it.
+2. NO CITED WORK: Do not include constructs or instruments that are only mentioned in the literature review, the discussion, or cited from other studies.
+3. NAMES: Names are short noun phrases usable as knowledge-graph nodes, written as in the article. Keep official instrument names and abbreviations (e.g. "Rosenberg Self-Esteem Scale (RSES)").
+4. NO DUPLICATES: List each entity only ONCE.
+5. NO MEASUREMENT: If the article measures no psychological construct, return {"entities": []}.
+</Critical-Rules>
+
+<Default>
+List only entities that appear in the article. Never add names from prior knowledge.
+</Default>
+
+<Response-Format>
+Return JSON only, no prose, in exactly this format:
+$output_example
+</Response-Format>

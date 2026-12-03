@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "risky-choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all of our studies thus far, risk preferences are assessed in terms of choices between a fixed option that always leads to a specific outcome and a risky option that leads equally often to either a better outcome or a worse outcome; the expected value of the fixed and risky options are equal, and there are no rare events."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "risky-choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risky choices were presented in blocks of trials, separated by a riddle to provide a brief break."
+  },
+  {
+    "construct": "memory bias",
+    "normalized_construct": null,
+    "measured_by": "first-outcome-reported test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, we presented pictures of each of the doors (in random order) and asked participants to type the first outcome that came to mind for that door, which we termed the 'first-outcome-reported' test."
+  },
+  {
+    "construct": "memory bias",
+    "normalized_construct": null,
+    "measured_by": "frequency-judgment test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we again presented each door, but this time also presented all of the possible outcomes within that experiment (e.g., −40, −20, 0, +20, +40); participants then estimated the percentage of the time that the presented door led to each of the possible outcomes, termed the 'frequency-judgment' test."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "open-field procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In these studies, we have mostly used an open-field procedure to have pigeons choose a 'door' that had a set number of food cups behind it, making the procedure analogous to our series of studies with humans (Ludvig, Madan, Pisklak, & Spetch, 2014b)."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "operant touchscreen procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Current lines of investigation have run several further studies with pigeons, including with an operant touchscreen procedure, to allow for closer matched comparisons between species (see above; Pisklak et al., 2018)."
+  }
+]

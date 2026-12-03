@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "social decision-making preferences",
+    "normalized_construct": null,
+    "measured_by": "Discounting Task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Social decision-making preferences were assessed using a suite of discounting decisions."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Gambling Task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": "Parent M(SD): 1.34 (1.38), Friend M(SD): 1.44 (1.65); t(221) = -0.849, p > .250, Cohen's d = 0.053, Pearson's r = 0.223",
+    "reliability": null,
+    "justification": "Data from this task are widely used in the behavioral economics literature as a means to quantify subjects' loss and risk aversion (Sokol-Hessner et al., 2009;Sokol-Hessner, Raio, Gottesman, Lackovic, & Phelps, 2016)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Gambling Task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": "Parent M(SD): 2.64 (2.51), Friend M(SD): 2.40 (2.35); t(221) = 1.798, p = .074, Cohen's d = 0.117, Pearson's r = .646",
+    "reliability": null,
+    "justification": "Data from this task are widely used in the behavioral economics literature as a means to quantify subjects' loss and risk aversion (Sokol-Hessner et al., 2009;Sokol-Hessner, Raio, Gottesman, Lackovic, & Phelps, 2016)."
+  },
+  {
+    "construct": "relationship quality",
+    "normalized_construct": null,
+    "measured_by": "Inventory of Parent and Peer Attachment (IPPA)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": "M(SD): 4.32 (0.44)) compared to their nominated parent (M(SD): 3.92 (0.66); t(371) = 11.488, p < .001, Cohen's d = .",
+    "reliability": "Parent: ω = .96, ω-hierarchical = .76; Friend: ω = .96, ω-hierarchical = .71",
+    "justification": "As we had done in prior, related studies, relationship quality with parents and friends was assessed using the Inventory of Parent and Peer Attachment (IPPA; Armsden & Greenberg, 1987)."
+  }
+]

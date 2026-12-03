@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-Esteem Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the Rosenberg Self-Esteem Scale 39"
+  },
+  {
+    "construct": "cognitive behavioral avoidance",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Behavioral Avoidance Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Cognitive Behavioral Avoidance Scale 40 , the Behavioral Inhibition and Behavioral Activation Scale 41 , the Snaith Hamilton Pleasure Scale 42 , the Beck Depression Inventory-II (27), the Beck Anxiety Inventory 43 and the Depression, Anxiety and Stress Scale 44 ."
+  },
+  {
+    "construct": "behavioral inhibition and behavioral activation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition and Behavioral Activation Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Cognitive Behavioral Avoidance Scale 40 , the Behavioral Inhibition and Behavioral Activation Scale 41 , the Snaith Hamilton Pleasure Scale 42 , the Beck Depression Inventory-II (27), the Beck Anxiety Inventory 43 and the Depression, Anxiety and Stress Scale 44 ."
+  },
+  {
+    "construct": "pleasure",
+    "normalized_construct": null,
+    "measured_by": "Snaith Hamilton Pleasure Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Cognitive Behavioral Avoidance Scale 40 , the Behavioral Inhibition and Behavioral Activation Scale 41 , the Snaith Hamilton Pleasure Scale 42 , the Beck Depression Inventory-II (27), the Beck Anxiety Inventory 43 and the Depression, Anxiety and Stress Scale 44 ."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-II",
+    "population": null,
+    "setting": null,
+    "statistic": "mean score of 30 (SD = 10.5)",
+    "reliability": null,
+    "justification": "the Cognitive Behavioral Avoidance Scale 40 , the Behavioral Inhibition and Behavioral Activation Scale 41 , the Snaith Hamilton Pleasure Scale 42 , the Beck Depression Inventory-II (27), the Beck Anxiety Inventory 43 and the Depression, Anxiety and Stress Scale 44 ."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Beck Anxiety Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Cognitive Behavioral Avoidance Scale 40 , the Behavioral Inhibition and Behavioral Activation Scale 41 , the Snaith Hamilton Pleasure Scale 42 , the Beck Depression Inventory-II (27), the Beck Anxiety Inventory 43 and the Depression, Anxiety and Stress Scale 44 ."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Cognitive Behavioral Avoidance Scale 40 , the Behavioral Inhibition and Behavioral Activation Scale 41 , the Snaith Hamilton Pleasure Scale 42 , the Beck Depression Inventory-II (27), the Beck Anxiety Inventory 43 and the Depression, Anxiety and Stress Scale 44 ."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence - Second Edition",
+    "population": null,
+    "setting": null,
+    "statistic": "p = 0.35, t = 0.94",
+    "reliability": null,
+    "justification": "Two subtests (matrix reasoning and similarities) of the Wechsler Abbreviated Scale of Intelligence -Second Edition 45 were used as a brief, reliable measure of cognitive ability."
+  },
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "Risk Tolerance Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk Tolerance Task. This task was used to measure a participant's degree of risk tolerance."
+  },
+  {
+    "construct": "ambiguity tolerance",
+    "normalized_construct": null,
+    "measured_by": "Ambiguity Tolerance Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ambiguity Tolerance Task. This task was used to measure a participant's degree of ambiguity tolerance."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "Delay Discounting Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Delay Discounting Task. This task was used to measure the extent to which a participant discounts delayed rewards."
+  },
+  {
+    "construct": "persistence",
+    "normalized_construct": null,
+    "measured_by": "Persistence or Willingness to Wait (WTW) Task",
+    "population": null,
+    "setting": null,
+    "statistic": "d = -0.39, t = 2.22, p = 0.03",
+    "reliability": null,
+    "justification": "Persistence or Willingness to Wait (WTW) Task. In the persistence task, decision makers faced the problem of optimizing persistence (in the form of waiting for a higher monetary reward) appropriately to their environment."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "Reward Learning Task",
+    "population": null,
+    "setting": null,
+    "statistic": "d = -0.38, t = 2.15, p = 0.03",
+    "reliability": null,
+    "justification": "Reward Learning Task. In this task, participants chose between two distinct fractal stimuli, which were positioned randomly across trials on the left or right of the screen."
+  },
+  {
+    "construct": "punishment learning",
+    "normalized_construct": null,
+    "measured_by": "Punishment Learning Task",
+    "population": null,
+    "setting": null,
+    "statistic": "d = -0.54, t = 3.10, p = 0.003",
+    "reliability": null,
+    "justification": "Punishment Learning Task. This task is similar to the reward learning task, except the goal for the participant was to avoid choosing the fractal leading to punishment feedback (red cross overlaying a coin)."
+  },
+  {
+    "construct": "social bargaining",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game, Proposer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ultimatum Game, Proposer. Participants were instructed that the game involved two people; the participant was the proposer and an anonymous person was the responder."
+  },
+  {
+    "construct": "social bargaining",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game, Responder",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ultimatum Game, Responder. Participants also played the responder's role in the ultimatum game."
+  },
+  {
+    "construct": "future reward expectations",
+    "normalized_construct": null,
+    "measured_by": "Prediction Question",
+    "population": null,
+    "setting": null,
+    "statistic": "d = -0.47, t = 2.54, p = 0.01",
+    "reliability": null,
+    "justification": "We used the answer to the first question to assess the accuracy of participants' future reward expectations."
+  }
+]

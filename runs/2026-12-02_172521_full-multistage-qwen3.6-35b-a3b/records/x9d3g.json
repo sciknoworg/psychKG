@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "proactive cognitive skills",
+    "normalized_construct": null,
+    "measured_by": "Proactive Decision Making Scale (PDMS)",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey",
+    "statistic": "Chi²(1) = 10.65, p<.01",
+    "reliability": null,
+    "justification": "The multi-dimensional PDMS combines aspects of 1) proactive personality traits derived from proactive personality (Bateman & Crant, 1993) and proactive attitude (Schmitz & Schwarzer, 1999), and 2) proactive cognitive skills derived from valuefocused thinking (Keeney, 1992) and decision quality (Howard, 1988)."
+  },
+  {
+    "construct": "proactive personality traits",
+    "normalized_construct": null,
+    "measured_by": "Proactive Decision Making Scale (PDMS)",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The multi-dimensional PDMS combines aspects of 1) proactive personality traits derived from proactive personality (Bateman & Crant, 1993) and proactive attitude (Schmitz & Schwarzer, 1999), and 2) proactive cognitive skills derived from valuefocused thinking (Keeney, 1992) and decision quality (Howard, 1988)."
+  },
+  {
+    "construct": "career choice self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "career choice resilience scale (CCR)",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey",
+    "statistic": "Chi²(1) = 6.15, p<.05",
+    "reliability": "Cronbach's alpha (α) = .91",
+    "justification": "In order to quantify potential changes in self-perceived career choice-self efficacy, we used a subscale of a general construct called career choice resilience (CCR) by Ratschinski (2014) CCR comprises four constructs: career choice self-efficacy, occupational self-efficacy, self-esteem, and general resilience."
+  },
+  {
+    "construct": "occupational self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "career choice resilience scale (CCR)",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey",
+    "statistic": null,
+    "reliability": "α = .86",
+    "justification": "Occupational self-efficacy (OSE) describes the trust in one's capability to cope with upcoming challenges and to achieve set goals in occupational situations (Schiml, 2013) and was also captured by five items developed by Ratschinski (2014; α = .86)."
+  },
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "career choice resilience scale (CCR)",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha at .87",
+    "justification": "Self-esteem (SE) was also operationalized by five positively phrased items as a short version of (von Collani & Herzberg, 2003) self-esteem scale with Cronbach's alpha at .87."
+  },
+  {
+    "construct": "general resilience",
+    "normalized_construct": null,
+    "measured_by": "career choice resilience scale (CCR)",
+    "population": "high school students",
+    "setting": "paper-pencil-based survey",
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "General resilience (GR) was assessed using five items of the resilience scale by Wagnild and Young (1993). Schumacher et al. (2005) translated and validated the 25-item resilience scale to German and derived an 11-item short scale. Ratschinski (2014) applied this scale in the context of high school students and derived a reduced 5-item scale (α = .84)."
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.4
+    },
+    "record": {
+      "construct": "positive affect",
+      "normalized_construct": null,
+      "measured_by": "Positive and Negative Affect Scale",
+      "population": "Sample 1",
+      "setting": "survey items on a computer program",
+      "statistic": null,
+      "reliability": "alpha = .84",
+      "justification": "The Positive and Negative Affect Scale (PANAS; Watson, Clark, & Tellegen 1988) includes 30 negative (e.g., frightened, upset) and positive (e.g., happy, energetic), rated on a 5-point scale for how participants felt at the moment (not at all -extremely; positive emotions, alpha = .84; negative emotions, alpha = .94)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.4
+    },
+    "record": {
+      "construct": "negative affect",
+      "normalized_construct": null,
+      "measured_by": "Positive and Negative Affect Scale",
+      "population": "Sample 1",
+      "setting": "survey items on a computer program",
+      "statistic": null,
+      "reliability": "alpha = .94",
+      "justification": "The Positive and Negative Affect Scale (PANAS; Watson, Clark, & Tellegen 1988) includes 30 negative (e.g., frightened, upset) and positive (e.g., happy, energetic), rated on a 5-point scale for how participants felt at the moment (not at all -extremely; positive emotions, alpha = .84; negative emotions, alpha = .94)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.7
+    },
+    "record": {
+      "construct": "exploratory processing",
+      "normalized_construct": null,
+      "measured_by": "Exploratory Processing coding system",
+      "population": "Samples 1, 2, 3",
+      "setting": "narrative coding",
+      "statistic": null,
+      "reliability": "ICCs range from .71 -.81 across datasets",
+      "justification": "Exploratory Processing. Exploratory processing (Pals, 2006) was defined as the extent to which a person openly analyzes and explores the meaning of past events in order to understand their internal impact and potential to change the self."
+    }
+  }
+]

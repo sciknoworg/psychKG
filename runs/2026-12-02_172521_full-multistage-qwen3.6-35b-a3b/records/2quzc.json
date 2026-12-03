@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "profundity rating",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": "bilingual speakers of Serbian and English",
+    "setting": "online questionnaire",
+    "statistic": "M = 2.56, SE = .08",
+    "reliability": null,
+    "justification": "Participants rated the profoundness of all statements on a five-point Likert scale (1 -not at all profound, 2 -somewhat profound, 3 -moderately profound, 4 -very profound, 5 -definitely profound)."
+  },
+  {
+    "construct": "L2 proficiency",
+    "normalized_construct": null,
+    "measured_by": "Adapted Language Experience and Proficiency Questionnaire - LEAP-Q",
+    "population": "bilingual speakers of Serbian and English",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the adapted Language Experience and Proficiency Questionnaire (LEAP-Q) originally constructed by Marian et al. (2007) to collect information about participants' proficiency, use, and language acquisition."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "multi-element episodic decision-making paradigm",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a multi-element episodic decision-making paradigm, participants in the context of a decisionmaking task learned event triplets that consisted of an activity, a clique (i.e. social group), and a location."
+  },
+  {
+    "construct": "associative memory",
+    "normalized_construct": null,
+    "measured_by": "2AFC Recall Task",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": "Average recall performance for social content was 76% ± 0.009, while non-social content recall rate was 74% ± 0.009.",
+    "reliability": null,
+    "justification": "An associative memory retrieval test was then administered. Participants were presented with 40 trials where they needed to discriminate between which of either two social elements or two non-social elements were associated with a cued activity element."
+  },
+  {
+    "construct": "social content prioritization",
+    "normalized_construct": null,
+    "measured_by": "multi-element episodic decision-making paradigm",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a multi-element episodic decision-making paradigm, participants in the context of a decisionmaking task learned event triplets that consisted of an activity, a clique (i.e. social group), and a location. We test the hypothesis that social event details are more memorable than non-social details when making decisions."
+  },
+  {
+    "construct": "decision-making performance",
+    "normalized_construct": null,
+    "measured_by": "role assignment decision task",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": "overall first-rank choice accuracy was 34%, which was significantly greater than chance level of 20%",
+    "reliability": null,
+    "justification": "In this model, illustrated in eq. 1, the main effects evaluated were a categorical variable (S) for whether social or nonsocial elements needed to be discriminated, a categorical variable (E) for whether the foil item was from the same or from a different decision set, and a continuous variable (R) for role assignment performance bounded between 0 and 1-in other words, the probability of choosing the correct role for a person in either the first or second rank."
+  },
+  {
+    "construct": "subjective confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating scale",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": "participants generally reported higher confidence when recalling social (4.87 ± 0.11) vs non-social (4.72 ± 0.12) content",
+    "reliability": null,
+    "justification": "After participants made their recall choice, they are prompted to rate their recall confidence on a continuous scale between 1 and 7."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "2AFC Recall Task",
+    "population": "online volunteers",
+    "setting": "online study",
+    "statistic": "participants responded faster when performing correct recall (0.94 ± 0.02s) compared to when incorrectly recalling of event elements (1.09 ± 0.03s)",
+    "reliability": null,
+    "justification": "Each recall trial was self-paced and could last a maximum of 10 seconds before registering an incorrect recall and zero confidence and skipping to the next trial."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "calibration of explore-exploit decisions",
+    "normalized_construct": null,
+    "measured_by": "difficulty score",
+    "population": "adults and six-to eight-year-old children",
+    "setting": "online task administered over Zoom",
+    "statistic": "F(2, 57) = 4.91, p = 0.011, η² = 0.147 (Experiment 1); F(2, 57) = 13.02, p < 0.0001, η² = 0.314 (Experiment 2)",
+    "reliability": null,
+    "justification": "Game choices were assigned different values (too easy = 1, just right = 2, too hard = 3), and rankings were assigned different weights (first choice = 2, second choice = 1, third choice = 0). From this, we calculated a \"difficulty score\", which was simply the weighted rank-ordering of participants' choices (e.g., a first choice of the \"just right\" game and a second choice of the \"too hard\" game implies a difficulty score of (2(2) + 1(3))/3 = 2.33)."
+  },
+  {
+    "construct": "protest behavior",
+    "normalized_construct": null,
+    "measured_by": "scale of 0-5",
+    "population": "six-to eight-year-old children",
+    "setting": "online task administered over Zoom",
+    "statistic": "F(2, 56) = 3.93, p = 0.025, η² = 0.123",
+    "reliability": "r ≥ 0.91",
+    "justification": "At each of these three time points, protests were coded on a scale of 0-5, where 0 = no protest, and 5 = the most vehement protest observed in our sample."
+  }
+]

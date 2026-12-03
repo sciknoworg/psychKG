@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "probability discounting",
+    "normalized_construct": null,
+    "measured_by": "5-trial adjusting probability tasks",
+    "population": "30 participants recruited from Prolific",
+    "setting": "online task",
+    "statistic": "d=0.21, d=0.78, d=0.87, d=0.20",
+    "reliability": null,
+    "justification": "5-trial adjusting probability tasks were used given their efficiency in obtaining an indifference point that can be used to generate a rate of probability discounting similar to adjusting amount tasks (Cox & Dallery, 2016;Jarmolowicz et al., 2016;Miranda et al., 2018)."
+  },
+  {
+    "construct": "probability matching",
+    "normalized_construct": null,
+    "measured_by": "probability matching task",
+    "population": "30 participants recruited from Prolific",
+    "setting": "online task",
+    "statistic": "r 2 =0.99, MAE=0.02, sensitivity/slope=0.72, bias=0.15",
+    "reliability": null,
+    "justification": "The probability matching task involved four, 10-trial blocks (40 total trials; Figure 1)."
+  },
+  {
+    "construct": "ethical theory preference",
+    "normalized_construct": null,
+    "measured_by": "preference assessment for ethical theories",
+    "population": "30 participants recruited from Prolific",
+    "setting": "online task",
+    "statistic": "deontology, utilitarianism, virtue theory, contract theory, and ethics of care",
+    "reliability": null,
+    "justification": "The final task that all participants completed was a preference assessment for ethical theory (Figure 1)."
+  }
+]

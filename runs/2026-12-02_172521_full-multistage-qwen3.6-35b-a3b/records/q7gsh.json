@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "word reading accuracy",
+    "normalized_construct": null,
+    "measured_by": "word reading accuracy",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, cognitive and literacy measures were administered included (1) word reading accuracy, (2) one-minute word and (3) pseudoword reading, (4) phoneme deletion, and rapid automatised naming of (5) letters and (6) digits, administered via Microsoft Teams' screen-sharing function."
+  },
+  {
+    "construct": "word reading fluency",
+    "normalized_construct": null,
+    "measured_by": "one-minute word reading",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, cognitive and literacy measures were administered included (1) word reading accuracy, (2) one-minute word and (3) pseudoword reading, (4) phoneme deletion, and rapid automatised naming of (5) letters and (6) digits, administered via Microsoft Teams' screen-sharing function."
+  },
+  {
+    "construct": "pseudoword reading fluency",
+    "normalized_construct": null,
+    "measured_by": "pseudoword reading",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, cognitive and literacy measures were administered included (1) word reading accuracy, (2) one-minute word and (3) pseudoword reading, (4) phoneme deletion, and rapid automatised naming of (5) letters and (6) digits, administered via Microsoft Teams' screen-sharing function."
+  },
+  {
+    "construct": "phoneme deletion",
+    "normalized_construct": null,
+    "measured_by": "phoneme deletion",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, cognitive and literacy measures were administered included (1) word reading accuracy, (2) one-minute word and (3) pseudoword reading, (4) phoneme deletion, and rapid automatised naming of (5) letters and (6) digits, administered via Microsoft Teams' screen-sharing function."
+  },
+  {
+    "construct": "rapid automatised naming",
+    "normalized_construct": null,
+    "measured_by": "rapid automatised naming of letters",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, cognitive and literacy measures were administered included (1) word reading accuracy, (2) one-minute word and (3) pseudoword reading, (4) phoneme deletion, and rapid automatised naming of (5) letters and (6) digits, administered via Microsoft Teams' screen-sharing function."
+  },
+  {
+    "construct": "rapid automatised naming",
+    "normalized_construct": null,
+    "measured_by": "rapid automatised naming of digits",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, cognitive and literacy measures were administered included (1) word reading accuracy, (2) one-minute word and (3) pseudoword reading, (4) phoneme deletion, and rapid automatised naming of (5) letters and (6) digits, administered via Microsoft Teams' screen-sharing function."
+  },
+  {
+    "construct": "nonverbal intelligence quotient",
+    "normalized_construct": null,
+    "measured_by": "nonverbal intelligence quotient",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nonverbal intelligence quotient (IQ) data was obtained in a different session."
+  },
+  {
+    "construct": "reading ability",
+    "normalized_construct": null,
+    "measured_by": "word reading accuracy",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To provide a robust measure of reading ability, we extracted refined factor scores from a single-factor confirmatory factor analysis of the three reading measures: word reading accuracy, word reading fluency, and pseudoword reading fluency using Mplus 8.1 (Muthén & Muthén, 2018)."
+  },
+  {
+    "construct": "reading ability",
+    "normalized_construct": null,
+    "measured_by": "one-minute word reading",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To provide a robust measure of reading ability, we extracted refined factor scores from a single-factor confirmatory factor analysis of the three reading measures: word reading accuracy, word reading fluency, and pseudoword reading fluency using Mplus 8.1 (Muthén & Muthén, 2018)."
+  },
+  {
+    "construct": "reading ability",
+    "normalized_construct": null,
+    "measured_by": "pseudoword reading",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To provide a robust measure of reading ability, we extracted refined factor scores from a single-factor confirmatory factor analysis of the three reading measures: word reading accuracy, word reading fluency, and pseudoword reading fluency using Mplus 8.1 (Muthén & Muthén, 2018)."
+  },
+  {
+    "construct": "paired associate learning ability",
+    "normalized_construct": null,
+    "measured_by": "paired associate learning task",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams using Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first completed a two-part paired associate learning (PAL) experiment on Gorilla Experiment Builder (Anwyl-Irvine et al., 2020) presented in the same order to all participants, including: (1) a 36-trial recognition task with 12-interspersed cued-recall trials, and (2) a 12-trial cued-recall task."
+  },
+  {
+    "construct": "paired associate learning ability",
+    "normalized_construct": null,
+    "measured_by": "recognition task",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams using Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first completed a two-part paired associate learning (PAL) experiment on Gorilla Experiment Builder (Anwyl-Irvine et al., 2020) presented in the same order to all participants, including: (1) a 36-trial recognition task with 12-interspersed cued-recall trials, and (2) a 12-trial cued-recall task."
+  },
+  {
+    "construct": "paired associate learning ability",
+    "normalized_construct": null,
+    "measured_by": "cued-recall task",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams using Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": "k = .84",
+    "justification": "Participants first completed a two-part paired associate learning (PAL) experiment on Gorilla Experiment Builder (Anwyl-Irvine et al., 2020) presented in the same order to all participants, including: (1) a 36-trial recognition task with 12-interspersed cued-recall trials, and (2) a 12-trial cued-recall task."
+  },
+  {
+    "construct": "visual-phonological associations",
+    "normalized_construct": null,
+    "measured_by": "paired associate learning task",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams using Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As such, children's skill in forming letter-sound correspondence is often assessed using paired associate learning (PAL) tasks, which require learning novel associations between characters (e.g., abstract shapes) and pseudowords); thus recreating the very beginning stages of visual-to-phonological mapping processes during reading acquisition."
+  },
+  {
+    "construct": "decision making processes",
+    "normalized_construct": null,
+    "measured_by": "mouse tracking procedures",
+    "population": "80 participants aged 7 -12 years",
+    "setting": "remote session via Microsoft Teams using Gorilla Experiment Builder",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we made novel use of mouse tracking procedures to provide a window into children's cognitive processes as they completed a paired associate learning task. Specifically, we assessed differences in typical and poorer readers' decision making as they correctly recognised newly learned character-topseudoword associations."
+  }
+]

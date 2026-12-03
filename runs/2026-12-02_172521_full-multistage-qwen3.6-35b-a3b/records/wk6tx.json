@@ -1,0 +1,282 @@
+[
+  {
+    "construct": "hierarchies of motivation",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Algorithmically, each scenario decision allots a quantity of points to the \"winning\" motivation that varies directly with the magnitude of the participant's preference for the choice associated with that motivation; by the conclusion of the assessment, each trait referenced in one or more trade-offs was assigned its associated numerical value, which allowed for the subsequent calculation of the participant's hierarchies of motivations (with one hierarchy per psychological stratum, as outlined in Table 1)."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Algorithmically, each scenario decision allots a quantity of points to the \"winning\" motivation that varies directly with the magnitude of the participant's preference for the choice associated with that motivation; by the conclusion of the assessment, each trait referenced in one or more trade-offs was assigned its associated numerical value, which allowed for the subsequent calculation of the participant's hierarchies of motivations (with one hierarchy per psychological stratum, as outlined in Table 1)."
+  },
+  {
+    "construct": "neuroticism",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Algorithmically, each scenario decision allots a quantity of points to the \"winning\" motivation that varies directly with the magnitude of the participant's preference for the choice associated with that motivation; by the conclusion of the assessment, each trait referenced in one or more trade-offs was assigned its associated numerical value, which allowed for the subsequent calculation of the participant's hierarchies of motivations (with one hierarchy per psychological stratum, as outlined in Table 1)."
+  },
+  {
+    "construct": "conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Algorithmically, each scenario decision allots a quantity of points to the \"winning\" motivation that varies directly with the magnitude of the participant's preference for the choice associated with that motivation; by the conclusion of the assessment, each trait referenced in one or more trade-offs was assigned its associated numerical value, which allowed for the subsequent calculation of the participant's hierarchies of motivations (with one hierarchy per psychological stratum, as outlined in Table 1)."
+  },
+  {
+    "construct": "agreeableness",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Algorithmically, each scenario decision allots a quantity of points to the \"winning\" motivation that varies directly with the magnitude of the participant's preference for the choice associated with that motivation; by the conclusion of the assessment, each trait referenced in one or more trade-offs was assigned its associated numerical value, which allowed for the subsequent calculation of the participant's hierarchies of motivations (with one hierarchy per psychological stratum, as outlined in Table 1)."
+  },
+  {
+    "construct": "openness to experience",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Algorithmically, each scenario decision allots a quantity of points to the \"winning\" motivation that varies directly with the magnitude of the participant's preference for the choice associated with that motivation; by the conclusion of the assessment, each trait referenced in one or more trade-offs was assigned its associated numerical value, which allowed for the subsequent calculation of the participant's hierarchies of motivations (with one hierarchy per psychological stratum, as outlined in Table 1)."
+  },
+  {
+    "construct": "openness to ideas",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Algorithmically, each scenario decision allots a quantity of points to the \"winning\" motivation that varies directly with the magnitude of the participant's preference for the choice associated with that motivation; by the conclusion of the assessment, each trait referenced in one or more trade-offs was assigned its associated numerical value, which allowed for the subsequent calculation of the participant's hierarchies of motivations (with one hierarchy per psychological stratum, as outlined in Table 1)."
+  },
+  {
+    "construct": "personality",
+    "normalized_construct": null,
+    "measured_by": "online decision-making battery",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on the trade-off framework from the previous section, a full-scale, online personality assessment was designed using Python, HTML, CSS, and JavaScript."
+  },
+  {
+    "construct": "attitudes",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "opinions",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "beliefs",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "political affiliation",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".407",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "gender identity",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".517",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "career preferences",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "economic beliefs",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".399",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "political correctness",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".450",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "spirituality",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".345",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "leadership",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".567",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "dedication to work",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".443",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "teamwork preference",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".381",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "articulation skills",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".467",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "capitalism support",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".399",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "conservatism support",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".407",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "femininity",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".517",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "masculinity",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".517",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "honesty",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": ".399",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "biological sex",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": "--",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  },
+  {
+    "construct": "sexual orientation",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": "193 American adults",
+    "setting": "online",
+    "statistic": "--",
+    "reliability": null,
+    "justification": "At the conclusion of assessment (and before viewing results), participants were asked to confidentially and optionally share a series of personal opinions, beliefs, and attitudes using slider scales similar to those encountered during the scenarios."
+  }
+]

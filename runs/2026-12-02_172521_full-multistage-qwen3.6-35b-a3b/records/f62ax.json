@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants also completed, in addition to the TOG, a canonical prosocial choice task; either the Dictator Game (DG), or the Prisoner's Dilemma (PD)."
+  },
+  {
+    "construct": "morality preference",
+    "normalized_construct": null,
+    "measured_by": "Trade-Off Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In their key experiments, Capraro and Rand (2018) used a \"Trade-Off Game\" (TOG) to empirically dissociate the hypothesized morality preference from outcomebased social preferences for equity and efficiency."
+  }
+]

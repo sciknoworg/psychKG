@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "grandiose narcissism",
+    "normalized_construct": null,
+    "measured_by": "Narcissism Personality Inventory (NPI-13)",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.85",
+    "justification": "Grandiose narcissism was measured using the 13-item, forced-choice version of the Narcissism Personality Inventory (NPI-13; Gentile, Miller, Hoffman, Reidy, Zeichner, & Campbell, 2013)."
+  },
+  {
+    "construct": "vulnerable narcissism",
+    "normalized_construct": null,
+    "measured_by": "Hypersensitive Narcissism Scale (HSNS)",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.81",
+    "justification": "Vulnerable narcissism was assessed with the 10-item Hypersensitive Narcissism Scale (HSNS; Hendin & Cheek, 1997)."
+  },
+  {
+    "construct": "impulsiveness",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.90",
+    "justification": "Impulsiveness was assessed with the 30-item Barratt Impulsiveness Scale (BIS-11;Patton, Stanford, and Barratt, 1995)."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test - Long (CRT-L)",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.79",
+    "justification": "To assess propensity to engage in analytic thinking processes, participants completed the Cognitive Reflection Test -Long (CRT-L; Primi, Morsanyi, Chiesi, Donati, & Hamilton, 2016)."
+  },
+  {
+    "construct": "metacognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Self-Reflection and Insight Scale (SRIS)",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.97",
+    "justification": "Twelve items from Grant, Franklin, and Langford's (2002) 20-item Self-Reflection and Insight Scale (SRIS) were used to measure metacognitive reflection (MR), which describes the selfreported need and propensity to metacognitively reflect on and evaluate one's thoughts, feelings, and behaviours."
+  },
+  {
+    "construct": "metacognitive insight",
+    "normalized_construct": null,
+    "measured_by": "Self-Reflection and Insight Scale (SRIS)",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.90",
+    "justification": "The remaining 8-items measured metacognitive insight (MI), which is the degree to which a person clearly understands his or her thoughts, feelings, and behaviours."
+  },
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI)",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.95",
+    "justification": "Participants' preference for engaging in effortful cognitive endeavours, or Need for Cognition (NFC), was assessed using the 20-item Rationality subscale of Pacini and Epstein's (1999) Rational-Experiential Inventory (REI)."
+  },
+  {
+    "construct": "Faith in Intuition",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI)",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.96",
+    "justification": "Intuitive thinking (α = .87 in the original sample), which encompass one's preference for utilizing intuitive, \"gut feelings\" when making decisions, was assessed using the REI's 20-item Experiential subscale (Pacini & Epstein, 1999), commonly referred to as Faith in Intuition (FI)."
+  },
+  {
+    "construct": "overconfidence",
+    "normalized_construct": null,
+    "measured_by": "self-reported confidence ratings",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 2b, overconfidence scores were calculated using participants' (N = 190) objective cognitive ability scores and their self-reported confidence ratings."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.64",
+    "justification": "Participants also completed the 4-item Berlin Numeracy Test which assesses one's ability to perform basic probability and mathematical operations (Cokely, Galesic, Schulz, Ghazal, & Garcia-Retamero, 2012)."
+  },
+  {
+    "construct": "verbal intelligence",
+    "normalized_construct": null,
+    "measured_by": "Wordsum",
+    "population": "US MTurk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.71",
+    "justification": "To measure verbal intelligence, participants completed the 10-item version of the \"Wordsum\" test (Thorndike, 1942;Malhotra, Krosnick, & Haertel, 2007)."
+  }
+]

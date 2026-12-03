@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience (DfE) task",
+    "population": "67 participants (M age = 23.6, SD age = 3.1, 40 female, 27 male)",
+    "setting": "laboratory computer task",
+    "statistic": "people chose the risky option 8.0 ± 4.0% more often for themselves than for others (W(n=67) = 709, d = 0.48, p < .001)",
+    "reliability": null,
+    "justification": "In this paper, we present two experiments that examine how social preferences interact with outcome uncertainty, using a DfE design. The first experiment focuses on the following pre-registered question: How do risk preferences change in choices for others compared to oneself?"
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "SVO-Slider",
+    "population": "58 participants",
+    "setting": "paper-and-pencil survey",
+    "statistic": "r (56) = .23, p = .077",
+    "reliability": null,
+    "justification": "While participants waited for the payment and before they saw their experimental gains, they filled out the paper-and-pencil 6-item version of the SVO-Slider (Murphy, Ackerman, & Handgraaf, 2011). The slider consists of 6 mini-dictator games, and participants chose how to distribute money for themselves and someone else from 9 different distributions that were different in each of the 6 games."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "computerized version of the SVO",
+    "population": "67 participants",
+    "setting": "computerized survey",
+    "statistic": "r (65) = .32, p = .008",
+    "reliability": null,
+    "justification": "Because the SVO questionnaire in the first study did not capture the observed antisocial behavior, we implemented a computerized and incentivized version of the SVO in Experiment 2."
+  },
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience (DfE) task",
+    "population": "58 participants",
+    "setting": "laboratory computer task",
+    "statistic": "25 participants chose the higher EV option for the other participants 5 or 6 out of 6 times",
+    "reliability": null,
+    "justification": "In line with the literature about distributional choices, we term these two choice patterns as pro-social, where people either try to maximize the outcome for the other participant or to minimize the difference between outcomes (as they chose the higher EV option for themselves most of the time), and anti-social where people try to minimize the outcome for the other participant or to maximize the difference between outcomes."
+  },
+  {
+    "construct": "antisocial motives",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience (DfE) task",
+    "population": "58 participants",
+    "setting": "laboratory computer task",
+    "statistic": "26 participants consistently chose the lower-EV option for the other participant",
+    "reliability": null,
+    "justification": "Exploratory analyses showed that this effect was related to anti-social motives: Some of the participants consistently chose lower EV options for others in risk-return trade-off situations."
+  },
+  {
+    "construct": "inequity aversion",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience (DfE) task",
+    "population": "58 participants",
+    "setting": "laboratory computer task",
+    "statistic": "d = 0.21, t(57) = 1.60, p = .116",
+    "reliability": null,
+    "justification": "The next 6 choices examined inequity aversion (both advantageous and disadvantageous) by offering different potential reward levels for self and other."
+  },
+  {
+    "construct": "social aspiration level",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience (DfE) task",
+    "population": "58 participants",
+    "setting": "laboratory computer task",
+    "statistic": "β higher = -0.18, SE = 0.14, p = .189; β lower = -0.13, SE = 0.15, p = .391",
+    "reliability": null,
+    "justification": "A second pre-registered hypothesis was that the relative reward level of the second participant would set a social aspiration level for the decision-maker and thereby alter risk preference."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "one-shot choice under certainty",
+    "population": "67 participants",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, we used a computerized version of the SVO and an extra one-shot choice under certainty, both fully incentivized, so as to be more comparable to the main task."
+  }
+]

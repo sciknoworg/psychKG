@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "working memory contents",
+    "normalized_construct": null,
+    "measured_by": "retro-cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "One task that allows us to assess the effects of internal attention on WM contents (i.e. retrospective attention) is the retro-cueing paradigm (Griffin & Nobre, 2003;Landman et al., 2003;, where first, participants are asked to memorize a memory array."
+  },
+  {
+    "construct": "voluntary attention",
+    "normalized_construct": null,
+    "measured_by": "retro-cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conversely, for voluntary attention, high-reliability arrow-shaped retro-cues consistently pointed to all item directions, with the validity determined by the color of the arrows, indicating the specific item to attend to (only one colored arrow being task-relevant, as illustrated by Lasaponara et al., 2011)."
+  },
+  {
+    "construct": "involuntary attention",
+    "normalized_construct": null,
+    "measured_by": "retro-cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the case of involuntary attention, a low-reliability arrow-shaped retro-cue was employed to automatically orient spatial attention (e.g., Fu et al., 2022;Han & Ku, 2022)."
+  },
+  {
+    "construct": "perceptual WM contents",
+    "normalized_construct": null,
+    "measured_by": "retro-cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The study independently examined the effects of involuntary and voluntary retrospective attention on competing perceptual (color: gray vs. sepia) and semantic (category: natural vs. artificial) WM contents of real-world stimuli."
+  },
+  {
+    "construct": "semantic WM contents",
+    "normalized_construct": null,
+    "measured_by": "retro-cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The study independently examined the effects of involuntary and voluntary retrospective attention on competing perceptual (color: gray vs. sepia) and semantic (category: natural vs. artificial) WM contents of real-world stimuli."
+  },
+  {
+    "construct": "retro-cueing effects",
+    "normalized_construct": null,
+    "measured_by": "retro-cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In general, valid conditions induce performance benefits at the attended location, while invalid conditions produce costs, the sum of both sub-effects being the retro-cue effect (RCE)."
+  },
+  {
+    "construct": "quality of WM representations",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift-diffusion model (HDDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This model facilitated a deeper examination of the underlying psychological processes affected by the experimental manipulation, with the drift rate parameter (v) serving as an indicator of the quality of WM representations, and the non-decision time parameter (t0) representing the time required for WM retrieval."
+  },
+  {
+    "construct": "time required for WM retrieval",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift-diffusion model (HDDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This model facilitated a deeper examination of the underlying psychological processes affected by the experimental manipulation, with the drift rate parameter (v) serving as an indicator of the quality of WM representations, and the non-decision time parameter (t0) representing the time required for WM retrieval."
+  }
+]

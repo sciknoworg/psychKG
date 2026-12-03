@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "agentic choice",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across two experiments, participants aged 8 to 25 years completed a novel task that enabled us to measure their preferences for agentic choice across conditions in which the instrumental value of choice varied."
+  },
+  {
+    "construct": "instrumental value of choice",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In these two 'controllable' conditions, choice had instrumental value because participants could learn to select machines that would reliably yield more reward than random selections."
+  },
+  {
+    "construct": "intrinsic value of choice",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we add to this value a participantspecific 'agency bonus' that captures the intrinsic reward that each participant places on agentic choice."
+  },
+  {
+    "construct": "sensitivity to the instrumental value of choice",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We observed an age x VoC interaction (β = .15, SE = .07, X 2 (1) = 4.17, p = .041), such that older participants demonstrated greater sensitivity to VoC ( Figure 3B)."
+  },
+  {
+    "construct": "bias toward agentic choice",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "There was not a significant main effect of age on agency decisions (β = -.02, SE = .14, X 2 (1) = 0.01, p = .906) -participants across age demonstrated a strong bias toward choosing agency, even when doing so was not beneficial."
+  },
+  {
+    "construct": "learning rates",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fit variants of this model with different numbers of learning rate, inverse temperature, and agency bonus parameters."
+  },
+  {
+    "construct": "inverse temperature",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At both decision stages, estimated values are converted into choice probabilities via softmax functions, where decision 'noise' or stochasticity is determined by participant-specific inverse temperature parameters."
+  },
+  {
+    "construct": "agency bonus",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To account for any biases participants may have toward choosing or forgoing agency, we also tested versions of the model with an additional 'agency bonus' free parameter."
+  },
+  {
+    "construct": "value of choice",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We defined the 'value of choice' (VoC) as the difference between !\"##$% and &#'(# . Positive values indicate that choosing agency is optimal, while negative values indicate that forgoing agency is better."
+  },
+  {
+    "construct": "explicit knowledge of machine reward probabilities",
+    "normalized_construct": null,
+    "measured_by": "Choice-based value estimation task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately following the agency task, participants completed an additional task designed to assess the learned value of each machine. On each trial of this task (adapted from (Frank et al., 2004)), participants viewed a pair of slot machines that may or may not have been paired together during the agency task."
+  },
+  {
+    "construct": "explicit knowledge of machine reward probabilities",
+    "normalized_construct": null,
+    "measured_by": "Declarative value estimation task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the choice-based value estimation task, participants completed a task in which they explicitly indicated the reward probability of each machine. In this task, they saw each slot machine one at a time in a random order and were instructed to indicate its probability of paying out tokens on a 9-point scale from 10% to 90%."
+  },
+  {
+    "construct": "confirmation bias",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Post-hoc paired t-tests indicated that participants demonstrated a confirmation bias, such that they weighted recent wins more heavily than recent losses following their own machine selections (t(91) = 3.2, p = .002; Mean !\"#+!%0 : .24 (SE = .03), Mean !\"#+!%1 : .11 (SE = .02)), but not following selections made by the computer (t(91) = -.87, p = .386; Mean !#)20 : .15 (SE = .03), Mean !#)21 : .18 (SE = .03))."
+  },
+  {
+    "construct": "decision noise",
+    "normalized_construct": null,
+    "measured_by": "agency task",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "in-person laboratory and online administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At both decision stages, estimated values are converted into choice probabilities via softmax functions, where decision 'noise' or stochasticity is determined by participant-specific inverse temperature parameters."
+  },
+  {
+    "construct": "Desirability of Control",
+    "normalized_construct": null,
+    "measured_by": "Desirability of Control scale",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants completed the Desirability of Control scale (Burger & Cooper, 1979)."
+  },
+  {
+    "construct": "Locus of Control",
+    "normalized_construct": null,
+    "measured_by": "Locus of Control questionnaire",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adults additionally completed the Locus of Control questionnaire (Nowicki & Duke, 1974), the State-Trait Anxiety Index (Spielberger, 1989), and Beck's Depression Inventory (Beck et al., 1996)."
+  },
+  {
+    "construct": "State-Trait Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Index",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adults additionally completed the Locus of Control questionnaire (Nowicki & Duke, 1974), the State-Trait Anxiety Index (Spielberger, 1989), and Beck's Depression Inventory (Beck et al., 1996)."
+  },
+  {
+    "construct": "Depression",
+    "normalized_construct": null,
+    "measured_by": "Beck's Depression Inventory",
+    "population": "children, adolescents, and young adults (ages 8-25)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adults additionally completed the Locus of Control questionnaire (Nowicki & Duke, 1974), the State-Trait Anxiety Index (Spielberger, 1989), and Beck's Depression Inventory (Beck et al., 1996)."
+  }
+]

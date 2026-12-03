@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "task representation",
+    "normalized_construct": null,
+    "measured_by": "repeated-choice gambling task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 1 is an illustration of how to study learning and decision making without relying on probabilistic concepts, using a repeated-choice gambling task in which we primarily focused on measuring people's task representation."
+  },
+  {
+    "construct": "task representation",
+    "normalized_construct": null,
+    "measured_by": "sequence-generation task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We did this by asking participants to generate the aspects of interest once they had completed the \"actual\" experiment, which is a generally promising method to measure people's task representation."
+  },
+  {
+    "construct": "representational variability",
+    "normalized_construct": null,
+    "measured_by": "repeated-choice gambling task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also focused our data analysis on the variability in the hypotheses people came up with, even though in this experiment we relied on the standard design of repeated choice gambles and so did not attempt to manipulate this variability."
+  },
+  {
+    "construct": "representational variability",
+    "normalized_construct": null,
+    "measured_by": "sequence-generation task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the generated sequences, the increased individual variability can be seen in that the spread of the circles in Figure 4C was greater in those respective conditions (indicating larger differences in the modal aspects of the generated distributions)."
+  },
+  {
+    "construct": "learning",
+    "normalized_construct": null,
+    "measured_by": "repeated-choice gambling task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By repeating this choice across a number of trials, the participants are expected to learn about the process that generates the outcomes."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "repeated-choice gambling task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We focus on the sequential nature of participants' choices, in light of the results of the sequence-generation task and earlier findings demonstrating that participants take (supposed) sequential features of the task into account in their decisions (e.g., Plonsky et al., 2015)."
+  }
+]

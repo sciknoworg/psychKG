@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "probabilistic selection task (PST)",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we test whether and how cognitive distancing alters reinforcement learning, using a probabilistic selection task (PST) 30,31 combined with an established computational model to decompose components of participant behaviour."
+  },
+  {
+    "construct": "transdiagnostic psychiatric symptom dimensions",
+    "normalized_construct": null,
+    "measured_by": "psychiatric questionnaire question battery",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nine hundred and ninety-five participants completed a learning task (PST 30,31 , Figure 1C) alongside a psychiatric questionnaire question battery used to predict scores on three transdiagnostic factors 21 ( Figure 1B,D)."
+  },
+  {
+    "construct": "compulsive behaviour",
+    "normalized_construct": null,
+    "measured_by": "psychiatric questionnaire question battery",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": "2.05 vs. 2.00; t(2286.1) = 1.24, p = 0.22",
+    "reliability": null,
+    "justification": "Mean com-pulsive behaviour factor scores in non-excluded participants were comparable to a similarly-large online sample 21 (2.05 vs. 2.00; t(2286.1) = 1.24, p = 0.22);"
+  },
+  {
+    "construct": "anxiety/depression",
+    "normalized_construct": null,
+    "measured_by": "psychiatric questionnaire question battery",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": "2.76 vs. 2.59; t(2287) = 5.04, p < 0.001",
+    "reliability": null,
+    "justification": "mean scores for the anxiety/depression factor were slightly higher (2.76 vs. 2.59; t(2287) = 5.04, p < 0.001);"
+  },
+  {
+    "construct": "social withdrawal",
+    "normalized_construct": null,
+    "measured_by": "psychiatric questionnaire question battery",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": "1.41 vs. 1.06; t(2225.7) = 10.2, p < 0.001",
+    "reliability": null,
+    "justification": "and mean scores for social withdrawal markedly higher (1.41 vs. 1.06; t(2225.7) = 10.2, p < 0.001) ( Figure 1D)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "digit span task",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To control for working memory differences, a visual digit span task (adapted from here 58 ) was administered following the PST."
+  },
+  {
+    "construct": "affect",
+    "normalized_construct": null,
+    "measured_by": "affect questions",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One of three affect questions was asked after each trial, with unlimited time to answer."
+  },
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "affect questions",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": "estimated 0.44 points (out of 100) per block",
+    "reliability": null,
+    "justification": "How happy are you at this moment?"
+  },
+  {
+    "construct": "engagement",
+    "normalized_construct": null,
+    "measured_by": "affect questions",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": "estimated 0.41 points (out of 100) per block",
+    "reliability": null,
+    "justification": "How engaged are you feeling at this mo-ment?"
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "affect questions",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "How confident are you feeling in your answers at this moment?"
+  },
+  {
+    "construct": "fatigue",
+    "normalized_construct": null,
+    "measured_by": "affect questions",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each block, participants were also asked to rate how fatigued they felt compared to the beginning of the block, and received a reminder to try and win as many points as possible by choosing their preferred symbol in each pair."
+  },
+  {
+    "construct": "anhedonia",
+    "normalized_construct": null,
+    "measured_by": "dimensional anhedonia rating scale (DARS)",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, full questionnaires were included for anhedonia (dimensional anhedonia rating scale (DARS) 67 ),"
+  },
+  {
+    "construct": "schizotypy",
+    "normalized_construct": null,
+    "measured_by": "schizotypal personality questionnaire - brief revised (updated) (SPQ-BRU)",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "schizotypy (schizotypal personality questionnaire - brief revised (updated) (SPQ-BRU) 68 ),"
+  },
+  {
+    "construct": "body perception",
+    "normalized_construct": null,
+    "measured_by": "body perception questionnaire - very short form (BPQ-VSF)",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "body perception (body perception questionnaire - very short form (BPQ-VSF) 69 ),"
+  },
+  {
+    "construct": "fatigue impact",
+    "normalized_construct": null,
+    "measured_by": "modified fatigue impact scale (MFIS)",
+    "population": "online sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "and fatigue impact (modified fatigue impact scale (MFIS) 70 )."
+  }
+]

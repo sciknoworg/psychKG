@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "value",
+    "normalized_construct": null,
+    "measured_by": "Consumer Judgment Task",
+    "population": "young adults",
+    "setting": "fMRI",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Consumer Judgment Task was divided into three phases: value encoding, value retrieval, and attribute memory."
+  },
+  {
+    "construct": "valence",
+    "normalized_construct": null,
+    "measured_by": "discrete valence scale",
+    "population": "young adults",
+    "setting": "fMRI",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ratings were given on a discrete valence scale from 1 (negative) to 4 (positive) while the product was visible on the screen for 4 seconds."
+  },
+  {
+    "construct": "value",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "young adults",
+    "setting": "fMRI",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To index value at retrieval and further address our primary study goal, participants were asked to estimate the average consumer rating of each product from the encoding phase on a continuous 1 (negative) to 5 (positive) scale based on the previously encountered consumer reviews while undergoing fMRI ( Fig. 3a)."
+  },
+  {
+    "construct": "memory for product attributes",
+    "normalized_construct": null,
+    "measured_by": "behavioral memory test for product attributes",
+    "population": "young adults",
+    "setting": "self-paced behavioral test outside the scanner",
+    "statistic": "average corrected recognition score of 46% (SEM = 0.04; t(19) = 11.41, p < .001, d = 5.24)",
+    "reliability": null,
+    "justification": "Immediately after the value-retrieval task, participants exited the scanner and completed a selfpaced behavioral memory test for product attributes from the encoding phase (M = 15.95 min, SD = 2.37 min, 390 trials)."
+  },
+  {
+    "construct": "attribute memory",
+    "normalized_construct": null,
+    "measured_by": "behavioral memory test for product attributes",
+    "population": "young adults",
+    "setting": "self-paced behavioral test outside the scanner",
+    "statistic": "average corrected recognition score of 46% (SEM = 0.04; t(19) = 11.41, p < .001, d = 5.24)",
+    "reliability": null,
+    "justification": "Attribute memory was tested using a 1 (definitely yes) to 4 (definitely not) scale as to whether attribute-product pairs were presented together during encoding."
+  },
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "behavioral memory test for product attributes",
+    "population": "young adults",
+    "setting": "self-paced behavioral test outside the scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Scanned tasks were followed by a behavioral episodic memory test for item-attribute associations."
+  }
+]

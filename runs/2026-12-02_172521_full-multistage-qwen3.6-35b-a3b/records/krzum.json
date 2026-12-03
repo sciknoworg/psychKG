@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "willingness to stay",
+    "normalized_construct": null,
+    "measured_by": "scale from -3 to 3",
+    "population": "psychology students at a Dutch university",
+    "setting": "lab experiment",
+    "statistic": "β = 0.846, SE = 0.124, 95% confidence interval (CI) [0.596, 1.092], t(50.6) = 6.82, p < .001",
+    "reliability": null,
+    "justification": "To measure host preferences, participants were asked to rate their willingness to stay with a given host on a scale from -3 (I would not consider staying with this person) to 3 (I would really like to stay with this person)."
+  },
+  {
+    "construct": "trust in hosts",
+    "normalized_construct": null,
+    "measured_by": "scale from -3 to 3",
+    "population": "psychology students at a Dutch University",
+    "setting": "lab experiment",
+    "statistic": "β = 1.255, SE = 0.135, 95% CI [1.004, 1.523], t(32.45) = 9.30, p < .001",
+    "reliability": null,
+    "justification": "To measure trust in hosts, participants then saw each profile again and they were asked to rate how much they think they can trust the host on a scale from -3 (I do not trust this person at all) to 3 (I trust this person very much)."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "9-point scale",
+    "population": "US workers from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants saw a random subset of 56 profile photos and were asked to rate the person on trustworthiness, competence, or attractiveness on a 9-point scale ranging from 1 (not at all [trait]) to 9 (extremely [trait])."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "9-point scale",
+    "population": "US workers from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants saw a random subset of 56 profile photos and were asked to rate the person on trustworthiness, competence, or attractiveness on a 9-point scale ranging from 1 (not at all [trait]) to 9 (extremely [trait])."
+  },
+  {
+    "construct": "attractiveness",
+    "normalized_construct": null,
+    "measured_by": "9-point scale",
+    "population": "US workers from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants saw a random subset of 56 profile photos and were asked to rate the person on trustworthiness, competence, or attractiveness on a 9-point scale ranging from 1 (not at all [trait]) to 9 (extremely [trait])."
+  }
+]

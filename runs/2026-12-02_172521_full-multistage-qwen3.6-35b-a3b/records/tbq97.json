@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each block, we computed sensitivity (d') and response criterion (c) based on the signal detection theory (Green & Swets, 1966) formulas:"
+  },
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each block, we computed sensitivity (d') and response criterion (c) based on the signal detection theory (Green & Swets, 1966) formulas:"
+  },
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "face distortion detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, participants completed a face distortion detection task over 10 blocks where all the faces were presented upright. Critically, there were two conditions: an illusion condition that made even normal faces to appear distorted, and a control condition that did not induce illusory percepts. We first examined how response bias changed over time in the illusion and control conditions."
+  },
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "face distortion detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To check if this is the case, we examined how sensitivity (d') changed over time in each condition."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "face distortion detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RT was computed as the time it took participants to respond to the initial question regarding whether either of the two faces was distorted."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second question asked participants to rate their confidence using a 4-point scale (not confident at all, somewhat confident, very confident, extremely confident)."
+  },
+  {
+    "construct": "subjective distortion",
+    "normalized_construct": null,
+    "measured_by": "subjective rating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the third question (not analyzed in the current paper) asked participants to provide a subjective rating of the level of distortion (not distorted, minor distortion, major distortion, extreme distortion)."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "curiosity",
+    "normalized_construct": null,
+    "measured_by": "virtual slot machine task",
+    "population": "75 participants recruited through the University of Warwick SONA system",
+    "setting": "computer laboratory",
+    "statistic": "around 80% of the time",
+    "reliability": null,
+    "justification": "Here, similar to Bennett et al. (2016), we designed an experiment to further assess when and how people are willing to pay for information that does not have direct instrumental value-but can merely satisfy their curiosity a little earlier. In a virtual slot machine task (see Fig 1), participants had to choose between revealing in advance the identity of up to three different cards, or waiting five seconds until the cards were automatically revealed."
+  },
+  {
+    "construct": "information-seeking",
+    "normalized_construct": null,
+    "measured_by": "virtual slot machine task",
+    "population": "75 participants recruited through the University of Warwick SONA system",
+    "setting": "computer laboratory",
+    "statistic": "around 80% of the time",
+    "reliability": null,
+    "justification": "In a virtual slot machine task (see Fig 1), participants had to choose between revealing in advance the identity of up to three different cards, or waiting five seconds until the cards were automatically revealed."
+  },
+  {
+    "construct": "willingness to pay for information",
+    "normalized_construct": null,
+    "measured_by": "virtual slot machine task",
+    "population": "75 participants recruited through the University of Warwick SONA system",
+    "setting": "computer laboratory",
+    "statistic": "7.4 ± 2.6% of their total earnings",
+    "reliability": null,
+    "justification": "Here, similar to Bennett et al. (2016), we designed an experiment to further assess when and how people are willing to pay for information that does not have direct instrumental value-but can merely satisfy their curiosity a little earlier. In a virtual slot machine task (see Fig 1), participants had to choose between revealing in advance the identity of up to three different cards, or waiting five seconds until the cards were automatically revealed."
+  }
+]

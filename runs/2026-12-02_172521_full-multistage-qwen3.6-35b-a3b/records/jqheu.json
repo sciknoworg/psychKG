@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Social Weighting Sensitivity (SWS)",
+    "normalized_construct": null,
+    "measured_by": "social psychophysical task",
+    "population": "39 adults (mean age 22.49 ± 2.10)",
+    "setting": "laboratory task",
+    "statistic": "consistent individual differences in the weights assigned to the social sources, and in the benefit obtained from the social sources",
+    "reliability": null,
+    "justification": "Here we address this question using a perceptual task where participants had the opportunity to revise their responses (choice about a noisy stimulus and confidence in this choice being correct) in light of the responses made by two advisors of different reliability. We found consistent individual differences in the weights assigned to the social sources, and in the benefit obtained from the social sources-factors which we collectively refer to as Social Weighting Sensitivity (SWS)."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "social psychophysical task",
+    "population": "39 adults (mean age 22.49 ± 2.10)",
+    "setting": "laboratory task",
+    "statistic": "Calibration predicted both measures... susceptibility, t(35)= -2.40, p = .022; benefit, t(35)= -3.22, p = .003.",
+    "reliability": null,
+    "justification": "We addressed these questions using a social psychophysical task which required participants to combine their own perceptual judgements with those of others. On each trial, participants made a categorical decision about a random dot motion stimulus and reported their confidence in the decision being correct."
+  },
+  {
+    "construct": "resolution",
+    "normalized_construct": null,
+    "measured_by": "social psychophysical task",
+    "population": "39 adults (mean age 22.49 ± 2.10)",
+    "setting": "laboratory task",
+    "statistic": "resolution predicted neither susceptibility nor benefit... susceptibility, t(35)= -0.46, p = .650; benefit, t(35)= -0.69, p = .492.",
+    "reliability": null,
+    "justification": "We next tested how advisor reliability and response revision affected metacognition -here decomposed into resolution and calibration ( Figure 2C-D). In broad terms, resolution describes a participant's degree of insight into their choice accuracy (higher values indicates higher resolution), whereas calibration describes a participant's degree of underconfidence or overconfidence about their choice accuracy (negative, underconfidence; positive, overconfidence; zero, no bias)."
+  },
+  {
+    "construct": "calibration",
+    "normalized_construct": null,
+    "measured_by": "social psychophysical task",
+    "population": "39 adults (mean age 22.49 ± 2.10)",
+    "setting": "laboratory task",
+    "statistic": "Calibration predicted both measures... susceptibility, t(35)= -2.40, p = .022; benefit, t(35)= -3.22, p = .003.",
+    "reliability": null,
+    "justification": "In broad terms, resolution describes a participant's degree of insight into their choice accuracy (higher values indicates higher resolution), whereas calibration describes a participant's degree of underconfidence or overconfidence about their choice accuracy (negative, underconfidence; positive, overconfidence; zero, no bias)."
+  },
+  {
+    "construct": "susceptibility to social advice",
+    "normalized_construct": null,
+    "measured_by": "social psychophysical task",
+    "population": "39 adults (mean age 22.49 ± 2.10)",
+    "setting": "laboratory task",
+    "statistic": "good advisors had a higher influence on response revision than bad advisors (Figure 4A; t(38) = 10.41, p < .001, one-sample t-test on social regression coefficient).",
+    "reliability": null,
+    "justification": "We quantified a participant's susceptibility to social advice using trialby-trial multiple linear regression in which we predicted a participant's revised signed confidence (left, negative; right, positive) using an advisor's signed confidence, the participant's initial signed confidence and the participant's initial choice accuracy."
+  },
+  {
+    "construct": "benefit obtained from social sources",
+    "normalized_construct": null,
+    "measured_by": "social psychophysical task",
+    "population": "39 adults (mean age 22.49 ± 2.10)",
+    "setting": "laboratory task",
+    "statistic": "Participants overall accrued more points when paired with good advisors (Figure 4C; t(38) = 10.58, p < .001, paired t-test)",
+    "reliability": null,
+    "justification": "We next directly quantified participants' susceptibility to the advisors and the benefit that they obtained from the advisors."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "digit-sorting task",
+    "population": "children and young adults",
+    "setting": "laboratory task",
+    "statistic": "t(30.9) = −4.3, p < .001",
+    "reliability": null,
+    "justification": "Participants completed a digit-sorting task as a measure of working memory."
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Stroop task",
+    "population": "children and young adults",
+    "setting": "laboratory task",
+    "statistic": "t(39.6) = 2.0, p = .049",
+    "reliability": null,
+    "justification": "A Stroop task was used as a measure of inhibition."
+  },
+  {
+    "construct": "strategy updating",
+    "normalized_construct": null,
+    "measured_by": "Spontaneous Strategy Switch Task",
+    "population": "children and young adults",
+    "setting": "laboratory task",
+    "statistic": "χ2(1) = 1.8, p = .28",
+    "reliability": null,
+    "justification": "Experiment 1 tested children and young adults with the Spontaneous Strategy Switch Task, which assesses the ability to discover and implement a novel strategy (Schuck et al., 2015;Gaschler, Schuck, Reverberi, Frensch, & Wenke, 2019)."
+  },
+  {
+    "construct": "decision-making strategy",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "children and young adults",
+    "setting": "post-experimental questionnaire",
+    "statistic": "p = .9",
+    "reliability": null,
+    "justification": "Following the main experiment, participants were asked to fill out a questionnaire containing several questions about the task. These questions asked (1) whether the hidden color rule was noticed [yes/no], (1b) if yes, when within the experiment it was noticed [participants indicated the proportion of elapsed time before noticing on a clockface], (2) whether the discovered color rule was used to make decisions [yes/no], (3) to report the rule by writing down which color was associated with which corner."
+  }
+]

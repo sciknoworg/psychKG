@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "bullshit receptivity",
+    "normalized_construct": null,
+    "measured_by": "meaningfulness rating scale",
+    "population": "100 self-identified German native speakers",
+    "setting": "web-based experiment",
+    "statistic": "4.37 (SD = 0.85)",
+    "reliability": null,
+    "justification": "The experiment deviated from previous studies on bullshit by having participants judge the meaningfulness of the sentences instead of their profundity (e.g., Pennycook et al. 2015) or truthfulness (e.g., Evans et al. 2020)."
+  },
+  {
+    "construct": "susceptibility to semantic illusions",
+    "normalized_construct": null,
+    "measured_by": "meaningfulness rating scale",
+    "population": "100 self-identified German native speakers",
+    "setting": "web-based experiment",
+    "statistic": "4.42 (SD = 1.11) (comparative illusion); 5.08 (SD = 0.92) (depth charge)",
+    "reliability": null,
+    "justification": "Participants were told that they should rate the meaningfulness of each sentence in comparison to a completely meaningless baseline sentence (Bats don't go defiantly into the computer next to love without pumping)."
+  },
+  {
+    "construct": "apophenia",
+    "normalized_construct": null,
+    "measured_by": "pattern recognition task",
+    "population": "100 self-identified German native speakers",
+    "setting": "web-based experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pattern recognition task intended to measure apophenia was also embedded in the AI scenario (see below)."
+  },
+  {
+    "construct": "illusory pattern perception",
+    "normalized_construct": null,
+    "measured_by": "pattern recognition task",
+    "population": "100 self-identified German native speakers",
+    "setting": "web-based experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pattern recognition task intended to measure apophenia was also embedded in the AI scenario (see below)."
+  }
+]

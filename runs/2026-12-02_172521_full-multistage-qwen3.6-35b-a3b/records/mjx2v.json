@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "Gabor discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated which of the two images contained a stimulus via a keypress ('f' for left, 'j' for right), and then rated how confident they were in this choice."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence estimation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Every 11 trials (except for the last trial of each block pair), participants were given feedback about their cumulative performance on this confidence estimation task (as the absolute difference between the estimated confidence and the agents' confidence [see below])."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "general knowledge task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this experiment, participants watched other agents pick which of two countries had a larger (or smaller) population and later rated how confident they thought the other agent was in that choice."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "debriefing questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, participants were asked a series of questions regarding their performance (i.e., \"How well do you think you did at deciding which box contained the grating?\", and \"How well do you think you did at guessing the [other participant/robot/computer algorithm]'s confidence?\"), the other agents' performance (i.e., \"How well do you think the [other participant/robot/computer algorithm] did on this task?\"), the other agents' trustworthiness (i.e., \"How much would you trust the [other participant/robot/computer algorithm] if you were working together?\"), the artificial agent's functionality (\"How do you think the robot/computer algorithm functions? What do you think its capabilities are?\")."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "debriefing questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, participants were asked a series of questions regarding their performance (i.e., \"How well do you think you did at deciding which box contained the grating?\", and \"How well do you think you did at guessing the [other participant/robot/computer algorithm]'s confidence?\"), the other agents' performance (i.e., \"How well do you think the [other participant/robot/computer algorithm] did on this task?\"), the other agents' trustworthiness (i.e., \"How much would you trust the [other participant/robot/computer algorithm] if you were working together?\"), the artificial agent's functionality (\"How do you think the robot/computer algorithm functions? What do you think its capabilities are?\")."
+  },
+  {
+    "construct": "advice-taking behaviour",
+    "normalized_construct": null,
+    "measured_by": "advice-taking task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Phase Two was instead adapted such that participants first made their own judgments, and later received the advice of another agent, after which they had the opportunity to revise their initial choices."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "Gabor discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We operationalised self-directed metacognition as metacognitive efficiency as participants were completing the detection task in Phase One, and other-directed metacognition as the granularity of their attributions for other agents in the observation in Phase Two."
+  }
+]

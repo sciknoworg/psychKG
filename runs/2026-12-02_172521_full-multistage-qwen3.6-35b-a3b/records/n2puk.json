@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "State anxiety",
+    "normalized_construct": null,
+    "measured_by": "Short State Anxiety Inventory (SSAI)",
+    "population": "US adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "State anxiety was measured with the Short State Anxiety Inventory (SSAI, Marteau & Bekker, 1992)."
+  },
+  {
+    "construct": "Trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "42 participants",
+    "setting": "laboratory task",
+    "statistic": "Mean trait anxiety was 42.21 ± 11.69 (SD)",
+    "reliability": null,
+    "justification": "At the end of the task, participants completed the State-Trait Anxiety Inventory (STAI)."
+  },
+  {
+    "construct": "COVID-19-related anxiety",
+    "normalized_construct": null,
+    "measured_by": "COVID-19-related anxiety questions",
+    "population": "US adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also assessed COVID-19-related anxiety by asking participants to answer on a continuous visual analogue scale ranging from 0 (none at all) to 100 (very much) the following questions: 1) \"Are you anxious about your own health?\"; 2) \"Are you anxious about the health of your loved ones in light of COVID-19?\"; 3) \"Are you anxious about dealing with lockdown in your area?\"; 4) \"Are you anxious about the consequence to your income/savings in light of COVID-19?\"; 5) \"Are you anxious about not being able to exercise?\"; 6) \"Are you anxious about not having access to food/medicine/other supplies?\"; 7) \"Are you anxious about not being able to socialize?\"."
+  },
+  {
+    "construct": "Information-seeking",
+    "normalized_construct": null,
+    "measured_by": "Self-reported information-seeking scale",
+    "population": "US adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants provided an answer to this question: \"How often do you consume information on internet etc..)\"? on a scale from \"Never\" (0) to \"At least once an hour\" (6) on a discrete scale (See Supplementary Materials for details)."
+  },
+  {
+    "construct": "Information-seeking",
+    "normalized_construct": null,
+    "measured_by": "Willingness To Pay (WTP) scale",
+    "population": "laboratory participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They did so using a scale ranging from 99p to avoid information, through 0, to 99p to receive information (left/right positions of 'YES' information and 'NO' information were counterbalanced across participants). We refer to this scale as the Willingness To Pay (WTP) scale (Becker et al, 1964)."
+  }
+]

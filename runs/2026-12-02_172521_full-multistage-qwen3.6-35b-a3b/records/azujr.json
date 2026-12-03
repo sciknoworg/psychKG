@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-d'",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The measure meta−d ′ (along with others mentioned above) is a model-based measure of sensitivity, in that one imagines that the confidence reports are the first order judgements for an actor with some particular, parametrized characteristics."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "M-ratio",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "It is then possible to create a metacognitive efficiency measure that adjusts for the underlying ease of the decision-making problem by comparing meta−d ′ to d ′ either subtractively (meta−d ′ -d ′ ) or divisively (the so-called M-ratio, which is meta−d ′ /d ′ )."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-I",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "By contrast, meta−I is a model-agnostic measure of metacognitive sensitivity which quantifies the mutual information between r t and c t ."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "meta-I r1",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We write meta−I r 1 = meta−I/meta−I(d ′ ), and show it in figure 2E for the two and three confidence bins of figure 2C, but now sorted by the M-ratio of the lowest contrast condition (i.e., the sort used in figure 2B). As for the M-ratio, we see that this normalization has more nearly equated the estimates of metacognitive efficiency for the three conditions, to a roughly equivalent degree to the M-ratio."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "meta-I r2",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Figure 2H reports the result of normalizing meta−I by the theoretical upper bound H 2 (r) we mentioned above rather than meta−I(d ′ ). We call the resulting measure of metacognitive efficiency meta−I r 2 ."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We illustrate meta−I on data from a perceptual decision-making task, and via a simple form of simulated second-order metacognitive observer."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, on each of 2800 trials t, participants saw for just 100ms a noisy Gabor patch (of one of three different contrasts, defining three conditions) that was tilted either to the left or right of vertical (we write this as d t = ±1), and used a single scale to report the direction of the tilt (a t = ±1) and a continuous confidence rating (c t ) about the accuracy of their choices (whose true value is r t = d t × a t )."
+  }
+]

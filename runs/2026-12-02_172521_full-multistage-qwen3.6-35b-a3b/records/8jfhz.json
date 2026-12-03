@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "cultural exposure",
+    "normalized_construct": null,
+    "measured_by": "proportions of life spent and parents born in the U.S.",
+    "population": "undergraduates",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cultural exposure was measured with the proportions of life spent and parents born in the U.S."
+  },
+  {
+    "construct": "flossing behavior",
+    "normalized_construct": null,
+    "measured_by": "single item",
+    "population": "undergraduates",
+    "setting": "laboratory and online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Flossing behavior was measured before the manipulation with a single item (Davidson, Rams, & Andersen, 1997): \"In general, how often do you floss your teeth?\", measured from 1 (Never) to 7 (Two or more times per day)."
+  },
+  {
+    "construct": "message memory",
+    "normalized_construct": null,
+    "measured_by": "recall memory test",
+    "population": "undergraduates",
+    "setting": "laboratory and online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following a 10-minute figure-drawing delay task (adapted from Christianson, Loftus, Hoffman, & Loftus, 1991), participants took a surprise recall memory test and were asked to type all the statements they remembered, one per box."
+  },
+  {
+    "construct": "motivational orientation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition and Behavioral Approach Scales",
+    "population": "undergraduates",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": "Cronbach's α=.80",
+    "justification": "The Behavioral Inhibition and Behavioral Approach Scales (Carver & White, 1994) measured approach orientation (BAS; Cronbach's α=.80) and avoidance orientation (BIS; α=.75)."
+  }
+]

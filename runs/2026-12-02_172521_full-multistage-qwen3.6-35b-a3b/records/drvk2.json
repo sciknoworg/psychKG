@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "task performance",
+    "normalized_construct": null,
+    "measured_by": "d'",
+    "population": null,
+    "setting": null,
+    "statistic": "g = -0.17, p = 0.021",
+    "reliability": null,
+    "justification": "We computed task performance (d') using the formula:"
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": null,
+    "setting": null,
+    "statistic": "g = -0.06, p = 0.209",
+    "reliability": null,
+    "justification": "In all experiments, confidence was elicited without any incentive schemes in place (e.g., payoffs) that could differentially affect confidence ratings between genders."
+  },
+  {
+    "construct": "metacognitive ability",
+    "normalized_construct": null,
+    "measured_by": "M-Ratio",
+    "population": null,
+    "setting": null,
+    "statistic": "g = -0.004, p = 0.97",
+    "reliability": null,
+    "justification": "Finally, we examined whether there was a gender effect on metacognitive efficiency, M-Ratio. This measure allows us to compare subjects' metacognitive ability controlling for the first-order task performance."
+  }
+]

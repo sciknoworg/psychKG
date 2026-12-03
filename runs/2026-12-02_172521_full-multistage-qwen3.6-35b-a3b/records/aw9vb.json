@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "response conflict",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": "right-handed students",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As compared to reaction times, indeed, mouse-tracking has been revealed to be particularly reliable in isolating the dynamics of response conflict, by quantifying the relative directness with which participants make their decision (Freeman, 2018)."
+  },
+  {
+    "construct": "decision-making processes",
+    "normalized_construct": null,
+    "measured_by": "standard keyboard task",
+    "population": "right-handed students",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present study, we investigated the impact of word meaning on decision-making processes during a two-alternative forced choice concrete-abstract judgement task with. In Experiment 1 participants responded using standard keyboard presses, while in Experiment 2 we adopted a mousetracking approach."
+  },
+  {
+    "construct": "decision-making processes",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": "right-handed students",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present study, we investigated the impact of word meaning on decision-making processes during a two-alternative forced choice concrete-abstract judgement task with. In Experiment 1 participants responded using standard keyboard presses, while in Experiment 2 we adopted a mousetracking approach."
+  },
+  {
+    "construct": "semantic memory",
+    "normalized_construct": null,
+    "measured_by": "standard keyboard task",
+    "population": "right-handed students",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, across two experiments, we investigated the effects of semantic knowledge by predicting participants' performance in a standard keyboard task and in a mouse-tracking task through distributional semantics, a usage-based modelling approach to meaning."
+  },
+  {
+    "construct": "semantic memory",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": "right-handed students",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, across two experiments, we investigated the effects of semantic knowledge by predicting participants' performance in a standard keyboard task and in a mouse-tracking task through distributional semantics, a usage-based modelling approach to meaning."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "memory vs inference",
+    "normalized_construct": null,
+    "measured_by": "Memory vs. Inference task",
+    "population": "children ages 5-10 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First Task: Memory vs. Inference. For each test item (Fig 1), the experimenter presented a new silhouette sitting in front of a blank screen, saying \"Here's the next person. We'll show him the map, and when he thinks he knows the shortest road that follows the rules, he'll start his engine\", at which point the map appeared on the screen. After ~3s or ~20s, an engine sound played, and the experimenter said \"now he's started his engine, so he thinks he knows the shortest route through the map\", and participants decided whether the agent had been \"remembering the answer from yesterday\" or \"figuring it out for the first time\"."
+  },
+  {
+    "construct": "perception vs inference",
+    "normalized_construct": null,
+    "measured_by": "Perception vs. Inference task",
+    "population": "children ages 5-10 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a second task, the experimenter introduced two new cartoon agents, one of which was wearing opaque goggles. The experimenter specified that neither had played the game before (and so could not be remembering the maps), but that the silhouette with goggles \"likes to cheat\"; a computer in his goggles would show him the shortest road when he looked at the map, and so he would not have to figure out the answer himself. The other silhouette was described as playing fair."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Speed-Accuracy Tradeoffs task",
+    "population": "children ages 5-10 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First Task: Speed-Accuracy Tradeoffs. We made one change to our materials from Experiment 1. Agents were now described as playing the game for the first time, and participants were asked to guess whether each agent had \"actually figured out the shortest road, or if they made a mistake\", again using a 4-point confidence scale."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "Speed & Competence task",
+    "population": "children ages 5-10 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second Task: Speed & Competence. To compare our results to past work on children's timing-based inference, one trial at the end of the experiment asked participants to judge the relative competence of two agents who each accurately solved the same puzzle after either 3s or 20s."
+  },
+  {
+    "construct": "task complexity",
+    "normalized_construct": null,
+    "measured_by": "Which Map? task",
+    "population": "children ages 6-8 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experimenter explained that each person would take a card with a map on it, and ring a bell when they thought they knew the shortest road. On each trial, the experimenter showed the participant a slide with an Easy map a Hard map, and a video embedded between them, and reminded the participant of the task: \"this person might get the card with this map [points at simple map] or they might get the card with this map [points at hard map]. Your job is to guess which map was on their card\"."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Difficulty & Accuracy task",
+    "population": "children ages 6-8 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In one video, both cards had Hard maps. In the other, both had Easy maps. Participants were first asked which map the agent was looking at, but then also guessed whether the agent's solution was correct or not, on a 4-point scale."
+  }
+]

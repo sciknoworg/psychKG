@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "punishment learning",
+    "normalized_construct": null,
+    "measured_by": "conditioned punishment task",
+    "population": "rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this task, punishment learning can be measured via rates of R1 (punished) responding outside CS presentations relative to R2 (unpunished) or pre-punishment rates."
+  },
+  {
+    "construct": "Pavlovian fear learning",
+    "normalized_construct": null,
+    "measured_by": "conditioned punishment task",
+    "population": "rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pavlovian fear learning can be measure via rates of R1 and R2 during presentations of the CS+ (fear) versus CS-(safe)."
+  },
+  {
+    "construct": "instrumental reward learning",
+    "normalized_construct": null,
+    "measured_by": "conditioned punishment task",
+    "population": "rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, reward learning can be measured via rates of R2 responding as well as responding prior to punishment."
+  },
+  {
+    "construct": "punishment sensitivity",
+    "normalized_construct": null,
+    "measured_by": "conditioned punishment task",
+    "population": "rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using this task, we replicated past findings of robust individual differences in punishment learning ( Figure 1B). Some rats showed robust punishment suppression (R1 < R2) whereas some rats did not."
+  },
+  {
+    "construct": "Pavlovian fear learning",
+    "normalized_construct": null,
+    "measured_by": "Planets and Pirates task",
+    "population": "humans",
+    "setting": "digital task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Like our work in rats, these differences in human punishment suppression were not attributable to differences in Pavlovian learning, showing that differences in punishment learning can be divorced from differences in Pavlovian fear learning in humans."
+  },
+  {
+    "construct": "instrumental reward learning",
+    "normalized_construct": null,
+    "measured_by": "Planets and Pirates task",
+    "population": "humans",
+    "setting": "digital task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Planets and Pirates task also took advantage of the unique ability of human participants to verbalize their beliefs and subjective valuation of reward and punishment. That is, we could directly assess declared subjective valuations of reward and punishment to show that differences in punishment sensitivity were not due to differences in these subjective valuations: all participants expressed liking rewards and disliking punishment."
+  },
+  {
+    "construct": "punishment sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Planets and Pirates task",
+    "population": "humans",
+    "setting": "digital task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Punishment sensitive individuals selectively suppressed R1, the response causing punishment, and re-allocated their behavior to R2, the unpunished response whereas punishment insensitive individuals did not ( Figure 1C)."
+  },
+  {
+    "construct": "instrumental contingency knowledge",
+    "normalized_construct": null,
+    "measured_by": "Planets and Pirates task",
+    "population": "humans",
+    "setting": "digital task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We could also directly assess contingency knowledge by asking participants to rate their likelihood estimates of the specific events (e.g., R1à CS1, R1àCS2, R2àCS1, R2 à CS2, R1 à point loss, R2 à point loss etc)."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "preference strength",
+    "normalized_construct": null,
+    "measured_by": "preference ratings",
+    "population": "undergraduate students and paid participants",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For both experiments, we analyzed the strength of preference ratings, which was calculated as the absolute value of each rating (distance from the midpoint of the scale)."
+  },
+  {
+    "construct": "preference strength",
+    "normalized_construct": null,
+    "measured_by": "preference scale",
+    "population": "undergraduate students and paid participants",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To make their second response, participants moved their mouse from the middle of the screen to the edge of the preference scale at the location of the response they wished to make, from 10 pink (strongly prefer gamble on the left) to 10 green (strongly prefer the gamble on the right)."
+  }
+]

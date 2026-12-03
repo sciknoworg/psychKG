@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.4
+    },
+    "record": {
+      "construct": "social-communication difficulties",
+      "normalized_construct": null,
+      "measured_by": "Social Responsiveness Scale-2nd Edition (SRS-2)",
+      "population": "individuals with ASD and typically developing peers",
+      "setting": "parent-report questionnaire",
+      "statistic": null,
+      "reliability": null,
+      "justification": "To examine whether relationships were specific to RRB, ADI-R domain scores for Communication and Reciprocal Social Interaction were included, as were T-scores for the Social Communication Index on the Social Responsiveness Scale-2 nd Edition (SRS-2; [63]) -a parent-report questionnaire assessing current social-communication difficulties."
+    }
+  }
+]

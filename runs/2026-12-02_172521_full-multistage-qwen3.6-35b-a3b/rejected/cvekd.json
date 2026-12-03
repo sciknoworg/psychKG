@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.7
+    },
+    "record": {
+      "construct": "willingness to accommodate",
+      "normalized_construct": null,
+      "measured_by": "general power game",
+      "population": "students (N = 373)",
+      "setting": "general power game",
+      "statistic": "47.7% preferred accommodation, whereas 75.5% wished to accommodate",
+      "reliability": null,
+      "justification": "When presenting students (N = 373) with the power game, we found that assuming the role of the row player, 47.7% preferred accommodation, whereas 75.5% wished to accommodate when in the role of the column player."
+    }
+  }
+]

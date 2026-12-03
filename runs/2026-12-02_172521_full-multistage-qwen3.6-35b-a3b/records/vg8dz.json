@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "like-ratio",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Players could also up-and downvote levels, which we transformed into an enjoyment measure by dividing the upvotes by the total number of votes to get a like-ratio."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "absolute number of awards",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Players could give awards to levels, of which we used the absolute number per level as an enjoyment approximation."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "proportion of players giving a star",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Players could rate levels with stars. We defined our enjoyment measure as the proportion of players attempting a level, who also gave a star to this particular level."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "number of guesses",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured how many guesses participants played with each machine as an approximation of how much they enjoyed interacting with it."
+  },
+  {
+    "construct": "engagement",
+    "normalized_construct": null,
+    "measured_by": "number of tiles opened",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We approximated engagement by measuring how many tiles participants opened in each grid."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "level ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our work, we approximated the positive affect of \"enjoyment\" using two measures: the amount of engagement with the experiment and players' ratings."
+  }
+]

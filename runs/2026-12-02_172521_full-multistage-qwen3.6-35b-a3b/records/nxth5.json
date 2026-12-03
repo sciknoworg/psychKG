@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "self-reported depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-II",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-reported depressive symptoms The total score of the Beck Depression Inventory-II (Beck et al., 1996) acting with awareness (8 items), iv) Non-Judginga non-judgmental stance towards one's thoughts and feelings (8 items), and v) Non-Reactivityallowing thoughts and feelings to come and go. (7 items)."
+  },
+  {
+    "construct": "self-compassion",
+    "normalized_construct": null,
+    "measured_by": "Self-Compassion Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-Compassion Scale (SCS; Neff, 2003) The SCS consists of six self-compassion subscale factors: Self-Kindness (5 items), Self-Judgment (5 items), Common Humanity (4 items), Isolation (4 items), Mindfulness (4 items), and Over-identification (4 items)."
+  },
+  {
+    "construct": "positive emotions",
+    "normalized_construct": null,
+    "measured_by": "Dispositional Positive Emotion Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Dispositional Positive Emotion Scale (DPES; Shiota et al., 2006) We included the following DPES subscales: Joy (6 items), Contentment (5 items), Love (6 items), Compassion (5 items), and Awe (6 items)."
+  },
+  {
+    "construct": "emotion regulation strategies",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Emotion Regulation Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive Emotion Regulation Questionnaire (CERQ; Garnefski et al., 2001) The CERQ is a 36-item questionnaire assessing individuals' propensity to employ four maladaptive (Catastrophizing, Rumination, Other-Blame, and Self-Blame) and five adaptive (Acceptance, Positive Refocusing, Positive Reappraisal, Putting into Perspective, and Refocus on Planning) emotion regulation strategies when they were confronted with negative events."
+  },
+  {
+    "construct": "repetitive thinking",
+    "normalized_construct": null,
+    "measured_by": "Cambridge-Exeter Repetitive Thought Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cambridge-Exeter Repetitive Thought Scale (CERTS; Barnard et al., 2007) The CERTS assesses individuals' dispositional tendency for Brooding (section 1); the temporal course of their brooding thinking (section 2); dispositional tendency for repetitive thinking in general (section 3); difficulties disengaging from repetitive thinking (section 4); and attitudes toward repetitive thinking (section 5)."
+  },
+  {
+    "construct": "parental abuse",
+    "normalized_construct": null,
+    "measured_by": "Measure of Parental Style",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Measure of Parental Style (MOPS; Parker et al., 1997) The MOPS was administered to assess levels of parental abuse experienced as a child. Participants indicate to what extent 15 statements about their mother's and father's (30 items total) were true for the first 16 years of their lives."
+  },
+  {
+    "construct": "self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "General Self-Efficacy Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "General Self-Efficacy Scale (GSE; Schwarzer et al., 1995) The GSE is a ten-item scale that assessed individuals' sense of self-efficacy over the past two week period."
+  },
+  {
+    "construct": "stigmatization due to depression",
+    "normalized_construct": null,
+    "measured_by": "Stigmatization and Normalization",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Stigmatization and Normalization (SN) SN was a bespoke 7-item questionnaire asking individuals to indicate how often they experienced stigmatization due to their depression."
+  },
+  {
+    "construct": "ability to recognize warning signs of depression",
+    "normalized_construct": null,
+    "measured_by": "Warning Signs",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Warning Signs (WS) WS was a bespoke 6-item questionnaire assessing individuals' ability to recognize warning signs of depression."
+  },
+  {
+    "construct": "relationship satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Relationship Satisfaction",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Relationship Satisfaction (RS) RS was assessed with a bespoke questionnaire that individuals were asked to complete thinking of the most important relationship in their lives. The scale's 7 items assess relationship satisfaction on a scale ranging from 1 = 'Almost never' to 5 = 'Almost always'."
+  },
+  {
+    "construct": "preference for mindfulness-based cognitive therapy",
+    "normalized_construct": null,
+    "measured_by": "Preference for Mindfulness-Based Cognitive Therapy Item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Preference for Mindfulness-Based Cognitive Therapy Item assessing participants' sentiment about being assigned to MBCT (Question: \"How do you feel about the possibility of being in an MBCT group\"), rated on a Likert scale from 1-5 (1 = not positive at all and 5 = extremely positive)."
+  },
+  {
+    "construct": "preference for antidepressant medication",
+    "normalized_construct": null,
+    "measured_by": "Preference for antidepressant medication",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Preference for antidepressant medication Item assessing participants' sentiment about being assigned to ADM (Question: \"How do you feel about remaining on your ADMs\"), rated on a Likert scale from 1-5 (1 = not positive at all and 5 = extremely positive)."
+  },
+  {
+    "construct": "preferred treatment option",
+    "normalized_construct": null,
+    "measured_by": "Preference for therapy type",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Preference for therapy type Item assessing participants' preferred treatment option (Question: \"Do you have a preference for a group\"), rated on a Likert scale from 1-5 (1 = MBCT, 3 = no pref, and 5 = continue on ADM)."
+  },
+  {
+    "construct": "baseline symptom severity",
+    "normalized_construct": null,
+    "measured_by": "Hamilton Rating Scale for Depression",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "severity only' models (constructed using logistic regression), in which the only predictor available to the models was baseline symptom severity on the clinician-assessed Hamilton Rating Scale for Depression (HAMD; Hamilton, 1967) ( Figure S2), assessed using the 17-item GRID-HAMD (Williams et al., 2008)."
+  },
+  {
+    "construct": "depressive relapse",
+    "normalized_construct": null,
+    "measured_by": "Structured Clinical Interview for DSM-IV",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Outcome for all models was relapse, which was assessed via retrospectively via the Structured Clinical Interview for DSM-IV (SCID) at five timepoints across the 24 month study period (1 month post acute-intervention, and then 9, 12, 18, and 24 months post-randomization;"
+  }
+]

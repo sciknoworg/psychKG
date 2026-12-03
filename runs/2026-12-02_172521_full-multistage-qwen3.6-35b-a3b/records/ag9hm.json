@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "compositional generalization",
+    "normalized_construct": null,
+    "measured_by": "artificial language learning task",
+    "population": "right-handed, Dutch native speakers",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed an experimental paradigm aimed at quantifying the ability to infer and generalize abstract structural rules for constructing novel compositional word meanings."
+  },
+  {
+    "construct": "nonverbal intelligence",
+    "normalized_construct": null,
+    "measured_by": "matrix reasoning test",
+    "population": "right-handed, Dutch native speakers",
+    "setting": "online",
+    "statistic": "mean = 25.6, SD = 5.2",
+    "reliability": "test-retest reliability r = 0.71",
+    "justification": "A matrix reasoning test (Chierchia et al., 2019; test-retest reliability r = 0.71) was employed to measure non-verbal intelligence."
+  },
+  {
+    "construct": "vocabulary",
+    "normalized_construct": null,
+    "measured_by": "receptive vocabulary test",
+    "population": "right-handed, Dutch native speakers",
+    "setting": "online",
+    "statistic": "mean = 24.8, SD = 7.0",
+    "reliability": null,
+    "justification": "In the receptive vocabulary test (Vander Beken et al., 2018), participants read target words and selected the correct meaning among four written alternatives."
+  },
+  {
+    "construct": "grammar",
+    "normalized_construct": null,
+    "measured_by": "prescriptive grammar test",
+    "population": "right-handed, Dutch native speakers",
+    "setting": "online",
+    "statistic": "mean = 26.2, SD = 4.24",
+    "reliability": "test-retest reliability r = 0.86",
+    "justification": "In the prescriptive grammar test (adapted from Favier et al., 2021;Hubers et al., 2016; test-retest reliability r = 0.86, Hintz et al., 2022), participants made grammatical judgements on spoken sentences with syntactic features known to be difficult for adult speakers of Dutch (e.g., ik vs. mij, als vs. dan, ze vs hun)."
+  },
+  {
+    "construct": "verbal working memory",
+    "normalized_construct": null,
+    "measured_by": "auditory digit span task",
+    "population": "right-handed, Dutch native speakers",
+    "setting": "online",
+    "statistic": "mean = 15.6, SD = 3.8",
+    "reliability": "test-retest reliability forward span r = 0.75, backward span r = 0.70",
+    "justification": "Verbal working memory (verbal WM) was assessed using an auditory digit span task (adapted from Wechsler, 1997; test-retest reliability forward span r = 0.75, backward span r = 0.70, Hintz et al., 2022)."
+  },
+  {
+    "construct": "nonverbal working memory",
+    "normalized_construct": null,
+    "measured_by": "Corsi block clicking task",
+    "population": "right-handed, Dutch native speakers",
+    "setting": "online",
+    "statistic": "mean = 17.2, SD = 3.2",
+    "reliability": "test-retest reliability rforward = .66, rbackward = .68",
+    "justification": "Non-verbal working memory (nonverbal WM) was measured using a Corsi block clicking task (Chu et al., 2014;Corsi, 1972; test-retest reliability rforward = .66, rbackward = .68, Hintz et al., in prep)."
+  },
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition scale",
+    "population": "right-handed, Dutch native speakers",
+    "setting": "online",
+    "statistic": "mean = 60.36, SD = 9.71",
+    "reliability": "test-retest reliability r = 0.88",
+    "justification": "In addition, we measured participants' Need for Cognition (\"the tendency for an individual to engage in and enjoy thinking\", Cacioppo & Petty, 1982; test-retest reliability r = 0.88, Sadowski & Gulgoz, 1992) and their language background (incl. the number of foreign languages they speak and self-reported proficiency on a seven-level Likert scale)."
+  },
+  {
+    "construct": "number of spoken foreign languages",
+    "normalized_construct": null,
+    "measured_by": "language background questionnaire",
+    "population": "right-handed, Dutch native speakers",
+    "setting": "online",
+    "statistic": "mean = 1.56, SD = 0.87",
+    "reliability": null,
+    "justification": "In addition, we measured participants' Need for Cognition (\"the tendency for an individual to engage in and enjoy thinking\", Cacioppo & Petty, 1982; test-retest reliability r = 0.88, Sadowski & Gulgoz, 1992) and their language background (incl. the number of foreign languages they speak and self-reported proficiency on a seven-level Likert scale)."
+  }
+]

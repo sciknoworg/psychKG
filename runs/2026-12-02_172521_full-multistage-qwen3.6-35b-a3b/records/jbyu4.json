@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-Revised (BDI-II)",
+    "population": "MDD patients and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": "F (3, 104) = 77.472, p <.0001, η2 = .69",
+    "reliability": "0.94",
+    "justification": "The BDI-II is used to assess the severity of depression over the past two weeks (Beck et al., 1996)."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "MDD patients and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": "F (3, 104) = 6.78, p < .0001, η2 = .164",
+    "reliability": "0.83",
+    "justification": "The BIS-11 is used to assess the level of impulsivity."
+  },
+  {
+    "construct": "suicidal intent",
+    "normalized_construct": null,
+    "measured_by": "Pierce Suicide Intent Scale (PSIS)",
+    "population": "MDD patients",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "0.77",
+    "justification": "The PSIS is used to assess the degree of suicidal intent."
+  },
+  {
+    "construct": "medical lethality of SIB",
+    "normalized_construct": null,
+    "measured_by": "Beck Lethality Scale (LS)",
+    "population": "MDD patients",
+    "setting": "interviewer-administered based on self-report and medical records",
+    "statistic": null,
+    "reliability": "0.80",
+    "justification": "The Beck Lethality Scale (LS) is used to assess the medical lethality of SIB."
+  },
+  {
+    "construct": "risk decision-making",
+    "normalized_construct": null,
+    "measured_by": "The Balloon Analogue Risk Task (BART)",
+    "population": "MDD patients and healthy controls",
+    "setting": "computerized behavioral task",
+    "statistic": "F (3, 104) = .63, p =.477, η2 = .024",
+    "reliability": null,
+    "justification": "The Balloon Analogue Risk Task (BART) (see Figure 1), developed by Lejuez et al., is a behavioral paradigm that evaluates individuals' risk decision-making behavior (Lejuez et al., 2002;Van Ravenzwaaij et al., 2011)."
+  },
+  {
+    "construct": "History of SIB",
+    "normalized_construct": null,
+    "measured_by": "History of SIB Questionnaire",
+    "population": "MDD patients",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "History of SIB related information was collected through a brief questionnaire."
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Impulsivity and Sensation Seeking Scale (ImpSS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 19-item Impulsivity and Sensation Seeking Scale (ImpSS; Zuckerman, 1999) measured impulsivity and sensation-seeking with true-or-false items (e.g., \"I often do things on impulse\" for impulsivity; \"I like doing things just for the thrill of it\" for sensation-seeking)."
+  },
+  {
+    "construct": "Sensation-seeking",
+    "normalized_construct": null,
+    "measured_by": "Impulsivity and Sensation Seeking Scale (ImpSS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 19-item Impulsivity and Sensation Seeking Scale (ImpSS; Zuckerman, 1999) measured impulsivity and sensation-seeking with true-or-false items (e.g., \"I often do things on impulse\" for impulsivity; \"I like doing things just for the thrill of it\" for sensation-seeking)."
+  },
+  {
+    "construct": "Social conservatism",
+    "normalized_construct": null,
+    "measured_by": "Social and Economic Conservatism Scale (SECS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second was the Social and Economic Conservatism Scale (SECS; Everett, 2013). Twelve items on a scale from (0 = Negative; 100 = Positive) separately measured people's feelings about social (e.g., \"traditional values\") and economic (e.g., \"fiscal responsibility\") conservative issues."
+  },
+  {
+    "construct": "Economic conservatism",
+    "normalized_construct": null,
+    "measured_by": "Social and Economic Conservatism Scale (SECS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second was the Social and Economic Conservatism Scale (SECS; Everett, 2013). Twelve items on a scale from (0 = Negative; 100 = Positive) separately measured people's feelings about social (e.g., \"traditional values\") and economic (e.g., \"fiscal responsibility\") conservative issues."
+  },
+  {
+    "construct": "Political orientation",
+    "normalized_construct": null,
+    "measured_by": "Single-item Political Orientation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first was a single item (-3 = mostly liberal to 3 = mostly conservative)."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "International Personality Item Pool (Mini-IPIP)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Big-Five personality traits. Using a response scale from 1 (Very Inaccurate) to 5 (Moderately Accurate), the 20-item International Personality Item Pool (Mini-IPIP; Donnellan et al., 2006) measured the Big-Five personality traits: agreeableness (e.g., \"I feel others' emotions\"), conscientiousness (e.g., \"I like order\"), neuroticism (e.g., \"I get upset easily\"), openness (e.g., \"I have a vivid imagination\"), and extraversion (e.g., \"I am the life of the party\")."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "International Personality Item Pool (Mini-IPIP)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Big-Five personality traits. Using a response scale from 1 (Very Inaccurate) to 5 (Moderately Accurate), the 20-item International Personality Item Pool (Mini-IPIP; Donnellan et al., 2006) measured the Big-Five personality traits: agreeableness (e.g., \"I feel others' emotions\"), conscientiousness (e.g., \"I like order\"), neuroticism (e.g., \"I get upset easily\"), openness (e.g., \"I have a vivid imagination\"), and extraversion (e.g., \"I am the life of the party\")."
+  },
+  {
+    "construct": "Neuroticism",
+    "normalized_construct": null,
+    "measured_by": "International Personality Item Pool (Mini-IPIP)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Big-Five personality traits. Using a response scale from 1 (Very Inaccurate) to 5 (Moderately Accurate), the 20-item International Personality Item Pool (Mini-IPIP; Donnellan et al., 2006) measured the Big-Five personality traits: agreeableness (e.g., \"I feel others' emotions\"), conscientiousness (e.g., \"I like order\"), neuroticism (e.g., \"I get upset easily\"), openness (e.g., \"I have a vivid imagination\"), and extraversion (e.g., \"I am the life of the party\")."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "International Personality Item Pool (Mini-IPIP)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Big-Five personality traits. Using a response scale from 1 (Very Inaccurate) to 5 (Moderately Accurate), the 20-item International Personality Item Pool (Mini-IPIP; Donnellan et al., 2006) measured the Big-Five personality traits: agreeableness (e.g., \"I feel others' emotions\"), conscientiousness (e.g., \"I like order\"), neuroticism (e.g., \"I get upset easily\"), openness (e.g., \"I have a vivid imagination\"), and extraversion (e.g., \"I am the life of the party\")."
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "International Personality Item Pool (Mini-IPIP)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Big-Five personality traits. Using a response scale from 1 (Very Inaccurate) to 5 (Moderately Accurate), the 20-item International Personality Item Pool (Mini-IPIP; Donnellan et al., 2006) measured the Big-Five personality traits: agreeableness (e.g., \"I feel others' emotions\"), conscientiousness (e.g., \"I like order\"), neuroticism (e.g., \"I get upset easily\"), openness (e.g., \"I have a vivid imagination\"), and extraversion (e.g., \"I am the life of the party\")."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory (BFI-44)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, to measure Big-Five personality traits, Study 3 used the 44item Big Five Inventory (BFI-44; John & Srivastava, 1999) rather than the Mini-IPIP (Donellan et al., 2006) used in Studies 1 and 2."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory (BFI-44)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, to measure Big-Five personality traits, Study 3 used the 44item Big Five Inventory (BFI-44; John & Srivastava, 1999) rather than the Mini-IPIP (Donellan et al., 2006) used in Studies 1 and 2."
+  },
+  {
+    "construct": "Neuroticism",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory (BFI-44)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, to measure Big-Five personality traits, Study 3 used the 44item Big Five Inventory (BFI-44; John & Srivastava, 1999) rather than the Mini-IPIP (Donellan et al., 2006) used in Studies 1 and 2."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory (BFI-44)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, to measure Big-Five personality traits, Study 3 used the 44item Big Five Inventory (BFI-44; John & Srivastava, 1999) rather than the Mini-IPIP (Donellan et al., 2006) used in Studies 1 and 2."
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory (BFI-44)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, to measure Big-Five personality traits, Study 3 used the 44item Big Five Inventory (BFI-44; John & Srivastava, 1999) rather than the Mini-IPIP (Donellan et al., 2006) used in Studies 1 and 2."
+  },
+  {
+    "construct": "Preparation likelihood",
+    "normalized_construct": null,
+    "measured_by": "Behavior likelihood inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavior likelihood inventory. To measure hurricane-related behavior likelihood, participants completed a behavior inventory comprised of items from Ready.gov, the U.S.'s National Oceanic and Atmospheric Association's weather preparedness website (NOAA, 2014), such as \"cover windows\" or \"learn evacuation routes,\" using a response scale of 0 (Not Likely) to 100 (Likley)."
+  },
+  {
+    "construct": "Safety concerns",
+    "normalized_construct": null,
+    "measured_by": "15-item checklist",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure perceived threat, participants used a 15-item checklist to indicate the safety concerns they had about hurricanes (e.g., mold, looting, fire); we summed the number of checks."
+  },
+  {
+    "construct": "Threat perception",
+    "normalized_construct": null,
+    "measured_by": "10-word threat perception scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then indicated the extent to which a list of 10 words (e.g., thrilling, terrifying) described hurricanes using a scale of 0 (Not accurate) to 100 (Very accurate). We took the average rating of the five threat words (i.e., terrifying, scary, alarming, distressing, something to avoid) as descriptive of hurricanes to obtain a composite threat perception score."
+  },
+  {
+    "construct": "Risk perception",
+    "normalized_construct": null,
+    "measured_by": "Risk perception scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a scale from 0 (not likely) to 100 (highly likely), participants rated their perceived likelihood of being in the path of a hurricane."
+  }
+]

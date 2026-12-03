@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "sequential base-rate neglect",
+    "normalized_construct": null,
+    "measured_by": "probability-estimates beads task",
+    "population": null,
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the context of this task, sequential base-rate neglect is mathematically equivalent to underweighting of prior beliefs in a recursive weighted Bayesian model 1,2 (Methods) of the form:"
+  },
+  {
+    "construct": "recency bias",
+    "normalized_construct": null,
+    "measured_by": "probability-estimates beads task",
+    "population": null,
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our task design included a systematic sequence-level manipulation of evidence order and asymmetry ( Figure 1b) to allow for a direct demonstration of recency bias."
+  },
+  {
+    "construct": "prior-dependent belief updating",
+    "normalized_construct": null,
+    "measured_by": "probability-estimates beads task",
+    "population": null,
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A further prediction of the weighted Bayesian model is that sequential base-rate neglect induces a form of prior-dependent belief updating whereby, as the prior increases in favor of one option, the magnitude of logit belief updates to prior-consistent evidence decreases, and it increases to prior-inconsistent evidence (Figure 2c)."
+  },
+  {
+    "construct": "odd beliefs",
+    "normalized_construct": null,
+    "measured_by": "Peters Delusions Inventory (PDI)",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the relevance of interindividual variability in the task-based measures of sequential base-rate neglect to real-world beliefs, we collected a self-report questionnaire that measures proclivity to various odd or unusual beliefs (Peters Delusions Inventory [PDI] 49 ; Methods)."
+  },
+  {
+    "construct": "paranoia",
+    "normalized_construct": null,
+    "measured_by": "Paranoia Checklist",
+    "population": null,
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Paranoia Checklist is a 18-item measure of paranoid beliefs in the general population."
+  },
+  {
+    "construct": "base-rate neglect",
+    "normalized_construct": null,
+    "measured_by": "urn-and-beads task",
+    "population": null,
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this gap in the literature, we developed and validated a novel probabilityestimation task ( Figure 1) adopting an \"urn-and-beads\" design 4,5,35 , which we combined with computational modeling to test the predictions of the abovementioned weighted Bayesian framework of sequential base-rate neglect ( Figure 2)."
+  }
+]

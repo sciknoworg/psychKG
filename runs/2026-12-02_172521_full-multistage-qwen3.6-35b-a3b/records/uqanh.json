@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "reciprocity",
+    "normalized_construct": null,
+    "measured_by": "iterated ultimatum game",
+    "population": "66 males",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate this, the present study measured the behaviour and brain function of pairs of individuals (N = 66) whilst they played multiple rounds of economic exchange comprising an iterated ultimatum game."
+  },
+  {
+    "construct": "reciprocity",
+    "normalized_construct": null,
+    "measured_by": "reciprocity model",
+    "population": "66 males",
+    "setting": "mathematical model",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By adapting a model of reciprocity from experimental economics, we show that players' choices on each exchange are captured accurately by estimating their expected utility (EU) as a reciprocal reaction to their opponent's prior behaviour."
+  }
+]

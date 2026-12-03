@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "punishment",
+    "normalized_construct": null,
+    "measured_by": "Justice Game",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online behavioral economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, we examined whether deciding to punish (or compensate) is enhanced by witnessing a vindictive (or compassionate) in-/out-group member, with the hypothesis that immoral behavior (vindicative punishment) will only be transmitted within-groups, and moral behavior (compensation) will be transmitted both within and across-groups."
+  },
+  {
+    "construct": "compensation",
+    "normalized_construct": null,
+    "measured_by": "Justice Game",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online behavioral economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, we examined whether deciding to punish (or compensate) is enhanced by witnessing a vindictive (or compassionate) in-/out-group member, with the hypothesis that immoral behavior (vindicative punishment) will only be transmitted within-groups, and moral behavior (compensation) will be transmitted both within and across-groups."
+  },
+  {
+    "construct": "selfishness",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online behavioral economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we directly tested fairness concerns by exploring decisions to divide a monetary endowment in the Dictator Game (Engel, 2011), positing that people will demonstrate asymmetrical conformity effects depending on whether the unfair/fair individual is an in-/outgroup. Specifically, selfish behavior will only be transmitted when observing an unfair in-group, while generous behavior will be more strongly transmitted by observing a virtuous out-group."
+  },
+  {
+    "construct": "generosity",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online behavioral economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we directly tested fairness concerns by exploring decisions to divide a monetary endowment in the Dictator Game (Engel, 2011), positing that people will demonstrate asymmetrical conformity effects depending on whether the unfair/fair individual is an in-/outgroup. Specifically, selfish behavior will only be transmitted when observing an unfair in-group, while generous behavior will be more strongly transmitted by observing a virtuous out-group."
+  },
+  {
+    "construct": "fairness",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online behavioral economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we directly tested fairness concerns by exploring decisions to divide a monetary endowment in the Dictator Game (Engel, 2011), positing that people will demonstrate asymmetrical conformity effects depending on whether the unfair/fair individual is an in-/outgroup. Specifically, selfish behavior will only be transmitted when observing an unfair in-group, while generous behavior will be more strongly transmitted by observing a virtuous out-group."
+  },
+  {
+    "construct": "cheating",
+    "normalized_construct": null,
+    "measured_by": "Cheating Game",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online behavioral economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this Cheating Game, participants were asked to roll a die from a website."
+  },
+  {
+    "construct": "honesty",
+    "normalized_construct": null,
+    "measured_by": "Cheating Game",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online behavioral economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3, we increased the severity of the immoral action by modifying the paradigm such that the advantageous unequal split was associated with an even more immoral trait: dishonesty. Honesty is considered one of the most important dimensions for evaluating a person's moral character (Anderson, 1968)."
+  },
+  {
+    "construct": "perceived fairness",
+    "normalized_construct": null,
+    "measured_by": "scale from 0 to 10",
+    "population": "participants recruited from Amazon Mechanical Turk",
+    "setting": "online behavioral economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, participants judged how fair the In-/Out-group member they interacted with was on a scale from 0 (=not very fair) to 10 (=very fair; see supplement)."
+  }
+]

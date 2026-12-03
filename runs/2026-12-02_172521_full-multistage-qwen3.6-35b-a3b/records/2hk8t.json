@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questions are typically investigated with paradigms like the flanker task, which require participants to inhibit an automatic response before making a decision."
+  },
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3, EEG data were collected as participants completed a standard flanker task. With its high temporal resolution, EEG methods provided insight into the decision process during a standard flanker task that we could not get from behavior alone. Using latent input joint modeling analyses (Mack, Preston, & Love, 2013;Palestro, Sederberg, Osth, Van Zandt, & Turner, 2018;Turner, Forstmann, Love, Palmeri, & Van Maanen, 2017), we determined the correlation between each model's calculations of attentional drive and observed neural activity at the level of each individual trial."
+  },
+  {
+    "construct": "visual attention",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Growing evidence for moment-to-moment fluctuations in visual attention has led to questions about the impetus and time course of cognitive control. These questions are typically investigated with paradigms like the flanker task, which require participants to inhibit an automatic response before making a decision."
+  },
+  {
+    "construct": "visual attention",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because we were interested in developing a neurally plausible model of the flanker task, we wanted to test whether the attention mechanisms in any of our models resembled the fluctuations of within-trial neural signals as measured by EEG."
+  },
+  {
+    "construct": "conflict",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested our hypothesis by developing a set of SSMs, each making alternative assumptions about attention modulation and evidence accumulation mechanisms. Combining the SSM framework with likelihood-free Bayesian approximation methods allowed us to conduct quantified comparisons between subjectlevel fits. Models included either time-or control-based attention mechanisms, and either strongly-(via feedforward inhibition) or weakly-correlated (via leak and lateral inhibition) evidence accumulation mechanisms. We fit all models to behavioral data collected in variants of the flanker task, one accompanied by EEG measures."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questions are typically investigated with paradigms like the flanker task, which require participants to inhibit an automatic response before making a decision."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested our hypothesis by developing a set of SSMs, each making alternative assumptions about attention modulation and evidence accumulation mechanisms. Combining the SSM framework with likelihood-free Bayesian approximation methods allowed us to conduct quantified comparisons between subjectlevel fits. Models included either time-or control-based attention mechanisms, and either strongly-(via feedforward inhibition) or weakly-correlated (via leak and lateral inhibition) evidence accumulation mechanisms. We fit all models to behavioral data collected in variants of the flanker task, one accompanied by EEG measures."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We observed the expected flanker task effects, including significantly lower accuracy on incongruent trials compared to congruent (t(25)=-2.919, p<0.01) and significantly slower RTs for incongruent trials compared to congruent (t(25)=7.520, p<0.001)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Error location indices (ELIs)",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "An ELI value represents the proportion of incorrect responses that are faster than trials chosen at random (Servant, Gajchos, & Davranche, 2018)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Conditional accuracy functions (CAFs)",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the CAF, performance is plotted as a function of RT."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We observed the expected flanker task effects, including significantly lower accuracy on incongruent trials compared to congruent (t(25)=-2.919, p<0.01) and significantly slower RTs for incongruent trials compared to congruent (t(25)=7.520, p<0.001)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Error location indices (ELIs)",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The SSP was developed to capture the general effect of fast errors specific to the incongruent condition of the flanker task, which manifests as higher ELI values in the incongruent compared to the congruent condition."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Conditional accuracy functions (CAFs)",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the CAF, performance is plotted as a function of RT."
+  }
+]

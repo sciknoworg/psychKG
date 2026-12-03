@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "experiential values",
+    "normalized_construct": null,
+    "measured_by": "probabilistic instrumental learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first performed a probabilistic instrumental learning task (LE)."
+  },
+  {
+    "construct": "symbolic values",
+    "normalized_construct": null,
+    "measured_by": "Experiential-Symbolic (ES) phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Experiential-Symbolic (ES) phase, participants were asked to make choices between the very same E-options of the previous phase and pie-charts explicitly describing the associated probabilities of gain and loss."
+  },
+  {
+    "construct": "expected value",
+    "normalized_construct": null,
+    "measured_by": "Experiential-Symbolic (ES) phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Concerning the ES phase, subjective p(win) estimates were inferred using the following method: the probability of choosing a specific E-option over a S-option of various expected values was assumed to take the form of a logistic sigmoid function."
+  },
+  {
+    "construct": "probability of winning",
+    "normalized_construct": null,
+    "measured_by": "Experiential-Symbolic (ES) phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify and statistically compare the differences in preferences observed in the LE and the ES phase, we first estimated the theoretical subjective value of each E-option separately for the two choice types, proxied by its probability of winning a point: p(win) (remind that the outcomes are fixed, so the expected value of different options only depend on their probabilities to win)."
+  },
+  {
+    "construct": "stated probability",
+    "normalized_construct": null,
+    "measured_by": "Stated Probability assessment (SP phase)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all experiments, participants were asked, for each E-option previously faced in the LE phase, the following question «What are the odds this symbol gives a +1?». They had to provide their answer on rating-scale, going from 0% to 100% with a 5% step."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "Experiential-Symbolic (ES) phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this prediction, we compared the reaction times in EE and ES-choices, while including only decisions with similar objective value difference (49)."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "Experiential-Experiential (EE) phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this prediction, we compared the reaction times in EE and ES-choices, while including only decisions with similar objective value difference (49)."
+  },
+  {
+    "construct": "experiential value neglect",
+    "normalized_construct": null,
+    "measured_by": "Experiential-Symbolic (ES) phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Despite clear proofs of successful value learning and encoding during the LE phase, ES phasechoice pattern was clearly consistent with the experiential value neglect scenario. (Fig. 2B: left)."
+  },
+  {
+    "construct": "symbolic value neglect",
+    "normalized_construct": null,
+    "measured_by": "Experiential-Symbolic (ES) phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the other case, participants would present an over-reliance on experiential values and would display the opposite pattern: accept or reject an E-option without considering the S-option value (symbolic value neglect; Fig. 1B: right)."
+  },
+  {
+    "construct": "ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "Ambiguity assessment",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Preference towards ambiguous lotteries was assessed only in Experiment 8. After the LE phase, E-options as well as S-options were presented against an ambiguous cue. This ambiguous cue was represented by a greyed pie-chart, with a question mark on top."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "catch trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We ruled out a first trivial interpretation for this result, by only including in the analyses participants that performed at 100% of correct response in catch trials (i.e. trials involving choices between two S-options; see Supplementary Materials), disseminated across the ES phase to ensure the participants' capacity to understand the symbolic representation of the probabilities."
+  },
+  {
+    "construct": "stated probability",
+    "normalized_construct": null,
+    "measured_by": "matching probability procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Answers were incentivized via a matching probability procedure that is based on the In other words, the higher the response (p) of the participant, the higher the chances were the outcome would be determined by the E-option."
+  }
+]

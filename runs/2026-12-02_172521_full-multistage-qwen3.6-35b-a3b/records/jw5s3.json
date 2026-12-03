@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data from 565 participants performed the reinforcement learning working memory (RLWM) task, a stimulus-response association task where subjects learn to associate stimuli with one of three button presses."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM task was designed to tax the capacity and decay of the WM system by manipulating the number of stimuli (2,3,4 or 5) to be learned within a block and by varying the delay between presentations of the same stimulus."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "electroencephalography (EEG)",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "EEG recordings in humans has identified the centro-parietal positivity (CPP) as a candidate eventrelated component reflecting a neural instantiation of evidence accumulation (Gherman et al., 2024;O'Connell et al., 2012;Pisauro et al., 2017;N. A. Steinemann et al., 2018;Twomey et al., 2015)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM task ( Fig 1A), originally described in (Collins & Frank, 2012) is a three-armed bandit task in which participants are instructed to learn the correct action to stimuli."
+  },
+  {
+    "construct": "internal uncertainty",
+    "normalized_construct": null,
+    "measured_by": "electroencephalography (EEG)",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Importantly, we demonstrate a neural signature corresponding to internal uncertainty about learned action policies that closely resembles CPP signals documented in perceptual and preference-based decisions."
+  },
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "RLWM-LBA model",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM-LBA offers a unified framework to investigate how RL and WM contribute to learning and how these processes unfold over time to shape choice behavior."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "RLWM-LBA model",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM-LBA offers a unified framework to investigate how RL and WM contribute to learning and how these processes unfold over time to shape choice behavior."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "RLWM-LBA model",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a Bayesian hierarchical RLWM-LBA model combined with event-related potential (ERP) analyses, we explored whether neural signatures of RL and WM persist when captured with RLWM-LBA model and whether a neural signal of evidence accumulation, the centro-parietal positivity (CPP), could be identified within this learning context."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "RLWM-LBA model",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM-LBA offers a unified framework to investigate how RL and WM contribute to learning and how these processes unfold over time to shape choice behavior."
+  },
+  {
+    "construct": "internal uncertainty",
+    "normalized_construct": null,
+    "measured_by": "RLWM-LBA model",
+    "population": "510 healthy volunteers aged 11 to 43 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Driven by the discovery that choice latency continues to decrease after choice performance asymptotes, McDougle and Collins (McDougle & Collins, 2021) incorporated a Shannon entropy transformation (Shannon, 1948) which captures the relative uncertainty regarding the specificity of action-mappings across each action a and stimuli k, prior to encoding the current trial's stimulus."
+  }
+]

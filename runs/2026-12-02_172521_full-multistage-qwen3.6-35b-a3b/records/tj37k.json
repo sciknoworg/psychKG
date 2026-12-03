@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "language proficiency",
+    "normalized_construct": null,
+    "measured_by": "Oxford Placement Test (OPT)",
+    "population": "Chinese-English bilingual students",
+    "setting": null,
+    "statistic": "36.3 ± 3.31",
+    "reliability": null,
+    "justification": "Language proficiency was assessed with the Oxford Placement Test (OPT; Allan, 2004), by administering 25 multiple choice questions and a cloze test (see Table 1 for mean scores)."
+  },
+  {
+    "construct": "language proficiency",
+    "normalized_construct": null,
+    "measured_by": "six-point scale",
+    "population": "Chinese-English bilingual students",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also self-rated their language skills using a six-point scale that ranged from 1 (= no knowledge of L1/L2) to 6 (= perfect knowledge)."
+  },
+  {
+    "construct": "gambling choices",
+    "normalized_construct": null,
+    "measured_by": "Gambling task",
+    "population": "20 Chinese-English bilingual students",
+    "setting": "fMRI scanner",
+    "statistic": "β = 0.33, z = 3.04, p = .002",
+    "reliability": null,
+    "justification": "Participants' choices in the Gamling task (0 = safe choice, 1 = bet choice) were analyzed with a generalized linear mixed effect model using feedback (the one received in the trial before: positive, negative) and language (L1, L2) as fixed effects."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Gambling task",
+    "population": "Chinese-English bilinguals",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants played a Gambling task where they had to decide whether to bet or not."
+  },
+  {
+    "construct": "emotional response",
+    "normalized_construct": null,
+    "measured_by": "fMRI",
+    "population": "Chinese-English bilinguals",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this fMRI study, we aimed at elucidating the neural mechanisms underpinning the interaction between language and emotion and its influence on decision making."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "fMRI",
+    "population": "Chinese-English bilinguals",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall, we found evidence that in L2 context, but not in L1 context, loss aversion was mediated by the dorsolateral prefrontal cortex which also showed strong functional connectivity with the visual cortex, suggesting an avoidance mechanism for negative stimuli in L2."
+  }
+]

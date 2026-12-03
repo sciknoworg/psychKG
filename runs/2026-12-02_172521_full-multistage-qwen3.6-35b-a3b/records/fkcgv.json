@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(35) = -3.68, p < .001, g = -0.41",
+    "reliability": null,
+    "justification": "To study the influences of the different design factors, we used a standard intertemporal choice task, a value-based decision-making task that is well established in decision science (e.g., Cheng & González-Vallejo, 2017;Dai & Busemeyer, 2014;Franco-Watkins, Mattson, & Jackson, 2015). In this task, participants have to choose between two monetary rewards that are available at different time points, constituting a soon-small and a late-large option. The classic effect that can be observed in this task is temporal discounting (for an overview, see Frederick, Loewenstein, & O'Donoghue, 2002), the devaluation of the monetary reward with increasing temporal delay."
+  },
+  {
+    "construct": "date-delay effect",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(34) = -4.78, p < .001, g = -0.50",
+    "reliability": null,
+    "justification": "A well-established modulation of temporal discounting is represented by the date-delay effect (DeHart & Odum, 2015;Read, Frederick, Orsel, & Rahman, 2005) which refers to decreased temporal discounting when temporal delays are presented as calendar dates rather than intervals of days."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(35) = -3.68, p < .001, g = -0.41",
+    "reliability": null,
+    "justification": "Examining choice behavior, we found the expected effects such as temporal discounting and the date-delay effect."
+  },
+  {
+    "construct": "mouse movements",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By measuring mouse movements, all those studies advanced their field into a process oriented paradigm by revealing participants' cognitive processing over the time course (see Figure 1)."
+  },
+  {
+    "construct": "mouse movements",
+    "normalized_construct": null,
+    "measured_by": "continuous movement index",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(69) = 5.18, p < .001, g = 1.22",
+    "reliability": null,
+    "justification": "In order to examine the consistency within trials, we calculated the continuous movement index. The continuous movement index was computed for each trial as the correlation of the actual position on the y-axis and a hypothetical position on the y-axis for a constant and straight mouse movement from the starting point to the response box."
+  },
+  {
+    "construct": "mouse movements",
+    "normalized_construct": null,
+    "measured_by": "bimodality index",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(69) = -1.46, p = .15, g = -0.34",
+    "reliability": null,
+    "justification": "In order to examine the consistency across trials, we assessed bimodality for distributions of AD per participant. Therefore, we calculated the bimodality index that uses kurtosis and skewness to estimate bimodality of a distribution (Freeman & Dale, 2013)."
+  },
+  {
+    "construct": "mouse movements",
+    "normalized_construct": null,
+    "measured_by": "average deviation (AD)",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(35) = 2.39, p = .022, g = 0.75",
+    "reliability": null,
+    "justification": "We inspected discrete movement measures by calculating the directness of mouse trajectories towards the response boxes. We expected less direct mouse movements for LL choices, indicating greater reflection on these decisions. Directness was defined as the average deviation (AD) of trajectories from a notional line between starting and ending point of the movement."
+  },
+  {
+    "construct": "mouse movements",
+    "normalized_construct": null,
+    "measured_by": "movement initiation time",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(34) = 11.73, p < .001, d = 1.98",
+    "reliability": null,
+    "justification": "In order to examine the consistency across participants, we examined both movement initiation times and positions. Analogue to the original experiment, the movement initiation time was given by the time between stimuli presentation and moving at least four pixels in two consecutive time steps."
+  },
+  {
+    "construct": "mouse movements",
+    "normalized_construct": null,
+    "measured_by": "movement initiation position",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(69) = -5.26, p < .001, g = -1.24",
+    "reliability": null,
+    "justification": "In order to evaluate what participants did during the 200 ms between clicking on the start box and stimuli presentation, we examined the movement initiation position."
+  },
+  {
+    "construct": "mouse movements",
+    "normalized_construct": null,
+    "measured_by": "response times",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(69) = -3.23, p < .05, g = -0.76",
+    "reliability": null,
+    "justification": "Response times were measured as the duration of the response stage, reflecting the interval between the onset of the stimuli and the indication of the response."
+  },
+  {
+    "construct": "mouse movements",
+    "normalized_construct": null,
+    "measured_by": "inter trial intervals",
+    "population": "students",
+    "setting": "laboratory task",
+    "statistic": "t(69) = 2.33, p < .05, g = 0.55",
+    "reliability": null,
+    "justification": "Inter trial intervals were measured as the duration of the alignment stage, reflecting the interval between a response in a previous trial and the click on the red box at the bottom of the screen in the current trial."
+  }
+]

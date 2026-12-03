@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "NDBI strategy fidelity",
+    "normalized_construct": null,
+    "measured_by": "Naturalistic Developmental Behavioral Intervention-Fidelity Scale (NDBI-Fi)",
+    "population": "Early Intervention speech-language pathologists",
+    "setting": "observational rating scale",
+    "statistic": "2.9 (SD: 0.4)",
+    "reliability": null,
+    "justification": "The NDBI-Fi (Frost et al., 2020;Sone et al., 2021) was used to characterize the fidelity with which SLPs implemented individual NDBI strategies during the recorded sessions."
+  },
+  {
+    "construct": "developmental NDBI strategies",
+    "normalized_construct": null,
+    "measured_by": "Naturalistic Developmental Behavioral Intervention-Fidelity Scale (NDBI-Fi)",
+    "population": "Early Intervention speech-language pathologists",
+    "setting": "observational rating scale",
+    "statistic": "M = 3.7, SD = 0.3",
+    "reliability": null,
+    "justification": "The NDBI-Fi is an observational rating scale consisting of nine items rated on a five-point ordinal scale, with six items measuring developmental strategies (e.g., modeling appropriate language) and three items related to behavioral strategies (e.g., communication temptations; see Table 2 for a full list of strategies included on the NDBI-Fi)."
+  },
+  {
+    "construct": "behavioral NDBI strategies",
+    "normalized_construct": null,
+    "measured_by": "Naturalistic Developmental Behavioral Intervention-Fidelity Scale (NDBI-Fi)",
+    "population": "Early Intervention speech-language pathologists",
+    "setting": "observational rating scale",
+    "statistic": "M = 1.1, SD = 0.9",
+    "reliability": null,
+    "justification": "The NDBI-Fi is an observational rating scale consisting of nine items rated on a five-point ordinal scale, with six items measuring developmental strategies (e.g., modeling appropriate language) and three items related to behavioral strategies (e.g., communication temptations; see Table 2 for a full list of strategies included on the NDBI-Fi)."
+  },
+  {
+    "construct": "self-reported strategy use",
+    "normalized_construct": null,
+    "measured_by": "Therapeutic Approach Survey",
+    "population": "Early Intervention speech-language pathologists",
+    "setting": "survey",
+    "statistic": "M = 9.4, SD = 4.2",
+    "reliability": null,
+    "justification": "SLPs completed a survey created by the research team to gather information about the strategies used during the recorded session."
+  }
+]

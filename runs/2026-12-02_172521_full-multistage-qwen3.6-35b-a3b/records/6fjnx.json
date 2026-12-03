@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "Positive Activation",
+    "normalized_construct": null,
+    "measured_by": "Positive Activation and Negative Activation Rating Scales (PARS, NARS)",
+    "population": "healthy young adults",
+    "setting": "self-report rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 10 point rating scale of PARS positive activation (PA) assessed the relative absence to the strong presence of positively valenced agentic emotion: 1=depressed/sluggish, 2=dull/tired, 3=pleasant/fresh, 4=cheerful/lively, 5=delighted/energetic, 6=enthused/peppy, 7=thrilled/strong, 8=exuberant/vigorous, 9=elated/exhilarated, 10=ecstatic/invincible (Morrone et al., 2000)."
+  },
+  {
+    "construct": "Negative Activation",
+    "normalized_construct": null,
+    "measured_by": "Positive Activation and Negative Activation Rating Scales (PARS, NARS)",
+    "population": "healthy young adults",
+    "setting": "self-report rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The separate 10-point rating scale of NARS negative activation (NA) assessed the relative absence to the strong presence of negatively valenced agentic emotion: 1=placid, 2=calm, 3=relaxed, 4=annoyed, 5=tense, 6=nervous, 7=distressed, 8=jittery, 9=hostile, 10=contemptful (Morrone et al., 2000;Weyandt et al., 2018)."
+  },
+  {
+    "construct": "Risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Incentive Balloon Analogue Risk Task (i-BART)",
+    "population": "healthy young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Approach of risky reward was assessed by the average number of finger presses on trials that were cashed-out, with a higher number of presses indicating stronger approach behavior (adjusted average pumps, the standard measure of risk-taking on the task (Lejuez et al., 2002) (White et al., 2007) (White et al., 2008); additional details in SI Methods)."
+  },
+  {
+    "construct": "Trait Social Potency",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "healthy young adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Personality traits were assessed using the Multidimensional Personality Questionnaire Brief Form (MPQ-BF, (Patrick, Curtin, & Tellegen, 2002a)), an empirically-derived instrument with an orthogonal factor structure. The primary trait of interest was social potency (SP), a measure of trait agency."
+  },
+  {
+    "construct": "Subjective elation",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scale (VAS)",
+    "population": "healthy young adults",
+    "setting": "self-report rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective elation was rated on a 100 mm visual analogue scale (VAS, (Wewers & Lowe, 1990)) ranging from 'not at all' to 'extremely,' providing a subjective measure of positive incentive tone."
+  },
+  {
+    "construct": "Subjective arousal",
+    "normalized_construct": null,
+    "measured_by": "Profile of Mood States (POMS) Arousal scale",
+    "population": "healthy young adults",
+    "setting": "self-report rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Profile of Mood States (POMS, (McNair & Droppleman, 1971)) Arousal scale provided a measure of subjective arousal."
+  },
+  {
+    "construct": "State anxiety",
+    "normalized_construct": null,
+    "measured_by": "POMS anxiety scale",
+    "population": "healthy young adults",
+    "setting": "self-report rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "State anxiety was evaluated by the POMS anxiety scale (McNair & Droppleman, 1971) and a 100 mm VAS scale (Wewers & Lowe, 1990) with anxiety rated from 'not at all' to 'extremely."
+  },
+  {
+    "construct": "State anxiety",
+    "normalized_construct": null,
+    "measured_by": "VAS anxiety scale",
+    "population": "healthy young adults",
+    "setting": "self-report rating scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "State anxiety was evaluated by the POMS anxiety scale (McNair & Droppleman, 1971) and a 100 mm VAS scale (Wewers & Lowe, 1990) with anxiety rated from 'not at all' to 'extremely."
+  },
+  {
+    "construct": "Trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "healthy young adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nonagentic traits were (1) stress reaction (SR), a measure of trait anxiety and sensitivity to uncertainty and negative evaluation, relevant to sensitivity to negative feedback;"
+  },
+  {
+    "construct": "Trait impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "healthy young adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(2) control (CON), a measure of trait behavioral planfulness as opposed to spontaneity, relevant to impulsivity;"
+  },
+  {
+    "construct": "Trait affiliation",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "healthy young adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(3) social closeness (SC), a measure of trait affiliation rather than agency;"
+  },
+  {
+    "construct": "Trait fear/cautious timidity",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "healthy young adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(4) harm avoidance (HA), a measure of trait fear rather than anxiety;"
+  },
+  {
+    "construct": "Trait immersive emotion",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "healthy young adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(5) absorption (ABS), a measure of mental-emotional flexibility and capacity for immersive emotion rather than behavioral flexibility;"
+  },
+  {
+    "construct": "Trait interpersonal aggression",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "healthy young adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "and (6) aggression (AG), a measure of trait hostility and intent to harm (Childs, White, & de Wit, 2014;Depue & White, 2010;Grodin & White, 2015;Morrone et al., 2000;Patrick et al., 2002a;White & Depue, 1999;White, Grover, & de Wit, 2006)."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "collaborative decision-making",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "cognitive agents",
+    "setting": "agent-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To capture the autonomous nature of agents in decentralized groups, we model collaborative decision-making as a simple, two-step process. Agents first decide whether to join a group or not, and only then do they choose between alternatives in their task environment."
+  },
+  {
+    "construct": "commitment",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "cognitive agents",
+    "setting": "agent-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We model the group choice as a binary commitment. If agents decide to join the group, their subsequent choice of alternatives is necessarily aggregated with other group members, and a group decision is made."
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "cognitive agents",
+    "setting": "agent-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The IGT is a biased multi-armed bandit game. Players are asked to repeatedly choose cards from one of four available decks, labelled A, B, C, and D."
+  },
+  {
+    "construct": "risk",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "cognitive agents",
+    "setting": "agent-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The IGT is also biased because risk is distributed asymmetrically across the decks."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "cognitive agents",
+    "setting": "agent-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To model decision-making as a process of learning how to calibrate utility against risk and uncertainty, we model decisions in a task environment designed with this purpose in mind. The environment we choose for this purpose is the Iowa Gambling Task (IGT: (25,26))."
+  },
+  {
+    "construct": "utility",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "cognitive agents",
+    "setting": "agent-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To model decision-making as a process of learning how to calibrate utility against risk and uncertainty, we model decisions in a task environment designed with this purpose in mind. The environment we choose for this purpose is the Iowa Gambling Task (IGT: (25,26))."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "cognitive agents",
+    "setting": "agent-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The parameter w represents the asymmetry in the utility function between losses and rewards; a feature of Prospect Theory which is designed to capture the tendency of decision makers to allow losses to have a greater influence on their evaluation."
+  },
+  {
+    "construct": "confidence sharing",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "cognitive agents",
+    "setting": "agent-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To implement confidence sharing in simulations two and three, we assume that in the IGT, agents' confidence is a subjective measure of their relative expectancies for different decision outcomes."
+  }
+]

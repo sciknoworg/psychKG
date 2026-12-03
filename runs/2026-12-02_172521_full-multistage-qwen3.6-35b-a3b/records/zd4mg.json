@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": "b=0.07, OR=1.08, p=.636",
+    "reliability": null,
+    "justification": "Age differences in choice were assessed using a within-subjects paradigm, where participants encountered the same choices in both description and experience formats."
+  },
+  {
+    "construct": "D-E gap",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": "X^2 = 19.79, p<.001",
+    "reliability": null,
+    "justification": "We assessed the D-E gap by computing chi-square tests on choices in description versus experience, as a function of problem type and age group"
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": "b=0.96, OR=2.61, p<.001",
+    "reliability": null,
+    "justification": "Studies can test for rareweighting biases by comparing participants' choices across a set of problems that vary systematically as a function of rare-outcome favorability."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": "b=-0.34, OR=0.71, p=.002",
+    "reliability": null,
+    "justification": "In description, adults exhibit loss aversion, another component of PT, referring to the idea that losses loom larger than gains that are equivalent in magnitude, and which results in more risk taking in order to avoid a loss than to pursue a win [8,9]."
+  },
+  {
+    "construct": "expected-value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": "b=0.16, OR=1.17, p=.002",
+    "reliability": null,
+    "justification": "It is also important to consider whether age patterns in description or experience vary according to the relative advantageousness, or Expected Value (EV), of each option, computed as the sum of each possible outcome value, multiplied by its probability of occurring."
+  },
+  {
+    "construct": "gaze bias",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": "b=2.98, OR=19.63, p<.001",
+    "reliability": null,
+    "justification": "We used eye tracking to understand whether gaze biases or pupil dilation can explain differential choice patterns in description."
+  },
+  {
+    "construct": "pupil dilation",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": "b=-13.33, OR=0.00, p=.003",
+    "reliability": null,
+    "justification": "Pupil dilation, which can be measured simultaneously with eye gaze position, provides additional insights into physiological processing during decision making, as it is linked with noradrenergic activity in the locus coeruleus (LC; [41])."
+  },
+  {
+    "construct": "sampling",
+    "normalized_construct": null,
+    "measured_by": "experience sampling",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": "Mdnadolescents=10. 35, Mdnadults=12.74, W=282.5, p=.051, r=.18",
+    "reliability": null,
+    "justification": "In experience, participants learn about options through sampling, and sampling behavior itself can be scrutinized as a process measure in experience [45,46]."
+  },
+  {
+    "construct": "probability estimation",
+    "normalized_construct": null,
+    "measured_by": "probability estimation task",
+    "population": "adolescents and adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a validity check on participants' ability to form outcome probability estimates from experience sampling, participants completed a probability estimation task (see S1)."
+  }
+]

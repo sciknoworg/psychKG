@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "response propensity",
+    "normalized_construct": null,
+    "measured_by": "online questionnaire",
+    "population": "sampled persons",
+    "setting": "online questionnaire",
+    "statistic": "M = 30.77%, SE = 0.02, N = 397",
+    "reliability": null,
+    "justification": "Sampled persons were invited by mail to complete an online questionnaire."
+  },
+  {
+    "construct": "nonresponse bias",
+    "normalized_construct": null,
+    "measured_by": "R-indicators",
+    "population": "sampled persons",
+    "setting": "online questionnaire",
+    "statistic": "R-indicator = .72, SE = .05, N = 397, 95% CI[.68, .76]",
+    "reliability": null,
+    "justification": "The hypothesis was assessed by estimating the intervention's impact on response rate 1 (RR1) (AAPOR, 2016), nonresponse bias (R-indicators) (Schouten, Cobben, and Bethlehem 2009), and measurement error (item nonresponse, length of responses to openended questions, and non-differentiation) (e.g., Oscarsson and Arkhede 2019)."
+  },
+  {
+    "construct": "measurement error",
+    "normalized_construct": null,
+    "measured_by": "item nonresponse",
+    "population": "sampled persons",
+    "setting": "online questionnaire",
+    "statistic": "M = 94.94%, SE = 0.01, N = 144",
+    "reliability": null,
+    "justification": "In similarity to other studies on response propensity interventions (e.g.,Oscarsson and Arkhede, 2019), the impact of the manipulation on measurement error wasassessed by estimating item nonresponse, length of responses to open-ended questions, and non-differentiation (straight-lining)."
+  },
+  {
+    "construct": "measurement error",
+    "normalized_construct": null,
+    "measured_by": "length of responses to open-ended questions",
+    "population": "sampled persons",
+    "setting": "online questionnaire",
+    "statistic": "M = 281.68, SE = 22.48, N = 138",
+    "reliability": null,
+    "justification": "In similarity to other studies on response propensity interventions (e.g.,Oscarsson and Arkhede, 2019), the impact of the manipulation on measurement error wasassessed by estimating item nonresponse, length of responses to open-ended questions, and non-differentiation (straight-lining)."
+  },
+  {
+    "construct": "measurement error",
+    "normalized_construct": null,
+    "measured_by": "non-differentiation",
+    "population": "sampled persons",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In similarity to other studies on response propensity interventions (e.g.,Oscarsson and Arkhede, 2019), the impact of the manipulation on measurement error wasassessed by estimating item nonresponse, length of responses to open-ended questions, and non-differentiation (straight-lining)."
+  }
+]

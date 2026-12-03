@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "affect rating task",
+    "population": "68 German-speaking participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the affect rating task, participants used a slider to indicate the amount of (negative) affect triggered by each of 46 side effects on a 1-100 scale (Figure 6a; a higher value indicated stronger negative affect)."
+  },
+  {
+    "construct": "attention to probabilities",
+    "normalized_construct": null,
+    "measured_by": "proportional dwell time on probabilities",
+    "population": "68 German-speaking participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As preregistered, we used the proportional dwell time on probabilities to measure the trial-level amount of attention to probabilities."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "68 German-speaking participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a measure of risk aversion, we analyzed the proportions of choices of the riskier drug (i.e., the drug with the more severe but less probable side effect)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "monetary equivalents",
+    "population": "68 German-speaking participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One possible reason for CPT's poorer performance in nonmonetary choice could be that the monetary equivalents used as numerical proxies for the nonnumerical outcomes do not adequately reflect the subjective value of nonmonetary choices."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "willingness to pay",
+    "population": "68 German-speaking participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the contingent-valuation approach used in behavioral economics (e.g.,Carson, 2012), a measure of the subjective value of an outcome is collected by asking people about their willingness to pay."
+  }
+]

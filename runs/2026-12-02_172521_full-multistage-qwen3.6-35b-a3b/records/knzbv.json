@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "performance accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-alternatives forced-choice decision task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "F(2, 126) = 51.406, p < 0.001",
+    "reliability": null,
+    "justification": "We calculated the average accuracies per participant for trials of different modalities and difficulties within individual modalities to examine how modality and difficulty affected performance accuracy."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "two-alternatives forced-choice decision task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "F(1.453, 91.524) = 16.583, p < 0.001",
+    "reliability": null,
+    "justification": "A similar rmANOVA was performed on the average RTs to test how modality and difficulty influenced the RTs."
+  },
+  {
+    "construct": "sensory evidence integration",
+    "normalized_construct": null,
+    "measured_by": "psychophysical task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We designed a new psychophysical task that measures how visual and auditory evidence is weighted across time."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "two-alternatives forced-choice decision task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We aimed to identify sensory weighting profiles during perceptual decision-making in which decision times were under the control of the participants."
+  },
+  {
+    "construct": "multisensory decision-making",
+    "normalized_construct": null,
+    "measured_by": "psychophysical task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our first aim was to assess whether audiovisual stimuli elicited multisensory improvements in our task."
+  }
+]

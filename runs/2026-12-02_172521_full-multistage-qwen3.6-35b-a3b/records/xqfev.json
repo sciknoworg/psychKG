@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "Alexithymia",
+    "normalized_construct": null,
+    "measured_by": "Toronto Alexithymia Scale (TAS-20)",
+    "population": "community sample (N = 123)",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 42, SD = 11",
+    "reliability": "Cronbach's α = 0.84",
+    "justification": "The TAS-20 is one of the most commonly used measures of alexithymia in the field due to its strong psychometric properties (Preece et al., 2017;Bagby, Parker, & Taylor, 1994)."
+  },
+  {
+    "construct": "Decision-making",
+    "normalized_construct": null,
+    "measured_by": "Random Dot Kinematogram task (Dot Task)",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Random Dot Kinematogram (RDK) task, here called the Dot Task, is a visual perception task that requires the observer to identify the direction of coherent movement of dots on a screen (Newsome & Parè, 1988)."
+  },
+  {
+    "construct": "Decision-making",
+    "normalized_construct": null,
+    "measured_by": "Revised Reading the Mind in the Eyes Test (RMET)",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RMET was designed by Baron-Cohen et al. (2001) as a measure of social sensitivity, although subsequent studies have suggested that it is more appropriately viewed as a test of emotional expression recognition (Oakley, Brewer, Bird, & Catmur, 2016)."
+  },
+  {
+    "construct": "Decision-making",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our social decision-making task was a modified version of the one-round \"Trust Game\" developed by Berg, Dickhaut, & McCabe (1995)."
+  },
+  {
+    "construct": "Confidence",
+    "normalized_construct": null,
+    "measured_by": "Random Dot Kinematogram task (Dot Task)",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the RMET and Dot Task, we used percent-correct scores to measure participants' performance and trial-by-trial confidence ratings to measure participants' subjective uncertainty."
+  },
+  {
+    "construct": "Confidence",
+    "normalized_construct": null,
+    "measured_by": "Revised Reading the Mind in the Eyes Test (RMET)",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our version of the RMET, we added an eight-point Likert Scale after each trial and asked participants to rate how certain they felt about their answer."
+  },
+  {
+    "construct": "Confidence",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After making their investment decision, participants were asked to rate how many tickets they expected the average trustee to return when given the maximum number of tickets as well as their confidence in this prediction."
+  },
+  {
+    "construct": "Metacognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Random Dot Kinematogram task (Dot Task)",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our study, we use the Area under the Type 2 ROC Curve (AUROC2) as an approximation for metacognitive sensitivity in a four alternative forcedchoice task and compare it to AUROC2 in the Dot Task (Galvin, Podd, & Whitemore, 2003;Fleming & Lau, 2014)."
+  },
+  {
+    "construct": "Metacognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Revised Reading the Mind in the Eyes Test (RMET)",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the Area under the Type 2 ROC (AUROC2), we compared participants' metacognitive sensitivity in the Dot Task and RMET tasks (see Fleming & Lau, 2014;Galvin et al., 2003)."
+  },
+  {
+    "construct": "Performance",
+    "normalized_construct": null,
+    "measured_by": "Random Dot Kinematogram task (Dot Task)",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the RMET and Dot Task, we used percent-correct scores to measure participants' performance and trial-by-trial confidence ratings to measure participants' subjective uncertainty."
+  },
+  {
+    "construct": "Performance",
+    "normalized_construct": null,
+    "measured_by": "Revised Reading the Mind in the Eyes Test (RMET)",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the RMET and Dot Task, we used percent-correct scores to measure participants' performance and trial-by-trial confidence ratings to measure participants' subjective uncertainty."
+  },
+  {
+    "construct": "Performance",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "When comparing performance on the Trust Game to other tasks, we used the absolute difference between the actual and predicted number of tickets returned to the investor when the average trustee received 15 tickets."
+  },
+  {
+    "construct": "Trust",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Since there is a risk that the trustee will not give anything back, the amount sent by the investor is a positive expectation in the face of social uncertainty, which has been conceptualized as trust (Guseva & Rona-Tas, 2001)."
+  },
+  {
+    "construct": "Reciprocity",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Spearman correlations revealed no relationship between TAS-20 scores and reciprocity, as measured by the return ratio at the maximum investment amount (r = -.003, p = .97) and by the average return ratio (r = .027, p = .77)."
+  },
+  {
+    "construct": "Prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "community sample (N = 123)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These answers provided us with a proxy of prediction accuracy (i.e. the absolute difference between the expected and actual average returned amount when the trustee was given 15 tickets) and a measure of subjective uncertainty surrounding one's social judgement (i.e. the confidence rating)."
+  }
+]

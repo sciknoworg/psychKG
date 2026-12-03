@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 2,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.3
+    },
+    "record": {
+      "construct": "holistic face perception",
+      "normalized_construct": null,
+      "measured_by": "part-to-whole paradigm",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Studies employing the part/whole task consistently demonstrate that recognition of individual parts is more accurate when tested in the whole-face condition compared to in isolation, providing empirical support for a holistic perspective where alterations in the typical viewing configuration interfere with recognition."
+    }
+  }
+]

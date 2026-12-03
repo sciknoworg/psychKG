@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Multi-armed bandit tasks offer an ideal test-bed, since computational tools such as approximate Kalman filters can closely characterize the interplay between trial-by-trial values, uncertainty, learning, and choice."
+  },
+  {
+    "construct": "learning",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the role of estimation uncertainty and complex interactions between visual fixation, learning, and choice, we administered a multi-armed bandit task in which we also tracked subjects' gaze as they chose repeatedly between six, initially unknown, options."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed two games. In each game they repeatedly chose between six options, for a total of 60 trials (Fig. 1A, Materials and Methods and SI Appendix, Methods). Each game was a multi-armed bandit task in which rewards for each option were drawn from different Gaussian distributions (Fig. 1C)."
+  },
+  {
+    "construct": "visual fixation",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 eye tracker",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded eye movements and pupillary responses using a desk-mounted EyeLink 1000 eye tracker (SR Research, https://www.sr-research.com/) with a monocular sampling rate of 500 Hz."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 eye tracker",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Although imperfect, eye movements provide trial-by-trial empirical measures of attention."
+  },
+  {
+    "construct": "value",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Multi-armed bandit tasks offer an ideal test-bed, since computational tools such as approximate Kalman filters can closely characterize the interplay between trial-by-trial values, uncertainty, learning, and choice."
+  },
+  {
+    "construct": "estimation uncertainty",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the role of estimation uncertainty and complex interactions between visual fixation, learning, and choice, we administered a multi-armed bandit task in which we also tracked subjects' gaze as they chose repeatedly between six, initially unknown, options."
+  },
+  {
+    "construct": "reward prediction error",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The learning models were either a Kalman filter (8,13,36), or a \"lazy\" Kalman filter, both of which use a variant of the delta rule to update estimated values from a reward prediction error (Materials and Methods, Eq. 1 and 2)."
+  },
+  {
+    "construct": "unsigned reward prediction error",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We regressed trial-by-trial uncertainty, prediction error, unsigned prediction error and value obtained from the KFL-UCB model on absolute fixation (see \"Modeling absolute fixation in the outcome stage\" in Materials and Methods, Eq. 8 and 9)."
+  },
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The upper confidence bound choice rule implements a form of directed exploration. It uses the uncertainty to approximate the information gained by choosing an option, and adds this as an \"uncertainty bonus\" to the estimated value (38), implying that exploration is driven by a form of expected information gain."
+  },
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "There is also evidence for a simpler form of random, undirected, exploration, which is sensitive to value but not to its uncertainty (5,13)."
+  }
+]

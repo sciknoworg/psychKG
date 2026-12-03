@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "deferred decision making",
+    "normalized_construct": null,
+    "measured_by": "medical diagnosis scenario",
+    "population": "students from the University of Basel",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted two deferred decision making studies in which participants played the part of a physician diagnosing patients during a disease outbreak."
+  },
+  {
+    "construct": "information sampling strategies",
+    "normalized_construct": null,
+    "measured_by": "medical diagnosis scenario",
+    "population": "students from the University of Basel",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants collected information by running blood tests, which gave probabilistic evidence favoring one diagnosis."
+  },
+  {
+    "construct": "choice deferral",
+    "normalized_construct": null,
+    "measured_by": "medical diagnosis scenario",
+    "population": "students from the University of Basel",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants could purchase independent, probabilistic blood tests, at cost. When they were sufficiently confident, participants diagnosed each patient with one of two possible diseases."
+  },
+  {
+    "construct": "risk",
+    "normalized_construct": null,
+    "measured_by": "medical diagnosis scenario",
+    "population": "students from the University of Basel",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, we manipulated the riskiness of diagnoses. In the low risk condition, participants gained 30 points for each correct diagnosis and lost 30 points for each incorrect diagnosis. In the high risk condition, participants gained or lost 100 points for each diagnosis."
+  },
+  {
+    "construct": "sampling costs",
+    "normalized_construct": null,
+    "measured_by": "medical diagnosis scenario",
+    "population": "students from the University of Basel",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the low cost condition, each additional test cost 1 point."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "medical diagnosis scenario",
+    "population": "students from the University of Basel",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' task in the experiment was to diagnose a series of patients as accurately as possible."
+  }
+]

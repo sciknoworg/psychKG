@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "monetary gamble task",
+    "population": null,
+    "setting": "laboratory",
+    "statistic": "β = -0.172, z = 3.78, p < .001, BF 10 = 7.90",
+    "reliability": null,
+    "justification": "Consistency was measured as a simple binary variable indicating whether identical choices were made in each potential comparison between two repetitions of the same gamble pair; the four repetitions of each pair thus provide 6 potential pairwise comparisons, being either matched or unmatched in trial order."
+  },
+  {
+    "construct": "expected value",
+    "normalized_construct": null,
+    "measured_by": "Hey (2001) gamble set",
+    "population": null,
+    "setting": "laboratory",
+    "statistic": "β = -0.017, t(154) = 7.82, p < .001, BF 10 > 10000",
+    "reliability": null,
+    "justification": "Expected value was defined using the average of outcomes weighted by their stated probabilities: where i reflects each potential outcome of gamble x. Use of this feature is then coded as selection of the gamble with higher expected value for that pair, reflecting idealised rational behaviour; this produced a preference for 35 of the 47 gamble pairs where EV was not equal."
+  },
+  {
+    "construct": "expected utility",
+    "normalized_construct": null,
+    "measured_by": "Hey (2001) gamble set",
+    "population": null,
+    "setting": "laboratory",
+    "statistic": "β = -0.010, t(154) = 4.30, p < .001, BF 10 > 10000",
+    "reliability": null,
+    "justification": "Expected utility was also examined to account for potential differences between objective and subjective valuations of outcomes that could impact expected value. As this experiment was designed to test consistency, not to maximise the power for parameter estimation, attempts at individual level parameter estimates are likely to include significant noise (see also Walasek, Mullett, & Stewart, 2021;Stewart, Canic, & Mullett, 2019). Therefore, to attain a generalised test of expected utility, a simplified utility function was used for all participants and outcomes, using a power-law transformation of outcome value with a fixed exponent of 0.5 based on the fitting of similar functions in cumulative prospect theory by Glöckner and Pachur (2012):"
+  },
+  {
+    "construct": "heuristic decision rules",
+    "normalized_construct": null,
+    "measured_by": "Hey (2001) gamble set",
+    "population": null,
+    "setting": "laboratory",
+    "statistic": "β = 0.022, t(154) = 6.51, p < .001, BF 10 > 10000",
+    "reliability": null,
+    "justification": "Heuristics were taken from Brandstätter, Gigerenzer, and Hertwig (2006), summarising several approaches to decision making offered in the existing literature. Not all of these heuristics can be applied to the current data set, however, as several of these rules depend solely on differences in outcomes which do not exist in the matched outcome gamble pairs of Hey (2001); we therefore restrict attention to only those rules able to predict preferences for at least a subset of these pairs."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "monetary gamble task",
+    "population": null,
+    "setting": "laboratory",
+    "statistic": "β = -1.96, z = 59.7, p < .001, BF 10 > 10000",
+    "reliability": null,
+    "justification": "As a final analysis, we examined whether the increase in consistency across the task was associated with any change in reaction times. A linear regression found reaction times fell across the experiment (β = -1.96, z = 59.7, p < .001, BF 10 > 10000), potentially suggesting that participants were indeed increasingly relying on simple decision rules as the task progressed, so allowing for faster decisions."
+  },
+  {
+    "construct": "decision strategies",
+    "normalized_construct": null,
+    "measured_by": "Hey (2001) gamble set",
+    "population": null,
+    "setting": "laboratory",
+    "statistic": "β = 0.022, t(154) = 6.51, p < .001, BF 10 > 10000",
+    "reliability": null,
+    "justification": "Choice content was assessed to determine whether the increase in consistency in this task was associated with any increased adherence to particular decision strategies that would result in more stable decisions. There are of course many existing models of such choices, creating an extensive set of potential decision rules that could be considered. While a full comparison of such models is outside of the scope of this paper, requiring more targeted methodologies (Jekel, Fiedler, & Glöckner, 2011), we here seek to provide an initial exploration of this question by examining some basic models based primarily on features of the gamble set."
+  }
+]

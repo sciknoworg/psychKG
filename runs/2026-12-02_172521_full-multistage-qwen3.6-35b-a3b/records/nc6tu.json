@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "motor sequence learning",
+    "normalized_construct": null,
+    "measured_by": "Serial Reaction Time Task (SRTT)",
+    "population": "adults (Mage ≈ 25.5 years)",
+    "setting": "online experiment on Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Motor sequence learning is well-studied using the Serial Reaction Time Task (SRTT)."
+  },
+  {
+    "construct": "choice preference formation",
+    "normalized_construct": null,
+    "measured_by": "Serial Reaction Time Task (SRTT)",
+    "population": "adults (Mage ≈ 25.5 years)",
+    "setting": "online experiment on Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, Experiment 2 showed motor sequence learning in the free-choice condition by repetitively letting participants make biased action-and stimulus-selections between binary options of a sequence, that also led to choice-preference formation across training."
+  }
+]

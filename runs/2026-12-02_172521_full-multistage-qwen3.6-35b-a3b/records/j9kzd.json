@@ -1,0 +1,182 @@
+[
+  {
+    "construct": "PAPM stage for COVID-19 booster vaccination",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To categorise participants by PAPM stage, participants were asked \"Which of the following best describes your thoughts about having a COVID-19 booster vaccine, once Public Health authorities recommend you have one?\" and were asked to select one of six options that represented Stages 2 to 6 (see Appendix A)."
+  },
+  {
+    "construct": "previous vaccine experience",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questions focused on individuals' overall experiences of receiving their first and second vaccine (5 items), the quality of the healthcare environment (6 items) and patient-provider connection (4 items) when they received their second COVID-19 vaccine (adapted from the HEAL short form items [28]), vaccine access (3 items), and the perceived benefits from COVID-"
+  },
+  {
+    "construct": "healthcare environment",
+    "normalized_construct": null,
+    "measured_by": "HEAL short form",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "the quality of the healthcare environment (6 items) and patient-provider connection (4 items) when they received their second COVID-19 vaccine (adapted from the HEAL short form items [28])"
+  },
+  {
+    "construct": "patient-provider connection",
+    "normalized_construct": null,
+    "measured_by": "HEAL short form",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "the quality of the healthcare environment (6 items) and patient-provider connection (4 items) when they received their second COVID-19 vaccine (adapted from the HEAL short form items [28])"
+  },
+  {
+    "construct": "vaccine access",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "vaccine access (3 items)"
+  },
+  {
+    "construct": "trust in Government",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "trust in Government (1 item; adapted from [30]);"
+  },
+  {
+    "construct": "fear of needles",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "and fear of needles (1 item; [13])."
+  },
+  {
+    "construct": "vaccine attitudes",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding the extended TPB, we captured vaccine attitudes (2 items), vaccine subjective norms (4 items), vaccine perceived control (1 item), and anticipated regret (3 items)."
+  },
+  {
+    "construct": "vaccine subjective norms",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding the extended TPB, we captured vaccine attitudes (2 items), vaccine subjective norms (4 items), vaccine perceived control (1 item), and anticipated regret (3 items)."
+  },
+  {
+    "construct": "vaccine perceived control",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding the extended TPB, we captured vaccine attitudes (2 items), vaccine subjective norms (4 items), vaccine perceived control (1 item), and anticipated regret (3 items)."
+  },
+  {
+    "construct": "anticipated regret",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding the extended TPB, we captured vaccine attitudes (2 items), vaccine subjective norms (4 items), vaccine perceived control (1 item), and anticipated regret (3 items)."
+  },
+  {
+    "construct": "perceived severity",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding the HBM, we captured perceived severity (1 item), perceived susceptibility (3 items), perceived benefits (6 items), and perceived vaccine safety (2 items)."
+  },
+  {
+    "construct": "perceived susceptibility",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding the HBM, we captured perceived severity (1 item), perceived susceptibility (3 items), perceived benefits (6 items), and perceived vaccine safety (2 items)."
+  },
+  {
+    "construct": "perceived benefits",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding the HBM, we captured perceived severity (1 item), perceived susceptibility (3 items), perceived benefits (6 items), and perceived vaccine safety (2 items)."
+  },
+  {
+    "construct": "perceived vaccine safety",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding the HBM, we captured perceived severity (1 item), perceived susceptibility (3 items), perceived benefits (6 items), and perceived vaccine safety (2 items)."
+  },
+  {
+    "construct": "knowledge about vaccine effectiveness",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Other factors deemed relevant included knowledge about vaccine effectiveness, vaccine safety, and transmissibility of COVID-19 post-vaccination (3 items) [29];"
+  },
+  {
+    "construct": "knowledge about vaccine safety",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Other factors deemed relevant included knowledge about vaccine effectiveness, vaccine safety, and transmissibility of COVID-19 post-vaccination (3 items) [29];"
+  },
+  {
+    "construct": "knowledge about transmissibility of COVID-19 post-vaccination",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "people over the age of 50 residing in England, UK",
+    "setting": "online, cross-sectional survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Other factors deemed relevant included knowledge about vaccine effectiveness, vaccine safety, and transmissibility of COVID-19 post-vaccination (3 items) [29];"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "attentional learning trap",
+    "normalized_construct": null,
+    "measured_by": "beehive decision-making game",
+    "population": "101 participants recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "average 1D score of .83, while those in the full-information condition had an average score of .75, CI = [.03, .14]",
+    "reliability": null,
+    "justification": "Figure 5: Participant behavior in the Experiment 1 beehive decision-making game. Panels show proportion of participants adopting the correct two-dimensional strategy or one of the one-dimensional learning traps in each of the 4 learning blocks and in the test phase."
+  },
+  {
+    "construct": "attentional learning trap",
+    "normalized_construct": null,
+    "measured_by": "job application decision-making game",
+    "population": "400 participants recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "average 1D score of .75, while contingent-information participants averaged .86, CI = [.04,.15]",
+    "reliability": null,
+    "justification": "Figure 9: Participant behavior in the Experiment 2 job application decision-making game. Panels show proportion of participants adopting the correct two-dimensional strategy or one of the one-dimensional learning traps in each of the 8 learning blocks and in the test phase."
+  },
+  {
+    "construct": "strategy use",
+    "normalized_construct": null,
+    "measured_by": "beehive decision-making game",
+    "population": "101 participants recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "Participants were coded as using a two-dimensional or one-dimensional strategy if at least 15/16 of their choices in a block were consistent with that strategy.",
+    "reliability": null,
+    "justification": "Participants were coded as using a two-dimensional or one-dimensional strategy if at least 15/16 of their choices in a block were consistent with that strategy."
+  },
+  {
+    "construct": "strategy use",
+    "normalized_construct": null,
+    "measured_by": "job application decision-making game",
+    "population": "400 participants recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "Participants were coded as using a two-dimensional or one-dimensional strategy if at least 15/16 of their choices in a block were consistent with that strategy.",
+    "reliability": null,
+    "justification": "Panels show proportion of participants adopting the correct two-dimensional strategy or one of the one-dimensional learning traps in each of the 8 learning blocks and in the test phase."
+  },
+  {
+    "construct": "belief accuracy",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "101 participants recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "Contingent-information participants on average estimated this percentage to be 37.6%... Full-information participants estimated the percentage to be 28.2%... The true proportion was 25%.",
+    "reliability": null,
+    "justification": "After the test phase, participants were informed of their total bonus, and were asked two final questions: \"About what percentage of beehives do you think contained dangerous bees?\" and \"Which features do you think were useful in deciding whether a bee variety was friendly or dangerous?\"."
+  }
+]

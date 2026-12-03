@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Verbal CRT",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .799 (.775, .824)",
+    "justification": "Participants completed ten items from the Verbal CRT (Sirota et al., 2021) in Polish in a random order using an online platform."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Numerical CRT",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .767 (.738, .797)",
+    "justification": "Participants completed a set of measures in a random order containing the eight-item version of Verbal CRT, Numerical CRT, as well as Belief Bias, Denominator Neglect, Time Preference, Rational-Experiential Inventory, and Superstition."
+  },
+  {
+    "construct": "belief bias",
+    "normalized_construct": null,
+    "measured_by": "Belief Bias",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .661 (.621, .701)",
+    "justification": "Belief Bias. We used six syllogisms translated from Sirota et al.'s study (2021)."
+  },
+  {
+    "construct": "denominator neglect",
+    "normalized_construct": null,
+    "measured_by": "Denominator Neglect",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .805 (.779, .830)",
+    "justification": "Denominator Neglect. We used five denominator neglect problems translated from Sirota et al.'s study (2021)."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "Risk Preference",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk Preference. We used eight risk preference problems translated from Sirota et al.'s study (2021)."
+  },
+  {
+    "construct": "time preference",
+    "normalized_construct": null,
+    "measured_by": "Time Preference",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .716 (.681, .752)",
+    "justification": "Time Preference. We used five items measuring time preference translated from Sirota et al.'s study (2021)."
+  },
+  {
+    "construct": "rational processing style",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI)",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .806 (.782, .829)",
+    "justification": "Rational-Experiential Inventory (REI). We used the twenty-four-item version of the Rational-Experiential Inventory (Ayal, Rusou, Zakay, & Hochman, 2015;Pacini & Epstein, 1999) translated by Sleboda and Sokolowska (2017)."
+  },
+  {
+    "construct": "experiential processing style",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI)",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .825 (.804, .846)",
+    "justification": "This inventory contains two main scales: Rational and Experiential. Higher scores indicated higher rational and experiential processing styles, respectively."
+  },
+  {
+    "construct": "superstition",
+    "normalized_construct": null,
+    "measured_by": "Superstition scale",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .896 (.883, .909)",
+    "justification": "Superstition. Because beliefs could be specific to culture, we decided to use a scale measuring superstition that was developed in Poland (Sosnowski & Wiech, 2006)."
+  },
+  {
+    "construct": "religious beliefs",
+    "normalized_construct": null,
+    "measured_by": "Religious Beliefs Scale",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Religious Beliefs Scale. Previous research demonstrated that cognitive reflection is also related to religious beliefs (Pennycook et al., 2017). In this study, we used a Polish translation of the Religious Beliefs Scale by Pennycook et al. (2017)."
+  },
+  {
+    "construct": "fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource (ICAR)",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .487 (.419, .554)",
+    "justification": "To measure fluid intelligence, we used four matrix reasoning items chosen from the International Cognitive Ability Resource (ICAR; Condon & Revelle, 2014)."
+  },
+  {
+    "construct": "statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test (BNT)",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .607 (.553, .660)",
+    "justification": "Statistical numeracy. We used the Berlin Numeracy Test (BNT; Cokely et al., 2012) as a measure of statistical numeracy."
+  },
+  {
+    "construct": "subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale (SNS)",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .836 (.817, .856)",
+    "justification": "Subjective numeracy. Subjective numeracy was measured by the 8-item Subjective Numeracy Scale (Fagerlin et al., 2007)."
+  },
+  {
+    "construct": "math anxiety",
+    "normalized_construct": null,
+    "measured_by": "Abbreviated Math Anxiety Scale (AMAS)",
+    "population": "Polish adults",
+    "setting": "online platform",
+    "statistic": null,
+    "reliability": "McDonald's ω = .910 (.899, .921)",
+    "justification": "Math anxiety. We used the Polish version of the Abbreviated Math Anxiety Scale (Cipora, Willmes, Szwarc, & Nuerk, 2018), containing nine items."
+  }
+]

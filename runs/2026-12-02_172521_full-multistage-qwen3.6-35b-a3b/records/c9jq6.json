@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "SMI RED-250 Mobile Eyetracking System",
+    "population": "undergraduate students",
+    "setting": "lab testing room",
+    "statistic": "t(181)=4.31, p<.001, d=0.64",
+    "reliability": null,
+    "justification": "The eye gaze of each participant was monitored throughout the experiment using the SMI eyetracker."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "BubbleView technique",
+    "population": "US-based population on Amazon Mechanical Turk (Mturk)",
+    "setting": "web browser",
+    "statistic": "t(333)=4.21, p<.001, d=0.46",
+    "reliability": null,
+    "justification": "The location of the cursor was tracked as a proxy for visual attention."
+  },
+  {
+    "construct": "memory recall",
+    "normalized_construct": null,
+    "measured_by": "surprise memory test",
+    "population": "undergraduate students",
+    "setting": "lab testing room",
+    "statistic": "F(1,55)=7.27, p=.009",
+    "reliability": null,
+    "justification": "Immediately after placing their order, participants were given a surprise memory test asking them to recall as many menu food items as possible."
+  },
+  {
+    "construct": "behavior",
+    "normalized_construct": null,
+    "measured_by": "discount request",
+    "population": "US-based population on Amazon Mechanical Turk (Mturk)",
+    "setting": "web browser",
+    "statistic": "X 2 (1)=13.10, p<.001, Cramer's V=.20",
+    "reliability": null,
+    "justification": "Significantly fewer participants in the scarcity condition (15.86%) requested the discount than did participants in the control condition (33.17%) [X 2 (1)=13.10, p<.001, Cramer's V=.20] (Figure 7)."
+  }
+]

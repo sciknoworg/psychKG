@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "intergenerational concern",
+    "normalized_construct": null,
+    "measured_by": "Moral Expansiveness Scale (MES)",
+    "population": "U.S. adults",
+    "setting": "Qualtrics survey hosted on Prolific",
+    "statistic": "M = 28.08, SD = 21.16",
+    "reliability": null,
+    "justification": "We used the Moral Expansiveness Scale (MES; Crimston et al., 2016) to examine ascriptions of moral concern/worth to the present generation and the subsequent 50 generations hence."
+  },
+  {
+    "construct": "moral concern",
+    "normalized_construct": null,
+    "measured_by": "Moral Expansiveness Scale (MES)",
+    "population": "U.S. adults",
+    "setting": "Qualtrics survey hosted on Prolific",
+    "statistic": "M = 28.08, SD = 21.16",
+    "reliability": null,
+    "justification": "We used the Moral Expansiveness Scale (MES; Crimston et al., 2016) to examine ascriptions of moral concern/worth to the present generation and the subsequent 50 generations hence."
+  },
+  {
+    "construct": "intergenerational concern",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "U.S. adults",
+    "setting": "Qualtrics survey hosted on Prolific",
+    "statistic": "M = 16.83, SD = 16.93",
+    "reliability": null,
+    "justification": "We also reasoned that intergenerational concern could be conceptualized as the degree to which respondents believe that future people should be represented in collective decisions-decisions that could have an impact on society. We captured this with a single item: \"How many future generations should we have in mind when we engage in collective decision making? Please enter the number of generations that you think is most appropriate. Keep in mind that this number reflects generations, such that each generation is the total number of people born over the next 25 years.\""
+  }
+]

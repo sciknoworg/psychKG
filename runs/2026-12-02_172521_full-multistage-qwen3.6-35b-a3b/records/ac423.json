@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "punishment sensitivity",
+    "normalized_construct": null,
+    "measured_by": "conditioned punishment task",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, in a sample spanning 24 countries, we used a conditioned punishment task to identify how individuals learn from and adapt to punishment."
+  },
+  {
+    "construct": "punishment learning",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates game",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our international OECD sample (N = 267; mean age = 32.17, SD = 10.74; n = 118 female, 143 male, 6 other) participated in an online game (\"Planets & Pirates\") designed to measure punishment learning and decision-making 4,5 ."
+  },
+  {
+    "construct": "causal inferences",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates game",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Causal inferences. Participants were asked how often interacting with a game element led to another game element (\"Never [0%]\" to \"Every time [100%]\"). Inferences per antecedent (R1, R2, Ship I, Ship II) were assayed on separate pages."
+  },
+  {
+    "construct": "action valuations",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates game",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Valuations. Participants were asked how they felt about game elements (\"Very negative\" to \"Very positive\"). Each game element (planets, ships, outcomes) was indicated with an icon and label."
+  },
+  {
+    "construct": "preference estimates",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates game",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Preference estimates. Participants were asked to reflect on the most recent block and estimate the proportion of their clicking across planets (\"100% Planet A/0% Planet B\" to \"0% Planet A/100% Planet B\"). Relevant planet icons were displayed at the two ends of the slider."
+  },
+  {
+    "construct": "preference endorsements",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates game",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Preference endorsements. Participants were asked to reflect on the optimal strategy for maximizing points in the preceding block (\"100% Planet A/0% Planet B\" to \"0% Planet A/100% Planet B\"). Relevant planet icons were displayed at the two ends of the slider."
+  },
+  {
+    "construct": "habit formation",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates game",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One possibility is that punishment insensitive behavior may arise from habit formation, where actions become automatic and disconnected from their consequences 23 . Two key characteristics of habits-automaticity and independence from goals-were assessed after each block."
+  },
+  {
+    "construct": "outcome valuations",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates game",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Valuations. Participants were asked how they felt about game elements (\"Very negative\" to \"Very positive\"). Each game element (planets, ships, outcomes) was indicated with an icon and label."
+  },
+  {
+    "construct": "cue-related learning",
+    "normalized_construct": null,
+    "measured_by": "Planets & Pirates game",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A third explanation is that individuals may fail to learn about environmental cues (e.g., the CS+ ship cue) that predict punishment and mediate the relationship between actions and point loss 25 . To investigate this, we measured how participants valued the ship cues (CSs) and their attribution of attacks to these cues."
+  },
+  {
+    "construct": "cognitive flexibility",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Flexibility Index (CFI)",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CFI is a measure of one's ability to think adaptively when encountering difficult situations 39 . The questionnaire consists of 20 items rated on a seven-point scale ranging from 1 (\"strongly disagree\") to 7 (\"strongly agree\")."
+  },
+  {
+    "construct": "habitual tendencies",
+    "normalized_construct": null,
+    "measured_by": "Habitual Tendency Questionnaire (HTQ)",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The HTQ assesses inclinations to enact repeated behaviour without conscious thought or effort 40 . The questionnaire contains 11 items rated on a seven-point scale ranging from 1 (\"strongly disagree\") to 7 (\"strongly agree\")."
+  },
+  {
+    "construct": "alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test (AUDIT)",
+    "population": "general population sample spanning 24 OECD countries",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "AUDIT. The AUDIT is a measure of alcohol consumption patterns over the past 12 months. It consists of 10 items rated on a five-point scale ranging from 0 to 4."
+  }
+]

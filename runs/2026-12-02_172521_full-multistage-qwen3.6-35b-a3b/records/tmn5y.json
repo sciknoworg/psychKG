@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "emotions",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We elicit those dimensions with the Self-Assessment Manikin (SAM). This is \"a non-verbal pictorial assessment technique that directly measures the valence, arousal, and dominance associated with a person's affective reaction to a wide variety of stimuli\" (Bradley and Lang, 1994)."
+  },
+  {
+    "construct": "valence",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We elicit those dimensions with the Self-Assessment Manikin (SAM). This is \"a non-verbal pictorial assessment technique that directly measures the valence, arousal, and dominance associated with a person's affective reaction to a wide variety of stimuli\" (Bradley and Lang, 1994)."
+  },
+  {
+    "construct": "arousal",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We elicit those dimensions with the Self-Assessment Manikin (SAM). This is \"a non-verbal pictorial assessment technique that directly measures the valence, arousal, and dominance associated with a person's affective reaction to a wide variety of stimuli\" (Bradley and Lang, 1994)."
+  },
+  {
+    "construct": "dominance",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We elicit those dimensions with the Self-Assessment Manikin (SAM). This is \"a non-verbal pictorial assessment technique that directly measures the valence, arousal, and dominance associated with a person's affective reaction to a wide variety of stimuli\" (Bradley and Lang, 1994)."
+  },
+  {
+    "construct": "economic values",
+    "normalized_construct": null,
+    "measured_by": "World Value Survey (WVS)",
+    "population": null,
+    "setting": "post-experimental questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "WVS A measure of economic values from the World Value Survey (Haerpfer et al., 2022), which contrasts collectivist and individualist attitudes."
+  },
+  {
+    "construct": "guilt and shame proneness",
+    "normalized_construct": null,
+    "measured_by": "GASP",
+    "population": null,
+    "setting": "post-experimental questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "GASP A measure of guilt and shame proneness (Cohen et al., 2011), which gives insights into how individuals differ in their emotional responses to situations involving moral or social transgressions."
+  },
+  {
+    "construct": "personality",
+    "normalized_construct": null,
+    "measured_by": "Big Five",
+    "population": null,
+    "setting": "post-experimental questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Big5 A short measure of personality along the Big Five in 15 questions (Rammstedt and John, 2007)."
+  },
+  {
+    "construct": "reactance",
+    "normalized_construct": null,
+    "measured_by": "HPRS",
+    "population": null,
+    "setting": "post-experimental questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "HPRS A measure of reactance, as a determinant of how feedback is received (Dillard and Shen, 2005). The scale assesses various aspects of psychological reactance, such as feelings of resistance, anger, and opposition to perceived threats to one's freedom."
+  }
+]

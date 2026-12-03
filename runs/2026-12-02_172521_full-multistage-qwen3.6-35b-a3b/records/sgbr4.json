@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory task",
+    "statistic": "Spearman ρ = 0.34, p < 0.01",
+    "reliability": null,
+    "justification": "The Par4 model results in four parameters estimated from the participants behavior: risk propensity (γ), prior belief (φ), learning rate (η), and inverse temperature (τ)."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory task",
+    "statistic": "There were no group differences in Learning Rate (η)",
+    "reliability": null,
+    "justification": "The Par4 model results in four parameters estimated from the participants behavior: risk propensity (γ), prior belief (φ), learning rate (η), and inverse temperature (τ)."
+  },
+  {
+    "construct": "prior belief of success",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory task",
+    "statistic": "Spearman ρ = -0.12, p = 0.35",
+    "reliability": null,
+    "justification": "The Par4 model results in four parameters estimated from the participants behavior: risk propensity (γ), prior belief (φ), learning rate (η), and inverse temperature (τ)."
+  },
+  {
+    "construct": "inverse temperature",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory task",
+    "statistic": "There were no group differences in Behavioral Consistency (τ)",
+    "reliability": null,
+    "justification": "The Par4 model results in four parameters estimated from the participants behavior: risk propensity (γ), prior belief (φ), learning rate (η), and inverse temperature (τ)."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory task",
+    "statistic": "Relative to CP, participants with SZ exhibited lower risk preferences (ρ) [0.0646 0.0549; M = 0.0292]",
+    "reliability": null,
+    "justification": "The EWMV model results in five computational parameters estimated from participants behavior: risk preference (ρ), prior belief (ψ), loss aversion (λ), learning rate (ξ), and inverse temperature(τ)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory task",
+    "statistic": "There were no group differences in loss aversion (λ) [-4.6255 0.0863; M = -2.1978]",
+    "reliability": null,
+    "justification": "The EWMV model results in five computational parameters estimated from participants behavior: risk preference (ρ), prior belief (ψ), loss aversion (λ), learning rate (ξ), and inverse temperature(τ)."
+  },
+  {
+    "construct": "perceived risk",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "self-report survey",
+    "statistic": "Spearman ρ = 0.47, p = 0.01",
+    "reliability": null,
+    "justification": "For each financial situation, participants indicated how risky they perceived the situation (i.e., Perceived Risk) and the benefits they would obtain from the situation (i.e., Expected Benefits) on a Likert scale from 1 (not at all risky/no benefits at all) to 7 (extremely risky/great benefits)."
+  },
+  {
+    "construct": "expected benefit",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "self-report survey",
+    "statistic": "β = 0.22, p = 0.23",
+    "reliability": null,
+    "justification": "For each financial situation, participants indicated how risky they perceived the situation (i.e., Perceived Risk) and the benefits they would obtain from the situation (i.e., Expected Benefits) on a Likert scale from 1 (not at all risky/no benefits at all) to 7 (extremely risky/great benefits)."
+  },
+  {
+    "construct": "defeatist beliefs",
+    "normalized_construct": null,
+    "measured_by": "Defeatist Performance Scale (DPS)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "self-report survey",
+    "statistic": "β = 0.07, p = 0.78",
+    "reliability": null,
+    "justification": "The Defeatist Performance Scale (DPS) is a 15-item measure of defeatist beliefs, or negative appraisals about one's ability to complete goal-directed tasks."
+  },
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence (WASI)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory assessment",
+    "statistic": "t=0.33, p=0.74",
+    "reliability": null,
+    "justification": "Intelligence (WASI) | 108.67 (10.64) | 109.50 (8.93) | t=0.33, p=0.74"
+  },
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "Letter-Number Sequencing (LNS)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory assessment",
+    "statistic": "t=1.30, p=0.20",
+    "reliability": null,
+    "justification": "To better understand what aspects of general intelligence (IQ) may be driving the relationship between IQ and risk propensity, we replicated model 2 using letter number sequencing (LNS) and digit symbol (DS)."
+  },
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "Digit Symbol (DS)",
+    "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+    "setting": "laboratory assessment",
+    "statistic": "t=3.25, p<0.01",
+    "reliability": null,
+    "justification": "To better understand what aspects of general intelligence (IQ) may be driving the relationship between IQ and risk propensity, we replicated model 2 using letter number sequencing (LNS) and digit symbol (DS)."
+  }
+]

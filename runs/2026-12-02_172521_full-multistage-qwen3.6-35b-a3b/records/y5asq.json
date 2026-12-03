@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "resting-state eyes-closed electroencephalography (EEG)",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This research aimed to use the Convolutional Neural Networks (CNN) to identify biomarkers in Children and Adolescents with Major Depressive Disorder (MDD) apart from age-matched healthy young individuals. To achieve this, resting-state eyes-closed electroencephalography (EEG) was pre-processed, and the analysis was performed based on frequency bands and Regions Of Interest (ROI)."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "Coherence",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.525, MCC: 0.399",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "Partial Coherence",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.584, MCC: 0.477",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "Partial Directed Coherence (PDC)",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.713, MCC: 0.646",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "full frequency Partial Directed Coherence (ffPDC)",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score of 0.790 and a Mathew Correlation Coefficient (MCC) of 0.745",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "PDC Factor",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.690, MCC: 0.619",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "generalized PDC (gPDC)",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.689, MCC: 0.617",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "Directed Transfer Function (DTF)",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.700, MCC: 0.631",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "full frequency DTF (ffDTF)",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.746, MCC: 0.687",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "direct DTF (dDTF)",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.715, MCC: 0.649",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  },
+  {
+    "construct": "Major Depressive Disorder (MDD)",
+    "normalized_construct": null,
+    "measured_by": "generalized DTF (gDTF)",
+    "population": "children and adolescents aged 5 to 21",
+    "setting": "resting-state eyes-closed EEG recording",
+    "statistic": "F1-Score: 0.715, MCC: 0.650",
+    "reliability": null,
+    "justification": "Using the fitted model, it was possible to compute several connectivity measures Figure 1. Channel location of 128 channels in the HBN dataset [15]: from MVARICA, the noise covariance matrix and the model coefficient were extracted to compute the Coherence [16], Partial Coherence [17], PDC [18], ffPDC [19], PDC factor [18], generalized PDC (gPDC) [20], DTF [21], full frequency DTF (ffDTF) [22], direct DTF (dDTF) [22], and generalized DTF (gDTF) [23] between all channels in both directions."
+  }
+]

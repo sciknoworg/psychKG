@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "exploration-exploitation dilemma",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "fMRI scanning sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we report results from an fMRI study in which we tested 20 human young adults in a probabilistic foraging task based on the visual search paradigm and recorded the task-related BOLD-signal."
+  },
+  {
+    "construct": "behavioral bias for exploration",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "fMRI scanning sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Considerable variation in participants' GUTs suggested that the participants differed in their behavioral tendency to either explore or exploit."
+  },
+  {
+    "construct": "giving-up times (GUTs)",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "fMRI scanning sessions",
+    "statistic": "r Pearson = -0.676",
+    "reliability": null,
+    "justification": "We were particularly interested in the participants' giving-up times (GUT). They are defined as the time since the last reward capture and leaving the current patch."
+  },
+  {
+    "construct": "residence times",
+    "normalized_construct": null,
+    "measured_by": "probabilistic foraging task based on the visual search paradigm",
+    "population": "20 native Germans",
+    "setting": "fMRI scanning sessions",
+    "statistic": "r pearson = -0.653",
+    "reliability": null,
+    "justification": "The same pattern of results we observed for the residence times (i.e, search times spent per display)."
+  }
+]

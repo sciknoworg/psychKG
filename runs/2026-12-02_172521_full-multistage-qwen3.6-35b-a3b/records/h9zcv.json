@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "dogmatism",
+    "normalized_construct": null,
+    "measured_by": "self-report measures of dogmatism",
+    "population": "Prolific Academic workers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the conclusion of the study, participants completed self-report measures of dogmatism 57 and personal need for structure 58 and reported their political ideology and basic demographic information."
+  },
+  {
+    "construct": "personal need for structure",
+    "normalized_construct": null,
+    "measured_by": "self-report measures of personal need for structure",
+    "population": "Prolific Academic workers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the conclusion of the study, participants completed self-report measures of dogmatism 57 and personal need for structure 58 and reported their political ideology and basic demographic information."
+  },
+  {
+    "construct": "polarization",
+    "normalized_construct": null,
+    "measured_by": "Kullback-Leibler Divergence [KLD]",
+    "population": "Prolific Academic workers",
+    "setting": "information sampling task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "• Polarization: Polarization is the extent of divergence between the distribution of the information collected and the true (expected) information distribution. We operationalize it as the Kullback-Liebler Divergence [KLD], which provides a measure of the overall difference between two probability distributions that we can use to compare observed and expected information distributions:"
+  },
+  {
+    "construct": "extremism",
+    "normalized_construct": null,
+    "measured_by": "variance ratio",
+    "population": "Prolific Academic workers",
+    "setting": "information sampling task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "• Extremism: The ratio of the variance of the observed sample to the variance of a representative sample of information from that trial -termed variance ratio for the purposes of this study. If the overall variance ratio in the condition (i.e., condition-level) is above 1, the information sampled in the condition will be deemed extreme."
+  },
+  {
+    "construct": "information search",
+    "normalized_construct": null,
+    "measured_by": "number of clicks",
+    "population": "Prolific Academic workers",
+    "setting": "information sampling task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of samples (the number of clicks on the \"draw another sample\" button in Figure 3) served as a simple and direct measure of how much information people chose to gather before making their choice or estimate."
+  }
+]

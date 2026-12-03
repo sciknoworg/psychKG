@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.7
+    },
+    "record": {
+      "construct": "willingness to pay for information",
+      "normalized_construct": null,
+      "measured_by": "Choice condition",
+      "population": null,
+      "setting": null,
+      "statistic": "29 percent",
+      "reliability": null,
+      "justification": "In the Choice condition, participants were given the option of finding out what differed between the images. Each participant received an envelope that revealed the difference inside; however, participants were told that by opening the envelope they would sacrifice a $0.50 bonus."
+    }
+  }
+]

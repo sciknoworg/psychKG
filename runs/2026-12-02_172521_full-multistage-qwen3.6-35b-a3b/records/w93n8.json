@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale",
+    "population": "247 participants (mean age 25.6, predominantly female, highly educated)",
+    "setting": "baseline survey and smartphone-based experience sampling mobile surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At baseline, participants completed the Intolerance of Uncertainty Scale (Freeston et al., 1994; German version by Gerlach et al., 2008)."
+  },
+  {
+    "construct": "Indecisiveness",
+    "normalized_construct": null,
+    "measured_by": "Indecisiveness Scale",
+    "population": "247 participants (mean age 25.6, predominantly female, highly educated)",
+    "setting": "baseline survey and smartphone-based experience sampling mobile surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trait indecisiveness was measured using the 15 item Indecisiveness Scale (Frost & Shows, 1993), the most common measure of indecisiveness (Rassin, 2007)."
+  },
+  {
+    "construct": "Safety behavior",
+    "normalized_construct": null,
+    "measured_by": "items representing criteria of problematic safety behavior",
+    "population": "247 participants (mean age 25.6, predominantly female, highly educated)",
+    "setting": "smartphone-based experience sampling mobile surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After providing this description, participants rated the described behavior on eight items representing criteria of problematic safety behavior on a scale from 1 (strongly disagree) to 5 (strongly agree)."
+  },
+  {
+    "construct": "Decisional uncertainty",
+    "normalized_construct": null,
+    "measured_by": "decisional uncertainty item",
+    "population": "247 participants (mean age 25.6, predominantly female, highly educated)",
+    "setting": "smartphone-based experience sampling mobile surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Further, we added an item directly assessing decisional uncertainty (\"To what extent do you feel uncertainty is/was involved in the decision?\"), answered on a scale from 1 (not at all) to 5 (very)."
+  },
+  {
+    "construct": "Decision importance",
+    "normalized_construct": null,
+    "measured_by": "Decision Importance item",
+    "population": "247 participants (mean age 25.6, predominantly female, highly educated)",
+    "setting": "smartphone-based experience sampling mobile surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on factor analysis (xxx [masked for peer review], 2021), five dimensions were identified, for example, Decision Importance (e.g., \"The decision has/had important consequences\") or Lack of Information (\"I lack/lacked information about the options\")."
+  }
+]

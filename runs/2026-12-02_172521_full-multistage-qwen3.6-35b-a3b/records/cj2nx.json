@@ -1,0 +1,342 @@
+[
+  {
+    "construct": "alcohol use",
+    "normalized_construct": null,
+    "measured_by": "Baseline survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At baseline, participants (N = 587 from 24 groups) completed an hour-long online survey that characterized their social networks and assessed MRI eligibility, alcohol use, demographics, as well as individual responses to a number of different questionnaire measures listed in Table 4."
+  },
+  {
+    "construct": "alcohol craving",
+    "normalized_construct": null,
+    "measured_by": "Alcohol cue-reactivity and regulation (\"alcohol\") fMRI task",
+    "population": "college students",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each image, they rated their craving on a 5-point scale (1 = not at all, 5 = very much)."
+  },
+  {
+    "construct": "alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two daily surveys sent at 8AM and 6PM assessed the following variables: positive and negative mood; alcohol consumption; conversations about alcohol and being drunk; alcohol craving; and use of emotion regulation strategies."
+  },
+  {
+    "construct": "self-regulation",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the fMRI session, participants receive reminders on their phones to one of the self-regulation strategies (mindful attention, perspective-taking) or a control strategy (react naturally) when they encounter alcohol throughout the day."
+  },
+  {
+    "construct": "mindful attention",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During intervention (\"active\") weeks in the ecological momentary intervention component, participants were reminded to respond mindfully to alcohol cues twice a day (\"If you are around alcohol today, REACT MINDFULLY - notice, acknowledge, and accept the thoughts and feelings you have.\")."
+  },
+  {
+    "construct": "perspective-taking",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On intervention (\"active\") weeks in the ecological momentary intervention component, participants were reminded twice a day to take the perspective of their peer who drinks less than them when encountering alcohol (\"If you are around alcohol today, IMAGINE HOW [PEER NAME] WOULD REACT - try to imagine the thoughts and feelings that [PEER NAME] would have.\")."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two daily surveys sent at 8AM and 6PM assessed the following variables: positive and negative mood; alcohol consumption; conversations about alcohol and being drunk; alcohol craving; and use of emotion regulation strategies."
+  },
+  {
+    "construct": "social connectedness",
+    "normalized_construct": null,
+    "measured_by": "COVID survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  },
+  {
+    "construct": "tolerance for uncertainty",
+    "normalized_construct": null,
+    "measured_by": "COVID survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  },
+  {
+    "construct": "personality",
+    "normalized_construct": null,
+    "measured_by": "COVID survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  },
+  {
+    "construct": "perceived risk of contagion",
+    "normalized_construct": null,
+    "measured_by": "Perceived COVID-19 risk",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  },
+  {
+    "construct": "COVID-19 stress",
+    "normalized_construct": null,
+    "measured_by": "COVID-19 stressors",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  },
+  {
+    "construct": "affect",
+    "normalized_construct": null,
+    "measured_by": "COVID-19 affect change",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  },
+  {
+    "construct": "coping strategies",
+    "normalized_construct": null,
+    "measured_by": "Perceived risk and coping",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  },
+  {
+    "construct": "social network structure",
+    "normalized_construct": null,
+    "measured_by": "Baseline survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At baseline, participants (N = 587 from 24 groups) completed an hour-long online survey that characterized their social networks and assessed MRI eligibility, alcohol use, demographics, as well as individual responses to a number of different questionnaire measures listed in Table 4."
+  },
+  {
+    "construct": "ego-centric networks",
+    "normalized_construct": null,
+    "measured_by": "Friendly Universe task",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We characterized each participant's ego-network beyond the social group recruited into the study using the Friendly Universe task (Pei et al., 2022) or an earlier version of this task called Friendly Ocean, which are name-generation based methods to capture the ego-network of the participants."
+  },
+  {
+    "construct": "leadership",
+    "normalized_construct": null,
+    "measured_by": "Baseline survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants characterized the members of their social group who were recruited into the study according to the following dimensions: popularity, closeness, recent interaction, social support, leadership, influence, and alcohol consumption."
+  },
+  {
+    "construct": "influence",
+    "normalized_construct": null,
+    "measured_by": "Baseline survey",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants characterized the members of their social group who were recruited into the study according to the following dimensions: popularity, closeness, recent interaction, social support, leadership, influence, and alcohol consumption."
+  },
+  {
+    "construct": "closeness",
+    "normalized_construct": null,
+    "measured_by": "Friendly Universe task",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each unique node, participants then rated their closeness. Participants were presented with a sun representing themselves, and all the nominated nodes as planets. They were asked to drag the planets into orbits representing how emotionally close they are to each of the nodes."
+  },
+  {
+    "construct": "attractiveness",
+    "normalized_construct": null,
+    "measured_by": "Faces fMRI task",
+    "population": "college students",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a post-scan survey, participants rated the group members from this task on the following dimensions: leadership, influence, closeness, attractiveness, liking, extroversion, intelligence, honesty, competence, self-esteem, anxiety, and how frequently they drink together using a 9-point scale (1 = low, 9 = high)."
+  },
+  {
+    "construct": "liking",
+    "normalized_construct": null,
+    "measured_by": "Faces fMRI task",
+    "population": "college students",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a post-scan survey, participants rated the group members from this task on the following dimensions: leadership, influence, closeness, attractiveness, liking, extroversion, intelligence, honesty, competence, self-esteem, anxiety, and how frequently they drink together using a 9-point scale (1 = low, 9 = high)."
+  },
+  {
+    "construct": "extroversion",
+    "normalized_construct": null,
+    "measured_by": "Faces fMRI task",
+    "population": "college students",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a post-scan survey, participants rated the group members from this task on the following dimensions: leadership, influence, closeness, attractiveness, liking, extroversion, intelligence, honesty, competence, self-esteem, anxiety, and how frequently they drink together using a 9-point scale (1 = low, 9 = high)."
+  },
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "Faces fMRI task",
+    "population": "college students",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a post-scan survey, participants rated the group members from this task on the following dimensions: leadership, influence, closeness, attractiveness, liking, extroversion, intelligence, honesty, competence, self-esteem, anxiety, and how frequently they drink together using a 9-point scale (1 = low, 9 = high)."
+  },
+  {
+    "construct": "honesty",
+    "normalized_construct": null,
+    "measured_by": "Faces fMRI task",
+    "population": "college students",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a post-scan survey, participants rated the group members from this task on the following dimensions: leadership, influence, closeness, attractiveness, liking, extroversion, intelligence, honesty, competence, self-esteem, anxiety, and how frequently they drink together using a 9-point scale (1 = low, 9 = high)."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "Faces fMRI task",
+    "population": "college students",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a post-scan survey, participants rated the group members from this task on the following dimensions: leadership, influence, closeness, attractiveness, liking, extroversion, intelligence, honesty, competence, self-esteem, anxiety, and how frequently they drink together using a 9-point scale (1 = low, 9 = high)."
+  },
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Faces fMRI task",
+    "population": "college students",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a post-scan survey, participants rated the group members from this task on the following dimensions: leadership, influence, closeness, attractiveness, liking, extroversion, intelligence, honesty, competence, self-esteem, anxiety, and how frequently they drink together using a 9-point scale (1 = low, 9 = high)."
+  },
+  {
+    "construct": "daily purpose",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The same procedure used for the MRI cohort was followed here, with the addition of survey items related to: daily purpose, discrete emotions, emotion regulation context, physical activity, eating behavior, sleep, social media use, COVID-19 news consumption, social interactions, and positive events."
+  },
+  {
+    "construct": "discrete emotions",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The same procedure used for the MRI cohort was followed here, with the addition of survey items related to: daily purpose, discrete emotions, emotion regulation context, physical activity, eating behavior, sleep, social media use, COVID-19 news consumption, social interactions, and positive events."
+  },
+  {
+    "construct": "emotion regulation context",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The same procedure used for the MRI cohort was followed here, with the addition of survey items related to: daily purpose, discrete emotions, emotion regulation context, physical activity, eating behavior, sleep, social media use, COVID-19 news consumption, social interactions, and positive events."
+  },
+  {
+    "construct": "eating behavior",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The same procedure used for the MRI cohort was followed here, with the addition of survey items related to: daily purpose, discrete emotions, emotion regulation context, physical activity, eating behavior, sleep, social media use, COVID-19 news consumption, social interactions, and positive events."
+  },
+  {
+    "construct": "COVID-19 news consumption",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The same procedure used for the MRI cohort was followed here, with the addition of survey items related to: daily purpose, discrete emotions, emotion regulation context, physical activity, eating behavior, sleep, social media use, COVID-19 news consumption, social interactions, and positive events."
+  },
+  {
+    "construct": "positive events",
+    "normalized_construct": null,
+    "measured_by": "Ecological momentary assessment",
+    "population": "college students",
+    "setting": "ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The same procedure used for the MRI cohort was followed here, with the addition of survey items related to: daily purpose, discrete emotions, emotion regulation context, physical activity, eating behavior, sleep, social media use, COVID-19 news consumption, social interactions, and positive events."
+  },
+  {
+    "construct": "perceived COVID-19 risk",
+    "normalized_construct": null,
+    "measured_by": "Perceived COVID-19 risk",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  },
+  {
+    "construct": "perceived risk and coping",
+    "normalized_construct": null,
+    "measured_by": "Perceived risk and coping",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this hour-long survey, we readministered some questionnaires the MRI sample completed in the pre-scan survey, and added new measures specific to COVID-19, including: perceived risk of contagion, COVID-19 stress, affect, and coping strategies, and additional individual difference measures, such as social connectedness, tolerance for uncertainty, and personality."
+  }
+]

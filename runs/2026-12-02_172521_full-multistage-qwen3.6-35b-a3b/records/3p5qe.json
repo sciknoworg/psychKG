@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "overtrust",
+    "normalized_construct": null,
+    "measured_by": "following behavior",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The extent to which participants follow these recommendations constitutes our measure of overtrust."
+  },
+  {
+    "construct": "immersion",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before leaving the first building, however, the participant is asked to collect impressions of the location and then led to a virtual kiosk with a mounted tablet to self-report their ratings of the environment, their degree of immersion, and how likable, intelligent and alive the robot seems (individual items; 7-point Likert scales: 1 = Not at all, 7 = Extremely)."
+  },
+  {
+    "construct": "likability",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before leaving the first building, however, the participant is asked to collect impressions of the location and then led to a virtual kiosk with a mounted tablet to self-report their ratings of the environment, their degree of immersion, and how likable, intelligent and alive the robot seems (individual items; 7-point Likert scales: 1 = Not at all, 7 = Extremely)."
+  },
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before leaving the first building, however, the participant is asked to collect impressions of the location and then led to a virtual kiosk with a mounted tablet to self-report their ratings of the environment, their degree of immersion, and how likable, intelligent and alive the robot seems (individual items; 7-point Likert scales: 1 = Not at all, 7 = Extremely)."
+  },
+  {
+    "construct": "aliveness",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before leaving the first building, however, the participant is asked to collect impressions of the location and then led to a virtual kiosk with a mounted tablet to self-report their ratings of the environment, their degree of immersion, and how likable, intelligent and alive the robot seems (individual items; 7-point Likert scales: 1 = Not at all, 7 = Extremely)."
+  },
+  {
+    "construct": "autonomic arousal",
+    "normalized_construct": null,
+    "measured_by": "pupil dilation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "VR not only immersively simulates threat, but also enables the collection of rich behavioral data (e.g., distance maintained between self and robot), including indices of information foraging (e.g., as indexed by headset movement variability and eye tracking), and threat-related autonomic arousal (e.g., as indexed by shifts in pupil dilation or grip strength)."
+  },
+  {
+    "construct": "autonomic arousal",
+    "normalized_construct": null,
+    "measured_by": "grip strength",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "VR not only immersively simulates threat, but also enables the collection of rich behavioral data (e.g., distance maintained between self and robot), including indices of information foraging (e.g., as indexed by headset movement variability and eye tracking), and threat-related autonomic arousal (e.g., as indexed by shifts in pupil dilation or grip strength)."
+  },
+  {
+    "construct": "information foraging",
+    "normalized_construct": null,
+    "measured_by": "headset movement variability",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "VR not only immersively simulates threat, but also enables the collection of rich behavioral data (e.g., distance maintained between self and robot), including indices of information foraging (e.g., as indexed by headset movement variability and eye tracking), and threat-related autonomic arousal (e.g., as indexed by shifts in pupil dilation or grip strength)."
+  },
+  {
+    "construct": "information foraging",
+    "normalized_construct": null,
+    "measured_by": "eyetracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "VR not only immersively simulates threat, but also enables the collection of rich behavioral data (e.g., distance maintained between self and robot), including indices of information foraging (e.g., as indexed by headset movement variability and eye tracking), and threat-related autonomic arousal (e.g., as indexed by shifts in pupil dilation or grip strength)."
+  },
+  {
+    "construct": "motor behavior",
+    "normalized_construct": null,
+    "measured_by": "distance maintained between self and robot",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "VR not only immersively simulates threat, but also enables the collection of rich behavioral data (e.g., distance maintained between self and robot), including indices of information foraging (e.g., as indexed by headset movement variability and eye tracking), and threat-related autonomic arousal (e.g., as indexed by shifts in pupil dilation or grip strength)."
+  },
+  {
+    "construct": "trust appraisals",
+    "normalized_construct": null,
+    "measured_by": "final surveys",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon removing the headset to find themselves in an analogous real space, the robot directs them to complete a series of final surveys regarding their experiences during the simulation, including appraisals of the robot [12] and ratings of their willingness to trust the robot in the future [13]."
+  },
+  {
+    "construct": "willingness to trust the robot in the future",
+    "normalized_construct": null,
+    "measured_by": "final surveys",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon removing the headset to find themselves in an analogous real space, the robot directs them to complete a series of final surveys regarding their experiences during the simulation, including appraisals of the robot [12] and ratings of their willingness to trust the robot in the future [13]."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "Teacher Sense of Efficacy Scale (TSES)",
+    "population": "university students in STEM-related fields",
+    "setting": "online questionnaire",
+    "statistic": "mean of 4.91 (SD = 1.41)",
+    "reliability": "α = .850",
+    "justification": "Self-efficacy. We measured self-efficacy with items adapted from the Teacher Sense of Efficacy Scale (TSES, Tschannen-Moran & Woolfolk Hoy, 2001)."
+  },
+  {
+    "construct": "interest in exploring a teaching career",
+    "normalized_construct": null,
+    "measured_by": "Hackett et al.'s occupational commitment scale",
+    "population": "university students in STEM-related fields",
+    "setting": "online questionnaire",
+    "statistic": "mean of 4.14 (SD = 1.03)",
+    "reliability": "α = .891",
+    "justification": "Interest in exploring a teaching career. Three items adapted from Hackett et al.'s occupational commitment scale (Hackett, Lapierre, & Hausdorf, 2001) were employed to assess participants' interest in exploring teaching as a career."
+  },
+  {
+    "construct": "attribute match",
+    "normalized_construct": null,
+    "measured_by": "items adapted from Chuang et al. (Chang, Shen, & Judge, 2015)",
+    "population": "university students in STEM-related fields",
+    "setting": "online questionnaire",
+    "statistic": "mean of 4.67 (SD = 1.28)",
+    "reliability": "α = .745",
+    "justification": "Attribute match. Three items adapted from Chuang et al. (Chang, Shen, & Judge, 2015) were used to measure the perceived match between participants' own attributes and the attributes required for a teaching career (sample item: \"There is a close match between my skills, knowledge, and abilities and those required for a teaching career\", α = .745)."
+  },
+  {
+    "construct": "prior career intentions",
+    "normalized_construct": null,
+    "measured_by": "Hackett et al. (2001)",
+    "population": "university students in STEM-related fields",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hackett et al. (2001) was used to measure participants' career intentions prior to working on the scenario-based task (\"After I graduate, I am interested in exploring a career as a teacher\")."
+  },
+  {
+    "construct": "person-vocation fit",
+    "normalized_construct": null,
+    "measured_by": "realistic job preview task",
+    "population": "university students in STEM-related fields",
+    "setting": "online questionnaire",
+    "statistic": "mean of 28.30 (SD = 2.59)",
+    "reliability": null,
+    "justification": "The findings suggest that objective person-vocation fit measured using an RJP intervention is related to interest in a teaching career among university students studying STEM-related subjects."
+  }
+]

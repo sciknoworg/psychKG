@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "students",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' subjective valuation of each snack was assessed on a continuous rating scale (Figure 1)."
+  },
+  {
+    "construct": "memory bias",
+    "normalized_construct": null,
+    "measured_by": "remember-and-decide task",
+    "population": "students",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the remember-and-decide task, there are three types of trials, based on the number of snacks remembered (i.e., both remembered; both forgotten; one remembered, one forgotten). For this study, only the last trial type was of interest, as the memory bias (i.e., the tendency to prefer remembered over forgotten options) can only be tested with these kinds of trials."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "remember-and-decide task",
+    "population": "students",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we compared the different qualitative predictions of these models with the actual RT data from a comparatively large sample of participants which performed the remember-and-decide task (Mechera-Ostrovsky & Gluth, 2018)."
+  },
+  {
+    "construct": "choices",
+    "normalized_construct": null,
+    "measured_by": "remember-and-decide task",
+    "population": "students",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the crucial decision period, the six squares were presented again and, in each trial, two squares were highlighted. Participants picked one of the two snacks hidden behind the empty squares."
+  },
+  {
+    "construct": "memory strength",
+    "normalized_construct": null,
+    "measured_by": "remember-and-decide task",
+    "population": "students",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During recall, the snack-location associations were probed to assess memory strength for each snack location."
+  }
+]

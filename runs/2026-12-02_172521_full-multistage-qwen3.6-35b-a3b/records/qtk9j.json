@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row",
+    "population": "1,234,844 unique users",
+    "setting": "mobile app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this, we used human response times as an indirect measure as is standard in the study of human planning [38]."
+  },
+  {
+    "construct": "planning",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row",
+    "population": "1,234,844 unique users",
+    "setting": "mobile app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In previous work, we developed a cognitive model of human planning that provided evidence that people think multiple steps ahead while playing 4-in-a-row [3]."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row",
+    "population": "1,234,844 unique users",
+    "setting": "mobile app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because the model fitting process is computationally taxing, we fit the model to human choices in a sample of 100 pseudo-randomly selected users."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "response accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each trial of this task included a description of an individual and a twoalternative forced choice for the classification of that individual."
+  },
+  {
+    "construct": "confidence calibration",
+    "normalized_construct": null,
+    "measured_by": "Likert scale of 1 to 5",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After making a decision, participants then entered their confidence in that choice, on a Likert scale of 1 (No Confidence) to 5 (Full Confidence)."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each trial of this task included a description of an individual and a twoalternative forced choice for the classification of that individual."
+  },
+  {
+    "construct": "risk literacy",
+    "normalized_construct": null,
+    "measured_by": "questionnaires",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They provided informed consent, viewed a series of instructional screens with examples, completed 8 practice trials, followed by 40 test trials, and a brief series of questionnaires (demographics, self-reported strategies, subjective usability, subjective task difficulty, task understanding, and an assessment of risk literacy (Cokely et al., 2012), see supplementary material)."
+  },
+  {
+    "construct": "subjective usability",
+    "normalized_construct": null,
+    "measured_by": "questionnaires",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They provided informed consent, viewed a series of instructional screens with examples, completed 8 practice trials, followed by 40 test trials, and a brief series of questionnaires (demographics, self-reported strategies, subjective usability, subjective task difficulty, task understanding, and an assessment of risk literacy (Cokely et al., 2012), see supplementary material)."
+  },
+  {
+    "construct": "subjective task difficulty",
+    "normalized_construct": null,
+    "measured_by": "questionnaires",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They provided informed consent, viewed a series of instructional screens with examples, completed 8 practice trials, followed by 40 test trials, and a brief series of questionnaires (demographics, self-reported strategies, subjective usability, subjective task difficulty, task understanding, and an assessment of risk literacy (Cokely et al., 2012), see supplementary material)."
+  },
+  {
+    "construct": "task understanding",
+    "normalized_construct": null,
+    "measured_by": "questionnaires",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They provided informed consent, viewed a series of instructional screens with examples, completed 8 practice trials, followed by 40 test trials, and a brief series of questionnaires (demographics, self-reported strategies, subjective usability, subjective task difficulty, task understanding, and an assessment of risk literacy (Cokely et al., 2012), see supplementary material)."
+  }
+]

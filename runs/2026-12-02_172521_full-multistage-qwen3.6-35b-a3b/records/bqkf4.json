@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "simple categorisation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the first task, we chose the categorisation task by Adler and Ma (2018), which showed evidence for non-Bayesian decision making and confidence reports."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "collinearity judgements",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we chose a study on colinearity judgements by Zhou et al. (2019), which again showed a slight preference for non-Bayesian decision making and emphasised the necessity to include decision noise and lapse rates."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "visual search task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Third, we chose a visual search task from Calder-Travis and Ma (2020), to collect more information on how information is pooled from multiple items in a single stimulus."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "outlier classification task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fourth, we chose an outlier classification task by Shen and Ma (2016), which provided strong evidence in favour of Bayesian inference and especially for near optimal integration over target locations."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "working memory change detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we chose a working memory change detection task by Yoo et al. (2021), which showed evidence in favour of Bayesian decision making."
+  }
+]

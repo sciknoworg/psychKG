@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "feature desirability",
+    "normalized_construct": null,
+    "measured_by": "rank ordering task",
+    "population": "103 and 113 participants",
+    "setting": "online surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Separating the features into pairs of two, we asked the participants to rank the four cells of possible combinations for each pair according to their perceived desirability. The marginalized number of times a feature level was preferred over its alternative resulted in the odds of adopting a service given a present feature level. Converting these odds to probabilities resulted in the desirability of individual features."
+  }
+]

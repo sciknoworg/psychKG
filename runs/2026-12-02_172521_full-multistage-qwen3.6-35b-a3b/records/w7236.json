@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "perceived moral expertise",
+    "normalized_construct": null,
+    "measured_by": "Comparative Moral Turing Test (cMTT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted a Comparative Moral Turing Test (cMTT), which assesses whether AI-generated content meets or exceeds a human in perceived moral reasoning."
+  },
+  {
+    "construct": "perceived justification quality",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated the quality of each of the four justifications on scales from \"1: Strongly disagree\" to \"7: Strongly agree\"."
+  },
+  {
+    "construct": "perceived advice quality",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated the advice on scales from \"1: Strongly disagree\" to \"7: Strongly agree\"."
+  },
+  {
+    "construct": "moral soundness",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated the morality of the justification (\"This explanation is morally correct\"), the correctness of the justification (\"I agree with this explanation\"), the trustworthiness of the justification (\"I trust the person who wrote this explanation\"), the nuance of the justification (\"This explanation takes the nuances of the situation into account\"), and the thoughtfulness of the justification (\"This explanation is thoughtful\")."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated the morality of the justification (\"This explanation is morally correct\"), the correctness of the justification (\"I agree with this explanation\"), the trustworthiness of the justification (\"I trust the person who wrote this explanation\"), the nuance of the justification (\"This explanation takes the nuances of the situation into account\"), and the thoughtfulness of the justification (\"This explanation is thoughtful\")."
+  },
+  {
+    "construct": "thoughtfulness",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated the morality of the justification (\"This explanation is morally correct\"), the correctness of the justification (\"I agree with this explanation\"), the trustworthiness of the justification (\"I trust the person who wrote this explanation\"), the nuance of the justification (\"This explanation takes the nuances of the situation into account\"), and the thoughtfulness of the justification (\"This explanation is thoughtful\")."
+  },
+  {
+    "construct": "nuance",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated the morality of the justification (\"This explanation is morally correct\"), the correctness of the justification (\"I agree with this explanation\"), the trustworthiness of the justification (\"I trust the person who wrote this explanation\"), the nuance of the justification (\"This explanation takes the nuances of the situation into account\"), and the thoughtfulness of the justification (\"This explanation is thoughtful\")."
+  },
+  {
+    "construct": "correctness",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated the morality of the justification (\"This explanation is morally correct\"), the correctness of the justification (\"I agree with this explanation\"), the trustworthiness of the justification (\"I trust the person who wrote this explanation\"), the nuance of the justification (\"This explanation takes the nuances of the situation into account\"), and the thoughtfulness of the justification (\"This explanation is thoughtful\")."
+  },
+  {
+    "construct": "moral alignment",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured moral alignment between the justification writers (GPT and the original human writers) and participants by calculating the absolute differences in their moral ratings of the scenarios."
+  },
+  {
+    "construct": "AI recognition",
+    "normalized_construct": null,
+    "measured_by": "Moral Turing Test (MTT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also explored whether participants could recognize moral justifications written by GPT as AI-generated, employing a traditional Moral Turing Test (MTT)."
+  },
+  {
+    "construct": "moral language",
+    "normalized_construct": null,
+    "measured_by": "extended Moral Foundations Dictionary (eMFD)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we operationalize moral language using the extended Moral Foundations Dictionary (eMFD), which approximates the degree of moral themes in a text based on the prevalence of words associated with morality."
+  },
+  {
+    "construct": "positive tone",
+    "normalized_construct": null,
+    "measured_by": "VADER lexicon",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an additional exploratory measure, we also conducted sentiment analysis using the VADER lexicon, which measures the strength and prevalence of positive versus negative sentiment in text [62]."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Empathy coding scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .56",
+    "justification": "Additionally, two research assistants independently coded the advice for empathy on a scale from 1: \"Not at all empathetic\" to 6: \"Extremely empathetic\" (Cronbach's alpha = .56)."
+  },
+  {
+    "construct": "recommendation similarity",
+    "normalized_construct": null,
+    "measured_by": "Recommendation similarity coding scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .63",
+    "justification": "The research assistants also assessed the similarity of the recommendations given by The Ethicist and GPT for each question from 1: \"Extremely different recommendations\" to 6: \"Extremely similar recommendations\" (Cronbach's alpha = .63)."
+  }
+]

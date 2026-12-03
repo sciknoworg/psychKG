@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risky choice behaviour",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "40 participants (mean age 27.2)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our experiment, 40 participants made repeated decisions between three all-or-nothing gambles, each described by a probability p to win an outcome m and nothing otherwise (Fig. 1a)."
+  },
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "40 participants (mean age 27.2)",
+    "setting": "laboratory task",
+    "statistic": "mean RST = 0.56, HDI 95 = [0.51, 0.60]",
+    "reliability": null,
+    "justification": "We replicate the attraction and compromise effects in a task where participants made repeated choices in a multi-alternative, multi-attribute setting involving risky gambles."
+  },
+  {
+    "construct": "context effects",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "40 participants (mean age 27.2)",
+    "setting": "laboratory task",
+    "statistic": "r = 0.24, HDI 95 = [-0.05, 0.51]",
+    "reliability": null,
+    "justification": "Our task induced a set of context effects across the group, with substantial variability between individuals, providing a complex testing scenario to compare gaze-dependent accumulation models with competing theoretical accounts."
+  }
+]

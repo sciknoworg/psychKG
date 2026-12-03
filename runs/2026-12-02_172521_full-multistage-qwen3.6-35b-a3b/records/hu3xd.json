@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "gaze behavior",
+    "normalized_construct": null,
+    "measured_by": "Pupil Core eye trackers",
+    "population": "60 adult right-handed participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye-trackers (Pupil Core eye trackers from Pupil Labs) were attached to the participants similar to wearing a regular eyeglass."
+  },
+  {
+    "construct": "hand movement patterns",
+    "normalized_construct": null,
+    "measured_by": "multi-camera tracking system",
+    "population": "60 adult right-handed participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded touching and untouching events using the touch sensors (switches in the gloves), hand movement patterns using a multi-camera system (see below) as well as eye-movements of both participants simultaneously."
+  },
+  {
+    "construct": "predictive, planning-related behavior",
+    "normalized_construct": null,
+    "measured_by": "Action-Counteraction (ACA) game",
+    "population": "60 adult right-handed participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this study, we designed a paradigm consisting in an Action-Counteraction (ACA) game."
+  },
+  {
+    "construct": "decision-making and planning characteristics",
+    "normalized_construct": null,
+    "measured_by": "Action-Counteraction (ACA) game",
+    "population": "60 adult right-handed participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This clearly indicates different decision-making and planning characteristics for Leader as compared to Follower, which happen not only for own plan but also for potential action plans by the other shining a light on the complex cognitive processes that exist in daily human-human interaction."
+  },
+  {
+    "construct": "cognitive processes",
+    "normalized_construct": null,
+    "measured_by": "Action-Counteraction (ACA) game",
+    "population": "60 adult right-handed participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In sum, this study highlights distinct decision-making and planning traits in Leaders compared to Followers, in a complex time-continuous scenario not only in their own plans but also in anticipating potential actions of others, shedding light on the intricate cognitive processes involved in daily human interactions."
+  }
+]

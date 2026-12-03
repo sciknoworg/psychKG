@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.6
+    },
+    "record": {
+      "construct": "source accuracy",
+      "normalized_construct": null,
+      "measured_by": "source judgment phase",
+      "population": "MTurk online and in-laboratory adults",
+      "setting": "online and in-laboratory",
+      "statistic": null,
+      "reliability": null,
+      "justification": "This model included fixed effects parameters for standardized familiarity and source confidence ratings, as well as the standardized probability of reward associated with the source location that participants chose during the source judgment phase of the trial (i.e., the 'subjective probability of reward'). We also included the three-way interaction between source accuracy, source confidence and subjective probability of reward, and all two-way interactions between these variables."
+    }
+  }
+]

@@ -1,24 +1,39 @@
-Extract structured records from the psychology research article below. The records will build a knowledge graph that links psychological constructs to the instruments used to measure them.
+<Task-Description>
+You are given the text of a psychology research article (in <Article> below; tables and figure captions are included as "## [Table]" blocks). Extract one record for every psychological construct that THIS study measured with an identifiable instrument, scale, questionnaire, task or procedure. The records build a knowledge graph that links constructs to the instruments used to measure them. Ignore constructs and instruments that are only mentioned as related work or cited from other studies. Return one entry per construct–instrument pair in a "records" array.
+</Task-Description>
 
-Create one record for every construct that THIS study measured with an identifiable instrument, scale, questionnaire, task or procedure. If one construct was measured with two instruments, create two records. Do not create records for instruments that are only cited from other studies.
+<Required-Fields>
+Extract these for every record. A record that lacks any of them is discarded.
+$required_fields
+</Required-Fields>
 
-Fields of each record:
-$field_spec
+<Conditional-Fields>
+Extract these ONLY when the article explicitly states them for this measurement. If not stated, use null. Do NOT guess, and do not infer values from other studies or prior knowledge.
+$conditional_fields
+</Conditional-Fields>
 
-Rules:
-- `construct` and `measured_by` are short noun phrases usable as knowledge-graph entities, not sentences.
-- List each construct–instrument pair only ONCE, even if the article mentions it several times. Choose the clearest justification for it. Never repeat a record.
-- Use null for any optional field the article does not report. Never invent values.
-- `statistic` and `reliability` are copied exactly as written in the article (numbers and symbols included).
-- `justification` must be copied VERBATIM from the article: 1-3 consecutive sentences, no paraphrasing, no merging of text from different places. Records whose justification cannot be found word for word in the article are discarded.
-- If the article measures no psychological construct, return {"records": []}.
+<Critical-Rules>
+1. OWN STUDY ONLY: Extract only measurements carried out in THIS study (usually described in the Method, Measures, Materials or Participants sections). Instruments named only in the introduction or discussion, or cited from other studies, are not records.
+2. ONE RECORD PER PAIR: If one construct was measured with two instruments, create two records. If one instrument measured several constructs (e.g. subscales), create one record per construct.
+3. NO DUPLICATES: List each construct–instrument pair only ONCE, even if the article mentions it several times. Choose the clearest justification for it. Never repeat a record.
+4. ENTITY NAMES: construct and measured_by are short noun phrases usable as knowledge-graph nodes, not sentences. Keep official instrument names and abbreviations as written in the article (e.g. "Rosenberg Self-Esteem Scale (RSES)").
+5. VERBATIM VALUES: statistic and reliability are copied exactly as written in the article, numbers and symbols included (e.g. "α = .88", "r(212) = .34, p < .001").
+6. JUSTIFICATION: justification must be copied VERBATIM from the article: 1-3 consecutive sentences, no paraphrasing, no shortening inside a sentence, no merging of text from different places. Records whose justification cannot be found word for word in the article are discarded.
+7. TABLES: Tables may be used as the source of statistic and reliability values; prefer exact values from table cells.
+8. NO MEASUREMENT: If the article measures no psychological construct (e.g. a review, theory or simulation paper), return {"records": []}.
+</Critical-Rules>
 
-Answer with only a JSON object in exactly this format:
+<Default>
+Create a record only when both the construct and the instrument are identifiable in the article. For conditional fields, always prefer null over guessing when the article does not state the value.
+</Default>
+
+<Response-Format>
+Return JSON only, no prose, in exactly this format:
 $output_example
+</Response-Format>
 
-Article title: $title
+<Article-Title>$title</Article-Title>
 
-Article:
-<<<
+<Article>
 $paper_text
->>>
+</Article>

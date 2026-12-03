@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Relative private optimism",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "representative sample of 1145 Americans",
+    "setting": "online questionnaire",
+    "statistic": "M=2.80, SD=0.88, t(1144)=1805.51, p<0.001",
+    "reliability": null,
+    "justification": "Relative Private Optimism. Participants were asked to indicate: \"Relative to others of your age and gender do you think you are less/more likely to get COVID-19?\" on a scale from 1 (much less likely) to 5 (much more likely)."
+  },
+  {
+    "construct": "Public pessimism",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "representative sample of 1145 Americans",
+    "setting": "online questionnaire",
+    "statistic": "M=74.48, SD=20.08, t(1144)=41.25, p<0.001",
+    "reliability": null,
+    "justification": "Public Pessimism. Participants were asked to indicate: \"Do you think COVID-19 presents a real danger to the health of the human population?\" using continuous visual analogue scale from 0 (not really) to 100 (extreme danger)."
+  },
+  {
+    "construct": "Happiness",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "representative sample of 1145 Americans",
+    "setting": "online questionnaire",
+    "statistic": "M=48.28, SD=24.60, t(1144)=2.37, p<0.018",
+    "reliability": null,
+    "justification": "Happiness. Participants were asked two question to assess their happiness: (i)\"Taken all together, how happy are you with your life these days? Mark your rating relative to the least and most happy time of your life.\" Participants were asked to respond on a continuous visual analogue scale ranging from 0 (least happy time of your life) to 100 (most happy time of your life)."
+  },
+  {
+    "construct": "Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "representative sample of 1145 Americans",
+    "setting": "online questionnaire",
+    "statistic": "M=46.67,SD=15.57",
+    "reliability": null,
+    "justification": "Anxiety. We assessed general anxiety using the short version of the State-Trait Anxiety Inventory (STAI, Marteau & Bekker, 1992)."
+  },
+  {
+    "construct": "Behavioral compliance",
+    "normalized_construct": null,
+    "measured_by": "compliance measures",
+    "population": "representative sample of 1145 Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Compliance measures. Participants rated on a continuous visual analogue scale ranging from 0 (none at all) to 100 (a lot): a) \"How much effort do you make to wash your hands regularly?\"; b) \"How much effort do you make to socially distance yourself from others?\"; c) \"How much effort do you make to avoid touching your face?\", as well on a continuous visual analogue scale ranging from 0 (zero) to 100 (many times) d) \"In the past week how many times have you been to another person's house ?\"; e) How many days this week have you been closer than 1 meter to another person (except those you live with)?\". Items d) and e) were reverse coded to compute a mean score of compliance."
+  },
+  {
+    "construct": "Sense of agency",
+    "normalized_construct": null,
+    "measured_by": "Sense of Control Scale",
+    "population": "representative sample of 1145 Americans",
+    "setting": "online questionnaire",
+    "statistic": "M=24.32,SD=6.79",
+    "reliability": null,
+    "justification": "To examine if private optimism was related to people's sense of agency over their own life we asked subjects to complete the Sense of Control Scale (Lachman & Weaver, 1998), which examines people's sense of mastery and perceived constraints."
+  },
+  {
+    "construct": "Trait optimism",
+    "normalized_construct": null,
+    "measured_by": "Life Orientation Optimism Test (LOT-R)",
+    "population": "representative sample of 1145 Americans",
+    "setting": "online questionnaire",
+    "statistic": "r(1143)=0.138, p<0.001",
+    "reliability": null,
+    "justification": "LOT-R. Participants also completed the Life Orientation Optimism Test (LOT-R, Molina et al., 2013) that measures trait optimism."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task (CCT)",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": "Est. = 0.11, SE = 0.03, p < .001",
+    "reliability": null,
+    "justification": "To assess risky decision-making, a modified version of the Columbia Card Task (CCT, Figner et al., 2009) was employed in E-Prime 3.0 software (Psychology Software Tools, 2016) based on Murphy (2019)."
+  },
+  {
+    "construct": "emotional responses",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin Task (SAM)",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess emotional responses to the social manipulations used in this study, the Self-Assessment Manikin (SAM, Bradley & Lang, 1994) was employed at multiple time points."
+  },
+  {
+    "construct": "arousal",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin Task (SAM)",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This scale employs a 9-point singleitem format to measure three distinct emotional dimensions: arousal, valence, and control/dominance."
+  },
+  {
+    "construct": "valence",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin Task (SAM)",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This scale employs a 9-point singleitem format to measure three distinct emotional dimensions: arousal, valence, and control/dominance."
+  },
+  {
+    "construct": "control/dominance",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin Task (SAM)",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This scale employs a 9-point singleitem format to measure three distinct emotional dimensions: arousal, valence, and control/dominance."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "Need Threat Questionnaire (NTQ)",
+    "population": "adolescents (11-19 years)",
+    "setting": "questionnaire",
+    "statistic": "Est. = -0.39 --1.05; p's = .022 -< .001",
+    "reliability": null,
+    "justification": "Items that asked about general emotions were summed to a \"Mood\" index with higher values signifying a better mood and questions that inquired about a sense of belonging to a \"Belonging\" index with higher values indicating a stronger feeling of belonging to the peer group."
+  },
+  {
+    "construct": "belonging",
+    "normalized_construct": null,
+    "measured_by": "Need Threat Questionnaire (NTQ)",
+    "population": "adolescents (11-19 years)",
+    "setting": "questionnaire",
+    "statistic": "Est. = -0.39 --1.05; p's = .022 -< .001",
+    "reliability": null,
+    "justification": "Items that asked about general emotions were summed to a \"Mood\" index with higher values signifying a better mood and questions that inquired about a sense of belonging to a \"Belonging\" index with higher values indicating a stronger feeling of belonging to the peer group."
+  },
+  {
+    "construct": "subjective estimation of the percentage of balls received",
+    "normalized_construct": null,
+    "measured_by": "Cyberball paradigm",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": "13.87 % (SE = 1.42) in exclusion condition versus 27.03 % (SE = 1.42) in inclusion condition",
+    "reliability": null,
+    "justification": "Furthermore, one component of the NTQ inquired about the participants' subjective estimation of the percentage of balls they received during the Cyberball paradigm, which was designed to assess whether they actively sensed social exclusion."
+  },
+  {
+    "construct": "sensitivity to gain amounts",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task (CCT)",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": "Est. = -0.08, SE = 0.01, p < .001",
+    "reliability": null,
+    "justification": "This allows researchers to study how individuals adapt their risk-taking to different aspects of the situation, such as varying amounts of gain, loss, and probability of loss, which are fully provided for each series of choices."
+  },
+  {
+    "construct": "sensitivity to loss amounts",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task (CCT)",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": "Est. = 0.11, SE = 0.01, p < .001",
+    "reliability": null,
+    "justification": "This allows researchers to study how individuals adapt their risk-taking to different aspects of the situation, such as varying amounts of gain, loss, and probability of loss, which are fully provided for each series of choices."
+  },
+  {
+    "construct": "sensitivity to loss probabilities",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task (CCT)",
+    "population": "adolescents (11-19 years)",
+    "setting": "computer-based setups",
+    "statistic": "Est. = 0.21, SE = 0.02, p < .001",
+    "reliability": null,
+    "justification": "This allows researchers to study how individuals adapt their risk-taking to different aspects of the situation, such as varying amounts of gain, loss, and probability of loss, which are fully provided for each series of choices."
+  }
+]

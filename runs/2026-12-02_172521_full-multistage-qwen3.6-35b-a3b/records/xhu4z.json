@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "consensus attitudes",
+    "normalized_construct": null,
+    "measured_by": "paired comparisons",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given a complete set of paired comparisons between a group of items (e.g. comparing preference), the goal is to measure consensus attitudes from people's choices."
+  },
+  {
+    "construct": "relative judgments",
+    "normalized_construct": null,
+    "measured_by": "paired comparisons",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Paired comparisons are ubiquitous within Psychological science as a means to gain information about people's relative judgments regarding a set of stimuli."
+  },
+  {
+    "construct": "salary beliefs",
+    "normalized_construct": null,
+    "measured_by": "paired comparisons",
+    "population": "undergraduate students",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Below is a set of inferred posterior distributions of these values measured using the WCPCM (described later) from a data-set in which participants were asked to compare different professions according to which mean salary they believe to be higher."
+  },
+  {
+    "construct": "car price beliefs",
+    "normalized_construct": null,
+    "measured_by": "paired comparisons",
+    "population": "undergraduate students",
+    "setting": "online subject pool",
+    "statistic": null,
+    "reliability": null,
+    "justification": "66 participants were shown pairs of pictures of 10 cars, with their make/model. Participants were asked which car they thought was more expensive of each pair."
+  },
+  {
+    "construct": "painting cheerfulness",
+    "normalized_construct": null,
+    "measured_by": "paired comparisons",
+    "population": "undergraduate students",
+    "setting": "online subject pool",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The same 66 participants that responded to Car Prices were also asked to compare which painting seemed more cheerful for each pair out of 15 different paintings."
+  }
+]

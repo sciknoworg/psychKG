@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": "Brazilian participants",
+    "setting": "online task",
+    "statistic": "beta = 1.00, 95% CI [0.39, 1.60], p = .001",
+    "reliability": null,
+    "justification": "We chose a four-player iterated PGG similar to the one used by Sampaio et al. (2023), conducted online using PsyToolkit (Stoet, 2010(Stoet, , 2017. In this game, each player, along with their usual three co-players, receives a monetary amount that can either be contributed to a public fund (to cooperate) or kept in their individual account (to defect or free-ride), as illustrated in Figure 1."
+  },
+  {
+    "construct": "reputation perception",
+    "normalized_construct": null,
+    "measured_by": "Reputation Perception Scale",
+    "population": "Brazilian participants",
+    "setting": "online task",
+    "statistic": "F(7, 242) = 16.62, p < .001, (ɳp² = .32, 95% CI [.24, 1.00])",
+    "reliability": null,
+    "justification": "After the PGG rounds, participants rated the perceived reputation of their group on a 6-point Likert scale from '0' (Not cooperative at all) to '5' (Very cooperative)."
+  },
+  {
+    "construct": "generosity",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "Brazilian participants",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Post-reputation assessment, all participants played a round of the Dictator Game (DG) to measure their generosity (Forsythe et al., 1994)."
+  }
+]

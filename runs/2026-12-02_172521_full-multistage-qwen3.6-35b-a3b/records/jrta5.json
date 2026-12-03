@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "maximum pupil dilation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, we have used maximum pupil dilation to measure cognitive load."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "reaction times",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavioural metrics consisted of reaction times, which served as an indicator of participants' efficiency."
+  },
+  {
+    "construct": "user experience",
+    "normalized_construct": null,
+    "measured_by": "User Experience Questionnaire (UEQ)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, as usability is a major component influencing cognitive load, we used the User Experience Questionnaire (UEQ) at the trial's conclusion to identify potential issues related to the round's collaboration method."
+  }
+]

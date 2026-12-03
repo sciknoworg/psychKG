@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 70.9
+    },
+    "record": {
+      "construct": "target's negative reaction",
+      "normalized_construct": null,
+      "measured_by": "composite of three items",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": "α = .950",
+      "justification": "The target's negative reaction was measured using a composite of three items on a 1 (strongly disagree) to 7 (strongly agree) scale (α = .950): \"[I / The Target would] feel angry\", \"[I / The Target would] sad\", and \"[I / The Target would] feel upset\" (adapted from Levine & Cohen, 2018)."
+    }
+  }
+]

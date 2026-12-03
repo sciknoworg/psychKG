@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "semantic search",
+    "normalized_construct": null,
+    "measured_by": "Connector game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we modified the Connector paradigm to let speakers and guessers generate a set of candidate words before selecting a final response to send to their partner."
+  },
+  {
+    "construct": "response selection",
+    "normalized_construct": null,
+    "measured_by": "candidate-generation procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we examined the extent to which participants chose the different candidates as their final response and whether guesser accuracy varied as a function of which candidate was chosen in the candidate generation study."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Connector game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this way, we were able to examine the specific candidates generated for different target item sets and evaluate whether individuals engage in rapid or strategic decision-making during communication."
+  },
+  {
+    "construct": "communication",
+    "normalized_construct": null,
+    "measured_by": "candidate-generation procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this work, we explored how individuals search through memory for related concepts when they have a communicative goal in mind. We employed a \"candidate-generation\" procedure, by which we asked speakers and guessers to generate a set of potential candidates before they made their final choice."
+  }
+]

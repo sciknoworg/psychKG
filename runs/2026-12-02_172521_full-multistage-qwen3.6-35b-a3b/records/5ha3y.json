@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "risk averse choices",
+    "normalized_construct": null,
+    "measured_by": "risky probabilistic learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We first simulated a risky probabilistic learning task from Niv et al. [14] with 1,000 agents and compared the probability of opting for a safe choice using four different models: our proposed model (the surprisesensitive utility model) and the three previous models described in Niv et al. [14] (the Q-learning model, the utility model, and the risk-sensitive Q-learning model) (see Supplemental table 1 and Methods for detail of each model)."
+  },
+  {
+    "construct": "stay probability",
+    "normalized_construct": null,
+    "measured_by": "simple two-armed bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate the behavioral difference between models on a simple task, we simulated the simple two-armed bandit task and investigated the relationship between stay probability and reward history."
+  },
+  {
+    "construct": "choice preference",
+    "normalized_construct": null,
+    "measured_by": "gamble task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dataset of Goris et al. [15] consists of data from participants who performed a gamble task, a form of four-armed bandit task."
+  },
+  {
+    "construct": "surprise",
+    "normalized_construct": null,
+    "measured_by": "risky probabilistic learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We first simulated a risky probabilistic learning task from Niv et al. [14] with 1,000 agents and compared the probability of opting for a safe choice using four different models: our proposed model (the surprisesensitive utility model) and the three previous models described in Niv et al. [14] (the Q-learning model, the utility model, and the risk-sensitive Q-learning model) (see Supplemental table 1 and Methods for detail of each model)."
+  },
+  {
+    "construct": "outcome value",
+    "normalized_construct": null,
+    "measured_by": "risky probabilistic learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The risky probabilistic learning task is described in detail in Niv et al. [14]. Briefly, five different-colored stimuli (portrayed as casino-style slot machines or bandits) were randomly allocated to five payoff schedules: sure 40¢, sure 20¢, two sure 0¢ stimuli, and one variable-payoff risky stimulus associated with equal probabilities of 0¢ or 40¢ payoffs."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "risky probabilistic learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate the assumption, we compared this model with previous reinforcement learning models on a risky probabilistic learning task with simulation analysis, and model selection with two experimental datasets with different tasks and population."
+  }
+]

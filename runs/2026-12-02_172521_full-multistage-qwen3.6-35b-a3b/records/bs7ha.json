@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Visual working memory",
+    "normalized_construct": null,
+    "measured_by": "visual search task",
+    "population": "first-year University of Canterbury psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a typical trial, participants memorise a feature of a target object (e.g., the location of a distinctively coloured object), perform an unrelated visual search task, and then complete a memory test in which they report the memorised feature."
+  },
+  {
+    "construct": "Visual working memory",
+    "normalized_construct": null,
+    "measured_by": "location task",
+    "population": "first-year University of Canterbury psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall, participants were highly accurate in the location task (M = 92.42% before exclusions), indicating that they successfully memorised the location of the target square as instructed."
+  },
+  {
+    "construct": "Visual working memory",
+    "normalized_construct": null,
+    "measured_by": "shape change detection task",
+    "population": "first-year University of Canterbury psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "If the irrelevant feature is held in VWM, changes to it interfere with change detection performance for the target feature."
+  },
+  {
+    "construct": "Visual working memory",
+    "normalized_construct": null,
+    "measured_by": "colour task",
+    "population": "first-year University of Canterbury psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the colour task, participants reported the memorised colour of the fixation cross by selecting an option from a six-item forced-choice array."
+  },
+  {
+    "construct": "Attention",
+    "normalized_construct": null,
+    "measured_by": "visual search task",
+    "population": "first-year University of Canterbury psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This significant singleton distractor effect indicates that attention was involuntarily captured by the irrelevant colour singleton before being reoriented to the search target, and this substantially interfered with the search task."
+  },
+  {
+    "construct": "VWM consolidation",
+    "normalized_construct": null,
+    "measured_by": "shape change detection task",
+    "population": "first-year University of Canterbury psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiments 2 and 3, we investigated Zhu et al.'s (2022) proposal that VWM consolidation operates with a dimensional memory filter."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "sunk effort cost",
+    "normalized_construct": null,
+    "measured_by": "two-stage cognitive effort investment task",
+    "population": "undergraduate students and online participants",
+    "setting": "laboratory and online task",
+    "statistic": "Experiment 1: b = 1.51, CI = [1.24, 1.78], p < .001; Experiment 2: b = 2.07, CI = [1.84, 2.30], p < .001",
+    "reliability": null,
+    "justification": "Participants were asked to complete a two-stage cognitive effort investment task, adapted from a monetary SUNK-COSTS IN COG. EFFORT 7 investment task used in previous work (Bogdanov et al., 2017;Haller & Schwabe, 2014;Schulreich et al., 2022), which required participants to make investment decisions in hypothetical \"projects\", characterized by varying demand levels (low, high effort) and success probabilities (40%, 50%, 60%)."
+  },
+  {
+    "construct": "sunk-cost effect",
+    "normalized_construct": null,
+    "measured_by": "Investment Task",
+    "population": "undergraduate students and online participants",
+    "setting": "laboratory and online task",
+    "statistic": "Experiment 1: b = 1.51, CI = [1.24, 1.78], p < .001; Experiment 2: b = 2.07, CI = [1.84, 2.30], p < .001",
+    "reliability": null,
+    "justification": "To test this question, we adopted a well-studied progress sunk-cost paradigm-previously demonstrated to elicit sunk-cost effects with monetary investments (Bogdanov et al., 2017;Haller & Schwabe, 2014;Schulreich et al., 2022)-in which participants chose whether to continue investing resources into (versus abandon) virtual \"projects\" that succeed with varying likelihoods, resulting in monetary rewards (Figure 1)."
+  },
+  {
+    "construct": "cognitive effort investment",
+    "normalized_construct": null,
+    "measured_by": "arithmetic task",
+    "population": "undergraduate students and online participants",
+    "setting": "laboratory and online task",
+    "statistic": "Experiment 1: b = 1.51, CI = [1.24, 1.78], p < .001; Experiment 2: b = 2.07, CI = [1.84, 2.30], p < .001",
+    "reliability": null,
+    "justification": "Participants were required to perform demanding arithmetic problems in order to advance projects (Devine et al., 2023;Vassena, Gerrits, et al., 2019) which varied in the level of cognitive effort required."
+  }
+]

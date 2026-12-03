@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "Infinite Bandits Task",
+    "population": "174 participants (ages 18-25)",
+    "setting": "laboratory",
+    "statistic": "Pearson's r(172) = −0.48, p < 0.001",
+    "reliability": null,
+    "justification": "In Experiment 1, we aimed to measure the tradeoff between directed and random exploration across the population. To this end 217 participants (100 male, 116 female, 1 transgender, ages 18-25, mean 19.1) performed the Infinite Bandits Task."
+  },
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "Infinite Bandits Task",
+    "population": "174 participants (ages 18-25)",
+    "setting": "laboratory",
+    "statistic": "Pearson's r(172) = −0.48, p < 0.001",
+    "reliability": null,
+    "justification": "In Experiment 1, we aimed to measure the tradeoff between directed and random exploration across the population. To this end 217 participants (100 male, 116 female, 1 transgender, ages 18-25, mean 19.1) performed the Infinite Bandits Task."
+  }
+]

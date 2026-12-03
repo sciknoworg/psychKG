@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Inventory (STAI-Y2)",
+    "population": "two older participants (aged 65 and 87 years; one high anxiety, one no anxiety)",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To detect the anxiety level of the participants, the so-called \"State Trait Anxiety Inventory\" (STAI) were used. The STAI-Y version contains 40 self-reported items which aims to assess the trait anxiety as a stable character, as well as the state anxiety about a specific event."
+  },
+  {
+    "construct": "cognitive status",
+    "normalized_construct": null,
+    "measured_by": "Montreal Cognitive Assessment (MoCA)",
+    "population": "two older participants (aged 65 and 87 years)",
+    "setting": "clinical cognitive screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, to screen the cognitive status of the individuals, the \"Montreal Cognitive Assessment Moreover, the assessment has been proofed to be sensitive and specific, detecting cognitive impairments, such as Alzheimer's disease and has been validated for older people ranging between 55 and 85 years."
+  },
+  {
+    "construct": "functional fitness",
+    "normalized_construct": null,
+    "measured_by": "Functional Fitness Battery",
+    "population": "two older participants (aged 65 and 87 years)",
+    "setting": "laboratory physical assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "According to the physical fitness assessment, tasks were selected which are suited for elderly people to detect the functional fitness. Noteworthy, positive results ensure all inclusion criteria for a safe participation at the intervention. Moreover, the tasks were scored to detect any difference between the pre-and postintervention."
+  },
+  {
+    "construct": "prefrontal negativity (pN)",
+    "normalized_construct": null,
+    "measured_by": "electroencephalography (EEG)",
+    "population": "two older participants",
+    "setting": "laboratory EEG recording during computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Meanwhile, the brain activity were recorded (Di Russo et al., 2017Russo et al., , 2019. The test was repeated 10 times, without any pretrial. The participants were tested in a pre-set room after preparing the EEG cap."
+  },
+  {
+    "construct": "behavioral performance",
+    "normalized_construct": null,
+    "measured_by": "discriminative response task (DRT)",
+    "population": "two older participants",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The behavioural data of the discriminative response task were compared to the representative group of the preliminary study described above. Generally, the response speed, the response consistency, the accuracy and the commission errors were evaluated."
+  }
+]

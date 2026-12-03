@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "time perception",
+    "normalized_construct": null,
+    "measured_by": "retrospective estimation",
+    "population": "undergraduate or graduate students",
+    "setting": "lab experiment",
+    "statistic": "β = 1.143, t = 2.515, p < .05",
+    "reliability": null,
+    "justification": "This procedure of collecting judgments about perceived time is an example of retrospective estimation, where participants are presented with an actual duration and asked to estimate it (Mitchell and Davis, 1987)."
+  },
+  {
+    "construct": "stated preferences for time attributes",
+    "normalized_construct": null,
+    "measured_by": "scale from 0 to 100",
+    "population": "undergraduate or graduate students",
+    "setting": "lab experiment",
+    "statistic": "β = 11.5, t = 2.3, p < .05",
+    "reliability": null,
+    "justification": "Participants were also asked to use a scale from 0 to 100 to state the relative importance of waiting, in-vehicle, and journey times when traveling on public transport."
+  },
+  {
+    "construct": "route choice decisions",
+    "normalized_construct": null,
+    "measured_by": "animated choices",
+    "population": "undergraduate or graduate students",
+    "setting": "lab experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision stage: Participants were asked to choose their preferred bus route according to what they experienced in the learning stage."
+  },
+  {
+    "construct": "route choice decisions",
+    "normalized_construct": null,
+    "measured_by": "numerical choices",
+    "population": "undergraduate or graduate students",
+    "setting": "lab experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Numerical choices. The second part of the experiment displayed the time attributes of the routes in a numerical format."
+  }
+]

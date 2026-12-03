@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "misclassifications",
+    "normalized_construct": null,
+    "measured_by": "classification task",
+    "population": "Psychology students and Prolific Academic participants",
+    "setting": "laboratory experiment and online experiments",
+    "statistic": "M = 2.21 (SD = 3.17) in group AI-assisted, and 0.69 (SD = 1.83) in the unassisted group",
+    "reliability": null,
+    "justification": "The main dependent variable in our experiment was the number of misclassifications of the ten 40/60 tissue samples of the task."
+  },
+  {
+    "construct": "trust in artificial intelligence",
+    "normalized_construct": null,
+    "measured_by": "post-experimental questions",
+    "population": "Psychology students and Prolific Academic participants",
+    "setting": "post-experimental questions",
+    "statistic": "r = .470, p <.001",
+    "reliability": null,
+    "justification": "Volunteers then answered, on a Likert scale from 1 (not at all) to 9 (completely), a series of questions about their own performance on the task, about their trust on the artificial intelligence used in this experiment, and about their trust in artificial intelligence in the area of health, in general."
+  },
+  {
+    "construct": "biased classifications",
+    "normalized_construct": null,
+    "measured_by": "classification task",
+    "population": "Prolific Academic participants",
+    "setting": "online experiments",
+    "statistic": "M = 2.91, SD = 2.13",
+    "reliability": null,
+    "justification": "We measured an additional dependent variable in this phase: the number of times each participant classified the five 50/50 stimuli in the same direction as the bias of the AI recommendations. We named this variable as biased classifications."
+  },
+  {
+    "construct": "detection of AI errors",
+    "normalized_construct": null,
+    "measured_by": "post-experimental questions",
+    "population": "Prolific Academic participants",
+    "setting": "post-experimental questions",
+    "statistic": "58% of participants from the AI-assisted group detected errors",
+    "reliability": null,
+    "justification": "In the present Experiment 2, we added two questions to ask volunteers directly whether they based their answers on the recommendations and whether they detected any errors in the AI recommendations."
+  }
+]

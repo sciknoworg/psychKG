@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "perceived trustworthiness of scientists",
+    "normalized_construct": null,
+    "measured_by": "12-item scale measuring perceived trustworthiness of scientists",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": "weighted M = 3.62, SD = 0.70, range: 1 - 5",
+    "reliability": "Cronbach's α = 0.93 and ω = 0.95",
+    "justification": "Perceived trustworthiness of scientists was assessed with twelve questions that are based on Besley et al. 23 and cover four essential dimensions of trust in scientists: competence, integrity, benevolence and openness."
+  },
+  {
+    "construct": "trust in scientific methods",
+    "normalized_construct": null,
+    "measured_by": "Trust in scientific methods item",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trust in scientific methods. Participants indicated how much they agreed that scientific research methods are the best way to find out if something is true or false (strongly disagree - strongly agree) 46 ."
+  },
+  {
+    "construct": "confidence in scientists",
+    "normalized_construct": null,
+    "measured_by": "Confidence in scientists item",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Confidence in scientists. Participants were asked how much confidence they have that scientists act in the best interests of the public (no confidence at all - a great deal of confidence) 47 ."
+  },
+  {
+    "construct": "outspokenness about science",
+    "normalized_construct": null,
+    "measured_by": "3-item scale measuring outspokenness about science",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": "weighted M = 3.87, SD = 0.98, range: 1 - 5",
+    "reliability": "α = 0.89 and ω = 0.89",
+    "justification": "Outspokenness about science. We used three items to measure how outspoken participants are about scientific issues, e.g. \"I will share my opinions about scientific issues, regardless of what others think of them\" (strongly disagree - strongly agree). These were based on McKeever et al. 25 but reworded so that they referred to scientific issues."
+  },
+  {
+    "construct": "science-related populist attitudes",
+    "normalized_construct": null,
+    "measured_by": "SciPop Scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": "weighted M = 2.32, SD = 0.91",
+    "reliability": "α = 0.79 and ω = 0.87",
+    "justification": "Science-related populist attitudes. Science-related populist attitudes were assessed with the SciPop Scale 24 , which measures to what extent individuals believe that scientists represent a corrupt academic elite that allegedly ignores the common sense of 'ordinary people' 9 ."
+  },
+  {
+    "construct": "social dominance orientation",
+    "normalized_construct": null,
+    "measured_by": "4-item scale of SDO",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": "weighted M = 3.62, SD = 1.76, range: 1 - 10",
+    "reliability": "α = 0.57 and ω = 0.59",
+    "justification": "Social dominance orientation. To assess social dominance orientation (SDO), we asked participants how much they oppose or favour four statements adopted from Pratto et al. 26 , e.g. \"In setting priorities, we must consider all groups\" (extremely opposed - extremely favour)."
+  },
+  {
+    "construct": "willingness to be vulnerable to scientists",
+    "normalized_construct": null,
+    "measured_by": "Willingness to be vulnerable to scientists scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Willingness to be vulnerable to scientists. We used three items to measure participants' willingness to be vulnerable to scientific guidance (not at all - very strongly), e.g. when making lifestyle choices related to science."
+  },
+  {
+    "construct": "emotions about climate change",
+    "normalized_construct": null,
+    "measured_by": "Emotions about climate change scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Emotions about climate change. Participants reported to what extent climate change makes them feel nine emotions: helpless; anxious; optimistic; angry; guilty; ashamed; depressed; pessimistic; indifferent (not all-very strongly). Most of the nine items were based on established measures for climate change emotions, such as those developed by Hogg et al. 48 and Searle and Gow 49 ."
+  },
+  {
+    "construct": "perceptions of government action on climate change",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of government action on climate change scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptions of government action on climate change. Following Hickman et al. 50 , participants indicated their level of agreement with seven statements about government action on climate change, e.g. \"My government is doing enough to avoid climate change\" (strongly disagree - strongly agree)."
+  },
+  {
+    "construct": "support for environmental policies",
+    "normalized_construct": null,
+    "measured_by": "Support for environmental policies scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Support for environmental policies. Participants indicated how much they support five environmental policies: raise carbon taxes on gas and fossil fuels or coal; expand infrastructure for public transportation; increase the use of sustainable energy such as wind and solar energy; protect forested and land areas; increase taxes on carbon intense foods (not at all - very much, not applicable)."
+  },
+  {
+    "construct": "perceptions of extreme weather events",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of extreme weather events scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptions of extreme weather events. Participants indicated to what extent they believe that climate change has increased the impact of six weather events over the last decades: floods; heatwaves; heavy storms; wildfires; heavy rain; droughts (not at all - very much). They also indicated to what extent they expect that climate change will increase the impact of these events in the future (not at all - very much)."
+  },
+  {
+    "construct": "perceived benefits of science",
+    "normalized_construct": null,
+    "measured_by": "Perceived benefits of science scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived benefits of science. Participants were asked how much they believe that scientific research benefits people like themselves in their country (not at all - very strongly) and which world region benefits the most and the least from the work that scientists do (Africa, Asia, Australia and Oceania, Europe, Latin America, North America)."
+  },
+  {
+    "construct": "desired and perceived goals of science",
+    "normalized_construct": null,
+    "measured_by": "Desired and perceived goals of science scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Desired and perceived goals of science. Participants were asked how much scientists should prioritise tackling four goals (very low priority - very high priority) and how strongly they believe that science aims to tackle these goals (not at all - very strongly): improve public health; solve energy problems; reduce poverty; develop defence and military technology."
+  },
+  {
+    "construct": "normative perceptions of science and society",
+    "normalized_construct": null,
+    "measured_by": "Normative perceptions of science and society scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Normative perceptions of science and society. Participants indicated their agreement (strongly disagree - strongly agree) with six statements about expectations towards the role of science in politics and society, e.g. \"Scientists should be more involved in the policy-making process\". Five of these statements were adopted from Cologna et al. 44 ."
+  },
+  {
+    "construct": "science-related media use and communication behaviour",
+    "normalized_construct": null,
+    "measured_by": "Science-related media use and communication behaviour scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Exposure to information about science in news media. Participants were asked how often (never -once or more per day) they had come across information about science in four types of news media in the past twelve months: news articles in printed newspapers or magazines; news shows or documentaries on TV or radio; news articles on news websites or in news apps; videos or podcasts on news websites or in news apps."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "Political orientation scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Demographic data II and political and religious views. Participants indicated their household's annual net income (in local currency), their political orientation on the liberal-conservative spectrum (strongly liberal -strongly conservative, I don't know) and on the left-right spectrum (strongly left-leaning -strongly right-leaning, I don't know), as well as their religiosity (not religious at all -very strongly religious), and whether they live in a rural or urban area (rural, urban)."
+  },
+  {
+    "construct": "religiosity",
+    "normalized_construct": null,
+    "measured_by": "Religiosity scale",
+    "population": "global sample",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Demographic data II and political and religious views. Participants indicated their household's annual net income (in local currency), their political orientation on the liberal-conservative spectrum (strongly liberal -strongly conservative, I don't know) and on the left-right spectrum (strongly left-leaning -strongly right-leaning, I don't know), as well as their religiosity (not religious at all -very strongly religious), and whether they live in a rural or urban area (rural, urban)."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Reinforcement Learning task",
+    "population": "563 participants recruited through Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To evaluate risk sensitivity from experience, we examined behavior on a reinforcement learning task previously used to track the dynamics of risk sensitivity and identify its neural substrates (Niv et al., 2012;Arkadir et al., 2016)."
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Holt and Laury's method",
+    "population": "563 participants recruited through Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": "M =6.31, SD=2.51",
+    "reliability": null,
+    "justification": "The number of times the participant chose Gamble A over Gamble B (i.e., the number of \"safe\", low-risk choices) implies a particular shape for a participant's utility function and can thus be used as a continuous measure of risk sensitivity ranging from highly risk loving (0-1 safe choices) to highly risk averse (9-10 safe choices, Holt & Laury 2002)."
+  }
+]

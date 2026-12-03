@@ -1,0 +1,70 @@
+project_root: C:\Users\Windows11\Documents\GitHub\psychKG
+domain:
+  name: psychology
+  description: psychological constructs and the instruments used to measure them
+  record_schema: kgextract.schemas.psychology:PsychMeasurementRecord
+  system_prompt: prompts\psychkg\system.txt
+  user_prompt: prompts\psychkg\user.txt
+  stage_prompts:
+    entities: prompts\psychkg\stages\entities.txt
+    relations: prompts\psychkg\stages\relations.txt
+    evidence: prompts\psychkg\stages\evidence.txt
+paths:
+  tei_dir: data\papers_input_tei_xml
+  papers_dir: data\processed\papers
+  runs_dir: runs
+llm:
+  provider: kisski
+  model: qwen3.6-35b-a3b
+  base_url: https://chat-ai.academiccloud.de/v1
+  api_key_env: KISSKI_API_KEY
+  temperature: 0.0
+  max_output_tokens: 16000
+  token_param: max_tokens
+  structured_output: json_schema
+  timeout: 300.0
+  max_retries: 3
+  extra_params: {}
+  device_map: auto
+  torch_dtype: auto
+extraction:
+  mode: multi_stage
+retrieval:
+  enabled: false
+  index_dir: data\processed\index
+  chunk_chars: 1200
+  chunk_overlap: 150
+  top_k: 8
+  max_chunks: 40
+  max_context_chars: 24000
+  include_abstract: true
+  rrf_k: 60
+  section_pattern: method|measure|material|procedure|participant|instrument|questionnaire|task|design|stimul|apparatus|assessment|variables|scale|survey|study
+    \d|experiment \d
+  section_boost: 0.02
+  queries:
+  - participants sample recruited students adults age gender
+  - measures questionnaire scale inventory items rated Likert
+  - construct assessed measured using task paradigm procedure
+  - Cronbach alpha omega reliability internal consistency test-retest
+  - results correlation regression effect size mean SD
+  - online survey laboratory experiment administered
+  - was measured with the scale
+  - participants completed the questionnaire
+  - was assessed using the test
+  - participants rated on a point scale from to
+  - task in which participants were asked to indicate
+  - items such as example item
+  - we measured
+  - self-report measure of
+  - subscale score computed averaging items
+prompt:
+  max_paper_chars: 130000
+  include_tables: true
+  include_back_matter: true
+validation:
+  max_retries: 1
+  retry_temperature: 0.4
+  grounding_threshold: 90.0
+run:
+  save_prompts: false

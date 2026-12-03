@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "Speciesism",
+    "normalized_construct": null,
+    "measured_by": "Speciesism Scale",
+    "population": "US American participants and British university students",
+    "setting": "online questionnaire and paper & pencil survey",
+    "statistic": "mean of 3.64 (SD = 1.25)",
+    "reliability": "Cronbach's alpha of .81",
+    "justification": "Based on a series of EFA and CFAs, we arrived at our final items to form a Speciesism Scale (Table 2). The Speciesism Scale consists of six items all loading onto a single factor."
+  },
+  {
+    "construct": "Racism",
+    "normalized_construct": null,
+    "measured_by": "Modern Racism Scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = .32",
+    "reliability": "α = .75",
+    "justification": "First, to tap racism, we used the Modern Racism Scale (McConafay, 1986). This consists of 7 items and includes items such as \"Blacks are getting too demanding in their push for equal rights\" (internal consistency: α = .75)."
+  },
+  {
+    "construct": "Sexism",
+    "normalized_construct": null,
+    "measured_by": "Modern Sexism Scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = .41",
+    "reliability": "α = .92",
+    "justification": "Second, to look at sexism we used the Modern Sexism Scale (Swim, Aikin, Hall, & Hunter, 1995). This consists of 8 items and included items such as \"Women often miss out on good jobs due to sexual discrimination\" (α = .92)."
+  },
+  {
+    "construct": "Homophobia",
+    "normalized_construct": null,
+    "measured_by": "Attitudes Toward Lesbians And Gay Men Scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = .17",
+    "reliability": "α = .97",
+    "justification": "Third, to look at homophobia, we used the revised short version of the Attitudes Toward Lesbians And Gay Men Scale (Herek, 1998). This consists of 10 items including \"The idea of homosexual marriages seems ridiculous to me\" (α = .97)."
+  },
+  {
+    "construct": "Social Dominance Orientation",
+    "normalized_construct": null,
+    "measured_by": "SDO-6 scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = .42",
+    "reliability": "α = .93",
+    "justification": "SDO was measured using the SDO-6 scale (Pratto et al., 1994), which consists of 8 items including \"Some groups of people are simply inferior to other groups\" (α = .93)."
+  },
+  {
+    "construct": "Political conservatism",
+    "normalized_construct": null,
+    "measured_by": "Political conservatism measure",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = .25",
+    "reliability": null,
+    "justification": "We measured conservatism using a standard measure (e.g. Graham, Haidt, & Nosek, 2009;Stern, West, Jost, & Rule, 2013;Poteat & Mereish, 2012) where participants indicated on two Likert scales from 1 (very liberal) to 7 (very conservative) the degree to which they identify as economically and socially conservatives respectively."
+  },
+  {
+    "construct": "System justification",
+    "normalized_construct": null,
+    "measured_by": "System-justification scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = .25",
+    "reliability": "α = .86",
+    "justification": "Third, we looked at systemjustification (Kay, & Jost, 2003), which to our knowledge has not been investigated in the context of speciesism before. The scale consists of 8 items including \"In general, you find society to be fair\" (α = .86)."
+  },
+  {
+    "construct": "Right-wing authoritarianism",
+    "normalized_construct": null,
+    "measured_by": "Right-wing authoritarianism scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = .14",
+    "reliability": "α = .92",
+    "justification": "And fourth and finally, we looked at right-wing authoritarianism (RWA; Altemeyer, 1988), a construct tapping into the extent to which people adhere to established authorities and conventions and their hostility towards those who do not. The scale consists of 15 items including \"The established authorities generally turn out to be right about things, while the radicals and protestors are usually just 'loud mouths' showing off their ignorance\" (α = .92)."
+  },
+  {
+    "construct": "Empathic concern",
+    "normalized_construct": null,
+    "measured_by": "Empathic Concern scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -.46",
+    "reliability": "α = .97",
+    "justification": "We used the Empathic Concern scale, which forms part of the Interpersonal Reactivity Index (IRI; Davis, 1983) and consists of 7 items such as \"When I see someone being taken advantage of, I feel kind of protective toward them\" (α = .97)."
+  },
+  {
+    "construct": "Actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "Actively open-minded thinking scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -.17",
+    "reliability": "α = .92",
+    "justification": "Next, we looked at actively openminded thinking (Baron, 2000). The scale we relied on (Stanovich & West, 1997) consists of the subscales dogmatic thinking, categorical thinking, flexible thinking, counterfactual thinking, and openness. In total it consists of 40 items such as \"A person should always consider new possibilities\" (α = .92)."
+  },
+  {
+    "construct": "Attitudes Toward Disabled Persons",
+    "normalized_construct": null,
+    "measured_by": "Attitudes Toward Disabled Persons scale",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -.04",
+    "reliability": null,
+    "justification": "Attitudes Toward Disabled Persons (Yuker, Block, & Young, 1970; from now on referred to as ableism) was included in order to control for discrimination against disabled people in the donation case involving mentally severely disabled humans."
+  },
+  {
+    "construct": "Perspective taking",
+    "normalized_construct": null,
+    "measured_by": "Pro-social personality battery",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -.09",
+    "reliability": null,
+    "justification": "Perspective taking, Other-oriented moral reasoning and Mutual concerns moral reasoning scales of the pro-social personality battery (Penner, Fritzsche, Craiger, & Freifeld, 1995) were included because we assumed that these prosociality traits could potentially play a role in reducing prejudice."
+  },
+  {
+    "construct": "Other-oriented moral reasoning",
+    "normalized_construct": null,
+    "measured_by": "Pro-social personality battery",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -.23",
+    "reliability": null,
+    "justification": "Perspective taking, Other-oriented moral reasoning and Mutual concerns moral reasoning scales of the pro-social personality battery (Penner, Fritzsche, Craiger, & Freifeld, 1995) were included because we assumed that these prosociality traits could potentially play a role in reducing prejudice."
+  },
+  {
+    "construct": "Mutual concerns moral reasoning",
+    "normalized_construct": null,
+    "measured_by": "Pro-social personality battery",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -.20",
+    "reliability": null,
+    "justification": "Perspective taking, Other-oriented moral reasoning and Mutual concerns moral reasoning scales of the pro-social personality battery (Penner, Fritzsche, Craiger, & Freifeld, 1995) were included because we assumed that these prosociality traits could potentially play a role in reducing prejudice."
+  },
+  {
+    "construct": "Beliefs about suffering capability",
+    "normalized_construct": null,
+    "measured_by": "Self-report ratings of suffering capability and intelligence",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -.15 to -.29",
+    "reliability": null,
+    "justification": "First, participants were asked to indicate to which extent each type of individual was capable of experiencing physical pain and fear (aggregated and from now on referred to as 'suffering capability')."
+  },
+  {
+    "construct": "Beliefs about intelligence",
+    "normalized_construct": null,
+    "measured_by": "Self-report ratings of suffering capability and intelligence",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -.04 to -.27",
+    "reliability": null,
+    "justification": "Then, participants were asked to indicate how intelligent they perceived each type of individual to be."
+  },
+  {
+    "construct": "Donation allocation",
+    "normalized_construct": null,
+    "measured_by": "Donation allocation task",
+    "population": "US American participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 67.92, SD = 26.36",
+    "reliability": null,
+    "justification": "In all three scenarios, participants were asked to allocate 100 donation points, which were independent of participants' payment, between the two charities."
+  },
+  {
+    "construct": "Time investment choice",
+    "normalized_construct": null,
+    "measured_by": "Time investment choice task",
+    "population": "British university students",
+    "setting": "paper & pencil survey",
+    "statistic": "t(97) = -3.16, p = .002",
+    "reliability": null,
+    "justification": "Our method for measuring participants' willingness to invest time to help a certain cause was inspired by Crimston et al. (2016). On a further sheet, participants were given instructions about a seemingly unrelated task. Participants were informed that they should provide feedback to one of two non-profit organizations (from now on referred to as charity) on how to improve their campaigns."
+  },
+  {
+    "construct": "Food choice",
+    "normalized_construct": null,
+    "measured_by": "Snack choice task",
+    "population": "British university students",
+    "setting": "paper & pencil survey",
+    "statistic": "t(96) = -2.40, p = .018",
+    "reliability": null,
+    "justification": "At the end of the study, after receiving the payment, participants were offered a snack as an additional reward. They were presented with two meat options (beef jerky, pork crackling) and two vegetarian options that clearly did not include any animal products (salted peanuts, rice crackers) and were asked to choose one."
+  }
+]

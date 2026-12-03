@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "visual search efficiency",
+    "normalized_construct": null,
+    "measured_by": "Eye movement measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye movement metricsincluding visual search, saccade direction, and entropy-were recorded to quantify the efficiency of visual search behaviours."
+  },
+  {
+    "construct": "Fixation duration",
+    "normalized_construct": null,
+    "measured_by": "Eye movement measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": "F(2,35) = 4.27, p = .02, η 2 = 0.05",
+    "reliability": null,
+    "justification": "Fixation duration refers to the average length of the fixations (periods in which the eye dwells in a single location) within a selected time period."
+  },
+  {
+    "construct": "Search rate",
+    "normalized_construct": null,
+    "measured_by": "Eye movement measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": "F(2,35) = 3.19, p = .05, η 2 = 0.03",
+    "reliability": null,
+    "justification": "Search rate is calculated from the number of fixations divided by their average duration and indicates whether the performer is using a visual strategy of a few long fixations (low search rate) or more frequent and shorter fixations (high search rate)."
+  },
+  {
+    "construct": "Gaze Transition Entropy",
+    "normalized_construct": null,
+    "measured_by": "Eye movement measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": "F(2,35) = 1.35, p = .27, η 2 = 0.02",
+    "reliability": null,
+    "justification": "To characterise the randomness of the room searches we adopted a simple measure of entropy described by Shannon and Weaver (1949), known as Gaze Transition Entropy (Lounis et al., 2021)."
+  },
+  {
+    "construct": "Saccadic angle",
+    "normalized_construct": null,
+    "measured_by": "Eye movement measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We calculated saccadic angle (θ) using the following formula\n\n= arctan ( , / , )\n\nwhere ( , / , ) are the change in the x and y components of the i-th saccade."
+  },
+  {
+    "construct": "intersaccadic shifts",
+    "normalized_construct": null,
+    "measured_by": "Eye movement measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Also, following Amor et al., (2016) we then calculated the intersaccadic angle, that is the change in angle between successive saccades."
+  },
+  {
+    "construct": "Time to Fixate First Target",
+    "normalized_construct": null,
+    "measured_by": "Eye movement measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": "F(2,35) = 1.15, p = .33, η 2 = 0.03",
+    "reliability": null,
+    "justification": "To assess whether participants were locating threats in the room more quickly after training, we calculated the time to fixate first target, which represented the duration (in seconds) from entering the room to when the participant's gaze vector first intersected with a target."
+  },
+  {
+    "construct": "Search Order Met",
+    "normalized_construct": null,
+    "measured_by": "Eye movement measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": "F(2,34) = 3.00, p = .06, η 2 = 0.07",
+    "reliability": null,
+    "justification": "A proxy measure for correct search order was used that was based on whether participants made a fixation to the back wall before one of the corners near the door."
+  },
+  {
+    "construct": "Failures to inhibit fire",
+    "normalized_construct": null,
+    "measured_by": "Performance measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": "F(2,35) = 0.89, p = .42, η 2 = 0.01",
+    "reliability": null,
+    "justification": "Failures to inhibit fire -number of instances where shots landed on non-threatening targets, which was automatically detected by the VR simulation (calculated as a proportion of non-threat targets);"
+  },
+  {
+    "construct": "Time to shoot all hostiles",
+    "normalized_construct": null,
+    "measured_by": "Performance measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": "F(2,34) = 0.52, p = .60, η 2 = 0.01",
+    "reliability": null,
+    "justification": "Time to shoot all hostiles -the time from entering the room until all hostile targets had been shot, as calculated by the VR software (in seconds); and"
+  },
+  {
+    "construct": "Missed hostiles",
+    "normalized_construct": null,
+    "measured_by": "Performance measures",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": "F(2,35) = 0.50, p = .61, η 2 = 0.01",
+    "reliability": null,
+    "justification": "Missed hostiles -whether there were any threatening targets left in the room that were not successfully shot, as calculated by the VR software (as a proportion of all hostile targets)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "VR simulation of a room search and clearance task",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "VR simulation of a room search and clearance task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present work we aimed to test whether FFEMT in VR could be effective in the context of military room clearance, a complex visuomotor and decision-making skill."
+  }
+]

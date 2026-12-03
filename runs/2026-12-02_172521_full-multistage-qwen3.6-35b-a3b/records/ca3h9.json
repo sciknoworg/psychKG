@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "collision threat detection",
+    "normalized_construct": null,
+    "measured_by": "computer-simulated test track experiment",
+    "population": "22 participants",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The basic task was a computer-simulated replication and extension of the foveal looming conditions of the test track experiment in [52]."
+  },
+  {
+    "construct": "visual looming",
+    "normalized_construct": null,
+    "measured_by": "behavioral responses",
+    "population": "22 participants",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted an experiment where we simultaneously recorded participants' overt looming detection responses and concurrent EEG."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "behavioral responses",
+    "population": "22 participants",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we show that not only the qualitative patterns of kinematics-dependency, but also full probability distributions of collision threat detection can be explained by an evidence accumulation model, assuming that the optical expansion rate information is integrated over time, with noise, up to a threshold at which detection is reported."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "EEG recordings",
+    "population": "22 participants",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also complement our behavioral observations with concurrent EEG recordings, to investigate whether the previously reported CPP signature could be observed in our paradigm, and if so whether the nature of this neural signature aligned with the predictions of our time-varying evidence accumulation model."
+  },
+  {
+    "construct": "centroparietal positivity (CPP)",
+    "normalized_construct": null,
+    "measured_by": "EEG recordings",
+    "population": "22 participants",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Notably, there is mounting support for the idea that signatures of neural evidence accumulation can be observed using human electroencephalography (EEG), in the form of a centroparietal positivity (CPP) that builds up during deliberation and peaks when the overt response is made [13][14][15][16][17][18]."
+  },
+  {
+    "construct": "collision threat detection",
+    "normalized_construct": null,
+    "measured_by": "key press",
+    "population": "22 participants",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were instructed to press a key as soon as they saw the car \"coming closer\"(i.e., growing on the screen)."
+  },
+  {
+    "construct": "centroparietal positivity (CPP)",
+    "normalized_construct": null,
+    "measured_by": "scalp potentials",
+    "population": "22 participants",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We replicate a pre-response centroparietal positivity (CPP) in scalp potentials, which has previously been found to correlate with accumulated decision evidence."
+  }
+]

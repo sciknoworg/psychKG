@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "intention",
+    "normalized_construct": null,
+    "measured_by": "navigation task",
+    "population": "undergraduate and graduate students",
+    "setting": "single room using laboratory computers",
+    "statistic": "Cohen's d = 2.14",
+    "reliability": null,
+    "justification": "Our behavioral experiments focused on how the prospect of future events influences humans' current action: taking the expected desirability of many futures or intentionally committing to one of them. Our paradigm was inspired by the paradox of Buridan's ass, an ancient thought experiment speculating that an ass, placed in the middle of two equally desirable piles of hay, may end up starving to death due to indecisiveness. In our experiments, the task of an agent, either controlled by a human or a MEU model (see Supplement, MEU model), was to navigate to one of two equally desirable restaurants (destinations) which were located apart from each other in a 2D map."
+  }
+]

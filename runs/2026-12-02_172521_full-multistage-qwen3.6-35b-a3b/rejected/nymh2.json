@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.4
+    },
+    "record": {
+      "construct": "framing effect",
+      "normalized_construct": null,
+      "measured_by": "organ donation scenario",
+      "population": "participants from the United States via CloudResearch platform running on Amazon Mechanical Turk",
+      "setting": "online survey",
+      "statistic": "OR = 0.16, 95% CI [0.10, 0.27]",
+      "reliability": null,
+      "justification": "We applied their experimental design involving framing and default effects to the organ-donation scenario in Johnson and Goldstein (2003)."
+    }
+  }
+]

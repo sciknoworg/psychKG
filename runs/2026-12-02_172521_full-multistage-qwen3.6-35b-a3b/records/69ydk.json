@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "risk-taking propensity",
+    "normalized_construct": null,
+    "measured_by": "adjusted score",
+    "population": "student participants",
+    "setting": "laboratory task",
+    "statistic": "baseline: r (48) = .53 , p < .001, lucky: r (48) = .35 , p = .01, unlucky: r (48) = .47, p < .001",
+    "reliability": null,
+    "justification": "To measure risk-taking propensity, we utilised the adjusted score, i.e., the mean number of pumps in trials with unexploded balloons."
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "total points earned",
+    "population": "student participants",
+    "setting": "laboratory task",
+    "statistic": "r (48) = -.51, p < .001",
+    "reliability": null,
+    "justification": "We quantified participants' performance as the number of points earned in each phase."
+  },
+  {
+    "construct": "learning bias",
+    "normalized_construct": null,
+    "measured_by": "Scaled Target Learning model with Decay (STL-D)",
+    "population": "student participants",
+    "setting": "laboratory task",
+    "statistic": "t(98) = 14.43, p < .001, 95% CI = [4.90, 6.47]",
+    "reliability": null,
+    "justification": "In this study, we fit hierarchical STL and STL-D models to a modified version of the BART paradigm to investigate the degree to which learning bias characterises sequential decision making under different levels of uncertainty."
+  },
+  {
+    "construct": "reward learning behaviour",
+    "normalized_construct": null,
+    "measured_by": "Scaled Target Learning model with Decay (STL-D)",
+    "population": "student participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall, our results contribute to a more accurate characterisation of reward learning behaviour and suggest that learning bias arises when the level of perceived uncertainty surges."
+  },
+  {
+    "construct": "risk-seeking behaviour",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "student participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, increased sensitivity to wins compared to losses was linked to more risk-seeking behaviour across all conditions, suggesting that learning bias could mediate risky behaviour."
+  }
+]

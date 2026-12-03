@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "similarity-based processing",
+    "normalized_construct": null,
+    "measured_by": "RulEx-J model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RulEx-J model of Bröder et al. (2017) predicts a person's judgmentĉ i for object i as a weighted average of the predictionsĉ Similarity i andĉ Rule i of the similarity-and rule-based processes (Izydorczyk & Bröder, 2022, 2023."
+  },
+  {
+    "construct": "rule-based processing",
+    "normalized_construct": null,
+    "measured_by": "RulEx-J model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RulEx-J model of Bröder et al. (2017) predicts a person's judgmentĉ i for object i as a weighted average of the predictionsĉ Similarity i andĉ Rule i of the similarity-and rule-based processes (Izydorczyk & Bröder, 2022, 2023."
+  },
+  {
+    "construct": "quantitative judgments",
+    "normalized_construct": null,
+    "measured_by": "multiple-cue judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we ran two eye tracking studies using a multiple-cue judgment task."
+  },
+  {
+    "construct": "exemplar retrieval",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accordingly, when people retrieve an exemplar from memory, they tend to fixate the spatial location that the exemplar occupied during encoding (e.g., Scholz et al., 2015)."
+  }
+]

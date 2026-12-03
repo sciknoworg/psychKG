@@ -1,0 +1,34 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "language ability",
+      "measured_by": "North American Adult Reading Test (NAART)",
+      "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.3
+    },
+    "record": {
+      "construct": "crystallized intelligence",
+      "normalized_construct": null,
+      "measured_by": "North American Adult Reading Test (NAART)",
+      "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Crystallized Intelligence: This factor consisted of WAIS Vocabulary and the National Adult Reading Test (NAART)."
+    }
+  }
+]

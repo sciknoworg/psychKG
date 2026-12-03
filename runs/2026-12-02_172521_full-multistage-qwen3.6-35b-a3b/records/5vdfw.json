@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "NFC Short Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .89 (sample 1) and α = .87 (sample 2)",
+    "justification": "To assess Need for Cognition, the German version of the NFC Short Scale (Bless et al., 1994) was used."
+  },
+  {
+    "construct": "Religiosity",
+    "normalized_construct": null,
+    "measured_by": "Duke University Religion Index (DUREL)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Religiosity was assessed with three items each from the Duke University Religion Index (DUREL; Koenig & Büssing, 2010) and the Centrality of Religiosity Scale (CRS; Huber & Huber, 2012)."
+  },
+  {
+    "construct": "Religiosity",
+    "normalized_construct": null,
+    "measured_by": "Centrality of Religiosity Scale (CRS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Religiosity was assessed with three items each from the Duke University Religion Index (DUREL; Koenig & Büssing, 2010) and the Centrality of Religiosity Scale (CRS; Huber & Huber, 2012)."
+  },
+  {
+    "construct": "Religiosity",
+    "normalized_construct": null,
+    "measured_by": "self-perceived general religiosity item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, participants responded to one item assessing self-perceived general religiosity (ranging from 1 -not religious to 10 -religious)."
+  },
+  {
+    "construct": "Psychopathy",
+    "normalized_construct": null,
+    "measured_by": "German Version of the Dirty Dozen",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .67 and .62",
+    "justification": "The German Version of the Dirty Dozen (Küfner et al., 2015) was employed to measure the three traits of the Dark Triad: psychopathy, narcissism, and Machiavellianism (assessed with four items each)."
+  },
+  {
+    "construct": "Narcissism",
+    "normalized_construct": null,
+    "measured_by": "German Version of the Dirty Dozen",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .74 and .82",
+    "justification": "The German Version of the Dirty Dozen (Küfner et al., 2015) was employed to measure the three traits of the Dark Triad: psychopathy, narcissism, and Machiavellianism (assessed with four items each)."
+  },
+  {
+    "construct": "Machiavellianism",
+    "normalized_construct": null,
+    "measured_by": "German Version of the Dirty Dozen",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .79 and .82",
+    "justification": "The German Version of the Dirty Dozen (Küfner et al., 2015) was employed to measure the three traits of the Dark Triad: psychopathy, narcissism, and Machiavellianism (assessed with four items each)."
+  },
+  {
+    "construct": "Affinity for Technology Interaction",
+    "normalized_construct": null,
+    "measured_by": "Affinity for Technology Interaction (ATI) scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α =.91 and .92",
+    "justification": "We used the Affinity for Technology Interaction (ATI) scale (Franke et al., 2019) to assess the tendency to actively engage in technology interaction."
+  },
+  {
+    "construct": "Negative Attitudes towards Robots",
+    "normalized_construct": null,
+    "measured_by": "Negative Attitudes towards Robots Scale (NARS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .75 and .74, α = .72 and .70, and α = .63 and .67",
+    "justification": "The German version of the Negative Attitudes towards Robots Scale (NARS; Nomura et al., 2008) was used to capture attitudes concerning interaction and communication with robots."
+  },
+  {
+    "construct": "Moral appropriateness",
+    "normalized_construct": null,
+    "measured_by": "moral appropriateness rating",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading the main text of a scenario, participants first indicated whether they judged it morally appropriate or not for the human or artificial agent to take the suggested action."
+  },
+  {
+    "construct": "Blame",
+    "normalized_construct": null,
+    "measured_by": "visual analog scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then rated how much blame the agent deserved for their choice on a visual analog scale ranging from \"no blame at all\" to \"maximum blame\"; see also supplement for a depiction of the scale)"
+  },
+  {
+    "construct": "Trust",
+    "normalized_construct": null,
+    "measured_by": "8-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trust was evaluated on an 8-point Likert scale ranging from 0 = \"not at all\" (trustworthy) to 7 = \"very much\"."
+  }
+]

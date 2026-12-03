@@ -1,0 +1,272 @@
+[
+  {
+    "construct": "Wrath",
+    "normalized_construct": null,
+    "measured_by": "Vices and Virtues Scales (VAVS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Veselka et al. 2014introduced the Vices and Virtues Scales (VAVS), which includes subscales for Anger (Wrath), Envy, Gluttony, Greed, Lust, Pride, and Sloth scottbarrykaufman.com scottbarrykaufman.com ."
+  },
+  {
+    "construct": "Envy",
+    "normalized_construct": null,
+    "measured_by": "Vices and Virtues Scales (VAVS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Veselka et al. 2014introduced the Vices and Virtues Scales (VAVS), which includes subscales for Anger (Wrath), Envy, Gluttony, Greed, Lust, Pride, and Sloth scottbarrykaufman.com scottbarrykaufman.com ."
+  },
+  {
+    "construct": "Gluttony",
+    "normalized_construct": null,
+    "measured_by": "Vices and Virtues Scales (VAVS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Veselka et al. 2014introduced the Vices and Virtues Scales (VAVS), which includes subscales for Anger (Wrath), Envy, Gluttony, Greed, Lust, Pride, and Sloth scottbarrykaufman.com scottbarrykaufman.com ."
+  },
+  {
+    "construct": "Greed",
+    "normalized_construct": null,
+    "measured_by": "Vices and Virtues Scales (VAVS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Veselka et al. 2014introduced the Vices and Virtues Scales (VAVS), which includes subscales for Anger (Wrath), Envy, Gluttony, Greed, Lust, Pride, and Sloth scottbarrykaufman.com scottbarrykaufman.com ."
+  },
+  {
+    "construct": "Lust",
+    "normalized_construct": null,
+    "measured_by": "Vices and Virtues Scales (VAVS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Veselka et al. 2014introduced the Vices and Virtues Scales (VAVS), which includes subscales for Anger (Wrath), Envy, Gluttony, Greed, Lust, Pride, and Sloth scottbarrykaufman.com scottbarrykaufman.com ."
+  },
+  {
+    "construct": "Pride",
+    "normalized_construct": null,
+    "measured_by": "Vices and Virtues Scales (VAVS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Veselka et al. 2014introduced the Vices and Virtues Scales (VAVS), which includes subscales for Anger (Wrath), Envy, Gluttony, Greed, Lust, Pride, and Sloth scottbarrykaufman.com scottbarrykaufman.com ."
+  },
+  {
+    "construct": "Sloth",
+    "normalized_construct": null,
+    "measured_by": "Vices and Virtues Scales (VAVS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Veselka et al. 2014introduced the Vices and Virtues Scales (VAVS), which includes subscales for Anger (Wrath), Envy, Gluttony, Greed, Lust, Pride, and Sloth scottbarrykaufman.com scottbarrykaufman.com ."
+  },
+  {
+    "construct": "Greed",
+    "normalized_construct": null,
+    "measured_by": "Dispositional Greed Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We'll generate a broad item pool per catalyst, referencing not only the VAVS items (70 items total in VAVS) scottbarrykaufman.com but also other related scales: e.g. items from the Dispositional Greed Scale for Greed (which has proven reliable pubmed.ncbi.nlm.nih.gov ), Trait Anger scales for Wrath, Narcissistic Personality Inventory for Pride elements, Erotophilia/Sociosexuality scales for Lust, Dispositional Envy Scale, Barratt Impulsiveness (eating subfactor) for Gluttony, and Work Avoidance/Procrastination scales for Sloth."
+  },
+  {
+    "construct": "Wrath",
+    "normalized_construct": null,
+    "measured_by": "Trait Anger scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We'll generate a broad item pool per catalyst, referencing not only the VAVS items (70 items total in VAVS) scottbarrykaufman.com but also other related scales: e.g. items from the Dispositional Greed Scale for Greed (which has proven reliable pubmed.ncbi.nlm.nih.gov ), Trait Anger scales for Wrath, Narcissistic Personality Inventory for Pride elements, Erotophilia/Sociosexuality scales for Lust, Dispositional Envy Scale, Barratt Impulsiveness (eating subfactor) for Gluttony, and Work Avoidance/Procrastination scales for Sloth."
+  },
+  {
+    "construct": "Pride",
+    "normalized_construct": null,
+    "measured_by": "Narcissistic Personality Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We'll generate a broad item pool per catalyst, referencing not only the VAVS items (70 items total in VAVS) scottbarrykaufman.com but also other related scales: e.g. items from the Dispositional Greed Scale for Greed (which has proven reliable pubmed.ncbi.nlm.nih.gov ), Trait Anger scales for Wrath, Narcissistic Personality Inventory for Pride elements, Erotophilia/Sociosexuality scales for Lust, Dispositional Envy Scale, Barratt Impulsiveness (eating subfactor) for Gluttony, and Work Avoidance/Procrastination scales for Sloth."
+  },
+  {
+    "construct": "Lust",
+    "normalized_construct": null,
+    "measured_by": "Erotophilia/Sociosexuality scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We'll generate a broad item pool per catalyst, referencing not only the VAVS items (70 items total in VAVS) scottbarrykaufman.com but also other related scales: e.g. items from the Dispositional Greed Scale for Greed (which has proven reliable pubmed.ncbi.nlm.nih.gov ), Trait Anger scales for Wrath, Narcissistic Personality Inventory for Pride elements, Erotophilia/Sociosexuality scales for Lust, Dispositional Envy Scale, Barratt Impulsiveness (eating subfactor) for Gluttony, and Work Avoidance/Procrastination scales for Sloth."
+  },
+  {
+    "construct": "Envy",
+    "normalized_construct": null,
+    "measured_by": "Dispositional Envy Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We'll generate a broad item pool per catalyst, referencing not only the VAVS items (70 items total in VAVS) scottbarrykaufman.com but also other related scales: e.g. items from the Dispositional Greed Scale for Greed (which has proven reliable pubmed.ncbi.nlm.nih.gov ), Trait Anger scales for Wrath, Narcissistic Personality Inventory for Pride elements, Erotophilia/Sociosexuality scales for Lust, Dispositional Envy Scale, Barratt Impulsiveness (eating subfactor) for Gluttony, and Work Avoidance/Procrastination scales for Sloth."
+  },
+  {
+    "construct": "Gluttony",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We'll generate a broad item pool per catalyst, referencing not only the VAVS items (70 items total in VAVS) scottbarrykaufman.com but also other related scales: e.g. items from the Dispositional Greed Scale for Greed (which has proven reliable pubmed.ncbi.nlm.nih.gov ), Trait Anger scales for Wrath, Narcissistic Personality Inventory for Pride elements, Erotophilia/Sociosexuality scales for Lust, Dispositional Envy Scale, Barratt Impulsiveness (eating subfactor) for Gluttony, and Work Avoidance/Procrastination scales for Sloth."
+  },
+  {
+    "construct": "Sloth",
+    "normalized_construct": null,
+    "measured_by": "Work Avoidance/Procrastination scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We'll generate a broad item pool per catalyst, referencing not only the VAVS items (70 items total in VAVS) scottbarrykaufman.com but also other related scales: e.g. items from the Dispositional Greed Scale for Greed (which has proven reliable pubmed.ncbi.nlm.nih.gov ), Trait Anger scales for Wrath, Narcissistic Personality Inventory for Pride elements, Erotophilia/Sociosexuality scales for Lust, Dispositional Envy Scale, Barratt Impulsiveness (eating subfactor) for Gluttony, and Work Avoidance/Procrastination scales for Sloth."
+  },
+  {
+    "construct": "Wrath",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We predict: ■ High Wrath (anger) => more likely to reject low ultimatum offers (punish unfairness), and to mete out punishment in a trust game."
+  },
+  {
+    "construct": "Greed",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "• Trade-offs and Conflicts: Often, two or more drives conflict in a decision. For example, Greed vs. Wrath -in a negotiation or game, greed would urge one to accept any gain, but wrath may urge rejecting a gain to punish unfairness. The Ultimatum Game scenario highlights this: rational self-interest (greed for money) is trumped by anger at injustice, leading people to reject low offers at personal cost discovermagazine.com ."
+  },
+  {
+    "construct": "Envy",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "■ High Envy => possibly reject offers that give them less than the other (even if positive for them), or in a public goods game, they might contribute less if others might benefit more."
+  },
+  {
+    "construct": "Pride",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "• Ultimatum Game & Fairness: Rationally, the responder should accept any non-zero offer. But many reject low offers (~50% reject 20% splits) out of a sense of fairness or to punish greed discovermagazine.com . This is Wrath (punishment) and Pride (not wanting to be humiliated) at work."
+  },
+  {
+    "construct": "Greed",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "■ High Greed => in Dictator games, keep more money for themselves (consistent with findings that greedy people allocated more to themselves in such games pubmed.ncbi.nlm.nih.gov )."
+  },
+  {
+    "construct": "Envy",
+    "normalized_construct": null,
+    "measured_by": "Public Goods game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "■ High Envy => possibly reject offers that give them less than the other (even if positive for them), or in a public goods game, they might contribute less if others might benefit more."
+  },
+  {
+    "construct": "Wrath",
+    "normalized_construct": null,
+    "measured_by": "ETHD scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will develop a self-report questionnaire that assesses each of the seven ETHD catalysts."
+  },
+  {
+    "construct": "Greed",
+    "normalized_construct": null,
+    "measured_by": "ETHD scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will develop a self-report questionnaire that assesses each of the seven ETHD catalysts."
+  },
+  {
+    "construct": "Lust",
+    "normalized_construct": null,
+    "measured_by": "ETHD scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will develop a self-report questionnaire that assesses each of the seven ETHD catalysts."
+  },
+  {
+    "construct": "Pride",
+    "normalized_construct": null,
+    "measured_by": "ETHD scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will develop a self-report questionnaire that assesses each of the seven ETHD catalysts."
+  },
+  {
+    "construct": "Envy",
+    "normalized_construct": null,
+    "measured_by": "ETHD scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will develop a self-report questionnaire that assesses each of the seven ETHD catalysts."
+  },
+  {
+    "construct": "Gluttony",
+    "normalized_construct": null,
+    "measured_by": "ETHD scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will develop a self-report questionnaire that assesses each of the seven ETHD catalysts."
+  },
+  {
+    "construct": "Sloth",
+    "normalized_construct": null,
+    "measured_by": "ETHD scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will develop a self-report questionnaire that assesses each of the seven ETHD catalysts."
+  }
+]

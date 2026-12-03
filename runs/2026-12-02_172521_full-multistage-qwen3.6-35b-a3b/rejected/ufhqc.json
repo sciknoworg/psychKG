@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.8
+    },
+    "record": {
+      "construct": "motivation",
+      "normalized_construct": null,
+      "measured_by": "Motivation and Pleasure Scale (MAP-SR)",
+      "population": "community sample (n=127)",
+      "setting": "self-report survey",
+      "statistic": "p=0.0267",
+      "reliability": null,
+      "justification": "To examine motivation and pleasure, participants completed the Motivation and Pleasure Scale(MAP-SR; Llerena et al., 2013)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.8
+    },
+    "record": {
+      "construct": "pleasure",
+      "normalized_construct": null,
+      "measured_by": "Motivation and Pleasure Scale (MAP-SR)",
+      "population": "community sample (n=127)",
+      "setting": "self-report survey",
+      "statistic": "p=0.0267",
+      "reliability": null,
+      "justification": "To examine motivation and pleasure, participants completed the Motivation and Pleasure Scale(MAP-SR; Llerena et al., 2013)."
+    }
+  }
+]

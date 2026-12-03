@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "social-comparative standing",
+    "normalized_construct": null,
+    "measured_by": "percentile items",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual terminals",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a set of percentile items-one for each of the 20 behaviors-in random order. The items focused on social comparative standing of behavior frequency, and asked participants to place themselves relative to 99 other people who took the study."
+  },
+  {
+    "construct": "absolute frequency of engagement",
+    "normalized_construct": null,
+    "measured_by": "absolute questions",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual terminals",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants responded to 20 nonsocial frequency or proportion questionshenceforth called absolute questions. For some behaviors, the absolute question asked for the frequency the participant engaged in the behavior within a particular time-period."
+  },
+  {
+    "construct": "commonness among students",
+    "normalized_construct": null,
+    "measured_by": "commonness-amongstudents ratings",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual terminals",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, before demographic questions and a debriefing, participants gave 20 personalfrequency ratings (1=I don't do this; 6=I do this very frequently) and 20 commonness-amongstudents ratings (1=very uncommon; 5=very common) in two counterbalanced blocks."
+  },
+  {
+    "construct": "healthiness",
+    "normalized_construct": null,
+    "measured_by": "healthiness items",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual terminals",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A third change was that two sets of healthiness items were answered after the other manipulation check measures. These first of these healthiness measures, which were the same as those used in pilot testing for Study 1, asked: \"Would you consider these behaviors to be positive health behaviors or negative health behaviors?\"-with response options of positive, negative, or neither/neutral."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual terminals",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A fourth change was the addition of the 7-item expanded Cognitive Reflection Test (CRT) administered right before the demographic questions (Bialek & Pennycook, 2018;Frederick, 2005;Srol et al., 2018)."
+  },
+  {
+    "construct": "absolute-other estimates",
+    "normalized_construct": null,
+    "measured_by": "absolute-other questions",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual terminals",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A second change was that after participants completed the 20 self-absolute questions, they completed the newly added absolute-other questions. For each of the 20 behaviors, they gave an absolute estimate about behavior of the \"typical University of Iowa student.\""
+  },
+  {
+    "construct": "ACT scores",
+    "normalized_construct": null,
+    "measured_by": "demographic questions",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual terminals",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Among the demographic questions, we also asked participants to report their ACT scores or SAT scores."
+  },
+  {
+    "construct": "SAT scores",
+    "normalized_construct": null,
+    "measured_by": "demographic questions",
+    "population": "University of Iowa undergraduates",
+    "setting": "individual terminals",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Among the demographic questions, we also asked participants to report their ACT scores or SAT scores."
+  }
+]

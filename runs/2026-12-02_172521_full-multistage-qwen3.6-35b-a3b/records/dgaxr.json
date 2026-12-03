@@ -1,0 +1,332 @@
+[
+  {
+    "construct": "Social Conservatism",
+    "normalized_construct": null,
+    "measured_by": "Social Conservatism scale (Everett, 2013)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .885",
+    "justification": "Social Conservatism (Everett, 2013) 7-item scale. Participants indicate their warmth towards a set of policies. Policies: abortion, traditional marriage, traditional values, family unit, religion, patriotism, military and national security. Scale of 0-100 with intervals of 10."
+  },
+  {
+    "construct": "Economic Conservatism",
+    "normalized_construct": null,
+    "measured_by": "Economic Conservatism scale (Everett, 2013)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .773",
+    "justification": "Economic Conservatism (Everett, 2013) 5-item scale. Participants indicate their warmth towards a set of policies. Policies: limited government, fiscal responsibility, welfare benefits, business, gun ownership. Scale of 0-100 with intervals of 10."
+  },
+  {
+    "construct": "Nationalism",
+    "normalized_construct": null,
+    "measured_by": "Nationalism scale (Sidanius et al., 1997)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .894",
+    "justification": "Nationalism (Sidanius et al., 1997) 9-item scale. Participants rate their agreement with statements such as \"The United States is no more superior than any other country\" (Reverse-coded) and \"We should do anything necessary to increase the power of our country, even if it means war\"."
+  },
+  {
+    "construct": "Patriotism",
+    "normalized_construct": null,
+    "measured_by": "Patriotism scale (Federico, Golec, & Dial, 2005)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .935",
+    "justification": "Patriotism (Federico, Golec, & Dial, 2005) 9-item scale. Participants rate their agreement with statements such as \"I find the sight of the American flag very moving\" and \"I have great love for my country\"."
+  },
+  {
+    "construct": "Authoritarianism",
+    "normalized_construct": null,
+    "measured_by": "Authoritarianism scale (Hetherington & Weiler, 2009)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .854",
+    "justification": "Authoritarianism (Hetherington & Weiler, 2009) 4-item scale. Participants indicate whether they believe children ought to be \"obedient\", \"respectful\", and \"well-mannered\" or \"curious\", \"independent\", and \"self-reliant\"."
+  },
+  {
+    "construct": "Social Dominance Orientation",
+    "normalized_construct": null,
+    "measured_by": "Social Dominance Orientation scale (Pratto et al., 2012)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .891",
+    "justification": "Social Dominance Orientation (Pratto et al., 2012) 4-item scale. Participants rate their agreement with statements such as \"we should not push for group equality\" and \"superior groups should dominate inferior groups\". Scale of 0-100 with intervals of 10."
+  },
+  {
+    "construct": "System Justification",
+    "normalized_construct": null,
+    "measured_by": "System Justification scale (Kay & Jost, 2003)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .914",
+    "justification": "System Justification (Kay & Jost, 2003) 8-item scale. Participants are presented with statements such as \"In general, American society is fair\" and \"American society is set up so that people usually get what they deserve\"."
+  },
+  {
+    "construct": "Religious Prayer Frequency",
+    "normalized_construct": null,
+    "measured_by": "Religious Prayer Frequency (Pew Research Centre)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Religious Prayer Frequency (Pew Research Centre) Participants were asked: \"People practice their religion in different ways. Outside of attending religious services, how often do you pray?\" Response options: several times a day, once a day, a few times a week, once a week, a few times a month, seldom, never."
+  },
+  {
+    "construct": "Religious Service Attendance Frequency",
+    "normalized_construct": null,
+    "measured_by": "Religious Service Attendance Frequency (Pew Research Centre)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Religious Service Attendance Frequency (Pew Research Centre) Participants were asked: \"Aside from weddings and funerals, how often do you attend religious services?\" Response options: more than once a week, once a week, once or twice a month, a few times a year, seldom, never."
+  },
+  {
+    "construct": "Extreme Pro-Group Actions",
+    "normalized_construct": null,
+    "measured_by": "Extreme Pro-Group Actions scale (Swann et al., 2009)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .867",
+    "justification": "Extreme Pro-Group Actions (Swann et al., 2009) 5-item scale. Participants are asked to rate their agreement with statements such as \"I would fight someone insulting or making fun of America as a whole\" and \"I would sacrifice my life if it saved another American's life\"."
+  },
+  {
+    "construct": "Dogmatism",
+    "normalized_construct": null,
+    "measured_by": "Dogmatism scale (Shearman & Levine, 2006)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .834",
+    "justification": "Dogmatism (Shearman & Levine, 2006) 11-item updated version of Altemeyer's (2002) measure of dogmatism."
+  },
+  {
+    "construct": "Intellectual Humility",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Intellectual Humility Scale (Krumrei-Mancuso & Rouse, 2016)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Intellectual Humility (Krumrei-Mancuso & Rouse, 2016) Comprehensive Intellectual Humility Scale measuring 4 facets of intellectual humility: Factor 1: Independence of Intellect and Ego Factor 2: Openness to Revising One's Viewpoint Factor 3: Respect for Others' Viewpoints Factor 4: Lack of Intellectual Overconfidence"
+  },
+  {
+    "construct": "Independence of Intellect and Ego",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Intellectual Humility Scale (Krumrei-Mancuso & Rouse, 2016)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .920",
+    "justification": "Intellectual Humility (Krumrei-Mancuso & Rouse, 2016) Comprehensive Intellectual Humility Scale measuring 4 facets of intellectual humility: Factor 1: Independence of Intellect and Ego Factor 2: Openness to Revising One's Viewpoint Factor 3: Respect for Others' Viewpoints Factor 4: Lack of Intellectual Overconfidence"
+  },
+  {
+    "construct": "Openness to Revising One's Viewpoint",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Intellectual Humility Scale (Krumrei-Mancuso & Rouse, 2016)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .865",
+    "justification": "Intellectual Humility (Krumrei-Mancuso & Rouse, 2016) Comprehensive Intellectual Humility Scale measuring 4 facets of intellectual humility: Factor 1: Independence of Intellect and Ego Factor 2: Openness to Revising One's Viewpoint Factor 3: Respect for Others' Viewpoints Factor 4: Lack of Intellectual Overconfidence"
+  },
+  {
+    "construct": "Respect for Others' Viewpoints",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Intellectual Humility Scale (Krumrei-Mancuso & Rouse, 2016)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .881",
+    "justification": "Intellectual Humility (Krumrei-Mancuso & Rouse, 2016) Comprehensive Intellectual Humility Scale measuring 4 facets of intellectual humility: Factor 1: Independence of Intellect and Ego Factor 2: Openness to Revising One's Viewpoint Factor 3: Respect for Others' Viewpoints Factor 4: Lack of Intellectual Overconfidence"
+  },
+  {
+    "construct": "Lack of Intellectual Overconfidence",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Intellectual Humility Scale (Krumrei-Mancuso & Rouse, 2016)",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .837",
+    "justification": "Intellectual Humility (Krumrei-Mancuso & Rouse, 2016) Comprehensive Intellectual Humility Scale measuring 4 facets of intellectual humility: Factor 1: Independence of Intellect and Ego Factor 2: Openness to Revising One's Viewpoint Factor 3: Respect for Others' Viewpoints Factor 4: Lack of Intellectual Overconfidence"
+  },
+  {
+    "construct": "Caution",
+    "normalized_construct": null,
+    "measured_by": "37 cognitive tasks",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "cognitive tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 5-factor cognitive ontology was created by decomposing each of the 37 cognitive tasks into multiple dependent measures that reflected psychologically-meaningful variables... This resulted in a total of 129 dependent cognitive measures, which exploratory factor analysis and model selection based on the Bayesian information criterion (BIC) reduced to 5 primary cognitive factors labelled according to their strongest loading variables: (1) Caution (reflecting variables associated with working memory capacity, planning, cognitive flexibility, and other higher-order strategies occurring at a longer time-scale than the speeded decisions modelled by the DDM)."
+  },
+  {
+    "construct": "Perceptual Processing Time",
+    "normalized_construct": null,
+    "measured_by": "37 cognitive tasks",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "cognitive tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(2) Perceptual Processing Time (capturing the DDM non-decision time parameter and stop-signal reaction times associated with response inhibition processes)"
+  },
+  {
+    "construct": "Speed of Evidence Accumulation",
+    "normalized_construct": null,
+    "measured_by": "37 cognitive tasks",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "cognitive tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(3) Speed of Evidence Accumulation (capturing the DDM drift rate parameter and other related processes)"
+  },
+  {
+    "construct": "Temporal Discounting",
+    "normalized_construct": null,
+    "measured_by": "37 cognitive tasks",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "cognitive tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(4) Temporal Discounting (reflecting variables associated with ability to delay immediate gratification for a larger future reward)"
+  },
+  {
+    "construct": "Strategic Information Processing",
+    "normalized_construct": null,
+    "measured_by": "37 cognitive tasks",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "cognitive tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(5) Strategic Information Processing"
+  },
+  {
+    "construct": "Goal-directedness",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Sensation seeking",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Emotional control",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Ethical risk-taking",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Risk perception",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Eating control",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Mindfulness",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Financial risk-taking",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  },
+  {
+    "construct": "Social risk-taking",
+    "normalized_construct": null,
+    "measured_by": "22 personality surveys",
+    "population": "U.S. residents recruited via Amazon Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The resulting 12 personality factors were labeled based on their associated measures as indexing: (1) goal-directedness, (2) impulsivity, (3) reward sensitivity, (4) sensation seeking, (5) emotional control, (6) agreeableness, (7) ethical risk-taking, (8) risk perception, (9) eating control, (10) mindfulness, (11) financial risk-taking, and (12) social risk-taking."
+  }
+]

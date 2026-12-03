@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "causal responsibility",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Responses to the first two questions was made on a scale of 0 (Not at all) to 100 (Completely), and for punishment on a scale of 0 (No punishment) and 100 (Maximum punishment [i.e., life imprisonment])."
+  },
+  {
+    "construct": "blame",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Responses to the first two questions was made on a scale of 0 (Not at all) to 100 (Completely), and for punishment on a scale of 0 (No punishment) and 100 (Maximum punishment [i.e., life imprisonment])."
+  },
+  {
+    "construct": "punishment",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Responses to the first two questions was made on a scale of 0 (Not at all) to 100 (Completely), and for punishment on a scale of 0 (No punishment) and 100 (Maximum punishment [i.e., life imprisonment])."
+  },
+  {
+    "construct": "foreseeability",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also answered the question 'How foreseeable do you think V's death was to each person?' on a scale of 0-100."
+  }
+]

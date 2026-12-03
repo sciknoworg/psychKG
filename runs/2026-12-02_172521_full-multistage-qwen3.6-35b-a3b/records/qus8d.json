@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "prices",
+    "normalized_construct": null,
+    "measured_by": "price rating task",
+    "population": "32 Indiana University undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Figure 1: Diagram of the price rating task. Participants were reminded before each trial what type of response they were giving (buy / sell / rate) and whether there was time pressure (speed / precision; left panel). They gave their response by clicking on a semicircular scale (middle / right panels)."
+  },
+  {
+    "construct": "prices",
+    "normalized_construct": null,
+    "measured_by": "semicircular scale",
+    "population": "32 Indiana University undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the buying, selling, and rating trials, after clicking the circular fixation, participants instead saw a single gamble appear in the middle of the screen along with a semicircular scale like the one shown in Figure (middle / right panels). They gave their price response using this scale."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "choice trials",
+    "population": "32 Indiana University undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "4. Choice, where participants selected which of a pair of gambles presented on the screen they would prefer to play."
+  }
+]

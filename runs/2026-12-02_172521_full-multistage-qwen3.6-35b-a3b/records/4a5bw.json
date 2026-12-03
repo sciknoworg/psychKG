@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "self-rated knowledge of NFL football",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": "AMT participants",
+    "setting": "Qualtrics survey system",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They then rated their knowledge of NFL football on a 5-point scale: extremely knowledgeable, very knowledgeable, moderately knowledgeable, slightly knowledgeable, and not knowledgeable at all."
+  },
+  {
+    "construct": "confidence in prediction",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": "AMT participants",
+    "setting": "Qualtrics survey system",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To make predictions about each game, participants first made a prediction about which team they believed would win, then they rated their confidence in this prediction on a 5-point scale: guess, low confidence, moderate confidence, high confidence, and very high confidence."
+  },
+  {
+    "construct": "meta-cognitive estimation of agreement",
+    "normalized_construct": null,
+    "measured_by": "slider",
+    "population": "AMT participants",
+    "setting": "Qualtrics survey system",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants estimated the percentage of others they believed would agree with their prediction. This percentage estimation was done with a slider that showed the exact whole number from 0 to 100 being selected as the slider was moved, as well as permanent indicators 0, 10, . . . , 100 on a scale."
+  }
+]

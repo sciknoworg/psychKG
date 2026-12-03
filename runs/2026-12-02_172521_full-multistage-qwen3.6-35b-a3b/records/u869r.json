@@ -1,0 +1,202 @@
+[
+  {
+    "construct": "sociability",
+    "normalized_construct": null,
+    "measured_by": "Learning Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This paradigm was adapted from work on the rewarding nature of self-disclosure (Tamir & Mitchell, 2012) and should facilitate judgments of how sociable the Listener is."
+  },
+  {
+    "construct": "friendliness",
+    "normalized_construct": null,
+    "measured_by": "Photo Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These games were designed to prompt inferences primarily about friendliness, cautiousness, patience, strategy, and generosity, respectively."
+  },
+  {
+    "construct": "cautiousness",
+    "normalized_construct": null,
+    "measured_by": "Gambling Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavior in this game should facilitate judgments of the degree to which a player is cautious or prone to taking risks."
+  },
+  {
+    "construct": "patience",
+    "normalized_construct": null,
+    "measured_by": "Delay Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, the game takes the form of a dyadic delay discounting paradigm (e.g., Becker, DeGroot & Marschak, 1964;Myerson & Green, 1995), where the Decider's choices should facilitate judgments of how patient or impulsive they are."
+  },
+  {
+    "construct": "strategy",
+    "normalized_construct": null,
+    "measured_by": "Rock-Paper-Scissors",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Since victory in the game requires making predictions about what the other player will throw, in an iterative context, behavior in the game should facilitate judgments of how strategic a player is."
+  },
+  {
+    "construct": "generosity",
+    "normalized_construct": null,
+    "measured_by": "Giveaway Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, the game is formulated like a typical Dictator game (Kahneman, Knetsch, and Thaler 1986;Forsythe et al. 1994); behavior in the game should facilitate judgments of the Giver's generosity."
+  },
+  {
+    "construct": "compassionate",
+    "normalized_construct": null,
+    "measured_by": "Tradeoff Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These included a Tradeoff Game (where targets could either choose to receive a financial bonus or forego that bonus to prevent a Receiver from experiencing physical pain [adapted from FeldmanHall et al., 2012], revealing information about the trait compassionate)"
+  },
+  {
+    "construct": "decisive",
+    "normalized_construct": null,
+    "measured_by": "Preferences Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "a Preferences Game (where targets answered questions about simple binary preferences and received a bonus based on how fast they responded, revealing information about the trait decisive)"
+  },
+  {
+    "construct": "persistence",
+    "normalized_construct": null,
+    "measured_by": "Thermometer Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "a Thermometer Game (where targets tried to increase a thermometer's temperature with probabilistically-effective mouse clicks and received a bonus if they reached 100° F within 30 seconds, revealing information about their persistence [akin to the motivation measure in Ames & Fiske, 2015])"
+  },
+  {
+    "construct": "smart",
+    "normalized_construct": null,
+    "measured_by": "Testing Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "and Testing Game (where targets answered Math and Verbal GRE questions and received a bonus for correct answers, revealing information about the trait smart [as in Hackel, Mende-Siedlecki, Loken, & Amodio, 2022])."
+  },
+  {
+    "construct": "valence",
+    "normalized_construct": null,
+    "measured_by": "Valence Ratings Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants rated the valence of all 40 traits they encountered in the main task. These ratings were made on a scale from -3 (\"very negative\") to +3 (\"very positive\"), with the midpoint 0 anchored with \"neither negative nor positive.\""
+  },
+  {
+    "construct": "perceived similarity",
+    "normalized_construct": null,
+    "measured_by": "Trait-trait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants read 91 pairs of traits (taken from the list of fourteen trait adjectives described above) and rated how similar each pair of traits was to each other (1 to 7 scale, 1 = \"not at all similar\" and 7= \"extremely similar\")."
+  },
+  {
+    "construct": "perceived similarity",
+    "normalized_construct": null,
+    "measured_by": "Trait Pairs Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similar to the trait pairs task in our previous pilot studies, participants also were presented with 30 trait pairs to rate on a 7-point scale from \"very dissimilar\" to \"very similar.\" (The midpoint of the scale was anchored with \"neither dissimilar nor similar.\")"
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "Task-trait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this information, they then rated the extent to which they could infer that this player was cautious, cheerful, cooperative, friendly, generous, impulsive, intellectual, patient, reliable, self-disciplined, smart, sociable, strategic, and trustworthy."
+  },
+  {
+    "construct": "cooperative",
+    "normalized_construct": null,
+    "measured_by": "Task-trait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this information, they then rated the extent to which they could infer that this player was cautious, cheerful, cooperative, friendly, generous, impulsive, intellectual, patient, reliable, self-disciplined, smart, sociable, strategic, and trustworthy."
+  },
+  {
+    "construct": "reliable",
+    "normalized_construct": null,
+    "measured_by": "Task-trait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this information, they then rated the extent to which they could infer that this player was cautious, cheerful, cooperative, friendly, generous, impulsive, intellectual, patient, reliable, self-disciplined, smart, sociable, strategic, and trustworthy."
+  },
+  {
+    "construct": "self-disciplined",
+    "normalized_construct": null,
+    "measured_by": "Task-trait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this information, they then rated the extent to which they could infer that this player was cautious, cheerful, cooperative, friendly, generous, impulsive, intellectual, patient, reliable, self-disciplined, smart, sociable, strategic, and trustworthy."
+  },
+  {
+    "construct": "impulsive",
+    "normalized_construct": null,
+    "measured_by": "Task-trait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this information, they then rated the extent to which they could infer that this player was cautious, cheerful, cooperative, friendly, generous, impulsive, intellectual, patient, reliable, self-disciplined, smart, sociable, strategic, and trustworthy."
+  },
+  {
+    "construct": "intellectual",
+    "normalized_construct": null,
+    "measured_by": "Task-trait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this information, they then rated the extent to which they could infer that this player was cautious, cheerful, cooperative, friendly, generous, impulsive, intellectual, patient, reliable, self-disciplined, smart, sociable, strategic, and trustworthy."
+  },
+  {
+    "construct": "cheerful",
+    "normalized_construct": null,
+    "measured_by": "Task-trait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this information, they then rated the extent to which they could infer that this player was cautious, cheerful, cooperative, friendly, generous, impulsive, intellectual, patient, reliable, self-disciplined, smart, sociable, strategic, and trustworthy."
+  }
+]

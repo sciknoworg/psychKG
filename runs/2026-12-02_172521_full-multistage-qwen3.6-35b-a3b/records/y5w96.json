@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cognitive effort costs",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Effort Discounting paradigm (Cog-ED)",
+    "population": "Younger and older adult participants (N=310)",
+    "setting": "online sample",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the relationship between experimental measures of cognitive effort costs and daily life mental demand, we employed the Cog-ED as an established experimental paradigm to enable quantitative estimation of the subjective value (i.e., cost) of cognitive effort in older and younger adults (Aschenbrenner et al., 2022;Froböse et al., 2020;Hess, Lothary, et al., 2021;Westbrook et al., 2013)."
+  },
+  {
+    "construct": "daily life mental demand",
+    "normalized_construct": null,
+    "measured_by": "Ecological Momentary Assessment (EMA) protocol",
+    "population": "subset of participants (N=230)",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the relationships between the costs of cognitive effort (i.e., Cog-ED subjective value estimates) and the mental demand of activities in daily life, we invited participants to also complete our EMA protocol."
+  },
+  {
+    "construct": "mental demand",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index (TLX)",
+    "population": "participants",
+    "setting": "self-reported ratings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each run of the N-back, participants completed self-reported ratings of the mental demand, physical demand, temporal demand, effort, frustration, and performance from the preceding task block using the NASA Task Load Index (TLX; Hart, 2006)."
+  }
+]

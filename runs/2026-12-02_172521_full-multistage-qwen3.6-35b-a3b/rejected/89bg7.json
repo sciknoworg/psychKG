@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 75.6
+    },
+    "record": {
+      "construct": "task representation",
+      "normalized_construct": null,
+      "measured_by": "reinforcement learning model",
+      "population": "21 human subjects (12 females; age range: 18-35)",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "We first applied a reinforcement learning model to estimate each subject's learning outcome of task representations, specifically the likelihood of correctly choosing an animal given specific color and orientation cues."
+    }
+  }
+]

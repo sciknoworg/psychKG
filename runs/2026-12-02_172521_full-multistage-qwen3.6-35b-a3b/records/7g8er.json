@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "foraging heuristics",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": "894 Finnish or Finnish-speaking mushroom foragers",
+    "setting": "online survey",
+    "statistic": "77% of foragers report that they often use rules of thumb when foraging.",
+    "reliability": null,
+    "justification": "Using an online survey design, Study 1 charts out the heuristics, simple rules and strategies that foragers report using when mushroom hunting, along with other general foragingrelated questions and demographics."
+  },
+  {
+    "construct": "safe foraging practices",
+    "normalized_construct": null,
+    "measured_by": "open questions",
+    "population": "894 Finnish or Finnish-speaking mushroom foragers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mushroom foraging heuristics were surveyed by asking the following open questions: 1. What rules of thumb do you use pertaining to safe foraging?"
+  },
+  {
+    "construct": "foraging intuition",
+    "normalized_construct": null,
+    "measured_by": "five-point scale",
+    "population": "894 Finnish or Finnish-speaking mushroom foragers",
+    "setting": "online survey",
+    "statistic": "90% of respondents report that they have a 'strong hunch' of the mushrooms they will find prior to going on a foraging trip, and 76% report that they can anticipate what mushrooms grow in a patch based on a quick glance.",
+    "reliability": null,
+    "justification": "Trust in instinct (and not explicable rules of thumb) when foraging."
+  },
+  {
+    "construct": "foraging experience",
+    "normalized_construct": null,
+    "measured_by": "five-point scale",
+    "population": "894 Finnish or Finnish-speaking mushroom foragers",
+    "setting": "online survey",
+    "statistic": "mean experience of 25 years of foraging",
+    "reliability": null,
+    "justification": "Experience I consider myself an experienced mushroom forager."
+  },
+  {
+    "construct": "selective attention",
+    "normalized_construct": null,
+    "measured_by": "search task",
+    "population": "894 Finnish or Finnish-speaking mushroom foragers",
+    "setting": "online survey",
+    "statistic": "A simple linear regression was calculated to predict the number of mushroom varieties mentioned based on self-reported experience ( = 0.08, 95% CI [0.06, 0.10], p = .000, adjusted R 2 = 0.075).",
+    "reliability": null,
+    "justification": "Foragers were presented with a search task. Two pictures were presented in an online survey, one of a mossy coniferous forest ( Figure 10), and another of a drier birch forest ( Figure 11)."
+  }
+]

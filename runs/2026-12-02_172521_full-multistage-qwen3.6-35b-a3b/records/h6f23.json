@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "moral choices",
+    "normalized_construct": null,
+    "measured_by": "moral decision-making task",
+    "population": "30 women",
+    "setting": "fMRI study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before starting the moral decision-making task, participants performed two practice trials. Participants were instructed using an Italian version of the instructions suggested by Christensen et al., 19 and previously used in Cecchetto et al. 20 ."
+  },
+  {
+    "construct": "moral choices",
+    "normalized_construct": null,
+    "measured_by": "4CONFiDE moral set",
+    "population": "30 women",
+    "setting": "fMRI study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 4CONFiDE moral set described in Cecchetto et al. 20 four options: \"I certainly do it\", \"I do it\", \"I do not do it\", and \"I certainly do not do it\". The first two were considered to be utilitarian, as they maximize overall utility (i.e., saving more lives), whereas the second two choices were considered to be non-utilitarian (deontological)."
+  },
+  {
+    "construct": "odor perception",
+    "normalized_construct": null,
+    "measured_by": "odor rating task",
+    "population": "30 women",
+    "setting": "inside the scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether the masking procedure applied to cover the body odor had the expected perceptual impact and was equivalent across olfactory conditions, participants were asked to rate intensity, pleasantness and familiarity of the masker, masked social odor and clean air before and after the moral decision-making task."
+  },
+  {
+    "construct": "odor perception",
+    "normalized_construct": null,
+    "measured_by": "10-point computerized VAS",
+    "population": "30 women",
+    "setting": "inside the scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptual ratings for odor intensity, pleasantness, and familiarity were collected on a 10-point computerized VAS, ranging from \"not at all\" to \"very much\"."
+  },
+  {
+    "construct": "neural activity",
+    "normalized_construct": null,
+    "measured_by": "functional magnetic resonance imaging (fMRI)",
+    "population": "30 women",
+    "setting": "fMRI study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We designed a functional magnetic resonance imaging (fMRI) study in which participants were asked to answer to 64 moral dilemmas during the presentation of a fragrance neutral in pleasantness (masker) or to a social odor concealed by the same fragrance (masked social odor)."
+  }
+]

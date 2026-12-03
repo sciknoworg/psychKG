@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 76.6
+    },
+    "record": {
+      "construct": "umpire sensitivity",
+      "normalized_construct": null,
+      "measured_by": "signal detection paradigm",
+      "population": "elite-level cricket umpires",
+      "setting": "actual elite level cricket matches",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In this study, we assess umpire performance using a signal detection paradigm (Green & Swets, 1966) to take into account the multiple ways to be right (hits and correct rejections) and wrong (misses and false alarms). These rates then underwent a log-linear correction to account for extreme values (Hautus, 1995) and were used to calculate umpire sensitivity (A) and response bias (B) to compare umpire performance (see Zhang and Mueller (2005) for the correct calculation of A rather than A')."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 76.6
+    },
+    "record": {
+      "construct": "response bias",
+      "normalized_construct": null,
+      "measured_by": "signal detection paradigm",
+      "population": "elite-level cricket umpires",
+      "setting": "actual elite level cricket matches",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In this study, we assess umpire performance using a signal detection paradigm (Green & Swets, 1966) to take into account the multiple ways to be right (hits and correct rejections) and wrong (misses and false alarms). These rates then underwent a log-linear correction to account for extreme values (Hautus, 1995) and were used to calculate umpire sensitivity (A) and response bias (B) to compare umpire performance (see Zhang and Mueller (2005) for the correct calculation of A rather than A')."
+    }
+  }
+]

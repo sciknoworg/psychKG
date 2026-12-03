@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice task",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used behavioral and EEG data collected while participants performed a twoalternative forced-choice task where they had to decide whether a Gabor patch presented with added dynamic noise is higher or lower spatial frequency (for details, see Experiment 2 by Nunez et al., 2019)."
+  },
+  {
+    "construct": "choice response times",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice task",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Now consider the data D_m def = {(x_1, y_1), . . . , (x_I, y_I)}, consisting, on the one hand, of N trials of the EEG data x_i and, on the other hand, of the corresponding choice response times (choice-RT) y_i."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice task",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model was individually fitted for each subject using choice-RT and accuracy only and accounted for betweencondition variability within subjects."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Drift-diffusion model (DDM)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": "Spearman correlations between fitted drift rates (δ) and choice-RTs are negatively strong.",
+    "reliability": null,
+    "justification": "z_C comprises of three parameters including drift rate δ, boundary α, non-decision time (ndt) τ."
+  },
+  {
+    "construct": "boundary separation",
+    "normalized_construct": null,
+    "measured_by": "Drift-diffusion model (DDM)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": "strong positive correlations between boundaries (α) and choice-RTs",
+    "reliability": null,
+    "justification": "z_C comprises of three parameters including drift rate δ, boundary α, non-decision time (ndt) τ."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Drift-diffusion model (DDM)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": "strong positive correlations between... nondecision time and choice-RTs",
+    "reliability": null,
+    "justification": "z_C comprises of three parameters including drift rate δ, boundary α, non-decision time (ndt) τ."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Neurocognitive Variational Autoencoder (NCVA)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The estimates in NCVA are regularized by the subject priors obtained from a Bayesian hierarchical fitting of a DDM using MCMC Nunez et al. (2019)."
+  },
+  {
+    "construct": "boundary separation",
+    "normalized_construct": null,
+    "measured_by": "Neurocognitive Variational Autoencoder (NCVA)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Clear clusters of drift rates and non-decision-time estimates depending on the noise conditions can be seen, though boundary estimates are highly overlapped."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Neurocognitive Variational Autoencoder (NCVA)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Clear clusters of drift rates and non-decision-time estimates depending on the noise conditions can be seen, though boundary estimates are highly overlapped."
+  },
+  {
+    "construct": "N200 peak latencies",
+    "normalized_construct": null,
+    "measured_by": "electroencephalography (EEG)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The distributions of the single-trial N200 peak latencies, as well as the amplitudes calculated from the generated signals, closely match those of the original signals at three different noise levels."
+  },
+  {
+    "construct": "N200 peak amplitude",
+    "normalized_construct": null,
+    "measured_by": "electroencephalography (EEG)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The distributions of the single-trial N200 peak latencies, as well as the amplitudes calculated from the generated signals, closely match those of the original signals at three different noise levels."
+  },
+  {
+    "construct": "steady-state visually evoked potentials (SSVEPs)",
+    "normalized_construct": null,
+    "measured_by": "electroencephalography (EEG)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Interestingly, the generative model learns to structure output the steady-state visually evoked potentials (SSVEPs) that occur in response to a visual stimulus flickering at different frequencies, even though it was never explicitly encoded in the model."
+  },
+  {
+    "construct": "N200 peak latencies",
+    "normalized_construct": null,
+    "measured_by": "Neurocognitive Variational Autoencoder (NCVA)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model can generate the variability of the N200 latency with the experimental manipulation of low, medium, and high noise, systematically increasing the N200 latency in the generated signals."
+  },
+  {
+    "construct": "N200 peak amplitude",
+    "normalized_construct": null,
+    "measured_by": "Neurocognitive Variational Autoencoder (NCVA)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The distributions of the single-trial N200 peak latencies, as well as the amplitudes calculated from the generated signals, closely match those of the original signals at three different noise levels."
+  },
+  {
+    "construct": "steady-state visually evoked potentials (SSVEPs)",
+    "normalized_construct": null,
+    "measured_by": "Neurocognitive Variational Autoencoder (NCVA)",
+    "population": "4 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Interestingly, the generative model learns to structure output the steady-state visually evoked potentials (SSVEPs) that occur in response to a visual stimulus flickering at different frequencies, even though it was never explicitly encoded in the model."
+  }
+]

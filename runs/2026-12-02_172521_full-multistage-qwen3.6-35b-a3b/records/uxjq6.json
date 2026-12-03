@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "effort-related decision-making",
+    "normalized_construct": null,
+    "measured_by": "demand avoidance paradigm",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine both implicit and explicit forms of effort-related decisions, we used a demand avoidance paradigm and effort discounting paradigm."
+  },
+  {
+    "construct": "task performance",
+    "normalized_construct": null,
+    "measured_by": "attentional switch task",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "Overall performance was 53.48% (SD = 31.11), which significantly differed from chance (t (78) = 12.42, p < .001).",
+    "reliability": null,
+    "justification": "Based on previous studies (Chong et al., 2017), task performance was computed as the overall percentage of trials in the Effort Experience phase where individuals had at least one hit and no more than two false alarms (i.e. d' > 2)."
+  },
+  {
+    "construct": "metacognitive accuracy",
+    "normalized_construct": null,
+    "measured_by": "metacognition paradigm",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "There was a significant association between age and metacognitive abilities on low effort trials (r = -.36, p = .002) and high effort trials (r = -.23, p = .051).",
+    "reliability": null,
+    "justification": "This allowed us to calculate a discrepancy score between actual performance and rated performance (Fleming & Lau, 2014), which in turn was calculated separately for low and high effort trials performed (i.e. four trials each). Signs were removed so that the discrepancy score could indicate metacognitive accuracy."
+  },
+  {
+    "construct": "effort perception",
+    "normalized_construct": null,
+    "measured_by": "child adapted NASA Task Load Index",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "Perceived effort increased with the number of attentional switches (F (4.21, 185) = 6.79, p < .001)",
+    "reliability": null,
+    "justification": "The NASA Task Load Index was used to measure perceived effort and mental demand of the task and scores were transformed to a scale of 1 to 10."
+  },
+  {
+    "construct": "mental demand",
+    "normalized_construct": null,
+    "measured_by": "child adapted NASA Task Load Index",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "A similar pattern was observed for mental demand (F (4.21, 185) = 8.10, p < .001)",
+    "reliability": null,
+    "justification": "The NASA Task Load Index was used to measure perceived effort and mental demand of the task and scores were transformed to a scale of 1 to 10."
+  },
+  {
+    "construct": "demand avoidance",
+    "normalized_construct": null,
+    "measured_by": "demand avoidance paradigm",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "Across the sample, low effort and high effort options were chosen with equal frequency (low effort choice = 47.2%; see Figure 3A). This did not change with age (r = .15, p = .187).",
+    "reliability": null,
+    "justification": "To examine both implicit and explicit forms of effort-related decisions, we used a demand avoidance paradigm and effort discounting paradigm."
+  },
+  {
+    "construct": "effort discounting",
+    "normalized_construct": null,
+    "measured_by": "effort discounting paradigm",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "There was a significant effect of attentional switches on subjective value (F (3.92, 274.68) = 211.86; p < .001).",
+    "reliability": null,
+    "justification": "The indifference values for each effort level were determined and used to calculate a discounting function for which the area under the curve was computed for each participant (Myerson, Green, & Warusawitharana, 2001)."
+  },
+  {
+    "construct": "stated preference",
+    "normalized_construct": null,
+    "measured_by": "preference statement",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "Across all children, there was no stated preference for either option (low effort preference = 46.8%). This did however change with age (r = -.24, p = .031)",
+    "reliability": null,
+    "justification": "After the 30 choices, participants were asked to state which of the two witches they preferred. The preference statement reflects a more explicit form of decision making as participants are asked to report a preference (i.e. subtle cuing; Kool et al., 2010)."
+  },
+  {
+    "construct": "choice behaviour",
+    "normalized_construct": null,
+    "measured_by": "demand avoidance paradigm",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "low effort choice = 47.2%",
+    "reliability": null,
+    "justification": "Choice behaviour from the demand avoidance paradigm reflects an implicit form of effort-based decision."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "metacognition paradigm",
+    "population": "79 5-11-year-olds",
+    "setting": "school",
+    "statistic": "There was a significant association between age and metacognitive abilities on low effort trials (r = -.36, p = .002) and high effort trials (r = -.23, p = .051).",
+    "reliability": null,
+    "justification": "To obtain a measure of metacognitive insight into their task performance, participants performed 8 trials of the attentional switch task, half of which required them to make 2 and the other half 6 attentional switches. After each trial, participants rated on a 6-point scale how well they thought they had done (from 'Very poorly' to 'Very well')."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "change-detection task",
+    "population": "174 Prolific workers",
+    "setting": "online sessions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we estimated individuals' working memory capacity using a well-known change-detection task (Balaban et al., 2019;Luck & Vogel, 1997)."
+  },
+  {
+    "construct": "outcome-irrelevant learning",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning task",
+    "population": "174 Prolific workers",
+    "setting": "online sessions",
+    "statistic": "posterior median = 0.09, HDI95% between 0.03 and 0.16",
+    "reliability": null,
+    "justification": "Reinforcement learning task. Participants completed a reinforcement learning bandit task interleaved between the memory array and test array stages of a working memory task (Figure 1). This design allowed us to examine outcome-irrelevant learning processes under different working memory load conditions."
+  }
+]

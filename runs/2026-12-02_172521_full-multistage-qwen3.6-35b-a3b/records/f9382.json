@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "anchoring bias",
+    "normalized_construct": null,
+    "measured_by": "hypothetical patient case descriptions",
+    "population": "advanced medical students",
+    "setting": "online survey",
+    "statistic": "t(217) = -3.06, p = .99",
+    "reliability": null,
+    "justification": "Hypothesis H1 stated that anchoring would lead to the information presented first having a larger effect on the decision, despite overall presenting equal evidence for both diagnoses. An index was created to reflect whether the initial diagnosis (at T1b) matched the symptoms presented first in the descriptions for the two cases (thus having a value of 0, 1 or 2)."
+  },
+  {
+    "construct": "confirmation bias",
+    "normalized_construct": null,
+    "measured_by": "follow-up information requests",
+    "population": "advanced medical students",
+    "setting": "online survey",
+    "statistic": "t(217) = 1.68, p = .047",
+    "reliability": null,
+    "justification": "Hypothesis H2 stated that a confirmation bias would lead participants to seek out information that could support the diagnosis they already preferred. An index was created to reflect the number of times the participants requested information that could support the diagnosis they had stated to prefer (on T1b and T2)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": "advanced medical students",
+    "setting": "online survey",
+    "statistic": "t(67) = 3.75, p < .001, d = 0.45",
+    "reliability": null,
+    "justification": "Participants were subsequently (step 6) asked to decide on a tentative diagnosis (instructed to \"select a diagnosis and indicate your confidence in it\"). The response was made by clicking on a 10-point scale on which the extreme ends represented the highest degree of certainty for the case's two diagnoses."
+  },
+  {
+    "construct": "overconfidence",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": "advanced medical students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the current approach we operationalize \"overconfidence\" as an increase in confidence when no further clarifying information is provided."
+  }
+]

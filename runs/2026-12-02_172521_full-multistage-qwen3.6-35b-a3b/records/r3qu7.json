@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "empathic concern",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI)",
+    "population": "practicing physicians",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .69",
+    "justification": "Developed by Davis (1983) and validated by Duru (2002) into Turkish, the IRI assesses empathic concern, the degree to which one experiences warmth, compassion, and concern for others (Sometimes I don't feel very sorry for other people when they are having problems, α = .69), and personal distress, unease and discomfort felt in response to the feelings of others (When I see someone who badly needs help in an emergency, I go to pieces, α= .75) on scales from 1 (does not describe me well) to 5 (describes me very well)."
+  },
+  {
+    "construct": "personal distress",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI)",
+    "population": "practicing physicians",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α= .75",
+    "justification": "Developed by Davis (1983) and validated by Duru (2002) into Turkish, the IRI assesses empathic concern, the degree to which one experiences warmth, compassion, and concern for others (Sometimes I don't feel very sorry for other people when they are having problems, α = .69), and personal distress, unease and discomfort felt in response to the feelings of others (When I see someone who badly needs help in an emergency, I go to pieces, α= .75) on scales from 1 (does not describe me well) to 5 (describes me very well)."
+  },
+  {
+    "construct": "resilience",
+    "normalized_construct": null,
+    "measured_by": "Connor-Davidson Resilience Scale (CD-RISC)",
+    "population": "practicing physicians",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "The scale, developed by Connor and Davidson (2003) and validated into Turkish by Karaırmak (2010), assesses various aspects of resilience, some of which measure individual characteristics such as considering change and stress as challenges, adaptability under pressure, focus and thinking clearly, tolerance of negative affect, and action-oriented approach to coping."
+  },
+  {
+    "construct": "action aversion",
+    "normalized_construct": null,
+    "measured_by": "Action and Outcome Aversion scale",
+    "population": "practicing physicians",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .69",
+    "justification": "We assessed five items of action and outcome scale of Miller and colleagues (2014)."
+  },
+  {
+    "construct": "outcome aversion",
+    "normalized_construct": null,
+    "measured_by": "Action and Outcome Aversion scale",
+    "population": "practicing physicians",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "We assessed five items of action and outcome scale of Miller and colleagues (2014)."
+  },
+  {
+    "construct": "deontological parameter",
+    "normalized_construct": null,
+    "measured_by": "Process Dissociation Dilemma Battery",
+    "population": "practicing physicians",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the six process dissociation equations described by Conway and Gawronski, we computed the proportion of times people accepted and rejected harm for each dilemma type, and then used linear algebra to solve for a) the tendency to reject harm regardless of outcomes (deontology parameter) and b) maximize outcomes regardless of causing harm (utilitarian parameter--see Appendix for calculations)."
+  },
+  {
+    "construct": "utilitarian parameter",
+    "normalized_construct": null,
+    "measured_by": "Process Dissociation Dilemma Battery",
+    "population": "practicing physicians",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the six process dissociation equations described by Conway and Gawronski, we computed the proportion of times people accepted and rejected harm for each dilemma type, and then used linear algebra to solve for a) the tendency to reject harm regardless of outcomes (deontology parameter) and b) maximize outcomes regardless of causing harm (utilitarian parameter--see Appendix for calculations)."
+  }
+]

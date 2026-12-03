@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 2,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.1
+    },
+    "record": {
+      "construct": "Importance of Religion",
+      "normalized_construct": null,
+      "measured_by": "Importance of Religion (Pew Research Centre)",
+      "population": "U.S. residents recruited via Amazon Mechanical Turk",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Importance of Religion (Pew Research Centre) Participants were asked: \"How important is religion in your life?\" Response options: not at all important, slightly important, moderately important, very important, extremely important."
+    }
+  }
+]

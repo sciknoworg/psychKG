@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "value estimation",
+    "normalized_construct": null,
+    "measured_by": "incentivized value estimation paradigm",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To precisely control the statistical properties of the environment and measure how this influences the formation of beliefs, we turned to a different paradigm based on value estimation. This task was also incentivized and repeatable, so the same participant could be posed many trials."
+  },
+  {
+    "construct": "value estimation",
+    "normalized_construct": null,
+    "measured_by": "value estimation task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, they were shown three mines, and had to provide their best guess of how much gold would be found in each one."
+  }
+]

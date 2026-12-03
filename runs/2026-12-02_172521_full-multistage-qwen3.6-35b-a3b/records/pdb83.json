@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "exploratory choice",
+    "normalized_construct": null,
+    "measured_by": "approach-avoid decision-making tasks",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the current study, we report on a series of large, online experiments using a set of novel approach-avoid decision-making tasks. We find that people are sensitive to multiple forms of expectations about the future and use these expectations to guide exploratory choice."
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "mushroom-foraging game",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a sequence of one-armed bandit problems in the form of a mushroom-foraging game."
+  },
+  {
+    "construct": "forward-looking exploration",
+    "normalized_construct": null,
+    "measured_by": "one-armed bandit task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To our knowledge, Banks et al. (1997) conducted the only experiment examining the effect of infinite horizons with differing discount rates on exploration. To manipulate discount rate, participants in two conditions of a one-armed bandit task were informed that the probability of the task continuing after each trial was .8 or .9, respectively."
+  },
+  {
+    "construct": "future value of information",
+    "normalized_construct": null,
+    "measured_by": "approach-avoid decision-making tasks",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the current study, we report on a series of large, online experiments using a set of novel approach-avoid decision-making tasks. We find that people are sensitive to multiple forms of expectations about the future and use these expectations to guide exploratory choice."
+  }
+]

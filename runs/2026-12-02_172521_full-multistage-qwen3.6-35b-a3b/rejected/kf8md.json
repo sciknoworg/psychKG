@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.2
+    },
+    "record": {
+      "construct": "sharing discernment",
+      "normalized_construct": null,
+      "measured_by": "news-sharing task",
+      "population": "American participants",
+      "setting": "online",
+      "statistic": "b = 0.05 [0.004, 0.08], d = 0.20 [0.02, 0.34], BF = 3.90",
+      "reliability": null,
+      "justification": "Sharing discernment (proportion true headlines shared minus proportion false headlines shared) was higher in the treatment than control condition (b = 0.05 [0.004, 0.08], d = 0.20 [0.02, 0.34], BF = 3.90)."
+    }
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "task efficiency",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Model (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A prominent example of such a framework is evidence accumulation models (Evans & Wagenmakers, 2019;Ratcliff, 1978;Ratcliff et al., 2016), which use response time and accuracy data to infer a range of cognitive constructs including bias, task efficiency, caution, sensory encoding, and motor responding (see Figure 1)."
+  },
+  {
+    "construct": "task efficiency",
+    "normalized_construct": null,
+    "measured_by": "ParAcT-DDM framework",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Focusing on two diffusion model parametersdrift-rate (task efficiency) and threshold (caution)-our empirical results show that ParAcT-DDM variants vastly outperform the standard diffusion model in four existing data sets, including one where participants completed a practice block before data began recording, suggesting that time-varying cognitive processes often occur in typical cognitive experiments, even when the experimental design explicitly tries to remove practice effects."
+  },
+  {
+    "construct": "caution",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Model (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A prominent example of such a framework is evidence accumulation models (Evans & Wagenmakers, 2019;Ratcliff, 1978;Ratcliff et al., 2016), which use response time and accuracy data to infer a range of cognitive constructs including bias, task efficiency, caution, sensory encoding, and motor responding (see Figure 1)."
+  },
+  {
+    "construct": "caution",
+    "normalized_construct": null,
+    "measured_by": "ParAcT-DDM framework",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Focusing on two diffusion model parametersdrift-rate (task efficiency) and threshold (caution)-our empirical results show that ParAcT-DDM variants vastly outperform the standard diffusion model in four existing data sets, including one where participants completed a practice block before data began recording, suggesting that time-varying cognitive processes often occur in typical cognitive experiments, even when the experimental design explicitly tries to remove practice effects."
+  }
+]

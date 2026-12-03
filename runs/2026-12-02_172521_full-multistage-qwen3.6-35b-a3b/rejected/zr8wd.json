@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.5
+    },
+    "record": {
+      "construct": "response caution",
+      "normalized_construct": null,
+      "measured_by": "fingerprint discrimination task",
+      "population": "psychology undergraduate students",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "The LBA captures response caution (i.e., the amount of information required to reach a decision) and response bias via the response threshold parameter."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.5
+    },
+    "record": {
+      "construct": "response bias",
+      "normalized_construct": null,
+      "measured_by": "fingerprint discrimination task",
+      "population": "psychology undergraduate students",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "The LBA captures response caution (i.e., the amount of information required to reach a decision) and response bias via the response threshold parameter."
+    }
+  }
+]

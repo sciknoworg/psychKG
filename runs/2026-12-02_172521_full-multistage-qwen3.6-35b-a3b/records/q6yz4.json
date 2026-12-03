@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "AI reliance",
+    "normalized_construct": null,
+    "measured_by": "cognitive model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We develop a cognitive model that allows us to infer the latent reliance strategy of humans on AI assistance without asking the human to make an independent decision."
+  },
+  {
+    "construct": "reliance strategy",
+    "normalized_construct": null,
+    "measured_by": "computational cognitive model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We develop a cognitive model that allows us to infer the latent reliance strategy of humans on AI assistance without asking the human to make an independent decision."
+  },
+  {
+    "construct": "advice-taking policy",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Bayesian model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use a hierarchical Bayesian modeling approach to estimate individual differences in the policy α (See Appendix B for details)."
+  },
+  {
+    "construct": "participant confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence level",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each classification, the participant provided a discrete confidence level (low, medium, and high)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "image classification task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both paradigms, participants have to classify noisy images into 16 different categories (see Figure 2 for an example of the user interface)."
+  },
+  {
+    "construct": "AI reliance",
+    "normalized_construct": null,
+    "measured_by": "sequential paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sequential paradigm provides direct insights about the human's reliance on the AI based on two human judgments: the initial independent judgment and a final judgment after receiving the AI advice."
+  },
+  {
+    "construct": "AI reliance",
+    "normalized_construct": null,
+    "measured_by": "concurrent paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We apply the cognitive model to the concurrent paradigm to infer the AI reliance strategies by individual participants."
+  }
+]

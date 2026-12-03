@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.5
+    },
+    "record": {
+      "construct": "social withdrawal",
+      "normalized_construct": null,
+      "measured_by": "Liebowitz Social Anxiety Scale (LSAS)",
+      "population": "general population sample",
+      "setting": "online experiment",
+      "statistic": null,
+      "reliability": null,
+      "justification": "LSAS: Liebowitz Social Anxiety Scale (58)"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.1
+    },
+    "record": {
+      "construct": "Anxiety and Depression",
+      "normalized_construct": null,
+      "measured_by": "Self-Rating Depression Scale (SDS)",
+      "population": "general population sample",
+      "setting": "online experiment",
+      "statistic": null,
+      "reliability": null,
+      "justification": "SDS: Self-Rating Depression Scale (60)"
+    }
+  }
+]

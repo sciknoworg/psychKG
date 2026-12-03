@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "desire to change mind",
+    "normalized_construct": null,
+    "measured_by": "change-of-mind display",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The change-of-mind display consisted of a Likert scale with 10 white, vertical notches placed on either side of a question mark (\"?\") centred in the middle of the display space. Participants were instructed to report to what extent they would like to change their mind regarding their response about motion direction."
+  },
+  {
+    "construct": "desire to change mind",
+    "normalized_construct": null,
+    "measured_by": "Likert scale with 10 white, vertical notches",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The change-of-mind display consisted of a Likert scale with 10 white, vertical notches placed on either side of a question mark (\"?\") centred in the middle of the display space. Participants were instructed to report to what extent they would like to change their mind regarding their response about motion direction."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "change-of-mind display",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess metacognition, participants rated their desire to change their mind after each trial."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "change-of-mind display",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess metacognitive sensitivity, we subtracted Z-scored change of mind values on correct trials from those on error trials."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "electroencephalography (EEG)",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "When investigating the temporal dynamics of evidence processing, past work has utilised the high temporal resolution of electroencephalography (EEG) to characterise neural correlates of evidence accumulation (i.e., centroparietal positivity (CPP); Kelly & O'Connell, 2013;O'Connell et al., 2012;Rangelov & Mattingley, 2020;Twomey et al., 2015) and internal representations of sensory inputs (i.e., neural tuning strength; Bode et al., 2012;McIntyre et al., 2021;Wolff et al., 2015Wolff et al., , 2017."
+  }
+]

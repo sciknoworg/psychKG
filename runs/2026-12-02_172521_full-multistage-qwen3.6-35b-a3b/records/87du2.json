@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk-taking behavior",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "late adolescent girls",
+    "setting": "laboratory task",
+    "statistic": "M = 5.36, SD = 1.02",
+    "reliability": null,
+    "justification": "In this study, we used the BART (Lejuez et al., 2002) to measure participants' risktaking behavior."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "10-items positive and negative affective scale (PNAS)",
+    "population": "late adolescent girls",
+    "setting": "self-report survey",
+    "statistic": "ps = 0.09~0.54",
+    "reliability": null,
+    "justification": "Participants were asked to provide a self-reported manipulation check, which included (a) emotion under two conditions by using the 10-items positive and negative affective scale (PNAS; Watson et al., 1988);"
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "10-items positive and negative affective scale (PNAS)",
+    "population": "late adolescent girls",
+    "setting": "self-report survey",
+    "statistic": "ps = 0.09~0.54",
+    "reliability": null,
+    "justification": "Participants were asked to provide a self-reported manipulation check, which included (a) emotion under two conditions by using the 10-items positive and negative affective scale (PNAS; Watson et al., 1988);"
+  }
+]

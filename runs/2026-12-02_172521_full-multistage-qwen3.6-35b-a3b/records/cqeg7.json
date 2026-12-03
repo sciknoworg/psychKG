@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper and Scissors task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Static pictures of blue-gloved (left; opponent) and white-gloved (right; participant) hands signalling Rock, Paper and Scissors poses (from Forder & Dyson, 2016) were displayed center screen at approximately 12° x 6°, with participants sat approximately 57 cm away from a 22\" ViewSonic VX2757 Monitor. Stimulus presentation was controlled by Presentation 20.2 (build 07.25.18) and responses were recorded using a keyboard."
+  },
+  {
+    "construct": "shift behaviour",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper and Scissors task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The proportion of shift behaviour following wins, losses and draws was calculated from the last 119 trials in each block (the first trial has no history; see Table 1)."
+  },
+  {
+    "construct": "stay behaviour",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper and Scissors task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this way, an observed value less than the expected value of 66.6% represents a bias towards stay behaviour, where an observed value more than the expected value of 66.6% represents a bias towards shift behaviour."
+  },
+  {
+    "construct": "behavioural flexibility",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper and Scissors task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Of final interest is the flexibility of behaviour exhibited following outcome."
+  },
+  {
+    "construct": "performance optimality",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper and Scissors task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Under baseline conditions (win = +1, draw = 0, loss = -1), the degree of win-stay behaviour approximates the optimal proportion (33.3%) as predicted by a mixed-strategy-style approach guaranteeing the absence of exploitation (see Dyson et al., 2016;Dyson et al., 2020, Experiment 1)."
+  },
+  {
+    "construct": "cumulative score",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper and Scissors task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also considered the contribution of a potentially hidden variable in Experiment 1-namely, the presence of a cumulative score."
+  },
+  {
+    "construct": "subjective impression",
+    "normalized_construct": null,
+    "measured_by": "Visual analog scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also reported their subjective impression of each condition along a visual analog scale from total luck to total skill, as part of a larger empirical exercise to be reported elsewhere."
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "response accuracy",
+      "measured_by": "eye-movement decision task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

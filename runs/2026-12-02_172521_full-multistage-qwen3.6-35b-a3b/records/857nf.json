@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale (AES)",
+    "population": "Sixty young healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": "positive correlations were observed within and across the two constructs assessed by these questionnaires",
+    "reliability": null,
+    "justification": "Apathy Evaluation Scale 7 (AES): 18-item questionnaire scored on a 4-point Likert scale (total scores ranging from 18 to 72), subdivided into 4 sub-scales (emotional apathy, behavioural apathy, cognitive apahty, other);"
+  },
+  {
+    "construct": "Apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index (AMI)",
+    "population": "Sixty young healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": "positive correlations were observed within and across the two constructs assessed by these questionnaires",
+    "reliability": null,
+    "justification": "Apathy Motivation Index 10 (AMI): 18-item questionnaire scored on a 5-point Likert scale (total scores ranging from 0 to 4), sub-divided into 3 sub-scales (emotional apathy, behavioural apathy, social apathy);"
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "Sixty young healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": "positive correlations were observed within and across the two constructs assessed by these questionnaires",
+    "reliability": null,
+    "justification": "Barratt Impulsiveness Scale 8 (BIS-11): 30-item questionnaire, scored on a 4-point Likert scale (total scores ranging from 30 to 120), sub-divided into 3 sub-scales (attentional impulsiveness, motor impulsiveness, non-planning impulsiveness)."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Urgency, Premeditation (lack of), Perseverance (lack of), Sensation Seeking, Positive Urgency, Impulsive Behavior Scale (UPPS-P)",
+    "population": "Sixty young healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": "positive correlations were observed within and across the two constructs assessed by these questionnaires",
+    "reliability": null,
+    "justification": "Urgency, Premeditation (lack of), Perseverance (lack of), Sensation Seeking, Positive Urgency, Impulsive Behavior Scale 9 (UPPS-P): 59-item questionnaire scored on a 4-point Likert scale (total scores ranging from 59 to 236), sub-divided into the 5 sub-scales (negative urgency, lack of premeditation, lack of perseverance, sensation seeking, positive urgency);"
+  },
+  {
+    "construct": "Fatigue",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scale (VAS)",
+    "population": "Sixty young healthy adults",
+    "setting": "visual analogue scale (VAS) appeared in the middle of the screen",
+    "statistic": "Higher fatigue was associated with longer time-on-task (Main effect of time-on-task on fatigue ratings: β = 0.34, 95%CI = [0.23, 0.45], t (475) = 6.02, p < 0.001; Table S6; Fig. S9) and greater force exertion (Main effect of block vigour on fatigue ratings: β = 0.08, 95%CI = [0.01, 0.15], t (475) = 2.33, p = 0.020; Table S6; Fig. S9). By contrast, fatigue showed a negative association with reward (Main effect of block earnings on fatigue ratings: β = −0.07, 95%CI = [−0.12, −0.02], t (475) = −2.68, p = 0.0076;",
+    "reliability": null,
+    "justification": "When doing so, a vertical visual analogue scale (VAS) appeared in the middle of the screen with the words \"Not at all\" and \"Extremely\" displayed at its lowest and highest extremes, and the question \"How TIRED do you feel?\" at the top (Fig. S2d)."
+  },
+  {
+    "construct": "Predictive learning",
+    "normalized_construct": null,
+    "measured_by": "Predictive Control Task",
+    "population": "Sixty young healthy adults",
+    "setting": "laboratory task",
+    "statistic": "A linear mixed-effect model (LMM) showed that the average RT improved over successive blocks (Main effect of log-transformed Block on block-averaged RT: β = −0.10, 95%CI = [−0.16, −0.03], t (478) = −2.87, p = 0.0042; Table S9 -Model 1; Fig. S3).",
+    "reliability": null,
+    "justification": "The variation of average RT over successive blocks was used as a measure of predictive learning."
+  },
+  {
+    "construct": "Metacognition",
+    "normalized_construct": null,
+    "measured_by": "Predictive Control Task",
+    "population": "Sixty young healthy adults",
+    "setting": "laboratory task",
+    "statistic": "On average, there was a good agreement between actual and estimated RT (both RT and estimated RT z-scored withinindividuals; slope: β = 0.49, 95%CI = [0.38, 0.52], t (4545) = 12.41, p < 0.001), indicating accurate metacognition.",
+    "reliability": null,
+    "justification": "The relationship between the estimated and actual RT gave us an measure of metacognitive abilities, i.e. how well individuals could perceive/report their own performance."
+  },
+  {
+    "construct": "Time perception",
+    "normalized_construct": null,
+    "measured_by": "Temporal Duration Discrimination Task",
+    "population": "Sixty young healthy adults",
+    "setting": "laboratory task",
+    "statistic": "Overall, participants' responses were accurate (slope: β = 1.64, 95%CI = [1.47, 1.80], t (3838) = 19.23, p < 0.001; Table S10 -Model 1).",
+    "reliability": null,
+    "justification": "In order to investigate the extent to which performance on the TLT was influenced by inter-individual differences in time perception, participants performed a two-alternative forced choice temporal duration discrimination task at the end of the experimental session ( Fig. S2c; 64 trials; mean duration: 7.38 min, s.d.: 0.51)."
+  },
+  {
+    "construct": "Apathy",
+    "normalized_construct": null,
+    "measured_by": "Traffic Light Task (TLT)",
+    "population": "Sixty young healthy adults",
+    "setting": "laboratory task",
+    "statistic": "Interaction Apathy score × R0: β = −0.02, 95%CI = [−0.03, 0.00], t (9287) = −2.01, p = 0.044",
+    "reliability": null,
+    "justification": "Apathy, on the other hand, was associated with a blunted effect of reward on response vigour."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Traffic Light Task (TLT)",
+    "population": "Sixty young healthy adults",
+    "setting": "laboratory task",
+    "statistic": "Negative main effect of impulsivity score on mean RT: β = −0.10, 95%CI = [−0.18, −0.01], t (9282) = −2.28, p = 0.023; Interaction Impulsivity score × an: β = −0.05, 95%CI = [−0.09, −0.01], t (9282) = −2.46, p = 0.014",
+    "reliability": null,
+    "justification": "Impulsivity was expressed as an inflexible tendency to generate rapid anticipatory responses, regardless of task context."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Reactive Control Task",
+    "population": "Sixty young healthy adults",
+    "setting": "laboratory task",
+    "statistic": "Mean RT on the Reactive Control Task showed no relationship to neither apathy (β = 0.00, 95%CI = [−0.01, 0.01], t (56) = 0.30, p = 0.77; Table S8) nor impulsivity (β = 0.01, 95%CI = [−0.01, 0.02], t (56) = 0.89, p = 0.38; Table S8).",
+    "reliability": null,
+    "justification": "To investigate the relationship of apathy and impulsivity with this process, a LMM was built with the two questionnaire-derived scores as predictors of mean RT, controlling for age (fixed effect) and gender (random effect)."
+  },
+  {
+    "construct": "Apathy",
+    "normalized_construct": null,
+    "measured_by": "Reactive Control Task",
+    "population": "Sixty young healthy adults",
+    "setting": "laboratory task",
+    "statistic": "Mean RT on the Reactive Control Task showed no relationship to neither apathy (β = 0.00, 95%CI = [−0.01, 0.01], t (56) = 0.30, p = 0.77; Table S8) nor impulsivity (β = 0.01, 95%CI = [−0.01, 0.02], t (56) = 0.89, p = 0.38; Table S8).",
+    "reliability": null,
+    "justification": "To investigate the relationship of apathy and impulsivity with this process, a LMM was built with the two questionnaire-derived scores as predictors of mean RT, controlling for age (fixed effect) and gender (random effect)."
+  }
+]

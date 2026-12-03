@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "error estimations",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "representative sample of members of private households in Germany",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the survey, 3,086 respondents were questioned about estimated and accepted error rates in current credit scoring (introductory task) before being randomly assigned to decision scenarios either on algorithms or on experts (between-subjects)."
+  },
+  {
+    "construct": "error tolerance",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "representative sample of members of private households in Germany",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the survey, 3,086 respondents were questioned about estimated and accepted error rates in current credit scoring (introductory task) before being randomly assigned to decision scenarios either on algorithms or on experts (between-subjects)."
+  },
+  {
+    "construct": "risk attitude",
+    "normalized_construct": null,
+    "measured_by": "validated self-report item about risk attitude",
+    "population": "representative sample of members of private households in Germany",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A validated self-report item about risk attitude (24) was included (11-point)."
+  }
+]

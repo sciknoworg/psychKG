@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.1
+    },
+    "record": {
+      "construct": "preference",
+      "normalized_construct": null,
+      "measured_by": "hypothetical consumer choice task",
+      "population": "Amazon Mechanical Turk participants",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Each participant made three hypothetical consumer choices based on stimuli borrowed from existing paradigms: Italian restaurants (adapted from Sen 1998), cans of orange juice (adapted from Ratneshwar et al. 1987), and lottery tickets (adapted from Huber et al. 1982). Participants indicated the strength of their preference for the options by splitting 100 points between them."
+    }
+  }
+]

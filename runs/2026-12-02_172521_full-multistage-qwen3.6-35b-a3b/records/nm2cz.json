@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "actual dishonesty",
+    "normalized_construct": null,
+    "measured_by": "mind game paradigm",
+    "population": "U.S. American participants from Prolific",
+    "setting": "online experimental task",
+    "statistic": "Hedge's g = 0.58",
+    "reliability": null,
+    "justification": "Of the 11 separate experiments, 9 measured actual dishonest behavior using adaptations of the mind game paradigm (Jiang, 2013) and the color game paradigm (Albertazzi, 2022)."
+  },
+  {
+    "construct": "actual dishonesty",
+    "normalized_construct": null,
+    "measured_by": "color game paradigm",
+    "population": "U.S. American participants from Prolific",
+    "setting": "online experimental task",
+    "statistic": "Hedge's g = 0.58",
+    "reliability": null,
+    "justification": "Of the 11 separate experiments, 9 measured actual dishonest behavior using adaptations of the mind game paradigm (Jiang, 2013) and the color game paradigm (Albertazzi, 2022)."
+  },
+  {
+    "construct": "actual dishonesty",
+    "normalized_construct": null,
+    "measured_by": "marketplace scenarios",
+    "population": "U.S. American participants from Prolific",
+    "setting": "online experimental task",
+    "statistic": "Hedge's g = 0.58",
+    "reliability": null,
+    "justification": "In the two non-behavioral experiments (November 2022 and July 2023), we asked participants whether they intended to behave honestly or dishonestly in marketplace scenarios (merchandise returns fraud and not reporting being underbilled)."
+  },
+  {
+    "construct": "beliefs about dishonesty",
+    "normalized_construct": null,
+    "measured_by": "mind game paradigm",
+    "population": "U.S. American participants from Prolific",
+    "setting": "online experimental task",
+    "statistic": "Hedge's g = 0.58",
+    "reliability": null,
+    "justification": "This approach allows for the estimation of group-level dishonest behavior, by subtracting the statistically expected proportion of correct guesses (e.g., 1/6 chance to guess the outcome of a six-sided die) from the proportion of reported correct guesses, and also enables examination of people's beliefs about others' dishonesty in the same situation, without any form of detection risk, punishment, or reputation concerns."
+  },
+  {
+    "construct": "beliefs about dishonesty",
+    "normalized_construct": null,
+    "measured_by": "color game paradigm",
+    "population": "U.S. American participants from Prolific",
+    "setting": "online experimental task",
+    "statistic": "Hedge's g = 0.58",
+    "reliability": null,
+    "justification": "In the color game paradigm, participants are shown a random list of 60 color names on a screen that disappears after five seconds (making it unrealistic for anyone to read all colors), asked to select a color to have in mind, and then shown three new random lists containing four colors each, with each list being associated with a specific payoff."
+  },
+  {
+    "construct": "beliefs about dishonesty",
+    "normalized_construct": null,
+    "measured_by": "marketplace scenarios",
+    "population": "U.S. American participants from Prolific",
+    "setting": "online experimental task",
+    "statistic": "Hedge's g = 0.58",
+    "reliability": null,
+    "justification": "Then, we asked them to estimate the percentage of others who would intend to behave dishonestly in these scenarios."
+  },
+  {
+    "construct": "honesty beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online questionnaire",
+    "statistic": "t (979) = 8.55, p < .001, d = .55",
+    "reliability": null,
+    "justification": "These measures consisted of a manipulation check asking about specific honesty beliefs (\"Generally speaking, most people tend to tell the truth.\"),"
+  },
+  {
+    "construct": "trust beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online questionnaire",
+    "statistic": "t (979) = 5.17, p < .001, d = .33",
+    "reliability": null,
+    "justification": "followed by broader measures of different pro-social expectations concerning trust beliefs (\"Generally speaking, most people can be trusted.\"; (Delhey et al., 2011),"
+  },
+  {
+    "construct": "fairness beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online questionnaire",
+    "statistic": "t (979) = 6.97, p < .001, d = .45",
+    "reliability": null,
+    "justification": "fairness (\"Most people try to be fair and not take advantage of others if they get a chance.\"; OECD, 2017),"
+  },
+  {
+    "construct": "helpfulness beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online questionnaire",
+    "statistic": "t (979) = 5.58, p < .001, d = .38",
+    "reliability": null,
+    "justification": "helpfulness (\"Most people try to be helpful and not just look out for themselves.\"; OECD, 2017),"
+  },
+  {
+    "construct": "reciprocity beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online questionnaire",
+    "statistic": "t (979) = -3.33, p = .024, d = .14",
+    "reliability": null,
+    "justification": "reciprocity (\"To help somebody is the best policy to be certain that he or she will help you in the future.\"; Perugini et al., 2003)"
+  },
+  {
+    "construct": "cynicism beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online questionnaire",
+    "statistic": "t (979) = -3.33, p < .001, d = -.21",
+    "reliability": null,
+    "justification": "and cynicism (\"Kind-hearted people usually suffer losses.\"; (Leung et al., 2010)."
+  },
+  {
+    "construct": "pro-social expectations",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Moving on to the outcome measures, all participants in both conditions then responded to the same set of social beliefs measures, reflecting different kinds of pro-social expectations from the existing literature, by rating their agreement with each item on a scale from 0 (Strongly disagree) to 10 (Strongly agree)."
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.1
+    },
+    "record": {
+      "construct": "affective valence",
+      "normalized_construct": null,
+      "measured_by": "affect grid",
+      "population": "University of Bristol students",
+      "setting": "laboratory",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants were asked to report their current mood using a 9 by 9 computerised self-report affect grid [39,40]. To complete the affect grid, participants had to move a cross, which was initially central in the grid, to the location that best describes their current mood using the arrow keys on a keyboard (see Fig. 5). Horizontal movements represented changes in mood valence, with movements to the right reporting a more positively valenced mood."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.5
+    },
+    "record": {
+      "construct": "affective arousal",
+      "normalized_construct": null,
+      "measured_by": "affect grid",
+      "population": "University of Bristol students",
+      "setting": "laboratory",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants were asked to report their current mood using a 9 by 9 computerised self-report affect grid [39,40]. To complete the affect grid, participants had to move a cross, which was initially central in the grid, to the location that best describes their current mood using the arrow keys on a keyboard (see Fig. 5). Vertical movements represented arousal, with upwards movement reporting higher levels of arousal."
+    }
+  }
+]

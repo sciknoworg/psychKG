@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "network topology recognition",
+    "normalized_construct": null,
+    "measured_by": "forced choice questionnaire",
+    "population": "cyber cadets",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the participants' understanding of the network topology, we used a questionnaire partly inspired by the CSA for Analysts Questionnaire (Lif et al., 2017). The CSA questionnaire asks participants to draw a description of the network topology with sources and targets of attack. As our measurements were collected digitally, we employed a forced choice questionnaire where participants had to choose the one of four images that had the most correct 2D depiction of the network topology they had reviewed."
+  },
+  {
+    "construct": "cyber situational awareness",
+    "normalized_construct": null,
+    "measured_by": "CSA questionnaire",
+    "population": "cyber cadets",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the participants' understanding of the network topology, we used a questionnaire partly inspired by the CSA for Analysts Questionnaire (Lif et al., 2017)."
+  },
+  {
+    "construct": "confidence in answers",
+    "normalized_construct": null,
+    "measured_by": "11-point scale",
+    "population": "cyber cadets",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each question, participants were asked to rate how confident they were in their answers on a 11-point scale ranging from 0 to 100%."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "forced-choice decision-making task",
+    "population": "cyber cadets",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the effect of condition on decision-making, participants were asked to answer a forced-choice decision-making question with four possible alternatives."
+  },
+  {
+    "construct": "communication demands",
+    "normalized_construct": null,
+    "measured_by": "Team Workload Questionnaire (TWLQ)",
+    "population": "cyber cadets",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Team Workload Questionnaire (TWLQ; Sellers et al., 2014) was used to assess how participants experienced workload demands on team tasks during the exercise."
+  },
+  {
+    "construct": "verbal communication",
+    "normalized_construct": null,
+    "measured_by": "Structured observation",
+    "population": "cyber cadets",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Structured observation was performed to assess the frequency of occurrence for four verbal communication behaviors: 1) Orient, Locate, Bridge (OLB) processes, 2) perceptual shared mental modeling, 3) task resolution, and 4) communication dysfunction."
+  },
+  {
+    "construct": "user experience",
+    "normalized_construct": null,
+    "measured_by": "User experience in Immersive Virtual Environment questionnaire",
+    "population": "cyber cadets",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure the experience participants had with using the HoloLens 2 and the VDE, we administered the User experience in Immersive Virtual Environment questionnaire (Tcha-Tokey et al., 2016)."
+  }
+]

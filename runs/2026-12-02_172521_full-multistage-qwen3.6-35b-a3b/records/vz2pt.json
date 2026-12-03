@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "intentional stance",
+    "normalized_construct": null,
+    "measured_by": "InStance Questionnaire (ISQ)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "self-report survey",
+    "statistic": "F(1,40) = 4.554, p = .039",
+    "reliability": null,
+    "justification": "A recent study by Marchesi et al. [2] designed the InStance Questionnaire (ISQ), a novel tool to assess the adoption of the intentional stance towards social robots."
+  },
+  {
+    "construct": "expectations",
+    "normalized_construct": null,
+    "measured_by": "Frankenstein Syndrome Questionnaire (FSQ)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "self-report survey",
+    "statistic": "r(21)=.534, p =.013",
+    "reliability": null,
+    "justification": "We investigated whether this difference could have been attributed to participants' expectations regarding robots' general capabilities, according to the Expectations scores on the FSQ questionnaire."
+  },
+  {
+    "construct": "Negative Attitude Towards Robots",
+    "normalized_construct": null,
+    "measured_by": "Negative Attitude Towards Robots questionnaire (NARS)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, they completed the first group of items (17 out of the 34) from the InStance Questionnaire before the interaction (ISQ PRE), and the RobEx questionnaire [14], Frankenstein Syndrome Questionnaire, FSQ [16], the Negative Attitude Towards Robots questionnaire, NARS [17], and the Robotic Social Attributes Scale, RoSAS [18]."
+  },
+  {
+    "construct": "Robotic Social Attributes",
+    "normalized_construct": null,
+    "measured_by": "Robotic Social Attributes Scale (RoSAS)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, they completed the first group of items (17 out of the 34) from the InStance Questionnaire before the interaction (ISQ PRE), and the RobEx questionnaire [14], Frankenstein Syndrome Questionnaire, FSQ [16], the Negative Attitude Towards Robots questionnaire, NARS [17], and the Robotic Social Attributes Scale, RoSAS [18]."
+  },
+  {
+    "construct": "Anthropomorphism",
+    "normalized_construct": null,
+    "measured_by": "Godspeed questionnaire",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "self-report survey",
+    "statistic": "r(21) = .496, p = .022",
+    "reliability": null,
+    "justification": "After 40 trials, participants proceeded to complete the second half (17 items) from the InStance Questionnaire (ISQ POST), Godspeed questionnaire [19] and Big Five Inventory [20]."
+  },
+  {
+    "construct": "Animacy",
+    "normalized_construct": null,
+    "measured_by": "Godspeed questionnaire",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "self-report survey",
+    "statistic": "r(21) = .473, p = .030",
+    "reliability": null,
+    "justification": "However, for Group 2, several correlations were found for the ISQ-POST: on the positive IEEE RO-MAN 2020 direction with GS Anthropomorphism subscale [r(21) = .496, p = .022], GS Animacy subscale [r(21) = .473, p = .030], RoSaS Competence subscale [r(21) = .490, p = .024], BFI Conscientiousness subscale [r(21) = .436, p = .048], FSQ expectations subscale [r(21)=.534, p =.013] and finally a negative correlation for the RoSaS discomfort subscale [r(21) = -.509, p = .018]."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory (BFI)",
+    "population": "42 participants (mean age = 24.72, SD = 3.337)",
+    "setting": "self-report survey",
+    "statistic": "r(21) = .436, p = .048",
+    "reliability": null,
+    "justification": "ISQ-POST scores were also correlated to Conscientiousness scores on the Big Five Inventory."
+  }
+]

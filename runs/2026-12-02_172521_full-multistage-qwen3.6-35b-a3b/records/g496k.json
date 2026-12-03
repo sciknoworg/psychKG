@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "willingness to pay (WTP) for hedges",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "Amazon Mechanical Turk (AMT) participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants then used a slider scale to indicate how much they were willing to pay to improve the inferior outcome so that they would receive $2 instead of $0 (i.e., a hedge)."
+  },
+  {
+    "construct": "valuation of hedges",
+    "normalized_construct": null,
+    "measured_by": "Becker-DeGroot-Marschak (BDM) method",
+    "population": "business school students",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the BDM method, the participants could bid on increasing the losing outcome from $0 to $1."
+  },
+  {
+    "construct": "hedging behavior",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "Amazon Mechanical Turk (AMT) participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants then used a slider scale to indicate how much they were willing to pay to improve the inferior outcome so that they would receive $2 instead of $0 (i.e., a hedge)."
+  },
+  {
+    "construct": "sensitivity to probabilities",
+    "normalized_construct": null,
+    "measured_by": "Becker-DeGroot-Marschak (BDM) method",
+    "population": "business school students",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the BDM method, the participants could bid on increasing the losing outcome from $0 to $1."
+  }
+]

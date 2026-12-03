@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": "78 subjects from the Georgia Institute of Technology community",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects then rated their confidence on a 4-point scale (1 = low confidence, 4 = high confidence)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Gabor orientation discrimination task",
+    "population": "78 subjects from the Georgia Institute of Technology community",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects performed a Gabor orientation discrimination task in Experiment 1 and a dot motion direction discrimination task in Experiment 2."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "dot motion direction discrimination task",
+    "population": "78 subjects from the Georgia Institute of Technology community",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects performed a Gabor orientation discrimination task in Experiment 1 and a dot motion direction discrimination task in Experiment 2."
+  }
+]

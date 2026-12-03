@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "motivational tendency",
+    "normalized_construct": null,
+    "measured_by": "gamified effort-based decision-making task",
+    "population": "adults with and without type-2 diabetes",
+    "setting": "online gamified task",
+    "statistic": "F(3, 224) = 5.025, p = .002, h 2 = 0.063",
+    "reliability": null,
+    "justification": "Participants completed a gamified effort-based decision-making task online 12 , as well as self-report questionnaires targeting general health and neuropsychiatric symptoms ( Fig. 1B)."
+  },
+  {
+    "construct": "anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Snaith-Hamilton Anhedonia Rating Scale (SHAPS)",
+    "population": "adults with and without type-2 diabetes",
+    "setting": "online self-report questionnaire",
+    "statistic": "F(3, 224) = 1.212, p = .306",
+    "reliability": null,
+    "justification": "We assessed psychiatric variables using the Snaith-Hamilton Anhedonia Rating Scale (SHAPS) 21 and the Apathy Evaluation Scale (AES) 22 ."
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale (AES)",
+    "population": "adults with and without type-2 diabetes",
+    "setting": "online self-report questionnaire",
+    "statistic": "F(3, 224) = 0.555, p = .645",
+    "reliability": null,
+    "justification": "We assessed psychiatric variables using the Snaith-Hamilton Anhedonia Rating Scale (SHAPS) 21 and the Apathy Evaluation Scale (AES) 22 ."
+  },
+  {
+    "construct": "circadian rhythm",
+    "normalized_construct": null,
+    "measured_by": "Morningness-Eveningness Questionnaire (MEQ)",
+    "population": "adults with and without type-2 diabetes",
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To target circadian rhythm, we included the Morningness-Eveningness Questionnaire (MEQ) 23 and the Munich Chronotype Questionnaire (MCTQ) 24 ."
+  },
+  {
+    "construct": "chronotype",
+    "normalized_construct": null,
+    "measured_by": "Munich Chronotype Questionnaire (MCTQ)",
+    "population": "adults with and without type-2 diabetes",
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To target circadian rhythm, we included the Morningness-Eveningness Questionnaire (MEQ) 23 and the Munich Chronotype Questionnaire (MCTQ) 24 ."
+  },
+  {
+    "construct": "diabetes risk",
+    "normalized_construct": null,
+    "measured_by": "Finnish Type-2 Diabetes Risk Score questionnaire (FINDRISC)",
+    "population": "adults with and without type-2 diabetes",
+    "setting": "online screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, we assessed diabetes risk using the FINDRISC 20 ."
+  },
+  {
+    "construct": "physical activity",
+    "normalized_construct": null,
+    "measured_by": "International Physical Activity Questionnaire - short form (IPAQ)",
+    "population": "adults with and without type-2 diabetes",
+    "setting": "online screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The screening included demographic variables (age, gender, ethnicity, socio-economic status (SES), income, and English proficiency), general health (neurological conditions, mental health/neurodevelopmental conditions, chronic disease, and daily medication), current GLP-1 agonist treatment status, metabolic-related health (current height and weight for BMI calculation, current desire for weight-loss and weight-loss interventions, other current treatments for diabetes), and physical activity using the International Physical Activity Questionnaire -short form (IPAQ) 19 ."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Theory-of-Mind",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' Task",
+    "population": "children aged 3 to 9",
+    "setting": "computer tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A critical component of theory-of-mind is the ability to adapt to the hidden and fluctuating nature of cooperative or competitive intentions. Yet, the computational mechanisms underlying this ability and how it develops during childhood remain unclear. Here, we tested children aged 3 to 9 in which they presumed to play with another child in a strategic task."
+  },
+  {
+    "construct": "Advanced Theory-of-Mind",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' Task",
+    "population": "children aged 3 to 9",
+    "setting": "computer tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At around 7 years of age, children's meta-representational understanding can be further refined to the so-called Advanced Theory-of-Mind (AToM) 8,[10][11][12][13][14] . AToM describes multiple aspects of an advanced understanding of the minds of others, including social reasoning that involves understanding of others' intention 8,11 . The ability to track how others' behavior might change, and to adapt to others' cooperative/competitive intentions that fluctuate over time is essential to keep an advantage in social interactions."
+  },
+  {
+    "construct": "Cooperative and competitive intentions",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' Task",
+    "population": "children aged 3 to 9",
+    "setting": "computer tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To do this, we used the 'tracking fluctuating intentions' task 15 , that requires children to detect fluctuating cooperative/competitive intentions of others."
+  },
+  {
+    "construct": "Mentalizing abilities",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' Task",
+    "population": "children aged 3 to 9",
+    "setting": "computer tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Teaser Mechanisms underlying adaptation to fluctuating intentions of others account for development of mentalizing abilities in children."
+  },
+  {
+    "construct": "Arbitration between cooperative and competitive strategies",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' Task",
+    "population": "children aged 3 to 9",
+    "setting": "computer tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Computational modeling revealed a developmental milestone at 8 years of age when simulation of one's influence on others and arbitration between cooperative and competitive strategies determine choice."
+  }
+]

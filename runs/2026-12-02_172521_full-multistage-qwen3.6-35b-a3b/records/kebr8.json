@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "full 3 diffusion model",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the full 3 diffusion model (Ratcliff & Rouder, 1998;Ratcliff & Tuerlinckx, 2002) to estimate parameters for drift rate (v ), threshold (a), starting point (z ), and non-decision time (ter ) -as well as between-trial variability in drift rate (sv ), starting point (sz ), and non-decision time (ster ) -with two different model parameterisations used for qualitative and quantitative evaluation of data."
+  },
+  {
+    "construct": "threshold",
+    "normalized_construct": null,
+    "measured_by": "full 3 diffusion model",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the full 3 diffusion model (Ratcliff & Rouder, 1998;Ratcliff & Tuerlinckx, 2002) to estimate parameters for drift rate (v ), threshold (a), starting point (z ), and non-decision time (ter ) -as well as between-trial variability in drift rate (sv ), starting point (sz ), and non-decision time (ster ) -with two different model parameterisations used for qualitative and quantitative evaluation of data."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "full 3 diffusion model",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the full 3 diffusion model (Ratcliff & Rouder, 1998;Ratcliff & Tuerlinckx, 2002) to estimate parameters for drift rate (v ), threshold (a), starting point (z ), and non-decision time (ter ) -as well as between-trial variability in drift rate (sv ), starting point (sz ), and non-decision time (ster ) -with two different model parameterisations used for qualitative and quantitative evaluation of data."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice (2AFC) random dot kinematogram",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then presented with a screen with general information about the task; a two-alternative forced choice (2AFC) random dot kinematogram, where participants had to judge whether a cloud of dots appeared to be moving towards the top-left or top-right of the screen."
+  },
+  {
+    "construct": "reward rate",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice (2AFC) random dot kinematogram",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then presented with a screen with general information about the task; a two-alternative forced choice (2AFC) random dot kinematogram, where participants had to judge whether a cloud of dots appeared to be moving towards the top-left or top-right of the screen."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "dark personality traits",
+    "normalized_construct": null,
+    "measured_by": "Short Dark Triad (SD3) questionnaire",
+    "population": "116 adults recruited online",
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Short Dark Triad (SD3) questionnaire (Jones & Paulhus, 2014) was used to assess Machiavellianism, psychopathy, and narcissism."
+  },
+  {
+    "construct": "social value orientation",
+    "normalized_construct": null,
+    "measured_by": "SVO Slider Measure",
+    "population": "116 adults recruited online",
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Social value orientation was assessed using the SVO Slider Measure (Murphy et al., 2011)."
+  },
+  {
+    "construct": "information sharing behavior",
+    "normalized_construct": null,
+    "measured_by": "custom-designed task",
+    "population": "116 adults recruited online",
+    "setting": "custom-designed task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' willingness to share others' personal information was measured through a custom-designed task where they were asked to provide the names and phone numbers of up to five other individuals."
+  }
+]

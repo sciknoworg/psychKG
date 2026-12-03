@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "knowledgeability",
+    "normalized_construct": null,
+    "measured_by": "knowledgeability ratings",
+    "population": "English speakers 18 years of age or older",
+    "setting": "online survey",
+    "statistic": "F(1, 146) = 116.60, p < .001, η 2 = .45",
+    "reliability": null,
+    "justification": "Participants rated the knowledgeability of each of the ten contestants they saw."
+  },
+  {
+    "construct": "performance prediction",
+    "normalized_construct": null,
+    "measured_by": "predictions of higher scorers",
+    "population": "English speakers 18 years of age or older",
+    "setting": "online survey",
+    "statistic": "F(1, 146) = 18.59, p < .001, η 2 = .06",
+    "reliability": null,
+    "justification": "In addition, participants bet on five of the ten contestants to be the top scorers on the tenitem geography test."
+  },
+  {
+    "construct": "attribution to individual variation",
+    "normalized_construct": null,
+    "measured_by": "reported variance",
+    "population": "MTurk participants",
+    "setting": "online survey",
+    "statistic": "t(109) = 14.67, p < .001",
+    "reliability": null,
+    "justification": "Consistent with the representativeness heuristic, participants attributed 50.1% of the variance to individual variation when in fact it only accounted for 24.24%, a significant difference by one-sample t-test, t(109) = 14.67, p < .001."
+  },
+  {
+    "construct": "estimates of content weight",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "volunteers",
+    "setting": "laboratory task",
+    "statistic": "t = 7.79, p < .001",
+    "reliability": null,
+    "justification": "Participants each made nine estimates of the net weight of the contents of the nine products they saw."
+  },
+  {
+    "construct": "estimates of content weight",
+    "normalized_construct": null,
+    "measured_by": "ranking task",
+    "population": "volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first ranked the nine \"products\" by sorting them from heaviest to lightest."
+  }
+]

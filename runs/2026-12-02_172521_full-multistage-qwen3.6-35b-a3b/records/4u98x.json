@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "inaction inertia effect",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaire",
+    "population": "Brazilian population",
+    "setting": "online survey",
+    "statistic": "p-values < 0.001; ² ranging from 0.06 to 0.22",
+    "reliability": null,
+    "justification": "A self-report questionnaire was developed using the Qualtrics XM platform, and the access link was distributed and shared through various social media platforms."
+  },
+  {
+    "construct": "inaction inertia effect",
+    "normalized_construct": null,
+    "measured_by": "11-point scale",
+    "population": "Brazilian population",
+    "setting": "online survey",
+    "statistic": "p-values < 0.001; ² ranging from 0.06 to 0.22",
+    "reliability": null,
+    "justification": "After reading each scenario, participants rated their likelihood of accepting an offer on an 11-point scale (0 = not likely at all, 10 = extremely likely)."
+  }
+]

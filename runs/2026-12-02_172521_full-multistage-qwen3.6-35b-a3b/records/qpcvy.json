@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "persistence",
+    "normalized_construct": null,
+    "measured_by": "persistence task",
+    "population": "participants (n = 83 in the final sample)",
+    "setting": "persistence task",
+    "statistic": "mean AUC = 12.22 s; SD = 5.08",
+    "reliability": "ρ = 0.85; p < 0.001",
+    "justification": "Participants (n = 83 in the final sample) performed a persistence task (Fig. 1) in which they waited for small (10¢) rewards on each trial."
+  },
+  {
+    "construct": "temporal expectations",
+    "normalized_construct": null,
+    "measured_by": "pupil diameter",
+    "population": null,
+    "setting": "persistence task",
+    "statistic": "β = 0.0101; z = 4.91; p < 0.001",
+    "reliability": null,
+    "justification": "In order to arbitrate between the \"limited self-control\" and \"temporal expectations\" accounts of persistence, we measured pupil diameter during a persistence task, as a physiological marker of surprise (phasic responses) and effort (pre-decision diameter)."
+  },
+  {
+    "construct": "surprise",
+    "normalized_construct": null,
+    "measured_by": "pupil diameter",
+    "population": null,
+    "setting": "persistence task",
+    "statistic": "β = 0.0101; z = 4.91; p < 0.001",
+    "reliability": null,
+    "justification": "Under constant illumination, rapid phasic pupil dilation occurs in response to surprising events (Critchley et al., 2005;Nassar et al., 2012;O'Reilly et al., 2013;Preuschoff et al., 2011)."
+  },
+  {
+    "construct": "effort",
+    "normalized_construct": null,
+    "measured_by": "pupil diameter",
+    "population": null,
+    "setting": "persistence task",
+    "statistic": "|AUC - quit time| β = 0.0478; p < 0.001",
+    "reliability": null,
+    "justification": "Pupil diameter measured during engagement with a task is associated with cognitive effort (Kahneman & Beatty, 1966;van der Wel & van Steenbergen, 2018)."
+  },
+  {
+    "construct": "intertemporal choice",
+    "normalized_construct": null,
+    "measured_by": "computerized intertemporal choice questionnaire",
+    "population": null,
+    "setting": "Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  },
+  {
+    "construct": "locus of control",
+    "normalized_construct": null,
+    "measured_by": "Rotter locus of control questionnaire",
+    "population": null,
+    "setting": "Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  },
+  {
+    "construct": "alcohol use",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test",
+    "population": null,
+    "setting": "Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  },
+  {
+    "construct": "drug abuse",
+    "normalized_construct": null,
+    "measured_by": "Drug Abuse Screening Test",
+    "population": null,
+    "setting": "Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  },
+  {
+    "construct": "nicotine dependence",
+    "normalized_construct": null,
+    "measured_by": "Fagerstrom Test for Nicotine Dependence",
+    "population": null,
+    "setting": "Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the persistence task, participants completed the following questionnaires in Qualtrics: a computerized intertemporal choice questionnaire (Lempert et al., 2020;Senecal et al., 2012), the Rotter locus of control questionnaire (Rotter, 1966), the Alcohol Use Disorders Identification Test (Saunders et al., 1993), the Drug Abuse Screening Test (Skinner, 1982), and the Fagerstrom Test for Nicotine Dependence (Heatherton et al., 1991)."
+  }
+]

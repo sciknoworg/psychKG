@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "visual quantity estimation",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "participants recruited from Prolific",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each subject was assigned the task of estimating the number of objects in 30 jar images. For each trial, participants were instructed to estimate the number of objects contained in the jar in the image displayed."
+  },
+  {
+    "construct": "visual quantity estimation",
+    "normalized_construct": null,
+    "measured_by": "Mean Absolute Error (MAE)",
+    "population": "participants recruited from Prolific",
+    "setting": null,
+    "statistic": "participants exhibited mean absolute errors of .13, .16, and .38 in independently estimating cylinders, disks, and spheres",
+    "reliability": null,
+    "justification": "To evaluate participants' estimation error for different images, we computed the Mean Absolute Error (MAE) for each viewing angle and shape combination. If X is the true number of objects in a jar, and X i is person i's estimate of that jar, the MAE for that trial is |X − X i |."
+  },
+  {
+    "construct": "perspective-taking",
+    "normalized_construct": null,
+    "measured_by": "preference probability",
+    "population": "participants recruited from Prolific",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify the relative preference of View B over View A, we calculate the preference probability for View B. Suppose the number of people who chose View A is X, and the number of people who chose View B is Y .The preference probability for View B is then evaluated as Y X+Y . This metric helps us understand how likely participants are to prefer View B over View A."
+  },
+  {
+    "construct": "advice-taking behavior",
+    "normalized_construct": null,
+    "measured_by": "Weight of Advice (WoA)",
+    "population": "participants recruited from Prolific",
+    "setting": null,
+    "statistic": "The average weight given to the human advisor's advice was .38, .39, and .39, while the average weight given to the AI advisor's advice was .49, .46, and .49 for each of these shapes.",
+    "reliability": null,
+    "justification": "Weight of Advice (WoA) is measured by how much the advisee's estimate shifts towards the advice given, proportionally to the difference between their original belief and the advice (Bailey et al., 2022;Himmelstein, 2022;Hogarth & Einhorn, 1992;Soll & Larrick, 2009)."
+  },
+  {
+    "construct": "egocentric discounting",
+    "normalized_construct": null,
+    "measured_by": "Weight of Advice (WoA)",
+    "population": "participants recruited from Prolific",
+    "setting": null,
+    "statistic": "observed WOA consistently falls short of the optimal WoA",
+    "reliability": null,
+    "justification": "This indicates that individuals tend to assign less weight to the advisor's estimate than would be considered optimal. This reflects a bias where participants are inclined to favor their estimates over those of the advisor, even though it negatively impacts their performance."
+  },
+  {
+    "construct": "advice-taking behavior",
+    "normalized_construct": null,
+    "measured_by": "Wizard-of-Oz setup",
+    "population": "participants recruited from Prolific",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use a Wizard-of-Oz setup wherein the advice, although originating from a human, is portrayed as coming from an AI agent. Participants again have the option to use the AI advisor's estimate to produce an estimate that is as accurate as possible."
+  }
+]

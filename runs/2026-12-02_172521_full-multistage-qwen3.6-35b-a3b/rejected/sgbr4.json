@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 76.8
+    },
+    "record": {
+      "construct": "hedonic tone",
+      "normalized_construct": null,
+      "measured_by": "Snaith-Hamilton Pleasure Scale (SHAPS)",
+      "population": "participants with schizophrenia/schizoaffective disorder (SZ) and comparison participants (CP)",
+      "setting": "self-report survey",
+      "statistic": "β = -0.05, p = 0.78",
+      "reliability": null,
+      "justification": "The Snaith-Hamilton Pleasure Scale (SHAPS) is a 14-item scale measuring hedonic tone, or one's ability to experience pleasure, where low hedonic tone represents a reduced capacity to experience pleasure."
+    }
+  }
+]

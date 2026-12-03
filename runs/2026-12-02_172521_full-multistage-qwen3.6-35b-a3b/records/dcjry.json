@@ -1,0 +1,212 @@
+[
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "IPIP-NEO-120",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The IPIP-NEO-120 is a scale used to measure a broad range of different personality traits using 300 questions. The traits correspond to the big five and include neuroticism, extraversion, openness to experience, agreeableness, and conscientiousness."
+  },
+  {
+    "construct": "Grit",
+    "normalized_construct": null,
+    "measured_by": "Grit Scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": "Pearson's r(340) = -.26; p < .001",
+    "reliability": null,
+    "justification": "The grit scale is a 12-item questionnaire used to measure passion and perseverance towards long term goals."
+  },
+  {
+    "construct": "Dispositional Positive Emotion",
+    "normalized_construct": null,
+    "measured_by": "Dispositional Positive Emotion Scale (DPES)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dispositional positive emotion scale is a 38item questionnaire used to measure participant's disposition towards 7 different positive emotions including joy, contentment, pride, love, compassion, amusement and awe."
+  },
+  {
+    "construct": "Personal Need for Structure",
+    "normalized_construct": null,
+    "measured_by": "Personal Need for Structure scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The personal need for structure scale is a 10-item questionnaire developed to measure individual differences in how much personal structure participants prefer to have in their lives."
+  },
+  {
+    "construct": "Life History Strategy",
+    "normalized_construct": null,
+    "measured_by": "Mini-K",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Mini K is a 20 item questionnaire used to measure the seven domains of the Arizona Life His-tory Battery (Figueredo et al., 2006): 1-insight, planning, and control; 2family social contact and support; 3-friends social contact and support; 4-general altruism; 5-mother/father relationship quality;6-experiences in close relationships; and 7-religiosity."
+  },
+  {
+    "construct": "Optimism",
+    "normalized_construct": null,
+    "measured_by": "Life Orientation Test-Revised (LOT-R)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The LOT scale is a 10-item questionnaire used to measure individual differences in general optimism and pessimism."
+  },
+  {
+    "construct": "Locus of Control",
+    "normalized_construct": null,
+    "measured_by": "Rotter's Locus of Control",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Rotter's Locus of Control scale contains 29 items measuring the respondents' tendency to think situations are under their own control or under the control of external events."
+  },
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for cognition scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The need for cognition scale is an 18-item questionnaire used to measure how much participants tend to engage in and enjoy effortful cognitive endeavors."
+  },
+  {
+    "construct": "Sense of Direction",
+    "normalized_construct": null,
+    "measured_by": "Santa Barbara Sense of Direction Scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Santa Barbara Sense of Direction Scale is a 15-item questionnaire used to measure the self-reported spatial and navigational abilities, experiences and preferences of participants."
+  },
+  {
+    "construct": "Sensation Seeking",
+    "normalized_construct": null,
+    "measured_by": "Arnett Inventory of Sensation Seeking (AISS)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": "Pearson's r(389) = .26; p < .001",
+    "reliability": null,
+    "justification": "The Arnett sensation seeking scale is a 20-item questionnaire used to measure attitudes towards general sensation seeking."
+  },
+  {
+    "construct": "Financial Risk Tolerance",
+    "normalized_construct": null,
+    "measured_by": "Financial Risk Tolerance Assessment",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "5. Decision-making: Arnett Inventory of Sensation Seeking (AISS) (Arnett, 1994), Financial Risk Tolerance Assessment (Grable & Lytton, 1999), Barratt Impulsivity Scale (BIS-11) (Patton, Stanford, & Barratt, 1995), Tolerance of Ambiguity (Stanley Budner, 1962), Interest/Deprivation Epistemic Curiosity Scale (I/D) (Litman, 2008), and Curiosity and Exploration Inventory (CEI-II) (Kashdan et al., 2009)."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale (BIS-11)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The BIS-11 contains 30 questions measuring impulsiveness."
+  },
+  {
+    "construct": "Tolerance of Ambiguity",
+    "normalized_construct": null,
+    "measured_by": "Tolerance of Ambiguity scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The tolerance of ambiguity scale is a 16-item questionnaire measuring how tolerant participants are towards situations involving ambiguity."
+  },
+  {
+    "construct": "Epistemic Curiosity",
+    "normalized_construct": null,
+    "measured_by": "Interest/Deprivation Epistemic Curiosity Scale (I/D)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The interest deprivation and epistemic curiosity scale is a 10-item questionnaire developed to measure involved pleasure from discovering new ideas (I type) and spending time and effort to acquire a specific answer (D type)."
+  },
+  {
+    "construct": "Curiosity and Exploration",
+    "normalized_construct": null,
+    "measured_by": "Curiosity and Exploration Inventory (CEI-II)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CEI-II is a 10-item questionnaire used to measure feelings about and behavior towards curiosity and exploration."
+  },
+  {
+    "construct": "Empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Scale (IRI)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": "Pearson's r(389) = -.17; p < .001",
+    "reliability": null,
+    "justification": "The interpersonal reactivity index is a 28-item questionnaire used to measure first order factors of perspective taking, fantasy, empathetic concern, and personal distress."
+  },
+  {
+    "construct": "Competitiveness",
+    "normalized_construct": null,
+    "measured_by": "Revised Competitiveness scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The revised competitiveness scale is a 14-item questionnaire used to measure individual differences in competitiveness."
+  },
+  {
+    "construct": "Fear of Negative Evaluation",
+    "normalized_construct": null,
+    "measured_by": "Fear of negative evaluation scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The fear of negative evaluation scale is a 12 item self-report questionnaire used to measure the individual difference of how much participants experience fear when facing negative evaluations."
+  },
+  {
+    "construct": "Social and Economic Conservatism",
+    "normalized_construct": null,
+    "measured_by": "Social and Economic Conservatism Scale (SECS)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The SECS is a 12 item self-report questionnaire used to measure attitudes towards various social, economic, and political topics."
+  },
+  {
+    "construct": "Individualism/Collectivism",
+    "normalized_construct": null,
+    "measured_by": "Collectivism/Individualism scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The individualistic/collectivistic (I/C) scale 2 is a 16-item self-report questionnaire used to measure individual differences in individualistic versus collectivistic tendencies."
+  },
+  {
+    "construct": "Temporal Discounting",
+    "normalized_construct": null,
+    "measured_by": "Delay Discounting Questionnaire",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Temporal discounting was measured by the Delay Discounting Questionnaire (Kirby et al., 1999). In this questionnaire there are 27 questions asking participants' preferences between two hypothetical monetary rewards: one of which pays immediately but is smaller, and the other pays more but is delayed."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Anticipated food scarcity",
+    "normalized_construct": null,
+    "measured_by": "Anticipated Food Scarcity Scale (AFSS)",
+    "population": "native English speakers, mostly from the United States and the United Kingdom",
+    "setting": "online surveys, experimental research",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed and psychometrically validated the 8-item Anticipated Food Scarcity Scale (AFSS) in eight studies (N = 1333)."
+  },
+  {
+    "construct": "Food insecurity",
+    "normalized_construct": null,
+    "measured_by": "Food Insecurity Experience Scale (FIES)",
+    "population": "native English speakers, mostly from the United States and the United Kingdom",
+    "setting": "online questionnaire",
+    "statistic": "Kendall's τ = .12, p = .017",
+    "reliability": null,
+    "justification": "To assess the discriminant validity of the AFSS, we used the Food Insecurity Experience Scale developed by the Food and Agriculture Organization of the United Nations (FAO, 2014)."
+  },
+  {
+    "construct": "Life-history strategy",
+    "normalized_construct": null,
+    "measured_by": "Mini-K",
+    "population": "native English speakers, mostly from the United States and the United Kingdom",
+    "setting": "online questionnaire",
+    "statistic": "r = -0.01, p = .867",
+    "reliability": null,
+    "justification": "Mini-K. The life-history strategy was measured with the Mini-K, which is a short, 20-item version of the Arizona Life History Battery (Figueredo et al., 2006)."
+  },
+  {
+    "construct": "Emotionality",
+    "normalized_construct": null,
+    "measured_by": "HEXACO-60 Personality Inventory",
+    "population": "native English speakers, mostly from the United States and the United Kingdom",
+    "setting": "online questionnaire",
+    "statistic": "r = .19, p = .005",
+    "reliability": null,
+    "justification": "HEXACO-60 Personality Inventory. We measured one personality dimension from the HEXACO-60 short personality inventory (Ashton & Lee, 2009)."
+  },
+  {
+    "construct": "Sense of power",
+    "normalized_construct": null,
+    "measured_by": "Generalized Sense of Power Scale",
+    "population": "native English speakers, mostly from the United States and the United Kingdom",
+    "setting": "online questionnaire",
+    "statistic": "r = -0.16, p = .018",
+    "reliability": null,
+    "justification": "Generalized Sense of Power Scale. The 8-item Generalized Sense of Power Scale (Anderson & Galinsky, 2006) was used to test the prediction that people who believe that they can wield power over others perceive future food resources as more secure as such people may see more ways of obtaining food and other resources than those who have a lower sense of power."
+  },
+  {
+    "construct": "Locus of control",
+    "normalized_construct": null,
+    "measured_by": "Locus of Control Scale",
+    "population": "native English speakers, mostly from the United States and the United Kingdom",
+    "setting": "online questionnaire",
+    "statistic": "r = .21, p = .002",
+    "reliability": null,
+    "justification": "Locus of Control Scale. The 29-item Locus of Control Scale (Rotter, 1966) measures the external versus internal locus of control among participants."
+  },
+  {
+    "construct": "Positive and negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "participants from the United States",
+    "setting": "online questionnaire",
+    "statistic": "r = .21, p = .012",
+    "reliability": null,
+    "justification": "Positive and Negative Affect Schedule (PANAS). Positive and negative affect was captured on a 20-item (10 for positive and 10 for negative affect) Positive and Negative Affect Schedule (Watson et al., 1988), with responses ranging from 1 = very slightly or not at all to 5 = extremely."
+  },
+  {
+    "construct": "Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "participants from the United States",
+    "setting": "online questionnaire",
+    "statistic": "r = .23, p = .007",
+    "reliability": null,
+    "justification": "Short form of the State-Trait Anxiety Inventory (STAI). We measures anxiety using a six-item short-form of the Spielberger State-Trait Anxiety Inventory (Marteau & Bekker, 1992), with responses ranging from 1 = Not at all to 4 = Very much."
+  },
+  {
+    "construct": "Positive and negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (I-PANAS-SF)",
+    "population": "native English speakers, mostly from the United States and the United Kingdom",
+    "setting": "experimental research",
+    "statistic": "t(173) = -4.36, p < .001",
+    "reliability": null,
+    "justification": "Positive and negative affect elicited by the stimuli, as measured through the 10-item short version of the Positive and Negative Affect Schedule (I-PANAS-SF) (Thompson, 2007), were included to control for potential affective differences between the participants across the conditions."
+  }
+]

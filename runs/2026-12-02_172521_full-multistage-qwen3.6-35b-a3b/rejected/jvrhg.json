@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.9
+    },
+    "record": {
+      "construct": "feeling",
+      "normalized_construct": null,
+      "measured_by": "feeling wording",
+      "population": "University of Iowa undergraduates",
+      "setting": "individual computer terminals",
+      "statistic": "M = 0.43, SD = 0.60",
+      "reliability": null,
+      "justification": "For example, for the first question about the Lisa scenario, the wording of the feeling vs. thinking versions was as follows: Under the circumstances described in this story, how should Lisa [feel/think] about the likelihood of winning the award? In other words, what way of [feeling/thinking] would be advisable? In light of the situation that she is in, Lisa should [feel/think] _____ about her likelihood of winning the award."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.9
+    },
+    "record": {
+      "construct": "thinking",
+      "normalized_construct": null,
+      "measured_by": "thinking wording",
+      "population": "University of Iowa undergraduates",
+      "setting": "individual computer terminals",
+      "statistic": "M = 0.31, SD = 0.59",
+      "reliability": null,
+      "justification": "For example, for the first question about the Lisa scenario, the wording of the feeling vs. thinking versions was as follows: Under the circumstances described in this story, how should Lisa [feel/think] about the likelihood of winning the award? In other words, what way of [feeling/thinking] would be advisable? In light of the situation that she is in, Lisa should [feel/think] _____ about her likelihood of winning the award."
+    }
+  }
+]

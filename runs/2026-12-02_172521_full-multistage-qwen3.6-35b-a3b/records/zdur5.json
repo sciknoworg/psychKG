@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "habits",
+    "normalized_construct": null,
+    "measured_by": "habit learning paradigm",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this gap, we develop a new, short habit learning paradigm that incorporates several features we hypothesized would encourage participants to disengage GD control, enabling habits to exert greater influence over behavior: a hierarchical multi-step trial structure, opportunities for self-correction, and frequent switches between extensively and moderately practiced behaviors."
+  },
+  {
+    "construct": "goal-directed control",
+    "normalized_construct": null,
+    "measured_by": "habit learning paradigm",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this, we developed a new paradigm that extends Hardwick et al. (2019), incorporating several features designed to naturally encourage participants to disengage GD control, allowing habits to exert control over behavior."
+  },
+  {
+    "construct": "behavioral inflexibility",
+    "normalized_construct": null,
+    "measured_by": "habit learning paradigm",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Building on Hardwick et al. (2019), we operationalized habits based on a contingency reversal, using slips of action to characterize behavioral inflexibility, and extended the protocol to include a hierarchical trial structure, both pre-and post-reversal contexts in the test phase, and the allowance for multiple responses to test phase trials."
+  },
+  {
+    "construct": "habit strength",
+    "normalized_construct": null,
+    "measured_by": "Habit Index (HI)",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We thus defined a behavioral Habit Index (HI) as follows: HI = P C2 slip − P C2 rand /2 − P C1 slip − P C1 rand /2(1) This HI controls for slip errors that might be driven by other factors that vary with overtraining (such as practice or fatigue effects) but are not due to overtraining itself, allowing us to attribute differences in baseline-corrected slip error rates specifically to the effect of overtraining (see Methods)."
+  }
+]

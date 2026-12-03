@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "Two-step task",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "r(301) = 0.186, p = 0.001",
+    "reliability": null,
+    "justification": "The regression coefficient for the interaction between reward and transition was taken as a measure of model-based decision making."
+  },
+  {
+    "construct": "model-free decision making",
+    "normalized_construct": null,
+    "measured_by": "Two-step task",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "r(356) = −0.226, p < 0.001",
+    "reliability": null,
+    "justification": "The regression coefficient for the main effect of reward was taken as a measure of model-free decision making,"
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Temporal discounting task",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "r(301) = 0.186, p = 0.001",
+    "reliability": null,
+    "justification": "To measure temporal discounting, we used a monetary choice task in which participants made a series of hypothetical choices between smaller immediate rewards and larger delayed rewards (our particular implementation of this task has been described in detail elsewhere ."
+  },
+  {
+    "construct": "episodic future thinking",
+    "normalized_construct": null,
+    "measured_by": "Test of Episodic Future Thinking",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "r(260) = 0.188, p = 0.002",
+    "reliability": null,
+    "justification": "To obtain written narratives of personal future events, we used the Test of Episodic Future Thinking (Hallford et al., 2019)."
+  },
+  {
+    "construct": "future self-continuity",
+    "normalized_construct": null,
+    "measured_by": "Future self-continuity questionnaire",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": "all p > 0.6, uncorrected",
+    "reliability": null,
+    "justification": "To measure self-continuity, we used a web-based implementation of the Future Self-Continuity Questionnaire (Sokol and Serper, 2019)."
+  }
+]

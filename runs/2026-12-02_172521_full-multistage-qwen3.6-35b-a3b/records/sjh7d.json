@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "random dot kinematograms (RDKs) task",
+    "population": "full-time students at Peking University and University College London",
+    "setting": "psychophysical task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we sought to provide an initial assessment of whether metacognitive capacity, as measured using performance-controlled laboratory tasks, differs between individuals drawn from distinct Northern European and Chinese cultural milieus."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "random dot kinematograms (RDKs) task",
+    "population": "full-time students at Peking University and University College London",
+    "setting": "psychophysical task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of every trial, participants were asked to rate their confidence that the initial judgment was correct on a scale ranging from 0 to 100%."
+  },
+  {
+    "construct": "cognitive insight",
+    "normalized_construct": null,
+    "measured_by": "Beck Cognitive Insight Scale (BCIS)",
+    "population": "full-time students at Peking University and University College London",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2 (but not in Experiment 1) we also included a measure of cognitive insight as quantified using the Beck Cognitive Insight Scale (BCIS; Beck et al., 2004)."
+  },
+  {
+    "construct": "self-construal",
+    "normalized_construct": null,
+    "measured_by": "Self-Construal scale",
+    "population": "full-time students at Peking University and University College London",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the psychophysical task, we administered three additional surveys: Self-Construal scale (Singelis, 1994), Analysis-Holism scale (Choi et al., 2003), and Culture-Free Intelligence test (Cattell, 1940)."
+  },
+  {
+    "construct": "Analysis-Holism",
+    "normalized_construct": null,
+    "measured_by": "Analysis-Holism scale",
+    "population": "full-time students at Peking University and University College London",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the psychophysical task, we administered three additional surveys: Self-Construal scale (Singelis, 1994), Analysis-Holism scale (Choi et al., 2003), and Culture-Free Intelligence test (Cattell, 1940)."
+  },
+  {
+    "construct": "fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "Culture-Free Intelligence test (Cattell, 1940)",
+    "population": "full-time students at Peking University and University College London",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we administered a non-verbal measure of fluid intelligence which minimizes the influence of verbal fluency, culture and education(Cattell Culture-Free Intelligence test;Cattell, 1940), which showed no differences in intelligence between both sites (MPKU = 102.36 (SE = 1.79), MUCL = 101.15 (SE = 1.52), t73 = 0.51, 95% CI = [-3.55, 5.96], P = 0.61; see Supplementary"
+  }
+]

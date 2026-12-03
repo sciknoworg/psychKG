@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision strategies",
+    "normalized_construct": null,
+    "measured_by": "Mouselab paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Mouselab paradigm traces people's decision process by recording the order in which they inspect different pieces of information."
+  },
+  {
+    "construct": "heuristics",
+    "normalized_construct": null,
+    "measured_by": "Mouselab paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The heuristics people use to make these kinds of decisions have been extensively studied in the Mouselab paradigm for multi-alternative risky choice, where participants choose between multiple gambles whose payoffs depend on a random outcome (Payne et al., 1988, Figure 1)."
+  }
+]

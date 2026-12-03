@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "Reflection tests",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": "d = 0.3, 95% CI [0.1, 0.5], p = 0.003",
+    "reliability": null,
+    "justification": "Reflection tests are tasks designed to lure people toward a particular, intuitively appealing response that -with a moment's reflection -they can realize is incorrect (Byrd 2023a)."
+  },
+  {
+    "construct": "reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "Reasoning tests",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reasoning tests that lure people into accepting alluring-but-incorrect responses (i.e., reflection tests) were adapted to limit the degree to which test performance can be explained by participants searching for answers online (Ludwig and Achtziger 2021)."
+  },
+  {
+    "construct": "reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test 2",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive Reflection Test 2* | A test designed to lured people into accepting faulty conversational and mathematical implications | (Thomson and Oppenheimer 2016)"
+  },
+  {
+    "construct": "reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "Base Rate Neglect",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Base Rate Neglect* | A test designed to lure people into ignoring (relevant) base rates when answering a probabilistic question | (Tversky and Kahneman 1977)"
+  },
+  {
+    "construct": "reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "Belief Bias",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Belief Bias * A test designed to lure people into judging the validity of an argument by the believability of its conclusion (Janis and Frick 1943;Markovits and Nantel 1989)"
+  },
+  {
+    "construct": "reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "Conjunction Fallacy",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conjunction Fallacy * A test designed to lure people into answer based on stereotypes rather than probability's conjunction rule (Tversky and Kahneman 1981)"
+  },
+  {
+    "construct": "reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "Card Selection Task",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Card Selection Task* A test that lures many to exhibit confirmation bias (Wason 1968"
+  },
+  {
+    "construct": "reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "LSAT questions",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This experiment randomized the order of the two main question blocks: (1) a reasoning block (reflection tests, LSAT questions, etc.) and (2) a block of philosophical thought experiments (Gettier cases, moral dilemmas, etc.)."
+  },
+  {
+    "construct": "philosophical decisions",
+    "normalized_construct": null,
+    "measured_by": "Philosophical thought experiments",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": "2 < OR < 2.6, 0.16 < R < 0.23, p < 0.002",
+    "reliability": null,
+    "justification": "Philosophical thought experiments were adapted into binary choices for general audiences."
+  }
+]

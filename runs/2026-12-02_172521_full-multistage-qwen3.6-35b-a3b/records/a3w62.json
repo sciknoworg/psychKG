@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "affective states",
+    "normalized_construct": null,
+    "measured_by": "Self-assessment Manikin (SAM)",
+    "population": "13 cadets",
+    "setting": "daily self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Self-assessment Manikin (SAM;[77]) was used to measure affective states."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "Self-assessment Manikin (SAM)",
+    "population": "13 cadets",
+    "setting": "daily self-report survey",
+    "statistic": "β = -.322",
+    "reliability": "Cronbach's a= .633",
+    "justification": "The SAM is a 3-item 9-point Likert-scale (1 to 9) that measures mood (negative to positive), physiological activation (PA; little to much), and control (little to much)."
+  },
+  {
+    "construct": "physiological activation",
+    "normalized_construct": null,
+    "measured_by": "Self-assessment Manikin (SAM)",
+    "population": "13 cadets",
+    "setting": "daily self-report survey",
+    "statistic": "β = -.511",
+    "reliability": "Cronbach's a = .891",
+    "justification": "The SAM is a 3-item 9-point Likert-scale (1 to 9) that measures mood (negative to positive), physiological activation (PA; little to much), and control (little to much)."
+  },
+  {
+    "construct": "control",
+    "normalized_construct": null,
+    "measured_by": "Self-assessment Manikin (SAM)",
+    "population": "13 cadets",
+    "setting": "daily self-report survey",
+    "statistic": "β = -.323",
+    "reliability": "Cronbach's a = .928",
+    "justification": "The SAM is a 3-item 9-point Likert-scale (1 to 9) that measures mood (negative to positive), physiological activation (PA; little to much), and control (little to much)."
+  },
+  {
+    "construct": "team workload demands",
+    "normalized_construct": null,
+    "measured_by": "Team Workload Questionnaire (TWLQ)",
+    "population": "13 cadets",
+    "setting": "daily self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's a = .847",
+    "justification": "The Team Workload Questionnaire (TWLQ)[80] was used to assess the workload demand in team tasks."
+  }
+]

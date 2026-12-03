@@ -1,0 +1,873 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "spontaneous face impressions",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "spontaneous face impressions",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "spontaneous face impressions",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "face impression dimensions",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "face impression dimensions",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "general valence",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "decision-making",
+      "measured_by": "decision-making scenario ratings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Sociability",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Sociability",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Sociability",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Sociability",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Morality",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Morality",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Morality",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Morality",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Ability",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Ability",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Ability",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Ability",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Assertiveness",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Assertiveness",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Assertiveness",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Assertiveness",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Emotions",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Emotions",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Emotions",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Emotions",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Social Groups",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Social Groups",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Social Groups",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Social Groups",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Status",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Status",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Status",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Status",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Beliefs",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Beliefs",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Beliefs",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Beliefs",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Uniqueness",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Uniqueness",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Uniqueness",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Uniqueness",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Family",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Family",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Family",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Family",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Health",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Health",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Health",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Health",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Occupation",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Occupation",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Occupation",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Occupation",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Geography",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Geography",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Geography",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Geography",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Appearance",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Appearance",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Appearance",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Appearance",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Beauty",
+      "measured_by": "open-ended free-response task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Beauty",
+      "measured_by": "dictionary coding",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Beauty",
+      "measured_by": "1-5 rating scales",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 2,
+    "record": {
+      "construct": "Beauty",
+      "measured_by": "SBERT embeddings",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

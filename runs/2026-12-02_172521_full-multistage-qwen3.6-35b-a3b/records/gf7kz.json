@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "perceived conflict of interests",
+    "normalized_construct": null,
+    "measured_by": "Situational Interdependence Scale (SIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Ω = .68",
+    "justification": "We draw on a measure of perceived conflict of interests, the conflict subscale of the Situational Interdependence Scale (Gerpott et al., 2018), to measure , test the degree to which it is influenced by framing effects, and probe perceptions of interdependence as a mechanism underlying framing effects on behaviour."
+  },
+  {
+    "construct": "mutual dependence",
+    "normalized_construct": null,
+    "measured_by": "Situational Interdependence Scale (SIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale contains five items each for the dimensions mutual dependence, conflict of interests, power, future interdependence, and information certainty, each measured on a five-point Likert scale"
+  },
+  {
+    "construct": "power",
+    "normalized_construct": null,
+    "measured_by": "Situational Interdependence Scale (SIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale contains five items each for the dimensions mutual dependence, conflict of interests, power, future interdependence, and information certainty, each measured on a five-point Likert scale"
+  },
+  {
+    "construct": "future interdependence",
+    "normalized_construct": null,
+    "measured_by": "Situational Interdependence Scale (SIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale contains five items each for the dimensions mutual dependence, conflict of interests, power, future interdependence, and information certainty, each measured on a five-point Likert scale"
+  },
+  {
+    "construct": "information certainty",
+    "normalized_construct": null,
+    "measured_by": "Situational Interdependence Scale (SIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale contains five items each for the dimensions mutual dependence, conflict of interests, power, future interdependence, and information certainty, each measured on a five-point Likert scale"
+  },
+  {
+    "construct": "first-order beliefs",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Beliefs about the other player's behaviour were assessed using a single-item measure asking whether the other player was more likely to choose 'A' or 'B'."
+  },
+  {
+    "construct": "first-order beliefs",
+    "normalized_construct": null,
+    "measured_by": "most likely interval (MLI) elicitation rule",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the MLI rule with γ = .5 and maximum SM = 10€ to elicit participants' beliefs about the amount transferred by the other player ."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "strategy method",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we also elicited social preferences using a variant of the strategy method (Fischbacher et al., 2001;Fischbacher, Gächter, & Quercia, 2012)."
+  },
+  {
+    "construct": "cooperative behaviour",
+    "normalized_construct": null,
+    "measured_by": "dichotomous-choice Prisoner's Dilemma",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The basic framing effect replicated in a dichotomous-choice Prisoner's Dilemma (study 1), but not in a continuous-choice Prisoner's Dilemma (study 2)."
+  },
+  {
+    "construct": "cooperative behaviour",
+    "normalized_construct": null,
+    "measured_by": "continuous Prisoner's Dilemma game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In contrast to study 1, we used a continuous Prisoner's Dilemma game in the exchange format (Verhoeff, 1998;Yamagishi & Kiyonari, 2000;Yamagishi, Terai, Kiyonari, Mifune, & Kanazawa, 2007)."
+  }
+]

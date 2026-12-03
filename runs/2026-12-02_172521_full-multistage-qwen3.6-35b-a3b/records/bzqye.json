@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Gut-level beliefs",
+    "normalized_construct": null,
+    "measured_by": "Gut-level beliefs measure",
+    "population": "Female U.S. participants from Amazon's MTurk (N=399)",
+    "setting": "online questionnaire",
+    "statistic": "r = 0.579",
+    "reliability": null,
+    "justification": "Gut-level beliefs. Participants were asked: “…At a gut level, what would you believe is your premature baby's actual chance of survival if given intensive care?” They responded on a slider scale that contained no numbers but had endpoints of “No chance of survival” and “Definitely will survive.” Responses were coded from 0 to 100% depending on where they were located relative to the endpoints (e.g., the leftmost position under no chance would be coded 0%; the rightmost position would be coded 100%)."
+  },
+  {
+    "construct": "Treatment decisions",
+    "normalized_construct": null,
+    "measured_by": "Treatment decision measure",
+    "population": "Female U.S. participants from Amazon's MTurk (N=399)",
+    "setting": "online questionnaire",
+    "statistic": "r = 0.579",
+    "reliability": null,
+    "justification": "Treatment decision measure. Participants then indicated which treatment option they would choose for their infant (1 = comfort care; 2 = intensive care)."
+  },
+  {
+    "construct": "Prioritization of preserving life vs quality of life",
+    "normalized_construct": null,
+    "measured_by": "Prioritization of preserving life vs quality of life item",
+    "population": "Female U.S. participants from Amazon's MTurk (N=399)",
+    "setting": "online questionnaire",
+    "statistic": "r = 0.544",
+    "reliability": null,
+    "justification": "Remaining measures. Participants were asked a series of decision consistency items (see Supplemental Materials Section A), a question about whether they prioritized preservation of life vs quality of life, and a set of demographic questions (race, gender, education, age, number of children)."
+  },
+  {
+    "construct": "Baseline gut-level beliefs",
+    "normalized_construct": null,
+    "measured_by": "Baseline gut-level belief measure",
+    "population": "Female U.S. participants from Amazon's MTurk (N=399)",
+    "setting": "online questionnaire",
+    "statistic": "M = 36.98, SD = 19.07",
+    "reliability": null,
+    "justification": "Baseline gut-level belief measure. We also included a second gut-level belief measure about a topic unrelated to the premature-birth context and for which participants had no directional motives. Specifically, participants were asked about their gut-level beliefs regarding a person's chances of drawing a blue marble from a jar containing 15 (or 45) blue marbles and 85 (or 55) white marbles (1 = No chance of drawing a blue marble; 100 = Definitely will draw a blue marble)."
+  },
+  {
+    "construct": "Perceived doctor optimism/pessimism",
+    "normalized_construct": null,
+    "measured_by": "Questions about doctor's estimates",
+    "population": "Female U.S. participants from Amazon's MTurk (N=399)",
+    "setting": "online questionnaire",
+    "statistic": "r = 0.094",
+    "reliability": null,
+    "justification": "They were also asked what kind of estimates doctors in these situations tend to give to parents (realistic; leaning towards pessimistic/cautious; leaning towards optimistic/hopeful) and they were asked to prescribe how other parents should estimate their infant's chances of survival given intensive care (1 = greatly underestimate; 5 = greatly overestimate)42 ."
+  },
+  {
+    "construct": "Prescription for other parents' estimates",
+    "normalized_construct": null,
+    "measured_by": "Prescription measure",
+    "population": "Female U.S. participants from Amazon's MTurk (N=399)",
+    "setting": "online questionnaire",
+    "statistic": "r = 0.336",
+    "reliability": null,
+    "justification": "They were also asked what kind of estimates doctors in these situations tend to give to parents (realistic; leaning towards pessimistic/cautious; leaning towards optimistic/hopeful) and they were asked to prescribe how other parents should estimate their infant's chances of survival given intensive care (1 = greatly underestimate; 5 = greatly overestimate)42 ."
+  }
+]

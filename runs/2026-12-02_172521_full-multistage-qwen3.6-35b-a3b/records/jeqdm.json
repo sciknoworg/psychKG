@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "looking time",
+    "normalized_construct": null,
+    "measured_by": "self-paced looking time task",
+    "population": "adults",
+    "setting": "self-paced web-based looking time experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We validated those predictions experimentally with a self-paced looking time task in adults (N = 468)."
+  },
+  {
+    "construct": "habituation",
+    "normalized_construct": null,
+    "measured_by": "self-paced looking time task",
+    "population": "adults",
+    "setting": "self-paced web-based looking time experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We were primarily interested in (1) whether our experimental paradigm captured habituation and dishabituation and (2) whether the magnitude of dishabituation was influenced by the type of violation."
+  },
+  {
+    "construct": "dishabituation",
+    "normalized_construct": null,
+    "measured_by": "self-paced looking time task",
+    "population": "adults",
+    "setting": "self-paced web-based looking time experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found evidence for habituation and graded dishabituation using this technique (Fig. 2)."
+  }
+]

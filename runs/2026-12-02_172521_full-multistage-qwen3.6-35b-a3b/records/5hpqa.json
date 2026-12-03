@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "perceptual precision",
+    "normalized_construct": null,
+    "measured_by": "location estimation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used location estimation, with the spread of the stimuli being the familiar cue, as a framework to test for novel-familiar combination as this framework has been used multiple times to test the perceptual system's ability to learn novel stimulus distributions, or location priors (Bejjanki, Knill, & Aslin, 2016;Chambers, Sokhey, Gaebler-Spira, & Kording, 2018;Kiryakova, Aston, Beierholm, & Nardini, 2020;Körding & Wolpert, 2004;Tassinari, Hudson, & Landy, 2006;Vilares, Howard, Fernandes, Gottfried, & Kording, 2012)."
+  },
+  {
+    "construct": "variable error",
+    "normalized_construct": null,
+    "measured_by": "test trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will refer to our measures of variability as variable error."
+  },
+  {
+    "construct": "location estimation",
+    "normalized_construct": null,
+    "measured_by": "computer mouse adjustment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task required the observers to use a novel cue, a familiar cue, or the novel and familiar cues simultaneously to estimate the location of a hidden target by using a computer mouse to adjust the horizontal position of a bar on a computer screen."
+  },
+  {
+    "construct": "cue combination",
+    "normalized_construct": null,
+    "measured_by": "test trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In test trials, observers used either the newly learned novel cue, a familiar spread cue (e.g., a dot cloud), or both the novel and familiar cue together to estimate the position of a hidden object (an octopus hiding in the sea)."
+  },
+  {
+    "construct": "perceptual learning",
+    "normalized_construct": null,
+    "measured_by": "training trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This aspect of the design provided the observers with repeated training, allowing them not only to learn the mappings to location over time, but also to learn to discriminate finer differences in the novel cues (i.e. perceptual learning -an improvement in discrimination ability for a stimulus (cue) that was not previously well discriminated; Fahle & Poggio, 2002)."
+  },
+  {
+    "construct": "discrimination ability",
+    "normalized_construct": null,
+    "measured_by": "training trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This aspect of the design provided the observers with repeated training, allowing them not only to learn the mappings to location over time, but also to learn to discriminate finer differences in the novel cues (i.e. perceptual learning -an improvement in discrimination ability for a stimulus (cue) that was not previously well discriminated; Fahle & Poggio, 2002)."
+  }
+]

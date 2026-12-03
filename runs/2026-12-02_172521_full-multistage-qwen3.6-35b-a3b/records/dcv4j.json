@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "information acquisition",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Information acquisition data (e.g. eye or mouse-movement data) is dynamic, and at any given time, decision makers can attend to one of several different pieces of available information."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use data from five eye-tracking studies of two-alternative, two-attribute choices to test the above attention and decision models."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We combine these decision models with a general attentional model that predicts the dynamics of information acquisition, and fit our models to eye-movement and choice data from three core decision making domains: risk, time, and effort allocation."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use data from five eye-tracking studies of two-alternative, two-attribute choices to test the above attention and decision models."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "keyboard press",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A keyboard press recorded choices. Responses longer than 10s were removed."
+  },
+  {
+    "construct": "effort allocation",
+    "normalized_construct": null,
+    "measured_by": "N-back task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "47 participants made choices between exerting differing amounts of effort, e.g., varying difficulty N-back tasks, for varying amounts of money."
+  }
+]

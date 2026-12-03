@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "dual-task paradigm",
+    "population": "patients with functional motor disorders, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We can be confident that attention was successfully manipulated by the dual-task paradigm due to the clear within-subjects difference in contrast required to maintain peripheral detection sensitivities at ~79.4% accuracy in each attention condition (Figure 2)."
+  },
+  {
+    "construct": "expectations",
+    "normalized_construct": null,
+    "measured_by": "dual-task paradigm",
+    "population": "patients with functional motor disorders, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Expectations were manipulated between each block of trials by varying the probability of Gabor presence (25%, 50%, or 75% probability of presence)."
+  },
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "QUEST staircasing procedure",
+    "population": "patients with functional motor disorders, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the sensory input required to equate performance between subjects and attention conditions, alpha contrast of the gabor patch was adjusted on a trial-by-trial basis using the Quick Estimate of Threshold (QUEST) adaptive staircase procedure (Watson & Pelli, 1983)."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory",
+    "population": "patients with functional motor disorders, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Metacognitive performance was assessed using type 2 signal detection theoretic measure metacognitive sensitivity (type 2 area under the curve; AUC)."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "response-conditional meta-d'",
+    "population": "patients with functional motor disorders, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the robustness of our metacognitive results, we used freely available MatLab code to measure response-conditional meta-d' (Barrett et al., 2013;Maniscalco & Lau, 2012)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Hospital Anxiety and Depression Scale (HADS)",
+    "population": "patients with functional motor disorders, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A one-way ANOVA on overall scores on the Hospital Anxiety and Depression Scale (HADS) as a function of group revealed that depression and anxiety traits differed significantly between the groups (BF10=76.2, F(2,57)=9.0, p<.001, pη 2 =.24);"
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Hospital Anxiety and Depression Scale (HADS)",
+    "population": "patients with functional motor disorders, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A one-way ANOVA on overall scores on the Hospital Anxiety and Depression Scale (HADS) as a function of group revealed that depression and anxiety traits differed significantly between the groups (BF10=76.2, F(2,57)=9.0, p<.001, pη 2 =.24);"
+  },
+  {
+    "construct": "delusions",
+    "normalized_construct": null,
+    "measured_by": "Peter's Delusions Inventory",
+    "population": "patients with functional motor disorders, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "(Zigmond & Snaith, 1983), Peter's Delusions Inventory (Peters, Joseph, Day, & Garety, 2004) and the dual attention task (see 2.4 Design and procedure)."
+  }
+]

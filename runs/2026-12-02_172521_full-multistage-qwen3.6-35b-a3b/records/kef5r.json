@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "prevention focus",
+    "normalized_construct": null,
+    "measured_by": "9-item scale developed by Rodrigues and colleagues (2019)",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .74",
+    "justification": "We used the 9-item scale developed by Rodrigues and colleagues (2019) to assess prevention focus (three items, α = .74; e.g., \"Not being careful enough in my sex life has gotten me into trouble at times\", all reverse-coded) and promotion focus (six items, α = .82; e.g., \"I am typically striving to fulfill my desires with my sex life\")."
+  },
+  {
+    "construct": "promotion focus",
+    "normalized_construct": null,
+    "measured_by": "9-item scale developed by Rodrigues and colleagues (2019)",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .82",
+    "justification": "We used the 9-item scale developed by Rodrigues and colleagues (2019) to assess prevention focus (three items, α = .74; e.g., \"Not being careful enough in my sex life has gotten me into trouble at times\", all reverse-coded) and promotion focus (six items, α = .82; e.g., \"I am typically striving to fulfill my desires with my sex life\")."
+  },
+  {
+    "construct": "perceived risk of HIV infection",
+    "normalized_construct": null,
+    "measured_by": "scale developed by Napper and colleagues (2012)",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .70",
+    "justification": "We selected four items from the original scale developed by Napper and colleagues (2012)."
+  },
+  {
+    "construct": "condom use attitudes",
+    "normalized_construct": null,
+    "measured_by": "UCLA Multidimensional Condom Attitudes Scale (MCAS)",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .71, .77, .80, .72, .89",
+    "justification": "We used the 25-item scale originally developed by Helweg-Larsen and Collins (Helweg-Larsen & Collins, 1994) to assess condom use attitudes."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "Big-Five Inventory-10",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the 10-item scale proposed by Rammstedt and John (2007) to assess extraversion (two items, Spearman's rho = .46, p < .001; e.g., \"I see myself as someone who is outgoing, sociable\"), agreeableness (two items, Spearman's rho = .13, p = .009; e.g., \"I see myself as someone who is generally trusting\"), conscientiousness (two items, Spearman's rho = .15, p = .003; e.g., \"I see myself as someone who does a thorough job\"), neuroticism (two items, Spearman's rho = .39, p < .001; e.g., \"I see myself as someone who gets nervous easily\"), and openness (two items, Spearman's rho = .18, p < .001; e.g., \"I see myself as someone who has an active imagination\")."
+  },
+  {
+    "construct": "agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Big-Five Inventory-10",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the 10-item scale proposed by Rammstedt and John (2007) to assess extraversion (two items, Spearman's rho = .46, p < .001; e.g., \"I see myself as someone who is outgoing, sociable\"), agreeableness (two items, Spearman's rho = .13, p = .009; e.g., \"I see myself as someone who is generally trusting\"), conscientiousness (two items, Spearman's rho = .15, p = .003; e.g., \"I see myself as someone who does a thorough job\"), neuroticism (two items, Spearman's rho = .39, p < .001; e.g., \"I see myself as someone who gets nervous easily\"), and openness (two items, Spearman's rho = .18, p < .001; e.g., \"I see myself as someone who has an active imagination\")."
+  },
+  {
+    "construct": "conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Big-Five Inventory-10",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the 10-item scale proposed by Rammstedt and John (2007) to assess extraversion (two items, Spearman's rho = .46, p < .001; e.g., \"I see myself as someone who is outgoing, sociable\"), agreeableness (two items, Spearman's rho = .13, p = .009; e.g., \"I see myself as someone who is generally trusting\"), conscientiousness (two items, Spearman's rho = .15, p = .003; e.g., \"I see myself as someone who does a thorough job\"), neuroticism (two items, Spearman's rho = .39, p < .001; e.g., \"I see myself as someone who gets nervous easily\"), and openness (two items, Spearman's rho = .18, p < .001; e.g., \"I see myself as someone who has an active imagination\")."
+  },
+  {
+    "construct": "neuroticism",
+    "normalized_construct": null,
+    "measured_by": "Big-Five Inventory-10",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the 10-item scale proposed by Rammstedt and John (2007) to assess extraversion (two items, Spearman's rho = .46, p < .001; e.g., \"I see myself as someone who is outgoing, sociable\"), agreeableness (two items, Spearman's rho = .13, p = .009; e.g., \"I see myself as someone who is generally trusting\"), conscientiousness (two items, Spearman's rho = .15, p = .003; e.g., \"I see myself as someone who does a thorough job\"), neuroticism (two items, Spearman's rho = .39, p < .001; e.g., \"I see myself as someone who gets nervous easily\"), and openness (two items, Spearman's rho = .18, p < .001; e.g., \"I see myself as someone who has an active imagination\")."
+  },
+  {
+    "construct": "openness",
+    "normalized_construct": null,
+    "measured_by": "Big-Five Inventory-10",
+    "population": "405 participants (61.7% women, Mage = 23.10)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the 10-item scale proposed by Rammstedt and John (2007) to assess extraversion (two items, Spearman's rho = .46, p < .001; e.g., \"I see myself as someone who is outgoing, sociable\"), agreeableness (two items, Spearman's rho = .13, p = .009; e.g., \"I see myself as someone who is generally trusting\"), conscientiousness (two items, Spearman's rho = .15, p = .003; e.g., \"I see myself as someone who does a thorough job\"), neuroticism (two items, Spearman's rho = .39, p < .001; e.g., \"I see myself as someone who gets nervous easily\"), and openness (two items, Spearman's rho = .18, p < .001; e.g., \"I see myself as someone who has an active imagination\")."
+  }
+]

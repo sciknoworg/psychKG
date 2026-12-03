@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "\"prey selection\" foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants foraged for monetary rewards in an environment in which each trial required physical effort, cognitive effort, or passive waiting for a set period of time (the \"handling time\") in order to obtain the reward (Fig. 1A)."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "Stroop task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive effort entailed switching among Stroop, dot motion judgment, and flanker tasks."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "dot motion judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive effort entailed switching among Stroop, dot motion judgment, and flanker tasks."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive effort entailed switching among Stroop, dot motion judgment, and flanker tasks."
+  },
+  {
+    "construct": "physical effort",
+    "normalized_construct": null,
+    "measured_by": "\"prey selection\" foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants foraged for monetary rewards in an environment in which each trial required physical effort, cognitive effort, or passive waiting for a set period of time (the \"handling time\") in order to obtain the reward (Fig. 1A)."
+  },
+  {
+    "construct": "physical effort",
+    "normalized_construct": null,
+    "measured_by": "handheld dynamometer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants exerted physical effort by gripping a handheld dynamometer (Biopac Systems, United States) using their dominant hand."
+  },
+  {
+    "construct": "delay",
+    "normalized_construct": null,
+    "measured_by": "\"prey selection\" foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants foraged for monetary rewards in an environment in which each trial required physical effort, cognitive effort, or passive waiting for a set period of time (the \"handling time\") in order to obtain the reward (Fig. 1A)."
+  },
+  {
+    "construct": "opportunity cost of time",
+    "normalized_construct": null,
+    "measured_by": "\"prey selection\" foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we embedded both cognitive and physical effort in a \"prey selection\" foraging task, which required decision makers not only to evaluate the magnitude and delay of a focal prospective reward but also to estimate the general opportunity cost of time."
+  },
+  {
+    "construct": "subjective delay duration estimates",
+    "normalized_construct": null,
+    "measured_by": "\"prey selection\" foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Rather, the results suggest that a cognitive effort requirement might influence contextual factors such as subjective delay duration estimates, which can be recalibrated if multiple forms of demand are interleaved."
+  },
+  {
+    "construct": "discounting effect",
+    "normalized_construct": null,
+    "measured_by": "\"prey selection\" foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our results indicate that cognitive demands may reduce the discounting effect of delays, but not because decision makers assign intrinsic value to cognitive effort."
+  }
+]

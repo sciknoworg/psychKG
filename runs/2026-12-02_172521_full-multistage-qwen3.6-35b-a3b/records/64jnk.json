@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In particular, we had older adults perform the \"Horizon Task,\" an explore-exploit task explicitly designed to distinguish directed and random exploration from baseline uncertainty attitude and behavioral variability (Wilson et al. 2014)."
+  },
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In particular, we had older adults perform the \"Horizon Task,\" an explore-exploit task explicitly designed to distinguish directed and random exploration from baseline uncertainty attitude and behavioral variability (Wilson et al. 2014)."
+  },
+  {
+    "construct": "uncertainty preference",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, the Horizon Task allows us to quantify baseline uncertainty aversion and baseline behavioral variability as uncertainty attitude and behavioral variability when the horizon is short."
+  },
+  {
+    "construct": "behavioral variability",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, the Horizon Task allows us to quantify baseline uncertainty aversion and baseline behavioral variability as uncertainty attitude and behavioral variability when the horizon is short."
+  },
+  {
+    "construct": "ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, to measure directed and random exploration correctly, it is critical to account for baseline levels of uncertainty (i.e., risk and ambiguity) preference and behavioral variability."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Adult Intelligence Scale IV",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Selected subtests of the Wechsler Adult Intelligence Scale IV (Letter Number Sequencing, Block Design, Coding, Symbol Search, Vocabulary) were also administered (Wechsler, 2009)."
+  },
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "AVLT",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Episodic Memory: This factor consisted of Craft Story Delayed Recall, Benson Figure Delayed Recall, and AVLT Delayed recall scores."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Adult Intelligence Scale IV",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Selected subtests of the Wechsler Adult Intelligence Scale IV (Letter Number Sequencing, Block Design, Coding, Symbol Search, Vocabulary) were also administered (Wechsler, 2009)."
+  },
+  {
+    "construct": "executive function",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Adult Intelligence Scale IV",
+    "population": "51 older adults (ages 65-74) and 32 younger adults (ages 18-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Selected subtests of the Wechsler Adult Intelligence Scale IV (Letter Number Sequencing, Block Design, Coding, Symbol Search, Vocabulary) were also administered (Wechsler, 2009)."
+  }
+]

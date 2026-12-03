@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": "participants (N = 204)",
+    "setting": "online perceptual decision making and metacognition task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across two experiments, participants (N = 204) completed a perceptual decision-making task. On each trial they judged whether a brief cloud of dots moved left or right, giving a combined decision and confidence rating by placing a marker on a sliding scale (see Fig 1b)."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Type II ROC curves",
+    "population": "participants (N = 204)",
+    "setting": "online perceptual decision making and metacognition task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To achieve this, we constructed Type II ROC curves for confidence ratings in each condition -breaking the continuous confidence scale into 50 cumulative bins for analysis (see 26 for details). Once constructed, the area under these ROC curves (AUROC) reflects a non-parametric measure of metacognitive sensitivity -akin to meta-d -with higher values indicating more accurate subjective insight into the correctness of a choice."
+  }
+]

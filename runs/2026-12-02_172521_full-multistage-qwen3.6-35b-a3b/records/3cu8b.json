@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision outcome",
+    "normalized_construct": null,
+    "measured_by": "driving simulator experiment",
+    "population": "19 participants (16 M, 3F, age range 22 to 28)",
+    "setting": "driving simulator experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first dependent variable of interest was the decision outcome in each trial (Go or Stay), determined based on whether the participant drove through the intersection before or after the AV."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "driving simulator experiment",
+    "population": "19 participants (16 M, 3F, age range 22 to 28)",
+    "setting": "driving simulator experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we measured response time for each decision, that is, the time the participant took to arrive to that decision, starting from the moment the AV appeared in their field of view."
+  },
+  {
+    "construct": "subjective perception of the interaction",
+    "normalized_construct": null,
+    "measured_by": "negative rating button",
+    "population": "19 participants (16 M, 3F, age range 22 to 28)",
+    "setting": "driving simulator experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we measured participants' subjective perception of the interaction by asking participants to press a \"negative rating\" button on the steering wheel \"at any time when the AV behavior is confusing, weird, or unintuitive\"."
+  }
+]

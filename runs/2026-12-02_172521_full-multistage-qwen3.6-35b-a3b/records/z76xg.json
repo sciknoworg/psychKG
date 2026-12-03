@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "willingness to invest in energy efficiency",
+    "normalized_construct": null,
+    "measured_by": "hypothetical choice tasks",
+    "population": "class B and C office building owners in Pittsburgh",
+    "setting": "survey",
+    "statistic": "57% and 66% of respondents",
+    "reliability": null,
+    "justification": "The survey began with two hypothetical choices about energy efficient lighting improvements to respondents' buildings. Lighting was chosen because it accounts for about one-third of energy used in offices, many lighting improvements are cost-effective, and lighting is the most frequent target for energy efficiency improvements [48]. Each choice provided respondents with information about the costs and benefits of a new energy efficient technology (see SI section 2 for calculations), and asked whether they would prefer the new technology or the status quo."
+  },
+  {
+    "construct": "attitudes toward decision-making services",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale for decision-making services",
+    "population": "class B and C office building owners in Pittsburgh",
+    "setting": "survey",
+    "statistic": "Mean = 2.1, SD = 1.2",
+    "reliability": null,
+    "justification": "Respondents were asked the following question: \"Suppose the following services could be provided to help you improve the energy use of your building's lighting systems. Tell us what you think about each of them using a rating from −3 to +3 described in the scale below.\" The scale was 7 points with labels \"very unhelpful\" (−3), \"moderately unhelpful\" (−2), \"slightly unhelpful\" (−1), \"neither helpful nor unhelpful\" (0), \"slightly helpful\" (+1), \"moderately helpful\" (+2), and \"very helpful\" (+3)."
+  },
+  {
+    "construct": "capital constraints",
+    "normalized_construct": null,
+    "measured_by": "direct question on out-of-pocket payment ability",
+    "population": "class B and C office building owners in Pittsburgh",
+    "setting": "survey",
+    "statistic": "79%",
+    "reliability": null,
+    "justification": "Specifically, respondents were asked: 1. \"How much do you think it would cost to buy and install new linear fluorescent lamps, ballasts, and fixtures in your entire building?\" 2. \"Could you pay for that without getting external financing?\" Out of 110 responses to the second question, 87 (79%) indicated they could pay for the lighting improvements out of pocket, while 22 said they could not, suggesting capital constraints were a problem for only a minority of the sample."
+  },
+  {
+    "construct": "time preferences",
+    "normalized_construct": null,
+    "measured_by": "interest rate questions",
+    "population": "class B and C office building owners in Pittsburgh",
+    "setting": "survey",
+    "statistic": "median = 5%, mean = 5.3%, SD = 2.8%",
+    "reliability": null,
+    "justification": "This was explored with the following question: \"Suppose you could lend that same amount of money to a commercial bank. The bank would pay you back in monthly installments, plus interest. What is the minimum annual interest rate you would have to be paid to lend this money? Assume the bank will definitely pay you back (there is no risk).\" The answer to this question can be used to identify the next best investment respondents can make with their money, as those who require a higher interest rate to lend money should also require a higher rate of return on an energy efficiency investment, to compensate for the lost opportunity to invest elsewhere."
+  },
+  {
+    "construct": "debt aversion",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale for financing mechanisms",
+    "population": "class B and C office building owners in Pittsburgh",
+    "setting": "survey",
+    "statistic": "Mean = 0.95, SD = 2.1",
+    "reliability": null,
+    "justification": "In addition, measures were included to elicit respondent attitudes toward debt that did not assume respondents knew the precise interest rates they would be willing to accept or pay [38,53]. Specifically, respondents were asked to: \"Tell us what you think about using each of the following financing methods to pay for improving the energy use of your building's lighting systems using a rating from −3 to +3 described in the scale below.\" The scale was 7 points with labels \"very undesirable\" (−3), \"moderately undesirable\" (−2), \"slightly undesirable\" (−1), \"neither undesirable nor desirable\" (0), \"slightly desirable\" (+1), \"moderately desirable\" (+2), and \"very desirable\" (+3)."
+  },
+  {
+    "construct": "split incentives",
+    "normalized_construct": null,
+    "measured_by": "classification based on tenant bill payment",
+    "population": "class B and C office building owners in Pittsburgh",
+    "setting": "survey",
+    "statistic": "t(115) = 0.04, p = .97",
+    "reliability": null,
+    "justification": "A respondent is classified as facing a split incentive if the respondent has tenants that pay all the electric bills, meaning the respondent had no financial incentive to invest in energy efficiency."
+  },
+  {
+    "construct": "belief in tenant retention benefits",
+    "normalized_construct": null,
+    "measured_by": "5-point rating scale for tenant retention belief",
+    "population": "class B and C office building owners in Pittsburgh",
+    "setting": "survey",
+    "statistic": "t(70) = 2.0, p = .03, d = 0.6",
+    "reliability": null,
+    "justification": "This issue was explored with the following question: \"To what degree would improving a building's energy performance help retain tenants in that building?\" The scale was 5 points, with labels \"Not at all\" (0), \"Slightly\" (+1), \"Moderately\" (+2), \"Very\" (+3), \"Extremely\" (+4)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule, Short Form, PANAS-SF",
+    "population": "139 volunteer participants",
+    "setting": "Qualtrics-hosted survey",
+    "statistic": "F(1.52, 136.70) = 15.12, p = 0.02, 2 = 0.02",
+    "reliability": "0.86",
+    "justification": "They then watched videos and responded to Likert scale-based questionnaires to assess negative and positive affect, otherwise referred to as emotionality (13 items from the Positive and Negative Affect Schedule, Short Form, PANAS-SF; Watson et al., 1988), 14 items from the second author's unpublished Weather Risk-taking Scale (WRTS), and 11 items from his unpublished Fear of Weather Scale (FOWS)."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule, Short Form, PANAS-SF",
+    "population": "139 volunteer participants",
+    "setting": "Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "0.89",
+    "justification": "They then watched videos and responded to Likert scale-based questionnaires to assess negative and positive affect, otherwise referred to as emotionality (13 items from the Positive and Negative Affect Schedule, Short Form, PANAS-SF; Watson et al., 1988), 14 items from the second author's unpublished Weather Risk-taking Scale (WRTS), and 11 items from his unpublished Fear of Weather Scale (FOWS)."
+  },
+  {
+    "construct": "protective action intentions",
+    "normalized_construct": null,
+    "measured_by": "Weather Risk-taking Scale (WRTS)",
+    "population": "139 volunteer participants",
+    "setting": "Qualtrics-hosted survey",
+    "statistic": "t(101) = -7.21, p < 0.001, d = -0.71",
+    "reliability": "0.68",
+    "justification": "They then watched videos and responded to Likert scale-based questionnaires to assess negative and positive affect, otherwise referred to as emotionality (13 items from the Positive and Negative Affect Schedule, Short Form, PANAS-SF; Watson et al., 1988), 14 items from the second author's unpublished Weather Risk-taking Scale (WRTS), and 11 items from his unpublished Fear of Weather Scale (FOWS)."
+  },
+  {
+    "construct": "weather fear",
+    "normalized_construct": null,
+    "measured_by": "Fear of Weather Scale (FOWS)",
+    "population": "139 volunteer participants",
+    "setting": "Qualtrics-hosted survey",
+    "statistic": "t(106) = -2.49, p = 0.007, d = -0.24",
+    "reliability": "0.94",
+    "justification": "They then watched videos and responded to Likert scale-based questionnaires to assess negative and positive affect, otherwise referred to as emotionality (13 items from the Positive and Negative Affect Schedule, Short Form, PANAS-SF; Watson et al., 1988), 14 items from the second author's unpublished Weather Risk-taking Scale (WRTS), and 11 items from his unpublished Fear of Weather Scale (FOWS)."
+  }
+]

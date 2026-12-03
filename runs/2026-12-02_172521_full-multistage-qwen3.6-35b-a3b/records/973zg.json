@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "explicit uncertainty judgments",
+    "normalized_construct": null,
+    "measured_by": "3-point confidence scale",
+    "population": "4- and 5-year-olds",
+    "setting": "one-on-one with the experimenter",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 1 used a traditional 3-point confidence scale to examine explicit uncertainty judgments."
+  },
+  {
+    "construct": "implicit uncertainty",
+    "normalized_construct": null,
+    "measured_by": "exploration preference",
+    "population": "4- and 5-year-olds",
+    "setting": "one-on-one with the experimenter",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 2 examined exploration preference as an implicit measure of uncertainty using the same stimuli."
+  }
+]

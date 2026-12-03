@@ -1,0 +1,252 @@
+[
+  {
+    "construct": "Belief bias",
+    "normalized_construct": null,
+    "measured_by": "Belief-bias syllogisms tasks",
+    "population": "undergraduate students and community sample",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.79 (Study 1), 0.82 (Study 2)",
+    "justification": "Belief-bias syllogisms tasks pit the believability of a conclusion against its logical validity."
+  },
+  {
+    "construct": "Four-card selection",
+    "normalized_construct": null,
+    "measured_by": "Four-card selection task",
+    "population": "undergraduate students and community sample",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.86 (Study 1), 0.80 (Study 2)",
+    "justification": "We had four different tasks based on the ones introduced by Wason (1966, 1968) that all had the same structure."
+  },
+  {
+    "construct": "Base-rate neglect",
+    "normalized_construct": null,
+    "measured_by": "Base-rate neglect",
+    "population": "undergraduate students and community sample",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.93 (Study 1), 0.95 (Study 2)",
+    "justification": "The participants were presented with four different problems where the description of a person was contrasted to the base-rate information."
+  },
+  {
+    "construct": "Causal base-rate",
+    "normalized_construct": null,
+    "measured_by": "Causal base-rate",
+    "population": "undergraduate students and community sample",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.55 (Study 1), 0.48 (Study 2)",
+    "justification": "Here participants are provided with two conflicting pieces of information: one is statistical and favors one decision while another is based on personal, case-based experience and favors another decision."
+  },
+  {
+    "construct": "Gambler's fallacy",
+    "normalized_construct": null,
+    "measured_by": "Gambler's fallacy",
+    "population": "undergraduate students",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.76",
+    "justification": "Gambler's fallacy refers to the tendency for people to see links between events in the past and events in the future when the two are really independent (Tversky & Kahneman, 1974)."
+  },
+  {
+    "construct": "Availability bias",
+    "normalized_construct": null,
+    "measured_by": "Availability bias",
+    "population": "undergraduate students",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.77",
+    "justification": "Availability heuristic refers to assessing the frequency of a class or the probability of an event by the ease with which instances or occurrences can be brought to mind ."
+  },
+  {
+    "construct": "Sunk cost",
+    "normalized_construct": null,
+    "measured_by": "Sunk cost",
+    "population": "undergraduate students and community sample",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.56 (Study 1), 0.39 (Study 2)",
+    "justification": "Sunk cost effect refers to the tendency to \"continue an endeavor once an investment of money, effort, or time has been made\" (Arkes & Blumer, 1985, p. 124)."
+  },
+  {
+    "construct": "Attribute framing",
+    "normalized_construct": null,
+    "measured_by": "Attribute framing",
+    "population": "undergraduate students and community sample",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.35 (Study 1), 0.17 (Study 2)",
+    "justification": "Framing problems assess the degree to which a judgment is affected by irrelevant variations in problem descriptions."
+  },
+  {
+    "construct": "Risk framing",
+    "normalized_construct": null,
+    "measured_by": "Risk framing",
+    "population": "undergraduate students",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.24",
+    "justification": "Risk framing (Tversky & Kahneman, 1981), similar to attribute framing, measures the degree to which a judgment is affected by irrelevant variations in problem descriptions."
+  },
+  {
+    "construct": "Outcome bias",
+    "normalized_construct": null,
+    "measured_by": "Outcome bias",
+    "population": "undergraduate students and community sample",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.65 (Study 1), 0.68 (Study 2)",
+    "justification": "Our final CB task was the outcome bias task (Baron & Hershey, 1988) that was, similarly to framing problems, composed of two parallel and relatively equivalent scenarios, one with a positive and the other with a negative outcome (we obtained our items from Aczel et al., 2015, Baron & Hershey, 1988and Teovanović, 2013."
+  },
+  {
+    "construct": "Fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource (ICAR)",
+    "population": "undergraduate students",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.83",
+    "justification": "We measured fluid intelligence with a 16 items version of the International Cognitive Ability Resource (ICAR; for details see icar-project.com and Condon and Revelle, 2014)."
+  },
+  {
+    "construct": "Numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin numeracy test (BNT)",
+    "population": "undergraduate students",
+    "setting": "computer-based tests and questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.64",
+    "justification": "We used the Berlin numeracy test (Cokely, Galesic, Schulz, Ghazal, & Garcia-Retamero, 2012) as a measure of numeracy."
+  },
+  {
+    "construct": "Actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "Actively open-minded thinking scale",
+    "population": "undergraduate students and community sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.85",
+    "justification": "We used a 15-item AOT scale. The items were taken from Stanovich and West (2007) 41-item scale and these specific 15 items were first used in Campitelli and Gerrans (2014)."
+  },
+  {
+    "construct": "Actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "Actively open-minded thinking SJT",
+    "population": "community sample",
+    "setting": "situational judgment test",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.23",
+    "justification": "We developed a three-item construct-driven SJT (Lievens, 2017) for measuring actively open-minded thinking in realistic work situations."
+  },
+  {
+    "construct": "Superstitious thinking",
+    "normalized_construct": null,
+    "measured_by": "Superstitious thinking questionnaire",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Superstitious thinking was assessed using items from Toplak et al. (2011)."
+  },
+  {
+    "construct": "Conspiracy beliefs",
+    "normalized_construct": null,
+    "measured_by": "Generic conspiracist beliefs scale",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured conspiracy beliefs with 12 items taken from the Generic conspiracist beliefs scale developed by Brotherton, French, and Pickering (2013)."
+  },
+  {
+    "construct": "Decision outcomes",
+    "normalized_construct": null,
+    "measured_by": "Decision-outcome inventory",
+    "population": "undergraduate students and community sample",
+    "setting": "self-report inventory",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.62",
+    "justification": "It presents a list of negative outcomes, ranging from mild (e.g. throwing out food or groceries you had bought or destroying clothes because you did not follow the washing instructions on the label) to more serious ones (e.g. participation in a fight or experience of breaking a bone because you fell, slipped, or misstepped)."
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "community sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.76",
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "Emotional stability",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "community sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.74",
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "community sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.71",
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "community sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.75",
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "community sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.74",
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "Job satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Job satisfaction",
+    "population": "community sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured job satisfaction with one item: \"Think about your current job. Weigh all its advantages and disadvantages and then assess how satisfied you are, on the whole, with your job.\""
+  },
+  {
+    "construct": "Career satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Career satisfaction scale",
+    "population": "community sample",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.82",
+    "justification": "We measured career satisfaction with a five item Career satisfaction scale (Greenhouse, 1990)."
+  },
+  {
+    "construct": "Peer-rated decision-making quality",
+    "normalized_construct": null,
+    "measured_by": "Peer-rated general decision-making quality",
+    "population": "community sample",
+    "setting": "peer ratings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This scale was developed by Wood (2012) and consists of four items (e.g. \"The decisions my friend makes are quality ones\", \"The decisions my friend makes end up working out well\")."
+  }
+]

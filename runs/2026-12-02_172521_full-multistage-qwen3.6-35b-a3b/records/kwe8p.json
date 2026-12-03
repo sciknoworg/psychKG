@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "spite sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Minnesota Trust Game",
+    "population": "undergraduate students",
+    "setting": "computerized, parametric, non-iterative economic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study modelled spite sensitivity (the worry that others are willing to incur a loss to hurt you), which is thought to undergird suspiciousness and persecutory ideation. Two samples performed a parametric, non-iterative trust game known as the Minnesota Trust Game (MTG)."
+  },
+  {
+    "construct": "suspiciousness",
+    "normalized_construct": null,
+    "measured_by": "Minnesota Trust Game",
+    "population": "undergraduate students",
+    "setting": "computerized, parametric, non-iterative economic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MTG is designed to distinguish suspicious decision-making from otherwise rational mistrust by incentivizing the player to trust in certain situations. Individuals who do not trust even under these circumstances are particularly suspicious of their potential partner's intentions."
+  },
+  {
+    "construct": "persecutory ideation",
+    "normalized_construct": null,
+    "measured_by": "Minnesota Trust Game",
+    "population": "undergraduate students",
+    "setting": "computerized, parametric, non-iterative economic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This mathematical model is a first step to quantify persecutory ideation in this economic game, and it could in the future be used in clinical populations where these beliefs are common and distressing."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "Minnesota Trust Game",
+    "population": "undergraduate students",
+    "setting": "computerized, parametric, non-iterative economic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Sample 1, 243 undergraduates who completed the MTG showed less trust as the amount of money they could lose increased."
+  },
+  {
+    "construct": "rational mistrust",
+    "normalized_construct": null,
+    "measured_by": "Minnesota Trust Game",
+    "population": "undergraduate students",
+    "setting": "computerized, parametric, non-iterative economic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In one condition, the Rational Mistrust condition, the second mover can either choose a fair, mutually beneficial outcome (M), much larger than S, or an outcome that yields a temptingly higher payoff (T) for the second mover and adverse payoff (Ad) for first mover. As Ad decreases in value -even including negative values -the first mover's shift from trusting the second mover to not trusting them and choosing the safe outcome reveals their level of rational mistrust in this condition."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Minnesota Trust Game",
+    "population": "undergraduate students",
+    "setting": "computerized, parametric, non-iterative economic decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also play this game against a fair coin to examine differences in trust depending on if the partner is another human or indifferent chance. This additional comparison disentangles the first mover's beliefs about intention and risk aversion, thus the conditions against the coin are referred to as Risk Aversion."
+  },
+  {
+    "construct": "alienation",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "undergraduate students",
+    "setting": "personality questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The personality inventory included items from the Multidimensional Personality Questionnaire Brief Form (MPQ-BF) (19). MPQ-BF subscales included the Alienation subscale."
+  },
+  {
+    "construct": "harm avoidance",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form (MPQ-BF)",
+    "population": "undergraduate students",
+    "setting": "personality questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We were most interested in the Alienation subscale, which we anticipated would be related to estimated spite-guilt, and Harm Avoidance, which we anticipated would be associated with risk aversion."
+  }
+]

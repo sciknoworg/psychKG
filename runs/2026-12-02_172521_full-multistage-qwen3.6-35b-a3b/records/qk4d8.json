@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "moral reasoning",
+    "normalized_construct": null,
+    "measured_by": "moral reasoning task",
+    "population": "bvFTD, AD, and Control participants",
+    "setting": null,
+    "statistic": "F(2, 57) = 1.34, p = .27 hp 2 = .05",
+    "reliability": null,
+    "justification": "Participants completed a moral reasoning task, adapted from Koenigs et al. (2007)."
+  },
+  {
+    "construct": "affective response",
+    "normalized_construct": null,
+    "measured_by": "moral reasoning task",
+    "population": "bvFTD, AD, and Control participants",
+    "setting": null,
+    "statistic": "c 2 = 6.68, p = .04, h 2 = .079",
+    "reliability": null,
+    "justification": "Following each moral decision, we directly probed participants' subjective emotional experience as an index of their affective response, while social norm knowledge was assessed via an independent task."
+  },
+  {
+    "construct": "social conceptual knowledge",
+    "normalized_construct": null,
+    "measured_by": "Social Norms Questionnaire (SNQ)",
+    "population": "bvFTD, AD, and Control participants",
+    "setting": null,
+    "statistic": "F(2, 58) = 3.87, p = .03, hp 2 =.12",
+    "reliability": null,
+    "justification": "To explore the effect of social conceptual knowledge on moral decision making, the Social Norms Questionnaire (SNQ; Possin et al., 2013) was administered."
+  }
+]

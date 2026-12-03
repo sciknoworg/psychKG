@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "moral foundations",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire (MFQ)",
+    "population": "undergraduate students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure participants' perceptions of group moral foundations, we used a modified version of the MFQ (Graham et al., 2009)."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "final questionnaire",
+    "population": "undergraduate students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The final questionnaire asked participants for their political orientation, age, gender, and ethnicity."
+  }
+]

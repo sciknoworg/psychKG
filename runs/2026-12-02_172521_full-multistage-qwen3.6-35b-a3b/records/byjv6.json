@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "AUROC-2",
+    "population": "participants (N=32)",
+    "setting": "laboratory task",
+    "statistic": "t 17 = 8.92, p < .001, d = 2.10, M = 0.61, CI = [0.59; Inf]",
+    "reliability": null,
+    "justification": "We operationalized metacognitive sensitivity as the area under a Receiver Operating Characteristic curve (AUROC-2; Fleming & Lau, 2014)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": "participants (N=32)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each second judgement, participants reported their confidence on being correct on a 4-point scale by clicking on any of four buttons representing the scale."
+  },
+  {
+    "construct": "first decision performance",
+    "normalized_construct": null,
+    "measured_by": "size discrimination task",
+    "population": "participants (N=32)",
+    "setting": "laboratory task",
+    "statistic": "mean performance for the first decision of 0.68 (SD = 0.06)",
+    "reliability": null,
+    "justification": "We employed a \"second guess\" experimental paradigm: experiments consisted of a size discrimination task where participants had to identify the largest geometrical shape within a set of 4 alternatives (Experiment 1) or 12 alternatives (Experiment 2)."
+  },
+  {
+    "construct": "second decision performance",
+    "normalized_construct": null,
+    "measured_by": "second-guess paradigm",
+    "population": "participants (N=32)",
+    "setting": "laboratory task",
+    "statistic": "t 17 = 10.03, p < .001, d = 2.36, M = 0.54, CI = [0.51; Inf]",
+    "reliability": null,
+    "justification": "We employed a \"second guess\" experimental paradigm: experiments consisted of a size discrimination task where participants had to identify the largest geometrical shape within a set of 4 alternatives (Experiment 1) or 12 alternatives (Experiment 2). If the decision was correct, the next trial began automatically. Otherwise, participants had a new chance to choose which figure was the largest (critically, stimuli did not appear again on screen)."
+  }
+]

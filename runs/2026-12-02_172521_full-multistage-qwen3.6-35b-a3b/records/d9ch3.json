@@ -1,0 +1,182 @@
+[
+  {
+    "construct": "recommended consequence",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Question 1 (concerning recommended consequence), Question 2 (malicious or mentally ill), Question 3 (degree of maliciousness), and Question 4 (degree of mental illness) were based on the measures used in the study by Saavedra and colleagues (2017)."
+  },
+  {
+    "construct": "severity of punishment",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other dependent measure consisted of the responses that concerned severity of punishment for the cases in which the participants did not recommend inpatient psychiatric treatment (community service; up to five years in prison; 5-15 years in prison; 15-25 years in prison; life in prison; death penalty)."
+  },
+  {
+    "construct": "maliciousness",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Question 1 (concerning recommended consequence), Question 2 (malicious or mentally ill), Question 3 (degree of maliciousness), and Question 4 (degree of mental illness) were based on the measures used in the study by Saavedra and colleagues (2017)."
+  },
+  {
+    "construct": "mental illness",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Question 1 (concerning recommended consequence), Question 2 (malicious or mentally ill), Question 3 (degree of maliciousness), and Question 4 (degree of mental illness) were based on the measures used in the study by Saavedra and colleagues (2017)."
+  },
+  {
+    "construct": "moral responsibility",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Question 6, 7, and 8 were formulated to examine how morally responsible for the crime the participants found the perpetrator, whether they thought that preventive efforts would be effective, and how likely they found it that the offender would commit a violent crime in the future."
+  },
+  {
+    "construct": "background factors",
+    "normalized_construct": null,
+    "measured_by": "Historical Clinical Risk Management-20, Version 3",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The background factors presented in Question 5 were retrieved from the Historical Clinical Risk Management-20, Version 3 (Douglas, Hart, Webster, & Belfrage, 2013), which consists of items that in previous research have been found to increase the risk of violent offending."
+  },
+  {
+    "construct": "preventive efforts",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Question 6, 7, and 8 were formulated to examine how morally responsible for the crime the participants found the perpetrator, whether they thought that preventive efforts would be effective, and how likely they found it that the offender would commit a violent crime in the future."
+  },
+  {
+    "construct": "likelihood of future violent offending",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Question 6, 7, and 8 were formulated to examine how morally responsible for the crime the participants found the perpetrator, whether they thought that preventive efforts would be effective, and how likely they found it that the offender would commit a violent crime in the future."
+  },
+  {
+    "construct": "domestic violent offending",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, the historical item history of violence was split into two questions (one about perpetration and one about victimization) and the item personal support from the risk management scale was included."
+  },
+  {
+    "construct": "domestic violence victimization",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, the historical item history of violence was split into two questions (one about perpetration and one about victimization) and the item personal support from the risk management scale was included."
+  },
+  {
+    "construct": "relationship problems",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the other hand, the analyses showed that relationship problems were regarded as more likely in cases of familicide (M = 8.21, SD = 1.68) compared to filicide (M = 7.76, SD = 2.00), B = 0.03, SE = 0.01, z = 2.92, p = .003."
+  },
+  {
+    "construct": "mental disorder",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, female offenders were perceived more likely to have a background of mental disorder (e.g., depression or schizophrenia), B = 0.03, SE = 0.01, z = 3.12, p = .002, and less likely to have been unemployed, B = -0.07, SE = 0.01, z = 5.86, p < .001, have a substance abuse problem, B = -0.07, SE = 0.01, z = 6.67, p < .001, and hold aggressive attitudes, B = -0.04, SE = 0.01, z = 4.39, p < .001."
+  },
+  {
+    "construct": "unemployment",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, female offenders were perceived more likely to have a background of mental disorder (e.g., depression or schizophrenia), B = 0.03, SE = 0.01, z = 3.12, p = .002, and less likely to have been unemployed, B = -0.07, SE = 0.01, z = 5.86, p < .001, have a substance abuse problem, B = -0.07, SE = 0.01, z = 6.67, p < .001, and hold aggressive attitudes, B = -0.04, SE = 0.01, z = 4.39, p < .001."
+  },
+  {
+    "construct": "substance abuse",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, female offenders were perceived more likely to have a background of mental disorder (e.g., depression or schizophrenia), B = 0.03, SE = 0.01, z = 3.12, p = .002, and less likely to have been unemployed, B = -0.07, SE = 0.01, z = 5.86, p < .001, have a substance abuse problem, B = -0.07, SE = 0.01, z = 6.67, p < .001, and hold aggressive attitudes, B = -0.04, SE = 0.01, z = 4.39, p < .001."
+  },
+  {
+    "construct": "aggressive attitudes",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, female offenders were perceived more likely to have a background of mental disorder (e.g., depression or schizophrenia), B = 0.03, SE = 0.01, z = 3.12, p = .002, and less likely to have been unemployed, B = -0.07, SE = 0.01, z = 5.86, p < .001, have a substance abuse problem, B = -0.07, SE = 0.01, z = 6.67, p < .001, and hold aggressive attitudes, B = -0.04, SE = 0.01, z = 4.39, p < .001."
+  },
+  {
+    "construct": "personality disorder",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Contrary to our predictions, there was no significant effect of offender sex on the perceived likelihood of relationship problems, personality disorder, previous traumatic experiences, and lack of social support."
+  },
+  {
+    "construct": "traumatic experience",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Contrary to our predictions, there was no significant effect of offender sex on the perceived likelihood of relationship problems, personality disorder, previous traumatic experiences, and lack of social support."
+  },
+  {
+    "construct": "lack of social support",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Contrary to our predictions, there was no significant effect of offender sex on the perceived likelihood of relationship problems, personality disorder, previous traumatic experiences, and lack of social support."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "fairness",
+    "normalized_construct": null,
+    "measured_by": "fairness item",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, participants responded to the item \"I perceived the preselection to be fair\" which was meant to assess whether participants perceived a predominantly male preselection to be unfair."
+  },
+  {
+    "construct": "adherence to company goals",
+    "normalized_construct": null,
+    "measured_by": "adherence to company goals items",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Afterwards, participants responded to the fairness item, to three items assessing whether the trustee adhered to the company's goals (customer satisfaction, innovation, diversity), to the trustworthiness (i.e., ability, flexibility, integrity, benevolence; only in situations 1, 3, 5, 7, 9, and 12) and trust items."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness items",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Afterwards, participants responded to the fairness item, to three items assessing whether the trustee adhered to the company's goals (customer satisfaction, innovation, diversity), to the trustworthiness (i.e., ability, flexibility, integrity, benevolence; only in situations 1, 3, 5, 7, 9, and 12) and trust items."
+  },
+  {
+    "construct": "ability",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness items",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ability was measured with two items taken from Höddinghaus et al. (2020). A sample item was \"I believe the colleague/the automated system has the competency to consider all important information for the decision.\""
+  },
+  {
+    "construct": "flexibility",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness items",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Flexibility was measured with two items taken from Höddinghaus et al. (2020). A sample item was \"I believe the colleague/the automated system is able to react flexibly to given contexts.\""
+  },
+  {
+    "construct": "integrity",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness items",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Integrity was measured with two items taken from Höddinghaus et al. Thielsch et al. (2018)."
+  },
+  {
+    "construct": "benevolence",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness items",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Benevolence was measured with two items taken from Wang and Benbasat (2005). A sample item was \"The colleague/the automated system would consider my interests.\""
+  },
+  {
+    "construct": "reliance",
+    "normalized_construct": null,
+    "measured_by": "reliance item",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reliance was measured with the item \"I accept this preselection\" with the response options \"Yes\" or \"No\"."
+  },
+  {
+    "construct": "propensity to trust in humans",
+    "normalized_construct": null,
+    "measured_by": "propensity to trust in humans and in technology",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we measured propensity to trust in humans and in technology and collected demographic information."
+  },
+  {
+    "construct": "propensity to trust in technology",
+    "normalized_construct": null,
+    "measured_by": "propensity to trust in humans and in technology",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we measured propensity to trust in humans and in technology and collected demographic information."
+  },
+  {
+    "construct": "satisfaction with advisor",
+    "normalized_construct": null,
+    "measured_by": "exploratory items",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the last task round, participants responded to exploratory items asking them whether they were satisfied with the advisor and if they would want to work together with this advisor in future."
+  },
+  {
+    "construct": "willingness to work together in future",
+    "normalized_construct": null,
+    "measured_by": "exploratory items",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the last task round, participants responded to exploratory items asking them whether they were satisfied with the advisor and if they would want to work together with this advisor in future."
+  }
+]

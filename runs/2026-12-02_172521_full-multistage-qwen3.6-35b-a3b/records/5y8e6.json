@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "curse of knowledge",
+    "normalized_construct": null,
+    "measured_by": "puzzle",
+    "population": null,
+    "setting": null,
+    "statistic": "mean = $1.46, SD = $0.84",
+    "reliability": null,
+    "justification": "Each Solver was given one puzzle to solve. The puzzle was a simple analytical problem in which participants needed to generate an insight to figure out the solution."
+  },
+  {
+    "construct": "curse of knowledge",
+    "normalized_construct": null,
+    "measured_by": "predictor task",
+    "population": null,
+    "setting": null,
+    "statistic": "p = 0.03, t97 = 2.15",
+    "reliability": null,
+    "justification": "Predictors' task was to predict how long the Solver would take to solve the puzzle."
+  },
+  {
+    "construct": "curse of knowledge",
+    "normalized_construct": null,
+    "measured_by": "video clips",
+    "population": null,
+    "setting": null,
+    "statistic": "p < 0.001",
+    "reliability": null,
+    "justification": "Participants in two sections of an introductory business class at Carnegie Mellon (n = 66) viewed three video clips."
+  },
+  {
+    "construct": "value of information",
+    "normalized_construct": null,
+    "measured_by": "chooser task",
+    "population": null,
+    "setting": null,
+    "statistic": "62 percent",
+    "reliability": null,
+    "justification": "Each Chooser's task was to decide whether to tie their payment to that of an Informed or Uninformed Predictor."
+  },
+  {
+    "construct": "learning",
+    "normalized_construct": null,
+    "measured_by": "six-round task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects then performed six rounds of a task in which they selected an \"agent\" from Experiment 2 and received the same payoff as that subject."
+  }
+]

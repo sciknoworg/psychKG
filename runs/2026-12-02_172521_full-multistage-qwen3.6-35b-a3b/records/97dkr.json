@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Information-seeking",
+    "normalized_construct": null,
+    "measured_by": "Information-seeking task",
+    "population": "participants recruited on campus or through social networks",
+    "setting": "in-person experimental task",
+    "statistic": "mean opt-in=60.95% | forced-choice=66.93%",
+    "reliability": null,
+    "justification": "We adapted a task used by Charpentier et al. (2018), which only concerned outcomes for the participant. In the current version, outcomes affected either the participant's payment (self) or the payment of another person (other)."
+  },
+  {
+    "construct": "Empathic concern",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI)",
+    "population": "participants recruited on campus or through social networks",
+    "setting": "online questionnaire",
+    "statistic": "R=0.31, p=0.028",
+    "reliability": null,
+    "justification": "Participants completed the 28-item version of the Interpersonal Reactivity Index (IRI) (19). For analysis, we used scores on the empathic concern subscale (7 items) to test whether differences in interest between conditions were linked to other-focused emotions."
+  },
+  {
+    "construct": "Charitable giving",
+    "normalized_construct": null,
+    "measured_by": "incentivised donation decisions",
+    "population": "participants recruited on campus or through social networks",
+    "setting": "in-person session",
+    "statistic": "R=0.21, p=0.003",
+    "reliability": null,
+    "justification": "For all participants, we also measured empathic concern through the Interpersonal Reactivity Index (IRI) (19) subscale and average charitable giving across seven incentivised donation decisions."
+  }
+]

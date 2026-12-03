@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "value estimates",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants responded to the question \"How much do you like this item?\" using a horizontal slider scale (labeled \"I hate it!\" at the left end and \"I love it!\" at the right end) to indicate their value rating for the option."
+  },
+  {
+    "construct": "certainty",
+    "normalized_construct": null,
+    "measured_by": "solid bar",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question \"What degree of certainty do you have?\" (about the option's value) by expanding a solid bar symmetrically around the cursor of the value slider scale to indicate the range of possible value ratings that would be compatible with their subjective feeling."
+  },
+  {
+    "construct": "familiarity",
+    "normalized_construct": null,
+    "measured_by": "vertical slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this task, participants viewed individual options displayed at the center of the computer screen and responded to the question \"How familiar are you with this?\" using a vertical slider scale labeled \"Not at all!\" at the bottom and \"Absolutely!\" at the top."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "vertical slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question \"Are you sure about your choice?\" using a vertical slider scale (labeled \"Not at all!\" at the bottom and \"Absolutely!\" at the top) as a report of choice confidence."
+  },
+  {
+    "construct": "subjective mental effort",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants responded to the question \"To what extent did you think about this choice?\" using a horizontal slider scale (labeled \"Not at all!\" at the left and \"Really a lot!\" at the right) as a report of subjective effort."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also have the response, confidence estimate, RT, and subjective rating of mental effort for each choice for each participant."
+  },
+  {
+    "construct": "consistency",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We utilized mixed-effects regression models to test for fixed effects related to value, certainty, and familiarity on consistency (i.e., choices aligned with initial value estimates), confidence, RT, effort, and certainty gain (final minus initial certainty ratings)."
+  },
+  {
+    "construct": "certainty gain",
+    "normalized_construct": null,
+    "measured_by": "rating tasks",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This would result in a certainty gain measured as the difference between final certainty (C2) and initial certainty (C1) for individual options."
+  },
+  {
+    "construct": "value revision",
+    "normalized_construct": null,
+    "measured_by": "rating tasks",
+    "population": "41 native French speakers",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Value revision refers to the idea that additional information processing during deliberation sometimes leads to an update of the initial value estimates, and that the magnitude of such an update might increase as a function of how much additional information was processed (Lee & Daunizeau, 2020Lee & Holyoak, 2021)."
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 71.1
+    },
+    "record": {
+      "construct": "drift rate",
+      "normalized_construct": null,
+      "measured_by": "n-back task",
+      "population": "141 participants",
+      "setting": null,
+      "statistic": "mean drift rate of d̂ = 1.74 (sd = 0.46)",
+      "reliability": null,
+      "justification": "Our reanalysis focused on data from the 2-back condition of the n-back task, where participants first completed 20 practice trials followed by 96 experimental trials. Participants had a mean drift rate of ŷ = 1.74 ( = 0.46), a mean boundary of ŷ = 1.47 ( = 0.22), a mean non-decision time of ŷ = 0.36 ( = 0.11), and a mean trial-to-trial variability of the non-decision time of ŷ = 0.25 ( = 0.17)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 71.1
+    },
+    "record": {
+      "construct": "boundary parameter",
+      "normalized_construct": null,
+      "measured_by": "n-back task",
+      "population": "141 participants",
+      "setting": null,
+      "statistic": "mean boundary of â = 1.47 (sd = 0.22)",
+      "reliability": null,
+      "justification": "Our reanalysis focused on data from the 2-back condition of the n-back task, where participants first completed 20 practice trials followed by 96 experimental trials. Participants had a mean drift rate of ŷ = 1.74 ( = 0.46), a mean boundary of ŷ = 1.47 ( = 0.22), a mean non-decision time of ŷ = 0.36 ( = 0.11), and a mean trial-to-trial variability of the non-decision time of ŷ = 0.25 ( = 0.17)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 71.1
+    },
+    "record": {
+      "construct": "non-decision time",
+      "normalized_construct": null,
+      "measured_by": "n-back task",
+      "population": "141 participants",
+      "setting": null,
+      "statistic": "mean non-decision time of Ter̂ = 0.36 (sd = 0.11)",
+      "reliability": null,
+      "justification": "Our reanalysis focused on data from the 2-back condition of the n-back task, where participants first completed 20 practice trials followed by 96 experimental trials. Participants had a mean drift rate of ŷ = 1.74 ( = 0.46), a mean boundary of ŷ = 1.47 ( = 0.22), a mean non-decision time of ŷ = 0.36 ( = 0.11), and a mean trial-to-trial variability of the non-decision time of ŷ = 0.25 ( = 0.17)."
+    }
+  }
+]

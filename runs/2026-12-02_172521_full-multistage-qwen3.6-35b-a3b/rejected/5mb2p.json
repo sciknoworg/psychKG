@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.4
+    },
+    "record": {
+      "construct": "risk-taking",
+      "normalized_construct": null,
+      "measured_by": "decision-making items",
+      "population": "Lebanese, Syrian, and Palestinian participants",
+      "setting": "online survey (Qualtrics) and in-person administration",
+      "statistic": "β = 0•07, SE = 0•02, z = 4•63, p < •01",
+      "reliability": null,
+      "justification": "All decision-making items involved choosing between two financial options with risk, varied between gains and losses of differing values and probabilities. The use of such items is the predominant method to assess risk-taking in economics and psychology (Dhar and Simonson, 2003)."
+    }
+  }
+]

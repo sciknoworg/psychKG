@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "reward structure",
+    "normalized_construct": null,
+    "measured_by": "feature-based reward teaching task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Procedure. Sixty participants recruited from Amazon Mechanical Turk performed the feature-based reward teaching task; two were excluded due to missing data due to recording error, leaving a total of 58 participants for analysis (29 in each condition)."
+  },
+  {
+    "construct": "causal structure",
+    "normalized_construct": null,
+    "measured_by": "Gridworld task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we examine how people modify their instrumental actions to convey information about hidden causal structure. We used a variation on the Gridworld task in which certain tiles have different probabilistic outcomes (Figure 7), allowing us to examine how people exploit complex dynamics of an environment when acting communicatively."
+  },
+  {
+    "construct": "causal structure",
+    "normalized_construct": null,
+    "measured_by": "exploration grids",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were trained on the basic experimental interface and interacted with a set of 16 exploration grids in which they had to figure out whether the jumper tiles were strong or weak."
+  },
+  {
+    "construct": "belief-directed planning",
+    "normalized_construct": null,
+    "measured_by": "behavioral measures",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a combination of behavioral measures, simulations, and model-fitting, we find that belief-directed planning captures key aspects of people's communicative demonstrations."
+  }
+]

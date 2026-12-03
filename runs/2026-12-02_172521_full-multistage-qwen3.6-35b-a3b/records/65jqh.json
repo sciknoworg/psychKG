@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "probability of reward",
+    "normalized_construct": null,
+    "measured_by": "learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we conducted two empirical studies using a novel learning task composed of 100 trials. Participants assumed the role of an inspector tasked with identifying the rate at which a factory produces working versus defective phones ( Figure 1). On each of the 100 trials, participants inspected a new phone produced by the factory and learned whether it was working or defected."
+  },
+  {
+    "construct": "reward expectation",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the following slide, participants were asked to respond on a slider scale from 0% to 100% what they believed the probability was that the next phone would be a working phone."
+  }
+]

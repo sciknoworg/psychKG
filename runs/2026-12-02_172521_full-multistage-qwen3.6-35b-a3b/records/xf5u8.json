@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "miss errors",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": "F(2, 590) = 22.64, p < .001, ηp 2 = 0.07",
+    "reliability": null,
+    "justification": "To avoid motor errors, the confirmed responses were used to calculate miss errors and false alarms."
+  },
+  {
+    "construct": "false alarms",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": "F(1, 590) = 9.94, p = .002, ηp 2 = 0.017",
+    "reliability": null,
+    "justification": "For false alarms, the 3 x 2 ANOVA revealed no main effect of CAD Accuracy, F(2, 590) = 0.98, p = .374, ηp 2 = 0.003."
+  },
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": "F(1, 590) = 5.71, p = .02, ηp 2 = 0.01",
+    "reliability": null,
+    "justification": "To understand the reason for any differences in error rates across experiment we examined how Sensitivity (as measured by d') and Response Bias (measured by c) changed across CAD Systems using Signal Detection Theory (SDT, Green andSwets, 1967, Macmillan &Creelman, 2005"
+  },
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": "F(1, 590) = 8.07, p = .005, ηp 2 = 0.01",
+    "reliability": null,
+    "justification": "To understand the reason for any differences in error rates across experiment we examined how Sensitivity (as measured by d') and Response Bias (measured by c) changed across CAD Systems using Signal Detection Theory (SDT, Green andSwets, 1967, Macmillan &Creelman, 2005"
+  },
+  {
+    "construct": "criterion",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": "F(1, 590) = 8.07, p = .005, ηp 2 = 0.01",
+    "reliability": null,
+    "justification": "The 3 x 2 ANOVA revealed a main effect of CAD Accuracy, F(2, 590) = 8.68, p < .001, ηp 2 = 0.03, in which people were more willing to respond that a target was present as CAD accuracy increased. There was also a significant main effect of Transparency, F(1, 590) = 8.07, p = .005, ηp 2 = 0.01, in which people were more willing to respond that a cancer was present in the Transparent CAD conditions."
+  },
+  {
+    "construct": "recall rate",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": "F(1, 590) = 10.11, p = .002, ηp 2 = 0.02",
+    "reliability": null,
+    "justification": "We can use this measure, along with False Alarms and other breast screening metrics such as Recall Rate (the percentage of mammograms that were reported to have abnormal findings) and Positive Predictive Value (PPV, the percentage of women recalled for further tests who have cancer) to investigate the effects of transparency on decision making with CAD."
+  },
+  {
+    "construct": "positive predictive value",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": "F(1, 590) = 9.11, p = .003, ηp 2 = 0.02",
+    "reliability": null,
+    "justification": "We can use this measure, along with False Alarms and other breast screening metrics such as Recall Rate (the percentage of mammograms that were reported to have abnormal findings) and Positive Predictive Value (PPV, the percentage of women recalled for further tests who have cancer) to investigate the effects of transparency on decision making with CAD."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "simulated lab mammography task",
+    "population": "645 adults recruited via Prolific",
+    "setting": "simulated lab mammography task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study investigated how changes in AI transparency affected human decision making in a medical screening visual search task."
+  }
+]

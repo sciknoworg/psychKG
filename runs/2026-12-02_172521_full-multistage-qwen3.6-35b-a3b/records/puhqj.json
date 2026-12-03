@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "alcohol craving",
+    "normalized_construct": null,
+    "measured_by": "100-point visual analogue scale",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also reported their current craving for alcohol and current level of hunger using a 100-point visual analogue scale (0 = \"not at all\" -100 = \"very much\")."
+  },
+  {
+    "construct": "hunger",
+    "normalized_construct": null,
+    "measured_by": "100-point visual analogue scale",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also reported their current craving for alcohol and current level of hunger using a 100-point visual analogue scale (0 = \"not at all\" -100 = \"very much\")."
+  },
+  {
+    "construct": "drinking motives",
+    "normalized_construct": null,
+    "measured_by": "Drinking Motives Questionnaire (DMQ)",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants answered four items from the Drinking Motives Questionnaire (DMQ; Cooper, 1994) that were adapted to reflect daily motives (\"To what extent do you agree with these statements if you were to drink alcohol later today?\"; Stevenson et al., 2019) on a 100-point visual analogue scale (0 = \"strongly disagree\" -100 = \"strongly agree\")."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "100-point visual analogue scale",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants self-reported their mood with a single item (\"Please indicate how you feel right now.\") rated on a 100-point visual analogue scale (0 = \"very unhappy\" -100 = \"very happy\") immediately prior to and following each mood induction."
+  },
+  {
+    "construct": "reinforcement value",
+    "normalized_construct": null,
+    "measured_by": "Image rating task",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants viewed each of 30 alcohol and food stimuli and indicated for each item how much they would like to consume them 'right now' (1 = \"not at all\", 2 = \"not really\", 3 = \"a little bit\", 4 = \"a lot\")."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice (2AFC) task",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then fitted the EZ-Drift Diffusion Model (Wagenmakers et al., 2007(Wagenmakers et al., , 2008) to the accuracy 2 and response time data from the 2AFC task for each experimental session from each participant, in that way extracting six drift rates and six boundary separations for each participant"
+  },
+  {
+    "construct": "boundary separation",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice (2AFC) task",
+    "population": "heavy-drinking and light-drinking individuals",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then fitted the EZ-Drift Diffusion Model (Wagenmakers et al., 2007(Wagenmakers et al., , 2008) to the accuracy 2 and response time data from the 2AFC task for each experimental session from each participant, in that way extracting six drift rates and six boundary separations for each participant"
+  }
+]

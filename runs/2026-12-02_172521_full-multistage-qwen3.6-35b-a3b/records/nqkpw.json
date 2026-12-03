@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "choice preferences",
+    "normalized_construct": null,
+    "measured_by": "Bayesian logistic model",
+    "population": "undergraduate students",
+    "setting": "eye-tracking experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied a simple Bayesian logistic model (with the rstanarm package in R) that regressed the choices on (a) the task domain (gain vs. loss), (b) probability levels, (c) frame of zero outcome (win ¥0 vs. lose ¥0 vs. hidden ¥0), and (d) their interactions (see Supplemental Material Table S2 for the regression coefficients)."
+  },
+  {
+    "construct": "attention allocation",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 Plus eye tracker",
+    "population": "undergraduate students",
+    "setting": "eye-tracking experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye movements were monitored using an EyeLink 1000 Plus eye tracker (SR Research, Canada) with the eye position sampled at 1000 Hz."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Attentional drift-diffusion model (aDDM)",
+    "population": "undergraduate students",
+    "setting": "eye-tracking experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aDDM extends this canonical DDM by incorporating the influence of attention into evidence accumulation."
+  },
+  {
+    "construct": "mutable-zero effect",
+    "normalized_construct": null,
+    "measured_by": "Cumulative Prospect Theory (CPT)",
+    "population": "undergraduate students",
+    "setting": "eye-tracking experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we integrated Cumulative Prospect Theory (CPT) to determine whether our mutable-zero findings were driven by attentional mechanisms or value computation."
+  },
+  {
+    "construct": "mutable-zero effect",
+    "normalized_construct": null,
+    "measured_by": "Attentional drift-diffusion model (aDDM)",
+    "population": "undergraduate students",
+    "setting": "eye-tracking experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Moreover, we built novel computational models to trace whether the mutable-zero effect was attributed to attentional mechanism (as informed by aDDM) or value computation (as informed by CPT) by synthesizing behavioral readouts and process dynamics."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "memorability",
+    "normalized_construct": null,
+    "measured_by": "continuous recognition task",
+    "population": "199 participants (ages 18-35)",
+    "setting": "online experiment",
+    "statistic": "ρ = 0.29, p < 0.001",
+    "reliability": null,
+    "justification": "To measure each food item's memorability score, participants engaged in a continuous recognition task where they identified repeats amongst a stream of food images."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": "44 participants (ages 21-42)",
+    "setting": "online experiment",
+    "statistic": "r(136) = 0.15, p = 0.07",
+    "reliability": null,
+    "justification": "Preference ratings that reflected the subjective value placed on the food stimuli (from 0 to 10) were recorded."
+  },
+  {
+    "construct": "representativeness",
+    "normalized_construct": null,
+    "measured_by": "representativeness task",
+    "population": "40 participants (ages 22-39)",
+    "setting": "online experiment",
+    "statistic": "M = 6.9, SD = 1.23",
+    "reliability": null,
+    "justification": "To check if the images of food items in Experiment 1 are representative of their word labels used in Experiment 2, we designed a representativeness task and recruited a new sample of participants online."
+  }
+]

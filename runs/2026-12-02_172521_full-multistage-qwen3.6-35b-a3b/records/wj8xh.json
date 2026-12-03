@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Bayesian belief updating",
+    "normalized_construct": null,
+    "measured_by": "Coin Task",
+    "population": "healthy participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": "ICC(2, k) = 0.86, 95%CI [0.72, 0.93]",
+    "justification": "To remedy this gap, we empirically evaluate the reliability of a perceptual decision-making task that quantifies individual differences in Bayesian belief updating in terms of the relative precision weighting afforded to prior and likelihood information (i.e., sensory weight)."
+  },
+  {
+    "construct": "precision weighting",
+    "normalized_construct": null,
+    "measured_by": "Coin Task",
+    "population": "healthy participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": "ICC(2, k) = 0.86, 95%CI [0.72, 0.93]",
+    "justification": "Precision weighting was measured with a behavioural paradigm that parameterizes the weighting afforded to prior and likelihood information via orthogonal manipulation of uncertainty across trials."
+  },
+  {
+    "construct": "sensory weight",
+    "normalized_construct": null,
+    "measured_by": "Coin Task",
+    "population": "healthy participants",
+    "setting": "online",
+    "statistic": "r = 0.74, p = 1.52 x10 -6",
+    "reliability": "ICC(2, k) = 0.86, 95%CI [0.72, 0.93]",
+    "justification": "To estimate participants reliance on likelihood relative to prior information, we fitted a linear regression to participants' estimates of the coin's position for each trial ( ) as a function of the centre of the splashes (i.e., the likelihood mean, ):"
+  },
+  {
+    "construct": "subjective likelihood variance",
+    "normalized_construct": null,
+    "measured_by": "Likelihood-only task",
+    "population": "healthy participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": "ICC(2, k) = 0.17, 95%CI [-0.71, 0.59]",
+    "justification": "The likelihood-only task can be used to determine a proxy for participants subjective likelihood variance or sensory noise (Randeniya et al., 2021)."
+  },
+  {
+    "construct": "subjective prior variance",
+    "normalized_construct": null,
+    "measured_by": "Coin Task",
+    "population": "healthy participants",
+    "setting": "online",
+    "statistic": "r = 0.69, p <.001",
+    "reliability": "ICC(2, k) = 0.84, 95%CI [0.69, 0.92]",
+    "justification": "To estimate participants subjective model of where each thrower would throw the coin (subjective prior variance, 2 ), the sensory weight from equation (2) can be rearranged as follows:"
+  },
+  {
+    "construct": "performance accuracy",
+    "normalized_construct": null,
+    "measured_by": "Coin Task",
+    "population": "healthy participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": "ICC(2, k) = 0.81, 95%CI [0.62, 0.90]",
+    "justification": "Similarly, performance in the coin task was characterised by the average distance participants estimates (net location) and the true location of the coin."
+  },
+  {
+    "construct": "performance accuracy",
+    "normalized_construct": null,
+    "measured_by": "Likelihood-only task",
+    "population": "healthy participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": "ICC(2, k) = 0.81, 95%CI [0.62, 0.90]",
+    "justification": "Performance in the likelihood-only task was characterised by the average distance between participants estimates of the coin location (net location) and the true centre of the splashes (i.e., mean estimation error)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale and multiple choice questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then answered a series of Likert-scale and multiple choice questions based on this prompt. Specifically, they were asked to indicate how confident they were that the treatment was effective, how uncertain the effect of the treatment was, and how precise the effect of the treatment was."
+  },
+  {
+    "construct": "precision",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale and multiple choice questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then answered a series of Likert-scale and multiple choice questions based on this prompt. Specifically, they were asked to indicate how confident they were that the treatment was effective, how uncertain the effect of the treatment was, and how precise the effect of the treatment was."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale and multiple choice questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then answered a series of Likert-scale and multiple choice questions based on this prompt. Specifically, they were asked to indicate how confident they were that the treatment was effective, how uncertain the effect of the treatment was, and how precise the effect of the treatment was."
+  },
+  {
+    "construct": "decision strategy",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale and multiple choice questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They then were asked questions comparing both treatments. As before, we said: Imagine you need to make a decision based on these results alone: What would you decide? The response options were: \"Do not implement Treatment 1 or Treatment 2\", \"Implement Treatment 1\", \"Implement Treatment 2\", \"Continue collecting data to learn more\"."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "demographics questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the third part of the study, participants completed a short demographics questionnaire which included asking them about their confidence interpreting the results of statistical analyses."
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Raven progressive matrices",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the Monetary Choice Questionnaire of delay discounting and the Cambridge gambling task described below, all participants also completed 11 psychiatric measures including an IQ assessment using Raven progressive matrices (Raven, 2000),"
+  },
+  {
+    "construct": "nicotine dependence",
+    "normalized_construct": null,
+    "measured_by": "Fagerström test for nicotine dependence",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...the Fagerström test for nicotine dependence (Heatherton et al., 1991),"
+  },
+  {
+    "construct": "psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Psychopathy Checklist",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...structured interviews and the screening version of the Psychopathy Checklist (Hart et al., 1995;Hare, 2003),"
+  },
+  {
+    "construct": "ADHD",
+    "normalized_construct": null,
+    "measured_by": "Wender Utah rating scale for ADHD",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...and the Wender Utah rating scale for ADHD (Ward, 1993)."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed personality measures including the Barratt Impulsiveness Scale (Patton et al., 1995),"
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "UPPS Impulsive Behavior Scale",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...the UPPS Impulsive Behavior Scale (Whiteside & Lynam, 2001),"
+  },
+  {
+    "construct": "aggression",
+    "normalized_construct": null,
+    "measured_by": "Buss-Warren Aggression Questionnaires",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...the Buss-Warren Aggression Questionnaires (Buss & Warren, 2000),"
+  },
+  {
+    "construct": "psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Levenson self-report psychopathy scale",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...the Levenson self-report psychopathy scale (Levenson et al., 1995),"
+  },
+  {
+    "construct": "sensation-seeking",
+    "normalized_construct": null,
+    "measured_by": "Sensation-Seeking Scale",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...and the Sensation-Seeking Scale (Zuckerman et al., 1964)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other behavioral measures they completed included the Iowa Gambling Task (Bechara et al., 1994),"
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "Immediate Memory Task",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...the Immediate Memory Task (Dougherty et al., 2002),"
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...the Balloon Analogue Risk Task (Lejuez et al., 2002(Lejuez et al., , 2003),"
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Go/No-go task",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...the Go/No-go task (Lane et al., 2007),"
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Stop Signal task",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "...and the Stop Signal task (Dougherty et al., 2005)."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Delay discounting task",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Task performance and the parameters of the cognitive model (the hyperbolic discounting model) are frequently used as an indicator of temporal discounting, impulsivity, and a lack of self-control (Ainslie & Haslam, 1992)."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Cambridge gambling task",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Cambridge gambling task [CGT] measures impulsivity by gauging decision-makers' willingness to wait in order to make larger or smaller bets, generally requiring decision makers to wait 5-20 seconds for potential bet values to \"tick\" up or down until it reaches the bet value they want to wager."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire",
+    "population": "substance users and healthy controls in Bulgaria",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conversely, delay discounting tasks [DDT] such as the Monetary Choice Questionnaire measure impulsivity as a function of binary choices between two alternatives, where one alternative offers a smaller reward sooner / immediately and the other alternative offers a larger reward at a later point in time (Ainslie, 1974(Ainslie, , 1975Kirby et al., 1999)."
+  }
+]

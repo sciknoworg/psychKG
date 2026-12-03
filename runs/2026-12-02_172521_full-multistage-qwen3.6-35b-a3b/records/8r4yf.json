@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "automatic behavior",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": "US-based adults",
+    "setting": "online survey",
+    "statistic": "M = 44.5% (95% CI: [44.7% - 46.3%])",
+    "reliability": null,
+    "justification": "To get at this, we designed a survey that asked people to consider how often they perceived others to be acting in an automatic, rote, or scripted fashion in interactions over the past week."
+  },
+  {
+    "construct": "automaticity",
+    "normalized_construct": null,
+    "measured_by": "video stimuli",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": "inter-participant agreement r = 0.939 [95% CI: 0.938 − 0.940]",
+    "reliability": null,
+    "justification": "The second study used 90 short videos taken from a variety of domains, showing that people can quickly attribute perceived automaticity of others, that this attribution is consistent between people, and that it differs from other, related attributions (such as likability, interest, or engagement)."
+  },
+  {
+    "construct": "automaticity",
+    "normalized_construct": null,
+    "measured_by": "rating scale",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": "inter-participant agreement r = 0.939 [95% CI: 0.938 − 0.940]",
+    "reliability": null,
+    "justification": "Depending on their assigned condition, participants rated each clip based on how automatic, informative, engaging, convincing, or likable the person in the video was on a scale from 0 = Not at all to 100 = Extremely."
+  },
+  {
+    "construct": "automaticity",
+    "normalized_construct": null,
+    "measured_by": "response time measurement",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": "M = 5.63 seconds",
+    "reliability": null,
+    "justification": "We also measured participants' response time (i.e., the amount of time between the end of each video clip and when the judgment was submitted)."
+  },
+  {
+    "construct": "informativeness",
+    "normalized_construct": null,
+    "measured_by": "video stimuli",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": "r = 0.446",
+    "reliability": null,
+    "justification": "We compiled a large set of videos, broadly representative of the kinds of content people might engage with in their day-to-day lives, and asked participants to evaluate how (1) rote, (2) informative, (3) engaging, (4) convincing, or (5) likable the speaker in the video was."
+  },
+  {
+    "construct": "informativeness",
+    "normalized_construct": null,
+    "measured_by": "rating scale",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": "r = 0.446",
+    "reliability": null,
+    "justification": "Depending on their assigned condition, participants rated each clip based on how automatic, informative, engaging, convincing, or likable the person in the video was on a scale from 0 = Not at all to 100 = Extremely."
+  },
+  {
+    "construct": "engagingness",
+    "normalized_construct": null,
+    "measured_by": "video stimuli",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We compiled a large set of videos, broadly representative of the kinds of content people might engage with in their day-to-day lives, and asked participants to evaluate how (1) rote, (2) informative, (3) engaging, (4) convincing, or (5) likable the speaker in the video was."
+  },
+  {
+    "construct": "engagingness",
+    "normalized_construct": null,
+    "measured_by": "rating scale",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depending on their assigned condition, participants rated each clip based on how automatic, informative, engaging, convincing, or likable the person in the video was on a scale from 0 = Not at all to 100 = Extremely."
+  },
+  {
+    "construct": "convincingness",
+    "normalized_construct": null,
+    "measured_by": "video stimuli",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We compiled a large set of videos, broadly representative of the kinds of content people might engage with in their day-to-day lives, and asked participants to evaluate how (1) rote, (2) informative, (3) engaging, (4) convincing, or (5) likable the speaker in the video was."
+  },
+  {
+    "construct": "convincingness",
+    "normalized_construct": null,
+    "measured_by": "rating scale",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depending on their assigned condition, participants rated each clip based on how automatic, informative, engaging, convincing, or likable the person in the video was on a scale from 0 = Not at all to 100 = Extremely."
+  },
+  {
+    "construct": "likability",
+    "normalized_construct": null,
+    "measured_by": "video stimuli",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We compiled a large set of videos, broadly representative of the kinds of content people might engage with in their day-to-day lives, and asked participants to evaluate how (1) rote, (2) informative, (3) engaging, (4) convincing, or (5) likable the speaker in the video was."
+  },
+  {
+    "construct": "likability",
+    "normalized_construct": null,
+    "measured_by": "rating scale",
+    "population": "US-based adults",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depending on their assigned condition, participants rated each clip based on how automatic, informative, engaging, convincing, or likable the person in the video was on a scale from 0 = Not at all to 100 = Extremely."
+  }
+]

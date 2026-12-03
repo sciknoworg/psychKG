@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "choice blindness",
+    "normalized_construct": null,
+    "measured_by": "computerized choice blindness task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we measured participants' response times, pupil responses and eye-movements during the false feedback phase of a computerized choice blindness task."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "pupil dilation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experimental work has linked changes in pupil size with increased cognitive effort (Hess & Polt, 1964;Steinhauer et al., 2004) and to the experience of unexpected outcomes in decision tasks (Preuschoff et al., 2011)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": "b = 0.34, CrI = [0.05, 0.65], BF 10 = 3.9",
+    "reliability": null,
+    "justification": "Following selection participants were asked to estimate their confidence in the choice on a 1 to 7 continuous scale by clicking along the scale us-ing the mouse."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "eye-movements",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "During natural viewing, attention is highly yoked to shifts in gaze direction (Deubel & Schneider, 1996), meaning that by recording eye-movements inferences can be made about what participants are currently attending to."
+  }
+]

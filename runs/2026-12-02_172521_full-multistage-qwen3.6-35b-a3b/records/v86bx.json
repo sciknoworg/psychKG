@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "subjective affect",
+    "normalized_construct": null,
+    "measured_by": "Affective Slider",
+    "population": "adult participants",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior to the first trial and every 3-5 trials throughout the task (randomly jittered; 56 times in total), participants were asked to rate the valence of their current subjective affect on an affective slider (Betella & Verschure, 2016) using their computer mouse."
+  },
+  {
+    "construct": "subjective socioeconomic status",
+    "normalized_construct": null,
+    "measured_by": "MacArthur Scale of Subjective Socioeconomic Status",
+    "population": "adult participants",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires. Prior to commencing the behavioural task, participants completed a demographic questionnaire, a measure of subjective socioeconomic status (the MacArthur Scale of Subjective Socioeconomic Status; Adler, Epel, Castellazzo, & Ickovics, 2000), and the Perth Emotion Regulation Competency Inventory (PERCI; Preece, Becerra, Robinson, Dandy, & Allan, 2018)."
+  },
+  {
+    "construct": "emotion regulation competency",
+    "normalized_construct": null,
+    "measured_by": "Perth Emotion Regulation Competency Inventory (PERCI)",
+    "population": "adult participants",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Questionnaires. Prior to commencing the behavioural task, participants completed a demographic questionnaire, a measure of subjective socioeconomic status (the MacArthur Scale of Subjective Socioeconomic Status; Adler, Epel, Castellazzo, & Ickovics, 2000), and the Perth Emotion Regulation Competency Inventory (PERCI; Preece, Becerra, Robinson, Dandy, & Allan, 2018)."
+  }
+]

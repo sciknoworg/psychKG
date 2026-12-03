@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale (BIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Items on the self-report Barratt Impulsivity Scale (BIS) capture a tendency to act without thinking about the likely future consequences of the action (e.g. I do things without thinking, I am more interested in the present than the future)."
+  },
+  {
+    "construct": "heuristic reliance on probability/reward information",
+    "normalized_construct": null,
+    "measured_by": "risky-decision making task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The additive heuristic model captured the extent to which individual participants relied on either probability or reward information in choice ( Fig. 2c). Specifically, the Additive Heuristic model provides two parameters for each participant, !\"#$ and \"%&'\"( ) , which measure behavioral choice reliance on probability versus reward information respectively."
+  },
+  {
+    "construct": "preferential representation of information",
+    "normalized_construct": null,
+    "measured_by": "magnetoencephalography (MEG)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our primary experiment, we utilize recent advances in multivariate methods for magnetoencephalography (MEG) 21,[32][33][34] to decode which outcome stimuli participants represent while they make a risky choice."
+  },
+  {
+    "construct": "preferential representation of information",
+    "normalized_construct": null,
+    "measured_by": "perceptual detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on this reasoning we devised a new version of the task where we used a priming and perceptual detection manipulation to index representation."
+  }
+]
