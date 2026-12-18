@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/logo_psych_kg.png" alt="psychKG logo" width="220">
+  <img src="docs/assets/logo.png" alt="psychKG logo" width="220">
 </p>
 
 <p align="center">
