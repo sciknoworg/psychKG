@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "visual short-term memory capacity",
+    "normalized_construct": null,
+    "measured_by": "individual visual short-term memory assessment",
+    "population": "32 unique pairs of individuals",
+    "setting": "laboratory computer task",
+    "statistic": "κ=1.41 to κ=5.65 bits, with a mean of 3.62, and a standard deviation of 1.22",
+    "reliability": null,
+    "justification": "The individual short-term memory assessment aimed to test participants' capacity to recall and reproduce visual information (Figure 2)."
+  },
+  {
+    "construct": "social apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index",
+    "population": "32 unique pairs of individuals",
+    "setting": "online questionnaire",
+    "statistic": "social motivation apathy [t=4.116, p<0.001]",
+    "reliability": null,
+    "justification": "In addition, we decided to measure social apathy (Ang, Lockwood, Apps, Muhammed, & Husain, 2017)."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "brief questionnaire",
+    "population": "32 unique pairs of individuals",
+    "setting": "online questionnaire",
+    "statistic": "conscientiousness [t=-3.67, p=0.001]",
+    "reliability": null,
+    "justification": "A secondary objective of our study was to assess the effects of apathy as measured by the Apathy Motivation Index (Ang et al., 2017) and Big Five personality traits as measured via a brief questionnaire (Gosling et al., 2003) on the number of items participants claim."
+  }
+]

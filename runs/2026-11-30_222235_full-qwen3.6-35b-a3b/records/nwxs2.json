@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "retrieved thoughts",
+    "normalized_construct": null,
+    "measured_by": "thought listing task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first engaged in the thought listing task. They were told to list all thoughts that came to mind as they considered a particular question, regardless of their eventual answer."
+  },
+  {
+    "construct": "decision",
+    "normalized_construct": null,
+    "measured_by": "decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to stop listing thoughts once they had made a decision, and proceed to a subsequent screen in which they recorded their decision. This decision involved selecting one of two response options (e.g., \"yes\" or \"no\") based on their subjective preference or belief."
+  },
+  {
+    "construct": "thought support",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After this, participants made their response, and then rated each of their listed thoughts in terms of support for the two response options, on a 7-point Likert scale from \"Supported {choice 1} a great deal\" to \"Supported {choice 2} a great deal\"."
+  }
+]

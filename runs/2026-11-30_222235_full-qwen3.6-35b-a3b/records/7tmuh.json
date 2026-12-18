@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "AID attitudes",
+    "normalized_construct": null,
+    "measured_by": "single item",
+    "population": "79 adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported on their baseline attitudes toward driving after drinking with a single item, \"How dangerous do you think it is to drive within 2 hours after having 3 drinks?\" (Grube & Voas, 1996). Participants rated responses using a Likert scale from 1 = \"not at all dangerous\" to 4 = \"very dangerous.\""
+  },
+  {
+    "construct": "AID behavior",
+    "normalized_construct": null,
+    "measured_by": "self-report question",
+    "population": "79 adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported the number of times they had driven in the past 3 months and 1 year after consuming 3 or more drinks within a 2 hour period."
+  },
+  {
+    "construct": "Breath Alcohol Concentration",
+    "normalized_construct": null,
+    "measured_by": "FST-Alco-Sensor breathalyzer",
+    "population": "79 adults",
+    "setting": "laboratory alcohol administration protocol",
+    "statistic": null,
+    "reliability": null,
+    "justification": "An FST-Alco-Sensor breathalyzer (Intoximeters, Inc., St. Louis, MO, USA) was used to assess BrAC."
+  },
+  {
+    "construct": "Subjective intoxication",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "79 adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported on their levels of subjective intoxication with a single item, \"How intoxicated do you feel right now?\" Participants responded using a slider bar on a visual analogue scale (VAS) from 0 = \"not at all\" to 100 = \"extremely.\""
+  },
+  {
+    "construct": "Intoxicated perceived danger",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "79 adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported on how dangerous they perceived it would be for them to drive with a single item, \"How dangerous do you feel it is for you to drive right now?\" Participants responded using a slider bar on a VAS from 0 = \"not at all\" to 100 = \"extremely\" (Amlung, Morris, & McCarthy, 2014)."
+  },
+  {
+    "construct": "Intoxicated driving intentions",
+    "normalized_construct": null,
+    "measured_by": "three items",
+    "population": "79 adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported on their willingness to drive with three items assessing, \"Would you drive a distance of __ mile(s) right now?\" Participants responded dichotomously \"yes\" or \"no\" whether they would drive distances of 1, 3, and 10 miles."
+  },
+  {
+    "construct": "AID decision strategies",
+    "normalized_construct": null,
+    "measured_by": "Intoxicated Driving Decision Making Task",
+    "population": "79 adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A computerized task displayed hypothetical drinking scenarios to participants (see McCarthy et al., 2021). On each trial, participants were asked to decide whether they would choose to drive or seek a safe ride home using a taxi or ride service based on the scenario provided."
+  }
+]

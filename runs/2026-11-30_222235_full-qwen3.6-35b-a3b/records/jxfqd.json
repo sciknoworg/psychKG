@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "working memory and decision making",
+    "normalized_construct": null,
+    "measured_by": "Emotional N-back task",
+    "population": "children aged 9-10",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Emotional N-back task (49,50) consisted of 160 trials divided into 2 runs. The task was performed in the scanner while collecting functional MRI data."
+  },
+  {
+    "construct": "general cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "NIH toolbox",
+    "population": "children aged 9-10",
+    "setting": "computerized test battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the NIH toolbox (http://www.nihtoolbox.org), a computerized test battery comprising 7 tasks spanning executive function, working memory, episodic memory, attention, processing speed and language (55). We performed principal component analysis on uncorrected scores from all 7 tasks and included the first component in analyses as a measure of general cognitive ability."
+  }
+]

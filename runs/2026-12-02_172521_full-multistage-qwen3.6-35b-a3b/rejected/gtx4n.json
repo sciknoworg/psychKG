@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.6
+    },
+    "record": {
+      "construct": "Food insecurity",
+      "normalized_construct": null,
+      "measured_by": "Radimer/Cornell Measure of Hunger and Food Insecurity",
+      "population": "native English speakers, mostly from the United States and the United Kingdom",
+      "setting": "online questionnaire",
+      "statistic": "Kendall's τ = .14, p = .006",
+      "reliability": null,
+      "justification": "Radimer/Cornell Measure of Hunger and Food Insecurity (Radimer et al., 1990). This tool has four items that encompass worry about food resources in various situations."
+    }
+  }
+]

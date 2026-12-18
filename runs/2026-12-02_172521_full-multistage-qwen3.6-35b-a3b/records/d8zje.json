@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "Sicilian Defense",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We replicated our main reinforcement learning finding, where recent outcomes are more highly weighted in their correlation with current choices when compared to outcomes further in the past that have an exponentially decreasing effect on decisions in the present."
+  },
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "King's Knight",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then replicate our previous reinforcement learning findings, again showing a strong correlation between current choices and past outcomes."
+  },
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "Caro-Kann Defense",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then replicate our previous reinforcement learning findings, again showing a correlation between current choices and past outcomes."
+  },
+  {
+    "construct": "social learning",
+    "normalized_construct": null,
+    "measured_by": "Queen's Gambit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first is a copy effect, where players are more likely to decline the gambit themselves if they observed their opponent doing so in their most recent game as white (t(74, 785) = 3.27, p < 0.01, Figure 3B)."
+  },
+  {
+    "construct": "social learning",
+    "normalized_construct": null,
+    "measured_by": "Sicilian Defense",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that players were more likely to play open if they observed their opponent doing so in their most recent game as black (t(200, 228) = 8.08, p < 0.0001), and more likely to repeat their opponent's decision if the outcome of that game led to their own loss as opposed to their own win (t(192, 489) = 6.63, p < 0.0001)."
+  },
+  {
+    "construct": "social learning",
+    "normalized_construct": null,
+    "measured_by": "King's Knight",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While we find the same copy effect in the King's Knight (t(773, 510) = 10.84, p < 0.0001), the opponent reinforcement learning effect is actually reversed (t(745, 746) = 4.25, p < 0.0001)."
+  },
+  {
+    "construct": "social learning",
+    "normalized_construct": null,
+    "measured_by": "Caro-Kann Defense",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that both the copy (t(5, 349) = 0.80, p = 0.42) and opponent reinforcement learning (t(5, 174) = 2.95, p < 0.01) effects replicated, although the former was not significant. In contrast to the King's Knight, the Caro-Kann Defense more strongly displays social as opposed to reinforcement learning effects."
+  },
+  {
+    "construct": "adaptive decision-making",
+    "normalized_construct": null,
+    "measured_by": "Queen's Gambit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the next part of our analysis, we wanted to test whether people adhere to general psychological principles of adaptive decision-making in this naturalistic context."
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "Queen's Gambit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first is exploration: do players always make the best move according to their current beliefs, or do they strategically test alternatives in order to gain broader experience?"
+  },
+  {
+    "construct": "expertise",
+    "normalized_construct": null,
+    "measured_by": "Queen's Gambit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our data set, we computed the probability of declining the gambit for different Elo ratings, finding that stronger players were more likely to decline ( Figure 4D)."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "Queen's Gambit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response times are a common measure of cognitive resources spent in a task, where executing additional computations incurs a cost but can be beneficial in discovering better decisions. Following this, we measured the probability of declining the gambit as a function of time taken to make a move ( Figure 4B)."
+  },
+  {
+    "construct": "planning",
+    "normalized_construct": null,
+    "measured_by": "Queen's Gambit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "One possible mechanism driving this result is planning, or the process of evaluating the future consequences of currently available options."
+  },
+  {
+    "construct": "choice perseveration",
+    "normalized_construct": null,
+    "measured_by": "Queen's Gambit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This indicates that people who have already repeated their choice will likely continue to do so, a concept often referred to as choice perseveration in reinforcement learning (Aarts et al., 1998;Miller et al., 2019)."
+  },
+  {
+    "construct": "win-stay lose-shift policy",
+    "normalized_construct": null,
+    "measured_by": "Queen's Gambit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The simplest form this can take is a win-stay, lose-shift policy, where repeating the choice to accept or decline the gambit is more likely if the outcome of the game associated with that choice was a win as opposed to a loss."
+  },
+  {
+    "construct": "win-stay lose-shift policy",
+    "normalized_construct": null,
+    "measured_by": "Sicilian Defense",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, the difference between stay and shift sequences, preference for shifting from closed to open compared to the opposite, and effect of the second game resulting in a win as opposed to a loss all replicated."
+  },
+  {
+    "construct": "win-stay lose-shift policy",
+    "normalized_construct": null,
+    "measured_by": "King's Knight",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We replicated this in the King's Knight as well, where the effects of stay versus shift sequences and the second game resulting in a win as opposed to a loss were even stronger than in the Queen's Gambit ( Figure S5)."
+  },
+  {
+    "construct": "win-stay lose-shift policy",
+    "normalized_construct": null,
+    "measured_by": "Caro-Kann Defense",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Caro-Kann Defense, the effects of stay versus shift sequences were present as well as a baseline preference for advancing as opposed to exchanging ( Figure S6)."
+  }
+]

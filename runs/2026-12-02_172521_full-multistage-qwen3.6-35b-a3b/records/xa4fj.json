@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "subjective experience",
+    "normalized_construct": null,
+    "measured_by": "controlled reproduction",
+    "population": "participants recruited through the University of Amsterdam lab pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end we recently validated a measure ('controlled reproduction') that can be used to establish whether a given manipulation affects subjective experience, independently from effects of response bias (Sánchez-Fuenzalida et al., 2023)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence reports",
+    "population": "participants recruited through the University of Amsterdam lab pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Confidence was either provided concurrently with their categorization decision (experiment 1) or after the categorization decision was submitted (experiment 2)."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "decision/confidence task",
+    "population": "participants recruited through the University of Amsterdam lab pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, participants had to either categorise a line as being shorter or longer than a reference line and report their confidence on this decision (decision/confidence task) or they had to reproduce the length of the lines presented to them (controlled reproduction task)."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "M-ratio",
+    "population": "participants recruited through the University of Amsterdam lab pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To control for firstorder effects of the manipulations, we computed metacognitive efficiency, reflecting the metacognitive performance of the observer controlling for their type-1 sensitivity (meta-d'/d', or Mratio, see Methods;Fleming & Lau, 2014;Maniscalco & Lau, 2012)."
+  },
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT) models",
+    "population": "participants recruited through the University of Amsterdam lab pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Traditionally, this problem has been addressed through the development of signal detection theoretic (SDT) models that dissociate sensitivity (d') from bias (criterion) in decision making (Green & Swets, 1966)."
+  }
+]

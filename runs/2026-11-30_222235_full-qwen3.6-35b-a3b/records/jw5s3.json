@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "510 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM task was designed to tax the capacity and decay of the WM system by manipulating the number of stimuli (2,3,4 or 5) to be learned within a block and by varying the delay between presentations of the same stimulus."
+  },
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "510 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Observed measures of performance on the RLWM task showed signs of involvement of both RL and WM."
+  }
+]

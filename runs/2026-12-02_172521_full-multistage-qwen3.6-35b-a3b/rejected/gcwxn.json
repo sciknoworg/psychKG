@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.3
+    },
+    "record": {
+      "construct": "drift rate",
+      "normalized_construct": null,
+      "measured_by": "RLWM task",
+      "population": "human subjects",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Here, the probability density of a response time for a particular accumulator is normalized by the probability of the agent making the response associated with that particular accumulator, with other accumulators (competing actions) not having reached threshold. The termination time distribution function for the ith accumulator to be the first to reach threshold ( & ) is the given by the probability density function: where the drift rate is drawn from the normal N( & , ), and ϕ and Φ refer to, respectively, the Gaussian distribution's density and cumulative probability functions."
+    }
+  }
+]

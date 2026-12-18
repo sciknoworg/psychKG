@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Difficulties of emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "Difficulties in Emotion Regulation Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "147.55±18.37",
+    "reliability": null,
+    "justification": "Difficulties of emotion regulation (147.55±18.37, N=33) and negative urgency (36.27±7.23, N=33) were measured with the Difficulties in Emotion Regulation Scale (Gratz & Roemer, 2004) and the UPPS-P Impulsive Behavior Scale (Whiteside & Lynam, 2001)."
+  },
+  {
+    "construct": "Negative urgency",
+    "normalized_construct": null,
+    "measured_by": "UPPS-P Impulsive Behavior Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "36.27±7.23",
+    "reliability": null,
+    "justification": "Difficulties of emotion regulation (147.55±18.37, N=33) and negative urgency (36.27±7.23, N=33) were measured with the Difficulties in Emotion Regulation Scale (Gratz & Roemer, 2004) and the UPPS-P Impulsive Behavior Scale (Whiteside & Lynam, 2001)."
+  },
+  {
+    "construct": "Depression",
+    "normalized_construct": null,
+    "measured_by": "BDI-ii",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychopathology features were quantified for depression with the BDI-ii (Beck, Steer, & Brown, 1996) (Laux, Glanzmann, Schaffner, & Spielberger, 1981)."
+  },
+  {
+    "construct": "Valence and arousal",
+    "normalized_construct": null,
+    "measured_by": "self-assessment manikin",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the experiment, participants rated each stimulus and background regarding valence and arousal using the self-assessment manikin (9-level scale; (Bradley & Lang, 1994))."
+  },
+  {
+    "construct": "Appraisal of threat",
+    "normalized_construct": null,
+    "measured_by": "self-report rating",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, they indicated how threatening they had perceived the threat and safe context (dubbed \"appraisal of threat\"), and they were asked to report sympathy of the two faces (11-level Likert scale, latter results are not reported)."
+  },
+  {
+    "construct": "Borderline symptoms",
+    "normalized_construct": null,
+    "measured_by": "Personality Assessment Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": "18.30±10.52",
+    "reliability": null,
+    "justification": "borderline symptoms with the Personality Assessment Inventory(Morey, 1991) (18.30±10.52, N=33) and the Borderline Symptom List short version(Wolf et al., 2009) (5.76±6.04, N=33), social anxiety (24.59±7.21, N=34) with Social Phobia Inventory (SPIN;(Connor et al., 2000)) and trait anxiety (32.24±8.66, N=34) with the State-Trait Anxiety Inventory"
+  },
+  {
+    "construct": "Borderline symptoms",
+    "normalized_construct": null,
+    "measured_by": "Borderline Symptom List short version",
+    "population": null,
+    "setting": null,
+    "statistic": "5.76±6.04",
+    "reliability": null,
+    "justification": "borderline symptoms with the Personality Assessment Inventory(Morey, 1991) (18.30±10.52, N=33) and the Borderline Symptom List short version(Wolf et al., 2009) (5.76±6.04, N=33), social anxiety (24.59±7.21, N=34) with Social Phobia Inventory (SPIN;(Connor et al., 2000)) and trait anxiety (32.24±8.66, N=34) with the State-Trait Anxiety Inventory"
+  },
+  {
+    "construct": "Social anxiety",
+    "normalized_construct": null,
+    "measured_by": "Social Phobia Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": "24.59±7.21",
+    "reliability": null,
+    "justification": "borderline symptoms with the Personality Assessment Inventory(Morey, 1991) (18.30±10.52, N=33) and the Borderline Symptom List short version(Wolf et al., 2009) (5.76±6.04, N=33), social anxiety (24.59±7.21, N=34) with Social Phobia Inventory (SPIN;(Connor et al., 2000)) and trait anxiety (32.24±8.66, N=34) with the State-Trait Anxiety Inventory"
+  },
+  {
+    "construct": "Trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": "32.24±8.66",
+    "reliability": null,
+    "justification": "borderline symptoms with the Personality Assessment Inventory(Morey, 1991) (18.30±10.52, N=33) and the Borderline Symptom List short version(Wolf et al., 2009) (5.76±6.04, N=33), social anxiety (24.59±7.21, N=34) with Social Phobia Inventory (SPIN;(Connor et al., 2000)) and trait anxiety (32.24±8.66, N=34) with the State-Trait Anxiety Inventory"
+  }
+]

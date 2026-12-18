@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "semantic priming",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "20 healthy, right-handed, native German speakers aged 18 to 35 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We determined the number of participants established in previous studies that implemented DDM analysis in a semantic priming task using a lexical decision task (LDT) (Perea et al., 2016;Ratcliff et al., 2004;Wagenmakers et al., 2008), ensuring alignment with the established sample sizes in similar studies."
+  },
+  {
+    "construct": "semantic processing",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "20 healthy, right-handed, native German speakers aged 18 to 35 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While N400 provides a window into the brain's implicit semantic processing mechanisms, behavioral data, on the hands, offers a complementary perspective by capturing how these processes translate into overt responses."
+  },
+  {
+    "construct": "prediction",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "20 healthy, right-handed, native German speakers aged 18 to 35 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This effect will be evaluated via both conventional behavioral and modern modeling (DDM) approaches, thus providing a clearer understanding of how predictive mechanisms operate independently and in conjunction with semantic processing and revealing new aspects of the language processing dynamics."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Drift-Diffusion Model (DDM)",
+    "population": "20 healthy, right-handed, native German speakers aged 18 to 35 years",
+    "setting": "laboratory task",
+    "statistic": "drift rate (v)... significant negative effect in the short condition on drift rate (p = 0, 97% HDI [-0.98, -0.61])... Long condition... significant positive effect (p = 0, 97% HDI [1.03, 1.36])",
+    "reliability": null,
+    "justification": "A classic Wiener four-parameter DDM (Ratcliff, 1978) was implemented in our analysis. This DDM estimates four key parameters: non-decision time (denoted as t), which captures processes unrelated to decision-making; drift rate (v), which represents the speed and direction of evidence accumulation towards a decision; boundary separation (a), which determines the amount of information needed to make a choice; and starting point (z), which indicates the initial position of evidence accumulation in relation to the decision criteria (Ratcliff et al., 2004)."
+  }
+]

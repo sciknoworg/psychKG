@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "advice taking",
+    "normalized_construct": null,
+    "measured_by": "judgment-advisor system (JAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the dominant experimental paradigm of advice taking research, the judge-advisor system (JAS) of Sniezek and Buckley (1995), participants first judge a set of items on a certain dimension without external help."
+  },
+  {
+    "construct": "strategy selection",
+    "normalized_construct": null,
+    "measured_by": "sampling-JAS",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In sampling extensions of the original paradigm, however, judges do not passively receive a certain amount of advice from others. Instead, before providing a possibly revised final judgment they have the opportunity to sequentially sample as many additional opinions as they like (e.g., up to 20 in Ache, 2017, Experiment 5, andAche, 2016, Experiments 2 &3)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "80% confidence intervals",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the first screen of a new trial, participants were asked to provide an independent initial judgment as well as lower and upper bounds to create an 80% confidence interval."
+  },
+  {
+    "construct": "judgment",
+    "normalized_construct": null,
+    "measured_by": "80% confidence intervals",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the first screen of a new trial, participants were asked to provide an independent initial judgment as well as lower and upper bounds to create an 80% confidence interval."
+  },
+  {
+    "construct": "egocentrism",
+    "normalized_construct": null,
+    "measured_by": "judgment-advisor system (JAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As participants' final judgments are congruent with their initial judgments on 28.78% of trials, egocentrism is as pronounced in multiple as in single advice taking situations (Soll & Larrick, 2009; see also below)."
+  },
+  {
+    "construct": "adaptive belief formation",
+    "normalized_construct": null,
+    "measured_by": "sampling-JAS",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In conclusion, there is no strategy that fits all participants' data equally well and thus not a single strategy that dominates most participants' adaptive belief formation behavior."
+  }
+]

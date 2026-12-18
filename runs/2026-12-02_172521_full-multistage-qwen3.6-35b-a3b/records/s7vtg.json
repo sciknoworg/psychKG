@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "expertise",
+    "normalized_construct": null,
+    "measured_by": "city-location task",
+    "population": "281 participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, we measured expertise in a city-location task and manipulated the presented deviation of judgments before letting participants decide whether to adjust or maintain location judgments with varying distances to the correct answer."
+  },
+  {
+    "construct": "expertise",
+    "normalized_construct": null,
+    "measured_by": "random-dots estimation task",
+    "population": "participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test these assumptions, we again relied on the random-dots estimation task using the raster-scanning strategy as a manipulation of expertise."
+  },
+  {
+    "construct": "subjective knowledge",
+    "normalized_construct": null,
+    "measured_by": "self-reported knowledge",
+    "population": "281 participants",
+    "setting": "online study",
+    "statistic": "r = 0.43",
+    "reliability": null,
+    "justification": "Participants also provided demographic information and indicated their subjective knowledge concerning the locations of large European cities."
+  }
+]

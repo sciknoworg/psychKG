@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "truth belief",
+    "normalized_construct": null,
+    "measured_by": "six-point scale for truth ratings",
+    "population": "online workers (Amazon MTurk and Prolific)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in the truth rating conditions answered the question \"Is the information contained in this Tweet true or false\" and made their response on a six-point unnumbered scale with the endpoints \"Definitely true\" (coded as 6) on the left and \"Definitely false\" (coded as 1) on the right."
+  },
+  {
+    "construct": "sharing intent",
+    "normalized_construct": null,
+    "measured_by": "six-point scale for sharing ratings",
+    "population": "online workers (Amazon MTurk and Prolific)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in the sharing rating condition answered the question \"How likely would you be to share this Tweet online?\" on a six-point unnumbered scale with the endpoints \"Extremely unlikely\" (coded as 1) on the left and \"Extremely likely\" (coded as 6) on the right."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "seven-item Cognitive Reflection Test (CRT)",
+    "population": "online workers (Amazon MTurk and Prolific)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After making these ratings, participants completed a seven-item Cognitive Reflection Test (CRT): The first three items were a reworded version of the Frederick (2005, 37) via Shenhav et al. (2012, 38), followed by the four-item CRT by Thomson & Oppenheimer (2016, 39)."
+  }
+]

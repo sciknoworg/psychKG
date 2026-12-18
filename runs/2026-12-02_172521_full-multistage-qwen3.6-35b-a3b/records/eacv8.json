@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "coordination success",
+    "normalized_construct": null,
+    "measured_by": "coordination index (gc)",
+    "population": "students in Introductory Psychology courses",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adjusted the typical calculation of c to instead give the probability that a specific actor (group or individual) would succeed in matching a randomly selected other actor on each specific item. This more granular coordination index, gc, allows us to assess the coordination performance of each actor on each item, as opposed to the overall sample performance on each item, as is the case with the traditional index c."
+  },
+  {
+    "construct": "tacit coordination",
+    "normalized_construct": null,
+    "measured_by": "25 coordination matching games",
+    "population": "students in Introductory Psychology courses",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task was made up of 25 coordination matching games intended to model typical \"meeting\" style coordination problems (Table 1)."
+  },
+  {
+    "construct": "intergroup coordination",
+    "normalized_construct": null,
+    "measured_by": "coordination matching task",
+    "population": "students in Introductory Psychology courses",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a first test of these ideas we had both individuals and three person groups engage in a series of tacit coordination matching tasks."
+  },
+  {
+    "construct": "consensual salience",
+    "normalized_construct": null,
+    "measured_by": "coordination matching task",
+    "population": "students in Introductory Psychology courses",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test for the use of consensual salience we first categorized all 525 group responses (25 items by 21 groups) as either having a majority (two or more members giving the same response as individuals) or not (three distinct individual responses)."
+  },
+  {
+    "construct": "disjunctive salience",
+    "normalized_construct": null,
+    "measured_by": "coordination matching task",
+    "population": "students in Introductory Psychology courses",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "There were 148 cases for which consensual salience was not applicable because there was no majority; that is, each of a group's members had given a different response individually. These cases provide an opportunity to test for the impact of disjunctive salience."
+  },
+  {
+    "construct": "focal points",
+    "normalized_construct": null,
+    "measured_by": "coordination matching task",
+    "population": "students in Introductory Psychology courses",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a basis for analyses pertaining to the proposed mechanisms underlying the intergroup coordination advantage, we identified the sample focal point as the most commonly selected response for each of the 25 items across all groups and individuals."
+  }
+]

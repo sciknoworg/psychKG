@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "sharing intentions",
+    "normalized_construct": null,
+    "measured_by": "news-sharing task",
+    "population": "American participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, they completed a news-sharing task. They were then shown a set of true and false news headlines taken from social media. Participants indicated how likely they would be to share the headline if they were to see it on social media."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "news-sharing task",
+    "population": "American participants",
+    "setting": "online",
+    "statistic": "b = 0.23 [-0.12, 0.60], d = 0.06 [-0.03, 0.17], BF = 0.47",
+    "reliability": null,
+    "justification": "We first excluded trials with response times faster than 0.15 s or slower than 30 s (see Ratcliff & Tuerlinckx, 2002)."
+  },
+  {
+    "construct": "deliberation",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model",
+    "population": "American participants",
+    "setting": "online",
+    "statistic": "b = -0.06 [-0.24, 0.14], d = -0.02 [-0.11, 0.06], BF = 0.13",
+    "reliability": null,
+    "justification": "Crucially, DDMs enable us to make separable inferences about the (i) amount of deliberation that occurs and (ii) extent to which that deliberation is influenced by accuracy."
+  },
+  {
+    "construct": "weight on accuracy",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model",
+    "population": "American participants",
+    "setting": "online",
+    "statistic": "b = 0.19 [0.02, 0.37], d = 0.19 [0.01, 0.36], BF = 3.35",
+    "reliability": null,
+    "justification": "Specifically, on each trial i, the relative decision value (vt, i.e., drift rate) at each instantaneous time t depends on the following: vt = β0 + β1 accuracyi + εt where accuracyi is the mean perceived accuracy rating (obtained from pre-tests with many participants) of a headline on trial i, β0 is the mean decision value (or drift rate), β1 is the weight placed on accuracy when deliberating, and εt is Gaussian noise on trial i."
+  }
+]

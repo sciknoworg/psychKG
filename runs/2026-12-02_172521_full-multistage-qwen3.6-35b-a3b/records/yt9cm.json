@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "problem gambling severity",
+    "normalized_construct": null,
+    "measured_by": "Problem Gambling Severity Index (PGSI)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Problem Gambling Severity Index (PGSI; Ferris & Wynne, 2001) is a subscale of the Canadian Problem Gambling Index and provides a reliable and valid measure of problem gambling symptomotology. Participants completed 9 items addressing gambling-related harms on a scale from 0 (Never) to 3 (Almost always)."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Cognitive Reflection Test (CRT; Frederick, 2005) was designed to evaluate individuals' ability to suppress an intuitive incorrect response in favour of a deliberative correct answer. Participants were presented with four CRT items taken from Toplak and colleagues"
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "Numeracy Scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We administered three numeracy scale items (Schwartz et al., 1997; Weller et al., 2013) to assess participants' ability to understand and properly use numerical information. We calculated a numeracy score for each participant (ranging from zero to three), which reflected the number of correct responses they provided."
+  }
+]

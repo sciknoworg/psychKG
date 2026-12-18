@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "susceptibility to the attentional learning trap",
+    "normalized_construct": null,
+    "measured_by": "approach-avoid decision-making task",
+    "population": "participants recruited via Amazon Mechanical Turk",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the degree to which people are susceptible to the attentional learning trap, we performed a simple experiment similar to the category-learning task described above."
+  },
+  {
+    "construct": "estimated percentage of dangerous prospects",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "participants recruited via Amazon Mechanical Turk",
+    "setting": "post-task questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the test phase, participants were informed of their total bonus, and were asked two final questions: \"About what percentage of beehives do you think contained dangerous bees?\" and \"Which features do you think were useful in deciding whether a bee variety was friendly or dangerous?\"."
+  },
+  {
+    "construct": "perceived relevant features",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "participants recruited via Amazon Mechanical Turk",
+    "setting": "post-task questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the test phase, participants were informed of their total bonus, and were asked two final questions: \"About what percentage of beehives do you think contained dangerous bees?\" and \"Which features do you think were useful in deciding whether a bee variety was friendly or dangerous?\"."
+  },
+  {
+    "construct": "belief about complete learning",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "participants recruited via Amazon Mechanical Turk",
+    "setting": "post-task questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also added a third post-task question, which asked participants whether they believed they had learned completely how to use the applicant features to determine which applicants were suitable."
+  }
+]

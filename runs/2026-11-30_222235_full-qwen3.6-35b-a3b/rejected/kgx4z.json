@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.4
+    },
+    "record": {
+      "construct": "susceptibility to semantic illusions",
+      "normalized_construct": null,
+      "measured_by": "7-point meaningfulness rating scale",
+      "population": "100 self-identified German native speakers",
+      "setting": "web-based experiment",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Each participant rated 24 bullshit sentences in total (8 of each type), as well as 16 CI sentences and 12 DC sentences. These were randomly intermixed with 24 sensible sentences (12 profound, 12 mundane) and 20 nonsense sentences. The rating scale for the target sentences ranged from 1 (\"equally bad\") to 7 (\"much better\")."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "apophenia",
+      "normalized_construct": null,
+      "measured_by": "pattern recognition task with scatterplots",
+      "population": "100 self-identified German native speakers",
+      "setting": "web-based experiment",
+      "statistic": null,
+      "reliability": null,
+      "justification": "the pattern recognition task intended to measure apophenia was also embedded in the AI scenario (see below). Participants were presented with the scatterplots in random order and were told that these represented the \"neuronal activations\" of the AI model, which are sometimes random and sometimes structured. They were instructed to give a binary judgment of whether they intuitively felt that each pattern was structured as opposed to random."
+    }
+  }
+]

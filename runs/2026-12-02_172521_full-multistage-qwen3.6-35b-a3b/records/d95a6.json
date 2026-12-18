@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "choice perseveration",
+    "normalized_construct": null,
+    "measured_by": "value-based decision game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, we used a non-verbal value-based decision game (Scherbaum et al., 2016;Scherbaum, Dshemuchadse, Leiberg, & Goschke, 2013;Scherbaum, Haber, Morley, Underhill, & Moustafa, 2018) in which participants navigated an avatar in a two-dimensional virtual environment to collect rewards of varying size."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "value-based decision game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the choice data of this measurement block to estimate participants' subjective values in the form of indifference points."
+  }
+]

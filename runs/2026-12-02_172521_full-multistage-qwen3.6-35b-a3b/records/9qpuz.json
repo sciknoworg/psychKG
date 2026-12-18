@@ -1,0 +1,272 @@
+[
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "sequential sampling task",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we designed a sequential sampling task where exploration can be studied and compared in the presence and absence of trade-off with exploitation."
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandit task",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we sought to fully dissociate exploration from reward-guided decision-making by designing a novel two-armed bandit task where the outcomes associated with the two options-shades of colour instead of points or monetary rewards -provide information about optionoutcome associations but have no intrinsic value"
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "DRAW condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the DRAW condition, we asked tested participants to draw one particular colour. This instruction confers a rewarding value to each outcome, and requires participants to trade exploration against exploitation to choose the option associated with the instructed colour, as in regular bandit tasks."
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "GUESS condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By contrast, in the other condition, we asked the same participants to sample freely the two options to learn option-outcome associations -i.e., the task structure. In this condition, participants were rewarded based on their ability to guess correct option-outcome associations using a single two-alternative forced choice at the end of each game."
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "FIND condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this issue, we designed a third condition (FIND) where participants were asked to find an option associated with a target colour -provided at the beginning of each game"
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "computational model",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected a first discovery dataset to derive task-based variables to compare the two conditions, including a computational model of human exploration patterns."
+  },
+  {
+    "construct": "information seeking",
+    "normalized_construct": null,
+    "measured_by": "sequential sampling task",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we designed a sequential sampling task where exploration can be studied and compared in the presence and absence of trade-off with exploitation. Detailed model-based analyses of choice behaviour revealed specific exploration patterns arising in situations where information seeking is not traded against reward seeking."
+  },
+  {
+    "construct": "hypothesis testing",
+    "normalized_construct": null,
+    "measured_by": "sequential sampling task",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These findings outline competing cognitive pressures on information seeking: the repeated sampling of the current option (for hypothesis testing), and the directed sampling of the most uncertain option available (for structure mapping)."
+  },
+  {
+    "construct": "structure mapping",
+    "normalized_construct": null,
+    "measured_by": "sequential sampling task",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These findings outline competing cognitive pressures on information seeking: the repeated sampling of the current option (for hypothesis testing), and the directed sampling of the most uncertain option available (for structure mapping)."
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "DRAW condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "median = 81.2%, IQR = [57.8% 93.8%]",
+    "reliability": null,
+    "justification": "We started by assessing participants' performance in each condition. In the condition where participants were asked to draw a target colour (DRAW), we assessed performance by plotting the fraction of games where participants chose the option associated with the target colour"
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "GUESS condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "median = 81.2%, IQR = [70.3% 92.2%]",
+    "reliability": null,
+    "justification": "In the condition where participants were asked to guess the colour associated with each option (GUESS), we assessed performance as the fraction of correct option-outcome associations provided in the twoalternative forced choice at the end of each game"
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "FIND condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "median = 62.5%, IQR = [50.0% 75.0%]",
+    "reliability": null,
+    "justification": "Participants also responded very accurately to the final choice in the FIND condition (median = 93.8%, IQR = [87.5% 100%], z = 4.9, p < 0.001, r = 0.88)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "final two-alternative forced choice",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "median = 87.5%, IQR = [81.2% 93.8%]",
+    "reliability": null,
+    "justification": "In the GUESS condition, participants were rewarded solely based on the accuracy of their responses to this final question."
+  },
+  {
+    "construct": "sampling imbalance",
+    "normalized_construct": null,
+    "measured_by": "DRAW condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "linear coefficient; discovery: mean = 0.43, CI = [0.37 0.48]; replication: mean = 0.43, CI = [0.35 0.49]",
+    "reliability": null,
+    "justification": "In the DRAW condition, sampling imbalance grew linearly over time (linear coefficient; discovery: mean = 0.43, CI = [0.37 0.48]; replication: mean = 0.43, CI = [0.35 0.49])."
+  },
+  {
+    "construct": "sampling imbalance",
+    "normalized_construct": null,
+    "measured_by": "GUESS condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "linear coefficient; discovery: mean = 0.20, CI = [0.18 0.23]; replication: mean = 0.26, CI = [0.19 0.32]",
+    "reliability": null,
+    "justification": "By contrast, in the GUESS condition, sampling imbalance showed a slower growth (linear coefficient; discovery: mean = 0.20, CI = [0.18 0.23]; replication: mean = 0.26, CI = [0.19 0.32], paired t-test between conditions: t26 = 3.9, p = 0.001, d = 0.97), but also a non-linear profile."
+  },
+  {
+    "construct": "sampling imbalance",
+    "normalized_construct": null,
+    "measured_by": "FIND condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "linear coefficient: mean = 0.40, CI = [0.33 0.46]",
+    "reliability": null,
+    "justification": "Sampling imbalance also grew non-linearly in the FIND condition (deviation from linear fit; peak at trial 5, mean = +0.79, CI = [+0.48 +1.10], t30 = 5.2, p < 0.001, d = 0.94), but less so than in the GUESS condition"
+  },
+  {
+    "construct": "choice similarity",
+    "normalized_construct": null,
+    "measured_by": "DRAW condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We confirmed that participants converged progressively on a preferred option in the DRAW condition."
+  },
+  {
+    "construct": "choice similarity",
+    "normalized_construct": null,
+    "measured_by": "GUESS condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "median = 88.2%, IQR = [67.5% 91.9%]",
+    "reliability": null,
+    "justification": "In the GUESS condition, however, the analysis of choice similarity matrices revealed that participants not only sampled repeatedly from the same option in the first trials (choice similarity among trials 1-4; discovery: median = 88.2%, IQR = [67.5% 91.9%]; replication: median = 85.6%, IQR = [51.6% 92.3%], signed-rank test against random sampling, z = 3.8, p < 0.001), but also sampled preferentially from the other option in subsequent trials"
+  },
+  {
+    "construct": "choice similarity",
+    "normalized_construct": null,
+    "measured_by": "FIND condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "median = 67.7%, IQR = [56.6% 88.3%]",
+    "reliability": null,
+    "justification": "This second effect was absent in the FIND condition (median = 49.5%, IQR = [46.6% 53.9%], z = -0.0, p = 0.977, r = -0.01; signed-rank test between conditions: z = 3.7, p < 0.001, r = 0.66)."
+  },
+  {
+    "construct": "target-congruent choices",
+    "normalized_construct": null,
+    "measured_by": "DRAW condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "peak t26 = 9.2, cluster-level p < 0.001",
+    "reliability": null,
+    "justification": "As expected, a majority of participants' choices were target-congruent in the DRAW condition (t-test against 50%, replication: peak t26 = 9.2, cluster-level p < 0.001), and more choices were uncertainty-congruent in the GUESS condition (paired t-test between conditions, replication: peak t26 = 3.2; cluster-level p < 0.001)."
+  },
+  {
+    "construct": "target-congruent choices",
+    "normalized_construct": null,
+    "measured_by": "FIND condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "peak t30 = 6.3, cluster-level p < 0.001",
+    "reliability": null,
+    "justification": "Participants also made more target-congruent than target-incongruent choices in the FIND condition (peak t30 = 6.3, cluster-level p < 0.001), but less than in the DRAW condition"
+  },
+  {
+    "construct": "uncertainty-congruent choices",
+    "normalized_construct": null,
+    "measured_by": "GUESS condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "peak t26 = 3.2; cluster-level p < 0.001",
+    "reliability": null,
+    "justification": "As expected, a majority of participants' choices were target-congruent in the DRAW condition (t-test against 50%, replication: peak t26 = 9.2, cluster-level p < 0.001), and more choices were uncertainty-congruent in the GUESS condition (paired t-test between conditions, replication: peak t26 = 3.2; cluster-level p < 0.001)."
+  },
+  {
+    "construct": "uncertainty-congruent choices",
+    "normalized_construct": null,
+    "measured_by": "FIND condition",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "peak t30 = 2.4, cluster-level p < 0.05",
+    "reliability": null,
+    "justification": "Furthermore, choices made in the FIND condition were more uncertainty-congruent than in the DRAW condition (peak t30 = 2.4, cluster-level p < 0.05) -and uncertainty congruence showed similar time courses in the FIND and GUESS conditions."
+  },
+  {
+    "construct": "repetition bias",
+    "normalized_construct": null,
+    "measured_by": "computational model",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "discovery: mean = 0.77, CI = [0.56 0.97]; replication: mean = 0.78, CI = [0.52 1.04]",
+    "reliability": null,
+    "justification": "The model could also include a tendency to sample repeatedly from the same option after the initial sampling phase. This tendency is controlled by a repetition bias parameter rep ."
+  },
+  {
+    "construct": "sensitivity to target",
+    "normalized_construct": null,
+    "measured_by": "computational model",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "discovery: mean = 1.97, CI = [1.58 2.37], replication: mean = 1.86, CI = [1.34 2.38]",
+    "reliability": null,
+    "justification": "It is attracted toward the option most likely to be associated with the target colour in the DRAW condition (sensitivity parameter tar )."
+  },
+  {
+    "construct": "sensitivity to information",
+    "normalized_construct": null,
+    "measured_by": "computational model",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "discovery: mean = 0.14, CI = [0.10 0.19]; replication: mean = 0.13, CI = [0.07 0.19]",
+    "reliability": null,
+    "justification": "Like the rational agent, the choices of the model are sensitive to the difference between the information already acquired from the two options (sensitivity parameter inf )"
+  },
+  {
+    "construct": "initial sampling phase",
+    "normalized_construct": null,
+    "measured_by": "computational model",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": "discovery: mean = 16.4%, s.d. = 6.8%; replication: mean = 14.6%, s.d. = 6.4%",
+    "reliability": null,
+    "justification": "In addition, unlike the rational agent, the model could include an initial sampling phase during which it acquires, in turn, a number of samples from each option at the beginning of each game."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "liking",
+    "normalized_construct": null,
+    "measured_by": "9-point Likert scale",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": "t25 = 0.46; p = 0.65; dcohen = 0.09; BF10 = 0.23",
+    "reliability": null,
+    "justification": "Before and after the phase, a liking 9-point Likert scale ranging from 0 (not at all) to 9 (very much), was presented for each of the three CSs, to ensure (a) comparable values between CSs at the beginning of the experiment, and (b) the acquisition of Pavlovian learning at the end of the phase."
+  },
+  {
+    "construct": "wanting",
+    "normalized_construct": null,
+    "measured_by": "9-point Likert scale",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": "t25 = -0.25; p = 0.8; dcohen = -0.05; BF10 = 0.21",
+    "reliability": null,
+    "justification": "Before starting the experimental session, new liking and wanting 9-point Likert scales, ranging from 0 (not at all) to 9 (very much), were presented for the two foods previously detected, to ensure comparable values between the rewards."
+  },
+  {
+    "construct": "liking",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each participant, the experimenter selected two highly and equally valued foods on a 5-point Likert scale ranging from 0 (Not at all) to 5 (Very much)."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian-to-Instrumental Transfer (PIT) paradigm",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": "F3,75 = 12.2; p < 0.001; ηp 2 = 0.33; BF10 = 2.12x10 12",
+    "reliability": null,
+    "justification": "To test this hypothesis, a Pavlovian-to-Instrumental Transfer (PIT) paradigm was used."
+  },
+  {
+    "construct": "reward matching",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian-to-Instrumental Transfer (PIT) paradigm",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": "t25 = 5.39; p < 0.001; dcohen = 1.06; BF10 = 1626",
+    "reliability": null,
+    "justification": "This phase allowed us to study whether, in the presence of outcome-predictive CSs, participants followed the pre-learned optimal decision-making strategy (reward matching) or whether the presence of the CSs influenced the participants' choice favoring a congruent response (i.e., a response previously paired with the same outcome) over an incongruent response, thus pushing the participant's overall performance away from the ideal matching and determining a suboptimal behaviour."
+  },
+  {
+    "construct": "overall reward income",
+    "normalized_construct": null,
+    "measured_by": "Pavlovian-to-Instrumental Transfer (PIT) paradigm",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": "F3,75 = 5.63; p = 0.002; ηp 2 = 0.18; BF10 = 76.35",
+    "reliability": null,
+    "justification": "To confirm that the deviation from reward matching in the presence of the CS+2 lead to a suboptimal performance (i.e., lower gains) during the transfer phase with observable reward, a one-way Anova (CS: CS+1, CS+2, CS-, No Cue) was conducted using as dependent variable the overall reward income."
+  }
+]

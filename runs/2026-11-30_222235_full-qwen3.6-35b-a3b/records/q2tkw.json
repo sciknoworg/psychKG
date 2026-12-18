@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Preference for review process",
+    "normalized_construct": null,
+    "measured_by": "1 (strongly prefer single-blind) to 7 (strongly prefer double-blind) point scale",
+    "population": "SJDM members",
+    "setting": "voluntary survey",
+    "statistic": "M = 5.8, [5.5, 6.1]",
+    "reliability": null,
+    "justification": "Overall, when asked to rate their preference on a 1 (strongly prefer single-blind) to 7 (strongly prefer double-blind) point scale, respondents reported a preference for double-blind review from the viewpoint of a prospective author (M = 5.8, [5.5, 6.1]), reviewer (M = 5.6, [5.3, 5.8]), or conference attendee (M = 5.4, [5.1, 5.7])."
+  },
+  {
+    "construct": "Judged fairness of review process",
+    "normalized_construct": null,
+    "measured_by": "1 (very unfair) to 7 (very fair) scale",
+    "population": "SJDM members",
+    "setting": "voluntary survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Shortly before the 2019 conference, we surveyed members of the Society for Judgment and Decision Making listserv, asking them to report their preference between single-vs. double-blind review processes and their judged fairness of each review process."
+  },
+  {
+    "construct": "Review rating",
+    "normalized_construct": null,
+    "measured_by": "nine-point scale from 1 (Poor) to 9 (Excellent)",
+    "population": "reviewers",
+    "setting": "peer review process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with precedent in the society, in both conditions, reviewers rated each abstract on a nine-point scale from 1 (Poor) to 9 (Excellent)."
+  },
+  {
+    "construct": "Judged talk quality",
+    "normalized_construct": null,
+    "measured_by": "significance, methods, results, innovation, and uniqueness ratings",
+    "population": "faculty and doctoral students",
+    "setting": "conference evaluation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assigned two students and two faculty raters to each talk. They independently rated each talk on its significance, methods, results, innovation, and uniqueness, which we, in turn, used to form a composite measure of overall judged quality."
+  }
+]

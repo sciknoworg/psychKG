@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.2
+    },
+    "record": {
+      "construct": "computational phenotype",
+      "normalized_construct": null,
+      "measured_by": "Random dot motion",
+      "population": "90 participants",
+      "setting": "online computer-based tasks",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In the Random Dot Motion task, participants viewed 200 moving dots and had to indicate the direction (left/right) of the coherently moving dots among them. To model participants' responses and reaction times, we used the drift diffusion model [46,47]."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.8
+    },
+    "record": {
+      "construct": "computational phenotype",
+      "normalized_construct": null,
+      "measured_by": "Lottery ticket",
+      "population": "90 participants",
+      "setting": "online computer-based tasks",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In the Lottery ticket task, participants chose to bet on one of two displayed tickets [49]. We used a risk-sensitive utility function [49] to estimate the perceived expected value of each ticket, which was governed by the risk attitude parameter (ρ)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.1
+    },
+    "record": {
+      "construct": "computational phenotype",
+      "normalized_construct": null,
+      "measured_by": "Two-armed bandit",
+      "population": "90 participants",
+      "setting": "online computer-based tasks",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In the Two-armed Bandit task, participants chose between two \"slot machines\" labeled either R (risky) or S (safe). To model participants' behavior, we used the model introduced by Gershman [52], which accounts for different types of exploratory behavior."
+    }
+  }
+]

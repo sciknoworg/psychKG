@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "continuous post-decision wagering",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The use of continuous post-decision wagering gave us a time series of confidence positions for both dyad members on every trial over the five seconds time window of each trial's social part."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale used in the actual task had 50 levels per interval."
+  },
+  {
+    "construct": "confidence change",
+    "normalized_construct": null,
+    "measured_by": "continuous post-decision wagering",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The use of continuous post-decision wagering gave us a time series of confidence positions for both dyad members on every trial over the five seconds time window of each trial's social part."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All trials consisted of two stages: a private perceptual decision followed by a social exchange."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "social decision-making paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we developed a simple social decision-making paradigm in which two people are asked to make perceptual judgments while receiving information about each other's decisions."
+  },
+  {
+    "construct": "confidence-to-accuracy calibration",
+    "normalized_construct": null,
+    "measured_by": "type II A ROC",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A third and final measure of performance considered was the calibration of confidence relatively to objective accuracy, defined here as the type II A ROC (50)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "effort-based decision-making task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For effort-based decision-making in study 1, model comparison results (Table 1) showed that choice behavior was best described by a model based on the two-parameter power function: SV = OC - k * cost^p where SV is subjective value, OC is prospective outcome, k and p are two free parameters, which reflect the discounting rate and cost sensitivity (i.e., effort in this case), respectively."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "risky decision-making task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding risky decision-making tasks, in addition to the ten candidate models sketched above, we added a model based on cumulative prospect theory (CPT) (Tversky & Kahneman, 1992) to the model space. Crucially, however, the model based on the two-parameter power function was also the winning model for the risky task in study 1, and the finding was confirmed in study 2."
+  },
+  {
+    "construct": "effort sensitivity",
+    "normalized_construct": null,
+    "measured_by": "two-parameter power discounting model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where SV is subjective value, OC is prospective outcome, k and p are two free parameters, which reflect the discounting rate and cost sensitivity (i.e., effort in this case), respectively."
+  },
+  {
+    "construct": "cost sensitivity",
+    "normalized_construct": null,
+    "measured_by": "two-parameter power discounting model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where SV is subjective value, OC is prospective outcome, k and p are two free parameters, which reflect the discounting rate and cost sensitivity (i.e., effort in this case), respectively."
+  },
+  {
+    "construct": "discounting rate",
+    "normalized_construct": null,
+    "measured_by": "two-parameter power discounting model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where SV is subjective value, OC is prospective outcome, k and p are two free parameters, which reflect the discounting rate and cost sensitivity (i.e., effort in this case), respectively."
+  }
+]

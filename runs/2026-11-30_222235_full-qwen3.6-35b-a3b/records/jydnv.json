@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "prior and posterior beliefs",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "29 students from the University of Erfurt",
+    "setting": "self-report questionnaire",
+    "statistic": "There were significant differences between the prior and the posterior belief for the topics learning types, solution examples, mobile phone radiation, cannabinoids as pain treatment, ADHD treatment, and coffee consumption according to pairwise comparisons with Bonferroni-adjusted t-Tests for dependent samples.",
+    "reliability": null,
+    "justification": "Agreement to those statements was measured before and after information search on a 7-point Likert scale to capture participants' prior and posterior beliefs."
+  },
+  {
+    "construct": "search start",
+    "normalized_construct": null,
+    "measured_by": "Information board paradigm",
+    "population": "29 students from the University of Erfurt",
+    "setting": "laboratory task",
+    "statistic": "M = 74.5%, across all ten topics",
+    "reliability": null,
+    "justification": "Each trial was videotaped and coded regarding the search start and the amount of information searched."
+  },
+  {
+    "construct": "search amount",
+    "normalized_construct": null,
+    "measured_by": "Information board paradigm",
+    "population": "29 students from the University of Erfurt",
+    "setting": "laboratory task",
+    "statistic": "Participants searched content information (M = 6.42, SD = 1.65) significantly more often than source information (M = 5.71, SD = 1.45), t(28) = 2.25, p = 0.03.",
+    "reliability": null,
+    "justification": "Each trial was videotaped and coded regarding the search start and the amount of information searched."
+  }
+]

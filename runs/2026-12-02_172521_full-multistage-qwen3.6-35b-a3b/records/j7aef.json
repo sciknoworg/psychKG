@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "gaze fixation",
+    "normalized_construct": null,
+    "measured_by": "Tobii-Pro eye tracker",
+    "population": "predominantly Israeli citizens aged in their early 20s",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded eye gaze fixation location (with a particular interest in the x-coordinates) continuously throughout the experiment using a Tobii-Pro eye tracker."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "vertical slider scale",
+    "population": "predominantly Israeli citizens aged in their early 20s",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reporting their choice on each trial, the options disappeared, and a vertical slider scale for choice confidence appeared at the center of the screen. Participants were asked, \"How sure are you about your choice?\" They used the up and down arrow keys to move a cursor along the scale anywhere from \"Not at all!\" (minimum confidence) to \"Absolutely!\" (maximum confidence)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "computer keyboard",
+    "population": "predominantly Israeli citizens aged in their early 20s",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used the left and right arrows on the computer keyboard to enter their choice of the left or right option, respectively."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "computer keyboard",
+    "population": "predominantly Israeli citizens aged in their early 20s",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used the left and right arrows on the computer keyboard to enter their choice of the left or right option, respectively."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "explanatory power",
+    "normalized_construct": null,
+    "measured_by": "explanatory power rating",
+    "population": "Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "r(52)=.961, p<.001",
+    "reliability": null,
+    "justification": "After reading the item, participants completed an explanatory power rating (e.g., \"To what extent do you think that Randy having Ferraro's Disorder is a satisfying explanation for why Randy lost hair?\") on a scale from 1 (\"Not at all satisfying\") to 9 (\"Very satisfying\")."
+  },
+  {
+    "construct": "causal strength",
+    "normalized_construct": null,
+    "measured_by": "causal strength rating",
+    "population": "Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "r(52)=.961, p<.001",
+    "reliability": null,
+    "justification": "On the next screen, they rated causal strength (\"How strong do you think this relationship is between Randy having Ferraro's Disorder and Randy losing hair?\") on a scale from 1 (\"Extremely Weak\") to 9 (\"Extremely Strong\"), with the passage from the previous page at the bottom of the screen as a reminder."
+  },
+  {
+    "construct": "causal structure",
+    "normalized_construct": null,
+    "measured_by": "causal structure question",
+    "population": "Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "t(98)=3.68, p<.001, d=0.37",
+    "reliability": null,
+    "justification": "Participants then answered a causal structure question (e.g., \"Do you think that Randy having Ferraro's Disorder caused him to lose hair?\") formatted as a yes/no forced-choice, to ensure that participants acknowledged the existence of a causal relationship."
+  },
+  {
+    "construct": "counterfactual judgments",
+    "normalized_construct": null,
+    "measured_by": "counterfactual judgment task",
+    "population": "Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "t=2.28, p=.025, d=0.23",
+    "reliability": null,
+    "justification": "They then made a series of choices on Likert scales. For each choice, participants were told that \"After Prospero waved his wand, one of the following statements became false and the other remained true. Which one do you think is still true?\""
+  }
+]

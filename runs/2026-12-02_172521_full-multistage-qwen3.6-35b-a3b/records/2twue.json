@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "hypocritical blame",
+    "normalized_construct": null,
+    "measured_by": "computational model for moral decision making",
+    "population": "62 adult U.K. residents",
+    "setting": "laboratory task",
+    "statistic": "M±s.d. = 12.9±7.5",
+    "reliability": null,
+    "justification": "Specifically, for (a), we computed each participant's likelihood of choosing the harmful option on a given trial with a well-established computational model for this type of moral decision making (Crockett et al., 2014(Crockett et al., , 2015(Crockett et al., , 2017)."
+  },
+  {
+    "construct": "hypocritical blame",
+    "normalized_construct": null,
+    "measured_by": "moral judgment task",
+    "population": "62 adult U.K. residents",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After computing each participant's likelihood of choosing the harmful option for each trial in the decision-making task, we computed a hypocritical blame score for each participant by combining the data from the moral judgment task with the data from the decision-making task."
+  },
+  {
+    "construct": "conflicted feelings",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "62 adult U.K. residents",
+    "setting": "post-task self-report",
+    "statistic": "mean±s.d. of 3.7±1.6",
+    "reliability": null,
+    "justification": "To obtain a measure of conflicted feelings, after participants completed the moral decision-making task in the scanner, they indicated their subjective perception of \"facing a moral dilemma\" during the task on a 7-point Likert scale."
+  },
+  {
+    "construct": "guilt",
+    "normalized_construct": null,
+    "measured_by": "Guilt-Related Brain Signature (GRBS)",
+    "population": "62 adult U.K. residents",
+    "setting": "fMRI",
+    "statistic": "Spearman's ρ = 0.34, t = 2.74, p = 0.008",
+    "reliability": null,
+    "justification": "Instead, we leveraged a multivariate brainbased classifier trained on two independent datasets to identify brain states that positively predict guilt evoked by interpersonal interactions (Guilt-Related Brain Signature, GRBS; (Yu et al., 2020))."
+  },
+  {
+    "construct": "moral standards",
+    "normalized_construct": null,
+    "measured_by": "fMRI",
+    "population": "62 adult U.K. residents",
+    "setting": "fMRI",
+    "statistic": "B ± s.e. = 34.88±5.56,b = 0.29,95% CI of b [0.20,0.38], t = 6.28, p < 0.001",
+    "reliability": null,
+    "justification": "To examine the relationship between brain responses to moral standards and individual differences in hypocritical blame, we conducted a group-level analysis that included participants' degree of hypocritical blame as a second-level parametric regressor while controlling for their moral preferences (κother)."
+  },
+  {
+    "construct": "blameworthiness",
+    "normalized_construct": null,
+    "measured_by": "visual analog scale",
+    "population": "62 adult U.K. residents",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to judge the blameworthiness of each harmful choice on that specific trial on a visual analog scale ranging from \"not at all blameworthy\" to \"extremely blameworthy\"."
+  },
+  {
+    "construct": "harm aversion",
+    "normalized_construct": null,
+    "measured_by": "computational model for moral decision making",
+    "population": "62 adult U.K. residents",
+    "setting": "laboratory task",
+    "statistic": "Kolmogorov-Smirnov test = 0.11, p = 0.05",
+    "reliability": null,
+    "justification": "The harm aversion parameter, κ, indicates the relative weight participants place on shocks over money in the valuation process."
+  },
+  {
+    "construct": "choice errors",
+    "normalized_construct": null,
+    "measured_by": "moral decision task",
+    "population": "62 adult U.K. residents",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choice error was defined as the trial where the option with lower subjective value was chosen."
+  },
+  {
+    "construct": "decision difficulty",
+    "normalized_construct": null,
+    "measured_by": "fMRI",
+    "population": "62 adult U.K. residents",
+    "setting": "fMRI",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Blue: Decision difficulty, as indicated by the difference in the subjective value of the unchosen option and the chosen option, was correlated with brain activities in bilateral anterior insula and dorsal anterior cingulate cortex/supplemental motor area (dACC/SMA) at the time of decision-making."
+  },
+  {
+    "construct": "hypocrisy",
+    "normalized_construct": null,
+    "measured_by": "vignettes",
+    "population": "188 U.S. adult participants",
+    "setting": "online questionnaire",
+    "statistic": "t = 11.4, p < 0.001, Cohen's d = 1.64",
+    "reliability": null,
+    "justification": "Participants then were asked to indicate to what extent they thought the protagonist was hypocritical, moral, and trustworthy on 7-point Likert scales (1 = not at all, 7 = extremely) (see Supplemental Online Materials: Vignettes for folk intuitions of discrepant blamers for full text of vignettes)."
+  },
+  {
+    "construct": "morality",
+    "normalized_construct": null,
+    "measured_by": "vignettes",
+    "population": "188 U.S. adult participants",
+    "setting": "online questionnaire",
+    "statistic": "t = -2.22, p = 0.028, Cohen's d = 0.24",
+    "reliability": null,
+    "justification": "Participants then were asked to indicate to what extent they thought the protagonist was hypocritical, moral, and trustworthy on 7-point Likert scales (1 = not at all, 7 = extremely) (see Supplemental Online Materials: Vignettes for folk intuitions of discrepant blamers for full text of vignettes)."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "vignettes",
+    "population": "188 U.S. adult participants",
+    "setting": "online questionnaire",
+    "statistic": "t = -3.39, p < 0.001, Cohen's d = 0.42",
+    "reliability": null,
+    "justification": "Participants then were asked to indicate to what extent they thought the protagonist was hypocritical, moral, and trustworthy on 7-point Likert scales (1 = not at all, 7 = extremely) (see Supplemental Online Materials: Vignettes for folk intuitions of discrepant blamers for full text of vignettes)."
+  }
+]

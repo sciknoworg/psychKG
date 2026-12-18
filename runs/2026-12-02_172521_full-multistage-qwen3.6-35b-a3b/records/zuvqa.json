@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "decision process",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, it is assumed that the direction of movement toward or away from alternatives reflects their relative attraction at a given time point during the decision process."
+  },
+  {
+    "construct": "degree of conflict between alternatives",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thereby, mouse-tracking aims to measure the degree of conflict between the alternatives and the temporal development of its resolution."
+  },
+  {
+    "construct": "temporal development of its resolution",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thereby, mouse-tracking aims to measure the degree of conflict between the alternatives and the temporal development of its resolution."
+  },
+  {
+    "construct": "response competition",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to curvature, mouse-tracking studies have also used the complexity of the movement as an indicator of response competition."
+  },
+  {
+    "construct": "preference development",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "An additional concern in mouse-tracking analysis is whether the data contain movements that are presumably not related to the preference development but to other processes, such as information acquisition or slips of the hand."
+  },
+  {
+    "construct": "cognitive processes",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mouse-tracking is based on the assumption that motor movements in a given time interval contain a signal of the cognitive processes during that period (Spivey & Dale, 2006)."
+  }
+]

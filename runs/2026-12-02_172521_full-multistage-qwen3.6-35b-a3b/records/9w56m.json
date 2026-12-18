@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "truth judgments",
+    "normalized_construct": null,
+    "measured_by": "12 point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dependent measure was truth judgments on a 12 point scale ranging from 1 (definitely false), to 12 (definitely true)."
+  },
+  {
+    "construct": "Aha! experience",
+    "normalized_construct": null,
+    "measured_by": "yes or no report",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, on a new screen, participants reported whether they experienced an Aha! moment (yes or no)."
+  }
+]

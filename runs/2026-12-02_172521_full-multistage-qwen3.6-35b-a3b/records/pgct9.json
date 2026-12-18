@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "intention",
+    "normalized_construct": null,
+    "measured_by": "task inspired by the game Frogger",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task, inspired by the game \"Frogger\" (see Fig. 1), consisted of 300 trials arranged in 12 blocks of 25 trials each, with optional breaks between the blocks. The task was designed to elicit intention and foresight in varying combinations, such that the combinations could be used to disentangle their effects on the EEG activity."
+  },
+  {
+    "construct": "intention",
+    "normalized_construct": null,
+    "measured_by": "Electroencephalography (EEG)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Electroencephalography (EEG) revealed that feedbackrelated negativity (FRN) amplitude was larger when participants intended to hit objects, while the P3 potential increased for unexpected outcomes."
+  },
+  {
+    "construct": "intention",
+    "normalized_construct": null,
+    "measured_by": "Event-related potential (ERP) analysis",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we attempted to accomplish this by implementing EEGbased event-related potential (ERP) analysis of the feedback-related negativity (FRN) and the P3 wave."
+  },
+  {
+    "construct": "intention",
+    "normalized_construct": null,
+    "measured_by": "Effect-matched spatial (EMS) filtering",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this overlap, we used effect-matched spatial (EMS) filtering, which identified a widespread brain activity pattern that may better dissociate intention from foresight."
+  },
+  {
+    "construct": "foresight",
+    "normalized_construct": null,
+    "measured_by": "task inspired by the game Frogger",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task, inspired by the game \"Frogger\" (see Fig. 1), consisted of 300 trials arranged in 12 blocks of 25 trials each, with optional breaks between the blocks. The task was designed to elicit intention and foresight in varying combinations, such that the combinations could be used to disentangle their effects on the EEG activity."
+  },
+  {
+    "construct": "foresight",
+    "normalized_construct": null,
+    "measured_by": "Electroencephalography (EEG)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Electroencephalography (EEG) revealed that feedbackrelated negativity (FRN) amplitude was larger when participants intended to hit objects, while the P3 potential increased for unexpected outcomes."
+  },
+  {
+    "construct": "foresight",
+    "normalized_construct": null,
+    "measured_by": "Event-related potential (ERP) analysis",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we attempted to accomplish this by implementing EEGbased event-related potential (ERP) analysis of the feedback-related negativity (FRN) and the P3 wave."
+  },
+  {
+    "construct": "foresight",
+    "normalized_construct": null,
+    "measured_by": "Effect-matched spatial (EMS) filtering",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this overlap, we used effect-matched spatial (EMS) filtering, which identified a widespread brain activity pattern that may better dissociate intention from foresight."
+  }
+]

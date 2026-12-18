@@ -1,0 +1,66 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "perceived support at work",
+      "measured_by": "single-item measure",
+      "population": "Head Start workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "intentions to continue working",
+      "measured_by": "single-item measure",
+      "population": "Head Start workers",
+      "setting": "online survey",
+      "statistic": "b = 0.12, SE = 0.04, t(2181) = 2.80, P = 0.005, d = 0.12",
+      "reliability": null
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.7
+    },
+    "record": {
+      "construct": "reflection beliefs",
+      "normalized_construct": null,
+      "measured_by": "single-item measure",
+      "population": "Head Start workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Reflection beliefs Reflecting on my feelings and thoughts can change how aware I am of my emotions."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.1
+    },
+    "record": {
+      "construct": "action-taking to solve problems",
+      "normalized_construct": null,
+      "measured_by": "single-item measure",
+      "population": "Head Start workers",
+      "setting": "online survey",
+      "statistic": "b = 0.14, SE = 0.04, t(2344) = 3.37, P < 0.001, d = 0.14",
+      "reliability": null,
+      "justification": "Action-taking to solve problems How often do you take action to solve a problem when you want to increase your well-being? From 0 (0% of the time/never) to 100 (100% of the time/always) adapted from 84"
+    }
+  }
+]

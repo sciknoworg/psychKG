@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "probability of guilt",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": "F(359.16, 189.54) = 23.27, p < .001",
+    "reliability": null,
+    "justification": "Judgments included a guilty/not guilty verdict, probability of guilt (What is the probability that the defendant committed the crime?), blameworthiness (How much do you blame the defendant for the crime?), intentionality (How intentional do you think the defendant's actions were?), as well as ratings of disposition and situation (To what extent did the defendant commit the crime because he is a bad person / because of the situation he was in?), and desire to punish (How much do you want to punish the defendant?). Except for verdict, all judgments were made on a scale of 0% to 100%."
+  },
+  {
+    "construct": "blameworthiness",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": "F(2.40, 336.53) = 15.29, p < .001",
+    "reliability": null,
+    "justification": "Judgments included a guilty/not guilty verdict, probability of guilt (What is the probability that the defendant committed the crime?), blameworthiness (How much do you blame the defendant for the crime?), intentionality (How intentional do you think the defendant's actions were?), as well as ratings of disposition and situation (To what extent did the defendant commit the crime because he is a bad person / because of the situation he was in?), and desire to punish (How much do you want to punish the defendant?). Except for verdict, all judgments were made on a scale of 0% to 100%."
+  },
+  {
+    "construct": "intentionality",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": "F(2.23, 311.66) = 21.27, p < .001",
+    "reliability": null,
+    "justification": "Judgments included a guilty/not guilty verdict, probability of guilt (What is the probability that the defendant committed the crime?), blameworthiness (How much do you blame the defendant for the crime?), intentionality (How intentional do you think the defendant's actions were?), as well as ratings of disposition and situation (To what extent did the defendant commit the crime because he is a bad person / because of the situation he was in?), and desire to punish (How much do you want to punish the defendant?). Except for verdict, all judgments were made on a scale of 0% to 100%."
+  },
+  {
+    "construct": "dispositional attributions",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": "F(2, 140) = 7.22, p < .001",
+    "reliability": null,
+    "justification": "Judgments included a guilty/not guilty verdict, probability of guilt (What is the probability that the defendant committed the crime?), blameworthiness (How much do you blame the defendant for the crime?), intentionality (How intentional do you think the defendant's actions were?), as well as ratings of disposition and situation (To what extent did the defendant commit the crime because he is a bad person / because of the situation he was in?), and desire to punish (How much do you want to punish the defendant?). Except for verdict, all judgments were made on a scale of 0% to 100%."
+  },
+  {
+    "construct": "situational attributions",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": "F(2.28, 319.60) = 8.79, p < .001",
+    "reliability": null,
+    "justification": "Judgments included a guilty/not guilty verdict, probability of guilt (What is the probability that the defendant committed the crime?), blameworthiness (How much do you blame the defendant for the crime?), intentionality (How intentional do you think the defendant's actions were?), as well as ratings of disposition and situation (To what extent did the defendant commit the crime because he is a bad person / because of the situation he was in?), and desire to punish (How much do you want to punish the defendant?). Except for verdict, all judgments were made on a scale of 0% to 100%."
+  },
+  {
+    "construct": "desire to punish",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": "F(2, 140) = 6.18, p = .003",
+    "reliability": null,
+    "justification": "Judgments included a guilty/not guilty verdict, probability of guilt (What is the probability that the defendant committed the crime?), blameworthiness (How much do you blame the defendant for the crime?), intentionality (How intentional do you think the defendant's actions were?), as well as ratings of disposition and situation (To what extent did the defendant commit the crime because he is a bad person / because of the situation he was in?), and desire to punish (How much do you want to punish the defendant?). Except for verdict, all judgments were made on a scale of 0% to 100%."
+  },
+  {
+    "construct": "verdict",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": "15.38%",
+    "reliability": null,
+    "justification": "Judgments included a guilty/not guilty verdict, probability of guilt (What is the probability that the defendant committed the crime?), blameworthiness (How much do you blame the defendant for the crime?), intentionality (How intentional do you think the defendant's actions were?), as well as ratings of disposition and situation (To what extent did the defendant commit the crime because he is a bad person / because of the situation he was in?), and desire to punish (How much do you want to punish the defendant?). Except for verdict, all judgments were made on a scale of 0% to 100%."
+  },
+  {
+    "construct": "credibility",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": "F(1, 140) = 117.22, p < .001",
+    "reliability": null,
+    "justification": "Participants then gave judgments in two additional measures (in this and subsequent stages: credibility (How much do you believe that the witness is telling the truth?), and importance of evidence (How important was this piece of evidence in making your judgment?)."
+  },
+  {
+    "construct": "importance of evidence",
+    "normalized_construct": null,
+    "measured_by": "0-100% scale items",
+    "population": "UK participants on Prolific (N=143)",
+    "setting": "Qualtrics online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then gave judgments in two additional measures (in this and subsequent stages: credibility (How much do you believe that the witness is telling the truth?), and importance of evidence (How important was this piece of evidence in making your judgment?)."
+  }
+]

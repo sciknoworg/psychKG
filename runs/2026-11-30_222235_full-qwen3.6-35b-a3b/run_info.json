@@ -1,0 +1,36 @@
+{
+  "started_at": "2026-11-30T17:22:37.272624+00:00",
+  "kgextract_version": "0.2.0",
+  "llm": {
+    "provider": "kisski",
+    "model": "qwen3.6-35b-a3b",
+    "base_url": "https://chat-ai.academiccloud.de/v1"
+  },
+  "domain": "psychology",
+  "schema": "kgextract.schemas.psychology:PsychMeasurementRecord",
+  "schema_fields": [
+    "construct",
+    "normalized_construct",
+    "measured_by",
+    "population",
+    "setting",
+    "statistic",
+    "reliability",
+    "justification"
+  ],
+  "llm_fields": [
+    "construct",
+    "measured_by",
+    "population",
+    "setting",
+    "statistic",
+    "reliability",
+    "justification"
+  ],
+  "ingestion": {
+    "parsed": 0,
+    "skipped_existing": 1618,
+    "empty": 0,
+    "failed": 0
+  }
+}

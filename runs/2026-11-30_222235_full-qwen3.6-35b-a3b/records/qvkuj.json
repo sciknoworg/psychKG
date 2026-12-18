@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "moral judgment development",
+    "normalized_construct": null,
+    "measured_by": "Defining Issues Test-1 revised (DIT-1r)",
+    "population": "college students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .79",
+    "justification": "We focused on the P score, which indicates the propensity of the employment of the post-conventional schema during moral judgment."
+  },
+  {
+    "construct": "moral competence",
+    "normalized_construct": null,
+    "measured_by": "Moral Competence Test (MCT)",
+    "population": "college students",
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MCT (Lind, 2008) measured whether participants choose a specific schema consistently and deliberately during moral judgment across different situations."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "behavioral Defining Issues Test (bDIT)",
+    "population": "college students",
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The design of the bDIT enabled us to measure participants' reaction time when they were responding to presented individual dilemma questions."
+  }
+]

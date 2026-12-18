@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "facial trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then shown each face again and asked to rate how trustworthy they think the person in the photo is. The average trustworthiness rating of each face across all participants was used as our measure of facial trustworthiness."
+  },
+  {
+    "construct": "expectations of reciprocity",
+    "normalized_construct": null,
+    "measured_by": "expectations rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we asked: How likely is it that Player 2 will choose RIGHT [reciprocation]? They could drag a slider along a scale ranging from 0 (Player 2 will definitely choose LEFT [betrayal]) to 100 (Player 2 will definitely choose RIGHT [reciprocation])."
+  },
+  {
+    "construct": "trust decisions",
+    "normalized_construct": null,
+    "measured_by": "trust game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Researchers employ simplified interactions, such as the trust game (Figure 1), to capture the essential structure of this dilemma (Berg, Dickhaut, & McCabe, 1995)."
+  }
+]

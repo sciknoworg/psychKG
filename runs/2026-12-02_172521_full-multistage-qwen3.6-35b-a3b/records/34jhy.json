@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "long-range temporal correlation (LRTC)",
+    "normalized_construct": null,
+    "measured_by": "resting-state electroencephalography (EEG)",
+    "population": "healthy Japanese university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study examined the relationship between these individual differences and long-range temporal correlation (LRTC) using resting-state electroencephalography (EEG)."
+  },
+  {
+    "construct": "alpha-range LRTC",
+    "normalized_construct": null,
+    "measured_by": "detrended fluctuation analysis (DFA)",
+    "population": "healthy Japanese university students",
+    "setting": "laboratory task",
+    "statistic": "0.771 (SD = 0.117)",
+    "reliability": null,
+    "justification": "To quantify LRTC, we performed detrended fluctuation analysis (DFA) Hardstone et al., 2012;Linkenkaer-Hansen et al., 2001;Peng et al., 1994;Zhigalov et al., 2015) using the Neurophysiological Biomarker Toolbox (NBT ver. 0.5.5; Hardstone et al., 2012) The Hurst exponent from the DFA (DFAe), which ranges from 0.5 to 1.0, indicates the degree of the LRTC, with higher values indicating a stronger LRTC. An 8-13Hz finite impulse response (FIR) filter was applied to extract the EEG time series within the alpha range."
+  },
+  {
+    "construct": "externally learned values",
+    "normalized_construct": null,
+    "measured_by": "externally guided decision making (EDM) task",
+    "population": "healthy Japanese university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Externally learned values are acquired through externally guided decision making (EDM), in which feedback confirms decision accuracy, whereas intrinsically learned values are acquired through internally guided decision making (IDM), based solely on personal preferences without feedback."
+  },
+  {
+    "construct": "intrinsically learned values",
+    "normalized_construct": null,
+    "measured_by": "internally guided decision making (IDM) task",
+    "population": "healthy Japanese university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Externally learned values are acquired through externally guided decision making (EDM), in which feedback confirms decision accuracy, whereas intrinsically learned values are acquired through internally guided decision making (IDM), based solely on personal preferences without feedback."
+  },
+  {
+    "construct": "SIV phenomenon",
+    "normalized_construct": null,
+    "measured_by": "CIPC-implemented computational model",
+    "population": "healthy Japanese university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report the results of the SIV, calculated from the final value at the end of the IDM task (Figure 1(b)), estimated by the computational model implemented with CIPC."
+  },
+  {
+    "construct": "correct response rate",
+    "normalized_construct": null,
+    "measured_by": "externally guided decision making (EDM) task",
+    "population": "healthy Japanese university students",
+    "setting": "laboratory task",
+    "statistic": "0.837 (SD = 0.073)",
+    "reliability": null,
+    "justification": "We evaluated the correct response rate for each stimulus pair to ascertain whether participants acquired extrinsic values from the EDM task."
+  },
+  {
+    "construct": "ratio of new stimuli chosen in the old-new trials",
+    "normalized_construct": null,
+    "measured_by": "internally guided decision making (IDM) task",
+    "population": "healthy Japanese university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the extent to which extrinsically or intrinsically learned values influenced for trials where a combination of an old stimulus (from the EDM task) and a new stimulus was presented (old-new trials, 44 trials), we calculated the ratio of new stimuli chosen in these trials."
+  },
+  {
+    "construct": "reaction time (RT)",
+    "normalized_construct": null,
+    "measured_by": "internally guided decision making (IDM) task",
+    "population": "healthy Japanese university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the reaction time (RT), in the IDM, trials were categorized into three types: old-new trials, old trials (combinations of two stimuli presented in the EDM, six trials), and new trials (combinations of two new stimuli, 55 trials)."
+  }
+]

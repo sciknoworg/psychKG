@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "susceptibility to peer influence",
+    "normalized_construct": null,
+    "measured_by": "Social Delay Discounting Task",
+    "population": "14 to 24 years old",
+    "setting": "laboratory task",
+    "statistic": "r=-.10, df=782, t=-2.94, p=.003",
+    "reliability": null,
+    "justification": "To probe a susceptibility to social influence, we used a social version of a delay discounting task ( Figure 1)."
+  },
+  {
+    "construct": "taste uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Bayesian computational model",
+    "population": "14 to 24 years old",
+    "setting": "laboratory task",
+    "statistic": "r=-.16, t=-4.56, df=780 p=5.869e-05",
+    "reliability": null,
+    "justification": "Using a Bayesian computational model, we provide novel mechanistic insight into these effects, showing that in younger adolescents a greater tendency to adopt others' preferences arises out of a higher uncertainty about their own preferences (a phenomenon called 'taste uncertainty')."
+  },
+  {
+    "construct": "quality of peer relations",
+    "normalized_construct": null,
+    "measured_by": "Cambridge Friendship Questionnaire (CFQ)",
+    "population": "14 to 24 years old",
+    "setting": "self-report questionnaire",
+    "statistic": "z=2.28, p=.022, standardised estimate=.09",
+    "reliability": null,
+    "justification": "We used the Cambridge Friendship Questionnaire (CFQ) to assess the perceived quality of peer relations (33), a measure available as part of a Home Questionnaire Pack delivered close in time to the in-lab measurements (40)."
+  },
+  {
+    "construct": "externalising behaviours",
+    "normalized_construct": null,
+    "measured_by": "behaviours checklist questionnaire",
+    "population": "14 to 24 years old",
+    "setting": "self-report questionnaire",
+    "statistic": "all standardised betas ≤|.11|, all zs≤|1.27|, all ps>.203",
+    "reliability": null,
+    "justification": "Subsequently, we repeated the structural equation model to analyse an association with selected maladaptive traits, which had been discussed in the context of delay discounting and peer influence in the literature (2,(34)(35)(36), namely externalising behaviours, and alcohol consumption, both assessed using the behaviours checklist questionnaire (37)."
+  },
+  {
+    "construct": "alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "behaviours checklist questionnaire",
+    "population": "14 to 24 years old",
+    "setting": "self-report questionnaire",
+    "statistic": "all standardised betas ≤|.11|, all zs≤|1.27|, all ps>.203",
+    "reliability": null,
+    "justification": "Subsequently, we repeated the structural equation model to analyse an association with selected maladaptive traits, which had been discussed in the context of delay discounting and peer influence in the literature (2,(34)(35)(36), namely externalising behaviours, and alcohol consumption, both assessed using the behaviours checklist questionnaire (37)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "interoceptive awareness",
+    "normalized_construct": null,
+    "measured_by": "Korean Multidimensional Assessment of Interoceptive Awareness (K-MAIA)",
+    "population": "university students",
+    "setting": "online questionnaire",
+    "statistic": "r(74) = .237, p = .042",
+    "reliability": null,
+    "justification": "Individual's subjective interoceptive awareness was measured with the Korean Multidimensional Assessment of Interoceptive Awareness (K-MAIA (Gim et al., 2016)), a self-report instrument assessing multiple dimensions of interoception."
+  },
+  {
+    "construct": "interoceptive accuracy",
+    "normalized_construct": null,
+    "measured_by": "heartbeat counting task",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "r(30) = .422, p = .020",
+    "reliability": null,
+    "justification": "In Study 2, interoceptive accuracy (IAcc) was assessed by a heartbeat counting task (Schandry, 1981)."
+  },
+  {
+    "construct": "moral intuition",
+    "normalized_construct": null,
+    "measured_by": "moral dilemma task",
+    "population": "university students",
+    "setting": "online task",
+    "statistic": "M = .790, SD = .054, t(73) = 46.165, p < .001",
+    "reliability": null,
+    "justification": "Participants read moral dilemma scenarios, making binary choices between deontological and utilitarian options."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Toronto Empathy Questionnaire",
+    "population": "university students",
+    "setting": "self-report questionnaire",
+    "statistic": "r(30) = -.475, p = .008",
+    "reliability": null,
+    "justification": "All the participants in Study 2 completed the Korean version of Toronto Empathy Questionnaire (H. Kim & Han, 2016)."
+  }
+]

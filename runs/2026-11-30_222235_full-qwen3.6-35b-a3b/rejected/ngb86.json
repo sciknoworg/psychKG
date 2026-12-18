@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.5
+    },
+    "record": {
+      "construct": "recent depression symptoms",
+      "normalized_construct": null,
+      "measured_by": "Patient-Reported Outcomes Measurement Information System (PROMIS)",
+      "population": "university students",
+      "setting": "online self-report",
+      "statistic": null,
+      "reliability": "ω = .96",
+      "justification": "We assessed recent depression symptoms with items from the Patient-Reported Outcomes Measurement Information System (PROMIS; 71) depression item bank (Depression Short Form 6a; 72. Participants rated the severity of six depression symptoms over the past seven days from 1 (never) to 5 (always). Consistent with prior work (72), internal consistency reliability of the PROMIS Depression Short Form 6a was excellent in our sample, ω = .96."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 79.8
+    },
+    "record": {
+      "construct": "trait self-criticism",
+      "normalized_construct": null,
+      "measured_by": "Self-Rating Scale (SRS)",
+      "population": "university students",
+      "setting": "online self-report",
+      "statistic": null,
+      "reliability": "ω = .90",
+      "justification": "We assessed trait self-criticism with the Self-Rating Scale (SRS; 73). Participants rated the extent to which they agreed with eight items assessing the emotional and cognitive aspects of self-criticism from 1 (strongly disagree) to 7 (strongly agree). Consistent with prior work (34,(73)(74)(75)(76), internal consistency reliability of the SRS was good in our sample, ω = .90."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.6
+    },
+    "record": {
+      "construct": "trait impulsivity",
+      "normalized_construct": null,
+      "measured_by": "Short UPPS-P Impulsive Behaviour Scale (S-UPPS-P)",
+      "population": "university students",
+      "setting": "online self-report",
+      "statistic": null,
+      "reliability": "ω = .84",
+      "justification": "We assessed trait impulsivity with the Short UPPS-P Impulsive Behaviour Scale (S-UPPS-P; 77), a shortened version of the UPPS-P Impulsive Behaviour Scale (19). Participants rated the extent to which they agreed with 20 items assessing five facets of trait impulsivity (four items each): sensation seeking, positive urgency, negative urgency, lack of premeditation, and lack of perseverance from 1 (agree strongly) to 4 (disagree strongly). Internal consistency reliability for the overall S-UPPS-P was adequate in our sample, ω = .84."
+    }
+  }
+]

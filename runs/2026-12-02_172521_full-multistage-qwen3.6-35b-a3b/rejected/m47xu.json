@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.9
+    },
+    "record": {
+      "construct": "risk-taking",
+      "normalized_construct": null,
+      "measured_by": "Iowa Gambling Task",
+      "population": "working adults and business school students",
+      "setting": "computerized task",
+      "statistic": "odds ratio = 0.49",
+      "reliability": null,
+      "justification": "We ran two logistic mixed effects models. Each participant had 100 responses on the dependent variable (risk-taking)."
+    }
+  }
+]

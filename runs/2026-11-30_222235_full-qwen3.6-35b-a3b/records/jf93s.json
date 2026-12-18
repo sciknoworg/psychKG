@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceived probability of guilt",
+    "normalized_construct": null,
+    "measured_by": "0% to 100% scale",
+    "population": "adults recruited from Prolific Academic",
+    "setting": "online questionnaire via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' perceived probability of guilt of the defendant on a scale from 0% to 100% by asking the question 'Based on the given evidence, what do you think is the probability that the defendant is guilty?'"
+  },
+  {
+    "construct": "verdict",
+    "normalized_construct": null,
+    "measured_by": "binary choice question",
+    "population": "adults recruited from Prolific Academic",
+    "setting": "online questionnaire via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "and verdict choices of 'Not guilty' and 'Guilty' by asking the question 'Please state your verdict for the defendant.'"
+  },
+  {
+    "construct": "conditional probability",
+    "normalized_construct": null,
+    "measured_by": "0% to 100% scale",
+    "population": "adults recruited from Prolific Academic",
+    "setting": "online questionnaire via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two conditional probability questions were asked at each judgment stage; examples of the conditional probability questions for one piece of prosecution evidence are: 'If the defendant is NOT GUILTY, how likely is it that the hypoxic damage to Ben's brain was caused a matter of hours before death?' 'If the defendant is GUILTY, how likely is it that the hypoxic damage to Ben's brain was caused a matter of hours before death?' All conditional probability questions were answered on a scale from 0% (Not likely at all) to 100% (Extremely likely)."
+  }
+]

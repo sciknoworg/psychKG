@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "predictive gaze position",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000+ desk-mounted video eye tracker",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Gaze position at the time of digit onset appeared to correspond to a point prediction ( Figure 4A)."
+  },
+  {
+    "construct": "gaze variability",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000+ desk-mounted video eye tracker",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Gaze variability was quantified in terms of the total horizontal distance traveled from sample to sample, minus the absolute value of the net distance traveled between the start and end of the ITI."
+  },
+  {
+    "construct": "predictive uncertainty",
+    "normalized_construct": null,
+    "measured_by": "gaze-based spatial prediction task",
+    "population": "Boston University community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that a per-trial measure of pre-stimulus gaze variability was correlated with theoretical levels of uncertainty, both across trials and across environments."
+  }
+]

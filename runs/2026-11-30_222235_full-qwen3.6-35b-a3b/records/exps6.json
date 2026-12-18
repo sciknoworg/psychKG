@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "preferences for agentic choice",
+    "normalized_construct": null,
+    "measured_by": "novel task",
+    "population": "participants aged 8 to 25 years",
+    "setting": "in-person and online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across two experiments, participants aged 8 to 25 years completed a novel task that enabled us to measure their preferences for agentic choice across conditions in which the instrumental value of choice varied."
+  },
+  {
+    "construct": "learned value of each machine",
+    "normalized_construct": null,
+    "measured_by": "Choice-based value estimation task",
+    "population": "participants",
+    "setting": "post-task assessment",
+    "statistic": "mean accuracy was 0.769 (SD = 0.153)",
+    "reliability": null,
+    "justification": "Immediately following the agency task, participants completed an additional task designed to assess the learned value of each machine."
+  },
+  {
+    "construct": "explicit knowledge of machine reward probabilities",
+    "normalized_construct": null,
+    "measured_by": "Declarative value estimation task",
+    "population": "participants",
+    "setting": "post-task assessment",
+    "statistic": "mean error of 14.3% (SD = 8.7%)",
+    "reliability": null,
+    "justification": "After the choice-based value estimation task, participants completed a task in which they explicitly indicated the reward probability of each machine."
+  },
+  {
+    "construct": "Desirability of Control",
+    "normalized_construct": null,
+    "measured_by": "Desirability of Control scale",
+    "population": "All participants",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants completed the Desirability of Control scale (Burger & Cooper, 1979)."
+  },
+  {
+    "construct": "Locus of Control",
+    "normalized_construct": null,
+    "measured_by": "Locus of Control questionnaire",
+    "population": "Adults",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adults additionally completed the Locus of Control questionnaire (Nowicki & Duke, 1974), the State-Trait Anxiety Index (Spielberger, 1989), and Beck's Depression Inventory (Beck et al., 1996)."
+  },
+  {
+    "construct": "Locus of Control",
+    "normalized_construct": null,
+    "measured_by": "Locus of Control (Nowicki & Strickland, 1973)",
+    "population": "Participants ages 10-17",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants ages 10-17 completed analogous child-friendly versions of the questionnaires: the Locus of Control (Nowicki & Strickland, 1973), State-Trait Anxiety Inventory for Children (Spielberger & Edwards, 1973) and the Children Depression Inventory (Kovacs, 1992), respectively."
+  },
+  {
+    "construct": "State-Trait Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Index",
+    "population": "Adults",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adults additionally completed the Locus of Control questionnaire (Nowicki & Duke, 1974), the State-Trait Anxiety Index (Spielberger, 1989), and Beck's Depression Inventory (Beck et al., 1996)."
+  },
+  {
+    "construct": "State-Trait Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory for Children",
+    "population": "Participants ages 10-17",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants ages 10-17 completed analogous child-friendly versions of the questionnaires: the Locus of Control (Nowicki & Strickland, 1973), State-Trait Anxiety Inventory for Children (Spielberger & Edwards, 1973) and the Children Depression Inventory (Kovacs, 1992), respectively."
+  },
+  {
+    "construct": "Depression",
+    "normalized_construct": null,
+    "measured_by": "Beck's Depression Inventory",
+    "population": "Adults",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adults additionally completed the Locus of Control questionnaire (Nowicki & Duke, 1974), the State-Trait Anxiety Index (Spielberger, 1989), and Beck's Depression Inventory (Beck et al., 1996)."
+  },
+  {
+    "construct": "Depression",
+    "normalized_construct": null,
+    "measured_by": "Children Depression Inventory",
+    "population": "Participants ages 10-17",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants ages 10-17 completed analogous child-friendly versions of the questionnaires: the Locus of Control (Nowicki & Strickland, 1973), State-Trait Anxiety Inventory for Children (Spielberger & Edwards, 1973) and the Children Depression Inventory (Kovacs, 1992), respectively."
+  },
+  {
+    "construct": "self-reported strategy use",
+    "normalized_construct": null,
+    "measured_by": "verbal debriefing questionnaire",
+    "population": "Participants",
+    "setting": "verbal debriefing",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a verbal debriefing questionnaire conducted by the experimenter to assess self-reported strategy use during the Agency Task."
+  }
+]

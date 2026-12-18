@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "37 university students",
+    "setting": "laboratory task",
+    "statistic": "d = -0.32",
+    "reliability": null,
+    "justification": "The adjusted mean pumps, i.e. the average number of pumps for all unexploded balloons, was calculated for each participant to assess risktaking in each experimental block [26]."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Game of Dice Task (GDT)",
+    "population": "37 university students",
+    "setting": "laboratory task",
+    "statistic": "r = .210",
+    "reliability": null,
+    "justification": "We assessed risk-taking in the GDT by calculating a net score used in other studies [47,48]."
+  }
+]

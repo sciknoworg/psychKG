@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "decision-making styles",
+    "normalized_construct": null,
+    "measured_by": "General Decision Making Style (GDMS) scale",
+    "population": "undergraduate students, employed adults, and entrepreneurs",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure decision-making styles, we used Scott and Bruce (1995) General Decision Making Style (GDMS) scale that assesses five different decision-making styles: rational, intuitive, avoidant, spontaneous and dependent."
+  },
+  {
+    "construct": "fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource (ICAR)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured fluid intelligence with a 16 items version of the International Cognitive Ability Resource (ICAR; for details see icar-project.com and Condon and Revelle, 2014)."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin numeracy test (BNT)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used The Berlin numeracy test (BNT; Cokely, Galesic, Schulz, Ghazal, & Garcia-Retamero, 2012) as a measure of numeracy."
+  },
+  {
+    "construct": "negative decision outcomes",
+    "normalized_construct": null,
+    "measured_by": "Decision Outcome Inventory (DOI)",
+    "population": "undergraduate students and employed adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured negative decision outcomes (NDO) with the decisionoutcome inventory (DOI)."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "employed adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "employed adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "employed adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "emotional stability",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "employed adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "openness",
+    "normalized_construct": null,
+    "measured_by": "Mini International Personality Item Pool questionnaire (Mini IPIP)",
+    "population": "employed adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mini IPIP (Donnellan, Oswald, Baird, & Lucas, 2006) is a 20-item personality measure, measuring the Big 5 traits each with four items."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive reflection test (CRT)",
+    "population": "employed adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "CRT is test that originally (Frederick, 2005) consisted of three items, each with a distinctive characteristic of pitting an intuitive, but incorrect responses against a correct one. In this study, we used six items, each cuing strong but incorrect intuitive response 2 . The average of correct responses represented a total score."
+  },
+  {
+    "construct": "job satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Index of Job Satisfaction",
+    "population": "employees",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured job satisfaction with five items taken from longer Index of Job Satisfaction measure (Brayfield & Rothe, 1951)."
+  },
+  {
+    "construct": "career satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Career Satisfaction Scale",
+    "population": "employed adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured career satisfaction with the five-item Career Satisfaction Scale (Greenhaus, Parasuraman, & Wormley, 1990)."
+  },
+  {
+    "construct": "in-role job performance",
+    "normalized_construct": null,
+    "measured_by": "In-role Behaviors Scale",
+    "population": "employed adults and employees",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This construct was measured with the In-role Behaviors Scale (Williams & Anderson, 1991) consisting of seven statements."
+  },
+  {
+    "construct": "counterproductive work behavior",
+    "normalized_construct": null,
+    "measured_by": "Counterproductive work behavior measure",
+    "population": "employed adults and employees",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured counterproductive work behavior with a short, 10-item measure developed by Spector et al. (2010)."
+  },
+  {
+    "construct": "peer-rated general decision-making quality",
+    "normalized_construct": null,
+    "measured_by": "Peer-rated general decision-making quality scale",
+    "population": "employed adults",
+    "setting": "peer ratings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale was developed by Wood (2012) and consists of four items. Participants' peers were instructed to rate their agreement with the statements describing their colleague/friend participants on a five-point scale (1 = Completely disagree, 5 = Completely agree)."
+  },
+  {
+    "construct": "need for achievement",
+    "normalized_construct": null,
+    "measured_by": "Unified motive scale (UMS)",
+    "population": "entrepreneurs",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured need for achievement (NfA) using the Unified motive scale (UMS) developed by Schönbrodt and Gerstenberg (2012)."
+  },
+  {
+    "construct": "perceived entrepreneurial efficacy",
+    "normalized_construct": null,
+    "measured_by": "Perceived entrepreneurial efficacy scale",
+    "population": "employees",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adopted a self-report scale of entrepreneurial selfefficacy from Slabbinck et al. (2018) by reframing the items to be appropriate for employee ratings. The efficacy of entrepreneur was measured in terms of his/her employees' confidence in the ability of entrepreneur to perform critical entrepreneurial tasks."
+  },
+  {
+    "construct": "perceived organizational support",
+    "normalized_construct": null,
+    "measured_by": "Perceived organizational support scale",
+    "population": "employees",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured it with eight items taken from the Eisenberger, Huntington, Hutchison and Sowa (1986) scale, where participants indicated their level of agreement with the statements on a seven-point scale (1 = completely disagree, 7 = completely agree)."
+  },
+  {
+    "construct": "intention of leaving organization",
+    "normalized_construct": null,
+    "measured_by": "Intention of leaving organization measure",
+    "population": "employees",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured this with three items assessing turnover intentions, adopted from Konovsky and Cropanzano, (1991)."
+  }
+]

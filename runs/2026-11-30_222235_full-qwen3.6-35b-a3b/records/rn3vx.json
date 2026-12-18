@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision quality",
+    "normalized_construct": null,
+    "measured_by": "Decision Quality Index (DQI)",
+    "population": "professional Go players",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use it to simulate billions of game patterns (i.e., 10,000 game patterns for each of the 5.8 million decisions) and compare the win rates of actual human decisions with those of counterfactual (optimal) AI decisions to construct a Decision Quality Index for each human decision (hereafter, DQI; Materials and Methods and SI Appendix, section 2.2 for details)."
+  },
+  {
+    "construct": "novelty in decision-making",
+    "normalized_construct": null,
+    "measured_by": "Novelty Index",
+    "population": "professional Go players",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We thus used the idea of a novel move to construct a measure of novelty. Specifically, we identified the novel move in each game and subtracted its move number from the maximum move number observed in the dataset (i.e., 60 2 ) to form a Novelty Index for the novel move."
+  }
+]

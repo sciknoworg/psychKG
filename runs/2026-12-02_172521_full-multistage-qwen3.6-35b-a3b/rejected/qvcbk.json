@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.0
+    },
+    "record": {
+      "construct": "risk attitudes",
+      "normalized_construct": null,
+      "measured_by": "lottery problems",
+      "population": "55 participants",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "The evaluation of strong risk attitudes was based on a selection of lottery problems constructed by Brooks et al. (2014), in which two lotteries with the same expected value but different variances were compared."
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert scale",
+    "population": "judges",
+    "setting": "web experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The judges indicated their confidence in each judgment on a 10-point Likert scale."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "numeracy scores (Fagerlin, Zikmund-Fisher, Ubel, Jankovic, Derry, & Smith, 2007)",
+    "population": "judges",
+    "setting": "web experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After all the tasks, the judges provided numeracy scores (Fagerlin, Zikmund-Fisher, Ubel, Jankovic, Derry, & Smith, 2007)."
+  },
+  {
+    "construct": "prior belief of error",
+    "normalized_construct": null,
+    "measured_by": "self-report indication of average error",
+    "population": "judges",
+    "setting": "web experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The judges also indicated the average error they thought each advice source made in answering the corresponding task and the average error they thought they have made when answering the corresponding task: these values are called \"prior belief of error\" (e.g., if the judge answered that the AI's prediction has been 3.0 off from on average, then the judge's prior belief of error of AI is 3.0; see subsequent section of Analysis 4)."
+  }
+]

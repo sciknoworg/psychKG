@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Spiritual Contagion Sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Spiritual Contagion Sensitivity Scale",
+    "population": "500 U.S. residents",
+    "setting": "online platform Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The result is a 12-item scale (see Table 2). The scale asks respondents to rate on a series of 7-point Likert scales the extent to which they agree or disagree with four statements about negative spiritual contagion (e.g., \"I could never live on a piece of land where someone was tortured and killed, even if I built a brand-new house\"), four statements about positive spiritual contagion (e.g., \"I would be excited to try on a jacket that was worn by my favorite musician, even if I could not tell other people about it\"), and four statements about neutral spiritual contagion (e.g., \"I believe that family heirlooms, such as jewelry, are imbued with the spirits of the people they once belonged to\")."
+  },
+  {
+    "construct": "Contagion sensitivity",
+    "normalized_construct": null,
+    "measured_by": "2-item measure of contagion sensitivity",
+    "population": "400 U.S. residents",
+    "setting": "online platform Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We additionally measured two moderator variables: SCS (short-form) and two items taken from the Disgust Scale and used in previous research to measure \"contagion sensitivity\" (hereafter, the 2-item measure; Newman & Dhar, 2014;Olatunji et al., 2007)."
+  },
+  {
+    "construct": "Spiritual Contagion Sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Spiritual Contagion Sensitivity Scale, Short Form",
+    "population": "400 U.S. residents",
+    "setting": "online platform Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then completed the short form of our SCS scale (3 items) and the 2-item measure of \"contagion sensitivity\" used in previous research (Newman & Dhar, 2014); the order of these five items was randomized for each participant."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "attention problems",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist (CBCL)",
+    "population": "children and adolescents aged 8-14",
+    "setting": "parent-reported",
+    "statistic": null,
+    "reliability": "Cronbach's alpha of .88 for our baseline data and .86 for the follow-up data",
+    "justification": "Attention problems were measured using the attention problems subscale from the Child Behavior Checklist (CBCL, age 6-18 form (Achenbach & Ruffle, 2000)). The subscale consists of 10 items describing behaviours that the parents rate on a three-point Likert scale ranging from 0 (not true) to 2 (very true or often true)."
+  },
+  {
+    "construct": "decision-making processes",
+    "normalized_construct": null,
+    "measured_by": "stop-signal task",
+    "population": "children and adolescents aged 8-14",
+    "setting": "magnetic resonance imaging (MRI) scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure aspects of decision-making, we used trial-level data from a visual SST performed while the participants were in the magnetic resonance imaging (MRI) scanner."
+  }
+]

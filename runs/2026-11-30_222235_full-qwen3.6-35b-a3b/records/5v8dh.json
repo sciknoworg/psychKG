@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision bias",
+    "normalized_construct": null,
+    "measured_by": "decision task",
+    "population": null,
+    "setting": null,
+    "statistic": "effect sizes (Cohen's d) of 0.67 (Müller-Lyer), 0.79 (base-rate) and 1.08 (payoff)",
+    "reliability": null,
+    "justification": "As a measure for bias in the decision task, we first calculated the mean bias (SDT criterion; see Methods) of each participant for each bias manipulation ( Figure 2A) and computed the difference between the biases in the long-and short-bias conditions ( Figure 2C)."
+  },
+  {
+    "construct": "subjective experience",
+    "normalized_construct": null,
+    "measured_by": "reproduction task",
+    "population": null,
+    "setting": null,
+    "statistic": "d = 1.29",
+    "reliability": null,
+    "justification": "To gauge shifts in subjective experience, we introduce a novel task in which participants not only make decisions about what they have just seen, but are also asked to reproduce their experience of a target stimulus."
+  },
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT)",
+    "population": null,
+    "setting": null,
+    "statistic": "average SDT d' > 1",
+    "reliability": null,
+    "justification": "To determine performance and bias on the tasks we computed signal detection sensitivity (d') and criterion (c) based on hit rate and false alarms as follows:"
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Computational modeling experiments we fitted a series of drift diffusion models (Ratcliff & McKoon, 2008) to the RT distributions of 'long' and 'short' responses."
+  }
+]

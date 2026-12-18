@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "quantity judgments",
+    "normalized_construct": null,
+    "measured_by": "illustrated popcorn bags task",
+    "population": "U.S. Prolific Academic workers",
+    "setting": "online survey",
+    "statistic": "t(99) = 7.37, p < .001, d = 0.74",
+    "reliability": null,
+    "justification": "Participants saw a series of depictions of popcorn bags, each featuring a mixture of caramel and cheese-flavored kernels on the cover. They were asked to determine which flavor made up the majority of the kernels in each bag."
+  },
+  {
+    "construct": "quantity ratio impressions",
+    "normalized_construct": null,
+    "measured_by": "product assortment task",
+    "population": "Prolific Academic workers",
+    "setting": "online survey",
+    "statistic": "χ 2 (1) = 265.54, p < .001, d = 1.20",
+    "reliability": null,
+    "justification": "Participants reported quantity ratio impressions for five product categories. Each product featured two types of items arranged in a pile, and participants had to judge which type was more numerous"
+  },
+  {
+    "construct": "product preference",
+    "normalized_construct": null,
+    "measured_by": "popcorn bag choice task",
+    "population": "Prolific Academic workers",
+    "setting": "online survey",
+    "statistic": "χ 2 (1) = 88.23, p < .001, d = 0.54",
+    "reliability": null,
+    "justification": "Unlike the previous studies, participants were not asked to make quantity judgments. Instead, they were tasked with choosing their preferred option from the pair of popcorn bags displayed in each trial."
+  },
+  {
+    "construct": "value impressions",
+    "normalized_construct": null,
+    "measured_by": "flower bouquet valuation task",
+    "population": "Prolific Academic workers",
+    "setting": "online survey",
+    "statistic": "t(747.99) = 24.60, p < .001, d = 1.73",
+    "reliability": null,
+    "justification": "Participants viewed photographs of two flower bouquets side-by-side for an unlimited time. One bouquet had 30 roses and 25 carnations, while the other had the opposite ratio (options A and B in Figure 5, respectively)."
+  },
+  {
+    "construct": "quantity ratio impressions",
+    "normalized_construct": null,
+    "measured_by": "coin pile task",
+    "population": "Prolific Academic workers",
+    "setting": "online survey",
+    "statistic": "t(199) = 8.72, p < .001, d = 0.64",
+    "reliability": null,
+    "justification": "In each of 12 trials, participants were presented with two piles of coins and asked to indicate which pile contained more of a certain type of coin."
+  },
+  {
+    "construct": "flavor preference",
+    "normalized_construct": null,
+    "measured_by": "5-point flavor preference scale",
+    "population": "Prolific Academic workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To explore how preferences influenced choice as a function of these manipulations, we also asked participants to indicate their preference between the two popcorn flavors on a 5-point scale (1 -Definitely cheese popcorn; 2 -More cheese popcorn; 3 -I feel indifferent between cheese and caramel popcorn; 4 -More caramel popcorn; 5 -Definitely caramel popcorn)."
+  },
+  {
+    "construct": "price difference estimates",
+    "normalized_construct": null,
+    "measured_by": "101-point price difference scale",
+    "population": "Prolific Academic workers",
+    "setting": "online survey",
+    "statistic": "t(408) = 29.66, p < .001, d = 1.46",
+    "reliability": null,
+    "justification": "Next, participants who indicated that one bouquet was more expensive were asked to estimate the price difference between the two options on a 101-point scale ranging from \"$1\" to $100 (or more)."
+  }
+]

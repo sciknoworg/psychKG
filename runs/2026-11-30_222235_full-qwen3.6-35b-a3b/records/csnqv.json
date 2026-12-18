@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "intertemporal choices",
+    "normalized_construct": null,
+    "measured_by": "hypothetical intertemporal choice task",
+    "population": "undergraduate students and MTurk participants",
+    "setting": "laboratory task and online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Intertemporal choices involved 34 hypothetical choices between smaller, sooner and larger, later payoffs (e.g., \"Which would you prefer to receive? 11 dollars in 7 days or 13 dollars in 14 days?\") ( Table S3)."
+  },
+  {
+    "construct": "amount similarity judgments",
+    "normalized_construct": null,
+    "measured_by": "binary amount similarity judgments",
+    "population": "undergraduate students and MTurk participants",
+    "setting": "laboratory task and online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Binary amount similarity judgments involved 34 judgments between two monetary amounts (e.g., Do you consider these values to be similar or dissimilar? 11 dollars and 13 dollars) using all amount pairs in Table S3 in a random order."
+  },
+  {
+    "construct": "delay similarity judgments",
+    "normalized_construct": null,
+    "measured_by": "binary delay similarity judgments",
+    "population": "undergraduate students and MTurk participants",
+    "setting": "laboratory task and online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Binary delay similarity judgments (N=25) were comparable to the amount judgments but adapted for delays (e.g., 7 days vs. 14 days; Table S4)."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test",
+    "population": "undergraduate students and MTurk participants",
+    "setting": "laboratory task and online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed numeracy with the four multiple choice questions from the Berlin Numeracy Test (Cokely et al., 2012) and scored them as correct or incorrect."
+  },
+  {
+    "construct": "number line estimation accuracy",
+    "normalized_construct": null,
+    "measured_by": "mental number line task",
+    "population": "undergraduate students and MTurk participants",
+    "setting": "laboratory task and online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an additional measure of numerical skill, we assessed errors with 22 questions from a mental number line task (Peters et al., 2008), which included a slider ranging from 1 to 1000 (initially anchored at 500)."
+  }
+]

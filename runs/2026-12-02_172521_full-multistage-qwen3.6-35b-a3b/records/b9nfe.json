@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "lifetime creative accomplishment",
+    "normalized_construct": null,
+    "measured_by": "Carson Creative Achievement Questionnaire (CAQ)",
+    "population": null,
+    "setting": "self-report measure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CAQ is a self-report measure designed to assess lifetime creative accomplishments in 10 domains: visual arts, music, creative writing, dance, drama, architecture, humor, science, invention, and culinary."
+  },
+  {
+    "construct": "willingness to persist on a difficult creativity task",
+    "normalized_construct": null,
+    "measured_by": "Compound Remote Associates Task (CRAT)",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After a practice block, the task included 7 blocks of 10 words each i ; each block is progressively more difficult. 1 After each block, participants can choose to continue or not, such that success reflects willingness to persevere on a difficult task."
+  },
+  {
+    "construct": "divergent thinking",
+    "normalized_construct": null,
+    "measured_by": "Unusual Uses Task (UUT)",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The UUT (Guilford, 1967) is a widely used measure of divergent thinking."
+  },
+  {
+    "construct": "self-rated high ambitions",
+    "normalized_construct": null,
+    "measured_by": "Willingly Approached Set of Statistically Unlikely Pursuits (WASSUP)",
+    "population": null,
+    "setting": "self-report measure",
+    "statistic": null,
+    "reliability": "alpha = .83",
+    "justification": "The WASSUP subscales were designed to assess extremely high life ambitions."
+  },
+  {
+    "construct": "willingness to exert physical effort for reward",
+    "normalized_construct": null,
+    "measured_by": "Effort Discounting Task",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "a behavioral measure of willingness to exert physical effort for reward (the Effort Discounting Task)."
+  },
+  {
+    "construct": "socioeconomic status",
+    "normalized_construct": null,
+    "measured_by": "MacArthur SES scale",
+    "population": null,
+    "setting": "self-report measure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MacArthur SES scale is a single-item rating of where the participant places themselves in comparison with others in their community, on a ladder scale of 1 to 10 (Adler et al., 2000)."
+  },
+  {
+    "construct": "executive function",
+    "normalized_construct": null,
+    "measured_by": "Reverse Digit Span (RDS)",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RDS subscale of the Wechsler Adult Intelligence Scale is one of the most sensitive measures of executive function and neurocognitive impairment in BD (Robinson & Ferrier, 2006;Wechsler, 1981)"
+  },
+  {
+    "construct": "mania severity",
+    "normalized_construct": null,
+    "measured_by": "Young Mania Rating Scale (YMRS)",
+    "population": null,
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The YMRS is one of the most frequently used rating scales for assessing the severity of manic symptoms."
+  },
+  {
+    "construct": "current mania symptoms",
+    "normalized_construct": null,
+    "measured_by": "Altman Mania Scale (ASRM)",
+    "population": null,
+    "setting": "self-report measure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Altman Mania Scale is a 5-item self-report measure of current mania symptoms that includes ratings of mood, confidence, sleep, activity, and talkativeness."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Quick Inventory of Depressive Symptomatology (QIDS-16-SR)",
+    "population": null,
+    "setting": "self-report measure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The QIDS-16-SR is a 16-item self-report measure of depressive symptoms."
+  },
+  {
+    "construct": "in-the-moment affect",
+    "normalized_construct": null,
+    "measured_by": "Affect Valuation Inventory (AVI)",
+    "population": null,
+    "setting": "self-report measure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The AVI is a self-report measure of in-the-moment affect."
+  }
+]

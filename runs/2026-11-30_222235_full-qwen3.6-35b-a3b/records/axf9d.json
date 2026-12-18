@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "NIH Toolbox Cognition Battery",
+    "population": "University of Texas at Dallas students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the full Cognition battery (Weintraub et al., 2013) from the NIH toolbox (Gershon et al., 2013). The testing was conducted using the NIH Toolbox app on an iPad. Participants' scores on each of the measures were automatically calculated and standardized in the app, which were subsequently exported for analysis."
+  },
+  {
+    "construct": "non-monetary risky decision making",
+    "normalized_construct": null,
+    "measured_by": "non-monetary skewed gambling task",
+    "population": "48 participants",
+    "setting": null,
+    "statistic": "M = .47, SD = .29",
+    "reliability": null,
+    "justification": "To examine the effect of skewness on gamble acceptance rate in the non-monetary skewed decision-making task, we used a multilevel binary logistic regression where the likelihood of the participants accepting the risky option was the outcome variable and the gamble type (positive, symmetric or negative) was the predictor."
+  },
+  {
+    "construct": "monetary risky decision making",
+    "normalized_construct": null,
+    "measured_by": "monetary skewed gambling task",
+    "population": "32 participants",
+    "setting": null,
+    "statistic": "M = 0.44, SD = 0.35",
+    "reliability": null,
+    "justification": "Participants completed a monetary skewed gambling task based on Wu et al. (2011)."
+  }
+]

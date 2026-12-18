@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Inventory",
+    "population": "elderly participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To detect the anxiety level of the participants, the so-called \"State Trait Anxiety Inventory\" (STAI) were used. The STAI-Y version contains 40 self-reported items which aims to assess the trait anxiety as a stable character, as well as the state anxiety about a specific event."
+  },
+  {
+    "construct": "cognitive status",
+    "normalized_construct": null,
+    "measured_by": "Montreal Cognitive Assessment",
+    "population": "elderly participants",
+    "setting": "laboratory screening",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, to screen the cognitive status of the individuals, the \"Montreal Cognitive Assessment Moreover, the assessment has been proofed to be sensitive and specific, detecting cognitive impairments, such as Alzheimer's disease and has been validated for older people ranging between 55 and 85 years."
+  },
+  {
+    "construct": "functional fitness",
+    "normalized_construct": null,
+    "measured_by": "Functional Fitness Battery",
+    "population": "elderly participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "According to the physical fitness assessment, tasks were selected which are suited for elderly people to detect the functional fitness. Noteworthy, positive results ensure all inclusion criteria for a safe participation at the intervention. Moreover, the tasks were scored to detect any difference between the pre-and postintervention."
+  },
+  {
+    "construct": "cognitive performance",
+    "normalized_construct": null,
+    "measured_by": "Discriminative Response Task",
+    "population": "elderly participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants were asked to press a button with the right index finger when a target stimulus appeared, withholding the response for non-target (go/no-go task). Hence, the response time (RT) as well as the accuracy were measured."
+  }
+]

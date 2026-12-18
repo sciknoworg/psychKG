@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "Gridworld paradigm",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants viewed a video of each demonstration as many times as they wanted (but at least once) and provided two judgments: whether the jumpers on that trial were strong or weak, and their confidence on a continuous slider ranging from \"No Confidence\" to \"Extremely Confident\"."
+  },
+  {
+    "construct": "accuracy of causal structure judgments",
+    "normalized_construct": null,
+    "measured_by": "Gridworld paradigm",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We coded strong/weak judgments as correct or incorrect. A mixed-effects logistic regression was fit with correctness as the predictor variable; item (i.e. transition function and grid configuration), participant, and trial number intercepts as random effects; and demonstrator condition (Do/Show), observer condition (Communicative/Non-Communicative), and their interaction as fixed effects."
+  }
+]

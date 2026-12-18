@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "working memory contents",
+    "normalized_construct": null,
+    "measured_by": "retro-cueing paradigm",
+    "population": "university students",
+    "setting": "computerized laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One task that allows us to assess the effects of internal attention on WM contents (i.e. retrospective attention) is the retro-cueing paradigm (Griffin & Nobre, 2003;Landman et al., 2003;, where first, participants are asked to memorize a memory array."
+  },
+  {
+    "construct": "retrospective attention",
+    "normalized_construct": null,
+    "measured_by": "retro-cueing paradigm",
+    "population": "university students",
+    "setting": "computerized laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One task that allows us to assess the effects of internal attention on WM contents (i.e. retrospective attention) is the retro-cueing paradigm (Griffin & Nobre, 2003;Landman et al., 2003;, where first, participants are asked to memorize a memory array."
+  },
+  {
+    "construct": "representation quality",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift-diffusion model",
+    "population": "university students",
+    "setting": "computational modeling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This model facilitated a deeper examination of the underlying psychological processes affected by the experimental manipulation, with the drift rate parameter (v) serving as an indicator of the quality of WM representations, and the non-decision time parameter (t0) representing the time required for WM retrieval."
+  },
+  {
+    "construct": "retrieval time",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift-diffusion model",
+    "population": "university students",
+    "setting": "computational modeling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the context of WM, previous studies have interpreted drift rates as the quality of information that enters the decisional process while non-decision time indicates the retrieval time of those contents (Shepherdson et al., 2018;Shepherdson, 2020)."
+  }
+]

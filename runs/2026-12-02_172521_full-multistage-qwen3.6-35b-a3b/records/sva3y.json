@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "implicit gender attitudes",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test",
+    "population": "201 prosecutors from across the United States",
+    "setting": "online through the Project Implicit platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants, 201 prosecutors from across the United States, completed two Implicit Association Tests to measure implicit gender attitudes and implicit attitudes regarding lesbian, gay, bisexual, and queer individuals."
+  },
+  {
+    "construct": "implicit attitudes regarding lesbian, gay, bisexual, and queer individuals",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test",
+    "population": "201 prosecutors from across the United States",
+    "setting": "online through the Project Implicit platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants, 201 prosecutors from across the United States, completed two Implicit Association Tests to measure implicit gender attitudes and implicit attitudes regarding lesbian, gay, bisexual, and queer individuals."
+  },
+  {
+    "construct": "implicit gender role bias",
+    "normalized_construct": null,
+    "measured_by": "Gender-Career IAT",
+    "population": "201 prosecutors from across the United States",
+    "setting": "online through the Project Implicit platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Gender-Career IAT (herein referred to as the \"gender IAT\") measures the extent to which an individual associates females with family and males with career."
+  },
+  {
+    "construct": "implicit LGBQ bias",
+    "normalized_construct": null,
+    "measured_by": "Sexuality IAT",
+    "population": "201 prosecutors from across the United States",
+    "setting": "online through the Project Implicit platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Sexuality IAT (herein referred to as the \"LGBQ IAT\") measures the extent to which an individual associates valenced words with LGBQ symbols and \"straight\" symbols."
+  }
+]

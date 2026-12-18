@@ -1,0 +1,262 @@
+[
+  {
+    "construct": "Honesty-Humility",
+    "normalized_construct": null,
+    "measured_by": "HEXACO short form",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon recruitment, participants completed an initial online screening, which included a demographics questionnaire, and the HEXACO short form consisting of 60 items 34 ."
+  },
+  {
+    "construct": "Emotionality",
+    "normalized_construct": null,
+    "measured_by": "HEXACO short form",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the dimensions similar to those captured by five-factor inventories (Emotionality, Extraversion, Agreeableness, Conscientiousness, and Openness to Experience) this inventory includes Honesty-Humility 26,34 , which specifically captures values and behaviors related to seeking personal gain at others' expense (exploitation)-in other words, relative valuation of outcomes for the self versus others 35 ."
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "HEXACO short form",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the dimensions similar to those captured by five-factor inventories (Emotionality, Extraversion, Agreeableness, Conscientiousness, and Openness to Experience) this inventory includes Honesty-Humility 26,34 , which specifically captures values and behaviors related to seeking personal gain at others' expense (exploitation)-in other words, relative valuation of outcomes for the self versus others 35 ."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "HEXACO short form",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the dimensions similar to those captured by five-factor inventories (Emotionality, Extraversion, Agreeableness, Conscientiousness, and Openness to Experience) this inventory includes Honesty-Humility 26,34 , which specifically captures values and behaviors related to seeking personal gain at others' expense (exploitation)-in other words, relative valuation of outcomes for the self versus others 35 ."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "HEXACO short form",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the dimensions similar to those captured by five-factor inventories (Emotionality, Extraversion, Agreeableness, Conscientiousness, and Openness to Experience) this inventory includes Honesty-Humility 26,34 , which specifically captures values and behaviors related to seeking personal gain at others' expense (exploitation)-in other words, relative valuation of outcomes for the self versus others 35 ."
+  },
+  {
+    "construct": "Openness to Experience",
+    "normalized_construct": null,
+    "measured_by": "HEXACO short form",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the dimensions similar to those captured by five-factor inventories (Emotionality, Extraversion, Agreeableness, Conscientiousness, and Openness to Experience) this inventory includes Honesty-Humility 26,34 , which specifically captures values and behaviors related to seeking personal gain at others' expense (exploitation)-in other words, relative valuation of outcomes for the self versus others 35 ."
+  },
+  {
+    "construct": "Empathic Concern",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Personal Distress",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Perspective Taking",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Fantasy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Social risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Ethical risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Financial risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Health/Safety risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Recreational risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Social risk perception",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Ethical risk perception",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Financial risk perception",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Health/Safety risk perception",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Recreational risk perception",
+    "normalized_construct": null,
+    "measured_by": "Domain-Specific Risk-Taking (DOSPERT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Self-centered impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Psychopathic Personality Inventory-Short Form (PPI-SF)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Coldheartedness",
+    "normalized_construct": null,
+    "measured_by": "Psychopathic Personality Inventory-Short Form (PPI-SF)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Fearless dominance",
+    "normalized_construct": null,
+    "measured_by": "Psychopathic Personality Inventory-Short Form (PPI-SF)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These variables included: social discounting rate (logk, estimated from a mixed-effects model without level 2 group indicators or covariates), the six HEXACO dimensions, the four subscales of the IRI (Empathic Concern, Personal Distress, Perspective Taking, and Fantasy), the five risk taking and five risk perception subscales of the DOSPERT (Social, Ethical, Financial, Health/Safety, and Recreational), and the three major subscales of psychopathy (Self-centered impulsivity, Coldheartedness, and Fearless dominance)."
+  },
+  {
+    "construct": "Cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a self-report measure of empathy (IRI, Interpersonal Reactivity Index) 39 , a self-report measure of risk taking tendencies and perceptions (Domain-Specific Risk-Taking, DOSPERT) 37,38 , a self-report measure on psychopathy (Psychopathic Personality Inventory-Short Form, PPI-SF) 40 , and the CRT that measures fast and intuitive versus slow and reflective deliberation during decision-making 36 ."
+  },
+  {
+    "construct": "Social discounting",
+    "normalized_construct": null,
+    "measured_by": "social discounting task",
+    "population": "275 participants",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We invited participants from our original sample pool to partake in a second online study, during which we administered a social discounting task 19,41,42 ."
+  },
+  {
+    "construct": "Social discounting",
+    "normalized_construct": null,
+    "measured_by": "third-person social discounting task",
+    "population": "208 and 201 participants",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a third-person social discounting task, which assessed judgments about how an individual who had engaged in each of the six forms of altruism (as well as an average person) would be likely to allocate resources for others."
+  }
+]

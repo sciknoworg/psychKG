@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "accuracy violations",
+    "normalized_construct": null,
+    "measured_by": "dots task",
+    "population": "undergraduate students and Prolific crowdsourcing participants",
+    "setting": "laboratory and online experimental task",
+    "statistic": "8.53% vs. 27.69% in the HILS and LIHS conditions respectively t(41) = 5.9, p < 0.001",
+    "reliability": null,
+    "justification": "We employed the dots task from the pilot study, with several changes aimed to increase power and make accuracy violations at baseline more tempting so as to avoid a floor effect."
+  }
+]

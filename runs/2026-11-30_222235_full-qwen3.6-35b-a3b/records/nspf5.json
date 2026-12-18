@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS)",
+    "population": "methamphetamine abusers and healthy controls",
+    "setting": "self-completion questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Different aspects of impulsivity, including non-planning, motor, and attentional aspect was measured using the Barratt Impulsiveness Scale (BIS) (Patton et al., 1995)."
+  },
+  {
+    "construct": "instrumental learning and decision making",
+    "normalized_construct": null,
+    "measured_by": "probabilistic learning task (PLT)",
+    "population": "methamphetamine abusers and healthy controls",
+    "setting": "computerized laboratory task",
+    "statistic": "mean accuracy of included participants for the control and MA groups were 0.67 (SD = 0.09) and 0.62 (SD = 0.07), respectively. These means for response time were 1.13 (SD = 0.25) for the control and 1.27 (SD = 0.26) for the MA group.",
+    "reliability": null,
+    "justification": "Participants performed a modified version of the probabilistic learning task (PLT, (Frank et al., 2004)). This task whose paradigm follows a multi-armed bandit problem (Sutton and Barto, 1998) and has two phases (training and testing) examines a variety of complex cognitive functions including instrumental learning and decision making"
+  }
+]

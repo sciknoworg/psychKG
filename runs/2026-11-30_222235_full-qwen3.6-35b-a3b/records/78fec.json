@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "asset selection and switching decisions",
+    "normalized_construct": null,
+    "measured_by": "asset selection and switching task",
+    "population": "MTurk participants",
+    "setting": "online computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We test the model in three experiments (= 380) that manipulate the setup (selection versus switching), time horizons, and statistical properties of asset performance trajectories."
+  }
+]

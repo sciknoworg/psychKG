@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "intentions to quit studies completely",
+    "normalized_construct": null,
+    "measured_by": "newly developed multifaceted scale",
+    "population": "1,005 university students in southern Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure the assumed phases of the process of intentions to quit studies completely and intentions to change a major, we newly developed two versions of a multifaceted scale, since no scales existed that strictly distinguish between different phases of the process of student dropout on the one hand, and between intentions to quit studies completely and intentions to change a major on the other hand."
+  },
+  {
+    "construct": "intentions to change a major",
+    "normalized_construct": null,
+    "measured_by": "newly developed multifaceted scale",
+    "population": "1,005 university students in southern Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure the assumed phases of the process of intentions to quit studies completely and intentions to change a major, we newly developed two versions of a multifaceted scale, since no scales existed that strictly distinguish between different phases of the process of student dropout on the one hand, and between intentions to quit studies completely and intentions to change a major on the other hand."
+  },
+  {
+    "construct": "subjective well-being",
+    "normalized_construct": null,
+    "measured_by": "German Single-Item Scale L1",
+    "population": "1,005 university students in southern Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed subjective well-being by using the German Single-Item Scale L1 (Beierlein et al., 2014)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Achievement Emotions Questionnaire (AEQ)",
+    "population": "1,005 university students in southern Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Measuring anxiety in a learning context, four items (\"Thinking about my studies makes me feel uneasy\") of the Achievement Emotions Questionnaire (AEQ), developed by Pekrun et al. (2005) were adapted to the academic context."
+  },
+  {
+    "construct": "academic self-concept",
+    "normalized_construct": null,
+    "measured_by": "German scales for the assessment of school's self-concept (SESSKO)",
+    "population": "1,005 university students in southern Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess academic self-concept, we used a five-item subscale from the German scales for the assessment of school's self-concept (SESSKO; Schöne et al., 2002), adapted to the academic context."
+  },
+  {
+    "construct": "subjective task value",
+    "normalized_construct": null,
+    "measured_by": "six-item scale",
+    "population": "1,005 university students in southern Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured subjective task value with a six-item scale that we had already used in several prior studies (e.g., Authors, 2019)."
+  },
+  {
+    "construct": "academic procrastination",
+    "normalized_construct": null,
+    "measured_by": "Tuckman Procrastination Scale (TPS)",
+    "population": "1,005 university students in southern Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Assessing academic procrastination, we used a short version of the German translation of the Tuckman Procrastination Scale (TPS, Stöber, & Joormann, 2001;Tuckman, 1991) with ten items with high factor loadings (see Tuckman, 1991)."
+  },
+  {
+    "construct": "learned helplessness",
+    "normalized_construct": null,
+    "measured_by": "helplessness scale of Breitkopf (1985)",
+    "population": "1,005 university students in southern Germany",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure learned helplessness in the academic context, we adopted and extended the helplessness scale of Breitkopf (1985), resulting in six items."
+  }
+]

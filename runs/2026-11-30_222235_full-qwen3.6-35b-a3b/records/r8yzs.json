@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "vaccination intention",
+    "normalized_construct": null,
+    "measured_by": "cross-sectional online survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": "80 % positive",
+    "reliability": null,
+    "justification": "We explored university students' intentions to be vaccinated and selected the most relevant determinants and their underlying beliefs to facilitate informed decision-making around COVID-19 vaccine uptake. We found that students' intention to be vaccinated is high (80 % positive)."
+  },
+  {
+    "construct": "trust and vaccine concerns",
+    "normalized_construct": null,
+    "measured_by": "cross-sectional online survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Concerns about safety and side effects of the vaccine and trust in government, quality control, and the pharmaceutical industry were identified as the most relevant determinants of vaccine intention (e.g., \"I trust the quality control around the COVID-19 vaccine\" or \"I am worried about the safety of the COVID-19 vaccine\")."
+  },
+  {
+    "construct": "risk perception",
+    "normalized_construct": null,
+    "measured_by": "cross-sectional online survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Other predictors are risk perception (e.g., \"I think that without vaccination, I might be at risk of contracting COVID-19\"), attitude (e.g. \"I think that getting the COVID-19 vaccine is a way out of this pandemic\"), perceived norm (e.g. \"I think that most people who are important to me want me to get the COVID-19 vaccination\"), and self-efficacy beliefs (e.g. \"I am confident that before I decide to get the COVID-19 vaccine, I will have sufficient information about the COVID-19 vaccine\")."
+  },
+  {
+    "construct": "attitude",
+    "normalized_construct": null,
+    "measured_by": "cross-sectional online survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Other predictors are risk perception (e.g., \"I think that without vaccination, I might be at risk of contracting COVID-19\"), attitude (e.g. \"I think that getting the COVID-19 vaccine is a way out of this pandemic\"), perceived norm (e.g. \"I think that most people who are important to me want me to get the COVID-19 vaccination\"), and self-efficacy beliefs (e.g. \"I am confident that before I decide to get the COVID-19 vaccine, I will have sufficient information about the COVID-19 vaccine\")."
+  },
+  {
+    "construct": "perceived norm",
+    "normalized_construct": null,
+    "measured_by": "cross-sectional online survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Other predictors are risk perception (e.g., \"I think that without vaccination, I might be at risk of contracting COVID-19\"), attitude (e.g. \"I think that getting the COVID-19 vaccine is a way out of this pandemic\"), perceived norm (e.g. \"I think that most people who are important to me want me to get the COVID-19 vaccination\"), and self-efficacy beliefs (e.g. \"I am confident that before I decide to get the COVID-19 vaccine, I will have sufficient information about the COVID-19 vaccine\")."
+  },
+  {
+    "construct": "self-efficacy beliefs",
+    "normalized_construct": null,
+    "measured_by": "cross-sectional online survey",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Other predictors are risk perception (e.g., \"I think that without vaccination, I might be at risk of contracting COVID-19\"), attitude (e.g. \"I think that getting the COVID-19 vaccine is a way out of this pandemic\"), perceived norm (e.g. \"I think that most people who are important to me want me to get the COVID-19 vaccination\"), and self-efficacy beliefs (e.g. \"I am confident that before I decide to get the COVID-19 vaccine, I will have sufficient information about the COVID-19 vaccine\")."
+  }
+]

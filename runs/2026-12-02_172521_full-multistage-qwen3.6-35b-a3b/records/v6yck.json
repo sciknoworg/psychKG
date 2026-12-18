@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "Fennimals task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to ensure that participants had to flexibly rely on episodic recall during the test phase, we provided minimal instructions to participants; during the training phase participants were not informed about the need to sample and generalize the learned associations to a novel context."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Fennimals task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first experiment (Figure 3), we tested whether decisions in novel situations were influenced by the recollection of directly similar experiences."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "Fennimals task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The inclusion of trials in which participants could rely on either direct or indirectly related experiences allowed for a within-subject comparison of both error rates and reaction times."
+  },
+  {
+    "construct": "accuracy rates",
+    "normalized_construct": null,
+    "measured_by": "Fennimals task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The inclusion of trials in which participants could rely on either direct or indirectly related experiences allowed for a within-subject comparison of both error rates and reaction times."
+  },
+  {
+    "construct": "directly similar experiences",
+    "normalized_construct": null,
+    "measured_by": "Fennimals task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first experiment (Figure 3), we tested whether decisions in novel situations were influenced by the recollection of directly similar experiences."
+  },
+  {
+    "construct": "indirectly related experiences",
+    "normalized_construct": null,
+    "measured_by": "Fennimals task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line with the cascading sampling process outlined in equations (3) and (4), the results of the second experiment support our hypothesis that that participants draw on indirectly related experiences when any directly related experiences do not warrant a decision by themselves."
+  }
+]

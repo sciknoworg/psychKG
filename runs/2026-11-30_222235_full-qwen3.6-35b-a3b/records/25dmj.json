@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "past relationship experiences",
+    "normalized_construct": null,
+    "measured_by": "Experiences in Close Relationships (ECR)",
+    "population": "Dutch and French students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Study 1 α = .91, Study 2 α = .94",
+    "justification": "We measured people's self-reported experiences with past relationships through the Experiences in Close Relationships (ECR) as potential moderator."
+  },
+  {
+    "construct": "closeness to others",
+    "normalized_construct": null,
+    "measured_by": "Inclusion of Other in Self (IOS)",
+    "population": "Dutch and French students",
+    "setting": "online questionnaire",
+    "statistic": "(M= 4.45, SD= 1.18) compared to participants in the cold condition (M= 4.06, SD= .99), d = 0.39",
+    "reliability": null,
+    "justification": "Then, the participants were asked to write down the first five people they thought of (\"Write down the first five people that come to mind right now\") followed by an Inclusion of Other in Self rating how close they felt to the people they mentioned (IOS; Aron et al, 1992;IJzerman & Semin, 2009)."
+  },
+  {
+    "construct": "social thermoregulation-based attachment desires",
+    "normalized_construct": null,
+    "measured_by": "Social Thermoregulation and Risk Avoidance Questionnaire (STRAQ-1)",
+    "population": "French students",
+    "setting": "sent a week after the experiment",
+    "statistic": null,
+    "reliability": "α = .74, Omega hierarchical = .54",
+    "justification": "We developed the scale with the presupposition that people bond with others for (at least) two reasons: To regulate temperature and to reduce (social) risks. The measure taps into the desire to outsource temperature regulation (e.g., \"When I feel cold I seek someone to cuddle with\") and to avoid social risk (\"I try to maintain myself in familiar places\")."
+  }
+]

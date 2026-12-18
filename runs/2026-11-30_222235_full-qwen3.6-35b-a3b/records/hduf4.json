@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "arithmetic accuracy",
+    "normalized_construct": null,
+    "measured_by": "standardized absolute error (SAE)",
+    "population": "online crowd-sourced participants and intelligence analysts",
+    "setting": "online questionnaire and laboratory task",
+    "statistic": "r[211] = .46, p < .001",
+    "reliability": null,
+    "justification": "The dependent variable for tests of accuracy was the standardized absolute error (SAE) between the participant's response, p̂, and the true response, p: SAE = |p̂ -p|/max[p, (1 -p)]."
+  },
+  {
+    "construct": "arithmetic coherence",
+    "normalized_construct": null,
+    "measured_by": "incoherence score",
+    "population": "online crowd-sourced participants and intelligence analysts",
+    "setting": "online questionnaire and laboratory task",
+    "statistic": "r[211] = .14, p = .037",
+    "reliability": null,
+    "justification": "The dependent variable for tests of coherence was the number of incoherent responses across the two sets and within arithmetic operation."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "Lipkus, Samsa, and Rimer's (2001) numeracy scale and Berlin Numeracy Test",
+    "population": "online crowd-sourced participants and intelligence analysts",
+    "setting": "self-report survey",
+    "statistic": "r[103] = -.41, p < .001",
+    "reliability": null,
+    "justification": "Numeracy was measured using eight questions from Lipkus, Samsa, and Rimer's (2001) numeracy scale and two questions from the Berlin Numeracy Test (Cokely, Galesic, Schulz, Ghazal, & Garcia-Retamero, 2012)."
+  },
+  {
+    "construct": "verbal reasoning skill",
+    "normalized_construct": null,
+    "measured_by": "Penn Verbal Reasoning Test (PVRT)",
+    "population": "online crowd-sourced participants and intelligence analysts",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The verbal-skills test comprised eight verbalanalogy questions drawn from the 29-item Penn Verbal Reasoning Test (PVRT) (Bilker et al., 2014)."
+  },
+  {
+    "construct": "actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "8-item AOT scale",
+    "population": "online crowd-sourced participants and intelligence analysts",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we used the eight-item AOT scale used in Baron et al. (2015)."
+  },
+  {
+    "construct": "computational strategy use",
+    "normalized_construct": null,
+    "measured_by": "self-report question",
+    "population": "online crowd-sourced participants and intelligence analysts",
+    "setting": "self-report survey",
+    "statistic": "t(341) = −5.02, p < .001, Hedges' g = −0.55",
+    "reliability": null,
+    "justification": "A novel feature of Experiment 3 was the inclusion of a question asking participants whether they used mental calculation or rough estimation to answer the averaging question."
+  },
+  {
+    "construct": "intra-individual reliability of verbal-to-numeric translation",
+    "normalized_construct": null,
+    "measured_by": "mean absolute distance (MAD)",
+    "population": "online crowd-sourced participants and intelligence analysts",
+    "setting": "online questionnaire",
+    "statistic": "M = 0.14, SD = 0.17, one-sample t(107) = 8.52, p < .001, Cohen's d = 0.82",
+    "reliability": null,
+    "justification": "The mean absolute distance (MAD) between the best numeric-probability equivalents of these terms (with MAD further averaged across the two terms) served as a measure of intra-individual reliability."
+  }
+]

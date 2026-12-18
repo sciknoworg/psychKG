@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Participation Motivation",
+    "normalized_construct": null,
+    "measured_by": "Participation Motivation scale",
+    "population": "74 unique participants",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the motives for participating in ice-fishing competitions, we administered a survey adapted from (74) designed to assess motives for participation in recreational angling competitions on six distinct dimensions (Being with Similar People, Skill Development, Autonomy, Independence, Observing other People, Social Recognition and Fitness, Nature Experience, Challenge, Exploration, Catch/Consumption, Trophy)."
+  },
+  {
+    "construct": "Leisure Motivation",
+    "normalized_construct": null,
+    "measured_by": "Leisure Motivation scale",
+    "population": "74 unique participants",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we adapted surveys from(74,75) assessing the reasons why individuals engage in a fishing-related leisure activity on six dimensions (Fitness, Nature Experience, Challenge, Exploration, Catch/Consumption, Trophy) and from(76) to measure how involved individuals are in a particular leisure activity in general on five dimensions (Social Bonding, Identity Affirmation, Attraction, Centrality, Identity Expression)."
+  },
+  {
+    "construct": "Involvement in a leisure activity",
+    "normalized_construct": null,
+    "measured_by": "Involvement scale",
+    "population": "74 unique participants",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we adapted surveys from(74,75) assessing the reasons why individuals engage in a fishing-related leisure activity on six dimensions (Fitness, Nature Experience, Challenge, Exploration, Catch/Consumption, Trophy) and from(76) to measure how involved individuals are in a particular leisure activity in general on five dimensions (Social Bonding, Identity Affirmation, Attraction, Centrality, Identity Expression)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task",
+    "population": "33 SSD and 28 non-SSD individuals",
+    "setting": "explicit risk-taking task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision-making under risk was assessed with the \"hot\" version of the Columbia Card Task (Figner et al., 2009)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "WAIS-IV digit span task",
+    "population": "33 SSD and 28 non-SSD individuals",
+    "setting": "digit span task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed working memory with the WAIS-IV digit span task (backwards and sequencing scores) (Wechsler, 2008);"
+  },
+  {
+    "construct": "social functioning",
+    "normalized_construct": null,
+    "measured_by": "Global Functioning Scales Social and Role Scale",
+    "population": "33 SSD and 28 non-SSD individuals",
+    "setting": "experimenter-rated, semi-structured interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Global Functioning Scales Social and Role Scale is a brief, experimenter-rated, semi-structured interview which measures the quantity and quality of peer relationships, and performance in school, work, or as a homemaker."
+  },
+  {
+    "construct": "role functioning",
+    "normalized_construct": null,
+    "measured_by": "Global Functioning Scales Social and Role Scale",
+    "population": "33 SSD and 28 non-SSD individuals",
+    "setting": "experimenter-rated, semi-structured interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Global Functioning Scales Social and Role Scale is a brief, experimenter-rated, semi-structured interview which measures the quantity and quality of peer relationships, and performance in school, work, or as a homemaker."
+  },
+  {
+    "construct": "symptoms",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Syndrome Scale (PANSS)",
+    "population": "SSD participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Positive and Negative Syndrome Scale , each item was scored on a scale of 1 to 7, with higher scores representing increased symptom severity."
+  }
+]

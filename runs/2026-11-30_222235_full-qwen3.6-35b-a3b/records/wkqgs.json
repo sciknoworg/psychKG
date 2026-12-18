@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence judgments",
+    "normalized_construct": null,
+    "measured_by": "confidence scale ranging from 50% to 100%",
+    "population": "undergraduate students and medical professionals",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to making a choice on each trial, participants were also instructed to report how confident they were that they selected the correct response on a scale ranging from 50% (guessing) to 100% (certain correct)."
+  },
+  {
+    "construct": "classification decisions",
+    "normalized_construct": null,
+    "measured_by": "medical image classification task",
+    "population": "undergraduate students and medical professionals",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants made classification decisions (cancerous versus non-cancerous) and confidence judgments on a series of cell images, viewing and classifying each image twice."
+  }
+]

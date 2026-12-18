@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "mind wandering",
+    "normalized_construct": null,
+    "measured_by": "self-report",
+    "population": "participants in the go-nogo task",
+    "setting": "during the task",
+    "statistic": "r = .60, BF 10 = 8.9",
+    "reliability": null,
+    "justification": "Converging evidence is provided by the finding that participants with more variable timing processes tended to self-report greater rates of mind wandering during the task (r = .60, BF 10 = 8.9)."
+  },
+  {
+    "construct": "temporal interval production",
+    "normalized_construct": null,
+    "measured_by": "interval production task",
+    "population": "64 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed 200 trials of an interval production task. A trial in this task involved pressing a button to indicate the onset of an interval and pressing it again when the participant believed the required interval had ended."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "17 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Wagenmakers et al. (2008), Experiment 1, tested 17 participants in a lexical decision task. Each participant made decisions about words of high, low or very low frequency, and pronouncable non-words; throughout we denote these stimulus conditions HF, LF, VLF and NW, respectively."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "perceptual random-dot-motion task",
+    "population": "19 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Forstmann et al. (2008) tested 19 participants on a perceptual random-dot-motion task. A random-dot-motion decision is based on a cloud of dynamically moving dots, of which a certain percentage move coherently to the left or right of the display, with the remaining dots moving randomly."
+  },
+  {
+    "construct": "go-nogo responding",
+    "normalized_construct": null,
+    "measured_by": "Sustained Attention to Response Task",
+    "population": "19 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task involved recognition of single digits with a go vs. nogo response rule: withhold a response if a 3 is shown, and press a button when any other digit is shown (1-2, 4-9)."
+  },
+  {
+    "construct": "choice performance",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "31 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task involved judging which of two circles 'flashed' more often, where a flash refers to displaying a circle and then quickly removing it."
+  }
+]

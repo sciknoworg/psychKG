@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "initiative apathy",
+    "normalized_construct": null,
+    "measured_by": "Dimensional Apathy Scale (DAS)",
+    "population": "healthy young people",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "subjects completed the three subscores of the Dimensional Apathy Scale (DAS) (Radakovic & Abrahams, 2014). The DAS is a 24-item scale assessing the severity of executive, emotional, and initiative apathy."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory II (BDI-II)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "subjects with mild or severe depressive symptoms as determined by the Beck Depression Inventory II (BDI-II; score ≥16) were excluded (Beck et al., 1996)."
+  },
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-Esteem Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "(Rosenberg, 1965); TEPS: Temporal Experience of Pleasure Scale (Gard et al., 2006); digit span task from the WAIS-III (Wechsler, 1997)"
+  },
+  {
+    "construct": "anticipatory pleasure",
+    "normalized_construct": null,
+    "measured_by": "Temporal Experience of Pleasure Scale (TEPS)",
+    "population": null,
+    "setting": null,
+    "statistic": "r=.20, p<.05",
+    "reliability": null,
+    "justification": "TEPS: Temporal Experience of Pleasure Scale (Gard et al., 2006)"
+  },
+  {
+    "construct": "consummatory pleasure",
+    "normalized_construct": null,
+    "measured_by": "Temporal Experience of Pleasure Scale (TEPS)",
+    "population": null,
+    "setting": null,
+    "statistic": "r=.44, p<.05",
+    "reliability": null,
+    "justification": "TEPS: Temporal Experience of Pleasure Scale (Gard et al., 2006)"
+  },
+  {
+    "construct": "digit span",
+    "normalized_construct": null,
+    "measured_by": "digit span task from the WAIS-III",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "digit span task from the WAIS-III (Wechsler, 1997)"
+  }
+]

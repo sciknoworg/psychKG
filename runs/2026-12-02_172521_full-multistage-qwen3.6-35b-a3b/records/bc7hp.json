@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "foraging behaviour",
+    "normalized_construct": null,
+    "measured_by": "Milkman task",
+    "population": "young and older adults",
+    "setting": "online foraging task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The tasks examined foraging behaviour (milkman task), basic processing speed (choice reaction time task), and executive function or planning abilities (Tower of London task)."
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale (AES)",
+    "population": "young and older adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, Apathy Evaluation Scale (AES) (Marin et al., 1991) was used to examine individual differences in apathy symptoms."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ-9)",
+    "population": "young and older adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, depressive symptoms were assessed using the nine-item Patient Health Questionnaire (PHQ-9) (Kroenke et al., 2001)."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Choice reaction time task",
+    "population": "young and older adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The tasks examined foraging behaviour (milkman task), basic processing speed (choice reaction time task), and executive function or planning abilities (Tower of London task)."
+  },
+  {
+    "construct": "planning ability",
+    "normalized_construct": null,
+    "measured_by": "Tower of London task",
+    "population": "young and older adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The tasks examined foraging behaviour (milkman task), basic processing speed (choice reaction time task), and executive function or planning abilities (Tower of London task)."
+  },
+  {
+    "construct": "executive function",
+    "normalized_construct": null,
+    "measured_by": "Tower of London task",
+    "population": "young and older adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The tasks examined foraging behaviour (milkman task), basic processing speed (choice reaction time task), and executive function or planning abilities (Tower of London task)."
+  }
+]

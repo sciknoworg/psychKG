@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "price expectations",
+    "normalized_construct": null,
+    "measured_by": "sliding scale centered at the current price",
+    "population": "American participants from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ratings were made on a sliding scale centered at the current price, and ranging from 50% less than the current price (e.g., $28 for RWQ) up to 50% more than the current price ($84 for RWQ)."
+  },
+  {
+    "construct": "portfolio allocation choices",
+    "normalized_construct": null,
+    "measured_by": "scale from 0% to 100%",
+    "population": "American participants from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These ratings were made on a scale from 0% to 100%."
+  },
+  {
+    "construct": "emotions",
+    "normalized_construct": null,
+    "measured_by": "list of 20 avoidance emotions and 20 approach emotions",
+    "population": "American participants from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then checked items from a list of 20 avoidance emotions (e.g., \"distrustful,\" \"threatened,\" \"worried\") and 20 approach emotions (e.g., \"confident\", \"passionate,\" \"satisfied\"), which were listed in a new random order for each item."
+  },
+  {
+    "construct": "financial expertise",
+    "normalized_construct": null,
+    "measured_by": "objective questions about financial assets, finance courses, and college major",
+    "population": "American participants from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These included objective questions about financial assets, courses, and major, and self-reported measures of financial knowledge, from 0 (\"Very little knowledge\") to 10 (\"Extensive knowledge\"), and investment experience, from 0 (\"Very little experience\") to 10 (\"Extensive experience\")."
+  },
+  {
+    "construct": "financial expertise",
+    "normalized_construct": null,
+    "measured_by": "self-reported judgments of financial knowledge and financial experience",
+    "population": "American participants from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These included objective questions about financial assets, courses, and major, and self-reported measures of financial knowledge, from 0 (\"Very little knowledge\") to 10 (\"Extensive knowledge\"), and investment experience, from 0 (\"Very little experience\") to 10 (\"Extensive experience\")."
+  }
+]

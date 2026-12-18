@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "subjects based in the United States",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured aversion to loss, risk, and ambiguity using a simple gambling task, where subjects chose been options involving varying levels of these three variables (Figure 1, see Methods for a full description) with the aim of collecting points."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "subjects based in the United States",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured aversion to loss, risk, and ambiguity using a simple gambling task, where subjects chose been options involving varying levels of these three variables (Figure 1, see Methods for a full description) with the aim of collecting points."
+  },
+  {
+    "construct": "ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "subjects based in the United States",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured aversion to loss, risk, and ambiguity using a simple gambling task, where subjects chose been options involving varying levels of these three variables (Figure 1, see Methods for a full description) with the aim of collecting points."
+  },
+  {
+    "construct": "general anxiety",
+    "normalized_construct": null,
+    "measured_by": "questionnaire battery",
+    "population": "subjects based in the United States",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects completed a battery of questions regarding perceived threat from the virus, virus-related anxiety, general anxiety, and engagement in protective behaviors, alongside various other items regarding responses to the pandemic."
+  },
+  {
+    "construct": "virus-related anxiety",
+    "normalized_construct": null,
+    "measured_by": "questionnaire battery",
+    "population": "subjects based in the United States",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects completed a battery of questions regarding perceived threat from the virus, virus-related anxiety, general anxiety, and engagement in protective behaviors, alongside various other items regarding responses to the pandemic."
+  },
+  {
+    "construct": "perceived infection likelihood",
+    "normalized_construct": null,
+    "measured_by": "questionnaire battery",
+    "population": "subjects based in the United States",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we used 24 items relating to individual perceived infection likelihood and severity, alongside measures of virus-related anxiety and engagement in protective behaviors."
+  },
+  {
+    "construct": "perceived infection severity",
+    "normalized_construct": null,
+    "measured_by": "questionnaire battery",
+    "population": "subjects based in the United States",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we used 24 items relating to individual perceived infection likelihood and severity, alongside measures of virus-related anxiety and engagement in protective behaviors."
+  },
+  {
+    "construct": "engagement in protective behaviors",
+    "normalized_construct": null,
+    "measured_by": "questionnaire battery",
+    "population": "subjects based in the United States",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects completed a battery of questions regarding perceived threat from the virus, virus-related anxiety, general anxiety, and engagement in protective behaviors, alongside various other items regarding responses to the pandemic."
+  },
+  {
+    "construct": "general anxiety",
+    "normalized_construct": null,
+    "measured_by": "Overall Anxiety Severity and Impairment Scale (OASIS)",
+    "population": "subjects based in the United States",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects completed a battery of questionnaires designed to measure attitudes towards the COVID-19 pandemic in addition to general anxiety in the past week, which was measured using the Overall Anxiety Severity and Impairment Scale (OASIS)."
+  }
+]

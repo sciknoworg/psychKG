@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 70.0
+    },
+    "record": {
+      "construct": "Medication adherence",
+      "normalized_construct": null,
+      "measured_by": "Medication Adherence Self-Efficacy Scale",
+      "population": "patients with essential hypertension",
+      "setting": null,
+      "statistic": null,
+      "reliability": "Cronbach's alpha of 0.93",
+      "justification": "Medication Adherence Self-Efficacy Scale (Ogedegbe et al, 2003) for measuring the patients' adherence to antihypertensive pharmacotherapy. This scale consists of 26 items representing various life situations and is rated on a 1-3 scale."
+    }
+  }
+]

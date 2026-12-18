@@ -1,0 +1,78 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.6
+    },
+    "record": {
+      "construct": "Information accuracy",
+      "normalized_construct": null,
+      "measured_by": "100-point sliders",
+      "population": "intelligence analysts and non-experts",
+      "setting": "Qualtrics survey link",
+      "statistic": null,
+      "reliability": null,
+      "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50: 2. Accuracy: \"How likely is a piece of information with this combination of reliability and credibility ratings to be accurate?\" [0 = Extremely unlikely, 100 = Extremely likely]"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.7
+    },
+    "record": {
+      "construct": "Information informativeness",
+      "normalized_construct": null,
+      "measured_by": "100-point sliders",
+      "population": "intelligence analysts and non-experts",
+      "setting": "Qualtrics survey link",
+      "statistic": null,
+      "reliability": null,
+      "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50: 3. Informativeness: \"How informative would a piece of information with this combination of reliability and credibility ratings be?\" [0 = Not at all informative, 100 = Extremely informative]"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.2
+    },
+    "record": {
+      "construct": "Information trustworthiness",
+      "normalized_construct": null,
+      "measured_by": "100-point sliders",
+      "population": "intelligence analysts and non-experts",
+      "setting": "Qualtrics survey link",
+      "statistic": null,
+      "reliability": null,
+      "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50: 4. Trustworthiness: \"How trustworthy do you think a piece of information with this combination of reliability and credibility ratings would be?\" [0 = Not at all trustworthy, 100 = Extremely trustworthy]"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.4
+    },
+    "record": {
+      "construct": "Information prevalence",
+      "normalized_construct": null,
+      "measured_by": "100-point sliders",
+      "population": "intelligence analysts and non-experts",
+      "setting": "Qualtrics survey link",
+      "statistic": null,
+      "reliability": null,
+      "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50: 5. Prevalence: \"How likely is it to encounter a piece of information with this combination of reliability and credibility ratings?\" [0 = Extremely unlikely, 100 = Extremely likely]"
+    }
+  }
+]

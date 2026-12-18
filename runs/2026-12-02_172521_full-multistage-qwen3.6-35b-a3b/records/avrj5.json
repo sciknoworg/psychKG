@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "reported likelihood of harming",
+    "normalized_construct": null,
+    "measured_by": "continuous Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, they were asked: \"If you were in this situation, how likely would you be to perform the underlined behavior?\" They responded on a continuous Likert scale from 1 (\"very unlikely\") to 7 (\"very likely\")."
+  },
+  {
+    "construct": "moral justification",
+    "normalized_construct": null,
+    "measured_by": "continuous Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, they were asked: \"How morally justified was the underlined behavior?\", on a continuous Likert scale from 1 (\"very unjustified\") to 7 (\"very justified\")."
+  },
+  {
+    "construct": "moral justification",
+    "normalized_construct": null,
+    "measured_by": "observer ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each observer was presented with 18 randomly selected descriptions from the simulations in Expt. 1a, and asked: \"How morally justified did the person believe their imagined behavior was?\" They responded on a Likert scale from 1 (\"totally unjustified\") to 7 (\"totally justified\")."
+  },
+  {
+    "construct": "affect",
+    "normalized_construct": null,
+    "measured_by": "continuous Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "People rated how the story made them feel on a 1-7 scale from \"Very Bad\" to \"Very Good\"."
+  },
+  {
+    "construct": "simulation vividness",
+    "normalized_construct": null,
+    "measured_by": "continuous Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each trial, in addition to the questions from before, we asked: \"How did this scenario make you feel?\", \"Did you imagine yourself performing the behavior (in the way we asked)?\", \"How detailed was the imagined scene in your mind?\", and \"How clear and coherent was the imagined scene in your mind?\". The first question was meant to gauge affect; the second question was meant to check whether people believed themselves to be following instructions (e.g. that they weren't refusing to imagine the harms in a justified way despite our instructions); and the third and fourth questions were meant to gauge the vividness of scene imagery of people's simulations. All questions except the second were on Likert scales from 1-7; the second question was a binary yes/no."
+  }
+]

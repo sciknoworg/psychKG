@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "double responding",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "4 native Dutch speakers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Four native Dutch speakers each completed 10,000 trials of a lexical decision task, where participants were presented with a letter string on each trial and had to identify, via button press, whether or not the letter string was a (Dutch) word (i.e., \"word\" or \"nonword\")."
+  },
+  {
+    "construct": "double responding",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "15 young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fifteen participants each completed two sessions of a random dot motion task (Pilly & Seitz, 2009), where participants were presented with a cloud of moving dots during each trial and had to identify, via button press, whether the cloud of dots was generally moving towards the left or the right of screen."
+  }
+]

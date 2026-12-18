@@ -1,0 +1,202 @@
+[
+  {
+    "construct": "free recall initiation",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We jointly fit RT distributions and serial position functions of free recall initiation with both a racing diffusion model and the linear ballistic accumulator (LBA: Brown & Heathcote, 2008) model in a hierarchical Bayesian framework while factorially varying different assumptions of how primacy and recency are generated."
+  },
+  {
+    "construct": "free recall initiation",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We jointly fit RT distributions and serial position functions of free recall initiation with both a racing diffusion model and the linear ballistic accumulator (LBA: Brown & Heathcote, 2008) model in a hierarchical Bayesian framework while factorially varying different assumptions of how primacy and recency are generated."
+  },
+  {
+    "construct": "response time distributions",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We jointly fit RT distributions and serial position functions of free recall initiation with both a racing diffusion model and the linear ballistic accumulator (LBA: Brown & Heathcote, 2008) model in a hierarchical Bayesian framework while factorially varying different assumptions of how primacy and recency are generated."
+  },
+  {
+    "construct": "response time distributions",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We jointly fit RT distributions and serial position functions of free recall initiation with both a racing diffusion model and the linear ballistic accumulator (LBA: Brown & Heathcote, 2008) model in a hierarchical Bayesian framework while factorially varying different assumptions of how primacy and recency are generated."
+  },
+  {
+    "construct": "serial position functions",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We jointly fit RT distributions and serial position functions of free recall initiation with both a racing diffusion model and the linear ballistic accumulator (LBA: Brown & Heathcote, 2008) model in a hierarchical Bayesian framework while factorially varying different assumptions of how primacy and recency are generated."
+  },
+  {
+    "construct": "serial position functions",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We jointly fit RT distributions and serial position functions of free recall initiation with both a racing diffusion model and the linear ballistic accumulator (LBA: Brown & Heathcote, 2008) model in a hierarchical Bayesian framework while factorially varying different assumptions of how primacy and recency are generated."
+  },
+  {
+    "construct": "probability of first recall",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We jointly fit RT distributions and serial position functions of free recall initiation with both a racing diffusion model and the linear ballistic accumulator (LBA: Brown & Heathcote, 2008) model in a hierarchical Bayesian framework while factorially varying different assumptions of how primacy and recency are generated."
+  },
+  {
+    "construct": "probability of first recall",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We jointly fit RT distributions and serial position functions of free recall initiation with both a racing diffusion model and the linear ballistic accumulator (LBA: Brown & Heathcote, 2008) model in a hierarchical Bayesian framework while factorially varying different assumptions of how primacy and recency are generated."
+  },
+  {
+    "construct": "memory strength",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this work, we factorially manipulated each of the components relevant to these questions (primacy: strength vs. rehearsal vs. reinstatement, recency: power vs. exponential, accumulation onset: anticipatory vs. cued) in a large scale model selection procedure across multiple datasets within two dominant evidence accumulation models."
+  },
+  {
+    "construct": "memory strength",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this work, we factorially manipulated each of the components relevant to these questions (primacy: strength vs. rehearsal vs. reinstatement, recency: power vs. exponential, accumulation onset: anticipatory vs. cued) in a large scale model selection procedure across multiple datasets within two dominant evidence accumulation models."
+  },
+  {
+    "construct": "nondecision time",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the factorial manipulation of the recency and primacy factors, we also tested two different assumptions about the non-decision time parameter t 0 that is added to the RTs."
+  },
+  {
+    "construct": "nondecision time",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the factorial manipulation of the recency and primacy factors, we also tested two different assumptions about the non-decision time parameter t 0 that is added to the RTs."
+  },
+  {
+    "construct": "primacy effects",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Empirical investigations have found that the first response in a participant's free recall sequence shows the same qualitative trends as their performance across the entire sequence, namely an advantage for the early list items (the primacy effect) and a stronger advantage for the end-of-list items (recency effect: Howard & Kahana, 1999;Laming, 1999)."
+  },
+  {
+    "construct": "recency effects",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Empirical investigations have found that the first response in a participant's free recall sequence shows the same qualitative trends as their performance across the entire sequence, namely an advantage for the early list items (the primacy effect) and a stronger advantage for the end-of-list items (recency effect: Howard & Kahana, 1999;Laming, 1999)."
+  },
+  {
+    "construct": "primacy effects",
+    "normalized_construct": null,
+    "measured_by": "immediate free recall",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they compared immediate free recall (IFR), delayed free recall (DFR), and continual distractor free recall (CDFR). The patterns of recency and primacy, namely weak primacy, strong recency in IFR and CDFR and attenuated recency DFR, were evident in both levels of overall recall and first recalls in the data of Howard and Kahana (1999)."
+  },
+  {
+    "construct": "recency effects",
+    "normalized_construct": null,
+    "measured_by": "immediate free recall",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they compared immediate free recall (IFR), delayed free recall (DFR), and continual distractor free recall (CDFR). The patterns of recency and primacy, namely weak primacy, strong recency in IFR and CDFR and attenuated recency DFR, were evident in both levels of overall recall and first recalls in the data of Howard and Kahana (1999)."
+  },
+  {
+    "construct": "primacy effects",
+    "normalized_construct": null,
+    "measured_by": "delayed free recall",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they compared immediate free recall (IFR), delayed free recall (DFR), and continual distractor free recall (CDFR). The patterns of recency and primacy, namely weak primacy, strong recency in IFR and CDFR and attenuated recency DFR, were evident in both levels of overall recall and first recalls in the data of Howard and Kahana (1999)."
+  },
+  {
+    "construct": "recency effects",
+    "normalized_construct": null,
+    "measured_by": "delayed free recall",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they compared immediate free recall (IFR), delayed free recall (DFR), and continual distractor free recall (CDFR). The patterns of recency and primacy, namely weak primacy, strong recency in IFR and CDFR and attenuated recency DFR, were evident in both levels of overall recall and first recalls in the data of Howard and Kahana (1999)."
+  },
+  {
+    "construct": "primacy effects",
+    "normalized_construct": null,
+    "measured_by": "continual distractor free recall",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they compared immediate free recall (IFR), delayed free recall (DFR), and continual distractor free recall (CDFR). The patterns of recency and primacy, namely weak primacy, strong recency in IFR and CDFR and attenuated recency DFR, were evident in both levels of overall recall and first recalls in the data of Howard and Kahana (1999)."
+  },
+  {
+    "construct": "recency effects",
+    "normalized_construct": null,
+    "measured_by": "continual distractor free recall",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they compared immediate free recall (IFR), delayed free recall (DFR), and continual distractor free recall (CDFR). The patterns of recency and primacy, namely weak primacy, strong recency in IFR and CDFR and attenuated recency DFR, were evident in both levels of overall recall and first recalls in the data of Howard and Kahana (1999)."
+  }
+]

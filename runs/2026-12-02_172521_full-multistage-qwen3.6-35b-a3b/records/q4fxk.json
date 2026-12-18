@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "facial trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness rating slider",
+    "population": "Dutch undergraduate psychology students",
+    "setting": "online questionnaire",
+    "statistic": "M = 51.10 out of 100, SD = 11.78",
+    "reliability": null,
+    "justification": "Following this, participants in the face condition saw each face one more time and were asked to rate how trustworthy the person in the photo is. Again, they could drag a slider along a scale ranging from 0 (not trustworthy at all) to 100 (extremely trustworthy)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence slider",
+    "population": "Dutch undergraduate psychology students",
+    "setting": "lab task",
+    "statistic": "M = 58.45, SD = 18.85",
+    "reliability": null,
+    "justification": "Participants made their one-shot trust decision and indicated their confidence in having made the right decisions by dragging a slider along a scale ranging from 0 (not at all confident) to 100 (extremely confident)."
+  },
+  {
+    "construct": "expectations of reciprocity",
+    "normalized_construct": null,
+    "measured_by": "expectations of reciprocity slider",
+    "population": "134 students from Tilburg university",
+    "setting": "online questionnaire",
+    "statistic": "M = 43.23, SD = 16.49",
+    "reliability": null,
+    "justification": "After making decisions in the 24 trust games, participants were shown each trust game again and they were asked to state their expectations of reciprocity. Specifically, we asked: How likely is it that Player 2 will choose RIGHT [reciprocation]? They could drag a slider along a scale ranging from 0 (Player 2 will definitely choose LEFT [betrayal]) to 100 (Player 2 will definitely choose RIGHT [reciprocation])."
+  },
+  {
+    "construct": "trust decisions",
+    "normalized_construct": null,
+    "measured_by": "trust game",
+    "population": "1,675 participants",
+    "setting": "online questionnaire",
+    "statistic": "39.71%",
+    "reliability": null,
+    "justification": "Researchers employ simplified interactions, such as the trust game (Figure 1), to capture the essential structure of this dilemma (Berg, Dickhaut, & McCabe, 1995)."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "response time",
+    "population": "134 students from Tilburg university",
+    "setting": "online questionnaire",
+    "statistic": "M = 5.53 seconds, SD = 6.69",
+    "reliability": null,
+    "justification": "In Study 2 and Study 3a-c, we measured response times as a proxy for the cognitive effort needed to make a decision (Bettman et al., 1990)."
+  }
+]

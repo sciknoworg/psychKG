@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "state motivation",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index",
+    "population": "129 healthy adults from the general population",
+    "setting": "smartphone-based ecological momentary assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "State motivation was the sum score of four motivation items ( Figure 1A), derived from Apathy Motivation Index (Ang et al., 2017) and validated in a prior independent sample (Supplementary Material)."
+  },
+  {
+    "construct": "trait apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale",
+    "population": "129 healthy adults from the general population",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "trait apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index",
+    "population": "129 healthy adults from the general population",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Five-Factor Model Rating Form",
+    "population": "129 healthy adults from the general population",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "Five-Factor Model Rating Form",
+    "population": "129 healthy adults from the general population",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "trait impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale",
+    "population": "129 healthy adults from the general population",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "trait depression-anxiety",
+    "normalized_construct": null,
+    "measured_by": "Depression-Anxiety-Stress-21",
+    "population": "129 healthy adults from the general population",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "fatigue",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Fatigue Inventory",
+    "population": "129 healthy adults from the general population",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "willingness to exert effort for reward",
+    "normalized_construct": null,
+    "measured_by": "Effort-based choice task",
+    "population": "129 healthy adults from the general population",
+    "setting": "smartphone-based ecological momentary assessment",
+    "statistic": "βState=1.39, 95% CI [0.53, 2.26], p=0.002",
+    "reliability": "mean ICCP(choice)=0.78±0.02, 95% CI [0.74, 0.82]",
+    "justification": "We summarised effort-based choices on a given day as the mean difference in effort between the chosen and unchosen options (%). This measure captures willingness to exert effort for reward at that time (amalgamates preference for reward and effort into a single choice measure)."
+  },
+  {
+    "construct": "response vigour",
+    "normalized_construct": null,
+    "measured_by": "Effort-based choice task",
+    "population": "129 healthy adults from the general population",
+    "setting": "smartphone-based ecological momentary assessment",
+    "statistic": "β=1.04, 95% CI [0.69, 1.39], p<0.001",
+    "reliability": "mean ICCeffort=0.85±0.01, 95% CI [0.83, 0.87]",
+    "justification": "Response vigour was captured as the speed of button pressing. Specifically, the task measured the time lag between button presses (ms, where greater lag=reduced effort). For each trial, we took the mean lag between button presses and inverted this positively such that higher values represent greater vigour (vigour = max(mean(press lag))mean(press lag))."
+  }
+]

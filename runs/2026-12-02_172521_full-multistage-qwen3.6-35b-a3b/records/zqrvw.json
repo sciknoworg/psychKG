@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "preference judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed 5 blocks of 21 trials of a preference judgment task. Participants were instructed to choose the preferred one from the two presented shapes."
+  },
+  {
+    "construct": "subjective preference",
+    "normalized_construct": null,
+    "measured_by": "subjective preference rating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to examine the consistency of preference judgment and subjective rating, the participants conducted the subjective preference rating task after the preference judgment task."
+  },
+  {
+    "construct": "subjective preference",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the rating task, participants were instructed to evaluate their subjective preference for each of the 15 novel contour shapes, rated on a 5-point scale (1 = extremely dislike, 5 = extremely like)."
+  },
+  {
+    "construct": "subjective preference",
+    "normalized_construct": null,
+    "measured_by": "Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The data of the preference ratings of the Likert scale were not used in the computational model analysis."
+  }
+]

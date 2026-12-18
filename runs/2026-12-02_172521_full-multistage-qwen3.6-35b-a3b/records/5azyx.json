@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "value-based choice",
+    "normalized_construct": null,
+    "measured_by": "binary lottery-choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a set of empirical data from a binary lottery-choice task experiment in which participants had to complete the aDDM."
+  },
+  {
+    "construct": "value-based choice",
+    "normalized_construct": null,
+    "measured_by": "certainty equivalence (CE) elicitation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the second phase of the experiment, the participants performed a certainty equivalence (CE) elicitation task in which they were shown all the 70 gambles that they encountered during the choice task."
+  },
+  {
+    "construct": "value-based choice",
+    "normalized_construct": null,
+    "measured_by": "binary food-choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the piecewise constant averaging method for the stDDM, we used real data from a binary food-choice task experiment in which participants had to complete 50 decision trials between food items."
+  },
+  {
+    "construct": "value-based choice",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the rating phase participants rated 180 food items for healthiness and tastiness on a continuous scale with the anchors -5 (bad) to 5 (good)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subject's gazes were recorded at 500 Hz with an EyeLink-1000 (http://www.sr-research.com/) eye tracker."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "social distance",
+    "normalized_construct": null,
+    "measured_by": "image size (screen environment)",
+    "population": "university students from Brazil and Mozambique",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "posterior mean of McDonald's w = 0.809",
+    "justification": "Two classes of measures of social distance were registered, one obtained in the screen environment and one in the virtual environment. In the former, the images were presented using a projector, on a screen placed approximately 280 centimeters away from the participant, who could increase or reduce the image size using a joystick, to the size they considered more comfortable for decision-making. The image size was registered and used as one of the measures of social distance."
+  },
+  {
+    "construct": "social distance",
+    "normalized_construct": null,
+    "measured_by": "distance from screen (virtual reality environment)",
+    "population": "university students from Brazil and Mozambique",
+    "setting": "virtual reality environment",
+    "statistic": null,
+    "reliability": "posterior mean of McDonald's w = 0.881",
+    "justification": "By using the joystick, the participant could bring the screen closer or farther from themselves until they reached the distance they found more comfortable to judge the attractiveness of the face. The distance, measured in VR units (one unit = 1 meter) between the position of the participant and the screen, was registered and defined as the second measure of social distance."
+  },
+  {
+    "construct": "attractiveness",
+    "normalized_construct": null,
+    "measured_by": "continuous visual scale (0-10)",
+    "population": "university students from Brazil and Mozambique",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "posterior mean of McDonald's w = 0.780",
+    "justification": "The measure of the attractiveness of the images was based on a score from 0 to 10, related to how attractive the participant found the image being evaluated. Although the participant received the feedback of the attributed score during the evaluation, for data registry, a continuous visual scale was used, which made it possible to register the intermediate values of the scale."
+  },
+  {
+    "construct": "perception of discriminating/being discriminated against",
+    "normalized_construct": null,
+    "measured_by": "Scale of perception of discriminating/being discriminated against",
+    "population": "university students from Brazil and Mozambique",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present study, we introduced a new measure of discrimination that refers to the degree to which the participant perceives having discriminated or being discriminated against by White and Black people."
+  },
+  {
+    "construct": "motivation for the control of prejudice",
+    "normalized_construct": null,
+    "measured_by": "Scale of motivation for the control of prejudice",
+    "population": "university students from Brazil and Mozambique",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present research, two dimensions of the scale for the control of prejudice were used, one of internal motivation and one of external motivation."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Attitudes toward energy efficiency services",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale (-3 to +3)",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "mean = 2.1, SD = 1.2",
+    "reliability": null,
+    "justification": "Respondent attitudes were measured with respect to a number of services that could help make it easier for them to invest in energy efficient lighting systems. Consistent with the normative analysis, but contrasting with the interviews, uncertainty played a critical role in their decision-making. Respondents were asked the following question: 'Suppose the following services could be provided to help you improve the energy use of your building's lighting systems. Tell us what you think about each of them using a rating from −3 to +3 described in the scale below.'"
+  },
+  {
+    "construct": "Capital constraints",
+    "normalized_construct": null,
+    "measured_by": "Survey questions on cost estimation and out-of-pocket payment ability",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "87 (79%) indicated they could pay for the lighting improvements out of pocket, while 22 said they could not",
+    "reliability": null,
+    "justification": "Specifically, respondents were asked: 1. 'How much do you think it would cost to buy and install new linear fluorescent lamps, ballasts, and fixtures in your entire building?' 2. 'Could you pay for that without getting external financing?'"
+  },
+  {
+    "construct": "Risk-free discount rate",
+    "normalized_construct": null,
+    "measured_by": "Survey question on minimum annual interest rate to lend money",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "Respondents' δ * ranged from 0% to 15% (median = 5%, mean = 5.3%, SD = 2.8%).",
+    "reliability": null,
+    "justification": "This was explored with the following question: 'Suppose you could lend that same amount of money to a commercial bank. The bank would pay you back in monthly installments, plus interest. What is the minimum annual interest rate you would have to be paid to lend this money? Assume the bank will definitely pay you back (there is no risk).'"
+  },
+  {
+    "construct": "Willingness to pay interest on a loan",
+    "normalized_construct": null,
+    "measured_by": "Survey question on maximum annual interest rate willing to pay",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "There were 82 responses to this question with respondents giving a range of maximum borrowing interest rates from 0% to 10% (median = 4%, mean = 3.63%, SD = 1.8%).",
+    "reliability": null,
+    "justification": "To capture the characteristics of energy efficiency that might account for this discrepancy, we asked respondents about their willingness to pay interest on a loan for energy efficiency: 'If you were to take out a loan from a commercial bank to finance this, what is the maximum annual interest rate that you would be willing to pay?'"
+  },
+  {
+    "construct": "Debt aversion",
+    "normalized_construct": null,
+    "measured_by": "Survey question on preference for full cost up front vs even payments over several years at 0% interest",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "Full cost up front [ 35 115 ] • Even payments over several years [ 80 115 ]",
+    "reliability": null,
+    "justification": "Here some explanation is provided of the other issues that respondents considered and the non-response pattern, using a question that was designed to explore an extreme aversion to debt, in that choosing to pay the full cost up front implies the complete rejection of the use of debt to finance building improvements (and a negative discount rate): 'Imagine that you have enough money to pay the full cost of the lighting improvements up front, but also have the option of making payments evenly divided across a fixed number of years. Assume there is 0% interest on the delayed payments. Which would you prefer? (Full cost up front or even payments over several years).'"
+  },
+  {
+    "construct": "Attitudes toward financing methods",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale (-3 to +3) for financing methods",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "Self-funding mean = 0.95, SD = 2.1",
+    "reliability": null,
+    "justification": "In addition, measures were included to elicit respondent attitudes toward debt that did not assume respondents knew the precise interest rates they would be willing to accept or pay [38,53]. Specifically, respondents were asked to: 'Tell us what you think about using each of the following financing methods to pay for improving the energy use of your building's lighting systems using a rating from −3 to +3 described in the scale below.'"
+  },
+  {
+    "construct": "Split incentives",
+    "normalized_construct": null,
+    "measured_by": "Survey question on whether tenants pay all the electric bills",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "The 58% (= 19/(19 + 14)) of respondents who faced split incentives indicated they would invest in occupancy sensors",
+    "reliability": null,
+    "justification": "A respondent is classified as facing a split incentive if the respondent has tenants that pay all the electric bills, meaning the respondent had no financial incentive to invest in energy efficiency."
+  },
+  {
+    "construct": "Belief in energy performance and tenant retention",
+    "normalized_construct": null,
+    "measured_by": "5-point scale (0 to +4) rating degree to which improving energy performance helps retain tenants",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "mean = 1.6, SD = 1.1",
+    "reliability": null,
+    "justification": "This issue was explored with the following question: 'To what degree would improving a building's energy performance help retain tenants in that building?' The scale was 5 points, with labels 'Not at all' (0), 'Slightly' (+1), 'Moderately' (+2), 'Very' (+3), 'Extremely' (+4)."
+  },
+  {
+    "construct": "Interest in energy efficiency",
+    "normalized_construct": null,
+    "measured_by": "Hypothetical choice tasks for lighting upgrades",
+    "population": "owners of class B and C offices in Pittsburgh",
+    "setting": "survey",
+    "statistic": "67 respondents indicated they would invest in occupancy sensors (57% of respondents)... 76 indicated they would upgrade the linear fluorescents (66% of respondents).",
+    "reliability": null,
+    "justification": "The survey began with two hypothetical choices about energy efficient lighting improvements to respondents' buildings. Lighting was chosen because it accounts for about one-third of energy used in offices, many lighting improvements are cost-effective, and lighting is the most frequent target for energy efficiency improvements [48]. Each choice provided respondents with information about the costs and benefits of a new energy efficient technology (see SI section 2 for calculations), and asked whether they would prefer the new technology or the status quo."
+  }
+]

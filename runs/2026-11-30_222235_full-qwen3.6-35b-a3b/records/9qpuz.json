@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "sequential sampling task",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we designed a sequential sampling task where exploration can be studied and compared in the presence and absence of trade-off with exploitation."
+  },
+  {
+    "construct": "information seeking",
+    "normalized_construct": null,
+    "measured_by": "sequential sampling task",
+    "population": "adult participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These findings outline competing cognitive pressures on information seeking: the repeated sampling of the current option (for hypothesis testing), and the directed sampling of the most uncertain option available (for structure mapping)."
+  }
+]

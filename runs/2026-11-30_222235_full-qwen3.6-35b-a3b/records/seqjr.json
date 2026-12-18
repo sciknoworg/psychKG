@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "advice-taking behavior",
+    "normalized_construct": null,
+    "measured_by": "judge-advisor system (JAS) task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our experimental setup, an individual, referred to as the advisee, is tasked with estimating the number of objects in a jar, as shown in Figure 2. They are then provided with the estimate made by another individual, the advisor, regarding the same jar's contents. This setup mirrors a judge-advisor system (JAS) a widely used framework in decision-making research (Bailey et al., 2022;Himmelstein & Budescu, 2023;Önkal et al., 2017), where a judge initially makes a judgment and then has the chance to revise it after receiving advice."
+  },
+  {
+    "construct": "number estimation ability",
+    "normalized_construct": null,
+    "measured_by": "visual quantity estimation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all three experiments, the primary task is to estimate the number of objects in a jar, a classic task used to study the psychology of number estimation (Bevan et al., 1963) and conformity (Jenness, 1932)."
+  },
+  {
+    "construct": "view preference",
+    "normalized_construct": null,
+    "measured_by": "view preference task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, participants were tasked with predicting which of two views of the same jar would lead to the most accurate estimate."
+  },
+  {
+    "construct": "weight of advice",
+    "normalized_construct": null,
+    "measured_by": "Weight of Advice (WoA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Weight of Advice (WoA) is measured by how much the advisee's estimate shifts towards the advice given, proportionally to the difference between their original belief and the advice (Bailey et al., 2022;Himmelstein, 2022;Hogarth & Einhorn, 1992;Soll & Larrick, 2009)."
+  },
+  {
+    "construct": "advice utilization decisions",
+    "normalized_construct": null,
+    "measured_by": "adopt, revise, and decline categorization",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line with this framework, we categorized the participants' final estimates in our experiment into three distinct actions: adopting, declining, or revising the advice received during each trial."
+  },
+  {
+    "construct": "estimation accuracy",
+    "normalized_construct": null,
+    "measured_by": "Mean Absolute Error (MAE)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To evaluate participants' estimation error for different images, we computed the Mean Absolute Error (MAE) for each viewing angle and shape combination."
+  }
+]

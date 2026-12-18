@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision-making time",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students at the University of Alberta",
+    "setting": null,
+    "statistic": "p < .001",
+    "reliability": null,
+    "justification": "Stimulus presentation and response recording were coordinated through Presentation 23.0 (build 10.27.21; Neurobehavioral Systems Inc., Albany, CA, USA). Participants completed 480 trials of a novel game Dice Dual (based on Hayes, 1975), divided into 3 conditions defined by fixed win rate (25% [win < lose], 50% [win = lose], 75% [win > lose]; 160 trials each)."
+  },
+  {
+    "construct": "decision-making time",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors",
+    "population": "undergraduate students at the University of Alberta",
+    "setting": null,
+    "statistic": "p = .004",
+    "reliability": null,
+    "justification": "Participants completed 2 counterbalanced blocks of RPS each containing 66 trials, as part of a larger study examining the relationship between decision-making heuristics during RPS and multiple-choice question completion (to be reported elsewhere)."
+  }
+]

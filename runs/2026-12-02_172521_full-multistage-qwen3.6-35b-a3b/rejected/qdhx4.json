@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.3
+    },
+    "record": {
+      "construct": "risk sensitivity",
+      "normalized_construct": null,
+      "measured_by": "Domain-Specific Risk-Taking Scale (DOSPERT)",
+      "population": "563 participants recruited through Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": "M = -0.24, SD=0.31",
+      "reliability": null,
+      "justification": "To obtain a valid measure of risk attitudes in ecologically-valid settings, we administered an online version of the DOSPERT questionnaire (Weber et al., 2002;Blais et al., 2006)."
+    }
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "segments",
+      "score": 86.4
+    },
+    "record": {
+      "construct": "state mindfulness",
+      "normalized_construct": null,
+      "measured_by": "manipulation check questions",
+      "population": "mTurk participants",
+      "setting": "online survey",
+      "statistic": "t(195) = 1.5, p = 0.13",
+      "reliability": null,
+      "justification": "Next, participants completed the mindfulness manipulation check based on the questions from Hafenbrack, Kinias and Barsade (2014), with the instructions \"At this moment, please indicate the extent to which you are …\" and four items 1) focused on your breathing, 2) focused on the physical sensations of breathing, 3) in touch with your body, and 4) absorbed in the present moment, rated on a five point scale (1 = very slightly or not at all to 5 = extremely)."
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "preference for costly cooperation",
+    "normalized_construct": null,
+    "measured_by": "virtual box-clearing task",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": "M = 0.56, SD = 0.23",
+    "reliability": null,
+    "justification": "Our primary outcome variable was the proportion of trials in the choice task mode where the Decision-makers selected to perform the task with the Helper (i.e., to perform a joint rather than solo action)."
+  },
+  {
+    "construct": "decision-making process",
+    "normalized_construct": null,
+    "measured_by": "open-ended questionnaire",
+    "population": "undergraduate and graduate students",
+    "setting": "survey form on a laptop",
+    "statistic": "n = 258",
+    "reliability": "Cohen's κ of .88",
+    "justification": "After participants completed all experimental trials, the Decision-makers were asked a series of open-ended questions regarding their decision-making processes."
+  }
+]

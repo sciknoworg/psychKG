@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Multiple Object Tracking (MOT) task",
+    "population": "Royal Australian Air Force personnel and undergraduate students",
+    "setting": "computer-based task (online and laboratory)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our study used a multiple object tracking task where student participants and a highly skilled military group were compared on their ability to track several items at once. Using a mathematical model of decision making (the linear ballistic accumulator), we show the underpinnings of how two groups differ in performance."
+  },
+  {
+    "construct": "speed and caution",
+    "normalized_construct": null,
+    "measured_by": "Multiple Object Tracking (MOT) task",
+    "population": "Royal Australian Air Force personnel and undergraduate students",
+    "setting": "computer-based task (online and laboratory)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Factors such as the total number of objects an individual can track, tracking ability and decision caution may vary between individuals, impacting results in obscure ways."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Multiple Object Tracking (MOT) task",
+    "population": "Royal Australian Air Force personnel and undergraduate students",
+    "setting": "computer-based task (online and laboratory)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sequential sampling process has a rate, or speed of processing, which varies randomly from trial to trial according to a normal distribution, since factors such as arousal and attention are assumed to fluctuate across trials (Donkin & Brown, 2018)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Multiple Object Tracking (MOT) task",
+    "population": "Royal Australian Air Force personnel and undergraduate students",
+    "setting": "computer-based task (online and laboratory)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy is the main dependent variable in the MOT, with accuracy generally decreasing as the number of objects to track increases."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Multiple Object Tracking (MOT) task",
+    "population": "Royal Australian Air Force personnel and undergraduate students",
+    "setting": "computer-based task (online and laboratory)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response time and accuracy were recorded."
+  },
+  {
+    "construct": "bias",
+    "normalized_construct": null,
+    "measured_by": "Multiple Object Tracking (MOT) task",
+    "population": "Royal Australian Air Force personnel and undergraduate students",
+    "setting": "computer-based task (online and laboratory)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The threshold (b) parameter factored in biases in responding and was allowed to vary as a function of both response (\"target\" or \"non-target\") and difficulty (since bias toward the \"non-target\" response should reduce when there are more targets to track)."
+  },
+  {
+    "construct": "decision strategy",
+    "normalized_construct": null,
+    "measured_by": "Multiple Object Tracking (MOT) task",
+    "population": "Royal Australian Air Force personnel and undergraduate students",
+    "setting": "computer-based task (online and laboratory)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we show that sequential sampling models can be fit to decision data from the MOT to reveal underlying decision strategies used by different groups."
+  }
+]

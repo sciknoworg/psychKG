@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "experimental gambling task",
+    "population": "98 participants",
+    "setting": "online crowdsourcing service (MTurk)",
+    "statistic": "t(97) = -6.22, P = 1.27e-08",
+    "reliability": null,
+    "justification": "For certain, risky, and ambiguous gambles, we estimated risk preferences (ρ), ambiguity aversion (β), and sensitivity to utility differences ('inverse temperature'; λ) using standard existing models (see Methods for model details)."
+  },
+  {
+    "construct": "ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "experimental gambling task",
+    "population": "98 participants",
+    "setting": "online crowdsourcing service (MTurk)",
+    "statistic": "t(97) = 8.32, P = 5.63e-13",
+    "reliability": null,
+    "justification": "For certain, risky, and ambiguous gambles, we estimated risk preferences (ρ), ambiguity aversion (β), and sensitivity to utility differences ('inverse temperature'; λ) using standard existing models (see Methods for model details)."
+  },
+  {
+    "construct": "vagueness value weight",
+    "normalized_construct": null,
+    "measured_by": "experimental gambling task",
+    "population": "98 participants",
+    "setting": "online crowdsourcing service (MTurk)",
+    "statistic": "t(97) = 5.27, P = 8.37e-07",
+    "reliability": null,
+    "justification": "Subjective mean was defined as a weighted average, using vagueness value weight ε ('value weight' hereafter), of the highest and lowest possible outcomes; thus, one can think of ε as a normalizing parameter such that ε = 0.5 indicates that an individual equally weights V min and V max , ε > 0.5 indicates an optimistic assessment of value and 0 ≤ ε < 0.5 indicates a pessimistic assessment of value."
+  },
+  {
+    "construct": "dispersion preference",
+    "normalized_construct": null,
+    "measured_by": "experimental gambling task",
+    "population": "98 participants",
+    "setting": "online crowdsourcing service (MTurk)",
+    "statistic": "t(97) = -52.43, P = 5.54e-73",
+    "reliability": null,
+    "justification": "Analogous to risk preference in the mean-variance model, the vagueness dispersion preference (α; 'dispersion preference' hereafter) is a parameter that captures the extent to which individuals are sensitive to the distance between outcomes, such that α = 0 indicates dispersion neutrality, α > 0 indicates dispersion tolerance, and α < 0 indicates dispersion aversion."
+  },
+  {
+    "construct": "optimism",
+    "normalized_construct": null,
+    "measured_by": "Revised Life Orientation Test (LOT-R)",
+    "population": "98 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, to examine whether individuals' optimistic valuation is associated with individuals' optimism and pessimism biases, we used the Revised Life Orientation Test (LOT-R) (1)."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "98 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, Barratt Impulsiveness Scale (BIS-11) (2) was administered to assess the association between individuals' impulsivity and ambiguity aversion; consistent with previous report (5), model parameters for risk preference and ambiguity aversion were not correlated with selfreported impulsivity measure."
+  },
+  {
+    "construct": "general risk willingness",
+    "normalized_construct": null,
+    "measured_by": "11-likert scale response to \"How willing are you to take risks, in general?\"",
+    "population": "98 participants",
+    "setting": "self-report measure",
+    "statistic": "r = 0.21, P = 0.041",
+    "reliability": null,
+    "justification": "Third, 11-likert scale response to \"How willing are you to take risks, in general?\" (General Risk)-a simple self-report measure that highly predicts real-world risky behaviors (3)-was measured and correlated with estimated risk preference parameters."
+  }
+]

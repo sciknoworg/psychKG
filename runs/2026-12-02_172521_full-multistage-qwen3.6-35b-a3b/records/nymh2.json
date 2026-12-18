@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "default effect",
+    "normalized_construct": null,
+    "measured_by": "organ donation scenario",
+    "population": "participants from the United States via CloudResearch platform running on Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "OR = 1.67, 95% CI [1.27, 2.19]",
+    "reliability": null,
+    "justification": "For instance, Johnson and Goldstein (2003) found a default effect in an organ donation scenario: if organ donation is the default option, people are more inclined to consent to it."
+  },
+  {
+    "construct": "default effect",
+    "normalized_construct": null,
+    "measured_by": "health survey scenario",
+    "population": "participants from the United States via CloudResearch platform running on Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "OR = 0.75, 95% CI [0.53, 1.05]",
+    "reliability": null,
+    "justification": "Johnson et al. (2002) found a similar default effect in health-survey scenarios: if receiving more information about your health is the default, people are more inclined to consent to it."
+  },
+  {
+    "construct": "framing effect",
+    "normalized_construct": null,
+    "measured_by": "health survey scenario",
+    "population": "participants from the United States via CloudResearch platform running on Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": "OR = 15.61, 95% CI [10.31, 23.63]",
+    "reliability": null,
+    "justification": "We did, however, find a framing effect: participants who read a positively-framed scenario consented to receive health-related information at a higher rate than participants who read a negatively framed scenario."
+  }
+]

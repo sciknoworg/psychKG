@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "investment permissibility",
+    "normalized_construct": null,
+    "measured_by": "investment permissibility items",
+    "population": "Mechanical Turk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "Participants then rated the following items on a scale of 1 (strongly disagree) to 7 (strongly agree): 1. I would be comfortable if this fund manager invested in these companies on my behalf. 2. It is appropriate for this fund manager to make such investments. 3. This fund manager should be forbidden from making these investments (reversed)."
+  },
+  {
+    "construct": "moral hypocrisy",
+    "normalized_construct": null,
+    "measured_by": "five-item moral hypocrisy scale",
+    "population": "Mechanical Turk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .94",
+    "justification": "Participants also rated the moral hypocrisy of the fund manager using a five-item scale (e.g., \"This fund manager is two-faced\", α = .94; Effron & Miller, 2015;."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "political orientation scale",
+    "population": "Mechanical Turk participants",
+    "setting": "self-report survey",
+    "statistic": "M = 3.68, SD = 1.87",
+    "reliability": null,
+    "justification": "We also measured political orientation from 1 (liberal) to 7 (conservative), and tested whether results held both for participants scoring below the midpoint (N = 404) and equal to or above the midpoint (N = 516)."
+  },
+  {
+    "construct": "investment knowledge",
+    "normalized_construct": null,
+    "measured_by": "investment knowledge test",
+    "population": "Mechanical Turk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The minimum score in the investment knowledge test was 0 and the maximum was 6."
+  },
+  {
+    "construct": "shorting acceptability",
+    "normalized_construct": null,
+    "measured_by": "shorting acceptability items",
+    "population": "Mechanical Turk participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .97",
+    "justification": "Participants also rated fund manager moral hypocrisy using the same five-item scale as Study 3 (α = .94), and judged the act of shorting a 'laggard' company (a tobacco manufacturer with lax corporate responsibility policies) using three items adapted from , such as \"buying 'short' derivatives on a tobacco stock is moral/immoral\" (α = .97)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "attitudinal conflict",
+    "normalized_construct": null,
+    "measured_by": "single item adapted from scale-development research on felt ambivalence",
+    "population": "U.K. participants",
+    "setting": "experience sampling method surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conflict about meat consumption was measured on an item adapted from scale-development research on felt ambivalence (Buttlar et al., 2023;Priester & Petty, 1996) using a 6-point response scale: \"I feel some conflict in relation to meat consumption\"."
+  },
+  {
+    "construct": "positive and negative evaluations",
+    "normalized_construct": null,
+    "measured_by": "split-semantic-differential item",
+    "population": "U.K. participants",
+    "setting": "experience sampling method surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Positive and negative evaluations were measured on a split-semantic-differential item each (Kaplan, 1972) thinking about the topic of meat consumption\"."
+  },
+  {
+    "construct": "perceived freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "single item drawing on Armitage and Conner (1999)",
+    "population": "U.K. participants",
+    "setting": "experience sampling method surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured perceived freedom of choice on an item drawing on Armitage and Conner (1999) and : \"I would be able to choose a meat-free dish for my next meal, if I wanted to\"."
+  },
+  {
+    "construct": "food choice",
+    "normalized_construct": null,
+    "measured_by": "7-point response scale item",
+    "population": "U.K. participants",
+    "setting": "event-contingent surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subsequently, they indicated their food choice on a 7-point response scale: \"What proportion of the meal was meat?\" (1 -only meat, 4 -about half, 7 -no meat)."
+  },
+  {
+    "construct": "evaluative inconsistency",
+    "normalized_construct": null,
+    "measured_by": "Thompson et al. (1995)'s formula for potential ambivalence",
+    "population": "U.K. participants",
+    "setting": "experience sampling method surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The magnitude of evaluative inconsistency was calculated by subjecting positive (P) and negative (N) evaluations to Thompson et al. (1995)'s formula for potential ambivalence, as per the preregistration: (P + N)/2 − |P − N|."
+  },
+  {
+    "construct": "cognitive elaboration",
+    "normalized_construct": null,
+    "measured_by": "single item based on Holbrook et al. (2005)",
+    "population": "U.K. participants",
+    "setting": "experience sampling method surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive elaboration was assessed on an item based on Holbrook et al. (2005): \"I am"
+  }
+]

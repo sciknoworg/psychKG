@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "produce bag consumption",
+    "normalized_construct": null,
+    "measured_by": "simulated grocery shopping task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After selecting the items, they proceeded to the checkout page where they saw a roll of produce bags and reported the number of produce bags they needed to pack the produce they purchased."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "11-point scale from −5 to 5",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After checkout, participants in all conditions answered a few demographic questions and reported their political orientation on an 11-point scale from −5 (very liberal) to 5 (very conservative)."
+  },
+  {
+    "construct": "climate concern",
+    "normalized_construct": null,
+    "measured_by": "1-item scale (1=dismissive, 6=alarmed)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated their climate concerns, how environmentally friendly the produce bags are, how likely they will use produce bags in general, and how likely other people will use produce bags in general."
+  },
+  {
+    "construct": "environmental friendliness rating",
+    "normalized_construct": null,
+    "measured_by": "1-item scale (1=not at all, 5=extremely)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated their climate concerns, how environmentally friendly the produce bags are, how likely they will use produce bags in general, and how likely other people will use produce bags in general."
+  },
+  {
+    "construct": "likelihood of using produce bags",
+    "normalized_construct": null,
+    "measured_by": "1-item scale (1=very unlikely, 5=very likely)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated their climate concerns, how environmentally friendly the produce bags are, how likely they will use produce bags in general, and how likely other people will use produce bags in general."
+  },
+  {
+    "construct": "likelihood of others using produce bags",
+    "normalized_construct": null,
+    "measured_by": "1-item scale (1=very unlikely, 5=very likely)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated their climate concerns, how environmentally friendly the produce bags are, how likely they will use produce bags in general, and how likely other people will use produce bags in general."
+  }
+]

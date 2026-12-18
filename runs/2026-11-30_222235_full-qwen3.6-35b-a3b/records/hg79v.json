@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "impressions of the peer's moral character",
+    "normalized_construct": null,
+    "measured_by": "scale ranging from 0 (nasty) to 1 (nice)",
+    "population": "U.K residents",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also periodically (every 3 trials) indicated their impressions of the peer's moral character on a scale ranging from 0 (nasty) to 1 (nice)."
+  },
+  {
+    "construct": "peer's goals",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert sale",
+    "population": "U.K residents",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants evaluated the extent to which they agreed or disagreed with the following statements about the peer's goals on a 7-point Likert sale (1 = strongly disagree, 4 = neither agree nor disagree, 7 = strongly agree):"
+  },
+  {
+    "construct": "peer's goal",
+    "normalized_construct": null,
+    "measured_by": "forced binary choice",
+    "population": "U.K residents",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants were asked to make a forced binary choice between these two alternative goals as to which one better described the observed peer's goal."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "combined ratings of competence and intelligence",
+    "population": "healthy volunteers",
+    "setting": "online personality questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.89",
+    "justification": "We combined ratings of competence and intelligence into a \"competence\" measure (Cronbach's α = 0.89);"
+  },
+  {
+    "construct": "morality",
+    "normalized_construct": null,
+    "measured_by": "combined ratings of kindness, morality, and (reversed) selfishness",
+    "population": "healthy volunteers",
+    "setting": "online personality questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.93",
+    "justification": "ratings of kindness, morality, and (reversed) selfishness into a \"morality\" measure (Cronbach's α = 0.93);"
+  },
+  {
+    "construct": "attitude",
+    "normalized_construct": null,
+    "measured_by": "combined ratings of liking and admiration",
+    "population": "healthy volunteers",
+    "setting": "online personality questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.80",
+    "justification": "and ratings of liking and admiration into an \"attitude\" measure (Cronbach's α = 0.80)."
+  },
+  {
+    "construct": "perceived shift of moral preference",
+    "normalized_construct": null,
+    "measured_by": "0 (not at all) -100 (very much) continuous analog scale",
+    "population": "healthy volunteers",
+    "setting": "post-task questions",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the study, we asked the participants \"To what extent did you choose differently after you observed [initials of the peer] compared with before?\" on a 0 (not at all) -100 (very much) continuous analog scale, as a measure of their perceived shift of moral preference."
+  },
+  {
+    "construct": "belief in anonymity",
+    "normalized_construct": null,
+    "measured_by": "1 (fully believe) to 5 (do not at all believe) scale",
+    "population": "healthy volunteers",
+    "setting": "debriefing questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first item measured subjects' beliefs that their identity would not be revealed to the receiver. Participants responded on a scale from 1 (fully believe) to 5 (do not at all believe)."
+  },
+  {
+    "construct": "belief in confidentiality",
+    "normalized_construct": null,
+    "measured_by": "1 (fully believe) to 5 (do not at all believe) scale",
+    "population": "healthy volunteers",
+    "setting": "debriefing questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second item measured participants' beliefs that their decisions would be kept confidential. Participants responded on a scale from 1 (fully believe) to 5 (do not at all believe)."
+  },
+  {
+    "construct": "subjective feelings of being observed",
+    "normalized_construct": null,
+    "measured_by": "1 (never observed) to 8 (always observed) scale",
+    "population": "healthy volunteers",
+    "setting": "debriefing questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The third item measured participants' subjective feelings that their decisions were \"observed\" during the experiment. Participants responded on a scale from 1 (never observed) to 8 (always observed)."
+  },
+  {
+    "construct": "unpleasantness of shocks",
+    "normalized_construct": null,
+    "measured_by": "1 (not unpleasant at all) to 7 (extremely unpleasant) scale",
+    "population": "healthy volunteers",
+    "setting": "debriefing questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants evaluated the unpleasantness of the shocks to themselves and to the receiver on a scale from 1 (not unpleasant at all) to 7 (extremely unpleasant)."
+  },
+  {
+    "construct": "suspected gender influence on decisions",
+    "normalized_construct": null,
+    "measured_by": "1 (not at all) to 5 (very much) scale",
+    "population": "healthy volunteers",
+    "setting": "debriefing questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "If they indicated a gender, then we asked a follow-up question \"How much do you think the suspected gender of the receiver influenced your decisions?\", where they could respond on a scale from 1 (not at all) to 5 (very much)."
+  }
+]

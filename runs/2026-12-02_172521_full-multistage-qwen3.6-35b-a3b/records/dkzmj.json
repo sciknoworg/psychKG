@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "dispositional fear",
+    "normalized_construct": null,
+    "measured_by": "Fear Survey Schedule-II (FSS-II)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "Dispositional fear was measured using the 12-item version of the Fear Survey Schedule-II (FSS-II; Bernstein & Allen, 1969;Geer, 1965)."
+  },
+  {
+    "construct": "habitual self-distancing",
+    "normalized_construct": null,
+    "measured_by": "Temporal Distancing Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .86",
+    "justification": "We used the Temporal Distancing Questionnaire (Bruehlman-Senecal et al., 2016) to measure participants' general tendency to regulate negative emotions like fear via self-distancing."
+  },
+  {
+    "construct": "intuitive processing",
+    "normalized_construct": null,
+    "measured_by": "in-situ information processing scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the decision problem, they completed an in-situ information processing scale and indicated their level of arousal and valence that they experienced during their decision-making."
+  },
+  {
+    "construct": "analytical processing",
+    "normalized_construct": null,
+    "measured_by": "in-situ information processing scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale consists of four dimensions. The Rational and Control dimensions measure analytical processing, whereas the Urgency and Affective dimensions measure intuitive processing."
+  },
+  {
+    "construct": "problem construal",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured problem construal using a single item: \"When you were deciding between the two plans earlier, how concrete and vivid was the situation in your mind?\" (1 = not at all, 10 = to a high degree)."
+  },
+  {
+    "construct": "arousal",
+    "normalized_construct": null,
+    "measured_by": "slider developed by Betella and Verschure (2016)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a slider developed by Betella and Verschure (2016) that included one item measuring valence and one item measuring arousal."
+  },
+  {
+    "construct": "valence",
+    "normalized_construct": null,
+    "measured_by": "slider developed by Betella and Verschure (2016)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a slider developed by Betella and Verschure (2016) that included one item measuring valence and one item measuring arousal."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Risky Choice Problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a version of the Plant Problem developed by Bazerman (1984), which is modeled on the classic Disease Problem (Kahneman & Tversky, 1979)."
+  },
+  {
+    "construct": "trait anger",
+    "normalized_construct": null,
+    "measured_by": "trait anger scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "We also measured trait anger (α = .85) using a scale developed by Lerner and Keltner (2001), predicting that fear would be more strongly related to intuitive processing than anger."
+  }
+]

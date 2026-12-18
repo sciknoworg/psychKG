@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "motivation",
+    "normalized_construct": null,
+    "measured_by": "idiographic momentary task based motivation assessments",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The OSF repository of this work (REF OSF) contains two datasets; one containing approximately 4800 time points of idiographic momentary task based motivation assessments (following protocol described in Hogenelst et al., 2022), and another containing over 300 weekly global work motivation assessments (repeating post-intervention assessment protocol of the aforementioned manuscript)."
+  },
+  {
+    "construct": "motivation",
+    "normalized_construct": null,
+    "measured_by": "weekly global work motivation assessments",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The OSF repository of this work (REF OSF) contains two datasets; one containing approximately 4800 time points of idiographic momentary task based motivation assessments (following protocol described in Hogenelst et al., 2022), and another containing over 300 weekly global work motivation assessments (repeating post-intervention assessment protocol of the aforementioned manuscript)."
+  }
+]

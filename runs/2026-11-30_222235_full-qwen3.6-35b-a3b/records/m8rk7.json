@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "intertemporal choice behavior",
+    "normalized_construct": null,
+    "measured_by": "modified intertemporal choice task",
+    "population": "five-year-old children",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a modified intertemporal choice task, we found that children chose to maximize reward (stickers), minimize opportunity cost (delay), and traded off between the two."
+  },
+  {
+    "construct": "subjective ratings of game aspects",
+    "normalized_construct": null,
+    "measured_by": "seven-point Likert scale",
+    "population": "five-year-old children",
+    "setting": "laboratory task",
+    "statistic": "M1=2.77, SD1=0.67; M2=2.75, SD2=0.57",
+    "reliability": null,
+    "justification": "Children rated the toys very highly(M1=2.77, SD1=0.67; M2=2.75, SD2=0.57)."
+  },
+  {
+    "construct": "decision-making strategy",
+    "normalized_construct": null,
+    "measured_by": "verbal explanations",
+    "population": "five-year-old children",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, children were asked to explain their decision-making strategy (\"How did you decide which table to choose in this game?\"). Responses were coded for mention of the delay (e.g. \"I didn't like waiting\") and rewards (e.g. \"I wanted to get more stickers\")."
+  },
+  {
+    "construct": "discounting parameter (k)",
+    "normalized_construct": null,
+    "measured_by": "hyperbolic discounting function",
+    "population": "five-year-old children",
+    "setting": "laboratory task",
+    "statistic": "M=0.035, SD=0.026; M=0.058, SD=0.034",
+    "reliability": null,
+    "justification": "An explicit comparison of children's discounting parameter, k (Kirby, 2000), across conditions revealed that children discounted less steeply in the self condition (M=0.035, SD=0.026) than in the other condition (M=0.058, SD=0.034), [-0.045, -0.001], B=-0.023, SE=0.011, ß=-0.726, t(30)=-2.172, p=.038."
+  },
+  {
+    "construct": "comprehension of game rules",
+    "normalized_construct": null,
+    "measured_by": "comprehension questions",
+    "population": "five-year-old children",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Children then rated the delays and rewards in the game and answered comprehension questions about the setup of the Discounting decisions: (1) which table always has more and which table always has less stickers (probing their reward discrimination), (2) which table always requires more and which table requires less waiting (probing their delay discrimination), and (3) who the stickers were for: themselves or the next participant."
+  }
+]

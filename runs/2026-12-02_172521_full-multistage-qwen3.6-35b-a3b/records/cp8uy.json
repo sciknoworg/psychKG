@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barrat Impulsivity scale (BIS-11)",
+    "population": "healthy adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Inspired by Dubois et al., we did measure individual impulsivity using the Barrat Impulsivity scale (BIS-11) (72) but found no clear evidence for correlation between impulsivity and random exploration in the individual condition."
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "healthy adults",
+    "setting": null,
+    "statistic": "Discovery: t(8)=-2-23, twotailed p=0.06; Replication: t(16)=0.44, one-tailed p= 0.33",
+    "reliability": null,
+    "justification": "Using the Horizon Task, we compared individual and dyadic decision-making, testing whether collaboration enhances choice precision and alters exploration strategies."
+  },
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "healthy adults",
+    "setting": null,
+    "statistic": "Discovery: F(1, 32) = 22.63, p = 0.000, ηp2=0.41; Replication: F(1, 64) = 34.82, p = 0.000, ηp2=0.35",
+    "reliability": null,
+    "justification": "In the horizon task, the agent's vulnerability to round-to-round variability i.e., random exploration, is captured by how often they choose the lower-value machine in equal information (see Methods) rounds."
+  },
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "healthy adults",
+    "setting": null,
+    "statistic": "Directed exploration rate was higher in the long (Discovery: M = 0.61, SD = 0.14; Replication: M = 0.57, SD = 0.15) versus short horizon (Discovery: M=0.51, SD =0.11; Replication: M=0.50, SD =0.09).",
+    "reliability": null,
+    "justification": "These directed and random explorations have been studied extensively using the Horizon Task (35) c.f. Figure 1."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "Horizon Task",
+    "population": "healthy adults",
+    "setting": null,
+    "statistic": "Discovery: F(1, 8) = 4.50, two-tailed p = .067, ηp2 = .360. Replication: F(1,16)=4.17, one-tailed p =.029, ηp2=.207",
+    "reliability": null,
+    "justification": "In the Horizon Task, the difference between choice accuracy in the short horizon and in the first trial of the long horizon constitutes a measure of overall exploration (Figure 3)."
+  }
+]

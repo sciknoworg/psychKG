@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "reliance on facial stereotypes",
+    "normalized_construct": null,
+    "measured_by": "legal sentencing task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We created a novel legal sentencing task, tailored to measure reliance on facial stereotypes."
+  },
+  {
+    "construct": "physiognomic beliefs",
+    "normalized_construct": null,
+    "measured_by": "physiognomic belief scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .84",
+    "justification": "Next, to measure belief in the visibility of personality traits in facial appearance, participants completed the physiognomic belief scale (Jaeger et al., 2019b). Participants were prompted to imagine seeing the passport photo of a stranger. They were asked to indicate how much they agree with three statements (e.g., I can learn something about a person's personality just from looking at his or her face) on a scale from 1 (strongly disagree) to 7 (strongly agree)."
+  }
+]

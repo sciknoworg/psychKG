@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "general cached value",
+    "normalized_construct": null,
+    "measured_by": "1-7 rating scale",
+    "population": "U.S. residents",
+    "setting": "online self-report survey",
+    "statistic": "r = .072",
+    "reliability": null,
+    "justification": "Second, on their general cached values: \"In general, how much do you like eating this food (ignoring the current doctor restrictions)?\", reported on a similar scale (where 1 was labeled as \"this food is among my least favorite dishes\", 4 as \"this food is average for me\", and 7 as \"this food is among my favorite dishes\")."
+  },
+  {
+    "construct": "historical choice frequency",
+    "normalized_construct": null,
+    "measured_by": "1-7 rating scale",
+    "population": "U.S. residents",
+    "setting": "online self-report survey",
+    "statistic": "r = .58",
+    "reliability": null,
+    "justification": "In addition to the general and context-specific value questions, for each food people had generated, we asked them: \"How often do you eat each of these foods, compared to all the types of food you eat?\", reported again on a scale from 1-7, where 1 was \"this food is among the least common dishes I eat\", 4 was \"I eat this food an average amount\", and 7 was \"this food is among the most common dishes I eat\"."
+  }
+]

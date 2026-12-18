@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "anxiety symptomatology",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "healthy individuals (N=88) and individuals with mood and anxiety disorders (N=44)",
+    "setting": null,
+    "statistic": "t(128)=8.7, p<0.001, d=1.6",
+    "reliability": null,
+    "justification": "Continuous measures of anxiety symptomatology were obtained using the State-Trait Anxiety Inventory (STAI) and recent depression symptoms using the Beck depression inventory (BDI)."
+  },
+  {
+    "construct": "recent depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck depression inventory (BDI)",
+    "population": "healthy individuals (N=88) and individuals with mood and anxiety disorders (N=44)",
+    "setting": null,
+    "statistic": "t(124)=9.0, p<0.001, d=1.7",
+    "reliability": null,
+    "justification": "Continuous measures of anxiety symptomatology were obtained using the State-Trait Anxiety Inventory (STAI) and recent depression symptoms using the Beck depression inventory (BDI)."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "retrospective rating scale",
+    "population": "healthy individuals (N=88) and individuals with mood and anxiety disorders (N=44)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a manipulation check, participants retrospectively rated how anxious they felt during the safe and threat conditions on a scale from 1 (\"not at all\") to 10 (\"very much so\")."
+  }
+]

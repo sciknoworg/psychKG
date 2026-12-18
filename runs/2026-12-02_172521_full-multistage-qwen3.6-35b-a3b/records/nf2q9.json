@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "double responding",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "native Dutch speakers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Once participants had made an initial response any additional responses were recorded for the following 250ms, as this was the minimum possible amount of time between trials. We defined \"double responses\" as being a response after the initial response for the opposite alternative, meaning that second responses for the original response were not considered."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "native Dutch speakers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Although double responding was recorded within this experiment, the focus of Dutilh et al. (2009) was purely on the response time and choice of each trial (and the diffusion model parameters estimated from them), and double responding was not mentioned within their article."
+  },
+  {
+    "construct": "response choice",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "native Dutch speakers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Although double responding was recorded within this experiment, the focus of Dutilh et al. (2009) was purely on the response time and choice of each trial (and the diffusion model parameters estimated from them), and double responding was not mentioned within their article."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "native Dutch speakers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Speed emphasis was used as a between-subjects manipulation, with participants either being told to focus on responding quickly, even if it meant decreases in accuracy (2 participants), or responding accurately, even if it took a little longer (2 participants)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As with Experiment 1, the emphasis manipulation appeared to be effective, with participants being faster and less accurate when under speed emphasis."
+  },
+  {
+    "construct": "response choice",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fifteen participants each completed two sessions of a random dot motion task (Pilly & Seitz, 2009), where participants were presented with a cloud of moving dots during each trial and had to identify, via button press, whether the cloud of dots was generally moving towards the left or the right of screen."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": "young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As with Experiment 1, the emphasis manipulation appeared to be effective, with participants being faster and less accurate when under speed emphasis."
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.0
+    },
+    "record": {
+      "construct": "memory recall",
+      "normalized_construct": null,
+      "measured_by": "free-recall task",
+      "population": "adults aged 18-65",
+      "setting": "online",
+      "statistic": "3.27 ± 0.44% [M±95%CI] were among the received outcomes",
+      "reliability": null,
+      "justification": "In the current experiments, each payoff is associated with a distribution of outcomes, meaning that we can collect free-recall data for each of the options."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.1
+    },
+    "record": {
+      "construct": "estimation",
+      "normalized_construct": null,
+      "measured_by": "estimation task",
+      "population": "adults aged 18-65",
+      "setting": "online",
+      "statistic": "-95.9 ± 32.1 points",
+      "reliability": null,
+      "justification": "In all experiments, at the end of this task, participants were shown each door again and asked to type what they thought the average value of that door was. They had 30 s to type their answers."
+    }
+  }
+]

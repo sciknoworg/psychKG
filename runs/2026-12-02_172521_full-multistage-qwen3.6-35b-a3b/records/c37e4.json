@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "risk-taking task",
+    "population": "Forty healthy male participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One was a risktaking task with binary choices under positive and negative framing with different probabilities."
+  },
+  {
+    "construct": "endowment effect",
+    "normalized_construct": null,
+    "measured_by": "endowment effect task",
+    "population": "Forty healthy male participants",
+    "setting": "laboratory task",
+    "statistic": "WTA/WTP ratio for all items was significantly higher (p < 0.001, Bayes Factor 1.298e+23) than for the condition without effect",
+    "reliability": null,
+    "justification": "For this task, participants were presented with two categories of goods: (1) hedonic goods, which can be described as items that one desires because they are attractive and bringing fun (2) utilitarian goods, which are items that are rather practical and goal-oriented."
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "reward-based decision-making",
+      "measured_by": "Monetary Incentive Delay Task",
+      "population": "young adults",
+      "setting": "fMRI task",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.5
+    },
+    "record": {
+      "construct": "monetary reward",
+      "normalized_construct": null,
+      "measured_by": "Social Doors Task",
+      "population": "young adults",
+      "setting": "fMRI task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "On monetary reward trials, feedback indicated that the participant won $0.50."
+    }
+  }
+]

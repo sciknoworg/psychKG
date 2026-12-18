@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "Anhedonia symptoms",
+    "normalized_construct": null,
+    "measured_by": "Mini-Mood and Anxiety Symptoms Questionnaire - anhedonic depression (Mini-MASQ-AD)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": "r = 0.257 (p = 0.003, rank correlation, uncorrected)",
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "General depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Zung Depression Scale (SDS)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -0.0024, p = 0.979",
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Positive valence symptoms",
+    "normalized_construct": null,
+    "measured_by": "Positive Valence Systems Scale (PVSS)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -0.151, p = 0.087",
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale (AES)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "State-Trait Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Obsessive Compulsive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Obsessive Compulsive Inventory - Revised (OCI-R)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Social Anxiety",
+    "normalized_construct": null,
+    "measured_by": "Liebowitz Social Anxiety Scale (LSAS)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale (BIS)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Hypomanic Personality",
+    "normalized_construct": null,
+    "measured_by": "Hypomanic Personality Scale - Short (HPS)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Intolerance of Uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale - Short (IUS)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Depression, Anxiety, Stress",
+    "normalized_construct": null,
+    "measured_by": "Depression Anxiety Stress Scale (DASS)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Cognitive & Somatic Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Inventory of Cognitive & Somatic Anxiety (STICSA)",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depression Scale (SDS), mini Mood and Anxiety Symptoms Questionnaire -anhedonic depression (Mini-MASQ-AD), Apathy Evaluation Scale (AES), State-Trait Anxiety Inventory (STAI), Obsessive Compulsive Inventory -Revised (OCIR), Liebowitz Social Anxiety Scale (LSAS), Barratt Impulsivity Scale (BIS), Hypomanic Personality Scale - Short (HPS), Intolerance of Uncertainty Scale - Short (IUS), Depression Anxiety Stress Scale (DASS), Positive Valence Systems Scale (PVSS), Penn State Worry Questionnaire (PSWQ), and State Trait Inventory of Cognitive & Somatic Anxietysomatic anxiety (STICSA)."
+  },
+  {
+    "construct": "Mood",
+    "normalized_construct": null,
+    "measured_by": "Mood ratings",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mood ratings (\"happiness\") were collected prior to the task in all experiments, and in studies 1 and 2, we also collected occasional mood ratings immediately after feedback during learning (Rutledge et al., 2014)."
+  },
+  {
+    "construct": "Confidence",
+    "normalized_construct": null,
+    "measured_by": "Confidence ratings",
+    "population": "nonpatient online participants",
+    "setting": "online questionnaire",
+    "statistic": "r = -0.118, p = 0.0238, uncorrected",
+    "reliability": null,
+    "justification": "To investigate whether a similar pattern extends to reinforcement learning, we collected confidence ratings periodically after every set of repetitions (every 6 or 8 trials, depending on the study), assessing participants' confidence in their recent performance."
+  },
+  {
+    "construct": "Reinforcement learning performance",
+    "normalized_construct": null,
+    "measured_by": "Reward learning task paradigm",
+    "population": "nonpatient online participants",
+    "setting": "online behavioral task",
+    "statistic": "87.8 ± 1.7%",
+    "reliability": null,
+    "justification": "In studies 1 and 2, we used a reward learning task paradigm adapted from previous research (Wimmer et al., 2018)."
+  },
+  {
+    "construct": "Reinforcement learning performance",
+    "normalized_construct": null,
+    "measured_by": "Two-armed bandit reinforcement learning task",
+    "population": "nonpatient online participants",
+    "setting": "online behavioral task",
+    "statistic": "84.7 ± 0.7%",
+    "reliability": null,
+    "justification": "Study 3 used an alternative and common two-armed bandit reinforcement learning task."
+  },
+  {
+    "construct": "Reinforcement learning performance",
+    "normalized_construct": null,
+    "measured_by": "Choice test phase",
+    "population": "nonpatient online participants",
+    "setting": "online behavioral task",
+    "statistic": "87.8 ± 1.7%",
+    "reliability": null,
+    "justification": "Following the learning phase, participants completed a choice test phase without feedback (Figure 1b), which is the focus of the preregistration of study 2."
+  },
+  {
+    "construct": "Stimulus-reward/loss associations",
+    "normalized_construct": null,
+    "measured_by": "Stimulus-reward/loss ratings phase",
+    "population": "nonpatient online participants",
+    "setting": "online behavioral task",
+    "statistic": "r = 0.166, p = 0.057",
+    "reliability": null,
+    "justification": "Participants then completed a reward-and loss association ratings phase. For each stimulus, participants entered a response on a graded scale ranging from \"100% loss\" to \"100% win\"."
+  }
+]

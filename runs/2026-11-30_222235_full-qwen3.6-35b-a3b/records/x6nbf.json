@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risky choice behaviour",
+    "normalized_construct": null,
+    "measured_by": "three-alternative risky choice task",
+    "population": "40 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our experiment, 40 participants made repeated decisions between three all-or-nothing gambles, each described by a probability p to win an outcome m and nothing otherwise (Fig. 1a)."
+  },
+  {
+    "construct": "eye movements",
+    "normalized_construct": null,
+    "measured_by": "SMI Red eye tracker",
+    "population": "40 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' eye movements were recorded at 60 Hz using a table-mounted SMI Red eye tracker (Senso-Motoric Instruments, Teltow, Germany)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "indifference-estimation blocks",
+    "population": "40 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In indifference-estimation blocks, participants made repeated choices between pairs of gambles with different probabilities (Fig. 1c). Gamble outcomes m were adjusted according to participants' choices so that four approximately equally preferred gambles C B , B, A, and C A were constructed with winning probabilities p = 55%, 65%, 75%, and 85%."
+  },
+  {
+    "construct": "direction of information search",
+    "normalized_construct": null,
+    "measured_by": "Payne Index",
+    "population": "40 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We therefore recoded transitions as \"within alternative\", \"within attribute\" and \"between alternatives and attributes\" and computed the Payne Index 5 for each trial as: Payne Index = N within alt. − N within att. N within alt. + N within att."
+  }
+]

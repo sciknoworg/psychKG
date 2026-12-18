@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale-12 (IUS-12)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": "M = 2.32, SD = .71",
+    "reliability": "α = .90",
+    "justification": "The IUS-12 is a 12-item scale that assesses intolerance of uncertainty. It is based on the original 27-item version developed by Freeston and colleagues (1994) for clinical assessment purposes."
+  },
+  {
+    "construct": "intolerance of uncertainty in a medical context",
+    "normalized_construct": null,
+    "measured_by": "IUS-12-H",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": "M = 2.31, SD = .67",
+    "reliability": "α = .88",
+    "justification": "To create the IUS-12-H, we took the IUS-12 items and adapted them to a medical context. Specifically, items begin with \"When caring for my patients...\""
+  },
+  {
+    "construct": "uncertainty in physicians",
+    "normalized_construct": null,
+    "measured_by": "Physicians' Reactions to Uncertainty (PRU)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "We tested the four-factor model of the Gerrity et al., (1995) PRU scale. We observed the same structure as theirs, with all factor loadings ranging between 0.49 and 1.00. This model explained 61% of the variance (α = .85)."
+  },
+  {
+    "construct": "tolerance to distress",
+    "normalized_construct": null,
+    "measured_by": "Distress Tolerance Scale (DTS)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .91",
+    "justification": "The scale measures four lower-order factors (\"Tolerance\", \"Absorption\", \"Appraisal\", \"Regulation\") and one higher-order factor (\"General distress tolerance\") of tolerance to distress. Responses range from \"Not like me at all\" (0) to \"Exactly like me\" (6)."
+  },
+  {
+    "construct": "discomfort intolerance",
+    "normalized_construct": null,
+    "measured_by": "Discomfort Intolerance Scale (DIS)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The scale assesses two lower-order factors (factor 1:\"Discomfort intolerance\"and factor 2: \"Discomfort avoidance\") and one higher-order factor (\"General discomfort intolerance\")"
+  },
+  {
+    "construct": "perceived stress",
+    "normalized_construct": null,
+    "measured_by": "Perceived Stress Scale (PSS10)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This scale estimates the amount of stress perceived by the respondent over the last two weeks, and thus the extent to which they feel that their environment was stressful during that time"
+  },
+  {
+    "construct": "emotional regulation difficulties",
+    "normalized_construct": null,
+    "measured_by": "Difficulties in Emotion Regulation Scale (DERS-16)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This scale assesses emotional regulation difficulties. Items are rated from \"Almost never\" (1), \"Some of the time\" (2), \"Half of the time\" (3), \"Most of the time\" (4) to \"Almost always\" (5)."
+  },
+  {
+    "construct": "enjoyment of higher cognitive activities",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition Scale (NFCO)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "This scale measures the extent to which a person enjoys engaging in higher cognitive activities. Participants respond on a Likert scale from \"Completely false\" (1), \"Somewhat false\" (2), \"Somewhat true\" (3) to \"Completely true\" (4)."
+  },
+  {
+    "construct": "cognitive need for closure",
+    "normalized_construct": null,
+    "measured_by": "Need For Closure Scale (NFC)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "This scale measures the cognitive need to arrive at an answer, an end regarding a subject (i.e., \"an individual's desire for a firm answer to a question and an aversion toward ambiguity,\""
+  },
+  {
+    "construct": "intolerance to ambiguity",
+    "normalized_construct": null,
+    "measured_by": "Tolerance of Ambiguity in Medical Students and Doctors (TAMSAD)",
+    "population": "health care professionals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This scale assesses intolerance to ambiguity (IA), a construct close to but different from intolerance to uncertainty (IU, Rosen et al., 2014)"
+  }
+]

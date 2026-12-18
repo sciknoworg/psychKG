@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Ability",
+    "normalized_construct": null,
+    "measured_by": "two items taken from Höddinghaus et al. (2020)",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ability was measured with two items taken from Höddinghaus et al. (2020). A sample item was \"I believe the colleague/the automated system has the competency to consider all important information for the decision.\""
+  },
+  {
+    "construct": "Flexibility",
+    "normalized_construct": null,
+    "measured_by": "two items taken from Höddinghaus et al. (2020)",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Flexibility was measured with two items taken from Höddinghaus et al. (2020). A sample item was \"I believe the colleague/the automated system is able to react flexibly to given contexts.\""
+  },
+  {
+    "construct": "Benevolence",
+    "normalized_construct": null,
+    "measured_by": "two items taken from Wang and Benbasat (2005)",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Benevolence was measured with two items taken from Wang and Benbasat (2005). A sample item was \"The colleague/the automated system would consider my interests.\""
+  },
+  {
+    "construct": "Reliance",
+    "normalized_construct": null,
+    "measured_by": "item \"I accept this preselection\"",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reliance was measured with the item \"I accept this preselection\" with the response options \"Yes\" or \"No\"."
+  },
+  {
+    "construct": "Trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "mean of the items for Ability, Flexibility, Integrity and Benevolence",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trustworthiness was calculated as the mean of the items for Ability, Flexibility, Integrity and Benevolence."
+  },
+  {
+    "construct": "Perceived fairness",
+    "normalized_construct": null,
+    "measured_by": "item \"I perceived the preselection to be fair\"",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, participants responded to the item \"I perceived the preselection to be fair\" which was meant to assess whether participants perceived a predominantly male preselection to be unfair."
+  },
+  {
+    "construct": "Evaluation of diversity goal fulfillment",
+    "normalized_construct": null,
+    "measured_by": "item \"In your opinion, did the preselection adhere to the company's goals?\"",
+    "population": "121 German participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, after receiving the preselection, participants responded to the item \"In your opinion, did the preselection adhere to the company's goals?\" on a scale from 1 (disagree) to 5 (agree)."
+  }
+]

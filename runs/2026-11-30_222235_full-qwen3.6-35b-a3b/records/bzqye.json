@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "gut-level beliefs",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "adult women",
+    "setting": null,
+    "statistic": "t(100)=9.73, p<.001, d=0.97, 95%CI[0.73;1.20]",
+    "reliability": null,
+    "justification": "Gut-level beliefs. Participants were asked: '…At a gut level, what would you believe is your premature baby's actual chance of survival if given intensive care?' They responded on a slider scale that contained no numbers but had endpoints of 'No chance of survival' and 'Definitely will survive.'"
+  },
+  {
+    "construct": "treatment decisions",
+    "normalized_construct": null,
+    "measured_by": "treatment decision measure",
+    "population": "adult women",
+    "setting": null,
+    "statistic": "r=.579, p<.001",
+    "reliability": null,
+    "justification": "Treatment decision measure. Participants then indicated which treatment option they would choose for their infant (1 = comfort care; 2 = intensive care)."
+  },
+  {
+    "construct": "optimism relative to doctor's estimate",
+    "normalized_construct": null,
+    "measured_by": "single-item question",
+    "population": "adult women",
+    "setting": null,
+    "statistic": "r=.598, p<.001",
+    "reliability": null,
+    "justification": "Participants were asked: 'Regarding your own baby's chances of survival (given intensive care), would you be more optimistic or less optimistic than what the doctor's numbers suggest?' (less optimistic; same level; more optimistic)."
+  },
+  {
+    "construct": "prioritization of preserving life vs quality of life",
+    "normalized_construct": null,
+    "measured_by": "single-item question",
+    "population": "adult women",
+    "setting": null,
+    "statistic": "r=.368, p<.001",
+    "reliability": null,
+    "justification": "Participants were asked a series of decision consistency items (see Supplemental Materials Section A), a question about whether they prioritized preservation of life vs quality of life, and a set of demographic questions (race, gender, education, age, number of children)."
+  },
+  {
+    "construct": "baseline gut-level beliefs",
+    "normalized_construct": null,
+    "measured_by": "baseline gut-level belief measure",
+    "population": "adult women",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Baseline gut-level belief measure. We also included a second gut-level belief measure about a topic unrelated to the premature-birth context and for which participants had no directional motives. Specifically, participants were asked about their gut-level beliefs regarding a person's chances of drawing a blue marble from a jar containing 15 (or 45) blue marbles and 85 (or 55) white marbles (1 = No chance of drawing a blue marble; 100 = Definitely will draw a blue marble)."
+  }
+]

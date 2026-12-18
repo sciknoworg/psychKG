@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 75.6
+    },
+    "record": {
+      "construct": "Availability heuristic",
+      "normalized_construct": null,
+      "measured_by": "famous names problem and letter likelihood scenario",
+      "population": "participants aged 20 to 90 years old",
+      "setting": "online survey via Qualtrics Panels",
+      "statistic": "F(1, 306) = .389, p = .533",
+      "reliability": null,
+      "justification": "Adapted from Tversky and Kahneman (1973), we used a shortened version of the \"famous names problem\" that was implemented in Braga et al. (2015). We also used the letter likelihood scenario from Tversky and Kahneman (1974) for the letters R and K."
+    }
+  }
+]

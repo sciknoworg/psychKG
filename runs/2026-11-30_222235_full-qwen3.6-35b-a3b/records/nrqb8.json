@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "conspiracy theory beliefs",
+    "normalized_construct": null,
+    "measured_by": "Generic Conspiracist Beliefs Scale (GCBS)",
+    "population": "69 participants recruited on social media",
+    "setting": "online survey",
+    "statistic": "r(37) = −0.48, P = 0.002",
+    "reliability": "Cronbach's alpha for the scale was high (.88).",
+    "justification": "Conspiracy beliefs are measured using a validated measure of generic conspiracist ideation developed by Brotherton, French, and Pickering Brotherton et al., 2013. The Generic Conspiracist Beliefs Scale (GCB) assesses the extent to which an individual believes that the kind of conspiratorial activity postulated by popular conspiracy theories occurs routinely in the world instead of assessing attitudes toward a small number of arbitrarily selected eventbased conspiracy theories."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "69 participants recruited on social media",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Internal consistency coefficients for the scale have ranged from 0.86 to 0.95.",
+    "justification": "The State-Trait Anxiety Inventory (STAI) Spielberger et al., 1971 is a commonly used measure including two, twenty-item self-report scales, for assessing trait and state anxiety, respectively. State anxiety is regarded as a psychophysiological state with activation of the autonomic nervous system and qualities of apprehension and tension, whereas trait anxiety is regarded as a relatively stable personality disposition to respond with anxiety in various situations."
+  },
+  {
+    "construct": "adaptive learning to contingency volatility",
+    "normalized_construct": null,
+    "measured_by": "Aversive Learning Task (ALT)",
+    "population": "69 participants recruited on social media",
+    "setting": "web-based experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Generic Conspiracist's Belief Scale (GCBS) is used to estimate conspiracy theory beliefs and a web-based aversive learning task consisting of two blocks, i.e. stable and volatile, is designed to objectively assess individuals' ability to adapt their learning to changes in environmental volatility."
+  }
+]

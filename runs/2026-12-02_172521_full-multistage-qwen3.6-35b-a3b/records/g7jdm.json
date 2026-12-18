@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "subjective impressions",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The goal of this online survey was to elicit each participant's subjective impressions of eight well-known companies from four sectors (technology, finance, retail, and motor manufacturing)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "Becker-DeGroot-Marschak method (BDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the online survey, participants first bid a price they would be willing to pay for a single share in each of the eight companies, based on the Becker-DeGroot-Marschak method (BDM; Becker, deGroot, & Marschak, 1964)."
+  },
+  {
+    "construct": "financial decision making",
+    "normalized_construct": null,
+    "measured_by": "stock broker game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the stock broker game, participants chose between pairs of stock options from the eight companies introduced during the online survey. The general task was to make investment decisions by choosing one stock from each pair."
+  },
+  {
+    "construct": "value conflict",
+    "normalized_construct": null,
+    "measured_by": "stock broker game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conflicting decisions occurred when participants decided between two options with (almost) identical expected monetary value (i.e., Apple vs. Google, TD Bank vs. Scotiabank, Sobeys vs.Loblaws, Ford vs. Chevrolet, TD Bank/Scotiabank vs. Sobeys/Loblaws)."
+  },
+  {
+    "construct": "indecision",
+    "normalized_construct": null,
+    "measured_by": "stock broker game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Results on percentage choices showed a significant main effect of conflict, (b=-0.07, S.E.=0.03), z=-2.67, p=.008, f² = .004, indicating that participants were more undecided when having to choose between options with equal expected returns (M=54 %, SD = 34 %, 90% CI [0%, 100%]) than options with different expected returns (M=82 %, SD = 28 %, 90% CI [25%, 100%])."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "stock broker game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Very fast responses (RTs < 150 ms) were excluded from further analyses, and responses made faster than the minimum RT and slower than the maximum were followed by \"too fast\" or \"too slow\" feedback for 2000 ms, respectively."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1 to 10)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Throughout the investing phase, we removed the written stock characteristics from the After every portfolio, participants were asked to rate their feelings when being offered the respective choices by entering a number from 1 (not at all) to 10 (absolutely). We alternated ratings on positive and anxious feelings so that we asked about participants' positive feelings after four portfolios, and about their anxious feelings after the remaining four portfolios."
+  },
+  {
+    "construct": "anxious feelings",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1 to 10)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Throughout the investing phase, we removed the written stock characteristics from the After every portfolio, participants were asked to rate their feelings when being offered the respective choices by entering a number from 1 (not at all) to 10 (absolutely). We alternated ratings on positive and anxious feelings so that we asked about participants' positive feelings after four portfolios, and about their anxious feelings after the remaining four portfolios."
+  },
+  {
+    "construct": "conflict negativity (CN)",
+    "normalized_construct": null,
+    "measured_by": "response locked ERPs",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the response locked ERPs, the continuous EEG was segmented into epochs that commenced 500 ms before the response and lasted for 1100 ms. Response-locked ERPs were averaged separately for each choice type and were baseline corrected using a 100 ms window that started 150 ms before the response. The CN was then operationalized using the mean amplitude in a window 0 to 100 ms after the response at electrode Cz."
+  }
+]

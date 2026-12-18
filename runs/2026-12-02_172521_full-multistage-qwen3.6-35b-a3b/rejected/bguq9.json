@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.0
+    },
+    "record": {
+      "construct": "delay discounting",
+      "normalized_construct": null,
+      "measured_by": "delay discounting (DD) task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "DD assesses how individuals prefer small but immediate rewards to large but delayed rewards. In the DD task, delayed reward alternative and immediate reward alternative are presented, and participants should choose one of them."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.1
+    },
+    "record": {
+      "construct": "ambiguity aversion",
+      "normalized_construct": null,
+      "measured_by": "cumulative prospect theory (CPT) model",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "To measure the extent of ambiguity aversion and subjective probability, suppose that -th participant chooses between two gambles at -th trial ( and ). For these situations, Tversky and Kahneman (1992) proposed the CPT."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.1
+    },
+    "record": {
+      "construct": "subjective probability",
+      "normalized_construct": null,
+      "measured_by": "cumulative prospect theory (CPT) model",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "To measure the extent of ambiguity aversion and subjective probability, suppose that -th participant chooses between two gambles at -th trial ( and ). For these situations, Tversky and Kahneman (1992) proposed the CPT."
+    }
+  }
+]

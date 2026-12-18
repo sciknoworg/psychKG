@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "monetary risk task",
+    "population": "166 men",
+    "setting": "laboratory task",
+    "statistic": "p=.007",
+    "reliability": null,
+    "justification": "In the first task, participants performed a series of gambles involving monetary gains and losses."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "status risk task",
+    "population": "166 men",
+    "setting": "laboratory task",
+    "statistic": "p = .036",
+    "reliability": null,
+    "justification": "The second task contained gambles with gain-loss outcomes in social rank without monetary incentives, to assess risk-taking for social status independent of monetary reward."
+  },
+  {
+    "construct": "trait dominance",
+    "normalized_construct": null,
+    "measured_by": "16-PF-R",
+    "population": "166 men",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After participants provided consent and received instructions of the procedure, they completed additional questionnaires assessing self-reported mood and personality traits such as trait dominance (16-PF-R, Schneewind & Graf, 1998), which has previously shown to moderate effects of testosterone on statusseeking, mainly in individuals with high trait dominance (Mehta, Son, et al., 2015)."
+  },
+  {
+    "construct": "self-reported mood",
+    "normalized_construct": null,
+    "measured_by": "multidimensional mood questionnaire",
+    "population": "166 men",
+    "setting": "questionnaire",
+    "statistic": "p =.148",
+    "reliability": null,
+    "justification": "Drug administration did not influence self-reported mood, alertness and calmness (multidimensional mood questionnaire, Steyer, Schwenkmezger, Notz, & Eid, 1994) (all F values < 1)."
+  },
+  {
+    "construct": "alertness",
+    "normalized_construct": null,
+    "measured_by": "multidimensional mood questionnaire",
+    "population": "166 men",
+    "setting": "questionnaire",
+    "statistic": "p =.002",
+    "reliability": null,
+    "justification": "Drug administration did not influence self-reported mood, alertness and calmness (multidimensional mood questionnaire, Steyer, Schwenkmezger, Notz, & Eid, 1994) (all F values < 1)."
+  },
+  {
+    "construct": "calmness",
+    "normalized_construct": null,
+    "measured_by": "multidimensional mood questionnaire",
+    "population": "166 men",
+    "setting": "questionnaire",
+    "statistic": "p =.001",
+    "reliability": null,
+    "justification": "Drug administration did not influence self-reported mood, alertness and calmness (multidimensional mood questionnaire, Steyer, Schwenkmezger, Notz, & Eid, 1994) (all F values < 1)."
+  },
+  {
+    "construct": "drug belief",
+    "normalized_construct": null,
+    "measured_by": "binary choice",
+    "population": "166 men",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end, we assessed participants' beliefs about whether they believed they had received testosterone or placebo via a binary choice, and their confidence about their answer on a scale from 0-100 ( Table 1)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "scale from 0-100",
+    "population": "166 men",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end, we assessed participants' beliefs about whether they believed they had received testosterone or placebo via a binary choice, and their confidence about their answer on a scale from 0-100 ( Table 1)."
+  }
+]

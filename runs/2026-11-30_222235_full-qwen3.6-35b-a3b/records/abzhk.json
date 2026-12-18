@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "information processing ability",
+    "normalized_construct": null,
+    "measured_by": "evidence accumulation models (EAMs)",
+    "population": "150 students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our two factor joint model indicated that information processing ability was related between the different decision-making domains."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "evidence accumulation models (EAMs)",
+    "population": "150 students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, other cognitive constructs such as the degree of response caution and urgency were only comparable on some domains."
+  },
+  {
+    "construct": "urgency",
+    "normalized_construct": null,
+    "measured_by": "evidence accumulation models (EAMs)",
+    "population": "150 students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, other cognitive constructs such as the degree of response caution and urgency were only comparable on some domains."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "evidence accumulation models (EAMs)",
+    "population": "150 students from the University of Leiden, the Netherlands",
+    "setting": "online from their own computers",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Third, the non-decision time comprises both the time necessary for sensory processing of the stimulus and the time taken to execute the motor response."
+  }
+]

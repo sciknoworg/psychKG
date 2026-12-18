@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "initial judgment",
+    "normalized_construct": null,
+    "measured_by": "advice sampling task",
+    "population": "128 participants",
+    "setting": "computerized judgment task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the first screen of a new trial, participants were asked to provide an independent initial judgment as well as lower and upper bounds to create an 80% confidence interval."
+  },
+  {
+    "construct": "initial confidence",
+    "normalized_construct": null,
+    "measured_by": "80% confidence interval bounds",
+    "population": "128 participants",
+    "setting": "computerized judgment task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the first screen of a new trial, participants were asked to provide an independent initial judgment as well as lower and upper bounds to create an 80% confidence interval. Confidence intervals were transformed to unidimensional measures of spread as follows:"
+  },
+  {
+    "construct": "final judgment",
+    "normalized_construct": null,
+    "measured_by": "advice sampling task",
+    "population": "128 participants",
+    "setting": "computerized judgment task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By clicking the final judgment button at any stage of the sampling process (or having sampled the maximum amount of advice for a certain item), participants reached the final screen where they were asked for their final judgments and corresponding lower and upper bounds of 80% confidence"
+  },
+  {
+    "construct": "final confidence",
+    "normalized_construct": null,
+    "measured_by": "80% confidence interval bounds",
+    "population": "128 participants",
+    "setting": "computerized judgment task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By clicking the final judgment button at any stage of the sampling process (or having sampled the maximum amount of advice for a certain item), participants reached the final screen where they were asked for their final judgments and corresponding lower and upper bounds of 80% confidence"
+  },
+  {
+    "construct": "advice sample size",
+    "normalized_construct": null,
+    "measured_by": "sequential advice sampling procedure",
+    "population": "128 participants",
+    "setting": "computerized judgment task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the subsequent sampling phase, participants could sequentially sample up to 20 pieces of advice allegedly stemming from participants of a previous study."
+  },
+  {
+    "construct": "advice taking strategy",
+    "normalized_construct": null,
+    "measured_by": "Kullback-Leibler Divergence (KLD)",
+    "population": "128 participants",
+    "setting": "model comparison",
+    "statistic": null,
+    "reliability": null,
+    "justification": "KLD served as a unidimensional measure of posterior belief prediction accuracy."
+  }
+]

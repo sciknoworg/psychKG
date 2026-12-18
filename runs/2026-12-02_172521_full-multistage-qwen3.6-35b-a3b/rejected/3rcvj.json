@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.8
+    },
+    "record": {
+      "construct": "sunk cost bias",
+      "normalized_construct": null,
+      "measured_by": "story-based vignettes",
+      "population": "5-to 6-year-olds and adults",
+      "setting": "child-care centers, schools, and Amazon Mechanical Turk",
+      "statistic": "Wald χ2 (1) = 34.28, p < .001 (adults); Wald χ2 (1) = 0.90, p = .342 (children)",
+      "reliability": null,
+      "justification": "We investigated young children's ability to anticipate the sunk cost bias in four experiments. In each experiment, children were shown stories where an agent collects two identical objects, one easier to obtain and the other difficult."
+    }
+  }
+]

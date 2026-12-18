@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "gambling problem severity",
+    "normalized_construct": null,
+    "measured_by": "Problem Gamblers Severity Index",
+    "population": "GD patients and healthy controls",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the start of the experimental tasks, subjects filled in questionnaires measuring gambling problem severity (Problem Gamblers Severity Index, PGSI) 52 , depressive symptoms (Hamilton Depression Rating Scale, HDRS) 53 , behavioral inhibition and activation system (BIS/BAS) 54 and gambling beliefs (Gamblers Beliefs Questionnaire, GBQ, GD only) 55 ."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Hamilton Depression Rating Scale",
+    "population": "GD patients and healthy controls",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the start of the experimental tasks, subjects filled in questionnaires measuring gambling problem severity (Problem Gamblers Severity Index, PGSI) 52 , depressive symptoms (Hamilton Depression Rating Scale, HDRS) 53 , behavioral inhibition and activation system (BIS/BAS) 54 and gambling beliefs (Gamblers Beliefs Questionnaire, GBQ, GD only) 55 ."
+  },
+  {
+    "construct": "behavioral inhibition and activation system",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS",
+    "population": "GD patients and healthy controls",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the start of the experimental tasks, subjects filled in questionnaires measuring gambling problem severity (Problem Gamblers Severity Index, PGSI) 52 , depressive symptoms (Hamilton Depression Rating Scale, HDRS) 53 , behavioral inhibition and activation system (BIS/BAS) 54 and gambling beliefs (Gamblers Beliefs Questionnaire, GBQ, GD only) 55 ."
+  },
+  {
+    "construct": "gambling beliefs",
+    "normalized_construct": null,
+    "measured_by": "Gamblers Beliefs Questionnaire",
+    "population": "GD patients",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the start of the experimental tasks, subjects filled in questionnaires measuring gambling problem severity (Problem Gamblers Severity Index, PGSI) 52 , depressive symptoms (Hamilton Depression Rating Scale, HDRS) 53 , behavioral inhibition and activation system (BIS/BAS) 54 and gambling beliefs (Gamblers Beliefs Questionnaire, GBQ, GD only) 55 ."
+  },
+  {
+    "construct": "gambling propensity",
+    "normalized_construct": null,
+    "measured_by": "mixed gamble task",
+    "population": "GD patients and healthy controls",
+    "setting": "laboratory task with eye-tracking",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Gamble propensity was measured as the percentage of accepted gambles per subject."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "GD patients and healthy controls",
+    "setting": "after each choice in the mixed gamble task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each choice participants rated their confidence on a scale from 1 (not sure) to 7 (very sure) (unlimited time)."
+  },
+  {
+    "construct": "attentional focus",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000",
+    "population": "GD patients and healthy controls",
+    "setting": "during the mixed gamble task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Dwell times reflect attentional focus, which we recorded separately for gains and losses (see AOIs in Figure 1B)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "basic choice model",
+    "population": "GD patients and healthy controls",
+    "setting": "mixed gamble task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To compute loss aversion, we extracted random slopes for the effects of gains and losses per subject from the basic choice model (Table S1A) , in which the predictors were not z-scored in order to preserve the interpretation of the loss aversion parameter. Slopes represent the size of the contribution of the potential gain and loss values to each subject's choice. The ratio of the individual beta-weights was taken as a measure of loss aversion: λ = | βloss / βgain |."
+  }
+]

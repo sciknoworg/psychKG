@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "compositional reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit paradigm",
+    "population": "adults recruited via Prolific",
+    "setting": "online behavioural study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate compositional reinforcement learning in humans, we developed a novel multi-armed bandit paradigm based on previous works 20, 29, 30 as illustrated in Fig. 1."
+  },
+  {
+    "construct": "compositional reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "compositional bandit task",
+    "population": "adults recruited via Prolific",
+    "setting": "online behavioural study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While one might argue that the proposed compositional bandit task is too simplistic, we found that human behaviour systematically deviated from optimality, implying that the task complexity was appropriate for the investigated research question."
+  }
+]

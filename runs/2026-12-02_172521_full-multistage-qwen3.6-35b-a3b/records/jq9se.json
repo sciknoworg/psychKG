@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "advice taking",
+    "normalized_construct": null,
+    "measured_by": "weight of advice (WOA) index",
+    "population": "university students",
+    "setting": "online survey",
+    "statistic": "d = 1.55",
+    "reliability": null,
+    "justification": "Our main dependent variable was Harvey and Fischer's (1997) weight of advice (WOA) index, which is calculated as the ratio of the distance between participants' final and initial judgments to the distance between ChatGPT's advice and participants' initial judgment."
+  }
+]

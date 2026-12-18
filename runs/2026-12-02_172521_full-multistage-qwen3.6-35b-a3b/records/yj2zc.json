@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "choice performance",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "Pompeu Fabra University subject pool",
+    "setting": "laboratory task",
+    "statistic": "mean rank of 1.69 (SE = 0.03) in the first block, to 1.50 (SE = 0.03) in the fourth block",
+    "reliability": null,
+    "justification": "We measured participants' performance in the choice task as the mean rank of options chosen in each block of 40 trials in the task."
+  },
+  {
+    "construct": "criterion value estimation",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "Pompeu Fabra University subject pool",
+    "setting": "laboratory task",
+    "statistic": "mean Spearman correlation (0.63, SE = 0.07)",
+    "reliability": null,
+    "justification": "The estimation task was comprised of 40 trials, where in each trial participants saw the cues characterizing a single option and their goal was to predict the criterion value of the presented option ( Figure 1b)."
+  },
+  {
+    "construct": "cue weight learning",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "Pompeu Fabra University subject pool",
+    "setting": "laboratory task",
+    "statistic": "mean RMSE (154, SE = 4.59)",
+    "reliability": null,
+    "justification": "The estimation task results established that most participants learned cue weights-to perform well in this task participants had to know cue weights rather than just cue order."
+  },
+  {
+    "construct": "cue order learning",
+    "normalized_construct": null,
+    "measured_by": "insight questions",
+    "population": "Pompeu Fabra University subject pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Insight questions provided us with another window into participants' learning in the choice task. Every 40 trials in the choice task we asked participants to rate the strength of each cue's effect on option value."
+  },
+  {
+    "construct": "choice strategies",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "Pompeu Fabra University subject pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fitted WADD and DE model to each individual's data from the choice task (see The formal models Section for de-tails on choice models and Supplemental Material for fitting procedure)."
+  },
+  {
+    "construct": "strategy selection",
+    "normalized_construct": null,
+    "measured_by": "choice-learning-estimation paradigm",
+    "population": "Pompeu Fabra University subject pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we introduced the CLE paradigm that allowed us to investigate the interplay between strategy selection and learning about the structure of the environment."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "human error bias",
+    "normalized_construct": null,
+    "measured_by": "Ratings of Event Cause",
+    "population": "undergraduate students and professional industrial incident investigators",
+    "setting": "testing booklets",
+    "statistic": "dunb = .97",
+    "reliability": null,
+    "justification": "Participants used an open-ended box to state their hypothesis of what directly caused the workplace event and then allocated the cause of the event between the factors they identified as causal (e.g., tire man 50%; tire 20%; tire cage 30%)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "Meta-cognitive Reports",
+    "population": "undergraduate students and professional industrial incident investigators",
+    "setting": "testing booklets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated the likelihood that their hypothesis would be proven correct (1 = extremely unlikely to 9 = extremely likely) and the number that best reflected how objective they believe they were in their evaluation of the evidence (1 = not objective to 9 = extremely objective)."
+  },
+  {
+    "construct": "objectivity",
+    "normalized_construct": null,
+    "measured_by": "Meta-cognitive Reports",
+    "population": "undergraduate students and professional industrial incident investigators",
+    "setting": "testing booklets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They rated the likelihood that their hypothesis would be proven correct (1 = extremely unlikely to 9 = extremely likely) and the number that best reflected how objective they believe they were in their evaluation of the evidence (1 = not objective to 9 = extremely objective)."
+  }
+]

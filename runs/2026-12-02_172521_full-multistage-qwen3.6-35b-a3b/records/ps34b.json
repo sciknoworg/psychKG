@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "willingness to donate",
+    "normalized_construct": null,
+    "measured_by": "Willingness to Donate (WTD) judgements",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were then directed to a site that described a kindergarten with 100 children from low-income families and asked participants how much they would be willing to donate:"
+  },
+  {
+    "construct": "willingness to donate",
+    "normalized_construct": null,
+    "measured_by": "Direct Asking (DA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the control condition (as in Hsee et al., 2013), participants were asked directly how much they would be willing to donate to buy Christmas gifts for 100 children:"
+  },
+  {
+    "construct": "willingness to donate",
+    "normalized_construct": null,
+    "measured_by": "Classical Unit Asking (CUA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the CUA condition (as in Hsee et al., 2013), participants first indicated how much they would be willing to donate to help one child and only afterwards (on a separate page) asked how much they would be willing to help 100 children."
+  },
+  {
+    "construct": "willingness to donate",
+    "normalized_construct": null,
+    "measured_by": "Sequential Unit Asking (SUA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the SUA condition (novel to this study), participants were also asked to indicate how much they would be willing to donate to help one child first (as in the CUA condition). However, instead of extending directly to 100 children, we scaled up the scope sequentially by asking (on separate pages) their WTD judgements for 2, 5, 10, 20, 50, and only then 100 children."
+  },
+  {
+    "construct": "contingent valuation judgements",
+    "normalized_construct": null,
+    "measured_by": "contingent valuation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the contingent valuation task, all asking techniques (including direct asking) showed scope sensitivity."
+  },
+  {
+    "construct": "desire for consistency",
+    "normalized_construct": null,
+    "measured_by": "desire for consistency measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each Unit Asking condition also included the following, exploratory, desire for consistency measure: \"You said you would give X dollars for a single child and Y dollars for the group of N children. In doing so, were you trying to be consistent? That is, were you trying to allocate for each child in the group of N children as much of money as for the single child? (1 = not at all, 4 = somewhat 7= yes, absolutely)\"."
+  }
+]

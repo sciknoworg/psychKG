@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Handedness",
+    "normalized_construct": null,
+    "measured_by": "Edinburgh Handedness Inventory",
+    "population": "20 healthy, right-handed, native German speakers aged 18 to 35 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the start of the experiment, the participants were assessed with Edinburgh Handedness Inventory (EHI; Oldfield, 1971)."
+  },
+  {
+    "construct": "semantic processing",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "20 healthy, right-handed, native German speakers aged 18 to 35 years",
+    "setting": "computer in a university laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To capture this effect experimentally, participants (n = 20) performed a lexical decision task on targets preceded by either one prime (short condition) or three semantically related primes (long condition)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model",
+    "population": "20 healthy, right-handed, native German speakers aged 18 to 35 years",
+    "setting": "computer in a university laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "DDM is a framework well suited to characterize the underlying decision processes reflected in RT and accuracy data, particularly when tasks involve accumulating evidence towards a decision boundary(e.g. Berger et al., 2022;Tillman et al., 2017;Wagenmakers et al., 2008)."
+  }
+]

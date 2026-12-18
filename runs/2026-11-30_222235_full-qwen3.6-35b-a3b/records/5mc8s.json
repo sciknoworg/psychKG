@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "political knowledge",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT) framework",
+    "population": "representative U.S. sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure the accuracy of participants' political knowledge, we used d ′ as specified in an SDT framework (Macmillan & Creelman, 2004) to quantify participants' ability to discern true from false political statements based on their true-positive and false-positive rates."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Bayesian procedure",
+    "population": "representative U.S. sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To compute metacognitive efficiency, we employed a hierarchical Bayesian procedure , adapting the code provided at https://github.com/smfleming/HMeta-d."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They then judged whether each statement was true or false (knowledge; \"True\" or \"False\") and how confident they were in their decision (confidence; \"Definitely\" [high] or \"Probably\" [low]) on the following scale: (1) Definitely True; (2) Probably True; (3) Probably False; (4) Definitely False."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-d ′",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we computed metacognitive sensitivity at the level of knowledge distributions. This approach defines an additional d ′ -meta-d ′ -as the level of knowledge that a metacognitively ideal respondent would need to produce the observed confidence data."
+  }
+]

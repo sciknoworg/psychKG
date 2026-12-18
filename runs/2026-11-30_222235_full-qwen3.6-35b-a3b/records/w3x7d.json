@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "state motivation",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "self-report survey via smartphone notifications",
+    "statistic": null,
+    "reliability": null,
+    "justification": "State motivation was the sum score of four motivation items ( Figure 1A), derived from Apathy Motivation Index (Ang et al., 2017) and validated in a prior independent sample (Supplementary Material)."
+  },
+  {
+    "construct": "trait apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale and Apathy Motivation Index",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "baseline self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To capture this, we took a dimensional approach and derived a single apathy score through confirmatory factor analysis (CFA) of apathy-motivation (Apathy Evaluation Scale & Apathy Motivation Index), fatigue (Multidimensional Fatigue Inventory), conscientiousness and extraversion questionnaire subscales (Five-Factor Model Rating Form)."
+  },
+  {
+    "construct": "trait impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "baseline self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "trait depression-anxiety",
+    "normalized_construct": null,
+    "measured_by": "Depression-Anxiety-Stress-21",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "baseline self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess traits relevant to motivation, participants completed several validated questionnaires in the order; Apathy Motivation Index (Ang et al., 2017), Apathy Evaluation Scale (Marin et al., 1991), Five-Factor Model Rating Form (Mullins-Sweatt et al., 2006), Barratt Impulsivity Scale (Patton et al., 1995), Depression-Anxiety-Stress-21 (Lovibond & Lovibond, 1995), Snaith-Hamilton Pleasure Scale (Snaith et al., 1995) and Multidimensional Fatigue Inventory (Shahid et al., 2011)."
+  },
+  {
+    "construct": "effort-based decision making",
+    "normalized_construct": null,
+    "measured_by": "smartphone-based effort-based choice task",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "self-report survey via smartphone notifications",
+    "statistic": null,
+    "reliability": "mean ICCP(choice)=0.78±0.02, 95% CI [0.74, 0.82]",
+    "justification": "The test re-test reliability of physical effort (mean lag between power button presses) and the probability of choosing the higher effort option (P{choice}, Figure 3A) were both moderate-high across all (total = 28) 2-game combinations (mean ICCP(choice)=0.78±0.02, 95% CI [0.74, 0.82]; mean ICCeffort=0.85±0.01, 95% CI [0.83, 0.87]; Figure 3D)."
+  },
+  {
+    "construct": "response vigour",
+    "normalized_construct": null,
+    "measured_by": "smartphone-based effort-based choice task",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "self-report survey via smartphone notifications",
+    "statistic": null,
+    "reliability": "mean ICCeffort=0.85±0.01, 95% CI [0.83, 0.87]",
+    "justification": "The test re-test reliability of physical effort (mean lag between power button presses) and the probability of choosing the higher effort option (P{choice}, Figure 3A) were both moderate-high across all (total = 28) 2-game combinations (mean ICCP(choice)=0.78±0.02, 95% CI [0.74, 0.82]; mean ICCeffort=0.85±0.01, 95% CI [0.83, 0.87]; Figure 3D)."
+  },
+  {
+    "construct": "state happiness",
+    "normalized_construct": null,
+    "measured_by": "single-item self-report",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "self-report survey via smartphone notifications",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Covariate items were happiness (\"Right now, I feel happy\"), fatigue (\"Right now, I feel tired\"), and sleep quality (\"Last night, I slept well\"). Participants endorsed all items on a 7-point Likert scale (totally untrue, mostly untrue, slightly untrue, neither true or untrue, slightly true, mostly true, totally true)."
+  },
+  {
+    "construct": "state fatigue",
+    "normalized_construct": null,
+    "measured_by": "single-item self-report",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "self-report survey via smartphone notifications",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Covariate items were happiness (\"Right now, I feel happy\"), fatigue (\"Right now, I feel tired\"), and sleep quality (\"Last night, I slept well\"). Participants endorsed all items on a 7-point Likert scale (totally untrue, mostly untrue, slightly untrue, neither true or untrue, slightly true, mostly true, totally true)."
+  },
+  {
+    "construct": "state sleep quality",
+    "normalized_construct": null,
+    "measured_by": "single-item self-report",
+    "population": "155 healthy adults (18-45 years, 50% female) recruited online",
+    "setting": "self-report survey via smartphone notifications",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Covariate items were happiness (\"Right now, I feel happy\"), fatigue (\"Right now, I feel tired\"), and sleep quality (\"Last night, I slept well\"). Participants endorsed all items on a 7-point Likert scale (totally untrue, mostly untrue, slightly untrue, neither true or untrue, slightly true, mostly true, totally true)."
+  }
+]

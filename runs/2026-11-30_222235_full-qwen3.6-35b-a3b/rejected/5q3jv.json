@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 69.9
+    },
+    "record": {
+      "construct": "Big Five personality traits",
+      "normalized_construct": null,
+      "measured_by": "Ten-Item Personality Inventory (TIPI)",
+      "population": "113,083 individuals across 164 countries",
+      "setting": "large-scale international survey",
+      "statistic": null,
+      "reliability": "Cronbach alphas (scale reliability coefficient) were .67, .3, .54, .65, and .4 for the Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience scales",
+      "justification": "Personality trait. Based on the Ten-Item Personality Inventory (TIPI) (Gosling, Rentfrow, Swann, 2003). The Cronbach alphas (scale reliability coefficient) were .67, .3, .54, .65, and .4 for the Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience scales, with inter-item correlation of .5, .18, .37, .49, and .25, respectively."
+    }
+  }
+]

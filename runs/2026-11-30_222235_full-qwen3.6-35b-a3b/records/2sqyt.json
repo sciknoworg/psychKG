@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Subjective value",
+    "normalized_construct": null,
+    "measured_by": "0-10 rating scale",
+    "population": "participants recruited from Brown University and the general community",
+    "setting": "computer-based rating phase",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the subsequent rating phase participants were asked to rate how much they liked the remaining items individually on a scale from 0 (not at all) to 10 (a great deal)."
+  },
+  {
+    "construct": "Value confidence",
+    "normalized_construct": null,
+    "measured_by": "1-5 confidence rating scale",
+    "population": "participants recruited from Brown University and the general community",
+    "setting": "computer-based rating phase",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated their confidence in the value ratings on a scale from 1 (not at all) to 5 (very) by pressing the corresponding number key on a keyboard."
+  }
+]

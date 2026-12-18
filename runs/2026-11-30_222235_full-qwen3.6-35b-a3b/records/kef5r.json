@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "regulatory focus in sexuality",
+    "normalized_construct": null,
+    "measured_by": "9-item scale developed by Rodrigues and colleagues (2019)",
+    "population": "single young adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .74 for prevention focus; α = .82 for promotion focus",
+    "justification": "We used the 9-item scale developed by Rodrigues and colleagues (2019) to assess prevention focus (three items, α = .74; e.g., \"Not being careful enough in my sex life has gotten me into trouble at times\", all reverse-coded) and promotion focus (six items, α = .82; e.g., \"I am typically striving to fulfill my desires with my sex life\"). Responses were given in 7-point scales (1 = Not at all true of me to 7 = Very true of me)."
+  },
+  {
+    "construct": "perceived risk of HIV infection",
+    "normalized_construct": null,
+    "measured_by": "4-item scale selected from Napper and colleagues (2012)",
+    "population": "single young adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .70",
+    "justification": "We selected four items from the original scale developed by Napper and colleagues (2012). Based on the data provided in the Portuguese validation study (Martins et al., 2019), we selected the items with the highest factor loadings to assess perceived chances of infection (one item: \"I think my chances of getting infected with HIV are…\", 1 = Zero to 7 = Very large), vulnerability to infection (two items: \"I worry about getting infected with HIV\", 1 = None of the time to 7 = All of the time; \"What is your gut feeling about how likely you are to get infected with HIV?\", 1 = Extremely unlikely to 7 = Extremely likely), and salience of risk (one item: \"Picturing myself getting HIV is something I find…\", 1 = Very hard to do to 7 = Very easy to do). Items were mean aggregated (α = .70), with higher scores indicating a more perceived risk of infection."
+  },
+  {
+    "construct": "condom use attitudes",
+    "normalized_construct": null,
+    "measured_by": "UCLA Multidimensional Condom Attitudes Scale (MCAS)",
+    "population": "single young adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .71, α = .77, α = .80, α = .72, and α = .89",
+    "justification": "We used the 25-item scale originally developed by Helweg-Larsen and Collins (Helweg-Larsen & Collins, 1994) to assess condom use attitudes. This scale has five independent evaluative dimensions: (1) condom as reliable and effective (four items, e.g., \"I think condoms are an excellent means of contraception\"), (2) condom use as pleasurable (four items; e.g., \"The use of condoms can make sex more stimulating\"), (3) stigma associated with condoms (four items; e.g., \"Women think men who use condoms are jerks\"), (4) embarrassment about the negotiation and use of condoms (four items; e.g., \"It is easy to suggest to my partner that we use a condom\"), and (5) embarrassment about condom purchase (five items; e.g., \"I always feel really uncomfortable when I buy condoms\")."
+  },
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big-Five Inventory-10",
+    "population": "single young adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the 10-item scale proposed by Rammstedt and John (2007) to assess extraversion (two items, Spearman's rho = .46, p < .001; e.g., \"I see myself as someone who is outgoing, sociable\"), agreeableness (two items, Spearman's rho = .13, p = .009; e.g., \"I see myself as someone who is generally trusting\"), conscientiousness (two items, Spearman's rho = .15, p = .003; e.g., \"I see myself as someone who does a thorough job\"), neuroticism (two items, Spearman's rho = .39, p < .001; e.g., \"I see myself as someone who gets nervous easily\"), and openness (two items, Spearman's rho = .18, p < .001; e.g., \"I see myself as someone who has an active imagination\")."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.2
+    },
+    "record": {
+      "construct": "media literacy",
+      "normalized_construct": null,
+      "measured_by": "media literacy measures",
+      "population": "1,128 US adults",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "For knowledge-based variables, we included two measures of media literacy and one measure of political knowledge. The first media literacy measure assessed participants' knowledge of the Facebook algorithm: \"How are decisions about what stories to show people on Facebook made?\" (1 = At Random, 2 = By editors and journalists that work for news outlets, 3 = By editors and journalists that work for Facebook, 4 = By computer analysis of what stories might interest you) (Sirlin et al., 2021). The second media literacy measure was a four-item digital literacy quiz (e.g., \"Which of the following four passwords is the most secure?\" 1 = WTh@5Z, 2 = Boat1234, 3 = intro*48, 4 = 123456; Levin & Redmiles, 2021)."
+    }
+  }
+]

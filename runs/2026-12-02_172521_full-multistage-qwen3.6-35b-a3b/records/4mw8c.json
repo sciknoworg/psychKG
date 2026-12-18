@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "cognitive sequential dependencies",
+    "normalized_construct": null,
+    "measured_by": "Review Polarity Index (RPI)",
+    "population": "YELP users",
+    "setting": "naturally occurring online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This paper investigates an effect known as cognitive sequential dependence in decision making, using five-point rating in term of review polarity index (RPI) of each user's reviews by natural language processing about a services or businesses in YELP."
+  }
+]

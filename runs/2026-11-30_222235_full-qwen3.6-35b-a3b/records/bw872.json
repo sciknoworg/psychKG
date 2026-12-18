@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "general imagery vividness",
+    "normalized_construct": null,
+    "measured_by": "Vividness of Visual Imagery Questionnaire (VVIQ)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior to the start of the main task, participants filled out the Vividness of Visual Imagery Questionnaire (VVIQ 71,72 ). The VVIQ measures people's general imagery vividness and also serves the purpose of clearly explaining the concept of mental imagery and the imagery vividness scale."
+  },
+  {
+    "construct": "imagery vividness",
+    "normalized_construct": null,
+    "measured_by": "imagery vividness scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each trial, participants were asked to rate their imagery vividness on a scale from 1 (not vivid at all) to 5 (as vivid as real seeing)."
+  },
+  {
+    "construct": "perceptual reality monitoring",
+    "normalized_construct": null,
+    "measured_by": "reality monitoring task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After rating the vividness of the 10 th trial, participants were asked: \"On the last trial, was there a grating presented on the screen?\" The response options were: \"No, there was only noise on the screen, any grating I saw was my imagination [No]; Yes, there was actually a left-tilted grating on the screen [Left tilted]; Yes, there was actually a right-tilted grating on the screen [Right tilted]\"."
+  },
+  {
+    "construct": "confidence in reality judgment",
+    "normalized_construct": null,
+    "measured_by": "five-point confidence scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After this, they were asked to rate their confidence in this decision on a five-point scale."
+  },
+  {
+    "construct": "discrimination sensitivity",
+    "normalized_construct": null,
+    "measured_by": "forced-choice discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, to ensure that all included participants could detect the stimuli at this contrast level, after the main experiment participants performed a standard forced-choice discrimination task on the left and right-tilted gratings presented at the same contrast in the same dynamic noise schema for 40 trials."
+  }
+]

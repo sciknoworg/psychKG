@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk attitude",
+    "normalized_construct": null,
+    "measured_by": "Bayesian observer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We proposed an approximate Bayesian observer to assess an agent's risk attitude."
+  },
+  {
+    "construct": "risk-taking tendency",
+    "normalized_construct": null,
+    "measured_by": "sequential scenario",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a sequential scenario where an observer watched the other person's choices between a high-risk gamble and a guaranteed smaller reward."
+  },
+  {
+    "construct": "risk attitude",
+    "normalized_construct": null,
+    "measured_by": "gambling game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each trial, artificial agents are required to decide whether to accept or reject a risky gamble."
+  }
+]

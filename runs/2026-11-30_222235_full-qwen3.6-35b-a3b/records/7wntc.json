@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "economic decision making task",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": "online testing session on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed an economic decision making task consisting of different choice options varying in monetary payout and odds of winning, which had been used in previous studies to quantify individuals' risk preferences in adult (Chung et al., 2015;Levy et al., 2010;Sip et al., 2015;Tymula et al., 2012, Powers et al., 2018 and adolescent samples (Tymula et al., 2012, Powers et al., 2018."
+  },
+  {
+    "construct": "risk attitudes",
+    "normalized_construct": null,
+    "measured_by": "probabilistic choice model",
+    "population": null,
+    "setting": null,
+    "statistic": "Parameter recovery showed that both models recovered robustly (r > 0.7).",
+    "reliability": null,
+    "justification": "we fit a probabilistic choice model with two free parameters to each participant's choices for Baseline and Friend Predicted conditions to quantify individual risk attitudes (Gilaie-Dotan et al., 2014;Levy & Glimcher, 2011;Levy et al., 2012;Levy et al., 2010)."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "Proportion of Risky Choices",
+    "population": null,
+    "setting": null,
+    "statistic": "Mean Proportion of Risky Choices in Friend Predicted vs. Baseline: .52 vs. . 49,B=0.10,z=1.57,SE=0.06,p=.116",
+    "reliability": null,
+    "justification": "We also report results using Proportion of Risky Choices, calculated as the number of risky options chosen divided by total number of trials within a condition for each participant, as a more coarse-grained measure of risk preference to present trends in raw data for completeness."
+  },
+  {
+    "construct": "beliefs about peer's risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Friend Predicted condition",
+    "population": null,
+    "setting": null,
+    "statistic": "Mean Alpha in Friend Predicted vs. Baseline: 0.63 vs. 0.55, B=0.08, t=2.45, SE=0.03, p=.015",
+    "reliability": null,
+    "justification": "This analysis evaluated the relationship between age and the discrepancy between how risk seeking participants predicted their friend to be and how risk seeking their friend actually was by comparing Alpha from the Baseline condition and the Friend Predicted condition."
+  },
+  {
+    "construct": "prosocial considerations",
+    "normalized_construct": null,
+    "measured_by": "Desired Opposite vs. Opposite conditions",
+    "population": null,
+    "setting": null,
+    "statistic": "Mean Desired Opposite vs. Opposite: 0.46 vs. 0.35,B=0.11,t=3.21,SE=0.03,p=.002",
+    "reliability": null,
+    "justification": "Evaluating the difference in how much friend outcome is weighed in one's decision relative to their own based on our computational model, there was a main effect of condition (Mean Desired Opposite vs. Opposite: 0.46 vs. 0.35,B=0.11,t=3.21,SE=0.03,p=.002), indicating participants on average weighed friend-outcome more when they made decisions from their friend's perspective than from their own."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "fingerprint discrimination",
+    "normalized_construct": null,
+    "measured_by": "fingerprint discrimination task",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use three experiments to test the ability of the LBA to account for fingerprint discrimination decisions made by novices."
+  },
+  {
+    "construct": "threshold",
+    "normalized_construct": null,
+    "measured_by": "fingerprint discrimination task",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A response is triggered when level of evidence in an accumulator breaches the threshold (b) associated with that response alternative."
+  },
+  {
+    "construct": "mean rate of evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "fingerprint discrimination task",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rate of evidence accumulation within a trial is sampled from a normal distribution with mean v and standard deviation sv."
+  },
+  {
+    "construct": "rate variability",
+    "normalized_construct": null,
+    "measured_by": "fingerprint discrimination task",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rate variability parameters captures the heterogeneity in the quality of the stimulus and attention (Palada et al., 2018;Ratcliff, 1978)."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "fingerprint discrimination task",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the model includes a non-decision time parameter (Ter). Observed response times are accounted for by first partitioning the response times into non-decision time and decision time components."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "fingerprint discrimination task",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined the effect of the stimulus type manipulation on the RTs for correct responses, the RTs for incorrect responses, and accuracy."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "fingerprint discrimination task",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected participants' keypresses and time to respond on each trial."
+  },
+  {
+    "construct": "discriminability",
+    "normalized_construct": null,
+    "measured_by": "fingerprint discrimination task",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The LBA captures the discriminability of the stimulus via the rate parameters."
+  }
+]

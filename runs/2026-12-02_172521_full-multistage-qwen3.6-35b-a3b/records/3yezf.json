@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "willingness to wait",
+    "normalized_construct": null,
+    "measured_by": "willingness-to-wait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To operationalize participants' willingness to wait, we constructed a Kaplan-Meier survival curve for each participant using all trials in the decision-making block."
+  },
+  {
+    "construct": "persistence",
+    "normalized_construct": null,
+    "measured_by": "willingness-to-wait task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each of the studies described in this paper, participants performed a willingness-towait task that has been used previously to study persistence (McGuire & Kable, 2012)."
+  },
+  {
+    "construct": "willingness to wait",
+    "normalized_construct": null,
+    "measured_by": "self-reported ideal maximum waiting time",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the decision-making block of the willingness-to-wait task, participants were asked to explicitly report what giving-up time they thought was ideal. They were shown the same progress bar that they had seen throughout the task (with the length corresponding to 32 s) and were instructed as follows: \"Please mark what you think is the ideal maximum waiting time. That is, when should you give up on a token that has not yet matured?\" The mark that participants made was then converted to a time in seconds, rounded to the nearest hundredth of a second."
+  }
+]

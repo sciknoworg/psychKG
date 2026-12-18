@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our empirical plan builds on a prominent existing scale for modeling domain and individual differences in everyday risky decisions, the Domain Specific Risk-Taking scale (DOSPERT) (Blais & Weber, 2006;Weber et al., 2002)."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "extended DOSPERT inventory",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 150 items used in our study were taken from the extended DOSPERT inventory. As with the original DOSPERT inventory, the extended DOSPERT inventory covered five established domains of risky choice: financial, ethical, social, health, and recreational."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Domain Specific Risk-Taking Scale (DOSPERT) uses an inventory of 30 or 40 common behaviors sampled from five different domains: health, recreation, social behavior, ethical behavior, and financial decision making. It asks people to rate their propensity of committing each of the behaviors in the scale, and uses observed ratings to understand the differences between different individuals and groups, as well as between different items and domains (Blais & Weber, 2006; Weber et al., 2002)."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "Big Five personality inventory",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a Big Five personality inventory that measured their levels of extraversion, agreeableness, conscientiousness, neuroticism, and openness to experience. The inventory consisted of 10 items that were rated on a 5-point Likert scale from 1 (strongly disagree) to 5 (strongly agree) (Rammstedt & John, 2007)"
+  },
+  {
+    "construct": "agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Big Five personality inventory",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a Big Five personality inventory that measured their levels of extraversion, agreeableness, conscientiousness, neuroticism, and openness to experience. The inventory consisted of 10 items that were rated on a 5-point Likert scale from 1 (strongly disagree) to 5 (strongly agree) (Rammstedt & John, 2007)"
+  },
+  {
+    "construct": "conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Big Five personality inventory",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a Big Five personality inventory that measured their levels of extraversion, agreeableness, conscientiousness, neuroticism, and openness to experience. The inventory consisted of 10 items that were rated on a 5-point Likert scale from 1 (strongly disagree) to 5 (strongly agree) (Rammstedt & John, 2007)"
+  },
+  {
+    "construct": "neuroticism",
+    "normalized_construct": null,
+    "measured_by": "Big Five personality inventory",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a Big Five personality inventory that measured their levels of extraversion, agreeableness, conscientiousness, neuroticism, and openness to experience. The inventory consisted of 10 items that were rated on a 5-point Likert scale from 1 (strongly disagree) to 5 (strongly agree) (Rammstedt & John, 2007)"
+  },
+  {
+    "construct": "openness to experience",
+    "normalized_construct": null,
+    "measured_by": "Big Five personality inventory",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a Big Five personality inventory that measured their levels of extraversion, agreeableness, conscientiousness, neuroticism, and openness to experience. The inventory consisted of 10 items that were rated on a 5-point Likert scale from 1 (strongly disagree) to 5 (strongly agree) (Rammstedt & John, 2007)"
+  }
+]

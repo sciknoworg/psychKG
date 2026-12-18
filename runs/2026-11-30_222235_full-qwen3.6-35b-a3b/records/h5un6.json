@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "psychological distress",
+    "normalized_construct": null,
+    "measured_by": "Kessler Psychological Distress Scale (KPDS)",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .96",
+    "justification": "Internal consistency for this study was high (α = .96)."
+  },
+  {
+    "construct": "attitudes towards mental health care",
+    "normalized_construct": null,
+    "measured_by": "Mental Help Seeking Attitudes Scale (MHSAS)",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .90",
+    "justification": "Hammer and colleagues also demonstrated high internal consistency (α = .93) and temporal stability over three weeks; we observed a high internal consistency (α = .90)."
+  },
+  {
+    "construct": "perceived mental health professional sexual minority affirmativeness",
+    "normalized_construct": null,
+    "measured_by": "Gay Affirmative Practice Scale (GAP)",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "Internal consistency for the present study was high (α = .93)."
+  },
+  {
+    "construct": "perceived mental health professional sexual minority prejudice",
+    "normalized_construct": null,
+    "measured_by": "Attitudes Toward Homosexuality (ATH) scale",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "Internal consistency for this study was high (α = .93)."
+  },
+  {
+    "construct": "self-concealment",
+    "normalized_construct": null,
+    "measured_by": "Self-Concealment Scale (SCS)",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "Internal consistency for this study was high (α = .92)."
+  },
+  {
+    "construct": "social support",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Scale of Perceived Social Support (MSPSS)",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "Internal consistency for this study with the two subscales was high (α = .92)."
+  },
+  {
+    "construct": "perceived help-seeking stigma",
+    "normalized_construct": null,
+    "measured_by": "Stigma Scale for Receiving Psychological Help",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .86",
+    "justification": "Internal consistency for this study was good (α = .86)."
+  },
+  {
+    "construct": "structural barriers",
+    "normalized_construct": null,
+    "measured_by": "Perceived Barriers to Mental Health Treatment Scale",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .68",
+    "justification": "Internal consistency for this study with the 3-item scale was adequate (α = .68; Ponterotto & Charter, 2009)."
+  },
+  {
+    "construct": "help-seeking intentions",
+    "normalized_construct": null,
+    "measured_by": "Mental Help-Seeking Intention Scale (MHSIS)",
+    "population": "sexual minorities",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "Internal consistency for this study was high (α = .93)."
+  }
+]

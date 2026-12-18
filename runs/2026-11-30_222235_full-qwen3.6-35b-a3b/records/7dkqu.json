@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "implicit attitudes",
+    "normalized_construct": null,
+    "measured_by": "evaluative priming task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "One such measure is the evaluative priming task, developed by Fazio and colleagues (1986). In this task, participants categorize target concepts (e.g., happiness, racism) as positive or negative. Preceding the target, participants briefly see a prime word that is clearly positive (e.g., love) or negative (e.g., hate)."
+  },
+  {
+    "construct": "romantic interest",
+    "normalized_construct": null,
+    "measured_by": "Tinder profile ratings",
+    "population": "heterosexual single female participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to view Tinder profiles of males and indicate whether the potential suitor seemed likeable, whether they would \"swipe right\" on him (i.e., chat him up), and whether they would go out on a date with him."
+  },
+  {
+    "construct": "likelihood of re-election",
+    "normalized_construct": null,
+    "measured_by": "What do you think is the likelihood that Representative Johnson will be re-elected?",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "What do you think is the likelihood that Representative Johnson will be re-elected?\" (1 = very unlikely, 7 = very likely)"
+  },
+  {
+    "construct": "slogan liking",
+    "normalized_construct": null,
+    "measured_by": "To what extent do you like the slogan?",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To what extent do you like the slogan?\" (1 = dislike very much, 5 = like very much)"
+  },
+  {
+    "construct": "warmth and competence",
+    "normalized_construct": null,
+    "measured_by": "Average of standardized ratings of the extent to which Daniel seemed warm (6 items), competent (6 items), and whether his change was a good thing or bad thing.",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Average of standardized ratings of the extent to which Daniel seemed warm (6 items), competent (6 items), and whether his change was a good thing or bad thing."
+  }
+]

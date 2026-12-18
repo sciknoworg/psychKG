@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "emotions",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM)",
+    "population": "participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We let deciders rate their emotions directly after receiving feedback on a three dimensions scale. The dimensions are valence (from sad to happy), arousal (from calm to excited) and dominance (from powerless to powerful). We elicit those dimensions with the Self-Assessment Manikin (SAM)."
+  },
+  {
+    "construct": "economic values",
+    "normalized_construct": null,
+    "measured_by": "World Value Survey (WVS)",
+    "population": "participants",
+    "setting": "post-experimental questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "WVS A measure of economic values from the World Value Survey (Haerpfer et al., 2022), which contrasts collectivist and individualist attitudes."
+  },
+  {
+    "construct": "guilt and shame proneness",
+    "normalized_construct": null,
+    "measured_by": "GASP",
+    "population": "participants",
+    "setting": "post-experimental questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "GASP A measure of guilt and shame proneness (Cohen et al., 2011), which gives insights into how individuals differ in their emotional responses to situations involving moral or social transgressions."
+  },
+  {
+    "construct": "personality",
+    "normalized_construct": null,
+    "measured_by": "Big5",
+    "population": "participants",
+    "setting": "post-experimental questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Big5 A short measure of personality along the Big Five in 15 questions (Rammstedt and John, 2007)."
+  },
+  {
+    "construct": "psychological reactance",
+    "normalized_construct": null,
+    "measured_by": "HPRS",
+    "population": "participants",
+    "setting": "post-experimental questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "HPRS A measure of reactance, as a determinant of how feedback is received (Dillard and Shen, 2005). The scale assesses various aspects of psychological reactance, such as feelings of resistance, anger, and opposition to perceived threats to one's freedom."
+  }
+]

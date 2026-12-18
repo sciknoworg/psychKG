@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.2
+    },
+    "record": {
+      "construct": "accuracy",
+      "normalized_construct": null,
+      "measured_by": "task transform paradigm",
+      "population": "first-year Psychology students",
+      "setting": "computerized task",
+      "statistic": "β = 0.072, SE = 0.021, p = .001",
+      "reliability": null,
+      "justification": "The results of the logistic regression on the accuracy data revealed a main effect of CTI, β = 0.072, SE = 0.021, p = .001, with longer CTI being associated with higher accuracy, indicating that task preparation benefited from longer CTIs in general."
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Trait psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Self-Report Psychopathy scale, version III (SRP-III)",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .79, .77, and .74, respectively",
+    "justification": "Trait psychopathy were assessed with a German version of the Self-Report Psychopathy scale, version III (SRP-III; Williams et al., 2003)."
+  },
+  {
+    "construct": "Other-oriented empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI-SPF)",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .73, .73, and .75",
+    "justification": "Using the German Interpersonal Reactivity Index (IRI-SPF; Paulus, 2009), other-oriented empathy was assessed with the three scales fantasy, empathic concern, and perspective taking, whereas self-oriented empathy was assessed with the scale personal distress (Cronbach's α = .73, .73, .75, and .67, respectively, with four items each)."
+  },
+  {
+    "construct": "Self-oriented empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI-SPF)",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .67",
+    "justification": "Using the German Interpersonal Reactivity Index (IRI-SPF; Paulus, 2009), other-oriented empathy was assessed with the three scales fantasy, empathic concern, and perspective taking, whereas self-oriented empathy was assessed with the scale personal distress (Cronbach's α = .73, .73, .75, and .67, respectively, with four items each)."
+  },
+  {
+    "construct": "Altruism",
+    "normalized_construct": null,
+    "measured_by": "German NEO Personality Inventory-Revised (NEO-PI-R)",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .73",
+    "justification": "Altruism was assessed using the respective facet scale of the German NEO Personality Inventory-Revised (NEO-PI-R; Ostendorf and Angleitner, 2004) (Cronbach's α = .73)."
+  },
+  {
+    "construct": "Need for cognition",
+    "normalized_construct": null,
+    "measured_by": "German Rational-Experiential Inventory (REI)",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .84",
+    "justification": "The traits need for cognition and faith in intuition were assessed according to the Cognitive-Experiential Self-Theory (Epstein et al., 1996) using the German Rational-Experiential Inventory (REI; Keller et al., 2000) (Cronbach's α = .84 and .85, respectively)."
+  },
+  {
+    "construct": "Faith in intuition",
+    "normalized_construct": null,
+    "measured_by": "German Rational-Experiential Inventory (REI)",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .85",
+    "justification": "The traits need for cognition and faith in intuition were assessed according to the Cognitive-Experiential Self-Theory (Epstein et al., 1996) using the German Rational-Experiential Inventory (REI; Keller et al., 2000) (Cronbach's α = .84 and .85, respectively)."
+  },
+  {
+    "construct": "Justice sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Injustice Sensitivity-Short Scales (USS-8)",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Justice sensitivity (Baumert and Schmitt, 2016) was assessed by administering the Injustice Sensitivity-Short Scales (USS-8; Beierlein et al., 2013)."
+  },
+  {
+    "construct": "Obedience to authorities",
+    "normalized_construct": null,
+    "measured_by": "ALLBUS 2012 Questionnaire",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Obedience to authorities was measured using the two-item short scale of the ALLBUS 2012 Questionnaire (Diekmann et al., 2012)."
+  },
+  {
+    "construct": "Trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "German NEO-Five-Factor Inventory (NEO-FFI)",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .89",
+    "justification": "Trait anxiety was assessed using the 12-item neuroticism scale of the German NEO-Five-Factor Inventory (NEO-FFI; Borkenau and Ostendorf, 1993) (Cronbach's α = .89) and self-esteem with the single-item self-esteem short scale (Robins et al., 2001)."
+  },
+  {
+    "construct": "Self-esteem",
+    "normalized_construct": null,
+    "measured_by": "single-item self-esteem short scale",
+    "population": "German-speaking adults (mostly university students)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trait anxiety was assessed using the 12-item neuroticism scale of the German NEO-Five-Factor Inventory (NEO-FFI; Borkenau and Ostendorf, 1993) (Cronbach's α = .89) and self-esteem with the single-item self-esteem short scale (Robins et al., 2001)."
+  }
+]

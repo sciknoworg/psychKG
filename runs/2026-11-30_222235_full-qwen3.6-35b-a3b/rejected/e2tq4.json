@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 71.8
+    },
+    "record": {
+      "construct": "fluid intelligence",
+      "normalized_construct": null,
+      "measured_by": "Raven's Advanced Progressive Matrices (APM)",
+      "population": "participants from the Heidelberg Psychology Department",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": "α = .78",
+      "justification": "To assess individual differences in cognitive abilities, we measured working memory capacity with the operation span task (Turner & Engle, 1989) following the recommendations for partial scoring byConway et al.(2005) and fluid intelligence with an 18item version of Raven's Advanced Progressive Matrices (APM; Raven et al., 1994)."
+    }
+  }
+]

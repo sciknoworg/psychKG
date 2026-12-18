@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "closeness",
+    "normalized_construct": null,
+    "measured_by": "Inclusion of Other in Self (IOS)",
+    "population": null,
+    "setting": "Qualtrics online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, the participants were asked to write down the first five people they thought of (\"Write down the first five people that come to mind right now\") followed by an Inclusion of Other in Self rating how close they felt to the people they mentioned (IOS; Aron et al, 1992;IJzerman & Semin, 2009)."
+  },
+  {
+    "construct": "past relationship experiences",
+    "normalized_construct": null,
+    "measured_by": "Experience in Close Relationships Questionnaire (ECR)",
+    "population": null,
+    "setting": "Qualtrics online questionnaire",
+    "statistic": null,
+    "reliability": "α = .91",
+    "justification": "We measured people's self-reported experiences with past relationships through the Experiences in Close Relationships (ECR) as potential moderator."
+  },
+  {
+    "construct": "relationship closeness regulation",
+    "normalized_construct": null,
+    "measured_by": "Relationship Closeness Regulation (RCR)",
+    "population": null,
+    "setting": "Qualtrics online questionnaire",
+    "statistic": null,
+    "reliability": "α = .44",
+    "justification": "From here on, we refer to this new subscale as 'Relationship Closeness Regulation' (RCR)."
+  },
+  {
+    "construct": "social thermoregulation",
+    "normalized_construct": null,
+    "measured_by": "Social Thermoregulation and Risk Avoidance Questionnaire (STRAQ-1)",
+    "population": "French sample",
+    "setting": "sent one week after the experiment",
+    "statistic": null,
+    "reliability": "α = .74",
+    "justification": "After Study 1 we had started developing the 29-item Social Thermoregulation and Risk Avoidance Questionnaire (STRAQ-1; Vergara et al., 2018)."
+  }
+]

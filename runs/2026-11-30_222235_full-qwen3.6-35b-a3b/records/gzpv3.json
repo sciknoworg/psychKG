@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Phenotypic IQ",
+    "normalized_construct": null,
+    "measured_by": "composite of 12 cognitive function tasks",
+    "population": "participants aged over 50",
+    "setting": "ELSA survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha is 0.78",
+    "justification": "From these twelve cognitive function scores, we created a general IQ factor (i.e., composite score) which we refer to as 'Phenotypic IQ'. This composite measure standardizes and then combines respondent's average scores-as individuals may take each cognitive task more than once-from each of the cognitive tasks. The level of internal consistency across the items appears to be high: Cronbach's alpha is 0.78 (average interitem correlation of 0.23)."
+  },
+  {
+    "construct": "forecasting errors",
+    "normalized_construct": null,
+    "measured_by": "probabilistic question on survival",
+    "population": "participants aged over 50",
+    "setting": "ELSA survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, to measure we utilize responses to a probabilistic question on survival asked in every wave of ELSA. Specifically, ELSA asks all survey participants \"What are the chances that you will live to be or more?\""
+  }
+]

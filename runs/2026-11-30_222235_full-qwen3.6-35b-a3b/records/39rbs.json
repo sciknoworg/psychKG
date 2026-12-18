@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "risky gambling task",
+    "population": "62 participants (mean age: 19.32)",
+    "setting": "fully-instructed laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a risky gambling task in a fully-instructed laboratory setting, producing informed, incentive-compatible, and robust repeated-measures individual-level choice data."
+  },
+  {
+    "construct": "physiological arousal",
+    "normalized_construct": null,
+    "measured_by": "skin conductance responses (SCRs)",
+    "population": "62 participants (mean age: 19.32)",
+    "setting": "fully-instructed laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure physiological arousal, we use skin conductance responses (SCRs), an objectively quantifiable measure that reflects non-valenced sympathetic nervous system arousal responses (41)."
+  }
+]

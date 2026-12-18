@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "desire to consume liquids",
+    "normalized_construct": null,
+    "measured_by": "Desire ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported how much they would like to consume each liquid (chocolate milk, orange juice, water, peppermint tea) at the current moment on a scale from 0 (not at all) to 100 (very much)."
+  },
+  {
+    "construct": "hunger",
+    "normalized_construct": null,
+    "measured_by": "Hunger ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported their hunger on a scale from 0 (not hungry at all) to 100 (very hungry)."
+  },
+  {
+    "construct": "subjective stress",
+    "normalized_construct": null,
+    "measured_by": "Subjective ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective ratings of stressfulness, painfulness, and unpleasantness were collected after the stress induction phase. Participants indicated on a scale from 0 (\"not at all\") to 100 (\"very much\") how stressful, painful, and unpleasant they experienced the previous situation."
+  },
+  {
+    "construct": "salivary cortisol",
+    "normalized_construct": null,
+    "measured_by": "synthetic Salivettes (Sarstedt®)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Saliva samples were collected as an objective measure of stress, using synthetic Salivettes (Sarstedt®, Etten-Leur, the Netherlands)."
+  },
+  {
+    "construct": "blood pressure",
+    "normalized_construct": null,
+    "measured_by": "NIBP100D blood pressure unit",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure blood pressure, we placed an arm cuff on participants' left upper arm and a double-finger sensor on their left index and left middle finger. The cuff and sensor were connected to a NIBP100D blood pressure unit."
+  },
+  {
+    "construct": "explicit response-outcome knowledge",
+    "normalized_construct": null,
+    "measured_by": "multiple-choice questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "assessed with multiple-choice questions. Participants were asked for each liquid in random order which symbol they had to select (out of all six symbols) and where the symbol was positioned (out of the four corners of the screen)."
+  }
+]

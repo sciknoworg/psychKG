@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "mobility behavior",
+    "normalized_construct": null,
+    "measured_by": "Google Mobility data",
+    "population": "586 geographical units from a total of 31 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 1, we combine Google mobility data (Google LLC, 2020) and nation-level personality data to examine whether national differences in personality traits are associated with reductions in social mobility."
+  },
+  {
+    "construct": "mobility behavior",
+    "normalized_construct": null,
+    "measured_by": "International Survey on Coronavirus",
+    "population": "113,083 individuals across 164 countries",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We took the responses (self-rated from 0=Does not apply at all to 100=Applies very much) to questions regarding near past behaviour: \"To what extent do the following statements describe your behavior for the past week?\" (1) \"I stayed at home\" (M=80.53, SD=24.57) and (2) \"I did not attend social gatherings\" (M=90.95, SD=23.35) as indicating mobility in the past."
+  },
+  {
+    "construct": "propensity to leave home",
+    "normalized_construct": null,
+    "measured_by": "International Survey on Coronavirus",
+    "population": "113,083 individuals across 164 countries",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Propensity to leave home in the near future is captured by the binary response (Yes or No) to the question: \"Do you need to leave your home in the next 5 days?\" (59.82% indicated Yes)."
+  },
+  {
+    "construct": "reasons for leaving home",
+    "normalized_construct": null,
+    "measured_by": "International Survey on Coronavirus",
+    "population": "113,083 individuals across 164 countries",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked the reasons for leaving home where respondents chose multiple response options."
+  }
+]

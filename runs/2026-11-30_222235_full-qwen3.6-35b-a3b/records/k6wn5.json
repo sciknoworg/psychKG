@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "cooperative behaviour",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": "370 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the stability across the lifespan of the intuition for cooperation, participants were asked to play a one-shot PGG, under two different time conditions."
+  },
+  {
+    "construct": "altruism",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "370 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether pure generosity, or altruism, contributes to intuitive cooperative behaviour, participants were then asked to play a dictator game in which they chose how much to donate to others, knowing that they would not receive anything in return (under the same time conditions used in the PGG)."
+  },
+  {
+    "construct": "expected cooperation",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "370 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To explore the role of reciprocity across the lifespan, we began by eliciting beliefs about the contributions of others by asking participants to estimate the contribution of their two partners in the PGG after playing the PGG."
+  },
+  {
+    "construct": "optimism bias",
+    "normalized_construct": null,
+    "measured_by": "Optimism Bias task",
+    "population": "370 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Optimism Bias task, participants were presented with 10 statements depicting the probability of negative events (e.g., \"50% of Italian couples divorce at least once in their lifetime\") occurring in the national or worldwide population and were asked to report the likelihood that that same event could happen to them in the future (see Supplementary Material for the list of items)."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "risk aversion task",
+    "population": "370 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Once completed the DG, participants completed a classical risk aversion task 29 measuring aversion to risk (i.e., the preference for certainty over risky outcomes even when the expected returns are identical, for instance when one prefers earning 50 euros with certainty than gambling to win 100 euros or nothing with a 50% probability)."
+  },
+  {
+    "construct": "need to belong",
+    "normalized_construct": null,
+    "measured_by": "Need to Belong Scale",
+    "population": "370 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, participants answered a 10-item questionnaire, known as the Need to Belong Scale (Leary et al., 2013) aimed at assessing their desire and need for social contact and inclusion (see Supplementary Material for the complete list of items)."
+  }
+]

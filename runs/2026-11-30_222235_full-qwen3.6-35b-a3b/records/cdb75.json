@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "graph comprehension",
+    "normalized_construct": null,
+    "measured_by": "two items assessing comprehension",
+    "population": "climate change decision-makers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two items assessed comprehension for each graph (e.g. Graph 1: \"Which of the following regions is expected to have the highest frequency in maximum daily temperatures that would have occurred only once in 20 years in the late 20th century according to scenario A2 (red bar)?\", Graph 2: \"In which geographical area is the differences between the high and low emission scenario the largest in term of the relative contribution of in-situ responses?\", Graph 3: \"In the energy demand sector, how high is the confidence of the potential for strong synergies forSDG9 (industry, innovations and infrastructure)?\", Graph 4 \"For extreme weather events (RFC2), what is the level of additional impact/risk of the global mean surface temperature change of 0.5-1 degree?\"). Each question had four response options with one correct answer."
+  },
+  {
+    "construct": "awareness of graph comprehension",
+    "normalized_construct": null,
+    "measured_by": "confidence in graph comprehension and graph comprehension score",
+    "population": "climate change decision-makers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Awareness of graph comprehension was measured by assessing the relationship between confidence in graph comprehension and the graph comprehension score. In both studies, participants indicated their confidence in the accuracy of their answer to the comprehension question (e.g. \"How certain are you of your last answer?\"), with four response options: 25% (guessing), 50%, 75% or 100%."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "scale of 0 (a little) to 100 (a lot)",
+    "population": "climate change decision-makers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated Graph 2, 3 and 4 on the cognitive load required for processing the graph (\"How much did you need to concentrate to understand this figure?\") on a scale of 0 (a little) to 100 (a lot)."
+  },
+  {
+    "construct": "climate change risk perceptions",
+    "normalized_construct": null,
+    "measured_by": "scale from 0-100",
+    "population": "climate change decision-makers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the start of the survey for Study 2, participants rated their climate change risk perceptions on a scale from 0-100, as well as after viewing each graph (\"Now that you have seen this figure, what is your take on the seriousness of the threat of climate change?\")."
+  },
+  {
+    "construct": "graph satisfaction",
+    "normalized_construct": null,
+    "measured_by": "five response options: 0%, 25%, 50%, 75% or 100%",
+    "population": "climate change decision-makers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 1, we assessed graph satisfaction (\"How satisfied are you with this graph?\") with five response options: 0%, 25%, 50%, 75% or 100%."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "three items based on Schwartz and colleagues (1997)",
+    "population": "climate change decision-makers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Numeracy was measured with three items in Study 1 based on previous work by Schwartz and colleagues (1997). Responses to the comprehension and numeracy questions were recoded into binary variables (correct or incorrect). The three numeracy items were summed, resulting in a scale ranging from 0-3."
+  }
+]

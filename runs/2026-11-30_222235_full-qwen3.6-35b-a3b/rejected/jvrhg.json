@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.6
+    },
+    "record": {
+      "construct": "prescription of likelihood estimation",
+      "normalized_construct": null,
+      "measured_by": "Estimation Wording prescription measure",
+      "population": "University of Iowa undergraduates",
+      "setting": "individual computer terminals",
+      "statistic": "M = -0.24, SD = 0.45",
+      "reliability": null,
+      "justification": "For example, for the first question about the Lisa scenario, the wording of the Feeling/Estimation prescription was as follows: Under the circumstances described in this story, how should Lisa [feel about/estimate] the likelihood of winning the award? In other words, what way of [feeling/thinking] would be advisable? In light of the situation that she is in, Lisa should [estimate] _____ about her likelihood of winning the award."
+    }
+  }
+]

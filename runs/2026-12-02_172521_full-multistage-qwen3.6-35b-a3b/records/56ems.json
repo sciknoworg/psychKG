@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "nonverbal behaviors",
+    "normalized_construct": null,
+    "measured_by": "referral report",
+    "population": "security agents",
+    "setting": "airport observation phase",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the observation phase, the agents are required to list nonverbal behaviors in a \"referral report\" on the basis of a standardized checklist."
+  },
+  {
+    "construct": "nonverbal behaviors",
+    "normalized_construct": null,
+    "measured_by": "standardized checklist",
+    "population": "security agents",
+    "setting": "airport observation phase",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the observation phase, the agents are required to list nonverbal behaviors in a \"referral report\" on the basis of a standardized checklist."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "association rule mining",
+    "population": "security agents",
+    "setting": "referral reports",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This article aims to shed light on the utilization of association rule mining, a data mining method, to uncover hidden patterns of cue usage in the context of decision-making."
+  },
+  {
+    "construct": "heuristics",
+    "normalized_construct": null,
+    "measured_by": "association rule mining",
+    "population": "security agents",
+    "setting": "referral reports",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This paper advocates the use of association rule mining to extract plausible decision heuristics from databases containing multiple cues."
+  }
+]

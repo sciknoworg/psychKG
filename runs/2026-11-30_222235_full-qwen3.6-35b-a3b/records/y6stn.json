@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "preliminary decision certainty",
+    "normalized_construct": null,
+    "measured_by": "0% to 100% certain scale",
+    "population": "German participants",
+    "setting": "online platform Clickworker",
+    "statistic": "r = -.37, p < .001",
+    "reliability": null,
+    "justification": "We furthermore asked for their preliminary decision certainty (from 0% to 100% certain)."
+  },
+  {
+    "construct": "need for further information",
+    "normalized_construct": null,
+    "measured_by": "yes/no question",
+    "population": "German participants",
+    "setting": "online platform Clickworker",
+    "statistic": "p = .039",
+    "reliability": null,
+    "justification": "All participants indicated whether they wanted further information before making their final decision (yes/no)."
+  },
+  {
+    "construct": "amount of information requested",
+    "normalized_construct": null,
+    "measured_by": "selection of fictitious search results",
+    "population": "German participants",
+    "setting": "online platform Clickworker",
+    "statistic": "Mcoin = 1.90, SEcoin = .21",
+    "reliability": null,
+    "justification": "We asked participants to select the results they would like to read in full (from 1 to 10)."
+  },
+  {
+    "construct": "subjective difficulty",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale",
+    "population": "German participants",
+    "setting": "online platform Clickworker",
+    "statistic": "M = 3.23, SD = 1.68",
+    "reliability": null,
+    "justification": "Next, participants were asked to make their final decision (yes/no), to indicate their decision certainty (0% to 100% certain), and the subjective difficulty of making the final decision (Likert-scale, 1 = very difficult to 7 = very easy, later reverse-coded)."
+  },
+  {
+    "construct": "information need",
+    "normalized_construct": null,
+    "measured_by": "slider",
+    "population": "US participants",
+    "setting": "online platform Prolific Academic",
+    "statistic": "F(1, 254) = 5.23, p = .023, p 2 = .02",
+    "reliability": null,
+    "justification": "To obtain a continuous measure for information need, participants indicated how much further information they needed before making their final decision on a slider (ranging from 1 = little additional information to 50 = much additional information; numbers were not displayed to participants)."
+  },
+  {
+    "construct": "satisfaction or disappointment",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale",
+    "population": "US participants",
+    "setting": "online platform Prolific Academic",
+    "statistic": "ps > .361",
+    "reliability": null,
+    "justification": "After making their final decision and indicating their decision certainty, participants were informed whether they had decided correctly or not (based on the backpacks' selling price on the retailer's website) and were asked about their satisfaction or disappointment with their decision (both on a Likert-scale ranging from 1 = not at all/indifferent to 7 = very much)."
+  },
+  {
+    "construct": "reactions to the coin flip",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale",
+    "population": "US participants",
+    "setting": "online platform Prolific Academic",
+    "statistic": "V = 0.16, F(3, 167) = 10.78, p < .001, p 2 = .16",
+    "reliability": null,
+    "justification": "Coin participants additionally answered three questions related to their thoughts and feelings regarding the outcome of the coin flip, namely whether the coin outcome had endorsed their preliminary decision, whether it had caused them to doubt their preliminary decision, and whether they would have liked to flip the coin a second time (all on a Likert-scale ranging from 1 = not at all to 7 = very much)."
+  },
+  {
+    "construct": "information need",
+    "normalized_construct": null,
+    "measured_by": "two separate slider scales",
+    "population": "US participants",
+    "setting": "online platform Prolific Academic",
+    "statistic": "t(212) = 3.14, 95% CI = [.75, 3.28], p = .001, d = .39",
+    "reliability": null,
+    "justification": "On the next page, we asked all participants how much more information they need about the two charities before they can make their donation decision. To this end, participants saw two separate slider scales, one for each charity (ranging from 1 = no further information to 10 = much more information)."
+  },
+  {
+    "construct": "perceived autonomy",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale",
+    "population": "US participants",
+    "setting": "online platform Prolific Academic",
+    "statistic": "t(270) = .945, 95% CI = [-.23, .64], p = .346",
+    "reliability": null,
+    "justification": "Finally, we asked all participants how autonomously they had made their decision (on a Likert-scale ranging from 1 = not at all autonomously to 7 = very autonomously)."
+  },
+  {
+    "construct": "belief that coin flip signals unimportant decision",
+    "normalized_construct": null,
+    "measured_by": "Likert-scale",
+    "population": "US participants",
+    "setting": "online platform Prolific Academic",
+    "statistic": "mean response was 4.26 (SD = 1.71)",
+    "reliability": null,
+    "justification": "Lastly, we asked all coin participants to which extent they agree with the following statement: \"Flipping a coin before making a decision is a signal that it is an unimportant decision\" (on a Likert-scale ranging from 1 = I strongly disagree to 7 = I strongly agree and the midpoint 4 labeled with I do not have an opinion on that)."
+  }
+]

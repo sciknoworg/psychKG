@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "eating disorder symptom severity",
+    "normalized_construct": null,
+    "measured_by": "Eating Disorder Examination Questionnaire 6.0 (EDE-Q)",
+    "population": "participants with eating disorders",
+    "setting": "self-report instrument",
+    "statistic": null,
+    "reliability": " = 0.84",
+    "justification": "The Eating Disorder Examination Questionnaire 6.0 (EDE-Q; Fairburn & Beglin, 2008) is a 28-item self-report instrument that asks participants to rate eating disorder symptoms over the past 28 days on a 0 (no days, not at all) to 6 (every day, markedly) scale. The global score from the EDE-Q was used to measure eating disorder symptom severity."
+  },
+  {
+    "construct": "clinical impairment",
+    "normalized_construct": null,
+    "measured_by": "Clinical Impairment Assessment (CIA)",
+    "population": "participants with eating disorders",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": " = 0.90",
+    "justification": "The Clinical Impairment Assessment (CIA; Bohn et al., 2008) is a 16-item questionnaire that assesses impairment due to one's eating disorder across life domains (e.g., personal impairment, social impairment, cognitive impairment)."
+  },
+  {
+    "construct": "eating disorder diagnosis",
+    "normalized_construct": null,
+    "measured_by": "Structured Clinical Interview for DSM-5",
+    "population": "participants with eating disorders",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Study personnel determined eating disorder diagnoses by administering the eating disorder modules from the Structured Clinical Interview for DSM-5 (First et al., 2015), which has been shown to have good interrater reliability, test-retest reliability, and convergent validity (Osório et al., 2019)."
+  },
+  {
+    "construct": "co-occurring disorders",
+    "normalized_construct": null,
+    "measured_by": "Mini International Neuropsychiatric Interview",
+    "population": "participants with eating disorders",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Exclusion criteria and co-occurring disorders were assessed using the Mini International Neuropsychiatric Interview (Sheehan et al., 1997(Sheehan et al., , 1998)."
+  }
+]

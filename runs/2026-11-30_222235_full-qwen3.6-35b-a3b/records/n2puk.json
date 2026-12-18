@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "Short State Anxiety Inventory (SSAI)",
+    "population": "US population (1065 individuals)",
+    "setting": "online questionnaire on Prolific Academic",
+    "statistic": "β = 0.011 ± 0.001, p < 0.001 , f 2 = 0.05",
+    "reliability": null,
+    "justification": "State anxiety was measured with the Short State Anxiety Inventory (SSAI, Marteau & Bekker, 1992)."
+  },
+  {
+    "construct": "COVID-19-related anxiety",
+    "normalized_construct": null,
+    "measured_by": "continuous visual analogue scale ranging from 0 (none at all) to 100 (very much)",
+    "population": "US population (1065 individuals)",
+    "setting": "online questionnaire on Prolific Academic",
+    "statistic": "β = 0.008 ± 0.001, p < 0.001 , f 2 = 0.037",
+    "reliability": null,
+    "justification": "We also assessed COVID-19-related anxiety by asking participants to answer on a continuous visual analogue scale ranging from 0 (none at all) to 100 (very much) the following questions: 1) \"Are you anxious about your own health?\"; 2) \"Are you anxious about the health of your loved ones in light of COVID-19?\"; 3) \"Are you anxious about dealing with lockdown in your area?\"; 4) \"Are you anxious about the consequence to their income/savings in light of COVID-19?\"; 5) \"Are you anxious about not being able to exercise?\"; 6) \"Are you anxious about not having access to food/medicine/other supplies?\"; 7) \"Are you anxious about not being able to socialize?\"."
+  },
+  {
+    "construct": "COVID-19-related information-seeking",
+    "normalized_construct": null,
+    "measured_by": "discrete scale from \"Never\" (0) to \"At least once an hour\" (6)",
+    "population": "US population (1065 individuals)",
+    "setting": "online questionnaire on Prolific Academic",
+    "statistic": "β = 0.009 ± 0.001, p < 0.001, f 2 = 0.045",
+    "reliability": null,
+    "justification": "Participants were asked \"How often do you consume information on COVID-19 (news, internet etc..)?\" on a scale from \"Never\" (0) to \"At least once an hour\" (6)."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "42 participants",
+    "setting": "laboratory task",
+    "statistic": "Mean trait anxiety was 42.21 ± 11.69 (SD)",
+    "reliability": null,
+    "justification": "At the end of the task, participants completed the State-Trait Anxiety Inventory (STAI). Mean trait anxiety was 42.21 ± 11.69 (SD) and ranged from 20 to 68."
+  },
+  {
+    "construct": "willingness to pay for information",
+    "normalized_construct": null,
+    "measured_by": "Willingness To Pay (WTP) scale",
+    "population": "42 participants",
+    "setting": "laboratory task",
+    "statistic": "β = 1.58 ± 0.46, t(41) = 3.46, p = 0.001",
+    "reliability": null,
+    "justification": "They did so using a scale ranging from 99p to avoid information, through 0, to 99p to receive information (left/right positions of 'YES' information and 'NO' information were counterbalanced across participants). We refer to this scale as the Willingness To Pay (WTP) scale (Becker et al, 1964)."
+  },
+  {
+    "construct": "induced anxiety",
+    "normalized_construct": null,
+    "measured_by": "Short State Anxiety Inventory (SSAI)",
+    "population": "48 participants",
+    "setting": "laboratory task",
+    "statistic": "difference: t(46) = 4.93, p < 0.001",
+    "reliability": null,
+    "justification": "To measure whether the manipulation was effective, all participants completed the Short State Anxiety Inventory (SSAI, Marteau & Bekker, 1992) before and after the manipulations described above. We then used these questionnaires to compute the change in anxiety levels by subtracting the anxiety score reported before the stress or control manipulation from the anxiety score reported after the manipulation."
+  }
+]

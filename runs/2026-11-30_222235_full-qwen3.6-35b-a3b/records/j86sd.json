@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "mind wandering",
+    "normalized_construct": null,
+    "measured_by": "Sustained attention to response task (SART)",
+    "population": "undergraduate psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sustained attention to response task (SART) has been the primary method of studying the phenomenon of mind wandering."
+  },
+  {
+    "construct": "mind wandering",
+    "normalized_construct": null,
+    "measured_by": "Thought probes",
+    "population": "undergraduate psychology students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thought probes are a self-report measure commonly used in the mind wandering literature to assess when participants were focusing on the external task (i.e., the SART) or focusing elsewhere (e.g., an internal stream of thoughts; Smallwood & Schooler, 2006)."
+  }
+]

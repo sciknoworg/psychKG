@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 70.8
+    },
+    "record": {
+      "construct": "Self-rated angling skill",
+      "normalized_construct": null,
+      "measured_by": "six questions on self-perceived angling skills",
+      "population": "74 unique participants",
+      "setting": "survey",
+      "statistic": null,
+      "reliability": "Cronbach's [95%CI] = .76 [.66, .84]",
+      "justification": "Self-rated angling skill was assessed using six questions on self-perceived angling skills (all on a 5-point Likert scale)."
+    }
+  }
+]

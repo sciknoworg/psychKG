@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "repulsive serial bias",
+    "normalized_construct": null,
+    "measured_by": "continuous motion direction estimation task",
+    "population": "20 college students",
+    "setting": null,
+    "statistic": "M = 3.60º, t(19) = 5.49, p < .001, 95% CI = [2.23º, 4.97º], Cohen's d = 1.23",
+    "reliability": null,
+    "justification": "Direction reports exhibited a repulsive serial bias (i.e., positive error) for the trials with small direction differences (Figure 1b)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "continuous motion direction estimation task",
+    "population": "20 college students",
+    "setting": null,
+    "statistic": "M = 113 ms, t(19) = 8.12, p < .001, 95% CI = [84 ms, 142 ms], Cohen's d = 1.82",
+    "reliability": null,
+    "justification": "The response time was measured by the time difference between the onset of the response screen and the mouse click."
+  }
+]

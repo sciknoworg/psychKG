@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "imageability",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "203 Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used a 7-point scale to report how easy it was to clearly imagine the details of each vignette (anchors; 1 -Very difficult -7 -Very easy)."
+  },
+  {
+    "construct": "emotional response",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "203 Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used a 7-point scale to report the strength of their emotional response to each vignette (anchors; 1 -No emotional response -7 -Very strong emotional response)."
+  },
+  {
+    "construct": "size of effect",
+    "normalized_construct": null,
+    "measured_by": "open-text box",
+    "population": "203 Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to estimate how many people they thought were negatively affected by the moral actor's behaviour in an open-text box."
+  },
+  {
+    "construct": "social harm",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "203 Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used a 7-point scale to report perceived social harm of the hypothetical actor's behaviour (anchors; 1 -Not at all harmful -7 -Extremely harmful)."
+  },
+  {
+    "construct": "moral wrongness",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "203 Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used a 7-point scale to report perceived moral wrongness of the hypothetical actor's behaviour (anchors; 1 -Not at all wrong -7 -Extremely wrong)."
+  }
+]

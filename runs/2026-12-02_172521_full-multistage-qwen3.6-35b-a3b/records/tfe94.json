@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "sampling decisions",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": null,
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we introduce a novel expanded judgement task in which participants are explicitly asked at each timepoint whether they want to sample additional information. The task also explicitly incorporates the cost of acquiring new information (sampling cost) and the cost of committing to an under-informed decision (error cost), allowing us to examine their specific effects on sampling decisions."
+  },
+  {
+    "construct": "stopping decisions",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": null,
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The stopping decisions (whether sample collection stopped or not), accumulated evidence (cumulative difference between the two decks), and sample count data (number of samples seen for the deck pair) were used to estimate individual model parameters under the different error cost conditions."
+  },
+  {
+    "construct": "number of samples used per decision",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": null,
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested whether the error cost condition influenced three outcome metrics: the number of samples used per decision, accumulated evidence per decision, and accuracy."
+  },
+  {
+    "construct": "accumulated evidence",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": null,
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested whether the error cost condition influenced three outcome metrics: the number of samples used per decision, accumulated evidence per decision, and accuracy."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": null,
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested whether the error cost condition influenced three outcome metrics: the number of samples used per decision, accumulated evidence per decision, and accuracy."
+  }
+]

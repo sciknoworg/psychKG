@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "German version of the NFC Short Scale",
+    "population": "German-speaking participants (N1=491, N2=490)",
+    "setting": "online studies",
+    "statistic": null,
+    "reliability": "α = .89 (sample 1) and α = .87 (sample 2)",
+    "justification": "To assess Need for Cognition, the German version of the NFC Short Scale (Bless et al., 1994) was used. Participants responded to the 16 items of the questionnaire on a 7-point Likert scale with higher sum scores indicating higher Need for Cognition levels. Internal consistency of the NFC short scale was α = .89 (sample 1) and α = .87 (sample 2), respectively."
+  },
+  {
+    "construct": "Religiosity",
+    "normalized_construct": null,
+    "measured_by": "Duke University Religion Index and Centrality of Religiosity Scale",
+    "population": "German-speaking participants (N1=491, N2=490)",
+    "setting": "online studies",
+    "statistic": null,
+    "reliability": "α = .90 and .91",
+    "justification": "Religiosity was assessed with three items each from the Duke University Religion Index (DUREL; Koenig & Büssing, 2010) and the Centrality of Religiosity Scale (CRS; Huber & Huber, 2012). In addition, participants responded to one item assessing self-perceived general religiosity (ranging from 1 -not religious to 10 -religious). Combining these z-standardized items resulted in a scale with an internal consistency of α = .90 and .91, respectively, in the two samples."
+  },
+  {
+    "construct": "Dark Triad traits",
+    "normalized_construct": null,
+    "measured_by": "German Version of the Dirty Dozen",
+    "population": "German-speaking participants (N1=491, N2=490)",
+    "setting": "online studies",
+    "statistic": null,
+    "reliability": "psychopathy α = .67 and .62, narcissism α = .74 and .82, and Machiavellianism α = .79 and .82",
+    "justification": "The German Version of the Dirty Dozen (Küfner et al., 2015) was employed to measure the three traits of the Dark Triad: psychopathy, narcissism, and Machiavellianism (assessed with four items each). Participants responded on a 9-point Likert scale with higher means in the respective sub-scales indicating higher trait levels. In the two samples, Cronbach's alpha for the subscales were as follows: psychopathy α = .67 and .62, narcissism α = .74 and .82, and Machiavellianism α = .79 and .82."
+  },
+  {
+    "construct": "Affinity for Technology Interaction",
+    "normalized_construct": null,
+    "measured_by": "Affinity for Technology Interaction scale",
+    "population": "German-speaking participants (N1=491, N2=490)",
+    "setting": "online studies",
+    "statistic": null,
+    "reliability": "α = .91 and .92",
+    "justification": "We used the Affinity for Technology Interaction (ATI) scale (Franke et al., 2019) to assess the tendency to actively engage in technology interaction. The 9item scale was originally developed in German and uses a 6-point Likert scale response format. Internal consistency of the ATI scale in the two samples was α =.91 and .92, respectively."
+  },
+  {
+    "construct": "Negative Attitudes towards Robots",
+    "normalized_construct": null,
+    "measured_by": "Negative Attitudes towards Robots Scale",
+    "population": "German-speaking participants (N1=491, N2=490)",
+    "setting": "online studies",
+    "statistic": null,
+    "reliability": "situations and interactions with robots α = .75 and .74, social influence of robots α = .72 and .70, emotions in interaction with robots α = .63 and .67",
+    "justification": "The German version of the Negative Attitudes towards Robots Scale (NARS; Nomura et al., 2008) was used to capture attitudes concerning interaction and communication with robots. The scale comprises a total of 14 items on three sub-scales assessing negative attitudes towards (1) situations and interactions with robots (six items; α = .75 and .74), (2) social influence of robots (five items; α = .72 and .70), and (3) emotions in interaction with robots (three items; α = .63 and .67)."
+  },
+  {
+    "construct": "Blame",
+    "normalized_construct": null,
+    "measured_by": "visual analog scale",
+    "population": "German-speaking participants (N1=491, N2=490)",
+    "setting": "online studies",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then rated how much blame the agent deserved for their choice on a visual analog scale ranging from \"no blame at all\" to \"maximum blame\"; see also supplement for a depiction of the scale)"
+  },
+  {
+    "construct": "Trust",
+    "normalized_construct": null,
+    "measured_by": "8-point Likert scale",
+    "population": "German-speaking participants (N1=491, N2=490)",
+    "setting": "online studies",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trust was evaluated on an 8-point Likert scale ranging from 0 = \"not at all\" (trustworthy) to 7 = \"very much\"."
+  }
+]

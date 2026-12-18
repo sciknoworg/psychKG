@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "home attachment",
+    "normalized_construct": null,
+    "measured_by": "author-created items",
+    "population": null,
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α score of 0.95",
+    "justification": "First, the home attachment items were 5 statements original to this study (see Appendix Examples include \"The media pay the necessary attention to important topics,\" \"The media address the essential points of the topics they cover,\" and \"The information in the news coverage would be verifiable if examined.\" The home attachment items were reliable with an α score of 0.95."
+  },
+  {
+    "construct": "rationality",
+    "normalized_construct": null,
+    "measured_by": "Decision Styles Scale (DSS)",
+    "population": null,
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α = 0.90",
+    "justification": "Next, rationality and intuition were measured with the Decision Styles Scale (DSS; Hamilton et al. 2016). The DSS is made up of two 5-item subscales, responded to on 5-point, agreement-based Likert scales which separately assess one's tendencies for rational and intuitive thinking. Both subscales were reliable; intuition α = 0.88, rationality α = 0.90."
+  },
+  {
+    "construct": "intuition",
+    "normalized_construct": null,
+    "measured_by": "Decision Styles Scale (DSS)",
+    "population": null,
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α = 0.88",
+    "justification": "Next, rationality and intuition were measured with the Decision Styles Scale (DSS; Hamilton et al. 2016). The DSS is made up of two 5-item subscales, responded to on 5-point, agreement-based Likert scales which separately assess one's tendencies for rational and intuitive thinking. Both subscales were reliable; intuition α = 0.88, rationality α = 0.90."
+  },
+  {
+    "construct": "media trust",
+    "normalized_construct": null,
+    "measured_by": "Trust in News Media Scale",
+    "population": null,
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α = 0.96",
+    "justification": "Media trust was assessed with 12 items (excepting the journalist-specific subscale) from the Trust in News Media Scale (Prochazka and Schweiger 2018). These were responded to on a 5-point Likert scale asking the participant about the perceived truthfulness of each statement. The media trust scores were reliable; α = 0.96."
+  },
+  {
+    "construct": "weather fear",
+    "normalized_construct": null,
+    "measured_by": "Fear of Weather Scale (FOWS)",
+    "population": null,
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α of 0.93",
+    "justification": "To measure weather fear more generally, we used 10 items from a scale created by one of the authors (FOWS, Fear of Weather Scale, Stewart, unpublished). Participants rated, on a 7-point Likert scale, how much they fear a particular weather-related outcome (danger; i.e., to oneself, to others, to one's belongings; and loss, e.g., of electricity, one's home, vehicle, or other property, or of access to such things as transport and healthcare). They, too, were reliable, with an α of 0.93."
+  },
+  {
+    "construct": "hurricane fear",
+    "normalized_construct": null,
+    "measured_by": "Losee, Smith, and Webster (2019) methodology",
+    "population": null,
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α of 0.89",
+    "justification": "To measure hurricane fear, we followed methodology established by Losee, Smith, and Webster (Losee et al. 2019), who instructed participants to rate their agreement with a statement about several fear-and interest-based descriptive adjectives, scores for which were then summed to yield a total score. We used only the five negative (i.e., fear-based) adjectives for our analyses. They were reliable with an α of 0.89."
+  }
+]

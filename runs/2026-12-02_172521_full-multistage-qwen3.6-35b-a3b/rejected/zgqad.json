@@ -1,0 +1,15 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "accident frequency",
+      "measured_by": "Positive Driver Behavior Questionnaire (P-DBQ)",
+      "population": "psychology undergraduates",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

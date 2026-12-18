@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceived risk",
+    "normalized_construct": null,
+    "measured_by": "Survey",
+    "population": "U.S. residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess subjective perceived risk, we asked participants to rate the riskiness (due to COVID-19) of engaging in 15 different activities in their local community, using a 5point Likert-type scale (1 = Not at all risky, 5 = Extremely risky)."
+  },
+  {
+    "construct": "information-seeking",
+    "normalized_construct": null,
+    "measured_by": "Survey",
+    "population": "U.S. residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess independent information-seeking, we also asked participants to report how much their COVID-related media consumption habits had changed during the post-intervention delay period. Participants rated change in information-seeking about local COVID-19 risk statistics on a 5-point Likert scale (1 = Much less than usual, 5 = Much more than usual)."
+  },
+  {
+    "construct": "risk estimation",
+    "normalized_construct": null,
+    "measured_by": "Risk Estimation Task",
+    "population": "U.S. residents",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the Episodic Simulation, participants completed the Risk Estimation task, which involved estimating numerical risk levels in their local community. Participants received a brief tutorial about risk and probability, then were instructed to think about events of seven different sizes (5,10,25,50,100,250, and 500 people) that could happen in their location. For each event size, participants estimated the probability (0% = Impossible … 100% = Definitely) that at least one of the people attending the event was infected with COVID-19."
+  }
+]

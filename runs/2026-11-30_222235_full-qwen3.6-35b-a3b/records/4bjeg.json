@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "discounting behavior",
+    "normalized_construct": null,
+    "measured_by": "staircase trials",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each task, individual subjects' measures of discounting behavior were calculated using the data from the staircase trials (discounting behavior in the MCQ trials was not analyzed)."
+  },
+  {
+    "construct": "decision dynamics",
+    "normalized_construct": null,
+    "measured_by": "walking task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that the walking speed and curvature of walking trajectories reflect the underlying decision dynamics."
+  },
+  {
+    "construct": "decision dynamics",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The analogous analysis of the mouse cursor movements revealed weaker support for the effect of decision options on the curvature of mouse trajectories (Table 1)."
+  }
+]

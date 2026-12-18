@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "behavioral adaptation",
+    "normalized_construct": null,
+    "measured_by": "object-sorting task",
+    "population": "players of the Airport Scanner mobile application",
+    "setting": "mobile application gameplay",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first experiment, the relationship between prior experience and behavior adaptation was quantified in a simple binary decision task on the basis of trial condition."
+  },
+  {
+    "construct": "behavioral adaptation",
+    "normalized_construct": null,
+    "measured_by": "visual search task",
+    "population": "players of the Airport Scanner mobile application",
+    "setting": "mobile application gameplay",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 2 looked to replicate the data-driven analysis of Experiment 1 in a visual search task, to show that the same precise, statistical function held in a more complex task."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Intertemporal choice",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": "b= 5.27, z= 9.33, P< 0.0001",
+    "reliability": null,
+    "justification": "Participants made a series of choices between smaller, sooner (SS) amounts of money available \"today\", and larger, later (LL) amounts of money available at various delays in a standard \"Monetary Choice Questionnaire\" (MCQ) (38,39)."
+  },
+  {
+    "construct": "Confidence",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": "b= 0.13, t= 5.31, P< 0.0001",
+    "reliability": null,
+    "justification": "After each decision in the MCQ, participants answered the following question on a 6-point scale from 1 (not at all confident) to 6 (absolutely certain): \"How confident are you that the choice you made was the right one for you?\"."
+  },
+  {
+    "construct": "Time-discounted subjective value",
+    "normalized_construct": null,
+    "measured_by": "Bidding task",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": "b = 0.72, t = 12.90, P< 0.0001",
+    "reliability": null,
+    "justification": "Upon finishing the MCQ and confidence portion of the experiment, participants completed the \"Bidding task\" based on Cooper et al., (31), with one bidding question matched to each of the 51 larger, later rewards from the MCQ (sliding scale from $0 to [AMOUNTLL]). We take responses to this Bidding task as an estimate of the value of each LL reward given its delay."
+  },
+  {
+    "construct": "Delay discounting",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": "k values: presentation 1 mean= 0.0839 (SD= 0.1033); explicit zero presentation 2 mean= 0.0621 (SD= 0.0951), t(53)= 2.55, P= 0.0136",
+    "reliability": null,
+    "justification": "Delay discounting was significantly lower in the MCQ presentation with explicit zero framing than the MCQ presentation with the standard phrasing, presentation 1 mean= 0.0839 (SD= 0.1033); explicit zero presentation 2 mean= 0.0621 (SD= 0.0951), t(53)= 2.55, P= 0.0136, 95% CI [0.13, 1.08], log-transformed."
+  },
+  {
+    "construct": "Choice inconsistency",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": "7.24% of choices in E1, and 10.63% of choices in E2 were classified as deviations",
+    "reliability": null,
+    "justification": "In a series of pre-registered but exploratory analyses, we classified all MCQ choices in terms of whether they deviated from the idiosyncratic hyperbolic discounting function for that choice set, as a proxy for trial-by-trial choice consistency."
+  },
+  {
+    "construct": "Changes of mind",
+    "normalized_construct": null,
+    "measured_by": "Monetary Choice Questionnaire (MCQ)",
+    "population": "adult participants",
+    "setting": "online questionnaire",
+    "statistic": "276 total changes in favor of the larger, later reward, 149 total changes in favor of the smaller, sooner reward",
+    "reliability": null,
+    "justification": "We also found that lower confidence in a decision on its first presentation would predict changes of mind when that question was presented again (34), b= -0.76, z= -7.33, P< 0.0001, see Fig.2.d."
+  }
+]

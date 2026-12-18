@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "election attitudes",
+    "normalized_construct": null,
+    "measured_by": "7-point scale from 1 (\"very good news\") to 7 (\"very bad news\")",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to assess their opinions of the current predictions on a scale from 1 (\"very good news\") to 7 (\"very bad news\"), along with several other questions (see Appendix)."
+  },
+  {
+    "construct": "beliefs about outcome occurrence",
+    "normalized_construct": null,
+    "measured_by": "incentive-compatible estimation responses",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, as a strong test of internal validity, we elicited incentive-compatible estimation responses to forecasts in a statistical scenario that ensures the strict mathematical equivalence of the chance and margin forecasts (Study 5)."
+  },
+  {
+    "construct": "betting decisions",
+    "normalized_construct": null,
+    "measured_by": "incentive-compatible choices",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then investigate how forecast format affects incentive-compatible choices (sports betting, Study 4)."
+  },
+  {
+    "construct": "voting intentions",
+    "normalized_construct": null,
+    "measured_by": "self-reported likelihood of voting",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Forecast format yielded only a non-significant difference in the self-reported likelihood of voting (Study 1: Mchance-forecast-display = 4.20 vs. Mmargin-forecast-display = 4.46, t(223) = 1.47, d = -0.20, p = .143) and in intentions for other behaviors in both studies (see Appendix)."
+  },
+  {
+    "construct": "behavioral intentions",
+    "normalized_construct": null,
+    "measured_by": "self-reported behavioral intentions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated this change on the same scale as in Study 2 (1 = \"very good news\" to 7 = \"very bad news\") and were asked several questions about election-related behavioral intentions."
+  }
+]

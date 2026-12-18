@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "perceived probability of CSA",
+    "normalized_construct": null,
+    "measured_by": "mock scenarios",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each scenario, participants had to report their perceived probability (0-100%) that the child described had been victim of CSA."
+  },
+  {
+    "construct": "identification of CSA-related and unrelated background information",
+    "normalized_construct": null,
+    "measured_by": "mock scenarios",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, out of the ten variables in each scenario, they had to list the variables they used to estimate the CSA probability and specify, for each of them, if it increased or decreased the CSA risk."
+  },
+  {
+    "construct": "identification of CSA-related and unrelated background information",
+    "normalized_construct": null,
+    "measured_by": "list of 44 variables",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": "49.8% of the unrelated variables... 74% of the variables related to CSA for both genders... 0.8% of the ones related only for girls, and 0.5% of the ones related only for boys",
+    "reliability": null,
+    "justification": "For each variable, participants were asked to specify which of the four categories it belonged to, being informed that a variable could belong to only one of the four categories."
+  },
+  {
+    "construct": "interpretation of background information",
+    "normalized_construct": null,
+    "measured_by": "mock scenarios",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": "91.7%",
+    "reliability": null,
+    "justification": "We also checked whether the CSA-related variables were interpreted in the correct direction (i.e., increasing or decreasing the CSA probability)."
+  },
+  {
+    "construct": "base-rate estimation of CSA allegations",
+    "normalized_construct": null,
+    "measured_by": "mock scenarios",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured the ability to correctly estimate the base-rate of CSA allegations being true based on such background information."
+  }
+]

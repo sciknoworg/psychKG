@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "item memory",
+    "normalized_construct": null,
+    "measured_by": "Memory task",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -0.42; p < 0.001",
+    "reliability": null,
+    "justification": "Finally, in the self-paced Memory task, participants saw intermixed face and house trials, in which they judged whether they had seen the stimuli before on a scale from definitely old (1) to definitely new (5)."
+  },
+  {
+    "construct": "associative memory",
+    "normalized_construct": null,
+    "measured_by": "Memory task",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -0.28; p < 0.001",
+    "reliability": null,
+    "justification": "We took a signal detection approach to analyzing memory data, obtaining measures of d' for item memory (i.e., discriminability between old and new stimuli) and for associative memory (i.e., among item hits, the ability to accurately categorize stimuli as high-value or low-value)."
+  },
+  {
+    "construct": "confidence in associative memory",
+    "normalized_construct": null,
+    "measured_by": "Memory task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "If they selected 1, 2, or 3, they then saw three additional questions probing the value of the stimulus, the confidence in that value, and whether they remembered playing with that stimulus in the decision phase."
+  },
+  {
+    "construct": "associative memory response bias",
+    "normalized_construct": null,
+    "measured_by": "Memory task",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -0.25; p < 0.001",
+    "reliability": null,
+    "justification": "We also obtained measures of response bias for item and associative memory; higher response biases for item memory indicate a tendency to label items as \"new,\" and higher response biases for associative memory indicate a tendency to label items as \"low-value\" (see Methods)."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "2-armed bandit task",
+    "population": "human participants",
+    "setting": "online MTurk platform",
+    "statistic": "t(78)= 3.56, p<.001",
+    "reliability": null,
+    "justification": "In this framework, the relative number of choices in the two alternatives is considered as the empirical risk-preference, where more choices in the risky (safe) alternative are considered as a more risk-seeking (aversion) attitude."
+  }
+]

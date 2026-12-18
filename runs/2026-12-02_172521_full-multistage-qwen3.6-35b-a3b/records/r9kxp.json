@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "conjunction fallacy",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "Amazon Mechanical Turk users",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the current study, we deliberately designed the questionnaire to explore two scenarios: Q2 represents a Linda-like scenario in which P r > P a, whereas Q1 represents a more equi-probable scenario in which M ≃ E."
+  },
+  {
+    "construct": "conjunction fallacy",
+    "normalized_construct": null,
+    "measured_by": "personality sketches",
+    "population": "Amazon Mechanical Turk users",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the following personality sketches of two fictitious individuals, Emma and Liz, followed by a set of occupations and avocations associated with each."
+  },
+  {
+    "construct": "conjunction fallacy",
+    "normalized_construct": null,
+    "measured_by": "free ranking",
+    "population": "Amazon Mechanical Turk users",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the RANK condition, the participants were asked to rank the statements according to their perceived probability."
+  },
+  {
+    "construct": "conjunction fallacy",
+    "normalized_construct": null,
+    "measured_by": "rank-choosing",
+    "population": "Amazon Mechanical Turk users",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the CHOOSE condition, participants were presented with two rankings; one that represented a ranking with no fallacies, e.g., the conjunction statement was ranked lowest and; one that represented a conjunction fallacy, e.g., the conjunction statement was ranked higher than one of the other statements. Participants in the CHOOSE condition were asked to choose which ranking they agreed with."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "perceived predictability",
+    "normalized_construct": null,
+    "measured_by": "predictability experiment",
+    "population": "47 participants recruited via prolificacademic.co.uk",
+    "setting": null,
+    "statistic": "r = 0.36, p < 0.01",
+    "reliability": null,
+    "justification": "Participants were told they had to assess how well they could potentially predict different functions on a scale from 0 (not at all) to 100 (certainly)."
+  },
+  {
+    "construct": "pattern completion",
+    "normalized_construct": null,
+    "measured_by": "pattern completion paradigm",
+    "population": "52 participants",
+    "setting": null,
+    "statistic": "χ2 (N = 1040, df = 2) = 591.2, p < 0.01",
+    "reliability": null,
+    "justification": "I used a \"pattern completion\" paradigm, motivated by prior research on pattern perception as a window into cognitive representations (e.g., Buffart et al., 1981; Kanizsa, 1979)."
+  },
+  {
+    "construct": "compositional inductive biases",
+    "normalized_construct": null,
+    "measured_by": "MCMCP",
+    "population": null,
+    "setting": null,
+    "statistic": "ρ = 0.91, p < 0.01",
+    "reliability": null,
+    "justification": "This means that MCMCP can be used to gain insights into a restricted distribution (under the assumption that predictions are based on the grammar) over compositional parts by assessing how frequently a given compositional prediction has been preferred over another one."
+  },
+  {
+    "construct": "pattern completion",
+    "normalized_construct": null,
+    "measured_by": "manual pattern completion",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 4, participants had to draw the pattern completions manually (see Cox et al., 2012, for related work), instead of choosing completions out of a provided set."
+  },
+  {
+    "construct": "relative predictability",
+    "normalized_construct": null,
+    "measured_by": "pairwise comparisons",
+    "population": "50 participants recruited via Amazon Mechanical Turk",
+    "setting": "Amazon Mechanical Turk",
+    "statistic": "t(499) = 13.502, p < 0.001, d = 0.63",
+    "reliability": null,
+    "justification": "After judging the subjective predictability for all 40 of the matched functions in a randomized order, participants then had to make pairwise comparisons between compositional and non-compositional functions from -100 (function presented on the left is definitely easier to predict) to 100 (function presented on the right is definitely easier to predict)."
+  }
+]

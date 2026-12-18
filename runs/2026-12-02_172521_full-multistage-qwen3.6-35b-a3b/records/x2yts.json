@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Pavlovian choice bias",
+    "normalized_construct": null,
+    "measured_by": "motivational Go/NoGo task",
+    "population": "93 participants (12-42 years)",
+    "setting": "laboratory task",
+    "statistic": "ß = 0.369, SE = 0.05, χ 2 (1) = 59.53, p<0.001",
+    "reliability": null,
+    "justification": "We examined 93 participants (12-42 years) with a motivational Go/NoGo task, assessing 'Pavlovian' choice bias and disentangling it from instrumental learning biases."
+  },
+  {
+    "construct": "instrumental learning bias",
+    "normalized_construct": null,
+    "measured_by": "motivational Go/NoGo task",
+    "population": "93 participants (12-42 years)",
+    "setting": "laboratory task",
+    "statistic": "ß = 0.063, SE = 0.03, χ 2 (1) = 6.10, p = 0.01",
+    "reliability": null,
+    "justification": "To tease apart differences in Pavlovian choice from instrumental learning biases, this task version had two different Go responses, Go Left and Right."
+  },
+  {
+    "construct": "decision noise",
+    "normalized_construct": null,
+    "measured_by": "motivational Go/NoGo task",
+    "population": "93 participants (12-42 years)",
+    "setting": "laboratory task",
+    "statistic": "p = .039",
+    "reliability": null,
+    "justification": "In short, within an RL framework, feedback sensitivity (ρ) formalizes the degree of choice stochasticity or, put more simplistically, decision noise, by computing the maximum disparity between expected values."
+  },
+  {
+    "construct": "decision noise",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reversal learning task",
+    "population": "93 participants (12-42 years)",
+    "setting": "laboratory task",
+    "statistic": "rs(87) = 0.45, p < 0.001",
+    "reliability": null,
+    "justification": "For the reversal task, noise parameters were extracted from the winning model, that had contained 4 noise parameters accounting for both outcome and cue valence, namely ρ Win +FB, ρ Win -FB, ρ Loss +FB and ρ Loss -FB."
+  },
+  {
+    "construct": "cognitive flexibility",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reversal learning task",
+    "population": "93 participants (12-42 years)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This entailed a well-established motivational Go/NoGo task, which can disentangle Pavlovian and instrumental learning biases in choice behavior (10,15) but also two more RL, namely a probabilistic reversal learning task (20) measuring cognitive flexibility, and a sequential decision-making task (31)(32)(33)."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "sequential decision-making task",
+    "population": "93 participants (12-42 years)",
+    "setting": "laboratory task",
+    "statistic": "rs(90) = 0.52, p < 0.001",
+    "reliability": null,
+    "justification": "This entailed a well-established motivational Go/NoGo task, which can disentangle Pavlovian and instrumental learning biases in choice behavior (10,15) but also two more RL, namely a probabilistic reversal learning task (20) measuring cognitive flexibility, and a sequential decision-making task (31)(32)(33)."
+  }
+]

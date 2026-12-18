@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "online confidence",
+    "normalized_construct": null,
+    "measured_by": "finger speed",
+    "population": "30 university students",
+    "setting": "touchscreen decision-making task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Analysis of finger kinematics indicated that subjects kept separate online records of evidence and confidence: finger deviation continuously reflected the ongoing accumulation of evidence, whereas finger speed continuously reflected the momentary degree of confidence."
+  },
+  {
+    "construct": "subjective confidence",
+    "normalized_construct": null,
+    "measured_by": "continuous vertical scale",
+    "population": "30 university students",
+    "setting": "touchscreen",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately after each trial, participants rated retrospectively their subjective confidence about their decision (i.e. the probability of the decision being correct) on a continuous vertical scale (top = \"I'm sure\"; middle = \"I have no idea\"; bottom = \"I'm sure I was wrong\")."
+  }
+]

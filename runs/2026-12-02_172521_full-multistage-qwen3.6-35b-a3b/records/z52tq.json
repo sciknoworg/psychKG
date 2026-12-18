@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "fear",
+    "normalized_construct": null,
+    "measured_by": "Fear Survey Schedule-III (FSS)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A few days before the experiment, participants completed selfreport questionnaires assessing fear (Fear Survey Schedule-III, FSS) 17 , trait anxiety (State-Trait Inventory for Cognitive and Somatic Anxiety, STICSA-T) [40][41][42] , sensation seeking (Brief Sensation Seeking Scale, BSSS) 21 , disgust (Disgust Propensity and Sensitivity Scale, DPSS-12) 43 , spider phobia (SPQ-12) 18 , snake phobia (SNAQ-12) 18 , motion sickness (Motion Sickness Susceptibility Questionnaire, MSSQ) 44,45 , video game usage (Video game usage questionnaire, VGUQ) 46 , as well as questions enquiring about their experience and expertise in martial arts."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety (STICSA-T)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "A few days before the experiment, participants completed selfreport questionnaires assessing fear (Fear Survey Schedule-III, FSS) 17 , trait anxiety (State-Trait Inventory for Cognitive and Somatic Anxiety, STICSA-T) [40][41][42] , sensation seeking (Brief Sensation Seeking Scale, BSSS) 21 , disgust (Disgust Propensity and Sensitivity Scale, DPSS-12) 43 , spider phobia (SPQ-12) 18 , snake phobia (SNAQ-12) 18 , motion sickness (Motion Sickness Susceptibility Questionnaire, MSSQ) 44,45 , video game usage (Video game usage questionnaire, VGUQ) 46 , as well as questions enquiring about their experience and expertise in martial arts."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Inventory for Cognitive and Somatic Anxiety (STICSA-T)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "Immediately before the VR game, participants provided demographic information including sex and gender, age, body weight and height as well as current health and physical status and completed the state portion of the STICSA [40][41][42] ."
+  },
+  {
+    "construct": "sensation seeking",
+    "normalized_construct": null,
+    "measured_by": "Brief Sensation Seeking Scale (BSSS)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .76",
+    "justification": "A few days before the experiment, participants completed selfreport questionnaires assessing fear (Fear Survey Schedule-III, FSS) 17 , trait anxiety (State-Trait Inventory for Cognitive and Somatic Anxiety, STICSA-T) [40][41][42] , sensation seeking (Brief Sensation Seeking Scale, BSSS) 21 , disgust (Disgust Propensity and Sensitivity Scale, DPSS-12) 43 , spider phobia (SPQ-12) 18 , snake phobia (SNAQ-12) 18 , motion sickness (Motion Sickness Susceptibility Questionnaire, MSSQ) 44,45 , video game usage (Video game usage questionnaire, VGUQ) 46 , as well as questions enquiring about their experience and expertise in martial arts."
+  },
+  {
+    "construct": "disgust",
+    "normalized_construct": null,
+    "measured_by": "Disgust Propensity and Sensitivity Scale (DPSS-12)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α for disgust propensity = .83, α for disgust sensitivity = .80",
+    "justification": "A few days before the experiment, participants completed selfreport questionnaires assessing fear (Fear Survey Schedule-III, FSS) 17 , trait anxiety (State-Trait Inventory for Cognitive and Somatic Anxiety, STICSA-T) [40][41][42] , sensation seeking (Brief Sensation Seeking Scale, BSSS) 21 , disgust (Disgust Propensity and Sensitivity Scale, DPSS-12) 43 , spider phobia (SPQ-12) 18 , snake phobia (SNAQ-12) 18 , motion sickness (Motion Sickness Susceptibility Questionnaire, MSSQ) 44,45 , video game usage (Video game usage questionnaire, VGUQ) 46 , as well as questions enquiring about their experience and expertise in martial arts."
+  },
+  {
+    "construct": "spider phobia",
+    "normalized_construct": null,
+    "measured_by": "Spider Questionnaire (SPQ-12)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α=.9",
+    "justification": "A few days before the experiment, participants completed selfreport questionnaires assessing fear (Fear Survey Schedule-III, FSS) 17 , trait anxiety (State-Trait Inventory for Cognitive and Somatic Anxiety, STICSA-T) [40][41][42] , sensation seeking (Brief Sensation Seeking Scale, BSSS) 21 , disgust (Disgust Propensity and Sensitivity Scale, DPSS-12) 43 , spider phobia (SPQ-12) 18 , snake phobia (SNAQ-12) 18 , motion sickness (Motion Sickness Susceptibility Questionnaire, MSSQ) 44,45 , video game usage (Video game usage questionnaire, VGUQ) 46 , as well as questions enquiring about their experience and expertise in martial arts."
+  },
+  {
+    "construct": "snake phobia",
+    "normalized_construct": null,
+    "measured_by": "Snake Questionnaire (SNAQ-12)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α=.88",
+    "justification": "A few days before the experiment, participants completed selfreport questionnaires assessing fear (Fear Survey Schedule-III, FSS) 17 , trait anxiety (State-Trait Inventory for Cognitive and Somatic Anxiety, STICSA-T) [40][41][42] , sensation seeking (Brief Sensation Seeking Scale, BSSS) 21 , disgust (Disgust Propensity and Sensitivity Scale, DPSS-12) 43 , spider phobia (SPQ-12) 18 , snake phobia (SNAQ-12) 18 , motion sickness (Motion Sickness Susceptibility Questionnaire, MSSQ) 44,45 , video game usage (Video game usage questionnaire, VGUQ) 46 , as well as questions enquiring about their experience and expertise in martial arts."
+  },
+  {
+    "construct": "motion sickness susceptibility",
+    "normalized_construct": null,
+    "measured_by": "Motion Sickness Susceptibility Questionnaire (MSSQ)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A few days before the experiment, participants completed selfreport questionnaires assessing fear (Fear Survey Schedule-III, FSS) 17 , trait anxiety (State-Trait Inventory for Cognitive and Somatic Anxiety, STICSA-T) [40][41][42] , sensation seeking (Brief Sensation Seeking Scale, BSSS) 21 , disgust (Disgust Propensity and Sensitivity Scale, DPSS-12) 43 , spider phobia (SPQ-12) 18 , snake phobia (SNAQ-12) 18 , motion sickness (Motion Sickness Susceptibility Questionnaire, MSSQ) 44,45 , video game usage (Video game usage questionnaire, VGUQ) 46 , as well as questions enquiring about their experience and expertise in martial arts."
+  },
+  {
+    "construct": "video game usage",
+    "normalized_construct": null,
+    "measured_by": "Video game usage questionnaire (VGUQ)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A few days before the experiment, participants completed selfreport questionnaires assessing fear (Fear Survey Schedule-III, FSS) 17 , trait anxiety (State-Trait Inventory for Cognitive and Somatic Anxiety, STICSA-T) [40][41][42] , sensation seeking (Brief Sensation Seeking Scale, BSSS) 21 , disgust (Disgust Propensity and Sensitivity Scale, DPSS-12) 43 , spider phobia (SPQ-12) 18 , snake phobia (SNAQ-12) 18 , motion sickness (Motion Sickness Susceptibility Questionnaire, MSSQ) 44,45 , video game usage (Video game usage questionnaire, VGUQ) 46 , as well as questions enquiring about their experience and expertise in martial arts."
+  },
+  {
+    "construct": "cybersickness",
+    "normalized_construct": null,
+    "measured_by": "Simulator Sickness Questionnaire (SSQ)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": "M E1 = 24.2, M E2 = 26.6",
+    "reliability": null,
+    "justification": "Immediately after the VR game, participants assessed their cybersickness using the Simulator Sickness Questionnaire (SSQ) 47 ."
+  },
+  {
+    "construct": "post-traumatic stress disorder symptoms",
+    "normalized_construct": null,
+    "measured_by": "PTSD Checklist for DSM-5 (PCL-5)",
+    "population": "participants",
+    "setting": "pre-screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To exclude any potential risk, they could not take part if they have a lifetime history of being victim to a life-threatening situation or interpersonal attack, or if they ever had major symptoms of post-traumatic stress-disorder (PTSD). This was assessed using the PTSD Checklist for DSM-5 (PCL-5) 35 ."
+  }
+]

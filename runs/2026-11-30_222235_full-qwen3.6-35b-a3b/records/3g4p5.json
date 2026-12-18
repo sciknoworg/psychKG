@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "aversion to option loss",
+    "normalized_construct": null,
+    "measured_by": "vanishing bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "custom web application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We present two experiments using multiarmed bandit tasks in both static and dynamic environments, in situations where options can become unviable and vanish if they are not pursued."
+  },
+  {
+    "construct": "decision performance",
+    "normalized_construct": null,
+    "measured_by": "vanishing bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "custom web application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a simple measure of performance we calculated the average number of points per action that each participant received during the game."
+  }
+]

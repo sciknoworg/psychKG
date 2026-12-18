@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision-making under uncertain-risk",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "schizophrenia/schizoaffective disorder and comparison participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Balloon Analogue Risk Task (BART) is a commonly employed task measuring decision-making under uncertain-risk."
+  },
+  {
+    "construct": "Perceived Risk",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "schizophrenia/schizoaffective disorder and comparison participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived Risks and the Expected Benefit of Risks subscales from the DOSPERT were administered. Each subscale included five domains of risky situations: Ethical, Financial, Health/Safety, Recreational, and Social. The current study utilized the financial domain score, as it best resembles monetary uncertain-risk decision-making on the BART."
+  },
+  {
+    "construct": "Expected Benefit",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "schizophrenia/schizoaffective disorder and comparison participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each financial situation, participants indicated how risky they perceived the situation (i.e., Perceived Risk) and the benefits they would obtain from the situation (i.e., Expected Benefits) on a Likert scale from 1 (not at all risky/no benefits at all) to 7 (extremely risky/great benefits)."
+  },
+  {
+    "construct": "defeatist beliefs",
+    "normalized_construct": null,
+    "measured_by": "Defeatist Performance Scale (DPS)",
+    "population": "schizophrenia/schizoaffective disorder and comparison participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Defeatist Performance Scale (DPS) is a 15-item measure of defeatist beliefs, or negative appraisals about one's ability to complete goal-directed tasks."
+  }
+]

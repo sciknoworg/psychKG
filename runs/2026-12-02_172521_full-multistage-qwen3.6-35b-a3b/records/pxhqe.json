@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "teleological beliefs",
+    "normalized_construct": null,
+    "measured_by": "Teleological Beliefs Scale (TBS)",
+    "population": "international pool of 273 native English-speakers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .894",
+    "justification": "Participants completed the Teleological Beliefs Scale (TBS: Roberts et al., 2021) which measures teleological beliefs about biological and non-biological natural entities."
+  },
+  {
+    "construct": "anthropomorphism",
+    "normalized_construct": null,
+    "measured_by": "Anthropomorphism Questionnaire (AQ)",
+    "population": "international pool of 273 native English-speakers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .939",
+    "justification": "Participants completed the Anthropomorphism Questionnaire (AQ: Neave et al., 2015), which contains 20 items measuring anthropomorphic experiences in childhood (e.g., \"When I was a child, I held birthday parties for my favourite toys\") and adulthood (e.g., \"I sometimes feel that the sea can be angry\")."
+  },
+  {
+    "construct": "religious belief",
+    "normalized_construct": null,
+    "measured_by": "Centrality of Religiosity Questionnaire (r-CRS)",
+    "population": "international pool of 273 native English-speakers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .967",
+    "justification": "Participants completed a reduced version of the Centrality of Religiosity Questionnaire (r-CRS: Huber & Huber, 2012)."
+  },
+  {
+    "construct": "inhibition of intuitions",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "international pool of 273 native English-speakers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .725",
+    "justification": "To investigate whether the tendency to inhibit intuitions negatively predicted scores on the TBS, and whether participants in the speeded condition were systematically excluded according to their tendency to engage in reflective thought, participants completed an extended version of the Cognitive Reflection Test (CRT)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "perceived material scarcity",
+    "normalized_construct": null,
+    "measured_by": "index of four financial scarcity items",
+    "population": "nationally representative sample of adults in the United States",
+    "setting": "Measuring Morality dataset",
+    "statistic": null,
+    "reliability": "α=.73",
+    "justification": "To assess perceived material scarcity, we used an index of the following items: \"Agree that I just don't have enough money to live the life I would like to live.\" (code: ppl10018; from 1=strongly agree to 5=strongly disagree; reversescored), \"Agree that generally, I live from paycheck to paycheck.\" (code: ppfs0684; from 1=strongly disagree to 4=strongly agree), \"How would you rate your own personal finances these days?\" (code: ppfs0679; from 1=excellent to 4=poor), and \"Are your personal finances getting better these days, or worse?\" (code: ppfs0680; 1=better, 2=worse, 3=same; recoded so that worse and same switched numerical values, and then reverse-scored). All four items were standardized prior to averaging and showed acceptable internal consistency (α=.73)."
+  },
+  {
+    "construct": "perceived time scarcity",
+    "normalized_construct": null,
+    "measured_by": "index of three time scarcity items",
+    "population": "nationally representative sample of adults in the United States",
+    "setting": "Measuring Morality dataset",
+    "statistic": null,
+    "reliability": "α=.81",
+    "justification": "To measure perceived time scarcity, we used an index of the following items: \"Agree that life is so busy that I find I have less time to spend with family and friends.\" (code: ppl10008; from 1=strongly agree to 5=strongly disagree; reverse-scored), \"Agree that it is hard for me to find the time to be involved in local/community matters.\" (code: ppl10009; from 1=strongly disagree to 4=strongly disagree; reverse-scored), and \"Agree that it is becoming increasingly difficult to find the time to relax and unwind.\" (code: ppl10012; from 1=strongly agree to 5=strongly disagree; reverse-scored). All three items were standardized prior to averaging and showed good internal consistency (α=.81)."
+  },
+  {
+    "construct": "preference for familiarity",
+    "normalized_construct": null,
+    "measured_by": "three-item novelty-seeking questionnaire",
+    "population": "nationally representative sample of adults in the United States",
+    "setting": "Measuring Morality dataset",
+    "statistic": null,
+    "reliability": "α=.54",
+    "justification": "To measure preference for familiarity, we used the following three items: \"I think it is important to do lots of different things in life. I always look for new things to try.\" (code: SV6; from 1=very much like me to 6=not like me at all), \"I often try new brands because I like variety.\" (code: PPADOPT2; from 1=strongly agree to 5=strongly disagree), and \"Agree that I am usually the first of my friends to try new products and services.\" (code: ppfs0687; from 1=strongly disagree to 4=strongly agree). Although we had planned to combine these items into a single index, they showed low internal consistency (α=.54), so we used them as three separate items."
+  },
+  {
+    "construct": "preference for familiarity",
+    "normalized_construct": null,
+    "measured_by": "rating familiar and unfamiliar names and nonsense syllables",
+    "population": "Amazon's Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure preference for familiarity, participants rated how much they liked both familiar and unfamiliar given names and surnames (cf. Oppenheimer, 2004), as well as nonsense syllables (cf. Johnson et al., 1960)."
+  },
+  {
+    "construct": "preference for familiarity",
+    "normalized_construct": null,
+    "measured_by": "betting choice task with familiar and unfamiliar names",
+    "population": "Amazon's Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The bets asked participants to guess the rank of a male or female given name's frequency of assignment within ±20 positions across all US newborns in the next calendar year."
+  },
+  {
+    "construct": "preference for familiarity",
+    "normalized_construct": null,
+    "measured_by": "fruit choice task",
+    "population": "Amazon's Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated how many of each fruit they wanted by writing a number from one to four in empty boxes next to each fruit."
+  }
+]

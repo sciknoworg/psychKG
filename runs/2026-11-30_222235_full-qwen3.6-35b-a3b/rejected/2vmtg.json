@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.4
+    },
+    "record": {
+      "construct": "perceived prediction quality",
+      "normalized_construct": null,
+      "measured_by": "composite measure of accuracy and persuasiveness ratings",
+      "population": "Prolific participants",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "For each match, participants were asked: \"How accurate do you think is StatCast's prediction?\", and \"How persuasive do you think is StatCast's prediction?\" Ranging from -3 (Not at all) to 3 (Very much). The two measures of accuracy and persuasiveness were highly correlated, r = .76, p < .001 so we made one composite measure of perceived prediction quality (by averaging the answers)."
+    }
+  }
+]

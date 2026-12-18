@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceived relevance of psychological mechanisms",
+    "normalized_construct": null,
+    "measured_by": "continuous slider from 0 (not at all) to 100 (very much)",
+    "population": "825 participants via Prolific",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the main task, participants rated the perceived relevance of seven classes of psychological mechanisms (Lob et al., 2024) for choices in different inventories on a continuous slider from 0 (not at all) to 100 (very much):"
+  },
+  {
+    "construct": "study focus",
+    "normalized_construct": null,
+    "measured_by": "scale from 0 (not at all focused) to 100 (very focused)",
+    "population": "825 participants via Prolific",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants finally indicated their focus during the study on a scale from 0 (not at all focused) to 100 (very focused)."
+  },
+  {
+    "construct": "perceived similarity of risky choices",
+    "normalized_construct": null,
+    "measured_by": "binary same/different judgment task",
+    "population": "25 participants via Prolific",
+    "setting": "calibration study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were presented with a random subset of 100 pairs of choices from within and across the inventories representing the researchers' and laypeople's perspectives and indicated for each pair whether they considered the two choices to be the same (\"In your view, do these two phrases describe the same underlying choice?\")."
+  }
+]

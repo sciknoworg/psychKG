@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "time preferences",
+    "normalized_construct": null,
+    "measured_by": "The Truck task",
+    "population": "adolescents in El Salvador",
+    "setting": "lab-in-the-field on a digital platform (SAND)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Truck task is a visual version of the Multiple Price List task of Coller and Williams (1999) to elicit time preferences developed by Alfonso et al. (2023a)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "The Gumball task",
+    "population": "adolescents in El Salvador",
+    "setting": "lab-in-the-field on a digital platform (SAND)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Gumball Machine is a graphic version of Holt and Laury (2002) test to measure risk preferences introduced by Vasco and Vazquez (2023)."
+  },
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "adolescents in El Salvador",
+    "setting": "lab-in-the-field on a digital platform (SAND)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two complementary tasks to study cognitive abilities: the Cognitive Reflection Test (CRT ) adapted for teenagers and a financial numeracy test (F inAb) comprising three mathematical questions related to basic operations and interest rates."
+  },
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "financial numeracy test (FinAb)",
+    "population": "adolescents in El Salvador",
+    "setting": "lab-in-the-field on a digital platform (SAND)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two complementary tasks to study cognitive abilities: the Cognitive Reflection Test (CRT ) adapted for teenagers and a financial numeracy test (F inAb) comprising three mathematical questions related to basic operations and interest rates."
+  },
+  {
+    "construct": "probability abilities",
+    "normalized_construct": null,
+    "measured_by": "Delavande test",
+    "population": "adolescents in El Salvador",
+    "setting": "lab-in-the-field on a digital platform (SAND)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To study probability abilities we used an extended version of the Delavande test (Delavande & Kohler, 2009) adapted by Brañas-Garza et al. (2021) that allows assessing subjects' accuracy and consistency when handling probabilities."
+  },
+  {
+    "construct": "educational outcomes",
+    "normalized_construct": null,
+    "measured_by": "self-report questions",
+    "population": "adolescents in El Salvador",
+    "setting": "lab-in-the-field on a digital platform (SAND)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As short-term measurements of educational outcomes, we asked students to report their performance at school in the previous year in terms of the number of subjects in which they obtained excellent or good grades."
+  },
+  {
+    "construct": "educational expectations",
+    "normalized_construct": null,
+    "measured_by": "self-report questions",
+    "population": "adolescents in El Salvador",
+    "setting": "lab-in-the-field on a digital platform (SAND)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, we captured students' long-term educational expectations and aspirations by asking students to report the likelihood of going to university and whether they want to go to university."
+  },
+  {
+    "construct": "educational aspirations",
+    "normalized_construct": null,
+    "measured_by": "self-report questions",
+    "population": "adolescents in El Salvador",
+    "setting": "lab-in-the-field on a digital platform (SAND)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, we captured students' long-term educational expectations and aspirations by asking students to report the likelihood of going to university and whether they want to go to university."
+  }
+]

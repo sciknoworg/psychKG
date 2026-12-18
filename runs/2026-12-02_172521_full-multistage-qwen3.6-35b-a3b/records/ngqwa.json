@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "cognitive maps",
+    "normalized_construct": null,
+    "measured_by": "behavioral representational similarity task",
+    "population": "161 younger adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To index cognitive map structure in a purely behavioral setting, we developed a novel approach, which we termed behavioral representational similarity analysis (behRSA)."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "161 younger adults",
+    "setting": "online",
+    "statistic": "mean w = 0.57",
+    "reliability": null,
+    "justification": "To do so, participants performed a variant of the 'two-step' task[14, 17, 18, 19]. This task dissociates modelbased and model-free control by exploiting the ability of the model-based system to plan using an internal representation of the task structure, which contrasts with the model-free reliance on direct action-reward associations."
+  },
+  {
+    "construct": "task performance",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "161 younger adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We computed average performance on the decision-making task as the average number of points earned per trial."
+  },
+  {
+    "construct": "representational similarity",
+    "normalized_construct": null,
+    "measured_by": "behavioral representational similarity task",
+    "population": "161 younger adults",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, participants simply rated the perceived relatedness of pairs of components before and after learning the two-step task. This allowed direct insights into representational similarity among these components as defined by the participants' behavioral output."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "choice-induced bias",
+    "normalized_construct": null,
+    "measured_by": "2-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed a 2-step task in which they made 2-alternative forced choices, followed by judgments of difference between the item values on a continuous scale (see Figure 4)."
+  },
+  {
+    "construct": "consistency bias",
+    "normalized_construct": null,
+    "measured_by": "2-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We model the generative process, distinguishing between two mechanisms responsible for the bias: a consistency-driven domain-general effect which affects immediate evaluation but has no effect on the underlying values, and a domain-sensitive value-update mechanism."
+  },
+  {
+    "construct": "value update",
+    "normalized_construct": null,
+    "measured_by": "2-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The value-update mechanism, on the other hand, is a rational update of one's beliefs based on remembered choices, similar to a reinforcement learning mechanism [34,25] with implicit rewards."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "2-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first and third stages, participants rated their preference and the size of each stimulus."
+  },
+  {
+    "construct": "size estimation",
+    "normalized_construct": null,
+    "measured_by": "2-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the task, participants rated each item separately on a 100-point scale in terms of subjective preference and estimated size (percent of nonwhite pixels), twice in each domain."
+  },
+  {
+    "construct": "Preference for Consistency",
+    "normalized_construct": null,
+    "measured_by": "Preference for Consistency questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, after the final rating stage, participants filled five questionnaires measuring Preference for Consistency [76], Extraversion (BFI-2-S,[77]), Susceptibility to Confirmation Bias (CI,[78]), Positive and Negative Affect (I-PANAS-SF; [79]) and Action Control (ACS-90; [80])."
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "BFI-2-S",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, after the final rating stage, participants filled five questionnaires measuring Preference for Consistency [76], Extraversion (BFI-2-S,[77]), Susceptibility to Confirmation Bias (CI,[78]), Positive and Negative Affect (I-PANAS-SF; [79]) and Action Control (ACS-90; [80])."
+  },
+  {
+    "construct": "Susceptibility to Confirmation Bias",
+    "normalized_construct": null,
+    "measured_by": "CI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, after the final rating stage, participants filled five questionnaires measuring Preference for Consistency [76], Extraversion (BFI-2-S,[77]), Susceptibility to Confirmation Bias (CI,[78]), Positive and Negative Affect (I-PANAS-SF; [79]) and Action Control (ACS-90; [80])."
+  },
+  {
+    "construct": "Positive and Negative Affect",
+    "normalized_construct": null,
+    "measured_by": "I-PANAS-SF",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, after the final rating stage, participants filled five questionnaires measuring Preference for Consistency [76], Extraversion (BFI-2-S,[77]), Susceptibility to Confirmation Bias (CI,[78]), Positive and Negative Affect (I-PANAS-SF; [79]) and Action Control (ACS-90; [80])."
+  },
+  {
+    "construct": "Action Control",
+    "normalized_construct": null,
+    "measured_by": "ACS-90",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, after the final rating stage, participants filled five questionnaires measuring Preference for Consistency [76], Extraversion (BFI-2-S,[77]), Susceptibility to Confirmation Bias (CI,[78]), Positive and Negative Affect (I-PANAS-SF; [79]) and Action Control (ACS-90; [80])."
+  }
+]

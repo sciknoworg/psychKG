@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "general expectation for donations",
+    "normalized_construct": null,
+    "measured_by": "Guess 1",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first guessed how much people would donate in general (Guess 1)."
+  },
+  {
+    "construct": "general expectation for donations",
+    "normalized_construct": null,
+    "measured_by": "Guess 2",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the training sequence we therefore asked participants again to guess the general donation amount (Guess 2), to ensure that participants adequately adjusted their prior beliefs."
+  },
+  {
+    "construct": "average estimation",
+    "normalized_construct": null,
+    "measured_by": "surprise test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After observing all sequences and finishing a filler task, a surprise test asked them to estimate the average donation of the test sequence."
+  },
+  {
+    "construct": "trial-by-trial average estimate",
+    "normalized_construct": null,
+    "measured_by": "average estimation task upon each observation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We added an average estimation task upon each observation. After observing and logging each donation, participants were asked to estimate the average thus far."
+  }
+]

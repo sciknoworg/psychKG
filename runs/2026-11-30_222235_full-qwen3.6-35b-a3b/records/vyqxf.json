@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition Scale",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Pain Catastrophizing",
+    "normalized_construct": null,
+    "measured_by": "Pain Catastrophizing Scale",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Fear of Pain",
+    "normalized_construct": null,
+    "measured_by": "Fear of Pain Questionnaire",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Behavioral inhibition and activation systems",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition System and Behavioral Activation System scales",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big-Five Inventory",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Operation Span task",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following completion of the questionnaires, participants completed a computerized version of the Operation Span task (Unsworth, Heitz, Schrock, & Engle, 2005)."
+  },
+  {
+    "construct": "Cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "N-back working memory task",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To elicit different levels of cognitive demand, we used the N-back working memory task, ranging from N = 0 to N = 4, wherein stimuli were sequentially presented, and participants asked to respond whether the stimulus presented N times previous was the same or different from the current stimulus."
+  },
+  {
+    "construct": "Physical pain",
+    "normalized_construct": null,
+    "measured_by": "Thermal stimuli",
+    "population": "healthy volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To elicit pain, thermal stimuli were applied to the participant's left forearm whereby increasing noxious heat would elicit exponential increases in reported pain intensity (Atlas, Lindquist, Bolger, & Wager, 2014;Price, McHaffie, & Larson, 1989)."
+  }
+]

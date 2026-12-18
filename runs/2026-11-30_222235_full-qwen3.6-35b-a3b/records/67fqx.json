@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Leader Narcissism",
+    "normalized_construct": null,
+    "measured_by": "Childhood Narcissism Scale",
+    "population": "children",
+    "setting": "classroom",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "Children completed the 10-item Childhood Narcissism Scale (Thomaes et al., 2008), a well-validated method for assessing childhood narcissism as a unified and continuous personality trait (Thomaes & Brummelman, 2016)."
+  },
+  {
+    "construct": "Follower Self-Esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-Esteem Scale",
+    "population": "children",
+    "setting": "classroom",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "Children completed the 10-item Rosenberg Self-Esteem Scale (Rosenberg, 1965; e.g., \"I am satisfied with myself as a person\"), a well-validated unidimensional scale widely used to measure global self-esteem in children on a continuum (Krauss et al., 2020;Lei DOMINANCE COMPLEMENTARITY IN CHILDHOOD et al., 2020;Thomaes et al., 2008Thomaes et al., , 2010."
+  },
+  {
+    "construct": "Perceived Leader Effectiveness",
+    "normalized_construct": null,
+    "measured_by": "4-item measure (De Hoogh et al., 2005)",
+    "population": "followers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "After the group task, followers assessed the perceived effectiveness of their leader with a 4-item measure (De Hoogh et al., 2005). Items were simplified for use with children (e.g., \"The leader performed well as a leader\"; α = .87)."
+  },
+  {
+    "construct": "Future Leader Preference",
+    "normalized_construct": null,
+    "measured_by": "leadership emergence scale",
+    "population": "followers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the group task, followers rated their future leader preference with 3 items based on the leadership emergence scale (Smith & Foti, 1998). Items were simplified for use with children."
+  },
+  {
+    "construct": "State Self-Esteem",
+    "normalized_construct": null,
+    "measured_by": "State Self-Esteem Scale",
+    "population": "followers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .83, α = .84",
+    "justification": "Followers reported on their state self-esteem with 3 items from the State Self-Esteem Scale (Thomaes et al., 2010; e.g., \"I feel satisfied with myself\"). They completed this measure after role assignment (α = .83) and after the group task (α = .84)."
+  },
+  {
+    "construct": "State Positive Affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale for Children",
+    "population": "followers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .89, α = .88",
+    "justification": "Followers reported on their positive state affect with 3 items from the Positive and Negative Affect Scale for Children (Laurent et al., 1999; e.g., \"I feel happy\"). They completed this measure after role assignment (α = .89) and after the group task (α = .88)."
+  },
+  {
+    "construct": "Perceived Inclusion",
+    "normalized_construct": null,
+    "measured_by": "The Children's Rejection Sensitivity Scale",
+    "population": "followers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .62",
+    "justification": "After the group task, followers reported on the extent to which they felt included by their leader with 3 items from The Children's Rejection Sensitivity Scale (Downey et al., 1998; e.g., \"During the group task, I felt like the leader ignored me\"), which were reverse coded so that higher scores indicated higher inclusion (α = .62)."
+  },
+  {
+    "construct": "Perceived Group Cohesion",
+    "normalized_construct": null,
+    "measured_by": "Group Cohesiveness Scale",
+    "population": "followers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "After the group task, followers reported on the perceived group cohesion with 3 items from the Group Cohesiveness Scale (O'Reilly et al., 1989;Seashore, 1954). Items were simplified for use with children (e.g., \"We got along well with one another\"; α = .85)."
+  },
+  {
+    "construct": "Exclusion of Others",
+    "normalized_construct": null,
+    "measured_by": "video recordings of the group task",
+    "population": "group members",
+    "setting": "observer-coded video task",
+    "statistic": null,
+    "reliability": "ICC(A,1) > .78, p < .001",
+    "justification": "Two observers independently coded the frequency of exclusion behaviors displayed by all group members from video recordings of the group task. Exclusion involved words or actions used to exclude a group member from the task or the group interaction (e.g., \"You are not allowed to say anything\")."
+  },
+  {
+    "construct": "Aggression",
+    "normalized_construct": null,
+    "measured_by": "The Münster Behavior Coding-System",
+    "population": "group members",
+    "setting": "observer-coded video task",
+    "statistic": null,
+    "reliability": "ICC(A,1) = .72, p < .001",
+    "justification": "Aggression of each group member was coded by four trained observers based on The Münster Behavior Coding-System (Grünberg et al., 2018;M-BeCoSy). Aggression was coded every 30 seconds by rating the extent to which group members showed signs of aggression (e.g., exhibiting an angry and aggressive facial expression or speaking in an irritated and dismissive manner; 0 = none, 3 = very much)."
+  },
+  {
+    "construct": "Perceived Leader Verbal Bullying",
+    "normalized_construct": null,
+    "measured_by": "Verbal Bullying Scale",
+    "population": "followers",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "Followers reported on the perceived verbal bullying by their leader with 2 items adapted from the Verbal Bullying Scale (Olweus, 1996;Wang et al., 2009; e.g., \"The leader teased me in a mean way\"; α = .85)."
+  },
+  {
+    "construct": "Arrogance",
+    "normalized_construct": null,
+    "measured_by": "M-BeCoSy",
+    "population": "group members",
+    "setting": "observer-coded video task",
+    "statistic": null,
+    "reliability": "ICC(A,1) = .71, p < .001",
+    "justification": "Arrogance of each group member was coded by four trained observers based on the M-BeCoSy (Grünberg et al., 2018). Arrogance was coded every 30 seconds by rating the extent to which group members showed signs of arrogance (e.g., talking to other group members in a patronizing way or showing off to other group members; 0 = none, 3 = very much)."
+  }
+]

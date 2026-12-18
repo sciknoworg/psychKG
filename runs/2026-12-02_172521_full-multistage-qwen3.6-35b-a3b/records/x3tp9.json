@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "choice patterns",
+    "population": null,
+    "setting": "online behavioral testing environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This allowed us to directly measure participant probability weightings through choice patterns without the need for an intervening model."
+  },
+  {
+    "construct": "uncertainty preferences",
+    "normalized_construct": null,
+    "measured_by": "choice patterns",
+    "population": null,
+    "setting": "online behavioral testing environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our key analysis related participant likelihoods of choosing the uncertain option as a function of uncertainty level (20%, 50%, 80%) and domain (gain, loss) during the equivaluable choices."
+  },
+  {
+    "construct": "decision dynamics",
+    "normalized_construct": null,
+    "measured_by": "choice reaction times",
+    "population": null,
+    "setting": "online behavioral testing environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To better understand the dynamics of decisions involving uncertainty, we explore choice reaction times (see the Appendix for exact details and data)."
+  }
+]

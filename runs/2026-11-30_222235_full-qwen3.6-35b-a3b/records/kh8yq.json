@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index",
+    "population": "n=114 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included the following self-report questionnaires: the Apathy Motivation Index (AMI), which measures three facets of apathy (Ang et al., 2017); the Patient Health Questionnaire (PHQ-9), for symptoms of depression (Kroenke et al., 2001); the intolerance of uncertainty scale (IUS-12), as an additional measure of aversion to the uncertainty that accompanies the absence of progress feedback (Carleton et al., 2007); and 12 items from the Energy level, Anxiety, and Emotional Volatility facets of the next Big Five Inventory (BFI-2; Soto & John, 2017)."
+  },
+  {
+    "construct": "depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire",
+    "population": "n=114 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included the following self-report questionnaires: the Apathy Motivation Index (AMI), which measures three facets of apathy (Ang et al., 2017); the Patient Health Questionnaire (PHQ-9), for symptoms of depression (Kroenke et al., 2001); the intolerance of uncertainty scale (IUS-12), as an additional measure of aversion to the uncertainty that accompanies the absence of progress feedback (Carleton et al., 2007); and 12 items from the Energy level, Anxiety, and Emotional Volatility facets of the next Big Five Inventory (BFI-2; Soto & John, 2017)."
+  },
+  {
+    "construct": "intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale",
+    "population": "n=114 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included the following self-report questionnaires: the Apathy Motivation Index (AMI), which measures three facets of apathy (Ang et al., 2017); the Patient Health Questionnaire (PHQ-9), for symptoms of depression (Kroenke et al., 2001); the intolerance of uncertainty scale (IUS-12), as an additional measure of aversion to the uncertainty that accompanies the absence of progress feedback (Carleton et al., 2007); and 12 items from the Energy level, Anxiety, and Emotional Volatility facets of the next Big Five Inventory (BFI-2; Soto & John, 2017)."
+  },
+  {
+    "construct": "emotional volatility",
+    "normalized_construct": null,
+    "measured_by": "Next Big Five Inventory",
+    "population": "n=114 participants",
+    "setting": "self-report questionnaire",
+    "statistic": "= −.02, = .585",
+    "reliability": null,
+    "justification": "We included the following self-report questionnaires: the Apathy Motivation Index (AMI), which measures three facets of apathy (Ang et al., 2017); the Patient Health Questionnaire (PHQ-9), for symptoms of depression (Kroenke et al., 2001); the intolerance of uncertainty scale (IUS-12), as an additional measure of aversion to the uncertainty that accompanies the absence of progress feedback (Carleton et al., 2007); and 12 items from the Energy level, Anxiety, and Emotional Volatility facets of the next Big Five Inventory (BFI-2; Soto & John, 2017)."
+  },
+  {
+    "construct": "preference for progress feedback",
+    "normalized_construct": null,
+    "measured_by": "Ore mining task",
+    "population": "n=114 participants",
+    "setting": "online effort-based decision-making task",
+    "statistic": "t(113) = 2.30, p = .012",
+    "reliability": null,
+    "justification": "Participants (n=114) performed an online effort-based decision-making task, choosing between options with progress feedback (PF+) or with no progress feedback (PF-)."
+  },
+  {
+    "construct": "subjective experience of effort",
+    "normalized_construct": null,
+    "measured_by": "Visual analogue scale",
+    "population": "n=114 participants",
+    "setting": "online effort-based decision-making task",
+    "statistic": "t(113.62) = −2.16, p = .033",
+    "reliability": null,
+    "justification": "Finally, after completing effort exertion, in the effort rating phase, participants were asked to rate \"How effortful did the last trial feel?\". Participants used a visual analogue scale ranging from 0, \"Not at all effortful\", to 100, \"Maximally effortful\"."
+  },
+  {
+    "construct": "effort exertion",
+    "normalized_construct": null,
+    "measured_by": "Mouse-tracking",
+    "population": "n=114 participants",
+    "setting": "online effort-based decision-making task",
+    "statistic": "t(5397)=3.144, p=0.002",
+    "reliability": null,
+    "justification": "We recorded continuous movements during effort exertion with mouse-tracking."
+  }
+]

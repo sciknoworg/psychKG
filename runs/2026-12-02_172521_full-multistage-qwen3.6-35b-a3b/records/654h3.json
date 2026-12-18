@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "State anxiety",
+    "normalized_construct": null,
+    "measured_by": "The Anxiety Thermometer",
+    "population": "undergraduate students",
+    "setting": "self-report",
+    "statistic": "β = 1.50, 95%CI [0.69, 2.31], p < .001; std. beta = 0.73",
+    "reliability": null,
+    "justification": "State anxiety (S-ANX) during each experimental condition was assessed using The Anxiety Thermometer (49), which requires participants to report their anxiety at the current moment on a simple scale ranging from 0-10 (0 = not at all anxious; 10 = extremely anxious)."
+  },
+  {
+    "construct": "Heart rate",
+    "normalized_construct": null,
+    "measured_by": "Polar H10 Heart Rate Sensor",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "β = 10.06, 95%CI [6.99, 13.12], p < .001; std. beta = 0.60",
+    "reliability": null,
+    "justification": "Participants wore a Polar H10 Heart Rate Sensor (Polar Electro Oy, Kempele, Finland) around the chest, with data recorded via a Polar 2 Heart Rate Monitor Transmitter Watch (Polar Electro Oy, Kempele, Finland)."
+  },
+  {
+    "construct": "Heart rate",
+    "normalized_construct": null,
+    "measured_by": "Polar 2 Heart Rate Monitor Transmitter Watch",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "β = 10.06, 95%CI [6.99, 13.12], p < .001; std. beta = 0.60",
+    "reliability": null,
+    "justification": "Participants wore a Polar H10 Heart Rate Sensor (Polar Electro Oy, Kempele, Finland) around the chest, with data recorded via a Polar 2 Heart Rate Monitor Transmitter Watch (Polar Electro Oy, Kempele, Finland)."
+  },
+  {
+    "construct": "Task performance",
+    "normalized_construct": null,
+    "measured_by": "Virtual reality interception task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "β = 0.36, 95% CI [0.14, 0.58], p < .001; std. beta = 0.36",
+    "reliability": null,
+    "justification": "The experimental task consisted of manual interception of a projectile performed in virtual reality (VR)."
+  },
+  {
+    "construct": "Predictive eye movements",
+    "normalized_construct": null,
+    "measured_by": "HTC Vive head-mounted display",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The headset features inbuilt eye-tracking, which uses binocular dark pupil tracking to monitor gaze at 120 Hz (spatial accuracy: 0.5-1.1°; latency: 10 ms, headset display resolution: 1440 × 1600 pixels per eye)."
+  },
+  {
+    "construct": "Gaze variability",
+    "normalized_construct": null,
+    "measured_by": "HTC Vive head-mounted display",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "β = 0.04, 95% CI [0.02, 0.05], p < .001; std. beta = 0.15",
+    "reliability": null,
+    "justification": "Gaze-in-world coordinates (i.e., the intersection point of the gaze vector with the task environment) were recorded from the VR eye tracking system and then denoised with a three frame moving median filter and a second-order 15 Hz lowpass Butterworth filter (50)."
+  },
+  {
+    "construct": "Gaze entropy",
+    "normalized_construct": null,
+    "measured_by": "HTC Vive head-mounted display",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "β = 0.01, 95% CI [3.38e-03, 0.01], p = .002; std. beta = 0.12",
+    "reliability": null,
+    "justification": "Gaze-in-world coordinates (i.e., the intersection point of the gaze vector with the task environment) were recorded from the VR eye tracking system and then denoised with a three frame moving median filter and a second-order 15 Hz lowpass Butterworth filter (50)."
+  },
+  {
+    "construct": "Pursuit gain",
+    "normalized_construct": null,
+    "measured_by": "HTC Vive head-mounted display",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": "β = 0.33, 95% CI [0.21, 0.45], p < .001; std. beta = 0.10",
+    "reliability": null,
+    "justification": "Gaze-in-world coordinates (i.e., the intersection point of the gaze vector with the task environment) were recorded from the VR eye tracking system and then denoised with a three frame moving median filter and a second-order 15 Hz lowpass Butterworth filter (50)."
+  },
+  {
+    "construct": "Learning rate",
+    "normalized_construct": null,
+    "measured_by": "Partially observable Markov decision process model",
+    "population": "undergraduate students",
+    "setting": "computational modelling",
+    "statistic": "β = -0.09, 95% CI [-0.16, -0.02], p = .009; std. beta = -0.62",
+    "reliability": null,
+    "justification": "The winning model had three free parameters: η (learning rate), α (action precision), and loss aversion."
+  },
+  {
+    "construct": "Action precision",
+    "normalized_construct": null,
+    "measured_by": "Partially observable Markov decision process model",
+    "population": "undergraduate students",
+    "setting": "computational modelling",
+    "statistic": "β = 0.97, 95% CI [-0.23, 2.17], p = .11; std. beta = 0.33",
+    "reliability": null,
+    "justification": "The winning model had three free parameters: η (learning rate), α (action precision), and loss aversion."
+  },
+  {
+    "construct": "Loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Partially observable Markov decision process model",
+    "population": "undergraduate students",
+    "setting": "computational modelling",
+    "statistic": "β = -0.21, 95% CI [-0.85, 0.42], p = .51; std. beta = -0.08",
+    "reliability": null,
+    "justification": "The winning model had three free parameters: η (learning rate), α (action precision), and loss aversion."
+  }
+]

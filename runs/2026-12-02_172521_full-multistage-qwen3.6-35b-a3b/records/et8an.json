@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Personal Need for Structure",
+    "normalized_construct": null,
+    "measured_by": "Personal Need for Structure Scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's a = .77, wtotal = .84",
+    "justification": "The Personal Need for Structure Scale (Neuberg & Newsom, 1993) consisted of 11 items that assessed preferences for a clear and structured lifestyle, such as: \"I enjoy having a clear and structured mode of life (1 = Strongly disagree; 6 = Strongly agree)\" (Cronbach's a = .77, wtotal = .84)."
+  },
+  {
+    "construct": "Fear of Negative Evaluation",
+    "normalized_construct": null,
+    "measured_by": "Fear of Negative Evaluation Scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .91, wtotal = .91",
+    "justification": "The Fear of Negative Evaluation Scale (Rodebaugh et al., 2004;Weeks et al., 2005) included eight items measuring concerns about others' disapproval, for example: \"I am afraid that others will not approve of me (1 = Not at all characteristic of me; 5 = Extremely characteristic of me)\" ( a = .91, wtotal = .91)."
+  },
+  {
+    "construct": "Big Five Personality traits",
+    "normalized_construct": null,
+    "measured_by": "A brief measure of the Big Five Personality traits",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A brief measure of the Big Five Personality traits (Gosling et al., 2003) consisted of ten items, with two items measuring each facet: openness to experience (r = .23), conscientiousness (r = .31), extraversion (r = .58), agreeableness (r = .07), and emotional stability (r = .54) (1 = Disagree strongly; 7 = Agree strongly)"
+  },
+  {
+    "construct": "Narcissism",
+    "normalized_construct": null,
+    "measured_by": "The NPI-16",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .73, wtotal = .72",
+    "justification": "The NPI-16 (Ames et al., 2006) comprised 16 pairs of binary items to evaluate narcissism, including statements like: \"1 = I think I am a special person; 2 = I am no better nor worse than most people\" (a = .73, wtotal = .72)."
+  },
+  {
+    "construct": "Hubristic pride",
+    "normalized_construct": null,
+    "measured_by": "The Hubristic and Authentic Pride Scales",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .93, wtotal = .96",
+    "justification": "The Hubristic and Authentic Pride Scales . Participants were instructed to rate \"how the partner may be feeling right now.\" The hubristic pride scale included arrogant, conceited, egotistical, pompous, smug, snobbish, and stuck up (a = .93, wtotal = .96)."
+  },
+  {
+    "construct": "Authentic pride",
+    "normalized_construct": null,
+    "measured_by": "The Hubristic and Authentic Pride Scales",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .97, wtotal = .98",
+    "justification": "The authentic pride scale included accomplished, achieving, confident, fulfilled, productive, selfworth, and successful (a = .97, wtotal = .98). The items were rated on a seven-point scale (1 = Not at all; 7 = Extremely)."
+  },
+  {
+    "construct": "Dominance",
+    "normalized_construct": null,
+    "measured_by": "The Dominance and Prestige Scales",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .92, wtotal = .95",
+    "justification": "The Dominance and Prestige Scales . Participants read statements about the partner and rated how much these statements described their overall impression of the partner. Consistent with Witkower et al. 2022, we relied on short versions of each scale. The dominance scale had four items, such as \"The person enjoys having control over me\" (a = .92, wtotal = .95)."
+  },
+  {
+    "construct": "Prestige",
+    "normalized_construct": null,
+    "measured_by": "The Dominance and Prestige Scales",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .85, wtotal = .89",
+    "justification": "The prestige scale had four items, such as \"I recognize his/her unique talents and abilities\" (a = .85, wtotal = .89). Participants rated these items on a seven-point scale (1 = Not at all; 7 = Very much)."
+  },
+  {
+    "construct": "Positive affect",
+    "normalized_construct": null,
+    "measured_by": "31 emotion adjectives",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .94, wtotal = .96",
+    "justification": "A total of 31 emotion adjectives were included for validation purposes. An exploratory factor analysis with varimax rotation was performed to extract the underlying factors. A scree plot suggested three factors: Positive Affect, Hostile Affect, and Negative Affect (see Figure A1 & Table A1)."
+  },
+  {
+    "construct": "Hostile affect",
+    "normalized_construct": null,
+    "measured_by": "31 emotion adjectives",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .93, wtotal = .97",
+    "justification": "A total of 31 emotion adjectives were included for validation purposes. An exploratory factor analysis with varimax rotation was performed to extract the underlying factors. A scree plot suggested three factors: Positive Affect, Hostile Affect, and Negative Affect (see Figure A1 & Table A1)."
+  },
+  {
+    "construct": "Negative affect",
+    "normalized_construct": null,
+    "measured_by": "31 emotion adjectives",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "a = .85, wtotal = .93",
+    "justification": "A total of 31 emotion adjectives were included for validation purposes. An exploratory factor analysis with varimax rotation was performed to extract the underlying factors. A scree plot suggested three factors: Positive Affect, Hostile Affect, and Negative Affect (see Figure A1 & Table A1)."
+  },
+  {
+    "construct": "Fear of rejection",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fear of rejection was rated on a 7-point Likert scale."
+  }
+]

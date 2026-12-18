@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "Risky Choice (RISK) task",
+    "population": "56 subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 1: Risky Choice (RISK). We model n = 56 subjects who made 80 choices between two lotteries in the gain and loss domain conditions (rewards range: Gain: $1 − $100, Loss: −$99 − $0, probability range: 1% −99%, Figure 2A)."
+  },
+  {
+    "construct": "discount factor",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal Choice (ITC) task",
+    "population": "482 adult subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 2: Intertemporal Choice (ITC). We model n = 482 adult subjects who made a sequence of 102 binary choices between a same-day monetary reward (SS: \"smaller sooner\", range: $1 − $85) and a larger delayed reward (LL: \"larger later\", range: $10 − $95; delay range: 4 − 180 days, Figure 2B)."
+  },
+  {
+    "construct": "ambiguity tolerance",
+    "normalized_construct": null,
+    "measured_by": "Risky and Ambiguous Choice (AMB) task",
+    "population": "98 adult subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 3: Risky and Ambiguous Choice (AMB). We model n = 98 adult subjects who made a sequence of 196 binary choices between a certain reward (range: $3 − $9.5) and a lottery (range: $5 − $24), in 4 blocks ( Figure 2C)."
+  }
+]

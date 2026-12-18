@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "choice frequency",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To calculate attribute-level choice proportions, we tallied the number of choice sets in which an attribute level was present in at least 1 of the 3 options (call this n), and then counted the number of times the attribute level was in the option that was selected (call this c, where c ≤ n)."
+  },
+  {
+    "construct": "choice time",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The specific question we address here is whether value-based options in a multiattribute DCE that are chosen more often are also chosen more quickly."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Discrete Choice Experiment (DCE)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To calculate attribute-level response times, we subset to the choice sets where an attribute level was in the selected option (i.e., the subset of choice sets included in c from the choice proportion calculations) and then computed summary statistics based on those response times."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "diffusion model",
+    "population": "1,185,882 participants aged 10 to 80",
+    "setting": "online implicit association test",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By employing the DM, it is possible to obtain a process-pure estimate of processing speed through the model's drift rate parameter."
+  },
+  {
+    "construct": "decision caution",
+    "normalized_construct": null,
+    "measured_by": "diffusion model",
+    "population": "1,185,882 participants aged 10 to 80",
+    "setting": "online implicit association test",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the diffusion model, decision caution, that is, the amount of information sampled before making a decision, is represented by the boundary separation parameter [18]."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "diffusion model",
+    "population": "1,185,882 participants aged 10 to 80",
+    "setting": "online implicit association test",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Non-decision time is the diffusion model parameter that represents all processes beyond information sampling and evidence accumulation in a decision task."
+  }
+]

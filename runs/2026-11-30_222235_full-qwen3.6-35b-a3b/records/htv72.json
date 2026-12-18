@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "semantic performance",
+    "normalized_construct": null,
+    "measured_by": "Semantic feature selection task",
+    "population": "healthy participants",
+    "setting": null,
+    "statistic": "M = 95.98% and 93.03%, SD = 3.65% and 4.69%",
+    "reliability": null,
+    "justification": "Here, using a feature selection task, we tested the contribution of featural relevance to semantic performance in healthy participants under conditions of divided attention."
+  },
+  {
+    "construct": "1-back task performance",
+    "normalized_construct": null,
+    "measured_by": "Auditory-verbal 1-back task",
+    "population": "Twenty-six right-handed native English speakers",
+    "setting": null,
+    "statistic": "M = 95.41% and 96.54%; SD = 4.04% and 3.98%",
+    "reliability": null,
+    "justification": "There was no significant difference between the first and last 1-back blocks in accuracy (respectively, M = 95.41% and 96.54%; SD = 4.04% and 3.98%; t(25) = 1.746, p = .093, Cohen's d = .342)."
+  }
+]

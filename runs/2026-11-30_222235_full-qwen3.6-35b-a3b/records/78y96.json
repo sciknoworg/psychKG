@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "metacognitive skills",
+    "normalized_construct": null,
+    "measured_by": "Zoo Task",
+    "population": "third to fifth grade students",
+    "setting": "paper-based format, group administration",
+    "statistic": null,
+    "reliability": "α =.77",
+    "justification": "We developed a novel cognitive task that captures the key metacognitive skills (monitoring, control, and evaluation), and limits the confounding effects of verbal/literacy skills."
+  },
+  {
+    "construct": "metamemory",
+    "normalized_construct": null,
+    "measured_by": "Metamemory Task",
+    "population": "third to fifth grade students",
+    "setting": "secure website (Thinking Games)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This adaptation of a standard metamemory task (Everson et al., 1994) measures participants' memory of a pair of images and metacognitive evaluation of the memory."
+  },
+  {
+    "construct": "general cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Ravens Standard Progressive Matrices",
+    "population": "third to fifth grade students",
+    "setting": "group administration",
+    "statistic": "raw score M = 30.97, SD = 9.41",
+    "reliability": null,
+    "justification": "The data reported here are from the baseline testing of a larger sample of third to fifth grade students participating in an after-school chess program (see https://osf.io/yac8e) that included a general cognitive ability task (Ravens Standard Progressive Matrices: raw score M = 30.97, SD = 9.41; percentile M = 46.11, SD = 29.18; age equivalent M = 12.07, SD = 5.29)"
+  },
+  {
+    "construct": "academic ability",
+    "normalized_construct": null,
+    "measured_by": "Stanford 10",
+    "population": "third to fifth grade students",
+    "setting": "group administration",
+    "statistic": "grade equivalents for reading comprehension M = 3.75, SD = 2.28; math problem solving M = 3.88, SD = 1.99; science reasoning M = 3.99, SD = 2.62",
+    "reliability": null,
+    "justification": "The data reported here are from the baseline testing of a larger sample of third to fifth grade students participating in an after-school chess program (see https://osf.io/yac8e) that included a general cognitive ability task (Ravens Standard Progressive Matrices: raw score M = 30.97, SD = 9.41; percentile M = 46.11, SD = 29.18; age equivalent M = 12.07, SD = 5.29) and three subsets of the Stanford 10 (Harcourt Assessment, 2003; grade equivalents for reading comprehension M = 3.75, SD = 2.28; math problem solving M = 3.88, SD = 1.99; science reasoning M = 3.99, SD = 2.62)."
+  }
+]

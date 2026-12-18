@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "investment decisions",
+    "normalized_construct": null,
+    "measured_by": "two-stage cognitive effort investment task",
+    "population": "undergraduate and online participants",
+    "setting": "laboratory and online",
+    "statistic": "Experiment 1: b = 1.51, CI = [1.24, 1.78], p < .001; Experiment 2: b = 2.07, CI = [1.84, 2.30], p < .001",
+    "reliability": null,
+    "justification": "Participants were asked to complete a two-stage cognitive effort investment task, adapted from a monetary investment task used in previous work (Bogdanov et al., 2017;Haller & Schwabe, 2014;Schulreich et al., 2022), which required participants to make investment decisions in hypothetical \"projects\", characterized by varying demand levels (low, high effort) and success probabilities (40%, 50%, 60%)."
+  }
+]

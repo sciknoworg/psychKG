@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Eco-guilt",
+    "normalized_construct": null,
+    "measured_by": "5-item measure originally developed by Mallett (2012) and adapted by Moore and Yang (2020)",
+    "population": "U.S. or Canadian adults on MTurk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha=0.91",
+    "justification": "Eco-guilt was assessed on a 5-item measure originally developed by Mallett (2012) and adapted by Moore and Yang (2020) (42,44). The items measured participants' guilt associated with actions (Cronbach's alpha=0.91, see SI.1 part 5)."
+  },
+  {
+    "construct": "Civic intentions",
+    "normalized_construct": null,
+    "measured_by": "Questionnaire measuring intention to engage in seven pro-climate civic actions",
+    "population": "U.S. or Canadian adults on MTurk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha=0.90",
+    "justification": "We measured intention to engage in seven pro-climate civic actions in the next year: donate to an environmental non-profit; email or write a letter to one of their elected officials about their support for climate change policy; sign a petition to stop subsidizing the oil and gas industry; avoid purchasing products from companies that are environmentally irresponsible; attend a virtual or in-person climate rally; volunteer with an environmental group; and vote (if applicable) for candidates or political parties based on the strength of their climate action plans. These measures aimed to capture spillover effects to civic climate actions beyond individual actions (Cronbach's alpha=0.90, see SI.1 part 6)."
+  },
+  {
+    "construct": "Perceived mitigation responsibility",
+    "normalized_construct": null,
+    "measured_by": "Questionnaire measuring perceived mitigation responsibilities for various groups",
+    "population": "U.S. or Canadian adults on MTurk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured perceived mitigation responsibilities for various groups of people and organizations (see SI.1 part 7)."
+  },
+  {
+    "construct": "Climate concern",
+    "normalized_construct": null,
+    "measured_by": "Single-item self-assessment developed by Swim and Geiger (2017)",
+    "population": "U.S. or Canadian adults on MTurk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a single item developed by Swim and Geiger (2017) to assess climate concern. Participants self-categorized into the six segments (1 = dismissive, 2 = doubtful, 3 = disengaged, 4 = cautious, 5 = concerned, 6 = alarmed)."
+  },
+  {
+    "construct": "Climate worry",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": "U.S. or Canadian adults on MTurk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As many participants fall in the upper categories of this scale (i.e., concerned and alarmed), we additionally measured climate worry on a 5-point scale (1 = not at all worried, 2 = a little worried, 3 = somewhat worried, 4 = quite worried, 5 = very worried) as this was a more sensitive measure in pilot studies."
+  },
+  {
+    "construct": "Carbon offset allocation",
+    "normalized_construct": null,
+    "measured_by": "Real behavioral measure with bonus money",
+    "population": "U.S. or Canadian adults on MTurk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were informed that one participant from the study would be selected at random to earn a $100 bonus, and they indicated how much of $100 they would like to allocate to carbon offsets if they were selected to win the bonus (see SI.1 part 4)."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "dishonesty",
+    "normalized_construct": null,
+    "measured_by": "Tax Report Game",
+    "population": "UK-based Prolific participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The main measure of dishonesty is a tax report game based on Fochmann et al. (2021)."
+  },
+  {
+    "construct": "compliance",
+    "normalized_construct": null,
+    "measured_by": "Tax Report Game",
+    "population": "UK-based Prolific participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will calculate a compliance score in each round and for each individual based on the reported company income (R) / true company income (I)."
+  },
+  {
+    "construct": "social commitment",
+    "normalized_construct": null,
+    "measured_by": "commitment measure",
+    "population": "UK-based Prolific participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Right before and after the tax report game, participants will complete a commitment measure adapted from Zickfeld et al. (2023)."
+  },
+  {
+    "construct": "moral anger",
+    "normalized_construct": null,
+    "measured_by": "Moral Anger & Guilt items",
+    "population": "UK-based Prolific participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the tax report game, participants will complete three items each measuring felt anger (mad, irritated, angry) and guilt during the game (remorseful, sorry, guilty; \"How guilty did you feel for your actions during the game?\"; \"How angry did you feel at the other players during the game?\") on a scale from 1 (not at all) to 7 (very much; Motro et al., 2018)."
+  },
+  {
+    "construct": "guilt",
+    "normalized_construct": null,
+    "measured_by": "Moral Anger & Guilt items",
+    "population": "UK-based Prolific participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the tax report game, participants will complete three items each measuring felt anger (mad, irritated, angry) and guilt during the game (remorseful, sorry, guilty; \"How guilty did you feel for your actions during the game?\"; \"How angry did you feel at the other players during the game?\") on a scale from 1 (not at all) to 7 (very much; Motro et al., 2018)."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "self-reported stress item",
+    "population": "UK-based Prolific participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will include one item to assess self-reported stress (Ścigała et al., 2025) asking participants to rate \"I am stressed right now.\" On a 5-point scale from 1 (\"strongly disagree\") to 5 (\"strongly agree\")."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "one-item measure on risk aversion",
+    "population": "UK-based Prolific participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will include a one-item measure on risk aversion (\"Generally speaking, would you characterize yourself as someone who is willing to take risks, or as someone who is avoiding risks?\") on a scale from 1 (absolute risk aversion) to 9 (absolute risk seeking) as employed in a previous study (Casal et al., 2016)."
+  },
+  {
+    "construct": "Honesty-Humility",
+    "normalized_construct": null,
+    "measured_by": "4-item Honesty-Humility scale",
+    "population": "UK-based Prolific participants",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will use the 4-item Honesty-Humility scale (De Vries, 2013) on a 5-point scale from \"strongly disagree\" to \"strongly agree\" (e.g., \"I find it difficult to lie\")."
+  }
+]

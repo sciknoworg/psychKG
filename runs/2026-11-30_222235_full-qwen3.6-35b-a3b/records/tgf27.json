@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "habit strength of real-life behaviors",
+    "normalized_construct": null,
+    "measured_by": "Self-Report Habit Index (SRHI)",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Self-Report Habit Index (SRHI; Thurn, 2014;Thurn et al., 2014;Verplanken & Orbell, 2003) is a self-report questionnaire used to measure the habit strength of real-life behaviors."
+  },
+  {
+    "construct": "habitual behavior",
+    "normalized_construct": null,
+    "measured_by": "Creature of Habit Scale (COHS)",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Creature of Habit Scale (COHS; Ersche et al., 2017;Overmeyer et al., 2020) consists of 27 items comprising a statement about behavioral routines, automatic responses, and habits."
+  },
+  {
+    "construct": "habitual tendencies",
+    "normalized_construct": null,
+    "measured_by": "Habitual Tendencies Questionnaire (HTQ)",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Habitual Tendencies Questionnaire (HTQ; Ramakrishnan et al., 2021) is an eleven-item self-report questionnaire assessing the subscales Compulsivity, Regularity, and Aversion to Novelty."
+  },
+  {
+    "construct": "chronic stress",
+    "normalized_construct": null,
+    "measured_by": "Trier Inventory for Chronic Stress (TICS)",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Trier Inventory for Chronic Stress (TICS; Petrowski et al., 2012;Schulz et al., 2004) is a self-report questionnaire containing 57 items, which assesses chronic stress on nine factors: work overload, social overload, pressure to perform, work discontent, excessive demands at work, lack of social recognition, social tension, social isolation, and chronic worrying."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State/Trait Anxiety Inventory (STAI)",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will implement the trait version of the State/Trait Anxiety Inventory (STAI; Spielberger et al., 1999). This version of the STAI consists of 20 items assessing general feelings of anxiousness, worry, and sadness."
+  },
+  {
+    "construct": "impulsive behavior",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-15)",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Barratt Impulsiveness Scale short form (BIS-15;Meule et al., 2011;Spinella, 2007) is a 15-item self-report questionnaire used to measure impulsive behavior."
+  },
+  {
+    "construct": "handedness preference",
+    "normalized_construct": null,
+    "measured_by": "Edinburgh Handedness Inventory (EHI)",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Edinburgh Handedness Inventory (EHI; Oldfield, 1971) is a questionnaire giving participants eight behavioral routines (e.g., brushing teeth, writing with a pen, or using scissors) and asking them which hand they prefer to use for performing these tasks."
+  },
+  {
+    "construct": "social desirability",
+    "normalized_construct": null,
+    "measured_by": "Social Desirability Scale (SDS-17)",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This is a 16-item self-report questionnaire to measure social desirability in general."
+  },
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "working memory test battery",
+    "population": null,
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will use three tasks of a working memory test battery (Lewandowsky et al., 2010) to control for the effects of cognitive abilities in our analyses of habitual behavior: numeric memory updating (NMU), spatial short-term memory (SSTM), and sentence span (SS)."
+  }
+]

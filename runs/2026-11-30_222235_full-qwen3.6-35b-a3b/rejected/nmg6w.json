@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.9
+    },
+    "record": {
+      "construct": "color vision",
+      "normalized_construct": null,
+      "measured_by": "EnChroma Color Blindness Test",
+      "population": "university students",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "All participants were right-handed, had normal or corrected-to-normal vision, no history of cognitive impairment and normal color vision as assessed by the EnChroma Color Blindness Test (EnChroma, Inc. of Berkeley, CA 1 )."
+    }
+  }
+]

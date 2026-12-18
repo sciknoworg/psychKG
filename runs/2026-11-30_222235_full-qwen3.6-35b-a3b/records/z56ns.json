@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "pandemic boredom",
+    "normalized_construct": null,
+    "measured_by": "Epistemically-Related Emotion Scales (EES)",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": "mean of 1.95 out of 5 over thanksgiving and mean of 1.88 out of 5 over the winter holidays",
+    "reliability": null,
+    "justification": "To assess the experience of boredom we used three adjectives representing pandemic boredom (i.e., bored, dull, monotonous) taken from the Epistemically-Related Emotion Scales (EES) of Pekrun et al. (2017)."
+  },
+  {
+    "construct": "positive and negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We additionally included the short form of the Positive and Negative Affect Schedule (Mackinnon et al. 1999), which consists of 5 positive (i.e., alert, inspired, enthusiastic, excited, determined) and 5 negative items (i.e., distressed, afraid, nervous, upset, scared)."
+  },
+  {
+    "construct": "boredom proneness",
+    "normalized_construct": null,
+    "measured_by": "Boredom Proneness Scale-Short Form",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We administered the Boredom Proneness Scale-Short Form (Struk et al., 2017), which is a short questionnaire used to investigate trait boredom (8 items, e.g., \"I often find myself at 'loose ends,' not knowing what to do\")."
+  }
+]

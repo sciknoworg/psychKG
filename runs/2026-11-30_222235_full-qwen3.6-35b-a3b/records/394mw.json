@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Visual acuity",
+    "normalized_construct": null,
+    "measured_by": "Visual acuity task",
+    "population": "university students aged 20-23",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first session, participants were presented with a fixation cross with two boxes placed either side ( Figure 1). They were told that their task was to identify whether a small dot (≈ 0.3 • ) had appeared in the top or the bottom half of one of the boxes (each ≈ 1 • ), irrespective of the box it had appeared in by pressing the \"up\" or \"down\" arrow, respectively, on the keyboard."
+  },
+  {
+    "construct": "Fixation strategy",
+    "normalized_construct": null,
+    "measured_by": "Decision task",
+    "population": "university students aged 20-23",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fixations were coded as being either a central fixation (i.e., they fixated the centre box), or as a side fixation (i.e., they fixated one of the side boxes). A proportion was then calculated for how often the participant fixated one of the side boxes as a function of box distance."
+  },
+  {
+    "construct": "Discrimination accuracy",
+    "normalized_construct": null,
+    "measured_by": "Decision task",
+    "population": "university students aged 20-23",
+    "setting": "laboratory task",
+    "statistic": "The Motivated group were on average 5.7% (95% HPDI of |0.6%, 10.9%|) more successful than the Control group.",
+    "reliability": null,
+    "justification": "Participants indicated its position within the box (top or bottom) by pressing the \"up\" or \"down\" arrow keys. If the response was correct, the background turned green and the bar would fill by one tick."
+  },
+  {
+    "construct": "Eye movements",
+    "normalized_construct": null,
+    "measured_by": "Eyelink 1000",
+    "population": "university students aged 20-23",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both sessions made use of an Eyelink 1000 (version 4.594, SR Research ltd, Mississauga, Ontario, Canada) which recorded eye position at 1000 Hz."
+  }
+]

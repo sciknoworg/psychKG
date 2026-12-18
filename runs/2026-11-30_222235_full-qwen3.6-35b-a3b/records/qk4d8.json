@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Moral reasoning",
+    "normalized_construct": null,
+    "measured_by": "Moral reasoning task",
+    "population": "bvFTD patients, Alzheimer's disease patients, and healthy older adults",
+    "setting": "task presentation on Microsoft PowerPoint",
+    "statistic": "F(1.52, 93.84) = 6.22, p = .005, hp 2 = .10",
+    "reliability": null,
+    "justification": "Personal moral reasoning across varying degrees of conflict was assessed in 26 bvFTD patients and compared with demographically matched Alzheimer's disease (AD) patients (n = 14), and healthy older adults (n = 22)."
+  },
+  {
+    "construct": "Subjective emotional experience",
+    "normalized_construct": null,
+    "measured_by": "Moral reasoning task",
+    "population": "bvFTD patients, Alzheimer's disease patients, and healthy older adults",
+    "setting": "task presentation on Microsoft PowerPoint",
+    "statistic": "p = .03",
+    "reliability": null,
+    "justification": "In order to explore the mechanisms underlying moral decision making, the next four slides contained a series of follow-up questions regarding the decision-making process. Participants were required to rate \"How sure are you about this decision?\" (on a scale of 'Extremely Unsure' (1) to 'Extremely Sure' (5)), \"How do you feel about your decision?\" (on a scale of 'Extremely Bad' (1) to 'Extremely Good' (5)) and \"How vividly did you picture this scenario in your mind's eye?\" (on a scale of 'Not Vividly at All (1) to 'Extremely Vividly' (5))."
+  },
+  {
+    "construct": "Social norm knowledge",
+    "normalized_construct": null,
+    "measured_by": "Social Norms Questionnaire (SNQ)",
+    "population": "bvFTD patients, Alzheimer's disease patients, and healthy older adults",
+    "setting": "questionnaire",
+    "statistic": "r = -.43, p = .03",
+    "reliability": null,
+    "justification": "To explore the effect of social conceptual knowledge on moral decision making, the Social Norms Questionnaire (SNQ; Possin et al., 2013) was administered. The SNQ measures the ability to identify socially appropriate and inappropriate behaviours."
+  },
+  {
+    "construct": "Behavioural change",
+    "normalized_construct": null,
+    "measured_by": "Cambridge Behavioural Inventory (CBI Total Frequency Score)",
+    "population": "bvFTD patients, Alzheimer's disease patients, and healthy older adults",
+    "setting": "clinical assessment",
+    "statistic": "p < .001",
+    "reliability": null,
+    "justification": "Behavioural change was assessed using the Cambridge Behavioural Inventory (CBI Total Frequency Score; Wedderburn et al., 2008)"
+  },
+  {
+    "construct": "Disease severity",
+    "normalized_construct": null,
+    "measured_by": "Clinical Dementia Rating Scale-Frontotemporal Lobar Degeneration (CDR-FTLD Sum of Boxes [SOB])",
+    "population": "bvFTD patients, Alzheimer's disease patients",
+    "setting": "clinical assessment",
+    "statistic": "p = .96",
+    "reliability": null,
+    "justification": "the Clinical Dementia Rating Scale-Frontotemporal Lobar Degeneration (CDR-FTLD Sum of Boxes [SOB]; Knopman et al., 2008) was employed as an index of disease severity."
+  }
+]

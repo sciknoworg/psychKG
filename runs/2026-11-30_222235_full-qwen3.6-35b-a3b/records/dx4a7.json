@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Overall IAT performance",
+    "normalized_construct": null,
+    "measured_by": "D-score algorithm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall IAT performance was assessed using the D-score algorithm, which examines relative differences in the speed of categorizing stimuli on the basis of race and valence."
+  },
+  {
+    "construct": "Ease of decision-making",
+    "normalized_construct": null,
+    "measured_by": "Diffusion models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used diffusion models to investigate which processes were impacted by the interventions in the large-scale research projects of L2014 and L2016. Specifically, we investigated whether and how interventions that were designed to change D-scores affected ease of decision-making (IATv), speed-accuracy tradeoffs (IATa), and processes outside of decision-making (IAT t 0 )."
+  },
+  {
+    "construct": "Speed-accuracy tradeoffs",
+    "normalized_construct": null,
+    "measured_by": "Diffusion models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parameter a (response caution). This parameter describes the extent to which people prioritize accuracy or speed in decision-making (doing it right vs. doing it fast; Ratcliff et al., 2016). This speed-accuracy tradeoff is theorized to be a product of choices that people make (\"I want to decide accurately\" vs. \"I want to decide quickly\")."
+  },
+  {
+    "construct": "Non-decision-related processes",
+    "normalized_construct": null,
+    "measured_by": "Diffusion models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parameter t0 (non-decision-related processes). This parameter assesses all processes that precede and follow decision-making but are not involved in the actual decisionmaking process (Klauer et al., 2007)."
+  }
+]

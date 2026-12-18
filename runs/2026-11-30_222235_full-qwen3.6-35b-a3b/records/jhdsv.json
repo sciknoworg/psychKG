@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "fear of movement-related pain",
+    "normalized_construct": null,
+    "measured_by": "eyeblink startle modulation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Sixteen studies measured the eyeblink startle modulation by using an electromyographic activity measurement of the orbicularis oculi muscle [20,30,31,33,47,49,50,[52][53][54][55][56]58,69,79,80]."
+  },
+  {
+    "construct": "fear of movement-related pain",
+    "normalized_construct": null,
+    "measured_by": "autonomic responses",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The measurements included the eyeblink startle modulation, autonomic responses (heart rate (HR), respiratory rate (RR), skin conductance responses (SCR)), neural correlates (blood oxygen level dependents (BOLD)) and behavioral parameters (e.g. response latency, deviations from intended movements) as a proxy for FMRP."
+  },
+  {
+    "construct": "fear of movement-related pain",
+    "normalized_construct": null,
+    "measured_by": "functional magnetic resonance imaging",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Functional magnetic resonance imaging (fMRI) was used in seven of the included studies, with six of them using pictures of movements to elicit FMRP [8,9,41-43,70] and one inducing FMRP with a classical conditioning paradigm [7]."
+  },
+  {
+    "construct": "fear of movement-related pain",
+    "normalized_construct": null,
+    "measured_by": "voluntary joystick movement paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The majority of the studies (n=19) used the VJM paradigm developed by Meulders et al. (2011) with different adaptions [10,15,16,20,23,24,30,[47][48][49][50][53][54][55][56]58,69,79,80]."
+  },
+  {
+    "construct": "fear of movement-related pain",
+    "normalized_construct": null,
+    "measured_by": "photograph series of daily activities",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Six of them used movements (pictures or videoclips) taken from the Photograph Series of Daily Activities (PHODA), showing (potentially) harmful movements for the lower back, which were originally proposed by Kugler et al. (1999) and have been used for examining painrelated and movement-related fear and observational learning [34,36,73]."
+  }
+]

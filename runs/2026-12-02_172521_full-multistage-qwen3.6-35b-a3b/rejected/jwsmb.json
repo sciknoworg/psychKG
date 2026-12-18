@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.2
+    },
+    "record": {
+      "construct": "perceptual decision-making",
+      "normalized_construct": null,
+      "measured_by": "motion coherence task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "The current study aims to increase our understanding of perceptual decision-making across childhood, using hierarchical diffusion models with both behavioural and electrophysiological data. A motion coherence task was used, for three reasons."
+    }
+  }
+]

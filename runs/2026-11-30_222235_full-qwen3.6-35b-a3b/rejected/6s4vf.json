@@ -1,0 +1,78 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.0
+    },
+    "record": {
+      "construct": "risk preferences",
+      "normalized_construct": null,
+      "measured_by": "bomb risk elicitation task (BRET)",
+      "population": "N = 185 (62 % female)",
+      "setting": "online study",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Risk preferences were measured with four different methods utilizing the ready-made applications for Otree by Holzmeister and Pfurtscheller (2016). We utilized the bomb risk elicitation task (BRET), certainty equivalent method (CEM), multiple price list (MPL), and single choice lottery (SCL)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.0
+    },
+    "record": {
+      "construct": "risk preferences",
+      "normalized_construct": null,
+      "measured_by": "certainty equivalent method (CEM)",
+      "population": "N = 185 (62 % female)",
+      "setting": "online study",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Risk preferences were measured with four different methods utilizing the ready-made applications for Otree by Holzmeister and Pfurtscheller (2016). We utilized the bomb risk elicitation task (BRET), certainty equivalent method (CEM), multiple price list (MPL), and single choice lottery (SCL)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.0
+    },
+    "record": {
+      "construct": "risk preferences",
+      "normalized_construct": null,
+      "measured_by": "multiple price list (MPL)",
+      "population": "N = 185 (62 % female)",
+      "setting": "online study",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Risk preferences were measured with four different methods utilizing the ready-made applications for Otree by Holzmeister and Pfurtscheller (2016). We utilized the bomb risk elicitation task (BRET), certainty equivalent method (CEM), multiple price list (MPL), and single choice lottery (SCL)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.0
+    },
+    "record": {
+      "construct": "risk preferences",
+      "normalized_construct": null,
+      "measured_by": "single choice lottery (SCL)",
+      "population": "N = 185 (62 % female)",
+      "setting": "online study",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Risk preferences were measured with four different methods utilizing the ready-made applications for Otree by Holzmeister and Pfurtscheller (2016). We utilized the bomb risk elicitation task (BRET), certainty equivalent method (CEM), multiple price list (MPL), and single choice lottery (SCL)."
+    }
+  }
+]

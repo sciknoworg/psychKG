@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "human exploration",
+    "normalized_construct": null,
+    "measured_by": "maze task",
+    "population": "participants recruited using the Amazon MechanicalTurk online platform",
+    "setting": "online platform",
+    "statistic": "p_R = 0.54, 95% confidence interval: p_R ∈ [0.518, 0.563]",
+    "reliability": null,
+    "justification": "In the experiment (denoted as \"Experiment 1\"), participants were instructed to explore a novel environment, a maze of rooms, by navigating through the doors connecting those rooms ( Figure 1b)."
+  }
+]

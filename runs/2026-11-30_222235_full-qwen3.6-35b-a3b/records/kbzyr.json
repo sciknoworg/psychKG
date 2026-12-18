@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Eye placement ratio",
+    "normalized_construct": null,
+    "measured_by": "feature assembly task",
+    "population": "3-5-year-olds, 10-11-year-olds, and adults",
+    "setting": null,
+    "statistic": "M = 0.61, 95% CI [0.60, 0.63]",
+    "reliability": null,
+    "justification": "To determine eye placement, the line between the tear ducts as well as the lowest point of the chin were marked on trace paper, and the distance between the mid-point of this line and the marked chin point was measured in mm and converted to an EPR ratio."
+  },
+  {
+    "construct": "Feature recall accuracy",
+    "normalized_construct": null,
+    "measured_by": "feature assembly task",
+    "population": "3-5-year-olds, 10-11-year-olds, and adults",
+    "setting": null,
+    "statistic": "median of three (out of three)",
+    "reliability": null,
+    "justification": "To determine accuracy of feature recollection, photographs of each recreation were coded with respect to correct features; one mark was given for each feature that matched the model: eyes, nose, and mouth."
+  },
+  {
+    "construct": "Mouth placement ratio",
+    "normalized_construct": null,
+    "measured_by": "feature assembly task",
+    "population": "3-5-year-olds, 10-11-year-olds, and adults",
+    "setting": null,
+    "statistic": "M = 0.21, 95% CI [0.21, 0.22]",
+    "reliability": null,
+    "justification": "Mouth placement ratio (MPR) was obtained by measuring the distance from chin to a precise and equal point on each model's mouth (MPR = 0.21) and dividing it by the total height of the face."
+  }
+]

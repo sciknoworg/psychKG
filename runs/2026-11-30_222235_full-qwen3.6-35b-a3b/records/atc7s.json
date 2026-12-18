@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "sliding scale",
+    "population": null,
+    "setting": "online perceptual decision-making task",
+    "statistic": "F1,78 = 6.834, p = .011",
+    "reliability": null,
+    "justification": "On each trial they judged whether a brief cloud of dots moved left or right, giving a combined decision and confidence rating by placing a marker on a sliding scale (see Fig 1b)."
+  },
+  {
+    "construct": "beliefs about the social partner",
+    "normalized_construct": null,
+    "measured_by": "forced choice question",
+    "population": null,
+    "setting": "online perceptual decision-making task",
+    "statistic": "F(2,74) = 1.385, p = .257",
+    "reliability": null,
+    "justification": "At the end of the task, and before debriefing participants about the true nature of the experiment, participants completed a forced choice question about the nature of the partner, where they could respond that they were confident they were making decisions with another player, they doubted another player was present, or they were unsure either way."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Type II ROC curves",
+    "population": null,
+    "setting": "online perceptual decision-making task",
+    "statistic": "F(2,156) = 1.808, p=.167",
+    "reliability": null,
+    "justification": "To achieve this, we constructed Type II ROC curves for confidence ratings in each condition -breaking the continuous confidence scale into 50 cumulative bins for analysis (see 26 for details). Once constructed, the area under these ROC curves (AUROC) reflects a non-parametric measure of metacognitive sensitivity - akin to meta-d - with higher values indicating more accurate subjective insight into the correctness of a choice."
+  }
+]

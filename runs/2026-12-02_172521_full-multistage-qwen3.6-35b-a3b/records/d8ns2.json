@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg score",
+    "population": "young adults (N=57)",
+    "setting": null,
+    "statistic": "ρ(59)=.74, p<e-10",
+    "reliability": null,
+    "justification": "In separate regression models we introduced individual self-esteem (Rosenberg score) as an additional regressor to examine if it could explain additional variance in task choice or task ratings."
+  },
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "Task choice",
+    "population": "young adults (N=57)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each block, participants were asked to choose the task for which they thought they performed best (Fig. 1a). Specifically, they were asked to report which task they would like to perform in a short subsequent \"test block\" in order to gain a bonus. This procedure aimed to reveal self-performance estimates, because participants should choose the task they expect to be more successful at in the test block in order to gain maximum reward."
+  },
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "Task ratings",
+    "population": "young adults (N=57)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the test block, participants were asked to rate their overall performance on each of the two tasks on a rating scale ranging from 50% (\"chance level\") to 100% (\"perfect\") to obtain explicit, parametric reports of self-performance estimates (Fig. 1a)."
+  }
+]

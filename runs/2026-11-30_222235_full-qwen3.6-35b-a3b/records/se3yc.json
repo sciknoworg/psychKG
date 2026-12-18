@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Basic psychological need satisfaction and frustration",
+    "normalized_construct": null,
+    "measured_by": "Basic Psychological Need Satisfaction and Frustration Scale (BPNSWS)",
+    "population": "seafarers (N = 65)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .66, α = .83, α = .82",
+    "justification": "The questionnaire (B. Chen et al., 2015) consists of eight items each for the satisfaction and frustration of each of the three basic psychological need proposed by Deci and Ryan, 2008, and were rated on a scale from 1 (Completely disagree) to 6 (Completely agree). Dimensions were autonomy (e.g. \"I feel that the decisions I make at work reflect what I really want\", α = .66), competence (e.g. \"I feel confident that I can do things well at work\", α = .83), and relatedness (e.g. \"I feel that the relations I have at work are only superficial\", α = .82)."
+  },
+  {
+    "construct": "Preference for automation types",
+    "normalized_construct": null,
+    "measured_by": "Preference for Automation Types (PAT) questionnaire",
+    "population": "seafarers (N = 65)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .88, α = .87, α = .78, α = .73",
+    "justification": "Based on the model described above Preferences for Automation Types (PAT) we developed a questionnaire with four sub-scales with four items each. Items included functions which could be completed either by humans or automated systems and were validated through expert interviews in the field of engineering psychology (N = 5), which resulted in a revised version that was used in the present study."
+  },
+  {
+    "construct": "Propensity to trust in automation",
+    "normalized_construct": null,
+    "measured_by": "Propensity to Trust in Automation (PTT) scale",
+    "population": "seafarers (N = 22)",
+    "setting": "controlled ship simulator experiment",
+    "statistic": "M = 3.8, SD = 0.4",
+    "reliability": null,
+    "justification": "PTT, which measures an individual's natural tendency to trust automated systems (Jessup et al., 2019), was rated on a 6-point Likert scale from \"Completely disagree\" to \"Completely agree\" (M = 3.8, SD = 0.4)."
+  },
+  {
+    "construct": "Affinity for technology interaction",
+    "normalized_construct": null,
+    "measured_by": "Affinity for Technology Interaction (ATI) scale",
+    "population": "seafarers (N = 22)",
+    "setting": "controlled ship simulator experiment",
+    "statistic": "M = 4.3, SD = 0.8",
+    "reliability": null,
+    "justification": "ATI evaluates a person's tendency to engage actively in technology interaction (Franke et al., 2019). Using the same 6-point scale as PTT, BRIDGING THE GAP ON THE BRIDGE 21 participants had an above-average ATI (M = 4.3, SD = 0.8), compared to the population average of 3.5 (t(21) = 4.69, p < .001), aligning with the technical nature of the seafaring profession."
+  },
+  {
+    "construct": "Decision-making factors and processes",
+    "normalized_construct": null,
+    "measured_by": "Critical Decision Method (CDM) interviews",
+    "population": "seafarers (N = 22)",
+    "setting": "controlled ship simulator experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Task-analysing interviews adapted the Critical Decision Method (CDM; G. Klein et al., 1989) to facilitate a structured assessment of decision-making factors and processes during EERP."
+  }
+]

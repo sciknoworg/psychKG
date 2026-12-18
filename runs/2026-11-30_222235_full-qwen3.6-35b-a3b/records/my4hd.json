@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "Decision trials",
+    "population": null,
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because the expected value of these doors was equal, these trials provided a measure of risk preference independent of expected-value maximization."
+  },
+  {
+    "construct": "accessibility of memory for outcomes",
+    "normalized_construct": null,
+    "measured_by": "first-outcome-reported test",
+    "population": null,
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, they were presented with each door individually and asked to enter the \"number of points [they] first think of\" upon seeing each door. This recall test served to assess the accessibility of memory for the outcome(s) associated with each door."
+  },
+  {
+    "construct": "distortions in remembered frequency of outcomes",
+    "normalized_construct": null,
+    "measured_by": "frequency judgement test",
+    "population": null,
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second test was a frequency judgement test, which assessed whether there were any distortions in the remembered frequency of the outcomes."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "young adults (16-19 years old)",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Barratt Impulsiveness Scale (BIS-11) is a selfreport questionnaire designed to assess impulsivity through 30 items."
+  },
+  {
+    "construct": "attention problems",
+    "normalized_construct": null,
+    "measured_by": "Youth Self Report (YSR)",
+    "population": "young adults (16-19 years old)",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The three subscales attention problems (YSR_AT), aggressive behaviour (YSR_AG), and rule breaking behaviour (YSR_RBB) show high concurrent validity for ADHD and DBD 35,36 ."
+  },
+  {
+    "construct": "aggressive behaviour",
+    "normalized_construct": null,
+    "measured_by": "Youth Self Report (YSR)",
+    "population": "young adults (16-19 years old)",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The three subscales attention problems (YSR_AT), aggressive behaviour (YSR_AG), and rule breaking behaviour (YSR_RBB) show high concurrent validity for ADHD and DBD 35,36 ."
+  },
+  {
+    "construct": "rule breaking behaviour",
+    "normalized_construct": null,
+    "measured_by": "Youth Self Report (YSR)",
+    "population": "young adults (16-19 years old)",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The three subscales attention problems (YSR_AT), aggressive behaviour (YSR_AG), and rule breaking behaviour (YSR_RBB) show high concurrent validity for ADHD and DBD 35,36 ."
+  },
+  {
+    "construct": "multisensory integration",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice task",
+    "population": "young adults (16-19 years old)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure how modality, difficulty and impulsivity influence multisensory decision-making, we used a two-alternative forced-choice task similar to the one described by a previous study by Tuip and colleagues 12 ."
+  },
+  {
+    "construct": "sensory evidence weighting",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice task",
+    "population": "young adults (16-19 years old)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Examining the timescale of evidence weighting revealed that early sensory information contributed most to decisions, with dynamic dominance switching between visual and auditory modalities."
+  }
+]

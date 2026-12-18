@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "\"Time = self\" lay theory",
+    "normalized_construct": null,
+    "measured_by": "\"Time = self\" lay theory scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "a = .66",
+    "justification": "The key measure was a novel scale, quantifying individual differences in the strength of the \"time = self\" versus \"money = self\" lay theories. This scale was composed of two sets of opposite statements, such as \"Our time is a deeper reflection of the self than our money\" vs. \"Our money is a deeper reflection of the self than our time\" (R); complete items are listed in Appendix B. Scale reliability was acceptable (a = .66)."
+  },
+  {
+    "construct": "Impartial beneficence",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "a = .73",
+    "justification": "As an exploratory measure, participants also completed the Oxford Utilitarianism Scale (Kahane et al., 2018), which measures individual tendencies toward impartial beneficence (treating all people as of equal moral worth; e.g., \"From a moral perspective, people should care about the well-being of all human beings on the planet equally; they should not favor the well-being of people who are especially close to them either physically or emotionally\"; (a = .73) and toward instrumental sacrifice (being willing to sacrifice others for the greater good; e.g., \"It is permissible to torture an innocent person if this would be necessary to provide information to prevent a bomb going off that would kill hundreds of people\"; (a = .77)."
+  },
+  {
+    "construct": "Instrumental sacrifice",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "a = .77",
+    "justification": "As an exploratory measure, participants also completed the Oxford Utilitarianism Scale (Kahane et al., 2018), which measures individual tendencies toward impartial beneficence (treating all people as of equal moral worth; e.g., \"From a moral perspective, people should care about the well-being of all human beings on the planet equally; they should not favor the well-being of people who are especially close to them either physically or emotionally\"; (a = .73) and toward instrumental sacrifice (being willing to sacrifice others for the greater good; e.g., \"It is permissible to torture an innocent person if this would be necessary to provide information to prevent a bomb going off that would kill hundreds of people\"; (a = .77)."
+  },
+  {
+    "construct": "Emotional investment",
+    "normalized_construct": null,
+    "measured_by": "Emotional investment scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "a = .88",
+    "justification": "emotional investment (a composite of three items, e.g. \"Who do you think feels a stronger personal connection with animals?\"; a = .88) from -5 (\"Megan\") to 5 (\"Kate\")"
+  },
+  {
+    "construct": "Moral character",
+    "normalized_construct": null,
+    "measured_by": "Moral character scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "a = .77",
+    "justification": "moral character (a composite of eight items, \"Based on the situation above, who do you think is better characterized by each of the following traits?\" including \"trustworthy,\" \"fair,\" \"kind,\" \"prudent,\" \"dishonest\" (R), \"unjust\" (R), \"mean\" (R), and \"irresponsible\" (R) from -5 (\"Megan\") to 5 (\"Kate\"), based on character traits studied by Dahlsgaard, Peterson, &Seligman, 2005 andused by Johnson &Ahn, 2020 to measure character; a = .77)"
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "Stability/Neuroticism",
+    "normalized_construct": null,
+    "measured_by": "Big 5 short form scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ten of these traits were roughly based on the Big 5 short form scale (Rammstedt & John, 2007), measuring extraversion (\"outgoing\", \"reserved\"; r = -.76), conscientiousness (\"thorough\", \"lazy\"; r = -.64), agreeableness (\"friendly\", \"disagreeable\"; r = -.51), openness (\"artistic\", \"unimaginative\"; r = -.64), and stability/neuroticism (\"relaxed\", \"nervous\"; r = -.24), with the latter trait in each pair reverse-coded."
+  },
+  {
+    "construct": "Morality",
+    "normalized_construct": null,
+    "measured_by": "Morality traits items",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two of the traits were measures of morality, based on Goodwin et al. (2014), which were selected to be traits that load high on morality but low on warmth to more cleanly separate these two constructs (\"fair\", \"honest\"; r = .80)."
+  },
+  {
+    "construct": "Employability",
+    "normalized_construct": null,
+    "measured_by": "Employability scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants rated the employability of each applicant (\"Relative to other potential candidates, how seriously do you think this candidate should be considered for the position?\"). All measures were taken on scales anchored at -5 (\"Far below average\"), 0 (\"Average\"), and 5 (\"Far above average\")."
+  },
+  {
+    "construct": "Praiseworthiness",
+    "normalized_construct": null,
+    "measured_by": "Praiseworthiness scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each vignette, participants made four judgments on scales from -5 (time-donation) to 5 (money-donation): Praiseworthiness (\"Which of these two acts do you think was more morally praiseworthy?\"), emotional investment (\"Who do you think cares more about people in [Nepal]?\"), moral reputation (\"Who do you think has stronger moral character\"), and benefit (\"Which of these two acts do you think resulted in greater benefit to people in [Nepal]?\")."
+  },
+  {
+    "construct": "Emotional investment",
+    "normalized_construct": null,
+    "measured_by": "Emotional investment scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each vignette, participants made four judgments on scales from -5 (time-donation) to 5 (money-donation): Praiseworthiness (\"Which of these two acts do you think was more morally praiseworthy?\"), emotional investment (\"Who do you think cares more about people in [Nepal]?\"), moral reputation (\"Who do you think has stronger moral character\"), and benefit (\"Which of these two acts do you think resulted in greater benefit to people in [Nepal]?\")."
+  },
+  {
+    "construct": "Moral reputation",
+    "normalized_construct": null,
+    "measured_by": "Moral reputation scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each vignette, participants made four judgments on scales from -5 (time-donation) to 5 (money-donation): Praiseworthiness (\"Which of these two acts do you think was more morally praiseworthy?\"), emotional investment (\"Who do you think cares more about people in [Nepal]?\"), moral reputation (\"Who do you think has stronger moral character\"), and benefit (\"Which of these two acts do you think resulted in greater benefit to people in [Nepal]?\")."
+  },
+  {
+    "construct": "Benefit",
+    "normalized_construct": null,
+    "measured_by": "Benefit scale",
+    "population": "Americans",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each vignette, participants made four judgments on scales from -5 (time-donation) to 5 (money-donation): Praiseworthiness (\"Which of these two acts do you think was more morally praiseworthy?\"), emotional investment (\"Who do you think cares more about people in [Nepal]?\"), moral reputation (\"Who do you think has stronger moral character\"), and benefit (\"Which of these two acts do you think resulted in greater benefit to people in [Nepal]?\")."
+  }
+]

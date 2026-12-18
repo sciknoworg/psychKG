@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Alpha Span",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": "MPre = .634; SDPre = .076; MPost = .729; SDPost = .108; t[100] = 11.639; p < .05",
+    "reliability": null,
+    "justification": "Alpha Span. Ten upper-case consonants were presented sequentially together with a number located below the letter. For each letter, participants had to decide as quickly as possible whether the number corresponded to the alphabetic position of the current letter within the set of letters presented up to this step."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Numerical Memory Updating",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": "MPre = .639; SDPre = .116; MPost = .802; SDPost = .118; t[100] = 16.907; p < .05",
+    "reliability": null,
+    "justification": "Numerical Memory Updating. Participants had to memorize and update four one-digit numbers. In each of four horizontally placed cells, one of four single digits (from 0 to 9) was presented simultaneously for 4000 ms."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Spatial 3-Back",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": "MPre = .810; SDPre = .096; MPost = .911; SDPost = .104; t[100] = 10.734; p < .05",
+    "reliability": null,
+    "justification": "Spatial 3-Back. A sequence of 39 black dots appeared at varying locations in a four-by-four grid. For each dot, participants had to determine whether it was in the same position as the dot three steps earlier in the sequence or not."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Animal Span",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": "MPre = .845; SDPre = .116; MPost = .867; SDPost = .115; t[100] = 1.97 n.s.",
+    "reliability": null,
+    "justification": "Animal Span. As in the alpha span task, a list of consecutively shown stimuli had to be ordered continuously. Instead of letters, six names of animals were shown one after the other, which had to be ordered by size and two-choice decisions on whether a given number corresponds to the current rank order of the present animal had to made."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Numerical 3-Back",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": "MPre = .887; SDPre = .092; MPost = .922; SDPost = .086; t[100] = 4.780; p < .05",
+    "reliability": null,
+    "justification": "Numerical 3-Back. As in the spatial version of the 3-back, two-choice decisions on whether the current stimulus matches the stimulus shown 3 steps earlier in the sequence had to be made. Instead of spatial positions, the 39 stimuli were one-digit numbers (1-9)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "letters task",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "drift rates systematically varied with masking times at pretest (F(3, 300] = 496.58, 453.34, 629.98, for the letters, digits, and figures task, respectively) and at posttest (F(3, 300] = 324. 43, 256.15, 237.24)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "digits task",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "drift rates systematically varied with masking times at pretest (F(3, 300] = 496.58, 453.34, 629.98, for the letters, digits, and figures task, respectively) and at posttest (F(3, 300] = 324. 43, 256.15, 237.24)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "figures task",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "drift rates systematically varied with masking times at pretest (F(3, 300] = 496.58, 453.34, 629.98, for the letters, digits, and figures task, respectively) and at posttest (F(3, 300] = 324. 43, 256.15, 237.24)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Choice Reaction Tasks",
+    "population": "101 younger adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "drift rates systematically varied with masking times at pretest (F(3, 300] = 496.58, 453.34, 629.98, for the letters, digits, and figures task, respectively) and at posttest (F(3, 300] = 324. 43, 256.15, 237.24)."
+  }
+]

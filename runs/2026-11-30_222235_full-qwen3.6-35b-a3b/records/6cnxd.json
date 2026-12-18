@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Perceived autonomy",
+    "normalized_construct": null,
+    "measured_by": "six-item scale from Nolan and Highhouse (2014)",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .91",
+    "justification": "Perceived autonomy was measured with a translated version of the six-item scale (α = .91) from Nolan and Highhouse (2014)."
+  },
+  {
+    "construct": "Use intentions",
+    "normalized_construct": null,
+    "measured_by": "three-item scale from Nolan and Highhouse (2014)",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "We adapted the three-item scale from Nolan and Highhouse (2014) to assess the extent to which participants intend to use a certain approach for future admission decisions (α = .83)."
+  },
+  {
+    "construct": "Confidence",
+    "normalized_construct": null,
+    "measured_by": "one-item measure based on Dietvorst et al. (2018)",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Confidence and satisfaction were assessed with oneitem measures based on Dietvorst et al. (2018)."
+  },
+  {
+    "construct": "Satisfaction",
+    "normalized_construct": null,
+    "measured_by": "one-item measure based on Dietvorst et al. (2018)",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Confidence and satisfaction were assessed with oneitem measures based on Dietvorst et al. (2018)."
+  },
+  {
+    "construct": "Validity beliefs",
+    "normalized_construct": null,
+    "measured_by": "one-item measure assessing predictor effectiveness (1 = not effective; 5 = very effective)",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, we used a one-item measure to assess how effective participants considered each predictor to be (1 = not effective; 5 = very effective)."
+  }
+]

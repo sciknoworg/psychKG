@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "negative mental health",
+    "normalized_construct": null,
+    "measured_by": "Brief Symptom Inventory (BSI)",
+    "population": "adults with anxiety disorders and/or unipolar depression",
+    "setting": "pre- and post-assessment",
+    "statistic": "M = 1.32, T-value = 77",
+    "reliability": null,
+    "justification": "Before and after the EMA, we assessed negative and positive mental health using the Brief Symptom Inventory (BSI; Derogatis & Melisaratos, 1983) and the Positive Mental Health Scale (PMH; Lukat et al., 2016; see Supplemental Material 2 for more detail)."
+  },
+  {
+    "construct": "positive mental health",
+    "normalized_construct": null,
+    "measured_by": "Positive Mental Health Scale (PMH)",
+    "population": "adults with anxiety disorders and/or unipolar depression",
+    "setting": "pre- and post-assessment",
+    "statistic": "M = 1.33",
+    "reliability": null,
+    "justification": "Before and after the EMA, we assessed negative and positive mental health using the Brief Symptom Inventory (BSI; Derogatis & Melisaratos, 1983) and the Positive Mental Health Scale (PMH; Lukat et al., 2016; see Supplemental Material 2 for more detail)."
+  },
+  {
+    "construct": "maladaptive schemata",
+    "normalized_construct": null,
+    "measured_by": "Young Schema Questionnaire - Short Form 3 (YSQ-SF3)",
+    "population": "adults with anxiety disorders and/or unipolar depression",
+    "setting": "pre- and post-assessment",
+    "statistic": "Emotional deprivation (pre: M = 6; post: M = 6) and defectiveness/shame (pre: M = 6; post: M = 5.6)",
+    "reliability": null,
+    "justification": "Emotional deprivation (pre: M = 6; post: M = 6) and defectiveness/shame (pre: M = 6; post: M = 5.6) were the most prominent maladaptive schemata in the YSQ-SF3 in the pre-and post-assessment."
+  },
+  {
+    "construct": "feasibility, effects, and general evaluation",
+    "normalized_construct": null,
+    "measured_by": "Feedback questionnaire for participants",
+    "population": "three participants",
+    "setting": "post-assessment",
+    "statistic": "M = 4.7, M = 5, M = 5, M = 1.7",
+    "reliability": null,
+    "justification": "Following Larsen et al. (1979), we constructed a feedback questionnaire for participants (https://osf.io/3p7dg/); it targeted feasibility, effects, and general evaluation and comprised 28 statements (e.g., \"Time and effort were adequate.\"; \"The assessment interfered with my everyday life.\") rated on a 5point Likert scale from 1 (strongly disagree) to 5 (strongly agree)."
+  },
+  {
+    "construct": "elements of functional analysis",
+    "normalized_construct": null,
+    "measured_by": "Individual set of items assessing situations and emotional, cognitive, physiological and behavioral responses, and consequences",
+    "population": "three participants",
+    "setting": "smartphone-enabled webbased survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subsequently, the individual set of items was presented as a smartphone-enabled webbased survey (SoSci Survey GmbH, 2020). Participants received a reminder at three individually chosen times per day for a period of 30 days and were asked to respond thinking about the period since the last survey."
+  }
+]

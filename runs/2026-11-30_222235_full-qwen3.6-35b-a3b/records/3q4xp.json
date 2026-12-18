@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "unrealistic optimism",
+    "normalized_construct": null,
+    "measured_by": "5-point unrealistic optimism scale",
+    "population": "nationally representative UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, unrealistic optimism is operationalized as the difference between a person's expectation about next year's financial circumstances and the financial outcomes that follows."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Word Recall task",
+    "population": "nationally representative UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our first measure of cognitive ability assessed respondents' memory, using an immediate and delayed word recall task. Specifically, participants were read a series of 10 words and immediately afterwards were asked to recall as many words as possible, in any order."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Verbal Fluency task",
+    "population": "nationally representative UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our second measure assessed semantic verbal fluency, where participants were given one minute to name as many animals as possible. The final score on this item is based upon the number of unique correct responses."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Subtraction Test",
+    "population": "nationally representative UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our third measure assessed working memory, which is important for complex cognitive tasks. Here, participants were asked to give the correct answer to a series of subtraction questions. Starting at 100, the interviewer asked the respondent to subtract 7."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Fluid Reasoning task",
+    "population": "nationally representative UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our fourth measure assessed fluid reasoning or the ability to use abstract thought to solve novel problems. Participants were asked to write down a number sequence, as read by the interviewer."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Numerical Reasoning task",
+    "population": "nationally representative UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our last measure assessed practical numerical knowledge. Participants were asked up to five questions that were graded in complexity."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Ability composite score",
+    "population": "nationally representative UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha is 0.72",
+    "justification": "Lastly, we created a general factor (i.e., composite score) from the five cognitive function measures, which we refer to as 'Cognitive Ability'. This composite measure standardizes and then combines the scores from each of the five cognitive tasks. The level of internal consistency across the five items appears to be high: Cronbach's alpha is 0.72."
+  },
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "short 15item Big-Five inventory (BFI-15)",
+    "population": "nationally representative UK sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Wave 3 of USoc, we had available the short 15item Big-Five inventory (BFI-15). As with cognitive ability we conditioned our measures of personality on a fourth-order polynomial of age."
+  }
+]

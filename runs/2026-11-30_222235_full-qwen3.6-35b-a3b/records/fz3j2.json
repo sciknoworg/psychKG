@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "depression and anxiety traits",
+    "normalized_construct": null,
+    "measured_by": "Hospital Anxiety and Depression Scale (HADS)",
+    "population": "patients with FMDs, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": "BF10=76.2, F(2,57)=9.0, p<.001, pη 2 =.24",
+    "reliability": null,
+    "justification": "A one-way ANOVA on overall scores on the Hospital Anxiety and Depression Scale (HADS) as a function of group revealed that depression and anxiety traits differed significantly between the groups (BF10=76.2, F(2,57)=9.0, p<.001, pη 2 =.24); HADS scores were higher in FMD and organic motor disorder than in healthy controls (each BF10>50.0, p<.05) but did not differ between the patient groups (BF10=0.6, p>.25)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "dual-task paradigm",
+    "population": "patients with FMDs, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": "BF10=1.2 x 10 8 , F(1,57)=67.8, p<.001, pη 2 =.54",
+    "reliability": null,
+    "justification": "Attention is manipulated by comparing a condition where only the peripheral stimulus is task-relevant (full attention) against a condition where both the central and peripheral stimuli are task-relevant (diverted attention)."
+  },
+  {
+    "construct": "expectations",
+    "normalized_construct": null,
+    "measured_by": "dual-task paradigm",
+    "population": "patients with FMDs, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": "BF10=4.0, F(2,114)=11.30, p<.001, pη 2 =.17",
+    "reliability": null,
+    "justification": "Expectations are manipulated by varying the likelihood that the peripheral stimulus will appear."
+  },
+  {
+    "construct": "sensory processing",
+    "normalized_construct": null,
+    "measured_by": "dual-task paradigm",
+    "population": "patients with FMDs, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": "BF10=8.1, pholm=.066",
+    "reliability": null,
+    "justification": "Sensory processing is accounted for by using psychometric staircasing to adjust the visual contrast strength of stimuli in each attention condition to achieve a predefined detection threshold."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "dual-task paradigm",
+    "population": "patients with FMDs, organic motor disorders, and healthy controls",
+    "setting": null,
+    "statistic": "BF10=0.1, F(2,57)=0.1, p>.25, pη 2 <.01",
+    "reliability": null,
+    "justification": "Finally, metacognitive sensitivity is measured. This approach instructs participants to register a perceptual decision and to rate their confidence in that decision on each trial. By computing the correspondence between objective task performance and subjective confidence ratings, metacognitive sensitivity (metacognition henceforth) should provide a bias-free estimate of the degree of conscious insight a participant has into their decision-making"
+  }
+]

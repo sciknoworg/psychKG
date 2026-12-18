@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "probability judgments",
+    "normalized_construct": null,
+    "measured_by": "probability judgment task",
+    "population": "university students in England",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each block, participants received a questionnaire with two questions: first, a forced-choice question, whether all the numbers were equally likely; and second, the probabilities of each number as a percentage without requiring that they sum to 100."
+  },
+  {
+    "construct": "mental simulations",
+    "normalized_construct": null,
+    "measured_by": "random generation task",
+    "population": "university students in England",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to imagine \"drawing a slip out from a bag, saying the number or the outcome on it out loud, putting it back, shuffling, then repeating the process\", following the instructions in Baddeley (1966)."
+  },
+  {
+    "construct": "predictions",
+    "normalized_construct": null,
+    "measured_by": "prediction task",
+    "population": "university students in England",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the prediction task, participants were asked to predict the value on a randomly drawn card."
+  },
+  {
+    "construct": "starting point bias",
+    "normalized_construct": null,
+    "measured_by": "random generation task",
+    "population": "university students in England",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our random generation paradigm also allowed us to examine the time course of mental simulation, and we uncovered a starting point bias among participants: Individuals initially favour smaller numerical values than the subsequent numbers as they continued their sampling process."
+  },
+  {
+    "construct": "determinism",
+    "normalized_construct": null,
+    "measured_by": "determinism (DET) measure",
+    "population": "university students in England",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We established this by using a measure from chaos theory, \"determinism\" (DET), which measures how much of a given sequence is repeated elsewhere (Marwan et al., 2007;Weber and Camerer, 1987; see Appendix D), and which has previously been used as an exclusion criterion in random generation studies (Castillo et al., 2024)."
+  }
+]

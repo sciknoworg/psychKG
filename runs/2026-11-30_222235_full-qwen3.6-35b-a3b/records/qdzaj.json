@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "uncalculating cooperation",
+    "normalized_construct": null,
+    "measured_by": "Helping Game",
+    "population": "Player As",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the \"Helping Game\" stage, Player A received 20¢ and decided whether to incur cost c to deliver 2c to a third-party (neither Player A nor Player B) (i.e., to \"help\" this third-party). Player A learned that c was between 0¢ and 20¢, but not the precise cost of helping. Then, Player A chose between (i) \"looking\" at the precise value of c, or (ii) deciding whether to help without looking (and thus making an \"uncalculating\" decision)."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "Player As",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Player A then decided what percentage of this tripled amount to return to Player B (without knowing how much Player B sent). Here, Player B's sending reflects their trust of Player B, and Player A's returning reflects their trustworthiness."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "Player Bs",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Player B (who was not involved in the Helping Game) received 30¢ and decided how much to send to Player A; any money sent was tripled by the experimenter. Player A then decided what percentage of this tripled amount to return to Player B (without knowing how much Player B sent). Here, Player B's sending reflects their trust of Player B, and Player A's returning reflects their trustworthiness."
+  },
+  {
+    "construct": "task comprehension",
+    "normalized_construct": null,
+    "measured_by": "comprehension questions",
+    "population": "Player As and Player Bs",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After subjects read the instructions, they answer three comprehension questions to ensure that they understand that helping is costly for them and beneficial for the recipient, and that they have two choices: whether to find out the exact cost of helping, and whether to help the recipient."
+  }
+]

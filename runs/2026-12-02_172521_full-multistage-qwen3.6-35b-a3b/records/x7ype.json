@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "implicit bias",
+    "normalized_construct": null,
+    "measured_by": "Finger Tracking Implicit Association Test",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Findings suggest that a Finger Tracking Implicit Association Test is a valuable addition to the implicit cognition toolkit, providing insight into the cognitive processes involved in decision-making and providing discriminant power above that of traditional reaction time-based tests like the Implicit Association Test."
+  },
+  {
+    "construct": "implicit social cognition",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "IATs measure implicit social cognition through pure reaction times, but the test has faced criticism for their limited ability to capture the full range of cognitive processes involved in decision-making (Blanton, Jaccard, Klick, Mellers, Mitchell & Tetlock, 2009)."
+  },
+  {
+    "construct": "attitude valence",
+    "normalized_construct": null,
+    "measured_by": "Finger Tracking Implicit Association Test",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Evaluating the D-score is expanded on through applying various methods to examine the attitude valence clues associated with movement during the sorting process."
+  },
+  {
+    "construct": "cognitive complexity",
+    "normalized_construct": null,
+    "measured_by": "Finger Tracking Implicit Association Test",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The FT-IAT allows for a spatio-temporal analysis of differences in the average cognitive complexity involved during in-flight decision-making and extends previous IAT methods in exciting new ways."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Finger Tracking Implicit Association Test",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Finger Tracking Implicit Association Test allowed us to collect in-flight data on the cognitive processes occurring during decision-making."
+  }
+]

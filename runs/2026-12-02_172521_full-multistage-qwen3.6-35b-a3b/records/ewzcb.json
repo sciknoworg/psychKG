@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "probability estimates",
+    "normalized_construct": null,
+    "measured_by": "lottery task",
+    "population": null,
+    "setting": "behavioral lab and online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we focus on participants' responses to the first question and ask to what extent their estimated probabilities (via the estimated number of red balls in the basket) reveal two properties that CET predicts to occur frequently."
+  },
+  {
+    "construct": "probability estimates",
+    "normalized_construct": null,
+    "measured_by": "apartment study",
+    "population": null,
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By plotting the estimated probabilities as a function of the apartment types, we formed a risk-reward function for each participant in each condition."
+  },
+  {
+    "construct": "subjective probabilities",
+    "normalized_construct": null,
+    "measured_by": "apartment study",
+    "population": null,
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Comparing the mean risk-reward functions across conditions shows that in every condition except the nonideal condition (Figure 7, panel c), participants adjusted their subjective probability estimates according to the ecological conditions."
+  }
+]

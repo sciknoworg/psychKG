@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceived importance of change",
+    "normalized_construct": null,
+    "measured_by": "importance-of-change scales",
+    "population": "N = 744",
+    "setting": null,
+    "statistic": null,
+    "reliability": "average α=.94",
+    "justification": "Importance-of-change measures. Our main outcome variable, perceived importance of change, was assessed using 6 items for each of the three behaviors."
+  },
+  {
+    "construct": "comparison beliefs",
+    "normalized_construct": null,
+    "measured_by": "direct comparison questions",
+    "population": "N = 744",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants answered items about amount-relevant beliefs-i.e., absolute behavior estimates and direct comparison questions involving global, local, and expert standards."
+  },
+  {
+    "construct": "absolute behavior frequency",
+    "normalized_construct": null,
+    "measured_by": "self-common-rule self-estimates",
+    "population": "N = 744",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first step of the regression for a given behavior included the common-rule selfestimates of the behavior frequency as the only predictor, and the second step added the three types of direct-comparison estimates as additional predictors."
+  }
+]

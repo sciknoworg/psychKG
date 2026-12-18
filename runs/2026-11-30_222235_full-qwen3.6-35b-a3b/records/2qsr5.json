@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's Alpha in the current sample was .91.",
+    "justification": "IU was assessed using the German version (Gerlach et al., 2008) of the Intolerance of Uncertainty Scale (Freeston et al., 1994)."
+  },
+  {
+    "construct": "Safety behavior ratings",
+    "normalized_construct": null,
+    "measured_by": "Safety behavior ratings",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's αadaptive = .77, αmaladaptive = .66",
+    "justification": "To assess whether participants rated the presented behavior as a maladaptive safety behavior, eight items were developed."
+  },
+  {
+    "construct": "Indecisiveness",
+    "normalized_construct": null,
+    "measured_by": "Indecisiveness Scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α2a = .89, α2b = .94",
+    "justification": "Trait indecisiveness was measured using the 11-item version (Rassin et al., 2007) of the Indecisiveness Scale (Frost & Shows, 1993), the most common measure of indecisiveness (Rassin, 2007)."
+  },
+  {
+    "construct": "Decision importance",
+    "normalized_construct": null,
+    "measured_by": "Decision importance items",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α2a = .77; α2b = .81",
+    "justification": "Additionally, they indicated decision difficulty (\"I find the decision difficult\") and answered five items reflecting decision importance (e.g., \"The decision has important consequences\", xxx [masked for peer review], 2021, α2a = .77; α2b = .81)."
+  }
+]

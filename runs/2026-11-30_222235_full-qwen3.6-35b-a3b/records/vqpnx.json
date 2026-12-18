@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "strategic behavior",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "young adults (N=59)",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure strategic behavior in social contexts, we used the Dictator Game (DG; [12]) and Ultimatum Game (UG; [13])."
+  },
+  {
+    "construct": "strategic behavior",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "young adults (N=59)",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure strategic behavior in social contexts, we used the Dictator Game (DG; [12]) and Ultimatum Game (UG; [13])."
+  },
+  {
+    "construct": "social reward processing",
+    "normalized_construct": null,
+    "measured_by": "Shared Reward Task",
+    "population": "young adults (N=59)",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured the responses associated with winning or losing money contingent on the social context of partner type."
+  },
+  {
+    "construct": "social reward and loss",
+    "normalized_construct": null,
+    "measured_by": "Social Doors Task",
+    "population": "young adults (N=59)",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On social reward trials, feedback indicated that the peer liked them. On social loss trials, feedback indicated that the peer disliked them."
+  }
+]

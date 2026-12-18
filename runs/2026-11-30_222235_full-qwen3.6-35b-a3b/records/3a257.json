@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Highly Cohesive",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To define each of the factors, Highly Cohesive refers to the extent of how close the group was in their way of thinking and beliefs said aloud (although these ideas could contradict the actual beliefs of the subjects."
+  },
+  {
+    "construct": "Conformity",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conformity refers to the extent to which the participants felt they had to censor themselves in the conversation instead of speaking their minds."
+  },
+  {
+    "construct": "Concurrence Seeking",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Concurrence Seeking refers to the extent to which the group Tries to reach a consensus without viewing other viewpoints to keep the group together."
+  },
+  {
+    "construct": "Anxiety",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Anxiety as a variable seeks to question whether or not a time constraint or stress from group factors could cause groupthink."
+  },
+  {
+    "construct": "Collective Efficacy",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Collective Efficacy refers to how the group worked together towards a common goal (the objective of consensus) and to what extent new ideas were involved."
+  },
+  {
+    "construct": "Trust",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, Trust was another two-way variable that measured whether or not there was too much or too little trust in the group."
+  }
+]

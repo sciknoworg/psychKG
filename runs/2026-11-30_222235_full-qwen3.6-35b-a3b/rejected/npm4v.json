@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.9
+    },
+    "record": {
+      "construct": "moral judgment",
+      "normalized_construct": null,
+      "measured_by": "dichotomous measure",
+      "population": "American participants",
+      "setting": "online survey",
+      "statistic": "65.78%, 95% CI: [57.80%, 72.94%]",
+      "reliability": null,
+      "justification": "Participants then indicated their moral judgment using both a dichotomous measure (\"Is it morally acceptable for the doctor to give the last ventilator to the younger patient?\") and a scale measure (\"To what extent is it morally acceptable for the doctor to give the last ventilator to the younger patient?\")."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.9
+    },
+    "record": {
+      "construct": "moral judgment",
+      "normalized_construct": null,
+      "measured_by": "scale measure",
+      "population": "American participants",
+      "setting": "online survey",
+      "statistic": "M=4.49, 95% CI: [4.28, 4.69]",
+      "reliability": null,
+      "justification": "Participants then indicated their moral judgment using both a dichotomous measure (\"Is it morally acceptable for the doctor to give the last ventilator to the younger patient?\") and a scale measure (\"To what extent is it morally acceptable for the doctor to give the last ventilator to the younger patient?\")."
+    }
+  }
+]

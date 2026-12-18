@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "communication success",
+    "normalized_construct": null,
+    "measured_by": "general-knowledge decision-making task",
+    "population": "ten triads (N = 30)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study introduces a new perspective on communication success, defining it as the effective exchange of information between interlocutors. Experiments were conducted with ten triads (N = 30) to examine the impact of loud background noise on decision-making using a general-knowledge decision-making task in triadic groups."
+  },
+  {
+    "construct": "relative influence of group members",
+    "normalized_construct": null,
+    "measured_by": "confidence weighted majority voting (CWMV) model",
+    "population": "ten triads (N = 30)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A group decision model was applied to quantify the relative influence of group members on each other's post-discussion decisions, formalized as a set of model weights."
+  },
+  {
+    "construct": "overall weight change",
+    "normalized_construct": null,
+    "measured_by": "confidence weighted majority voting (CWMV) model",
+    "population": "ten triads (N = 30)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first measures the overall change in participants' weights between the two noise conditions."
+  },
+  {
+    "construct": "self-weighting",
+    "normalized_construct": null,
+    "measured_by": "confidence weighted majority voting (CWMV) model",
+    "population": "ten triads (N = 30)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second statistic measures the increase in self-weighting, i.e. participants' tendency to rely more on their own previously held information and less on information from others."
+  },
+  {
+    "construct": "weight equality",
+    "normalized_construct": null,
+    "measured_by": "confidence weighted majority voting (CWMV) model",
+    "population": "ten triads (N = 30)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The third statistic measures the change towards uniform weighting, i.e. the extent to which members equalize the weighting of each other's contributions."
+  },
+  {
+    "construct": "weight similarity",
+    "normalized_construct": null,
+    "measured_by": "confidence weighted majority voting (CWMV) model",
+    "population": "ten triads (N = 30)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The fourth and final summary statistic captures the differences between individual members' weights, i.e. whether they become more similar in their weighting of contributions between the two conditions."
+  }
+]

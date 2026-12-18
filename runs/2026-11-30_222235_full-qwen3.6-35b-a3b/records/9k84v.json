@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "laboratory task",
+    "statistic": "mean stimulus modulation onset M=95 ms, SD=20 ms",
+    "reliability": null,
+    "justification": "Reaction time (RT) was defined as the time elapsed from stimulus onset to center port withdrawal (Fig. 1b)."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "laboratory task",
+    "statistic": "well above chance and increased with stimulus strength in all animals",
+    "reliability": null,
+    "justification": "We found however, that categorization accuracy for express responses was well above chance and increased with stimulus strength in all animals, demonstrating that rats used the stimulus to determine their choice even in express responses (Fig. 2c)."
+  },
+  {
+    "construct": "fixation breaks",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "laboratory task",
+    "statistic": "16±5 % of total withdrawals, mean ± standard deviation",
+    "reliability": null,
+    "justification": "Fixation breaks (FBs; 16±5 % of total withdrawals, mean ± standard deviation) were defined as withdrawals from the center port during the fixation period (300 ms for standard, silent and delayed stimulus trials; either 150 or 50 ms for advanced stimulus trials)."
+  },
+  {
+    "construct": "proactive responses",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our results show that, in addition to reactive responses triggered by sensory evidence accumulation, animals exhibit informed proactive responses whose timing is independent of the stimulus."
+  },
+  {
+    "construct": "reactive responses",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our results show that, in addition to reactive responses triggered by sensory evidence accumulation, animals exhibit informed proactive responses whose timing is independent of the stimulus."
+  },
+  {
+    "construct": "fatigue",
+    "normalized_construct": null,
+    "measured_by": "number of completed trials",
+    "population": "male Long-Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of completed trials and the amount of consumed reward since the beginning of the session provided proxies for fatigue and satiety, respectively."
+  },
+  {
+    "construct": "satiety",
+    "normalized_construct": null,
+    "measured_by": "amount of consumed reward",
+    "population": "male Long-Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of completed trials and the amount of consumed reward since the beginning of the session provided proxies for fatigue and satiety, respectively."
+  }
+]

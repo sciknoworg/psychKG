@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "dominance motive",
+    "normalized_construct": null,
+    "measured_by": "4 items",
+    "population": "US American registered voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's αs were sufficient across all measures, .70 < αs < .87",
+    "justification": "Each DoPL motive was measured with 4 items (e.g., DM: \"When people challenge me I want to put them down hard\"; Suessenbach et al., 2019)."
+  },
+  {
+    "construct": "prestige motive",
+    "normalized_construct": null,
+    "measured_by": "4 items",
+    "population": "US American registered voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's αs were sufficient across all measures, .70 < αs < .87",
+    "justification": "Each DoPL motive was measured with 4 items (e.g., DM: \"When people challenge me I want to put them down hard\"; Suessenbach et al., 2019)."
+  },
+  {
+    "construct": "leadership motive",
+    "normalized_construct": null,
+    "measured_by": "4 items",
+    "population": "US American registered voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's αs were sufficient across all measures, .70 < αs < .87",
+    "justification": "Each DoPL motive was measured with 4 items (e.g., DM: \"When people challenge me I want to put them down hard\"; Suessenbach et al., 2019)."
+  },
+  {
+    "construct": "belief in election conspiracies",
+    "normalized_construct": null,
+    "measured_by": "3 items",
+    "population": "US American registered voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's αs were sufficient across all measures, .70 < αs < .87",
+    "justification": "BEC was measured as agreement with three items based on accusations made by Trump (e.g., Trump, 2016a, 2016b, 2016c, 2016d; see Items 1 to in Table 1)."
+  }
+]

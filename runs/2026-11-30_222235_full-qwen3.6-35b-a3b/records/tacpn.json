@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "approach and avoidance emotions",
+    "normalized_construct": null,
+    "measured_by": "1-to-5 rating scale of emotional reactions",
+    "population": "English-speaking participants from Prolific",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a manipulation check, participants then rated their emotional reaction (\"how do you feel about the stock and its prospects\") on a scale from 1 (Very little or not at all) to 5 (Extremely) on four approach emotions (excited, optimistic, interested, confident) and three avoidance emotions (bored, pessimistic, disconnected)."
+  },
+  {
+    "construct": "perceived argument relevance and confidence",
+    "normalized_construct": null,
+    "measured_by": "1-to-7 rating scale of argument dimensions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then rated two arguments (strong and weak) in random order, followed by a longer narrative containing both arguments as well as general positive information (mixed), on three dimensions on a scale from 1 (Strongly disagree) to 7 (Strongly agree): the positive effect of the argument on satisfaction with their investment, the positive effect on their confidence in the amount they invested, and the quality of the argument."
+  },
+  {
+    "construct": "investment amount",
+    "normalized_construct": null,
+    "measured_by": "£0 to £100 scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then chose an amount to invest on a scale from £0 to £100."
+  }
+]

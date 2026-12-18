@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "autistic-like traits",
+    "normalized_construct": null,
+    "measured_by": "Adult Autism Spectrum Quotient (AQ)",
+    "population": "undergraduate students",
+    "setting": "online or paper version",
+    "statistic": "M = 17, SD = 6.77",
+    "reliability": null,
+    "justification": "Participants also completed an online or paper version of the AQ (Baron-Cohen et al., 2001) yielding a total score ranging from 0 to 50."
+  },
+  {
+    "construct": "prior information use",
+    "normalized_construct": null,
+    "measured_by": "diffusion model framework",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The current study assesses the influence of prior knowledge on motion coherence discrimination using the diffusion model framework (Ratcliff & Rouder, 1998), in which decisions are modelled as noisy evidence accumulation processes towards one of two decision bounds."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "diffusion model framework",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The separation of decision boundaries reflects speed-accuracy trade-off, or response caution."
+  },
+  {
+    "construct": "starting point bias",
+    "normalized_construct": null,
+    "measured_by": "diffusion model framework",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The position of the starting point in relation to the boundaries determines whether there is a bias toward one response over another."
+  },
+  {
+    "construct": "boundary separation",
+    "normalized_construct": null,
+    "measured_by": "diffusion model framework",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The main parameters of the diffusion model are drift rate, boundary separation, starting point and non-decision time."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "diffusion model framework",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The drift rate parameter reflects the rate of information accumulation over time towards one of two decision boundaries (see Figure 1)."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "diffusion model framework",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, non-decision time reflects processes outside of the decision-making process including encoding and response preparation."
+  }
+]

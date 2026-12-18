@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Decision strategies",
+    "normalized_construct": null,
+    "measured_by": "Mouselab task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Mouselab paradigm traces people's decision process by recording the order in which they inspect different pieces of information."
+  },
+  {
+    "construct": "Amount of information gathered",
+    "normalized_construct": null,
+    "measured_by": "Mouselab task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We first considered the total amount of information gathered (i.e., the number of clicks made)."
+  },
+  {
+    "construct": "Relative frequency of alternative-based vs. attribute-based information processing",
+    "normalized_construct": null,
+    "measured_by": "Mouselab task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We next looked at a behavioral feature that characterizes the sequences of information gathering. Specifically, we computed a metric that measures the relative frequency of alternative-based vs. attribute-based processing."
+  },
+  {
+    "construct": "Variance in information gathering across attributes and alternatives",
+    "normalized_construct": null,
+    "measured_by": "Mouselab task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two additional informative behavioral markers are the variance in the amount of information gathered across outcomes and across gambles."
+  },
+  {
+    "construct": "Relative performance",
+    "normalized_construct": null,
+    "measured_by": "Mouselab task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured people's relative performance by the fraction of the highest expected reward attainable with perfect information, omitting the cost of information gathering."
+  }
+]

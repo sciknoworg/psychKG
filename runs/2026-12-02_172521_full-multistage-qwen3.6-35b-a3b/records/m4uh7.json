@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "perceptual random-dot-motion task",
+    "population": "19 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Forstmann et al. (2008) tested 19 participants on a perceptual random-dot-motion task. A random-dot-motion decision is based on a cloud of dynamically moving dots, of which a certain percentage move coherently to the left or right of the display, with the remaining dots moving randomly. The participant's task was to identify the direction of coherent motion."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "17 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Wagenmakers et al. (2008), Experiment 1, tested 17 participants in a lexical decision task. Each participant made decisions about words of high, low or very low frequency, and pronouncable non-words; throughout we denote these stimulus conditions HF, LF, VLF and NW, respectively. Each of the four word types appeared an equal number of times within each of the 20 blocks of trials."
+  },
+  {
+    "construct": "speed-accuracy tradeoff",
+    "normalized_construct": null,
+    "measured_by": "perceptual random-dot-motion task",
+    "population": "19 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Model estimation details are provided in appendices. Forstmann et al. (2008) tested 19 participants on a perceptual random-dot-motion task."
+  },
+  {
+    "construct": "mind wandering",
+    "normalized_construct": null,
+    "measured_by": "Sustained Attention to Response Task (SART)",
+    "population": "19 participants",
+    "setting": null,
+    "statistic": "r = .60, BF 10 = 8.9",
+    "reliability": null,
+    "justification": "The parameter estimates suggest a psychological interpretation that the precision of the timing process is difficult to maintain during highly monotonous tasks, as is the case with the SART, which was explicitly designed to induce mind wandering."
+  },
+  {
+    "construct": "temporal interval production",
+    "normalized_construct": null,
+    "measured_by": "interval production task",
+    "population": "31 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed 200 trials of an interval production task. A trial in this task involved pressing a button to indicate the onset of an interval and pressing it again when the participant believed the required interval had ended. Participants were tasked with producing an interval that matched the 75 th percentile of their RT distribution from the calibration phase and received trialwise feedback on the accuracy of their interval production."
+  },
+  {
+    "construct": "interval estimation",
+    "normalized_construct": null,
+    "measured_by": "interval production task",
+    "population": "31 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we validated the timing component of the TRDM in a paradigm where the same participants estimated temporal intervals and made choices (Miletić & Van Maanen, 2019)."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "autism traits",
+    "normalized_construct": null,
+    "measured_by": "Autism Spectrum Quotient (AQ)",
+    "population": "adults",
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first is the commonly used Autism Spectrum Quotient (AQ) (Baghdadli et al., 2017;Baron-Cohen et al., 2001), where participants answered the 50 questions with 'definitely/slightly (dis)agree'."
+  },
+  {
+    "construct": "autism traits",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Autistic Trait Inventory (CATI)",
+    "population": "adults",
+    "setting": "online self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we also use the Comprehensive Autistic Trait Inventory (CATI) (English et al., 2021), which is a novel questionnaire better equipped against undervaluing autism traits of women."
+  },
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource (ICAR)",
+    "population": "participants",
+    "setting": "online questionnaire",
+    "statistic": "r(583) = .37, p < .001, ρ = .36, p < .001",
+    "reliability": null,
+    "justification": "To evaluate whether meaningful variations in task performance could be established, we also evaluated the relation with broader cognitive abilities, as measured with the International Cognitive Ability Resource (ICAR, Condon & Revelle, 2014)."
+  },
+  {
+    "construct": "depressive traits",
+    "normalized_construct": null,
+    "measured_by": "Zung Self-Rating Depression Scale (SDS)",
+    "population": "participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depressive traits are assessed via the Zung Self-Rating Depression Scale (SDS) (Zung, 1965),"
+  },
+  {
+    "construct": "ADHD traits",
+    "normalized_construct": null,
+    "measured_by": "Adult ADHD-Self Report Scale Symptom Checklist (A-SRS)",
+    "population": "participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "ADHD traits via the Adult ADHD-Self Report Scale Symptom Checklist (A-SRS) (Kessler et al., 2005(Kessler et al., , 2007,"
+  },
+  {
+    "construct": "alexithymia traits",
+    "normalized_construct": null,
+    "measured_by": "Perth Alexithymia Questionnaire (PAQ)",
+    "population": "participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "and alexithymia traits via the Perth Alexithymia Questionnaire (PAQ) (Preece et al., 2018)."
+  },
+  {
+    "construct": "exploration behavior",
+    "normalized_construct": null,
+    "measured_by": "truffle task",
+    "population": "adults with and without autism",
+    "setting": "online computerized task",
+    "statistic": "b = -0.41 ± 0.14, z = -2.89, p = .004",
+    "reliability": null,
+    "justification": "We measured exploration behavior using various behavioral metrics, and by leveraging a computational model to dissociate generalization strategies, uncertainty-guided exploration, and random exploration."
+  }
+]

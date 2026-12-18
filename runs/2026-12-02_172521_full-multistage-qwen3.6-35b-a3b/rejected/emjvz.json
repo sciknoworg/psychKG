@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.1
+    },
+    "record": {
+      "construct": "indifference to intentions",
+      "normalized_construct": null,
+      "measured_by": "5-point Likert scale",
+      "population": "2231 adult US residents",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "The first three explanations were that the agent was inattentive and did notice the woman was confused, incapable of understanding that a person could be confused about their request, and indifferent to the woman being confused about her request. Participants rated how likely each explanation was using a 5-point Likert scale ranging from very unlikely (1) to very likely (5)."
+    }
+  }
+]

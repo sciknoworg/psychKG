@@ -1,0 +1,154 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "trust in care of objects",
+      "normalized_construct": null,
+      "measured_by": "7-point Likert scale",
+      "population": "adults recruited via Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": "α = .87",
+      "justification": "All of the above ratings were produced using the same 7-point Likert scale (1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "trust in care of agents",
+      "normalized_construct": null,
+      "measured_by": "7-point Likert scale",
+      "population": "adults recruited via Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": "α = .90",
+      "justification": "All of the above ratings were produced using the same 7-point Likert scale (1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "trust in care of information",
+      "normalized_construct": null,
+      "measured_by": "7-point Likert scale",
+      "population": "adults recruited via Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": "α = .97",
+      "justification": "All of the above ratings were produced using the same 7-point Likert scale (1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "likability",
+      "normalized_construct": null,
+      "measured_by": "7-point Likert scale",
+      "population": "adults recruited via Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": "r = .71",
+      "justification": "All of the above ratings were produced using the same 7-point Likert scale (1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "intelligence",
+      "normalized_construct": null,
+      "measured_by": "7-point Likert scale",
+      "population": "adults recruited via Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": "r = .74",
+      "justification": "All of the above ratings were produced using the same 7-point Likert scale (1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "aliveness",
+      "normalized_construct": null,
+      "measured_by": "7-point Likert scale",
+      "population": "adults recruited via Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": "r = .83",
+      "justification": "All of the above ratings were produced using the same 7-point Likert scale (1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "nurturance",
+      "normalized_construct": null,
+      "measured_by": "7-point Likert scale",
+      "population": "adults recruited via Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": "r = .77",
+      "justification": "All of the above ratings were produced using the same 7-point Likert scale (1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.3
+    },
+    "record": {
+      "construct": "assertiveness",
+      "normalized_construct": null,
+      "measured_by": "7-point Likert scale",
+      "population": "adults recruited via Amazon Mechanical Turk",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": "α = .76",
+      "justification": "We also included a measure of assertiveness in the robots to in Experiments 1 and 2 (i.e., \"The robot seems assertive\", \"The robot seems confident\", \"The robot seems dominant\", α = .76 in Experiment 2, α = .71 in Experiment 3), rated on the same 7-point scale as the other appraisal measures (Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)."
+    }
+  }
+]

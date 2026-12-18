@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "restless four-armed bandit task",
+    "population": "healthy controls and participants with unmedicated mood and anxiety symptoms",
+    "setting": null,
+    "statistic": "F(1,130)=11.577, p<0.001, η 2 =0.082",
+    "reliability": null,
+    "justification": "In an intriguing study designed to test whether and how stress affects learning and decision making in anxious individuals, Aylward et al. (2019) 1 used a restless four-armed bandit task, where threat of electric shocks was used to induce stress."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "restless four-armed bandit task",
+    "population": "healthy controls and participants with unmedicated mood and anxiety symptoms",
+    "setting": null,
+    "statistic": "F(1,130)=11.577, p<0.001, η 2 =0.082",
+    "reliability": null,
+    "justification": "To induce stress, participants were explicitly instructed that, unrelated to task-performance, electric shocks may be given at any time in the 'Threat' condition, but not in the 'Safe' condition."
+  },
+  {
+    "construct": "punishment avoidance",
+    "normalized_construct": null,
+    "measured_by": "restless four-armed bandit task",
+    "population": "healthy controls and participants with unmedicated mood and anxiety symptoms",
+    "setting": null,
+    "statistic": "F(1,130)=11.577, p<0.001, η 2 =0.082",
+    "reliability": null,
+    "justification": "Participants performed a four-armed restless bandit task with the goal of collecting happy smiley faces (rewards) and avoiding sad smiley faces (punishments) presented as feedback 1 ."
+  },
+  {
+    "construct": "impulsive punishment avoidance",
+    "normalized_construct": null,
+    "measured_by": "restless four-armed bandit task",
+    "population": "healthy controls and participants with unmedicated mood and anxiety symptoms",
+    "setting": null,
+    "statistic": "t(130)=3.246, p=0.002",
+    "reliability": null,
+    "justification": "This impulsive avoidance bias was particularly pronounced in anxious individuals during stress."
+  },
+  {
+    "construct": "punishment feedback trends",
+    "normalized_construct": null,
+    "measured_by": "restless four-armed bandit task",
+    "population": "healthy controls and participants with unmedicated mood and anxiety symptoms",
+    "setting": null,
+    "statistic": "t(130)=2.733, p=0.007",
+    "reliability": null,
+    "justification": "The model including separate decision weights for punishment feedback trends was determined as the most likely model to explain the observed behaviors ( Fig.1F)."
+  },
+  {
+    "construct": "affective traits",
+    "normalized_construct": null,
+    "measured_by": "restless four-armed bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Understanding the interaction between daily-life environment factors, such as stress, and the inter-individual expression of affective traits may inform the development of dysfunctional behavioral patterns and mental illness [2][3][4] ."
+  }
+]

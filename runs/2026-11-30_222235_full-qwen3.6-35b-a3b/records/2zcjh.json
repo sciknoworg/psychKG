@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": null,
+    "setting": "questionnaires",
+    "statistic": "rs(277) = 0.12, p = 0.046",
+    "reliability": "α = 0.912",
+    "justification": "To measure participants' degree of positive affect, we used the Positive and Negative Affect Schedule (PANAS) . The PANAS is a 20-item scale consisting of two subscales measuring positive affect and negative affect, respectively."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Index - Trait (STAI-T)",
+    "population": null,
+    "setting": "questionnaires",
+    "statistic": "rs(277) = 0.014, p = 0.817",
+    "reliability": "α = 0.916",
+    "justification": "To measure the participants' degree of non-specific negative affectivity we used the State-Trait Anxiety Questionnaire (STAI Y-form 2 33 ). The STAI-Y 2 is a 40-item scale consisting of two subscales, each comprised of 20 items, and is the most cited trait anxiety scale 38 ."
+  }
+]

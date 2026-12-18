@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "perceived trustworthiness of scientists",
+    "normalized_construct": null,
+    "measured_by": "12-item scale measuring perceived trustworthiness of scientists",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.93 and ω = 0.95",
+    "justification": "Trustworthiness of scientists was assessed with twelve questions that are based on Besley et al. 23 and cover four essential dimensions of trust in scientists: competence, integrity, benevolence and openness."
+  },
+  {
+    "construct": "science-related populist attitudes",
+    "normalized_construct": null,
+    "measured_by": "SciPop Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.79 and ω = 0.87",
+    "justification": "Science-related populist attitudes were assessed with the SciPop Scale 24 , which measures to what extent individuals believe that scientists represent a corrupt academic elite that allegedly ignores the common sense of 'ordinary people' 9 ."
+  },
+  {
+    "construct": "outspokenness about science",
+    "normalized_construct": null,
+    "measured_by": "3-item scale measuring outspokenness about science",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.89 and ω = 0.89",
+    "justification": "We used three items to measure how outspoken participants are about scientific issues, e.g. \"I will share my opinions about scientific issues, regardless of what others think of them\" (strongly disagree - strongly agree). These were based on McKeever et al. 25 but reworded so that they referred to scientific issues."
+  },
+  {
+    "construct": "social dominance orientation",
+    "normalized_construct": null,
+    "measured_by": "4-item scale measuring SDO",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.57 and ω = 0.59",
+    "justification": "To assess social dominance orientation (SDO), we asked participants how much they oppose or favour four statements adopted from Pratto et al. 26 , e.g. \"In setting priorities, we must consider all groups\" (extremely opposed - extremely favour)."
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.2
+    },
+    "record": {
+      "construct": "Perceived Vulnerability to Disease",
+      "normalized_construct": null,
+      "measured_by": "Perceived Vulnerability to Disease scale",
+      "population": "500 U.S. residents",
+      "setting": "online platform Prolific",
+      "statistic": null,
+      "reliability": null,
+      "justification": "All participants completed four scales: the SCS (described above), Perceived Vulnerability to Disease (hereafter, PVD; Duncan et al., 2009), Part I of the Disgust Scale-Revised (hereafter, DS-R; Olatunji et al., 2007), and the contamination subscale of the Vancouver Obsessional Compulsive Inventory (hereafter, VOCI-CTN; Thordarson et al., 2004)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.2
+    },
+    "record": {
+      "construct": "Disgust sensitivity",
+      "normalized_construct": null,
+      "measured_by": "Disgust Scale-Revised",
+      "population": "500 U.S. residents",
+      "setting": "online platform Prolific",
+      "statistic": null,
+      "reliability": null,
+      "justification": "All participants completed four scales: the SCS (described above), Perceived Vulnerability to Disease (hereafter, PVD; Duncan et al., 2009), Part I of the Disgust Scale-Revised (hereafter, DS-R; Olatunji et al., 2007), and the contamination subscale of the Vancouver Obsessional Compulsive Inventory (hereafter, VOCI-CTN; Thordarson et al., 2004)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.2
+    },
+    "record": {
+      "construct": "Contamination sensitivity",
+      "normalized_construct": null,
+      "measured_by": "Vancouver Obsessional Compulsive Inventory contamination subscale",
+      "population": "500 U.S. residents",
+      "setting": "online platform Prolific",
+      "statistic": null,
+      "reliability": null,
+      "justification": "All participants completed four scales: the SCS (described above), Perceived Vulnerability to Disease (hereafter, PVD; Duncan et al., 2009), Part I of the Disgust Scale-Revised (hereafter, DS-R; Olatunji et al., 2007), and the contamination subscale of the Vancouver Obsessional Compulsive Inventory (hereafter, VOCI-CTN; Thordarson et al., 2004)."
+    }
+  }
+]

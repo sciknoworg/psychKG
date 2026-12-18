@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "deception judgement",
+    "normalized_construct": null,
+    "measured_by": "single-item scale (-100 to +100)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Judging deception, participants were asked to evaluate \"How truthful is this statement?\", on a scale from \"totally deceitful\" (-100) to \"totally truthful\" (+100), explaining that \"A truthful statement is a statement that is true, honest and adheres to the fact of the situation\"."
+  },
+  {
+    "construct": "verifiability judgement",
+    "normalized_construct": null,
+    "measured_by": "single-item scale (-100 to +100)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Judging verifiability, participants were asked to evaluate \"How verifiable is this statement?\", on a scale from \"totally unverifiable\" (-100) to \"totally verifiable\" (+100), explaining that \"Verifiable activities are activities that are recorded (e.g. a security camera), documented (e.g. payment with a debit card or using a smartphone) or an activity with an identifiable witness present\"."
+  },
+  {
+    "construct": "motivation to accurately judge statements",
+    "normalized_construct": null,
+    "measured_by": "single-item scale (-100 to +100)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": "M = 76.99, SD = 23.89",
+    "reliability": null,
+    "justification": "After rating the (real and bogus) statements, a manipulation check asked participants about the basis for their judgments (indicate up to 3 out of the 11 cues from the list they used most as the basis of their judgement; with 3 cues referring to verifiability), a single item asked about motivation to accurately judge the statements (from -100 to +100), and finally participants were asked to provide age, gender, and mother tongue."
+  },
+  {
+    "construct": "experienced difficulty",
+    "normalized_construct": null,
+    "measured_by": "single-item scale (-100 to +100)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": "M = 48.29, SD = 38.52",
+    "reliability": null,
+    "justification": "We added a single item about experienced difficulty of the judgements (from -100 to +100)."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "altruistic social punishment behavior",
+    "normalized_construct": null,
+    "measured_by": "ultimatum game",
+    "population": "101 male participants",
+    "setting": "laboratory task",
+    "statistic": "βGroupxSession = .86, SE = .28, p = .002",
+    "reliability": null,
+    "justification": "We investigated (i) whether a change in the gut microbiome composition changes altruistic social punishments, measured as rejection rates in the ultimatum game, and (ii) whether this effect can be linked to changes in circulating tyrosine and tryptophan levels."
+  },
+  {
+    "construct": "social decision-making",
+    "normalized_construct": null,
+    "measured_by": "ultimatum game",
+    "population": "101 male participants",
+    "setting": "laboratory task",
+    "statistic": "βGroupxSession = .86, SE = .28, p = .002",
+    "reliability": null,
+    "justification": "They played a one-shot UG to assess their tendency to inflict altruistic punishment in the form of rejection rates before and after the intervention (see Fig 1B)."
+  }
+]

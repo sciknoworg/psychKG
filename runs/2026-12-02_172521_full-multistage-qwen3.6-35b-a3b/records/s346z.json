@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Intergenerational probability discounting",
+    "normalized_construct": null,
+    "measured_by": "Intergenerational Probability Discounting Task",
+    "population": "US participants recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed and administered the \"Intergenerational Probability Discounting Task,\" which comprised four series of 11 dichotomous forced-choice trials (44 trials total), prompting participants to decide between saving a single individual from the current generation with absolute certainty (Option A) and saving the lives of 10 individuals from a future generation with varying degrees of certainty (Option B)."
+  },
+  {
+    "construct": "Intergenerational probability discounting",
+    "normalized_construct": null,
+    "measured_by": "Varying Future Certainty Task (VFCT)",
+    "population": "US participants recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the VFCT, each trial presented a choice between saving a single individual from the current generation with 50% certainty (Option A) and saving the life of a single individual from a future generation with varying degrees of certainty (ranging from 0% to 100% in intervals of 10%, Option B)."
+  },
+  {
+    "construct": "Intergenerational probability discounting",
+    "normalized_construct": null,
+    "measured_by": "Varying Present Certainty Task (VPCT)",
+    "population": "US participants recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The VPCT was the same, except Option A represented saving a single individual from a future generation at 50% certainty and Option B represented saving a single individual from the present generation at varying degrees of certainty."
+  },
+  {
+    "construct": "Certainty perceptions",
+    "normalized_construct": null,
+    "measured_by": "Certainty perception slider",
+    "population": "US participants recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, in the first phase of the experiment, pre-manipulation certainty perceptions were first assessed by asking participants, \"Here, we ask you to provide your most honest rating of how certain you feel (from 0% = completely uncertain -100% = completely certain) that efforts taken by people living today can effectively reduce the risk of the challenges described above.\" Participants responded using a slider scale."
+  },
+  {
+    "construct": "Longtermism beliefs",
+    "normalized_construct": null,
+    "measured_by": "Longtermism Beliefs Scale (LBS)",
+    "population": "US participants recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Moreover, attitudes towards intergenerational beneficence were measured using the 28item Longtermism Beliefs Scale (LBS; Syropoulos, Law, Kraft-Todd, et al., 2023), which captures concern for protecting the welfare of future humans across four timeframes (i.e., 1,000, 10,000, 100,000, and 1,000,000 years from the present)."
+  },
+  {
+    "construct": "Support for future-oriented reform",
+    "normalized_construct": null,
+    "measured_by": "Support for reform items",
+    "population": "US participants recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the first, participants responded to 10 items capturing support for legal reform to protect the welfare of different entities (Syropoulos, Law, & Young, 2024;adapted from Martínez & Winter, 2023). Five of these items were filler items (e.g., humans living in the present, non-human animals, the environment), and five items captured the target outcome, support for reform to protect the welfare of future generations (humans living 100, 1,000, 10,000, 100,000 and 1,000,000 years in the future)."
+  },
+  {
+    "construct": "Perceptions of entities doing more to protect future generations",
+    "normalized_construct": null,
+    "measured_by": "Entities doing more items",
+    "population": "US participants recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the second additional measure, participants indicated their agreement on a 7-point Likert to six items assessing their perceptions of whether different individual and collective entities (i.e., themselves, their community, their country, countries all over the world, the President, legislative bodies) should be doing more to protect future generations."
+  },
+  {
+    "construct": "Moral obligation to help and protect future generations",
+    "normalized_construct": null,
+    "measured_by": "Moral obligation slider",
+    "population": "US participants recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, to expand the scope of the investigation to additional intergenerational attitudes studied in related research (e.g., Law et al., 2023), participants were asked to indicate how morally obligated they felt to help and protect people in future generations, depicted to exist 100, 1,000, 10,000, 100,000, and 1,000,000 years from the present. Measurements were recorded on a 0 \"No moral obligation\" -100 \"Same moral obligation as someone living today\" slider-scale and averaged across timeframes to yield a single composite metric for each subject."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.6
+    },
+    "record": {
+      "construct": "task performance",
+      "normalized_construct": null,
+      "measured_by": "risky choice task with goals",
+      "population": "100 participants recruited from Prolific Academic",
+      "setting": "online study",
+      "statistic": "52% of all choice problems (SD = 6.8%)",
+      "reliability": null,
+      "justification": "Collapsed across framing conditions participants achieved the goal in 52% of all choice problems (SD = 6.8%), which is smaller than the success rate of 63% expected by the optimal model, BF(−) > 1000."
+    }
+  }
+]

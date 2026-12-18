@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "value of physical effort",
+    "normalized_construct": null,
+    "measured_by": "Value of Physical Effort (VoPE) scale",
+    "population": "adults (Study 1) and pupils (Study 2)",
+    "setting": "online survey (Study 1) and paper-and-pencil survey (Study 2)",
+    "statistic": "r = .18, p = .002 (study 1), r = .13, p = .030 (study 2)",
+    "reliability": "McDonald's omega = .92 (study 1), McDonald's omega = .77 (study 2)",
+    "justification": "The value of physical effort was measured with the VoPE scale 21 . The VoPE scale consists of 4 items (sample item: \"I greatly enjoy sports activities that require physical effort.\") which have to be answered from 1 = Strongly disagree to 7 = Strongly agree."
+  },
+  {
+    "construct": "value of cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition (NfC) scale",
+    "population": "adults (Study 1) and pupils (Study 2)",
+    "setting": "online survey (Study 1) and paper-and-pencil survey (Study 2)",
+    "statistic": "r = .18, p = .002 (study 1), r = .13, p = .030 (study 2)",
+    "reliability": "McDonald's omega = .96 (study 1), McDonald's omega = .85 (study 2)",
+    "justification": "The value of cognitive effort was measured with the NfC scale 20,36 ."
+  },
+  {
+    "construct": "effort preferences",
+    "normalized_construct": null,
+    "measured_by": "Ring Task",
+    "population": "adults (Study 1)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess preferred effort allocations, we used a validated computational approach to measure social preferences with decomposed binary games known as the \"Ring Task\" 37,38 ."
+  }
+]

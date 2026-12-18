@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "intention",
+    "normalized_construct": null,
+    "measured_by": "feedback-related negativity (FRN)",
+    "population": "undergraduate students",
+    "setting": "computer task",
+    "statistic": "F(1,15) = 10.902, p = 0.005, η²p = 0.421",
+    "reliability": null,
+    "justification": "Because we established above that errors indirectly reflect intentions, we speculated that the FRN may serve as a proxy for intention."
+  },
+  {
+    "construct": "foresight",
+    "normalized_construct": null,
+    "measured_by": "P3 potential",
+    "population": "undergraduate students",
+    "setting": "computer task",
+    "statistic": "F(1,15) = 16.353, p = 0.001, η²p = 0.522",
+    "reliability": null,
+    "justification": "Therefore, we hypothesized that the P3 may serve as a proxy for foresight, since, as we argued above, there is a link between foresight and feeling surprised."
+  }
+]

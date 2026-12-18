@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "risk-reward trade-offs",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "It involved choices between pairs of options, composed of value and probability information. Typically, one option was risky and had a low probability of success (but a high potential reward), whilst the other option was relatively safe (but with a low potential reward). Choices thus required a trade-off between risk and reward."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For gambles involving potential gains, Prospect Theory describes the role of risk and reward in peoples' decision-making with two parameters (α,γ). Risk-reward trade-offs can thus be visualised in a two-dimensional riskpreference space."
+  },
+  {
+    "construct": "expected value",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Figure 3A shows choice performance (defined as proportion of choices maximizing expected value, Methods) for the feedback and control groups respectively across every session and training episode."
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parameters for value-and probability weighting were closer to neutral following training, both in the main study (α Z(35) =-4.63, p<.0001, r =.78; γ Z(35) =-3.19, p=.0014, r =.54, signed-rank tests), and the replication (α: Z(19)=-3.78, p=.0002, r=.88; γ Z(19)=-2.01, p=.04, r=.46) -with mostly large effect sizes (r >= .5)."
+  },
+  {
+    "construct": "value weighting",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parameters for value-and probability weighting were closer to neutral following training, both in the main study (α Z(35) =-4.63, p<.0001, r =.78; γ Z(35) =-3.19, p=.0014, r =.54, signed-rank tests), and the replication (α: Z(19)=-3.78, p=.0002, r=.88; γ Z(19)=-2.01, p=.04, r=.46) -with mostly large effect sizes (r >= .5)."
+  },
+  {
+    "construct": "risk-seeking",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, participants were risk-seeking for described risk, and risk-avoiding for experienced risk (Fig 4)."
+  },
+  {
+    "construct": "risk-seeking",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "That is, increased risk-seeking in the choice task, for example, should be associated with increased risk-seeking in BART."
+  },
+  {
+    "construct": "risk-avoiding",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, participants were risk-seeking for described risk, and risk-avoiding for experienced risk (Fig 4)."
+  },
+  {
+    "construct": "generalisation and transfer of learning",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we ask whether people can learn to tune their risk-reward trade-offs such that the learning generalises (goes beyond the training set), and whether such learning transfers (goes beyond the training domain)."
+  },
+  {
+    "construct": "risk-reward trade-offs",
+    "normalized_construct": null,
+    "measured_by": "mental arithmetic task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As in the motor task, participants gained points if their response lay within a target interval (green +-, 3B), and lost points if they responded too slowly. And just as before, participants used their experience with the task(s) to trade-off risk and rewards (bottom panel, Fig. 3B), which now involved three different risk domains: description, arithmetic and motor."
+  }
+]

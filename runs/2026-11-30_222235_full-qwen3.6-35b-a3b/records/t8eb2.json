@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence threshold",
+    "normalized_construct": null,
+    "measured_by": "slider question",
+    "population": "Prolific participants",
+    "setting": "incentive-compatible economic game",
+    "statistic": "75.8% average certainty threshold with 2 others vs. 76.3% with 20 others, SD 2 = 13.3, SD 20 = 13.9",
+    "reliability": null,
+    "justification": "Instead, participants decided how strong their signal would have to be (in favor of imposing) for them to do so. In other words, before seeing the strength and direction of their signal, participants pre-committed to a confidence threshold."
+  },
+  {
+    "construct": "responsibility concern",
+    "normalized_construct": null,
+    "measured_by": "two-item survey questionnaire",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": "M = 3.59, SD = 1.52",
+    "reliability": null,
+    "justification": "To test this hypothesis, we measured participants' responsibility concern (averaging two items described in the Methods)."
+  },
+  {
+    "construct": "preference for voting procedures",
+    "normalized_construct": null,
+    "measured_by": "matrix question",
+    "population": "elected US local government policymakers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the next page, we assessed participants' preferences for different voting procedures using the following matrix question (order of items randomized): Thinking more broadly about how policy decisions get made, please rate each of the following decision-making processes below in terms of how likely or unlikely you think they would be to achieve the best policies in general. 1 (extremely unlikely) -5 (extremely likely)"
+  }
+]

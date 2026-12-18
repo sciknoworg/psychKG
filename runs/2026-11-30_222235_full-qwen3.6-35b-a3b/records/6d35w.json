@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "personal relative deprivation",
+    "normalized_construct": null,
+    "measured_by": "Personal Relative Deprivation Scale, Revised (PRDS-R)",
+    "population": "first-year business students",
+    "setting": "self-report survey",
+    "statistic": "r = -.39",
+    "reliability": null,
+    "justification": "The five-item Personal Relative Deprivation Scale, Revised (PRDS-R) assesses feelings of deprivation, resentment, and anger in response to perceived inequality. We adapted the scale to specifically reference group members (e.g., \"I felt deprived when I thought about what I had compared to the other group members\"). Participants responded using a seven-point scale (1 = strongly disagree, 7 = strongly agree)."
+  },
+  {
+    "construct": "group competition",
+    "normalized_construct": null,
+    "measured_by": "seven-point scale items on group competition and power imbalance",
+    "population": "first-year business students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On a seven-point scale (1 = strongly disagree, 7 = strongly agree), participants indicated agreement with the following statements/questions: (1) \"There was an imbalance of power in the group\" and (2) \"To what extent do you feel that you were competing with the other group members?\". Each item was investigated separately."
+  },
+  {
+    "construct": "attitudes toward group experiences",
+    "normalized_construct": null,
+    "measured_by": "seven-point scale items on role objective, stress, value, and seriousness",
+    "population": "first-year business students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated: (1) their agreement with the objective of their role; (2) how stressful they found the group activity; (3) how valuable they found the group activity; and (4) how seriously they took the exercise. Each rating was provided on a scale from 1 (not at all) to 7 (very much). All items were investigated separately."
+  },
+  {
+    "construct": "group engagement",
+    "normalized_construct": null,
+    "measured_by": "compound variable averaging three questions on role, participation, and vocalness",
+    "population": "first-year business students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .86, 95% CI [.82, .89]",
+    "justification": "To assess overall group engagement, we created a compound variable by averaging responses to the following three questions: (1) \"How much of a role did you play in the final decision making?\", (2) \"Overall, how much did you participate in the exercise?\", and (3) \"Were you as vocal as you would have liked to be?\". Responses were provided on a scale from 1 (not at all) to 7 (very much). This composite had good reliability, α = .86, 95% CI [.82, .89]."
+  }
+]

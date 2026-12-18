@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.1
+    },
+    "record": {
+      "construct": "speed-accuracy tradeoff",
+      "normalized_construct": null,
+      "measured_by": "lexical decision task",
+      "population": "17 participants",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Model estimation details are provided in appendices. Wagenmakers et al. (2008), Experiment 1, tested 17 participants in a lexical decision task."
+    }
+  }
+]

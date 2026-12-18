@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "damage ratings",
+    "normalized_construct": null,
+    "measured_by": "damage scale",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Underneath the forecast, a scale ranging from 1 (no damage) to 7 (severe damage) was displayed."
+  },
+  {
+    "construct": "confidence in judgments",
+    "normalized_construct": null,
+    "measured_by": "Likert scale",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the instructions, participants completed all the trials presented in a different random order for each participant and reported their confidence in their predictions on a Likert scale ranging from 1 (not at all confident) to 7 (very confident) for every trial."
+  },
+  {
+    "construct": "comprehension of hurricane forecasts",
+    "normalized_construct": null,
+    "measured_by": "survey questions",
+    "population": "undergraduate students",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, at the end of the experiment, participants answered three questions related to comprehension of the hurricane forecasts."
+  }
+]

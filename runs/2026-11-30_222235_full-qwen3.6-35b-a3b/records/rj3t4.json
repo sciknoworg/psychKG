@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Competence",
+    "normalized_construct": null,
+    "measured_by": "Competence scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .71",
+    "justification": "We chose four items to cover Competence (e.g., competent, able) in line with previous studies (e.g., Fiske, 2018;Fiske et al., 2002;Meyer & Asbrock, 2018), and averaged these items into a scale (McDonald's Omega = .71)."
+  },
+  {
+    "construct": "Sociability",
+    "normalized_construct": null,
+    "measured_by": "Godspeed Questionnaire",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .85",
+    "justification": "We assessed Sociability with three subscales: Warmth (three items; e.g., warm) (Fiske, 2018;Fiske et al., 2002;Meyer & Asbrock, 2018), Animacy (three items; e.g., interactive), and Likeability (two items; e.g., friendly), the latter two subscales taken from the Godspeed Questionnaire (Bartneck et al., 2009), resulting in a total of eight items for the Sociability scale. We averaged these items into a scale (McDonald's Omega = .85)."
+  },
+  {
+    "construct": "Morality",
+    "normalized_construct": null,
+    "measured_by": "Moral Identity Questionnaire",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .78",
+    "justification": "We adapted eight attributions which people high in Moral Identity possess of the German version of the Moral Identity Questionnaire (Aquino & Reed, 2002) based on theoretical considerations, that is, intelligibility and relevance, and chose corresponding antonyms to use for the present study (e.g., ethical). We averaged these items into a scale (McDonald's Omega = .78)."
+  },
+  {
+    "construct": "Anthropomorphism",
+    "normalized_construct": null,
+    "measured_by": "Godspeed Questionnaire",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .88",
+    "justification": "We used five items from the Godspeed Questionnaire (Bartneck et al., 2009) to assess perceived Anthropomorphism of the robots (e.g., humanlike). We averaged these items into a scale (McDonald's Omega = .88)."
+  },
+  {
+    "construct": "Affinity for Technology Interaction",
+    "normalized_construct": null,
+    "measured_by": "Affinity for Technology Interaction (ATI) Scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the German version of the Affinity for Technology Interaction (ATI) Scale (Franke et al., 2019). Nine items were rated on a six-point scale (anchored at 'not true at all' and 'very true') to indicate whether people tend to act with technological systems (e.g., I like to try out functions of new technical systems) and averaged into a scale (Table 1)"
+  },
+  {
+    "construct": "HEXACO Personality Dimensions",
+    "normalized_construct": null,
+    "measured_by": "HEXACO Personality Inventory",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The HEXACO Personality Inventory (Ashton & Lee, 2009) consists of six scales: Honesty-Humility (H), Emotionality (E), Extraversion (X), Agreeableness (A), guilty when I enrich myself at the cost of others (PS), It makes me angry when others are undeservingly better off than me (VS)), which are rated on a 6-point scale anchored at 1 = not at all and 6 = exactly. We averaged items per perspective (Table 1)."
+  },
+  {
+    "construct": "Moral Identity",
+    "normalized_construct": null,
+    "measured_by": "German Moral Identity Scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured Moral Identity with the German Moral Identity Scale (Aquino & Reed, 2002), which includes two subscales, Internalization and Symbolization. Nine attributions (e.g., honest, friendly, fair) are presented and participants have to imagine a person with these qualities. Five items per scale are rated on a seven-point scale anchored at 1 = strongly disagree and 7 = strongly agree (e.g., to be someone with these attributes is an important part of me (Internalization), I often wear clothes which identify me as someone with these attributes (Symbolization))."
+  },
+  {
+    "construct": "Legal Personality",
+    "normalized_construct": null,
+    "measured_by": "Legal Personality scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .49",
+    "justification": "Seven items were derived from the co-authors' legal expertise to assess the agreement of participants on whether a robot was seen as being able to hold Legal Personality (for full material see Supplement C). We chose items that reflect facets of what would be (un-)typical for natural persons (e.g., 'this robot is a tool'). These items were rated on a five-point Likert scale ranging from 1 = strongly disagree, 2 = disagree, 3 = neutral, 4 = agree, 5 = strongly agree."
+  },
+  {
+    "construct": "Decision-Making Authority",
+    "normalized_construct": null,
+    "measured_by": "Decision-Making Authority scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .88",
+    "justification": "Twelve items were derived from the co-authors' legal expertise to evaluate whether participants would agree that robots are able to make a decision with regard to a pair of adjectives, for example, 'this robot can distinguish between 'white and 'black''. These items were rated on a five-point Likert scale ranging from 1 = strongly disagree, 2 = disagree, 3 = neutral, 4 = agree, 5 = strongly agree. All evaluated terms have legal implications: To assess indeterminate legal concepts such as fault due to gross or ordinary negligence, immorality, or good faith, these abilities must be present in a person (McDonald's Omega = .88)."
+  }
+]

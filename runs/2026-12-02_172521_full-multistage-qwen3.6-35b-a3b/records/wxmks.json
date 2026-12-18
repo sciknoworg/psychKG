@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Digit-Symbol Coding Task",
+    "population": "US-based online samples",
+    "setting": "online task battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure processing speed, participants were asked to complete a computerized version of the Digit-Symbol Coding task (Mathias et al., 2017;Salthouse, 1985)."
+  },
+  {
+    "construct": "task-set shifting ability",
+    "normalized_construct": null,
+    "measured_by": "Task-Switching Paradigm",
+    "population": "US-based online samples",
+    "setting": "online task battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure task-set shifting ability, we asked participants to complete a task switching paradigm (Monsell, 2003;Otto & Daw, 2019) in which participants were shown a square either on the top or bottom half of the screen (see Figure 3A)."
+  },
+  {
+    "construct": "proactive cognitive control",
+    "normalized_construct": null,
+    "measured_by": "Dot Pattern Expectancy task (DPX)",
+    "population": "US-based online samples",
+    "setting": "online task battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed proactive cognitive control by using the DPX dot-pattern expectancy task (MacDonald, 2008)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Risky Decision-Making Task",
+    "population": "US-based online samples",
+    "setting": "online task battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' risk preferences were assessed using a simple risky decision-making task in which they were presented with 120 binary choices and 5 practice trials between a risky and a certain option."
+  },
+  {
+    "construct": "pandemic-related worry",
+    "normalized_construct": null,
+    "measured_by": "Fear of Coronavirus Questionnaire (FCQ)",
+    "population": "US-based online samples",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured self-reported pandemic-related worry using the validated \"Fear of Coronavirus\" questionnaire (Mertens, Gerritsen, et al., 2020), and subsequently probed the relationship between pandemic worry and cognitive performance across these tasks, controlling for both financial and overall perceived stress levels."
+  },
+  {
+    "construct": "overall perceived stress",
+    "normalized_construct": null,
+    "measured_by": "Perceived Stress Scale",
+    "population": "US-based online samples",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Perceived Stress Scale is a 10-item instrument which measures an individual's perceived level of stress over the last month (S. Cohen et al., 1994)."
+  },
+  {
+    "construct": "financial strain",
+    "normalized_construct": null,
+    "measured_by": "Financial Strain Scale (FSS)",
+    "population": "US-based online samples",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a 3-item measure of financial strain which asks participants to rate, on a 5 point scale, how much they endorse statements conveying financial hardships (e.g., \"in the next two months, how much do you anticipate that you or your family will experience actual hardships such as inadequate housing, food, or medical attention?\") (Vinokur et al., 1996)."
+  },
+  {
+    "construct": "ability to focus",
+    "normalized_construct": null,
+    "measured_by": "Self-reported ability to focus",
+    "population": "US-based online samples",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-reported ability to focus -At the end of the cognitive tasks, participants were asked to rate their ability to focus during the experiment using a 9-item scale which assessed the degree of understanding (e.g, \"all instructions were clear\"), motivation (e.g, \"I did my best on the task at hand\"), and distraction (e.g, \"I was distracted during the experiment\") (Zwaan et al., 2018)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "competence and morality",
+    "normalized_construct": null,
+    "measured_by": "7-point scales rating trait adjectives",
+    "population": "Participants (N = 198)",
+    "setting": "informal study conducted as part of a class project",
+    "statistic": null,
+    "reliability": "α > .81 for competence and α > .78 for morality",
+    "justification": "On 7-point scales, they rated both players on the adjectives competent, intelligent, and rational, as well as on the adjectives moral, benevolent, and principled. In each condition, ratings were reliable (α > .81 for competence and α > .78 for morality)."
+  },
+  {
+    "construct": "power advantage",
+    "normalized_construct": null,
+    "measured_by": "7-point scales",
+    "population": "Participants (N = 198)",
+    "setting": "informal study conducted as part of a class project",
+    "statistic": "d = .19",
+    "reliability": null,
+    "justification": "Our participants attributed a small (d = .19) and nonsignificant power advantage to the proposer (M = 5.20 versus M = 4.75 for the responder)."
+  },
+  {
+    "construct": "power differential",
+    "normalized_construct": null,
+    "measured_by": "7-point scales",
+    "population": "respondents",
+    "setting": null,
+    "statistic": "d = .09",
+    "reliability": null,
+    "justification": "Despite the apparent advantages for row, respondents did not perceive a strong power differential between row (M = 4.16) and column (M = 4.00), d = .09, on 7-point scales."
+  },
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "7-point scales",
+    "population": "respondents",
+    "setting": null,
+    "statistic": "d = .24",
+    "reliability": null,
+    "justification": "They did, however, consider row (M = 4.13) to be happier than column (M = 3.74), d = .24."
+  },
+  {
+    "construct": "morality and competence",
+    "normalized_construct": null,
+    "measured_by": "ratings on six trait-descriptive adjectives",
+    "population": "respondents",
+    "setting": null,
+    "statistic": null,
+    "reliability": "all α > .77",
+    "justification": "As in the ultimatum game, we assessed perceptions of morality and competence with ratings on six trait-descriptive adjectives. We limited this investigation to perceptions given row's accommodation. Again, the two short scales had adequate internal consistency (all α > .77)."
+  }
+]

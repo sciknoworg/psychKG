@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "99 adults on Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted an online experiment on MTurk (n = 99; 36 female; M age =34.82; SD age =10.1)) to study how time pressure influences exploration behavior ( Fig. 1). Our \"Time Bandit\" experiment employed repeated four-armed bandit tasks, where we independently manipulated expected reward and uncertainty across four payoff conditions ( Fig. 1c; Table 1), along with time pressure (limited vs. unlimited time)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "99 adults on Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "How does time pressure influence exploration and decision-making? We investigated this question with several four-armed bandit tasks manipulating (within subjects) expected reward, uncertainty, and time pressure (limited vs. unlimited)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "99 adults on Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our second analysis looked at how RTs (see Fig S3 for raw RT analysis) were influenced by expectations of rewards and estimated uncertainties."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "99 adults on Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our third analysis, we used a Linear Ballistic Accumulator 60,61 (LBA) to model choices and RTs simultaneously (see Methods). This model assumes that choices are the result of an evidence accumulation process, where evidence for each option accumulates as a function of drift rate, which is independently estimated for each option."
+  },
+  {
+    "construct": "expected reward",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "99 adults on Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our \"Time Bandit\" experiment employed repeated four-armed bandit tasks, where we independently manipulated expected reward and uncertainty across four payoff conditions ( Fig. 1c; Table 1), along with time pressure (limited vs. unlimited time)."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "99 adults on Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our \"Time Bandit\" experiment employed repeated four-armed bandit tasks, where we independently manipulated expected reward and uncertainty across four payoff conditions ( Fig. 1c; Table 1), along with time pressure (limited vs. unlimited time)."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "99 adults on Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To analyze the influence of time pressure and payoff conditions on performance and choice behavior, we constructed a series of Bayesian mixed-effects regression models."
+  },
+  {
+    "construct": "stickiness",
+    "normalized_construct": null,
+    "measured_by": "Time Bandit experiment",
+    "population": "99 adults on Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to these changes in exploration, time pressure increased the stickiness of choices (γ Unlimited − γ Limited = −0.32 [−0.46, −0.19]), with positive estimates in both conditions (γ Unlimited = 1.58 [1.36, 1.80]; γ Limited = 1.91 [1.64, 2015])."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "11-point scale from −5 (very liberal) to 5 (very conservative)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After checkout, participants in all conditions answered a few demographic questions and reported their political orientation on an 11-point scale from −5 (very liberal) to 5 (very conservative)."
+  },
+  {
+    "construct": "climate concerns",
+    "normalized_construct": null,
+    "measured_by": "Climate concern (1=dismissive, 6=alarmed)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated their climate concerns, how environmentally friendly the produce bags are, how likely they will use produce bags in general, and how likely other people will use produce bags in general."
+  },
+  {
+    "construct": "perceived environmental friendliness of produce bags",
+    "normalized_construct": null,
+    "measured_by": "How environmentally friendly the produce bags are (1=not at all, 5=extremely)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated their climate concerns, how environmentally friendly the produce bags are, how likely they will use produce bags in general, and how likely other people will use produce bags in general."
+  },
+  {
+    "construct": "intention to use produce bags",
+    "normalized_construct": null,
+    "measured_by": "How likely they will use produce bags (1=very unlikely, 5=very likely)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated their climate concerns, how environmentally friendly the produce bags are, how likely they will use produce bags in general, and how likely other people will use produce bags in general."
+  },
+  {
+    "construct": "perceived norm for produce bag use",
+    "normalized_construct": null,
+    "measured_by": "How likely other people will use produce bags (1=very unlikely, 5=very likely)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also rated their climate concerns, how environmentally friendly the produce bags are, how likely they will use produce bags in general, and how likely other people will use produce bags in general."
+  },
+  {
+    "construct": "produce bag consumption",
+    "normalized_construct": null,
+    "measured_by": "simulated grocery shopping task",
+    "population": null,
+    "setting": "simulated online grocery store",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To curb single-use produce bag use, we designed and tested 12 behavioral interventions targeting six cognitive factors to reduce produce bag use in a simulated grocery shopping task."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Boredom proneness",
+    "normalized_construct": null,
+    "measured_by": "Short Boredom Proneness Scale",
+    "population": "Athletes (climbers, snowboarders, esports athletes)",
+    "setting": "Online survey",
+    "statistic": null,
+    "reliability": "Cronbach's ɑ = .84",
+    "justification": "All three groups completed the short boredom proneness scale (validated English version 33 , validated German version 34 ), an eight-item questionnaire assessing trait boredom proneness (Cronbach's ɑ = .84) on a 7-point Likert scale."
+  },
+  {
+    "construct": "General risk taking",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "Athletes",
+    "setting": "Online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each trial of the BART, participants have two options. They can pump up a balloon with a mouse click and increase the balloon's value (in hypothetical points) with each pump. Or they can decide to stop pumping and save its value to a temporary bank."
+  },
+  {
+    "construct": "General willingness to take risks",
+    "normalized_construct": null,
+    "measured_by": "Single-item self-report measure",
+    "population": "Athletes",
+    "setting": "Online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked all participants to rate their willingness to take risks in general on one widely used and validated single item that uses a 7-point response scale 32,35 ."
+  },
+  {
+    "construct": "Sport-specific risk taking and decision errors",
+    "normalized_construct": null,
+    "measured_by": "Sports-specific questions",
+    "population": "Athletes",
+    "setting": "Online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess noisy decision-making regarding sports-related decisions, athletes indicated their immediate and delayed regret after taking a risk or being too passive in their sport. Furthermore, we asked them whether others would describe their sport-specific style as risky."
+  },
+  {
+    "construct": "Outcome certainty for sports-specific risks",
+    "normalized_construct": null,
+    "measured_by": "Hypothetical sports-specific scenario",
+    "population": "Extreme sport athletes (Climbers and Snowboarders)",
+    "setting": "Online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the outcome certainty they required to incur such risks, we developed hypothetical sportspecific scenarios together with experts in the respective sport (an experienced athlete and a coach)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "risky-choice task",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Panel A shows steps from the Solo Condition in which participants indicated their risk preferences (choice of a jar to draw from) in the absence of any information about what other players chose."
+  },
+  {
+    "construct": "decision strategies",
+    "normalized_construct": null,
+    "measured_by": "verbal reports",
+    "population": null,
+    "setting": "retrospective",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Crucially, at the end of the experiment, participants were asked to describe any choice strategies they used in the first block (i.e., when making risky decisions alone) and those they used in the second block (i.e., when making decisions after observing the choices made by the other hypothetical players). Participants inserted their verbal descriptions into an empty text box that was not restricted by a maximum length."
+  },
+  {
+    "construct": "decision strategies",
+    "normalized_construct": null,
+    "measured_by": "DistilBERT model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For our specific purpose of labeling we used the DistilBERT model, which is a compacted and quicker version of the full BERT model."
+  },
+  {
+    "construct": "decision strategies",
+    "normalized_construct": null,
+    "measured_by": "zero-shot classification pipeline",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The fine-tuned model we selected for our labeling task is called \"zero-shot-classification\" pipeline. This pipeline allows classification of novel text that was not present in the training data and the association of a label (or a set of candidate labels) with a piece of text, irrespective of its domain or its aspect (e.g., emotion, name, event, etc.)."
+  }
+]

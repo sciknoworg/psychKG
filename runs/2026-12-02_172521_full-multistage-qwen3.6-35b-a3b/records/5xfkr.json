@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Anxiety",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder Scale (GAD-7)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were grouped as a function of low and high anxiety levels based on their responses from the Generalized Anxiety Disorder Scale (GAD-7) and the State-Trait Anxiety Inventory (STAI; see Supplement for distribution of anxiety scores)."
+  },
+  {
+    "construct": "Anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our low and high anxiety groups are based on established clinical guidelines, in which a score of 10+ on the GAD-7 scale [53,54] and a score of 40+ on the trait component of the STAI scale [55] are reliable predictors of pathological anxiety (i.e., disruptive to one's daily functioning and well-being)."
+  },
+  {
+    "construct": "Policy uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Eye-tracking method",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We derived an analogous measure of policy uncertainty based on gaze patterns, quantified by computing the entropy of the proportion of gazes on either side of the outcome boundary (H-gaze; see Supplement for entropy computation details)."
+  },
+  {
+    "construct": "Policy uncertainty",
+    "normalized_construct": null,
+    "measured_by": "DBRL-2 model",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the model, policy uncertainty is calculated as the entropy, H, over the agent's choice probabilities, where p1 and p2 refer to the agent's probability of investing maximally ($10) or minimally ($1), respectively."
+  },
+  {
+    "construct": "Epistemic uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Eye-tracking method",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Epistemic uncertainty about how much money would be returned was quantified as the standard deviation in gaze patterns over the range of outcomes (EU-gaze), which captures the precision of one's predictions."
+  },
+  {
+    "construct": "Trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "Dynamic Trust Game",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed 96 trials of the Dynamic Trust Game based on the task design developed in our prior work [52], and interacted with three distinct partners that varied in their trustworthiness."
+  },
+  {
+    "construct": "Physiological arousal",
+    "normalized_construct": null,
+    "measured_by": "Eye-tracking method",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify trial-level estimates of physiological arousal, we measured the % change in pupil diameter (PD) from baseline at the time of feedback ( Fig. 1D; see Methods)."
+  },
+  {
+    "construct": "Learning",
+    "normalized_construct": null,
+    "measured_by": "DBRL-2 model",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Comparing decay parameters from the winning DBRL-2 model, we observed a significant difference in baseline decay, * , across groups in the loss domain (valence × anxiety group interaction: t = -2.33, p = .0219; Fig. 4E), revealing a learning asymmetry in the anxious group for gains vs. losses."
+  },
+  {
+    "construct": "Optimistic beliefs",
+    "normalized_construct": null,
+    "measured_by": "Eye-tracking method",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Predicted outcomes derived from gaze measures indicated that high anxiety participants also expressed more optimistic beliefs about partner returns, particularly when their partners were untrustworthy (valence × group interaction: t = 3.16, p = .002; Fig. 3C)."
+  }
+]

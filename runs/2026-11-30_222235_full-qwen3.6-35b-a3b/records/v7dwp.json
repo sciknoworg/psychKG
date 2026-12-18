@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "overall behaviour",
+    "normalized_construct": null,
+    "measured_by": "VR Object copying task",
+    "population": "30 participants",
+    "setting": "virtual reality environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We quantified overall behaviour through display completion time and total head movement."
+  },
+  {
+    "construct": "encoding",
+    "normalized_construct": null,
+    "measured_by": "VR Object copying task",
+    "population": "30 participants",
+    "setting": "virtual reality environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify encoding, we first identified the periods in which participants looked at the model (i.e., the gaze intersected with the model)."
+  },
+  {
+    "construct": "visual search",
+    "normalized_construct": null,
+    "measured_by": "VR Object copying task",
+    "population": "30 participants",
+    "setting": "virtual reality environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similarly, we quantified visual search by first identifying periods in which participants searched for objects in the resource pool."
+  },
+  {
+    "construct": "working memory usage",
+    "normalized_construct": null,
+    "measured_by": "VR Object copying task",
+    "population": "30 participants",
+    "setting": "virtual reality environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "WM usage was calculated by segmenting task behaviour into sequences, which each started and ended with an encoding period."
+  },
+  {
+    "construct": "sensorimnemonic decisions",
+    "normalized_construct": null,
+    "measured_by": "VR Object copying task",
+    "population": "30 participants",
+    "setting": "virtual reality environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We identified two discrete sensorimnemonic decisions (i.e., decisions of whether to rely on memory versus information in the external world) within the Object copying task."
+  },
+  {
+    "construct": "errors",
+    "normalized_construct": null,
+    "measured_by": "VR Object copying task",
+    "population": "30 participants",
+    "setting": "virtual reality environment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We identified two types of errors: Identity and location errors."
+  }
+]

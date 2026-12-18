@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "delay discounting task",
+    "population": "healthy young adults (N=990)",
+    "setting": null,
+    "statistic": "0.51 (SD=0.28)",
+    "reliability": null,
+    "justification": "Delay discounting describes the extent that people undervalue rewards that are delayed in time (Frederick et al., 2003;Kable & Glimcher, 2007). This decline in the perceived value of a delayed reward differs across individuals (Kable & Glimcher, 2007). In a standard delay discounting task, in each trial, participants choose between two options: a smaller amount \"today\" or a larger amount at a later point in time."
+  },
+  {
+    "construct": "selective attention",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "healthy young adults (N=990)",
+    "setting": null,
+    "statistic": "102.12 (SD=9.97)",
+    "reliability": null,
+    "justification": "The Eriksen flanker task is a perceptual decision-making task, which measures information processing and selective attention (Eriksen & Eriksen, 1974)."
+  },
+  {
+    "construct": "information processing",
+    "normalized_construct": null,
+    "measured_by": "flanker task",
+    "population": "healthy young adults (N=990)",
+    "setting": null,
+    "statistic": "102.12 (SD=9.97)",
+    "reliability": null,
+    "justification": "The Eriksen flanker task is a perceptual decision-making task, which measures information processing and selective attention (Eriksen & Eriksen, 1974)."
+  }
+]

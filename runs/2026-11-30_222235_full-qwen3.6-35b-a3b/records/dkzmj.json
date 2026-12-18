@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "dispositional fear",
+    "normalized_construct": null,
+    "measured_by": "Fear Survey Schedule-II (FSS-II)",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Dispositional fear was measured using the 12-item version of the Fear Survey Schedule-II (FSS-II; Bernstein & Allen, 1969;Geer, 1965)."
+  },
+  {
+    "construct": "trait anger",
+    "normalized_construct": null,
+    "measured_by": "scale developed by Lerner and Keltner (2001)",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "We also measured trait anger (α = .85) using a scale developed by Lerner and Keltner (2001), predicting that fear would be more strongly related to intuitive processing than anger."
+  },
+  {
+    "construct": "habitual self-distancing",
+    "normalized_construct": null,
+    "measured_by": "Temporal Distancing Questionnaire",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .86",
+    "justification": "We used the Temporal Distancing Questionnaire (Bruehlman-Senecal et al., 2016) to measure participants' general tendency to regulate negative emotions like fear via self-distancing."
+  },
+  {
+    "construct": "intuitive and analytical processing",
+    "normalized_construct": null,
+    "measured_by": "self-report scale developed by Bakken et al. (in preparation)",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' use of intuitive and analytical processing during the risky choice problem using a validated self-report scale developed by Bakken et al. (in preparation)."
+  },
+  {
+    "construct": "problem construal",
+    "normalized_construct": null,
+    "measured_by": "single-item measure of problem construal",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured problem construal using a single item: \"When you were deciding between the two plans earlier, how concrete and vivid was the situation in your mind?\" (1 = not at all, 10 = to a high degree)."
+  },
+  {
+    "construct": "emotional valence and arousal",
+    "normalized_construct": null,
+    "measured_by": "slider developed by Betella and Verschure (2016)",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a slider developed by Betella and Verschure (2016) that included one item measuring valence and one item measuring arousal."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Plant Problem",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a version of the Plant Problem developed by Bazerman (1984), which is modeled on the classic Disease Problem (Kahneman & Tversky, 1979)."
+  }
+]

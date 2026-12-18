@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence",
+    "population": "healthy volunteers (ages 14 to 24 years; N = 54)",
+    "setting": "lab setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dataset also includes for each subject a Wechsler Abbreviated Scale of Intelligence (Wechsler, 1999)."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "healthy volunteers (ages 14 to 24 years; N = 54)",
+    "setting": "lab setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We studied a previously published dataset taken from NSPN U-Change Cognition Cohort (Kiddle et al., 2018). We focus on a subset of the dataset, of which healthy volunteers (ages 14 to 24 years; N = 54) performed the two-step task at three distinct time points (˜6 and˜18 months after the first measurement)."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "preference for novel patterns",
+    "normalized_construct": null,
+    "measured_by": "clicking robots in order of preference",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "web browser",
+    "statistic": "χ 2 = 137.48, p < 0.001",
+    "reliability": null,
+    "justification": "When stating their design preferences in the final phase, participants were asked to click each robot in order of their preference (from highest to lowest)."
+  },
+  {
+    "construct": "agreement with political opinions",
+    "normalized_construct": null,
+    "measured_by": "slider",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "web browser",
+    "statistic": "F(1, 952) = 28.89, p < 0.001, CL=0.563",
+    "reliability": null,
+    "justification": "The window then moved down to reveal a new section, containing some text and a slider. The text informed participants in bold lettering that \"Your candidate has revealed a new opinion above! How much do you agree with your candidate's newly revealed opinion?\" Participants were prompted to use the new slider to state the extent to which they agreed with the candidates' newly revealed opinions."
+  }
+]

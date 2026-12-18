@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.7
+    },
+    "record": {
+      "construct": "Liking of unhealthy foods",
+      "normalized_construct": null,
+      "measured_by": "6-point Likert scale",
+      "population": "adults from the general public in Germany",
+      "setting": "cross-sectional online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants reported their liking of the 15 food groups included in the food frequency index on a 6-point Likert scale from (1) 'I do not like it at all' to (6) 'I like it very much'. Likewise, liking of chocolate, cake, and salty snacks was averaged as a marker of people's preference for unhealthy foods."
+    }
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "moral judgements",
+    "normalized_construct": null,
+    "measured_by": "continuous scale",
+    "population": "undergraduate students",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To give their moral judgement, participants used a continuous scale with endpoints labelled as \"bad\" and \"good\", but no further visual cues."
+  },
+  {
+    "construct": "moral judgements",
+    "normalized_construct": null,
+    "measured_by": "Dictator game variant",
+    "population": "undergraduate students",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked participants to make moral judgements regarding sharing behaviour in situations in which actors share a monetary resource with a single partner, i.e. a variant of the Dictator Game 50 ."
+  },
+  {
+    "construct": "moral judgements",
+    "normalized_construct": null,
+    "measured_by": "third-party evaluation task",
+    "population": "undergraduate students",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Third-party evaluation tasks, in which participants report their beliefs about what other people may find socially appropriate, have been used to identify socially shared norms 49 . In such tasks, third-party observers can also report their personal moral judgements across a broad range of distributive actions."
+  },
+  {
+    "construct": "fairness norms",
+    "normalized_construct": null,
+    "measured_by": "continuous scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in our study made two subsequent judgements about the Decision-maker's action in relation to how morally \"good\" or \"bad\" they perceived the action to be on a continuous scale."
+  },
+  {
+    "construct": "fairness norms",
+    "normalized_construct": null,
+    "measured_by": "Dictator game variant",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked participants to make moral judgements regarding sharing behaviour in situations in which actors share a monetary resource with a single partner, i.e. a variant of the Dictator Game 50 ."
+  },
+  {
+    "construct": "fairness norms",
+    "normalized_construct": null,
+    "measured_by": "third-party evaluation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Third-party evaluation tasks, in which participants report their beliefs about what other people may find socially appropriate, have been used to identify socially shared norms 49 . In such tasks, third-party observers can also report their personal moral judgements across a broad range of distributive actions."
+  }
+]

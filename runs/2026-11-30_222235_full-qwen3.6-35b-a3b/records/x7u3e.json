@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "attribution of false beliefs",
+    "normalized_construct": null,
+    "measured_by": "vignette version of the Sally-Anne Task",
+    "population": "9575 children from the UK's Millennium Cohort Study",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ability to attribute false beliefs was measured at ages 5 and 7 years through a vignette version of the Sally-Anne Task administered by an unfamiliar assessor in a socially demanding dyadic interaction."
+  },
+  {
+    "construct": "risk adjustment",
+    "normalized_construct": null,
+    "measured_by": "Cambridge Gambling Task",
+    "population": "9575 children from the UK's Millennium Cohort Study",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk adjustment was measured at age 14 years with the Cambridge Gambling Task."
+  },
+  {
+    "construct": "emotional and behavioural problems",
+    "normalized_construct": null,
+    "measured_by": "SDQ",
+    "population": "9575 children from the UK's Millennium Cohort Study",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Secondly, we add to the adjusted model (2) the total score from the SDQ for emotional and behavioural problems:"
+  }
+]

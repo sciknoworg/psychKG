@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "mind wandering",
+    "normalized_construct": null,
+    "measured_by": "thought probes",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Interspersed throughout the SART, participants were occasionally presented with 'thought probes'. In Experiment 1, thought probes asked \"Where was your attention during the previous trials?\" with responses given on a 4-point Likert scale with labels \"on task\" (position 1) and \"off task\" (position 4). In Experiment 2, thought probes asked \"To what extent have you experienced task-unrelated thoughts prior to the thought probe?\" with responses also given on a 4-point Likert scale with labels \"minimal\" (position 1) and \"maximal\" (position 4)."
+  },
+  {
+    "construct": "executive control",
+    "normalized_construct": null,
+    "measured_by": "Sustained Attention to Response Task (SART)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The SART is of interest because it highlights the executive-control processes necessary to overcome the habit of responding, which is induced by go trials being more common than nogo trials."
+  },
+  {
+    "construct": "selective attention",
+    "normalized_construct": null,
+    "measured_by": "Sustained Attention to Response Task (SART)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The evidence process of the TRDM allows us to examine the roles of executive control and selective attention."
+  },
+  {
+    "construct": "volatility of information processing",
+    "normalized_construct": null,
+    "measured_by": "Sustained Attention to Response Task (SART)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The TRDM enables us to examine the relationship between mind wandering and two types of variability in latent processing, in the evidence process or in the timing process. Throughout, we refer to processing volatility instead of processing variability to clearly distinguish between the observed data (behavioral variability) and its latent generator (processing variability)."
+  }
+]

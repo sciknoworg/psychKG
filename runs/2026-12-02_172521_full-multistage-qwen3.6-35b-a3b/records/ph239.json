@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Anticipatory positive affect",
+    "normalized_construct": null,
+    "measured_by": "Berlin Emotional Responses to Risk Instrument (BERRI)",
+    "population": "diverse adults from three countries",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α's ranging from 0.91 to 0.94",
+    "justification": "Based on seven studies involving diverse adults from three countries (n = 2120), the BERRI was found to robustly estimate anticipatory affective reactions derived from subjective evaluations of positive (i.e., assured, hopeful, and relieved) and negative emotions (i.e., anxious, afraid, and worried)."
+  },
+  {
+    "construct": "Anticipatory negative affect",
+    "normalized_construct": null,
+    "measured_by": "Berlin Emotional Responses to Risk Instrument (BERRI)",
+    "population": "diverse adults from three countries",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α's ranging from 0.86 to 0.93",
+    "justification": "To create the scale scores, we averaged the scores across the negative adjectives as a measure of negative affect (BERRI-neg) and across the positive adjectives as a measure of positive affect (BERRI-pos)."
+  },
+  {
+    "construct": "Risk-taking propensity",
+    "normalized_construct": null,
+    "measured_by": "Domain-specific risk-taking scale (DOSPERT)",
+    "population": "adults residing in the United States",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 30-item scale measures general risk-taking propensity in five different domains: ethical, financial, health/safety, recreational, and social (Blais & Weber, 2006)."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Ten-item personality inventory (TIPI)",
+    "population": "adults residing in the United States",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This brief 10-item measure of the Big Five personality dimensions was used to assess extraversion, agreeableness, conscientiousness, emotional stability, and openness to experience (Gosling et al., 2003)."
+  },
+  {
+    "construct": "Statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin numeracy + Schwarz test (BNT-S)",
+    "population": "adults residing in the United States",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Berlin numeracy + Schwarz test (BNT-S) was administered, which is a test of practical probabilistic math skills that measures people's general ability to independently evaluate and understand risk (i.e., risk literacy) based on three items developed by Schwartz et al. (1997) and four items from the Berlin Numeracy Test (Cokely et al., 2012(Cokely et al., , 2014."
+  },
+  {
+    "construct": "Emotional distress",
+    "normalized_construct": null,
+    "measured_by": "Distress Thermometer",
+    "population": "psychology students from the University of Granada in Spain",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the study participants also indicated the amount of emotional distress they had felt in the past week using the Distress Thermometer from 1 (no distress at all) to 10 (extreme distress) (Vaíllo et al., 2015)."
+  }
+]

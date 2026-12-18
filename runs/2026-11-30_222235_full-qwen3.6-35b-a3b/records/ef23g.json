@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cheating",
+    "normalized_construct": null,
+    "measured_by": "Spot-The-Differences Task",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess participants' default inclination to cheat (i.e., their tendency to cheat in the absence of stress) participants completed a first block of the SPOT, a task designed to measure trial-by-trial cheating inconspicuously."
+  },
+  {
+    "construct": "moral default",
+    "normalized_construct": null,
+    "measured_by": "Spot-The-Differences Task",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "An individual's level of cheating in the first block of the SPOT is taken as a measure of the participant's moral default."
+  },
+  {
+    "construct": "suspicion",
+    "normalized_construct": null,
+    "measured_by": "short questionnaire",
+    "population": "university students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment participants completed a short questionnaire testing whether participants were suspicious about the real purpose of the task (5 min)."
+  }
+]

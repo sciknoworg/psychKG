@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "search start",
+    "normalized_construct": null,
+    "measured_by": "information board paradigm",
+    "population": "29 students from the University of Erfurt",
+    "setting": "individual settings supervised by an experimenter",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyzed the information search behavior in a new variant of the information board paradigm. Each trial was videotaped and coded regarding the search start and the amount of information searched."
+  },
+  {
+    "construct": "search amount",
+    "normalized_construct": null,
+    "measured_by": "information board paradigm",
+    "population": "29 students from the University of Erfurt",
+    "setting": "individual settings supervised by an experimenter",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyzed the information search behavior in a new variant of the information board paradigm. Each trial was videotaped and coded regarding the search start and the amount of information searched."
+  },
+  {
+    "construct": "prior beliefs",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "29 students from the University of Erfurt",
+    "setting": "individual settings supervised by an experimenter",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Agreement to those statements was measured before and after information search on a 7-point Likert scale to capture participants' prior and posterior beliefs."
+  },
+  {
+    "construct": "posterior beliefs",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "29 students from the University of Erfurt",
+    "setting": "individual settings supervised by an experimenter",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Agreement to those statements was measured before and after information search on a 7-point Likert scale to capture participants' prior and posterior beliefs."
+  }
+]

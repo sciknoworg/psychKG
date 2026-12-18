@@ -1,0 +1,31 @@
+{
+  "run_dir": "C:\\Users\\Windows11\\Documents\\GitHub\\psychKG\\runs\\2026-12-02_172521_full-multistage-qwen3.6-35b-a3b",
+  "finished_at": "2026-12-03T11:48:31.178690+00:00",
+  "extraction_mode": "multi_stage",
+  "retrieval": false,
+  "papers_in_run": 1618,
+  "llm_calls": 3949,
+  "status_counts": {
+    "ok": 1166,
+    "no_records": 402,
+    "error": 45,
+    "skipped_empty": 2,
+    "invalid_response": 3
+  },
+  "records_accepted": 7616,
+  "records_rejected": 368,
+  "papers_retried": 22,
+  "papers_truncated": 52,
+  "this_session": {
+    "ok": 1166,
+    "records_accepted": 7616,
+    "no_records": 402,
+    "error": 45,
+    "skipped_empty": 2,
+    "invalid_response": 3
+  },
+  "rejected_reasons_this_session": {
+    "no_evidence": 189,
+    "justification_not_found": 179
+  }
+}

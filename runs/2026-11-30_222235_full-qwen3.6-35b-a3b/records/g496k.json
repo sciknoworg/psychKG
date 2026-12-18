@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "valuation of hedges",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "201 participants from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "approximately $0.70",
+    "reliability": null,
+    "justification": "The participants then used a slider scale to indicate how much they were willing to pay to improve the inferior outcome so that they would receive $2 instead of $0 (i.e., a hedge)."
+  },
+  {
+    "construct": "valuation of hedges and investments",
+    "normalized_construct": null,
+    "measured_by": "Becker-DeGroot-Marschak (BDM) method",
+    "population": "213 students on the campus of a business school",
+    "setting": null,
+    "statistic": "b = 1.82, t(1007)=8.23, p < .001",
+    "reliability": null,
+    "justification": "Using the BDM method, the participants could bid on increasing the losing outcome from $0 to $1."
+  },
+  {
+    "construct": "willingness to pay for warranty",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "2,396 participants from Prolific Academic",
+    "setting": null,
+    "statistic": "M10% = $61.80, SD10% = $55.4, M30% = $67.60, SD30% = $57.20",
+    "reliability": null,
+    "justification": "The participants were then asked to indicate their maximum WTP for the advertised warranty on a slider scale from $0 to $300."
+  }
+]

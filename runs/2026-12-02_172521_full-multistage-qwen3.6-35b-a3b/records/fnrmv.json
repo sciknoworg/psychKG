@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "open-mindedness",
+    "normalized_construct": null,
+    "measured_by": "Actively Open-minded Thinking (AOT) scale",
+    "population": "participants between 18 and 87-years of age",
+    "setting": "online through Amazon Mechanical Turk™",
+    "statistic": "r =-0.11",
+    "reliability": null,
+    "justification": "The short-form 7-item AOT (Haran et al., 2013) was administered to measure an operationalised version of the concept of 'openmindedness'."
+  },
+  {
+    "construct": "open-mindedness about evidence",
+    "normalized_construct": null,
+    "measured_by": "Actively Open-minded Thinking about Evidence (AOT-E) scale",
+    "population": "participants between 18 and 87-years of age",
+    "setting": "online through Amazon Mechanical Turk™",
+    "statistic": "r =-0.13",
+    "reliability": null,
+    "justification": "The actively open-minded thinking about evidence (AOT-E) scale was administered to measure the concept of \"metabeliefs\" that should change as a consequence of the assimilation and consideration of new contradictory evidence"
+  }
+]

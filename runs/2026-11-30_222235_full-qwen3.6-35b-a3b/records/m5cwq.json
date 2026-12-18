@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "speciesism",
+    "normalized_construct": null,
+    "measured_by": "Speciesism Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's alpha of .81",
+    "justification": "Based on a series of EFA and CFAs, we arrived at our final items to form a Speciesism Scale (Table 2). The Speciesism Scale consists of six items all loading onto a single factor."
+  },
+  {
+    "construct": "racism",
+    "normalized_construct": null,
+    "measured_by": "Modern Racism Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .32, p < .001",
+    "reliability": "α = .75",
+    "justification": "First, to tap racism, we used the Modern Racism Scale (McConafay, 1986). This consists of 7 items and includes items such as \"Blacks are getting too demanding in their push for equal rights\" (internal consistency: α = .75)."
+  },
+  {
+    "construct": "sexism",
+    "normalized_construct": null,
+    "measured_by": "Modern Sexism Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .41, p < .001",
+    "reliability": "α = .92",
+    "justification": "Second, to look at sexism we used the Modern Sexism Scale (Swim, Aikin, Hall, & Hunter, 1995). This consists of 8 items and included items such as \"Women often miss out on good jobs due to sexual discrimination\" (α = .92)."
+  },
+  {
+    "construct": "homophobia",
+    "normalized_construct": null,
+    "measured_by": "revised short version of the Attitudes Toward Lesbians And Gay Men Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .17, p < .001",
+    "reliability": "α = .97",
+    "justification": "Third, to look at homophobia, we used the revised short version of the Attitudes Toward Lesbians And Gay Men Scale (Herek, 1998). This consists of 10 items including \"The idea of homosexual marriages seems ridiculous to me\" (α = .97)."
+  },
+  {
+    "construct": "social dominance orientation",
+    "normalized_construct": null,
+    "measured_by": "SDO-6 scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .42, p < .001",
+    "reliability": "α = .93",
+    "justification": "SDO was measured using the SDO-6 scale (Pratto et al., 1994), which consists of 8 items including \"Some groups of people are simply inferior to other groups\" (α = .93)."
+  },
+  {
+    "construct": "political conservatism",
+    "normalized_construct": null,
+    "measured_by": "standard measure",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .25, p < .001",
+    "reliability": null,
+    "justification": "Second, we looked at political conservatism, which has been previously found to correlate with speciesism (Dhont et al., 2016). We measured conservatism using a standard measure (e.g. Graham, Haidt, & Nosek, 2009;Stern, West, Jost, & Rule, 2013;Poteat & Mereish, 2012) where participants indicated on two Likert scales from 1 (very liberal) to 7 (very conservative) the degree to which they identify as economically and socially conservatives respectively."
+  },
+  {
+    "construct": "system justification",
+    "normalized_construct": null,
+    "measured_by": "system-justification scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .25, p < .001",
+    "reliability": "α = .86",
+    "justification": "Third, we looked at systemjustification (Kay, & Jost, 2003), which to our knowledge has not been investigated in the context of speciesism before. The scale consists of 8 items including \"In general, you find society to be fair\" (α = .86)."
+  },
+  {
+    "construct": "right-wing authoritarianism",
+    "normalized_construct": null,
+    "measured_by": "right-wing authoritarianism scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = .14, p = .03",
+    "reliability": "α = .92",
+    "justification": "And fourth and finally, we looked at right-wing authoritarianism (RWA; Altemeyer, 1988), a construct tapping into the extent to which people adhere to established authorities and conventions and their hostility towards those who do not. The scale consists of 15 items including \"The established authorities generally turn out to be right about things, while the radicals and protestors are usually just 'loud mouths' showing off their ignorance\" (α = .92)."
+  },
+  {
+    "construct": "empathic concern",
+    "normalized_construct": null,
+    "measured_by": "Empathic Concern scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -.46, p < .001",
+    "reliability": "α = .97",
+    "justification": "We used the Empathic Concern scale, which forms part of the Interpersonal Reactivity Index (IRI; Davis, 1983) and consists of 7 items such as \"When I see someone being taken advantage of, I feel kind of protective toward them\" (α = .97)."
+  },
+  {
+    "construct": "actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "actively openminded thinking scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -.17, p = .01",
+    "reliability": "α = .92",
+    "justification": "Next, we looked at actively openminded thinking (Baron, 2000). The scale we relied on (Stanovich & West, 1997) consists of the subscales dogmatic thinking, categorical thinking, flexible thinking, counterfactual thinking, and openness. In total it consists of 40 items such as \"A person should always consider new possibilities\" (α = .92)."
+  },
+  {
+    "construct": "ableism",
+    "normalized_construct": null,
+    "measured_by": "Attitudes Toward Disabled Persons scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -.04, p = .60",
+    "reliability": null,
+    "justification": "Attitudes Toward Disabled Persons (Yuker, Block, & Young, 1970; from now on referred to as ableism) was included in order to control for discrimination against disabled people in the donation case involving mentally severely disabled humans."
+  },
+  {
+    "construct": "perspective taking",
+    "normalized_construct": null,
+    "measured_by": "pro-social personality battery",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -.09, p = .32",
+    "reliability": null,
+    "justification": "Perspective taking, Other-oriented moral reasoning and Mutual concerns moral reasoning scales of the pro-social personality battery (Penner, Fritzsche, Craiger, & Freifeld, 1995) were included because we assumed that these prosociality traits could potentially play a role in reducing prejudice."
+  },
+  {
+    "construct": "other-oriented moral reasoning",
+    "normalized_construct": null,
+    "measured_by": "pro-social personality battery",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -.23, p < .05",
+    "reliability": null,
+    "justification": "Perspective taking, Other-oriented moral reasoning and Mutual concerns moral reasoning scales of the pro-social personality battery (Penner, Fritzsche, Craiger, & Freifeld, 1995) were included because we assumed that these prosociality traits could potentially play a role in reducing prejudice."
+  },
+  {
+    "construct": "mutual concerns moral reasoning",
+    "normalized_construct": null,
+    "measured_by": "pro-social personality battery",
+    "population": null,
+    "setting": null,
+    "statistic": "r = -.20, p < .05",
+    "reliability": null,
+    "justification": "Perspective taking, Other-oriented moral reasoning and Mutual concerns moral reasoning scales of the pro-social personality battery (Penner, Fritzsche, Craiger, & Freifeld, 1995) were included because we assumed that these prosociality traits could potentially play a role in reducing prejudice."
+  }
+]

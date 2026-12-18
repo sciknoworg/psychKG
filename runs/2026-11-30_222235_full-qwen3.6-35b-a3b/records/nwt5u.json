@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "psychosis proneness",
+    "normalized_construct": null,
+    "measured_by": "Cardiff Anomalous Perceptions Scale (CAPS)",
+    "population": "general population",
+    "setting": "self-report questionnaire",
+    "statistic": "Mean CAPS score was 10.46 (± 6.97)",
+    "reliability": null,
+    "justification": "Participants were prompted to complete two self-report questionnaires after the experimental part of the study: the Cardiff Anomalous Perceptions Scale (CAPS, Bell et al., 2006) and the Autism Quotient (AQ, Ruzich et al., 2015)."
+  },
+  {
+    "construct": "autism-like traits",
+    "normalized_construct": null,
+    "measured_by": "Autism Quotient (AQ)",
+    "population": "general population",
+    "setting": "self-report questionnaire",
+    "statistic": "mean AQ score was 10.56 (±4.35)",
+    "reliability": null,
+    "justification": "Participants were prompted to complete two self-report questionnaires after the experimental part of the study: the Cardiff Anomalous Perceptions Scale (CAPS, Bell et al., 2006) and the Autism Quotient (AQ, Ruzich et al., 2015)."
+  }
+]

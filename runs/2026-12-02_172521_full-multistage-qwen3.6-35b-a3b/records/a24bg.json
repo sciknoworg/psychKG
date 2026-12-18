@@ -1,0 +1,422 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the following Experiment 1, we analysed shift behaviours as a function of the number of response options, by asking participants to play four competitive zerosum games with 2, 3, 5, or 6 responses."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the following Experiment 1, we analysed shift behaviours as a function of the number of response options, by asking participants to play four competitive zerosum games with 2, 3, 5, or 6 responses."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the following Experiment 1, we analysed shift behaviours as a function of the number of response options, by asking participants to play four competitive zerosum games with 2, 3, 5, or 6 responses."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3, we asked participants to play Dice Dual with the numbers of response options varying from 2, 4, to 6 responses for both human player and computerized opponent."
+  },
+  {
+    "construct": "win-stay behaviour",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 2-response paradigm (Matching Pennies) was unique with respect to the generation of win-stay but not lose-shift."
+  },
+  {
+    "construct": "win-stay behaviour",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we observed potentially sub-optimal heuristic strategies of win-stay and lose-shift against an unexploitable opponent when the game provided 2-or 3-response options, respectively."
+  },
+  {
+    "construct": "win-stay behaviour",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we observed potentially sub-optimal heuristic strategies of win-stay and lose-shift against an unexploitable opponent when the game provided 2-or 3-response options, respectively."
+  },
+  {
+    "construct": "win-stay behaviour",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3, we asked participants to play Dice Dual with the numbers of response options varying from 2, 4, to 6 responses for both human player and computerized opponent."
+  },
+  {
+    "construct": "lose-shift behaviour",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 2-response paradigm (Matching Pennies) was unique with respect to the generation of win-stay but not lose-shift."
+  },
+  {
+    "construct": "lose-shift behaviour",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 3-response paradigm (RPS) reliably produced lose-shift biases and post-win slowing, but contained 3 (rather than 2) outcomes."
+  },
+  {
+    "construct": "lose-shift behaviour",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we observed potentially sub-optimal heuristic strategies of win-stay and lose-shift against an unexploitable opponent when the game provided 2-or 3-response options, respectively."
+  },
+  {
+    "construct": "lose-shift behaviour",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3, we asked participants to play Dice Dual with the numbers of response options varying from 2, 4, to 6 responses for both human player and computerized opponent."
+  },
+  {
+    "construct": "random explorative behaviour",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This might be due to increased random exploration caused by the number of response options rather than the baseline win-rate or the number of outcomes."
+  },
+  {
+    "construct": "random explorative behaviour",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This might be due to increased random exploration caused by the number of response options rather than the baseline win-rate or the number of outcomes."
+  },
+  {
+    "construct": "random explorative behaviour",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This might be due to increased random exploration caused by the number of response options rather than the baseline win-rate or the number of outcomes."
+  },
+  {
+    "construct": "random explorative behaviour",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These results on within-category shift explained the nonlinear increase in item-based lose-shift since there could be no within-category shift in the 2-response game."
+  },
+  {
+    "construct": "cognitive inflexibility",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The data showed that rule-relevant shift increased in function of response options only following wins but not losses, demonstrating cognitive inflexibility following negative outcomes."
+  },
+  {
+    "construct": "cognitive inflexibility",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The data showed that rule-relevant shift increased in function of response options only following wins but not losses, demonstrating cognitive inflexibility following negative outcomes."
+  },
+  {
+    "construct": "cognitive inflexibility",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The data showed that rule-relevant shift increased in function of response options only following wins but not losses, demonstrating cognitive inflexibility following negative outcomes."
+  },
+  {
+    "construct": "cognitive inflexibility",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The data showed that rule-relevant shift increased in function of response options only following wins but not losses, demonstrating cognitive inflexibility following negative outcomes."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, the number of response options also affects prediction error (Calderon et al., 2021;De Loof et al., 2018)."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, the number of response options also affects prediction error (Calderon et al., 2021;De Loof et al., 2018)."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, the number of response options also affects prediction error (Calderon et al., 2021;De Loof et al., 2018)."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, the number of response options also affects prediction error (Calderon et al., 2021;De Loof et al., 2018)."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, increased cognitive load in adult participants (ages 18-26) induced increased tendency to shift following a loss, similar to the level of young children (age 5-9) without cognitive load, suggesting that lose-shift is suppressed by executive functions and represents reflective behaviour (Ivan et al., 2018)."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, increased cognitive load in adult participants (ages 18-26) induced increased tendency to shift following a loss, similar to the level of young children (age 5-9) without cognitive load, suggesting that lose-shift is suppressed by executive functions and represents reflective behaviour (Ivan et al., 2018)."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, increased cognitive load in adult participants (ages 18-26) induced increased tendency to shift following a loss, similar to the level of young children (age 5-9) without cognitive load, suggesting that lose-shift is suppressed by executive functions and represents reflective behaviour (Ivan et al., 2018)."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, increased cognitive load in adult participants (ages 18-26) induced increased tendency to shift following a loss, similar to the level of young children (age 5-9) without cognitive load, suggesting that lose-shift is suppressed by executive functions and represents reflective behaviour (Ivan et al., 2018)."
+  },
+  {
+    "construct": "item bias",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "10 participants exhibiting a strong item bias (ie, choosing one item 90% or higher over other items in a condition) were excluded."
+  },
+  {
+    "construct": "item bias",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "10 participants exhibiting a strong item bias (ie, choosing one item 90% or higher over other items in a condition) were excluded."
+  },
+  {
+    "construct": "item bias",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "10 participants exhibiting a strong item bias (ie, choosing one item 90% or higher over other items in a condition) were excluded."
+  },
+  {
+    "construct": "item bias",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "10 participants exhibiting a strong item bias (ie, choosing one item 90% or higher over other items in a condition) were excluded."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, average median RTs (Table 1) were analysed by a two-way repeated-measures ANOVA with response options (2, 3, 5, 6) and outcome valence (post-win, post-loss) as within-participant factors"
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, average median RTs (Table 1) were analysed by a two-way repeated-measures ANOVA with response options (2, 3, 5, 6) and outcome valence (post-win, post-loss) as within-participant factors"
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, average median RTs (Table 1) were analysed by a two-way repeated-measures ANOVA with response options (2, 3, 5, 6) and outcome valence (post-win, post-loss) as within-participant factors"
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, average median RTs (Table 1) were analysed by a two-way repeated-measures ANOVA with response options (2, 3, 5, 6) and outcome valence (post-win, post-loss) as within-participant factors"
+  },
+  {
+    "construct": "shift rate",
+    "normalized_construct": null,
+    "measured_by": "Matching Pennies",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Item-based shift rate was the degree to which participants chose a response not identical to the response made in the previous trial."
+  },
+  {
+    "construct": "shift rate",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors (RPS)",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Item-based shift rate was the degree to which participants chose a response not identical to the response made in the previous trial."
+  },
+  {
+    "construct": "shift rate",
+    "normalized_construct": null,
+    "measured_by": "Elemental",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Item-based shift rate was the degree to which participants chose a response not identical to the response made in the previous trial."
+  },
+  {
+    "construct": "shift rate",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Item-based shift rate was the degree to which participants chose a response not identical to the response made in the previous trial."
+  },
+  {
+    "construct": "between-category shift",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, between-category shift refers to choosing a different item that also belongs to a different category from the previous trial (eg, 2 to 3, or, 5 to 4)."
+  },
+  {
+    "construct": "within-category shift",
+    "normalized_construct": null,
+    "measured_by": "Dice Dual",
+    "population": "undergraduate students",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Withincategory shift, on the other hand, is a rule-irrelevant shift as the odd/even category of a response remains unchanged."
+  }
+]

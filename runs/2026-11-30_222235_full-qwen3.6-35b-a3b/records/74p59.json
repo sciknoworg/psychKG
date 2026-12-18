@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "moral wrongness of actions",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "University of Waterloo participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, participants were asked \"how morally wrong is this act?\" and responded on a 7-point scale that ranged from 1 (Not at all wrong) to 7 (Very wrong)."
+  },
+  {
+    "construct": "moral character of agents",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "University of Waterloo participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Likewise, participants were asked \"how would you judge this person's moral character?\", responding to this question using a 7-point scale that ranged from 1 (Extremely immoral) to 7 (Extremely moral)."
+  },
+  {
+    "construct": "respect for authority",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire",
+    "population": "University of Waterloo participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the Moral Foundations Questionnaire (MFQ; Graham et al., 2011), a thirty-item scale that measures five domains of moral reasoning: harm, fairness, loyalty, authority, and purity."
+  }
+]

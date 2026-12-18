@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online platform",
+    "statistic": "d'Feedback = 1.79, d'No Feedback = 1.80; t(392) = -.16, p = .87, Cohen's d = -.02",
+    "reliability": null,
+    "justification": "We computed the signal detection theoretic (Green & Swets, 1966;Macmillan & Creelman, 2005) parameters stimulus sensitivity (d') and response criterion (c) to determine subjects' performance and degree of response bias on the tasks."
+  },
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT)",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online platform",
+    "statistic": "F(199, 193) = .74, p = .035",
+    "reliability": null,
+    "justification": "We computed the signal detection theoretic (Green & Swets, 1966;Macmillan & Creelman, 2005) parameters stimulus sensitivity (d') and response criterion (c) to determine subjects' performance and degree of response bias on the tasks."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-d'",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online platform",
+    "statistic": "meta-d'Feedback = 1.33, meta-d'No Feedback = 1.30; t(392) = -1.29, p = .20, Cohen's d = -.13",
+    "reliability": null,
+    "justification": "We quantified metacognitive sensitivity using the measure meta-d' developed by Maniscalco & Lau (2012), which is derived based on a signal detection model and is expressed in the same units as the measure d'."
+  },
+  {
+    "construct": "metacognitive bias",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online platform",
+    "statistic": "r_Feedback = .27, r_No Feedback = .006; p = .008",
+    "reliability": null,
+    "justification": "Finally, we computed metacognitive bias as one's tendency to have confidence ratings that are too low or too high relative to one's level of perceptual sensitivity (Fleming & Lau, 2014)."
+  }
+]

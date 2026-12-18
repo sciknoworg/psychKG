@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.7
+    },
+    "record": {
+      "construct": "lay perceptions",
+      "normalized_construct": null,
+      "measured_by": "additional questions",
+      "population": "1032 participants recruited online through American Amazon Mechanical Turk (MTurk)",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Third, we added extensions to examine further lay perceptions of provided statistical information that may explain some of the differences found in the original findings. Following the replication materials, participants proceeded to the next page and answered six additional questions."
+    }
+  }
+]

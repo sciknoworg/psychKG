@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "alexithymia",
+    "normalized_construct": null,
+    "measured_by": "Toronto Alexithymia Scale (TAS-20)",
+    "population": "community sample (N = 123)",
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.84",
+    "justification": "The TAS-20 is one of the most commonly used measures of alexithymia in the field due to its strong psychometric properties (Preece et al., 2017;Bagby, Parker, & Taylor, 1994)."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "Random Dot Kinematogram task (Dot Task)",
+    "population": "community sample (N = 123)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Random Dot Kinematogram (RDK) task, here called the Dot Task, is a visual perception task that requires the observer to identify the direction of coherent movement of dots on a screen (Newsome & Parè, 1988)."
+  },
+  {
+    "construct": "emotion recognition",
+    "normalized_construct": null,
+    "measured_by": "Revised Reading the Mind in the Eyes Test (RMET)",
+    "population": "community sample (N = 123)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RMET was designed by Baron-Cohen et al. (2001) as a measure of social sensitivity, although subsequent studies have suggested that it is more appropriately viewed as a test of emotional expression recognition (Oakley, Brewer, Bird, & Catmur, 2016)."
+  },
+  {
+    "construct": "social decision-making",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "community sample (N = 123)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our social decision-making task was a modified version of the one-round \"Trust Game\" developed by Berg, Dickhaut, & McCabe (1995)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "eight-point Likert scale",
+    "population": "community sample (N = 123)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the RMET and Dot Task, we used percent-correct scores to measure participants' performance and trial-by-trial confidence ratings to measure participants' subjective uncertainty."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Area under the Type 2 ROC Curve (AUROC2)",
+    "population": "community sample (N = 123)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our study, we use the Area Under the Type 2 ROC Curve (AUROC2) as an approximation for metacognitive sensitivity in a four alternative forcedchoice task and compare it to AUROC2 in the Dot Task"
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "meta-d' to d' ratio",
+    "population": "community sample (N = 123)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To more directly measure metacognitive ability, we also calculated the ratio of participants' meta-d' to d' scores as a measure of metacognitive efficiency (see Maniscalco & Lau, 2012)."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "procedural knowledge",
+    "normalized_construct": null,
+    "measured_by": "Observing Language Pedagogy (OLP) tool",
+    "population": "preschool teachers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .50",
+    "justification": "Procedural knowledge was assessed using the Observing Language Pedagogy (OLP) tool, designed to capture the facets of perceiving, naming and interpreting."
+  },
+  {
+    "construct": "perceiving",
+    "normalized_construct": null,
+    "measured_by": "Observing Language Pedagogy (OLP) tool",
+    "population": "preschool teachers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the VAIL methodology, perceiving was directly prompted: teachers were asked to identify up to 8 strategies reflected in each video which might support children's oral language (Appendix A.1)."
+  },
+  {
+    "construct": "naming",
+    "normalized_construct": null,
+    "measured_by": "Observing Language Pedagogy (OLP) tool",
+    "population": "preschool teachers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Informed by the findings of colleagues (2010, 2012), the higher-order facets of naming and interpreting were not directly prompted."
+  },
+  {
+    "construct": "interpreting",
+    "normalized_construct": null,
+    "measured_by": "Observing Language Pedagogy (OLP) tool",
+    "population": "preschool teachers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Informed by the findings of colleagues (2010, 2012), the higher-order facets of naming and interpreting were not directly prompted."
+  },
+  {
+    "construct": "classroom quality",
+    "normalized_construct": null,
+    "measured_by": "Early Childhood Environment Rating Scale Third Edition (ECERS-3)",
+    "population": "preschool teachers",
+    "setting": "live-observation measures",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ECERS-3 comprises 35 items assessing the global education and care environment, including interactions, activities, the physical environment and care routines."
+  },
+  {
+    "construct": "classroom quality",
+    "normalized_construct": null,
+    "measured_by": "ECERS-E literacy subscale",
+    "population": "preschool teachers",
+    "setting": "live-observation measures",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 6 items of the ECERS-E literacy subscale assess support for language and emergent literacy."
+  },
+  {
+    "construct": "classroom quality",
+    "normalized_construct": null,
+    "measured_by": "Sustained Shared Thinking and Emotional Wellbeing (SSTEW) scale",
+    "population": "preschool teachers",
+    "setting": "live-observation measures",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 14 items of the SSTEW assess adult-child interactions supporting children's thinking, language, emotional well-being and self-regulation."
+  },
+  {
+    "construct": "oral language quality",
+    "normalized_construct": null,
+    "measured_by": "Oral Language Quality score",
+    "population": "preschool teachers",
+    "setting": "live-observation measures",
+    "statistic": null,
+    "reliability": "Cronbach's alphas high (<.90)",
+    "justification": "For the purposes of the current study, an Oral Language Quality score was generated using relevant items from all 3 rating scales."
+  }
+]

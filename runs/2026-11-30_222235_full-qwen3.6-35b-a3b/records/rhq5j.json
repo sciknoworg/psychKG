@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "playing strength",
+    "normalized_construct": null,
+    "measured_by": "Elo ratings",
+    "population": "participants",
+    "setting": null,
+    "statistic": "β = 21 ± 4.6, p < 0.001",
+    "reliability": null,
+    "justification": "We measure participants' task performance using Elo ratings [45], with a common baseline across all experimental data (section S2.1)."
+  },
+  {
+    "construct": "planning depth",
+    "normalized_construct": null,
+    "measured_by": "computational cognitive model",
+    "population": "participants",
+    "setting": null,
+    "statistic": "β = 0.255 ± 0.061, p < 0.001",
+    "reliability": null,
+    "justification": "The planning depth is defined as the length of the principal variation in the tree, and roughly corresponds to the number of steps one thinks ahead."
+  },
+  {
+    "construct": "feature drop rate",
+    "normalized_construct": null,
+    "measured_by": "computational cognitive model",
+    "population": "participants",
+    "setting": null,
+    "statistic": "β = −0.0119 ± 0.0028, p < 0.001",
+    "reliability": null,
+    "justification": "The feature drop rate is defined as the attentional lapse probability, a model parameter."
+  },
+  {
+    "construct": "heuristic quality",
+    "normalized_construct": null,
+    "measured_by": "computational cognitive model",
+    "population": "participants",
+    "setting": null,
+    "statistic": "β = −0.0067 ± 0.0020, p = 0.0012",
+    "reliability": null,
+    "justification": "Finally, the heuristic quality is defined as the correlation between heuristic and objective value, and therefore measures the \"correctness\" of the feature weights."
+  },
+  {
+    "construct": "expected winning chances",
+    "normalized_construct": null,
+    "measured_by": "board evaluation task",
+    "population": "participants",
+    "setting": null,
+    "statistic": "ρ = 0.377 ± 0.039, t(39) = 9.6, p < 0.001",
+    "reliability": null,
+    "justification": "In the evaluation experiment, we presented participants with pre-arranged board positions and instructed them to indicate their expected winning chances on a 7-point scale (see Fig S1B)."
+  },
+  {
+    "construct": "move preference",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice (2AFC) task",
+    "population": "participants",
+    "setting": null,
+    "statistic": "p correct = 58.6 ± 1.0%, t(39) = 8.3, p < 0.001",
+    "reliability": null,
+    "justification": "On a 2AFC trial, we presented a participant with a board position and two candidate options, and they indicated their preference by clicking on the corresponding candidate move ( Fig S1A)."
+  },
+  {
+    "construct": "memory and reconstruction accuracy",
+    "normalized_construct": null,
+    "measured_by": "memory and reconstruction experiment",
+    "population": "two groups of 19 participants",
+    "setting": null,
+    "statistic": "β = 0.015 ± 0.004, p < 0.001",
+    "reliability": null,
+    "justification": "In this experiment, participants memorized and reconstructed board positions. We recruited two groups of 19 participants."
+  },
+  {
+    "construct": "classification judgment",
+    "normalized_construct": null,
+    "measured_by": "Turing test classification task",
+    "population": "30 observers",
+    "setting": null,
+    "statistic": "55.4% accuracy",
+    "reliability": null,
+    "justification": "After the video, participants judged the video using a slider labeled \"Certainly computers\" on the left, \"No clue\" in the middle and \"Certainly humans\" on the right."
+  }
+]

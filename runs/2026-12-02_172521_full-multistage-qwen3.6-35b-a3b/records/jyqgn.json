@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "multiround trust game",
+    "population": "adolescents",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adolescents (N= 67) were invited into the laboratory to play various rounds of the multiround trust game."
+  },
+  {
+    "construct": "social skills",
+    "normalized_construct": null,
+    "measured_by": "Social Responsiveness Scale (SRS-2)",
+    "population": "parents of a subset of participants across sites (N=43)",
+    "setting": "parent report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parents of a subset of participants across sites (N=43) filled out the SRS-2 (Constantino, 2013) for their child, a measure of social skills normed for typically developing and autistic samples."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Differential Ability Scales second edition (DAS-II)",
+    "population": "Yale University adolescent participants",
+    "setting": "cognitive testing",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At Yale, IQ scores were determined using the Differential Ability Scales second edition (DAS-II) (Elliott et al., 2007)."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence-Second Edition (WASI-II)",
+    "population": "George Washington University adolescent participants",
+    "setting": "cognitive testing",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At GW, IQ scores were determined using the Wechsler Abbreviated Scale of Intelligence-Second Edition (WASI-II) (Wechsler, 1999)."
+  }
+]

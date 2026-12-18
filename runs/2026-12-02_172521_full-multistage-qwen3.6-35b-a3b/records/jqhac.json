@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "failures of consideration",
+    "normalized_construct": null,
+    "measured_by": "gridworld game",
+    "population": "Amazon MTurk participants",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to elicit failures, we designed a task for which we expected certain solutions to systematically evade consideration, whether by humans or machine planners. We designed a sequential decision-making task of the kind that the relevant ML architectures are optimized to solve. Specifically, we designed a gridworld game in which an agent can move valuable objects onto target locations for points."
+  }
+]

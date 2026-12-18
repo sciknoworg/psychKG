@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Social Conservatism",
+    "normalized_construct": null,
+    "measured_by": "Social Conservatism scale (Everett, 2013)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .885",
+    "justification": "Social Conservatism (Everett, 2013) 7-item scale. Participants indicate their warmth towards a set of policies."
+  },
+  {
+    "construct": "Economic Conservatism",
+    "normalized_construct": null,
+    "measured_by": "Economic Conservatism scale (Everett, 2013)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .773",
+    "justification": "Economic Conservatism (Everett, 2013) 5-item scale. Participants indicate their warmth towards a set of policies."
+  },
+  {
+    "construct": "Nationalism",
+    "normalized_construct": null,
+    "measured_by": "Nationalism scale (Sidanius et al., 1997)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .894",
+    "justification": "Nationalism (Sidanius et al., 1997) 9-item scale. Participants rate their agreement with statements such as \"The United States is no more superior than any other country\" (Reverse-coded) and \"We should do anything necessary to increase the power of our country, even if it means war\"."
+  },
+  {
+    "construct": "Patriotism",
+    "normalized_construct": null,
+    "measured_by": "Patriotism scale (Federico, Golec, & Dial, 2005)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .935",
+    "justification": "Patriotism (Federico, Golec, & Dial, 2005) 9-item scale. Participants rate their agreement with statements such as \"I find the sight of the American flag very moving\" and \"I have great love for my country\"."
+  },
+  {
+    "construct": "Authoritarianism",
+    "normalized_construct": null,
+    "measured_by": "Authoritarianism scale (Hetherington & Weiler, 2009)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .854",
+    "justification": "Authoritarianism (Hetherington & Weiler, 2009) 4-item scale. Participants indicate whether they believe children ought to be \"obedient\", \"respectful\", and \"well-mannered\" or \"curious\", \"independent\", and \"self-reliant\"."
+  },
+  {
+    "construct": "Social Dominance Orientation",
+    "normalized_construct": null,
+    "measured_by": "Social Dominance Orientation scale (Pratto et al., 2012)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .891",
+    "justification": "Social Dominance Orientation (Pratto et al., 2012) 4-item scale. Participants rate their agreement with statements such as \"we should not push for group equality\" and \"superior groups should dominate inferior groups\"."
+  },
+  {
+    "construct": "System Justification",
+    "normalized_construct": null,
+    "measured_by": "System Justification scale (Kay & Jost, 2003)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .914",
+    "justification": "System Justification (Kay & Jost, 2003) 8-item scale. Participants are presented with statements such as \"In general, American society is fair\" and \"American society is set up so that people usually get what they deserve\"."
+  },
+  {
+    "construct": "Dogmatism",
+    "normalized_construct": null,
+    "measured_by": "Dogmatism scale (Shearman & Levine, 2006)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .834",
+    "justification": "Dogmatism (Shearman & Levine, 2006) 11-item updated version of Altemeyer's (2002) measure of dogmatism."
+  },
+  {
+    "construct": "Intellectual Humility",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Intellectual Humility Scale (Krumrei-Mancuso & Rouse, 2016)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .920",
+    "justification": "Intellectual Humility (Krumrei-Mancuso & Rouse, 2016) Comprehensive Intellectual Humility Scale measuring 4 facets of intellectual humility: Factor 1: Independence of Intellect and Ego"
+  },
+  {
+    "construct": "Extreme Pro-Group Actions",
+    "normalized_construct": null,
+    "measured_by": "Extreme Pro-Group Actions scale (Swann et al., 2009)",
+    "population": "U.S. residents",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .867",
+    "justification": "Extreme Pro-Group Actions (Swann et al., 2009) 5-item scale. Participants are asked to rate their agreement with statements such as \"I would fight someone insulting or making fun of America as a whole\" and \"I would sacrifice my life if it saved another American's life\"."
+  }
+]

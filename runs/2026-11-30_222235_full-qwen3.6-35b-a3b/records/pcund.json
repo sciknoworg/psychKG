@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Gambling Disorder",
+    "normalized_construct": null,
+    "measured_by": "Mini-International Neuropsychiatric Interview-Plus",
+    "population": "patients and healthy controls",
+    "setting": "structured psychiatric interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All subjects underwent a structured psychiatric interview [Mini-International Neuropsychiatric Interview-Plus] (Sheehan et al., 1998), which further confirmed criteria for DSM-5 Gambling Disorder in the GD group, or the lack thereof in HCs."
+  },
+  {
+    "construct": "Nicotine dependence",
+    "normalized_construct": null,
+    "measured_by": "Fagerstrom Test for Nicotine Dependence",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On day one, participants completed the MINI interview, the Fagerstrom Test for Nicotine Dependence [FTND] (Heatherton et al., 1991) and the Alcohol Use Disorders Identification Test [AUDIT] (Saunders et al., 1993)."
+  },
+  {
+    "construct": "Alcohol use",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On day one, participants completed the MINI interview, the Fagerstrom Test for Nicotine Dependence [FTND] (Heatherton et al., 1991) and the Alcohol Use Disorders Identification Test [AUDIT] (Saunders et al., 1993)."
+  },
+  {
+    "construct": "Verbal IQ",
+    "normalized_construct": null,
+    "measured_by": "Dutch Adult Reading Test",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the second day, we tested participants' verbal IQ (using the Dutch Adult Reading Test (Schmand et al., 1991) and working memory (using the digit span, part of the Wechsler Adult Intelligence Scale; (Wechsler, 1981)."
+  },
+  {
+    "construct": "Working memory",
+    "normalized_construct": null,
+    "measured_by": "digit span",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the second day, we tested participants' verbal IQ (using the Dutch Adult Reading Test (Schmand et al., 1991) and working memory (using the digit span, part of the Wechsler Adult Intelligence Scale; (Wechsler, 1981)."
+  },
+  {
+    "construct": "Gambling-related problems",
+    "normalized_construct": null,
+    "measured_by": "Problem Gambling Severity Index",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experience of gambling-related problems was assessed using the past-12-month Problem Gambling Severity Index [PGSI] (Ferris & Wynne, 2001) and the Gamblers' Beliefs Questionnaire [GBQ] (Steenbergh et al., 2002)."
+  },
+  {
+    "construct": "Gambling-related problems",
+    "normalized_construct": null,
+    "measured_by": "Gamblers' Beliefs Questionnaire",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experience of gambling-related problems was assessed using the past-12-month Problem Gambling Severity Index [PGSI] (Ferris & Wynne, 2001) and the Gamblers' Beliefs Questionnaire [GBQ] (Steenbergh et al., 2002)."
+  },
+  {
+    "construct": "Subjective stress",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "subjects",
+    "setting": null,
+    "statistic": "unpleasantness (5.3 ± 1.6 vs 1.4 ± 0.9; t39 = 12.9, p < .001), stressfulness (4.5 ± 2.0 vs 1.3 ± 0.5; t39 = 11.8, p < .001) and difficulty to sustain (4.7 ± 2.0 vs 1.3 ± 1.0; t39 = 10.0, p < .001)",
+    "reliability": null,
+    "justification": "Additionally, subjects rated how unpleasant, stressful and difficult to sustain they had experienced the procedure on a 7-point Likert scale immediately after the SECPT or control manipulation."
+  },
+  {
+    "construct": "Salivary cortisol levels",
+    "normalized_construct": null,
+    "measured_by": "Salivettes",
+    "population": "subjects",
+    "setting": null,
+    "statistic": "cortisol was elevated in the stress compared to the control condition following the SECPT (F3,114=2.9, p=0.02, η 2 =0.08)",
+    "reliability": null,
+    "justification": "Saliva samples were taken using Salivettes® (Sarstedt, Germany) to measure cortisol levels before (at -15 min) and after (three times: at +10, +60 and +80 minutes) stress induction (t=0)."
+  },
+  {
+    "construct": "Goal-directed and habitual decision making",
+    "normalized_construct": null,
+    "measured_by": "two-step Markov decision task",
+    "population": "patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed 201 trials of the two-step Markov decision task (Daw et al., 2011), designed to distinguish between model-free and model-based learning strategies ( Figure 1A)."
+  }
+]

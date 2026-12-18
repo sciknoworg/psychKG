@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "PANAS-Past",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we collected data on mood in the past month (PANAS-Past) and at the moment (PANAS-Present-Before) (Watson et al., 1988), personality attributes of motivated behavior (BIS/BAS) (Carver and White, 1994) and predisposition to develop hopelessness (BHS) (Beck et al., 1974)."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "PANAS-Present-Before",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we collected data on mood in the past month (PANAS-Past) and at the moment (PANAS-Present-Before) (Watson et al., 1988), personality attributes of motivated behavior (BIS/BAS) (Carver and White, 1994) and predisposition to develop hopelessness (BHS) (Beck et al., 1974)."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "PANAS-Present-After",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the session, participants had to guess whether they received active or sham stimulation, which was followed by assessing momentary mood scores (PANAS-Present-After) and a working memory task (OSPAN) (Turner and Engle, 1989)."
+  },
+  {
+    "construct": "personality attributes of motivated behavior",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS",
+    "population": null,
+    "setting": null,
+    "statistic": "F(3,99) = 0.49, p = 0.691, ηp2 = 0.015",
+    "reliability": null,
+    "justification": "Next, we collected data on mood in the past month (PANAS-Past) and at the moment (PANAS-Present-Before) (Watson et al., 1988), personality attributes of motivated behavior (BIS/BAS) (Carver and White, 1994) and predisposition to develop hopelessness (BHS) (Beck et al., 1974)."
+  },
+  {
+    "construct": "predisposition to develop hopelessness",
+    "normalized_construct": null,
+    "measured_by": "BHS",
+    "population": null,
+    "setting": null,
+    "statistic": "F(3,99) = 0.46, p = 0.710, ηp2 = 0.014",
+    "reliability": null,
+    "justification": "Next, we collected data on mood in the past month (PANAS-Past) and at the moment (PANAS-Present-Before) (Watson et al., 1988), personality attributes of motivated behavior (BIS/BAS) (Carver and White, 1994) and predisposition to develop hopelessness (BHS) (Beck et al., 1974)."
+  },
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "OSPAN",
+    "population": null,
+    "setting": null,
+    "statistic": "F(3,96) = 0.14, p = 0.933, ηp2 = 0.004",
+    "reliability": null,
+    "justification": "At the end of the session, participants had to guess whether they received active or sham stimulation, which was followed by assessing momentary mood scores (PANAS-Present-After) and a working memory task (OSPAN) (Turner and Engle, 1989)."
+  },
+  {
+    "construct": "perceived success",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scales",
+    "population": null,
+    "setting": null,
+    "statistic": "F(3,98) = 0.12, p = 0.949, ηp2 = 0.004",
+    "reliability": null,
+    "justification": "After each block, participants rated their perceived levels of success and control using two visual analogue scales (data missing for one participant)."
+  },
+  {
+    "construct": "perceived outcome controllability",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scales",
+    "population": null,
+    "setting": null,
+    "statistic": "F(3,98) = 0.81, p = 0.488, ηp2 = 0.024",
+    "reliability": null,
+    "justification": "After each block, participants rated their perceived levels of success and control using two visual analogue scales (data missing for one participant)."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "Go/NoGo task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the modified version of the orthogonalized Go/NoGo task that was designed to investigate the neural correlates of Pavlovian bias during instrumental learning (Cavanagh et al., 2013;Guitart-Masip et al., 2012)."
+  },
+  {
+    "construct": "Pavlovian bias",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": null,
+    "setting": null,
+    "statistic": "π = 0.59, [0.20, 0.99]",
+    "reliability": null,
+    "justification": "We extracted four latent parameters of learning and decision-making: Pavlovian bias (π), learning rate (α), temperature (β) and Go-bias (b go )."
+  },
+  {
+    "construct": "response accuracy",
+    "normalized_construct": null,
+    "measured_by": "Go/NoGo task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also calculated response accuracy as the ratio of correct responses for each block and card type."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": null,
+    "setting": null,
+    "statistic": "α = 0.20, [0.09, 0.34]",
+    "reliability": null,
+    "justification": "We extracted four latent parameters of learning and decision-making: Pavlovian bias (π), learning rate (α), temperature (β) and Go-bias (b go )."
+  },
+  {
+    "construct": "choice randomness",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 2.71 [1.75, 3.99]",
+    "reliability": null,
+    "justification": "Our primary interest was to look for potential group differences in the temporal evolution of the PB parameter π, but we also extracted parameters representing randomness of choice (temperature; β), learning rate (α) and the general tendency to initiate actions (Gobias; b go )."
+  },
+  {
+    "construct": "Go-bias",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": null,
+    "setting": null,
+    "statistic": "b go = 0.30, [-0.40, 0.99]",
+    "reliability": null,
+    "justification": "We extracted four latent parameters of learning and decision-making: Pavlovian bias (π), learning rate (α), temperature (β) and Go-bias (b go )."
+  }
+]

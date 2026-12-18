@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "choice preference",
+    "normalized_construct": null,
+    "measured_by": "paper-based questionnaire",
+    "population": null,
+    "setting": "paper-based questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were instructed to fill in a paper-based questionnaire that comprised 70 pairs of hypothetical risky choices (with 64 experimental pairs)."
+  },
+  {
+    "construct": "attentional bias",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 Eye-tracker",
+    "population": "undergraduate and postgraduate students",
+    "setting": "eye-tracking task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye movements were monitored with an EyeLink 1000 Eye-tracker (SR Research, Canada), with the eye position sampled at 1000 Hz."
+  },
+  {
+    "construct": "general risk-taking attitude",
+    "normalized_construct": null,
+    "measured_by": "Risk Propensity Scale (RPS)",
+    "population": "undergraduate and postgraduate students",
+    "setting": "self-report survey",
+    "statistic": "M = 3.29, SD = 1.04",
+    "reliability": "Cronbach α = .77",
+    "justification": "Different from Study 1, to control for the potential effect of dispositional risk preference, participants completed the Risk Propensity Scale (RPS)(Meertens & Lion, 2008) after the decision task to measure their general risk-taking attitude."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "information avoidance",
+    "normalized_construct": null,
+    "measured_by": "eight-item information avoidance scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .93, M = 1.09, SD = 2.16 for Experiment 1a, and α = .82, M = 1.78, SD = 2.27 for Experiment 1b; α = .91 (Exp 2)",
+    "justification": "We assessed information avoidance with two items drawn from the eight-item information avoidance scale (Howell & Shepperd, 2016): \"Even if it will upset me, I want to know if a hurricane is headed for my area,\" and \"I want to know if a hurricane is headed for my area\" (0 = not at all; 10 = a lot)."
+  },
+  {
+    "construct": "information avoidance",
+    "normalized_construct": null,
+    "measured_by": "dichotomous choice",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed information avoidance in two ways. Immediately after reading the burden manipulation, participants answered whether they would like to learn the radon level of homes in their neighborhood."
+  },
+  {
+    "construct": "income",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated their income on a 10-point scale with each point corresponding to a range of possible income (e.g., 1 = less than 10,000; 10 = over 150,000; See Table 1 for the distribution of participants in each category)."
+  },
+  {
+    "construct": "expected behavioral response to a hurricane",
+    "normalized_construct": null,
+    "measured_by": "survey items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure expected behavioral response to a hurricane, we asked \"If officials recommend that residents in your area evacuate because of a hurricane, how likely are you to leave?\" and \"If a hurricane were headed your way, how likely are you to spend at least $100 buying supplies?\""
+  },
+  {
+    "construct": "perceived susceptibility to damage",
+    "normalized_construct": null,
+    "measured_by": "survey item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure perceived susceptibility to damage we asked, \"How likely is it that your place of residence will experience damage from a hurricane in a given year?\""
+  },
+  {
+    "construct": "anxiety about hurricanes",
+    "normalized_construct": null,
+    "measured_by": "survey item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure anxiety about hurricanes we asked, \"How anxious would you feel if you learned a hurricane will hit your county?\""
+  },
+  {
+    "construct": "perceived weather reporter credibility",
+    "normalized_construct": null,
+    "measured_by": "survey item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure perceived weather reporter credibility we asked, \"How much do weather reporters exaggerate hurricane danger?\""
+  },
+  {
+    "construct": "financial security",
+    "normalized_construct": null,
+    "measured_by": "financial security measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a brief measure of financial security (Shepperd, Emanuel, & Logan, 2018) that assessed participants' perceptions of their ability to handle financial challenges (Range: -0.50 to 0.44; M = 0.09, SD = 0.19)."
+  },
+  {
+    "construct": "ability to afford repairs",
+    "normalized_construct": null,
+    "measured_by": "survey item",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 7.07, SD = 3.04",
+    "reliability": null,
+    "justification": "To measure ability to afford repairs, participants indicated whether they could afford to repair their homes if their homes had high levels of radon (1 = Definitely Not; 10 = Absolutely; M = 7.07, SD = 3.04)."
+  },
+  {
+    "construct": "perceived burden",
+    "normalized_construct": null,
+    "measured_by": "two items",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 4.11, SD = 2.86",
+    "reliability": "α = .80",
+    "justification": "We included two checks on our burden manipulation: \"Reducing radon would be burdensome for me,\" and \"Reducing radon in my house would require more resources than I have,\" (1 = not at all true; 10 = very true). We averaged responses to these two items to form an index of perceived burden (α = .80, M = 4.11, SD = 2.86)."
+  },
+  {
+    "construct": "likelihood of repair",
+    "normalized_construct": null,
+    "measured_by": "survey item",
+    "population": null,
+    "setting": null,
+    "statistic": "M = 7.99, SD = 2.65",
+    "reliability": null,
+    "justification": "Participants reported the likelihood that they would repair their home: \"If your house had high radon levels, how likely is it that you would get it fixed?\" (1 = very unlikely 10 = very likely; M = 7.99, SD = 2.65)."
+  }
+]

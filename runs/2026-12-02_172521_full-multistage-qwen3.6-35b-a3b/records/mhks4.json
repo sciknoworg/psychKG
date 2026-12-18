@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "beliefs about future wealth",
+    "normalized_construct": null,
+    "measured_by": "prediction task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the prediction task, participants were instructed that on each trial they would see a financial profile (described as assets and debt) that described their financial situation Their task was to predict the future value of their assets and debts one year from now."
+  },
+  {
+    "construct": "beliefs about future wealth",
+    "normalized_construct": null,
+    "measured_by": "large-scale cross-sectional survey",
+    "population": "nationally representative sample of participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure people's beliefs about their future wealth, we first told people to \"Think about your assets and debts at the beginning of January 2020 (prior to the COVID-19 outbreak in the US). Relative to that, what do you predict that your assets and debts will be in January 2021?\""
+  },
+  {
+    "construct": "risk attitudes",
+    "normalized_construct": null,
+    "measured_by": "investment decision task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to making predictions, participants also make a series of investment decisions involving a \"safe\" (basic savings) account and a \"risky\" (PLS) account."
+  },
+  {
+    "construct": "optimism",
+    "normalized_construct": null,
+    "measured_by": "prediction task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on decades of research showing that people are overly optimistic about future life events (e.g., owning your own home, living past 80, getting a good job offer before graduation; Weinstein, 1980;Weinstein & Lachendro, 1982;Puri & Robinson, 2007;Shepperd, Klein, Waters, & Weinstein, 2013), we hypothesize that people will have optimistic beliefs about future wealth."
+  }
+]

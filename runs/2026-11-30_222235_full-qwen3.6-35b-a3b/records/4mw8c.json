@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "cognitive sequential dependencies",
+    "normalized_construct": null,
+    "measured_by": "Review Polarity Index (RPI)",
+    "population": "Yelp users",
+    "setting": "online dataset",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present study, the criteria for cognitive dependency in decisions is the degree of deviation of the present RPI from the average of each user's RPIs."
+  }
+]

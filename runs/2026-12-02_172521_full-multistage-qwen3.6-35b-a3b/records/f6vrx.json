@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "social motives",
+    "normalized_construct": null,
+    "measured_by": "public goods game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The focus is on experimental public goods games."
+  },
+  {
+    "construct": "selfishness",
+    "normalized_construct": null,
+    "measured_by": "Experience Weighted Attraction (EWA) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "I employ Camerer and Ho's (1999) EWA model as an implementation of the selfish strategy (focused as it is on the optimization of individual utility)"
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Conditional Cooperation (CC) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "I specify a novel formalization of Fishbacher and Gächter's (2010) CC schema, which I provide as an implementation of the more social cooperative strategy"
+  },
+  {
+    "construct": "conditional cooperation",
+    "normalized_construct": null,
+    "measured_by": "Conditional Cooperation (CC) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "where Z = 1 indicates the conditional cooperation motive implemented in the CC model."
+  },
+  {
+    "construct": "social motives",
+    "normalized_construct": null,
+    "measured_by": "Social Motive Selection (SMS) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The parameter may therefore be interpreted as reflecting the process of selection between selfish and cooperative motives, and it is the main target for inference throughout applications of the model. I label this the Social Motive Selection or SMS model, to distinguish it from the EWA and CC models of which it is composed."
+  },
+  {
+    "construct": "selfishness",
+    "normalized_construct": null,
+    "measured_by": "Social Motive Selection (SMS) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, Z = 0 indicates the selfish utility optimization motive implemented in the EWA model"
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Social Motive Selection (SMS) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, Z = 1 indicates the conditional cooperation motive implemented in the CC model."
+  }
+]

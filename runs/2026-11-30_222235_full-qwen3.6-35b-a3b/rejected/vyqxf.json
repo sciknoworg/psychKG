@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 79.6
+    },
+    "record": {
+      "construct": "Pain intensity",
+      "normalized_construct": null,
+      "measured_by": "Visual Analogue Scale",
+      "population": "healthy volunteers",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Following each stimulation participants indicated the sensation as either painful or nonpainful and rated the intensity of the stimulus from 0 (\"Not intense at all\") to 100 (\"Extremely intense\")."
+    }
+  }
+]

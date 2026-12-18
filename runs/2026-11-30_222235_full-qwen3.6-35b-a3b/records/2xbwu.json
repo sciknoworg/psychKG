@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "Kool two-step task",
+    "population": "older adults",
+    "setting": "online via Amazon Mechanical Turk",
+    "statistic": "posterior probability >0.99 that the regression coefficient was greater than zero",
+    "reliability": null,
+    "justification": "Participants performed 200 trials of the two-step task developed by Kool and colleagues . This allowed us to measure increases in model-based control when comparing high stakes to low stakes (Figure 2A/B)."
+  }
+]

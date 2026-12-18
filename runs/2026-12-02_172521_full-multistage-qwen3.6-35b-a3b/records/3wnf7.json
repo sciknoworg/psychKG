@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "healthy young volunteers (n=33)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each choice, participants indicated their confidence in their decision on a continuous rating scale."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "behavioral paradigm",
+    "population": "healthy young volunteers (n=33)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We implemented a behavioral paradigm that allows teasing apart distinct sources of variability in decisions based on subjective values of the choice alternatives (21)."
+  },
+  {
+    "construct": "attentional effort",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking",
+    "population": "healthy young volunteers (n=33)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While performing the incentive-compatible choices, the eyes of the participant were being tracked (methods). Information on gaze location has a critical role in the modelling of choice and confidence as well as in inferring the asserted attentional effort."
+  },
+  {
+    "construct": "encoding noise",
+    "normalized_construct": null,
+    "measured_by": "behavioral paradigm",
+    "population": "healthy young volunteers (n=33)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We implemented a behavioral paradigm that allows teasing apart distinct sources of variability in decisions based on subjective values of the choice alternatives (21)."
+  },
+  {
+    "construct": "down-stream comparison noise",
+    "normalized_construct": null,
+    "measured_by": "behavioral paradigm",
+    "population": "healthy young volunteers (n=33)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We implemented a behavioral paradigm that allows teasing apart distinct sources of variability in decisions based on subjective values of the choice alternatives (21)."
+  },
+  {
+    "construct": "total value",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "healthy young volunteers (n=33)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In rating phase 1, we asked the participants to provide subjective preference ratings for a set of 64 food items using an on-screen slider scale (Figure 1a)."
+  },
+  {
+    "construct": "value difference",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "healthy young volunteers (n=33)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In rating phase 1, we asked the participants to provide subjective preference ratings for a set of 64 food items using an on-screen slider scale (Figure 1a)."
+  },
+  {
+    "construct": "rating variability",
+    "normalized_construct": null,
+    "measured_by": "continuous rating scale",
+    "population": "healthy young volunteers (n=33)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In rating phase 1, we asked the participants to provide subjective preference ratings for a set of 64 food items using an on-screen slider scale (Figure 1a)."
+  }
+]

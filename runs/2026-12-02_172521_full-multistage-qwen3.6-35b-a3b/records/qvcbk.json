@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "preferences",
+    "normalized_construct": null,
+    "measured_by": "lottery problems",
+    "population": "55 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The present study accomplishes this by using a large and diverse set of lottery problems, involving both potential gains and losses."
+  },
+  {
+    "construct": "choice paradoxes",
+    "normalized_construct": null,
+    "measured_by": "lottery problems",
+    "population": "55 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our study is designed to not solely focus on these choice paradoxes, but to embed them within a larger set of stimuli designed to test CPT-related phenomena, including lottery problems sensitive to so-called strong risk attitudes and gain-loss asymmetries."
+  },
+  {
+    "construct": "gain-loss asymmetries",
+    "normalized_construct": null,
+    "measured_by": "lottery problems",
+    "population": "55 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our study is designed to not solely focus on these choice paradoxes, but to embed them within a larger set of stimuli designed to test CPT-related phenomena, including lottery problems sensitive to so-called strong risk attitudes and gain-loss asymmetries."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "lottery problems",
+    "population": "55 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Parameter λ attempts to capture behavioral gain-loss asymmetries, such as participants' general dislike for lotteries with symmetrical, equiprobable outcomes."
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "lottery problems",
+    "population": "55 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the case of CPT, these estimates are in line with previous reports, but the weighting of probabilities was generally very close to linear with the exception of lottery problems involving mixed outcomes where it took on a more clear inverse-S-shape."
+  },
+  {
+    "construct": "attention transfer",
+    "normalized_construct": null,
+    "measured_by": "lottery problems",
+    "population": "55 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the case of TAX, it is interesting to note that once again there was no clear-cut direction for the attention transfer in pure-gain lotteries, with a mean posterior of δ = −0.12."
+  },
+  {
+    "construct": "non-proportional sampling",
+    "normalized_construct": null,
+    "measured_by": "lottery problems",
+    "population": "55 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Regarding DFT e , the parameter estimates show that a considerable portion of the samples (between one third and one half) are not proportional to the events' probabilities, leading to an overweighting of small probabilities and underweighting of large probabilities."
+  }
+]

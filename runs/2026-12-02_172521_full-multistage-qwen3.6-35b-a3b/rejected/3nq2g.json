@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.1
+    },
+    "record": {
+      "construct": "confidence",
+      "normalized_construct": null,
+      "measured_by": "motion direction discrimination task",
+      "population": "undergraduate students",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "We analyzed data from two visual discrimination tasks with confidence judgments. Both experiments involved a within-subject manipulation of stimulus discriminability. The second experiment was a motion direction discrimination task with coherence as manipulation of discriminability."
+    }
+  }
+]

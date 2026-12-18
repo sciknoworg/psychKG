@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "causal responsibility",
+    "normalized_construct": null,
+    "measured_by": "0-100 scales",
+    "population": "UK participants from Prolific",
+    "setting": "online experiment on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' judgments of causal responsibility, blame, and punishment for the two agents (A and B). They were shown two scales for each measure on a scale of 0-100, one for giving a response for A, and the other for B."
+  },
+  {
+    "construct": "blame",
+    "normalized_construct": null,
+    "measured_by": "0-100 scales",
+    "population": "UK participants from Prolific",
+    "setting": "online experiment on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' judgments of causal responsibility, blame, and punishment for the two agents (A and B). They were shown two scales for each measure on a scale of 0-100, one for giving a response for A, and the other for B."
+  },
+  {
+    "construct": "punishment",
+    "normalized_construct": null,
+    "measured_by": "0-100 scales",
+    "population": "UK participants from Prolific",
+    "setting": "online experiment on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' judgments of causal responsibility, blame, and punishment for the two agents (A and B). They were shown two scales for each measure on a scale of 0-100, one for giving a response for A, and the other for B."
+  },
+  {
+    "construct": "foreseeability",
+    "normalized_construct": null,
+    "measured_by": "0-100 scales",
+    "population": "UK participants from Prolific",
+    "setting": "online experiment on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also answered the question 'How foreseeable do you think V's death was to each person?' on a scale of 0-100."
+  }
+]

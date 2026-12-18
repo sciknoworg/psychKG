@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Subjective physical demand and effort",
+    "normalized_construct": null,
+    "measured_by": "NASA-TLX",
+    "population": "Participants aged 18 to 35",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We captured subjective physical demand and effort via the commonly administered NASA-TLX (Hart & Staveland, 1988), to check if participants were overly fatigued from each training block before continuing."
+  },
+  {
+    "construct": "Foot dominance",
+    "normalized_construct": null,
+    "measured_by": "Footedness test",
+    "population": "Participants aged 18 to 35",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also tested on their foot dominance by asking questions around ball-kicking and declaration of their lead leg if they skated or snowboarded and confirmed by having them perform a simple footedness test that involves first closing their eyes, standing straight and then pushing them from behind which typically caused them to take a step forward with their dominant foot (Staniszewski et al., 2016;van Melick et al., 2017)."
+  },
+  {
+    "construct": "Response time and accuracy",
+    "normalized_construct": null,
+    "measured_by": "Dance-step Discrete Sequence Production (DS-DSP) task",
+    "population": "Participants aged 18 to 35",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The E-prime® script then executes the stimulus presentation and starts capturing response times and accuracy in the background."
+  },
+  {
+    "construct": "Centre of Mass velocity",
+    "normalized_construct": null,
+    "measured_by": "Xsens MTw Awinda motion capture system",
+    "population": "Participants aged 18 to 35",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We only outline the use of seven sensors which were the minimum required for accurate measures of lower body kinematics and CoM specified by Xsens MVN Analyze (Ver. 2021.0.1 build 6752)."
+  }
+]

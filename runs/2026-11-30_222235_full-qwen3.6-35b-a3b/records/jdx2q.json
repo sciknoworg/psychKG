@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-Esteem Scale (RSE)",
+    "population": "undergraduate students and online participants aged 18-24",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .91",
+    "justification": "To measure self-esteem, participants completed the RSE (Rosenberg, 1965), which consists of ten items (e.g., \"On the whole, I am satisfied with myself\") rated on a 1 (strongly disagree) to 4 (strongly agree) scale (α = .91) with higher numbers indicating higher levels of self-esteem."
+  },
+  {
+    "construct": "rejection sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Rejection Sensitivity Questionnaire (RSQ)",
+    "population": "undergraduate students and online participants aged 18-24",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .78",
+    "justification": "For the RSQ-8 (Downey & Feldman, 1996), participants read eight scenarios and for each scenario indicated how likely they would be to experience acceptance on a 1 (very unlikely) to 6 (very likely) scale and how concerned they would be about being rejected on a 1 (very unconcerned) to 6 (very concerned) 2 scale (α = .78)."
+  },
+  {
+    "construct": "rejection sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Adult Rejection Sensitivity Questionnaire (ARSQ)",
+    "population": "online participants aged 18-24",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .81",
+    "justification": "The ARSQ was used in this study as the questions are more applicable to a broader sample than the RSQ."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Mood and Anxiety Symptom Questionnaire (MASQ)",
+    "population": "undergraduate students and online participants aged 18-24",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .90",
+    "justification": "To measure anxiety and depression, participants completed the short-form of the MASQ (L. A. Clark & Watson, 1991; Wardenaar et al., 2010), a 30-item inventory with three subscales: General Distress (α = .91), Anxious Arousal (α = .87), and Anhedonic Depression (α = .90)."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "Mood and Anxiety Symptom Questionnaire (MASQ)",
+    "population": "undergraduate students and online participants aged 18-24",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "To measure anxiety and depression, participants completed the short-form of the MASQ (L. A. Clark & Watson, 1991; Wardenaar et al., 2010), a 30-item inventory with three subscales: General Distress (α = .91), Anxious Arousal (α = .87), and Anhedonic Depression (α = .90)."
+  },
+  {
+    "construct": "general distress",
+    "normalized_construct": null,
+    "measured_by": "Mood and Anxiety Symptom Questionnaire (MASQ)",
+    "population": "undergraduate students and online participants aged 18-24",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .91",
+    "justification": "To measure anxiety and depression, participants completed the short-form of the MASQ (L. A. Clark & Watson, 1991; Wardenaar et al., 2010), a 30-item inventory with three subscales: General Distress (α = .91), Anxious Arousal (α = .87), and Anhedonic Depression (α = .90)."
+  }
+]

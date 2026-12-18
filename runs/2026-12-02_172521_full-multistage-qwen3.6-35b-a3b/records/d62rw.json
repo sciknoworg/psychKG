@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "complex planning",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row task",
+    "population": "participants aged 8-25 years",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants (ages 8-25 years) played the Four-in-a-row task, presented as a 4x9 board game, against computer opponents. This task assesses complex planning as it has too many potential future scenarios to exhaustively consider, a feature of many real-life planning scenarios."
+  },
+  {
+    "construct": "planning depth",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row task",
+    "population": "participants aged 8-25 years",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By fitting the computational model to each participants' decisions in Four-in-a-row, we can obtain individual estimates of three cognitive component processes of planning: planning depth, heuristic quality, and feature drop rate, a measure of attentional oversight."
+  },
+  {
+    "construct": "heuristic quality",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row task",
+    "population": "participants aged 8-25 years",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Heuristic quality is defined as the correlation between the value given the state and feature weights ( ( , )) and the objective value (1 for wins, -1 for losses, 0 for draws), across a pre-generated set of observed game states s."
+  },
+  {
+    "construct": "attentional oversights",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row task",
+    "population": "participants aged 8-25 years",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Feature drop rate is therefore a measure of attentional oversights."
+  },
+  {
+    "construct": "playing strength",
+    "normalized_construct": null,
+    "measured_by": "Four-in-a-row task",
+    "population": "participants aged 8-25 years",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we estimated each participant's playing strength by using the Elo system (https://www.remi-coulom.fr/Bayesian-Elo/)."
+  },
+  {
+    "construct": "fluid reasoning",
+    "normalized_construct": null,
+    "measured_by": "Matrix Reasoning Item Bank (MaRs-IB)",
+    "population": "participants aged 8-25 years",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the Four-in-a-row task, participants completed the MaRs-IB in order to obtain an index of fluid reasoning ability (Chierchia et al., 2019)."
+  },
+  {
+    "construct": "future orientation",
+    "normalized_construct": null,
+    "measured_by": "Future Orientation Scale (FOS)",
+    "population": "participants aged 8-25 years",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, participants completed the 15-item FOS (Steinberg et al., 2009), which examines future orientation along three, 5-item dimensions: time perspective, anticipation of future consequences, and planning ahead."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale - Brief (BIS-Brief)",
+    "population": "participants aged 8-25 years",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the MaRs-IB, participants completed the BIS-Brief, an abbreviated 8-item version of the BIS (Steinberg et al., 2013), to assess their self-reported impulsive personality traits."
+  }
+]

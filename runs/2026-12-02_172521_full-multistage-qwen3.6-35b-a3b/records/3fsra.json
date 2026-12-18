@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "optimism/pessimism",
+    "normalized_construct": null,
+    "measured_by": "Scenario Prediction Question",
+    "population": "UK participants who believe in climate change",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the climate experiments participants were also asked the \"Scenario Prediction Question\". They were asked to select which of the three scenarios (current trajectory, best-case or worst-case) they thought was most likely to happen."
+  },
+  {
+    "construct": "distributional perception",
+    "normalized_construct": null,
+    "measured_by": "Distribution Question",
+    "population": "UK participants who believe in climate change",
+    "setting": "online experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading about the scenario, participants were asked the 'Distribution Question'. This allowed us to classify their response as either normal, uniform, U-shaped, left skewed or right skewed."
+  },
+  {
+    "construct": "predicted temperature rise",
+    "normalized_construct": null,
+    "measured_by": "Predicted Temperature Rise Experiment",
+    "population": "196 people",
+    "setting": "online experiments",
+    "statistic": "6.16 degrees",
+    "reliability": null,
+    "justification": "To better understand people's prior beliefs about global mean surface temperature increases we asked an additional sample of 196 people (126 female, 74 male, age range =20-77, M = 39.2, SD =12.7) to answer the following question: \"Scientists expect global temperatures to increase by some number of degrees by 2100. Tell us what you think the increase will be. Please give your answer in degrees C to one decimal place\"."
+  }
+]

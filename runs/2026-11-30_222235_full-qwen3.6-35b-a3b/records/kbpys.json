@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "source of knowledge",
+    "normalized_construct": null,
+    "measured_by": "First Task: Memory vs. Inference",
+    "population": "children ages 5-10 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": "M Young =2.13, t(44) = -3.23, p=.002, M Old =1.80, t(44) = -7.33, p<.0001, M Adult =1.47, t(44) = -13.00, p<.0001",
+    "reliability": null,
+    "justification": "After ~3s or ~20s, an engine sound played, and the experimenter said 'now he's started his engine, so he thinks he knows the shortest route through the map', and participants decided whether the agent had been 'remembering the answer from yesterday' or 'figuring it out for the first time'."
+  },
+  {
+    "construct": "response accuracy",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence scale",
+    "population": "children ages 5-10 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": "M Young =2.24, t(44)=-3.04, p=.004, M Old =2.19, t(44) = -3.55, p<.001, M Adult =1.77, t(44) = -9.47, p<.0001",
+    "reliability": null,
+    "justification": "Agents were now described as playing the game for the first time, and participants were asked to guess whether each agent had 'actually figured out the shortest road, or if they made a mistake', again using a 4-point confidence scale."
+  },
+  {
+    "construct": "task complexity",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": "children ages 6-8 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": "β Int = -0.68, SE = .076, p<.0001",
+    "reliability": null,
+    "justification": "On each trial, the experimenter showed the participant a slide with an Easy map a Hard map, and a video embedded between them, and reminded the participant of the task: 'this person might get the card with this map [points at simple map] or they might get the card with this map [points at hard map]. Your job is to guess which map was on their card'."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "competence judgment task",
+    "population": "children ages 5-10 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": "M Younger =53.3%, binomial p=ns, M Older =71.1%, binomial p=.007, binomial M Adult =60.0%, p = ns",
+    "reliability": null,
+    "justification": "Children were then asked which of the two agents was 'better at this game'."
+  },
+  {
+    "construct": "perceptual access",
+    "normalized_construct": null,
+    "measured_by": "Second Task: Perception vs. Inference",
+    "population": "children ages 5-10 and adults",
+    "setting": "online platform for developmental research",
+    "statistic": "M Young =71.1%, binomial p=.003, M Old =84.4%, binomial p<.0001, binomial M Adult =91.1%, p<.0001",
+    "reliability": null,
+    "justification": "Participants were then asked who had started his engine: the one who 'cheated with his special glasses and saw the answer', or the one who 'played fair'."
+  }
+]

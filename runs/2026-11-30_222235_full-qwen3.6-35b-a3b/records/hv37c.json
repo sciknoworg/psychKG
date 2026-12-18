@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "absolute perceptual thresholds",
+    "normalized_construct": null,
+    "measured_by": "2 alternative forced-choice perceptual discrimination task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "M= .097, SD= .063",
+    "reliability": null,
+    "justification": "Each participant's absolute threshold for perception (75% correct) was determined using a 2 alternative forced-choice perceptual discrimination task (Summerfield et al., 2006)."
+  },
+  {
+    "construct": "accuracy and reaction time of perceptual decisions",
+    "normalized_construct": null,
+    "measured_by": "Perceptual Cued Discrimination Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "F(1, 41) = 15.999, p < .001, ηp 2 = 0.281",
+    "reliability": null,
+    "justification": "Accuracy and reaction time (RT) were recorded."
+  },
+  {
+    "construct": "perceptual sensitivity and criterion shift",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT)",
+    "population": null,
+    "setting": null,
+    "statistic": "t(42) = 4.403, p < .001, Cohen's d = 0.768",
+    "reliability": null,
+    "justification": "We investigated perceptual decision making by utilizing the two measures based on signal detection theory (SDT) with the equal variance Guassian assumption: perceptual sensitivity and criterion shift (Green & Swets, 1966)."
+  },
+  {
+    "construct": "decision-making components",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Modeling (HDDM)",
+    "population": null,
+    "setting": null,
+    "statistic": "model 1 = 10790.11, model 2 = 8448.33, model 3 = 8288.36",
+    "reliability": null,
+    "justification": "DDM (Ratcliff, 1978;Ratcliff et al., 2016;Wiecki et al., 2013) was fitted to the choice and RT data, in order to investigate the influence of spider and crab cues on decision-making components."
+  }
+]

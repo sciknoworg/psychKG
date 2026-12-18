@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective financial well-being",
+    "normalized_construct": null,
+    "measured_by": "abbreviated CFPB Financial Well-Being Scale",
+    "population": "participants graduating from a debt management plan (DMP)",
+    "setting": "follow-up survey",
+    "statistic": "mean scores for subjective financial well-being were 2.05 (SD = 1.19) for the control group, 1.80 (SD = 0.75) for the streamlined treatment, and 2.11 (SD = 1.26) for the foot-in-the-door treatment (F = 0.416, p = 0.660)",
+    "reliability": null,
+    "justification": "The follow-up survey measured subjective financial well-being (through the abbreviated CFPB Financial Well-Being Scale), trust in the two financial institutions, reasons for engaging or not engaging with the offers, financial knowledge sources, and DMP feedback."
+  },
+  {
+    "construct": "trust in financial institutions",
+    "normalized_construct": null,
+    "measured_by": "follow-up survey",
+    "population": "participants graduating from a debt management plan (DMP)",
+    "setting": "follow-up survey",
+    "statistic": "mean scores: debt management company control 3.47 (SD = 0.68), streamlined 3.00 (SD = 0.82), foot-in-the-door 3.64 (SD = 0.48) (p = 0.347); financial services provider streamlined 1.67 (SD = 0.47), foot-in-the-door 2.50 (SD = 0.81) (p = 0.145)",
+    "reliability": null,
+    "justification": "Lastly, following the handoff experience, we measured subjective financial well-being and trust in both institutions in the follow-up survey."
+  }
+]

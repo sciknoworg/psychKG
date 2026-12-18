@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "continuous-outcome source memory task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A circular analogue of the diffusion model adapted for continuous response tasks is applied to a continuous-outcome source memory task."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "continuous report source memory task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the Harlow and Donaldson (2013) continuous report paradigm, source information was provided by a point located on the circumference of a circle, which represented the context, and which was paired with a word item."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "Old/New recognition task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, we also conditioned participants' source responding on their confidence in an old/new recognition task, ruling out the possibility that participant guessing was only due to unrecognized items."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "six-point Old/New confidence scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this, they were shown a scrambled list of 10 previously studied items and 10 foils and asked to rate each item on a six-point Old/New confidence scale."
+  }
+]

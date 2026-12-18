@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "decision fatigue",
+    "normalized_construct": null,
+    "measured_by": "DECISION RANK",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use the number of forecasts an analyst has issued earlier in the same day as a proxy for decision fatigue, and we find that analysts become less accurate as they become more decision-fatigued."
+  },
+  {
+    "construct": "forecast accuracy",
+    "normalized_construct": null,
+    "measured_by": "RELATIVE ACCURACY",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "RELATIVE ACCURACY A measure of analyst i's EPS forecast error for company j at time t subtracted from the median EPS forecast error for all analysts who cover firm j within the same 90 days. This difference is standardized across firms by dividing it by the standard deviation of EPS forecast errors across all analysts who cover firm j at time t."
+  },
+  {
+    "construct": "herding",
+    "normalized_construct": null,
+    "measured_by": "HERDING",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Clement and Tse (2005), we define HERDING i,j,t as a binary variable that receives the value of 1 if analyst i's forecast of company j at time t is between the consensus forecast at time t and the analyst's own previous forecast, and 0 otherwise."
+  },
+  {
+    "construct": "reissuance",
+    "normalized_construct": null,
+    "measured_by": "REISSUE",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also estimate a new measure, REISSUE i,j,t , which is a dummy variable that takes the value of 1 if a forecast is reissued (self-herding), and 0 otherwise."
+  },
+  {
+    "construct": "rounding",
+    "normalized_construct": null,
+    "measured_by": "ROUNDING",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Dechow and You (2012), we define ROUNDING i,j,t as a dummy variable that takes the value of 1 if a forecast ends with zero or five in the penny digit, and 0 otherwise."
+  }
+]

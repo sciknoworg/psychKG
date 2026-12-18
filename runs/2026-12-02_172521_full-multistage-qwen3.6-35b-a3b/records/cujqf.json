@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "experience-based task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we assessed how context influences risky choice in an experience-based task in two main experiments (119 and 98 participants retained) and two additional experiments reported in the supplemental material (152 and 106 participants retained)."
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "first-outcome-reported test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, participants were shown the eight options in random order, and, for each option, were asked to report the first outcome that came to mind."
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "frequency-judgment test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, participants were again shown the eight options in random order and asked to judge the frequency in percent of each possible outcome (−30, −20, −10, +10, +20, +30, +50, +60, +70)."
+  }
+]

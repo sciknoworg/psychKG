@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "competitiveness",
+    "normalized_construct": null,
+    "measured_by": "Space Dilemma",
+    "population": "27 same-sex pairs of adult human participants",
+    "setting": "economic game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To demonstrate the effect of the social context, we averaged together the players' positions on different sides of the midpoint by computing the absolute distance from the closest edge, a measure of competitiveness."
+  },
+  {
+    "construct": "social value orientation",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": "27 same-sex pairs of adult human participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the behavioural session, participants were then asked to fill in a questionnaire where their understanding of the game was assessed together with their social value orientation 98 ."
+  }
+]

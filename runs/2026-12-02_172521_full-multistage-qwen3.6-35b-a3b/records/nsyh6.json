@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Borderline Personality Features",
+    "normalized_construct": null,
+    "measured_by": "Borderline Personality Feature (PAI-BOR) self-report questionnaire",
+    "population": "BPD patients and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Afterwards, participants completed a Borderline Personality Feature (PAI-BOR) self-report questionnaire (37) and the Barratt Impulsivity (BIS) questionnaire (38) in the convenience of their homes."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity (BIS) questionnaire",
+    "population": "BPD patients and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Afterwards, participants completed a Borderline Personality Feature (PAI-BOR) self-report questionnaire (37) and the Barratt Impulsivity (BIS) questionnaire (38) in the convenience of their homes."
+  },
+  {
+    "construct": "decision-making under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "coin-catching sensorimotor task",
+    "population": "BPD patients and healthy controls",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To understand how the uncertainty of prior and likelihood information may influence decisionmaking, we employed a coin-catching sensorimotor task that modulated the uncertainty of both prior and likelihood information (13,20,35,36)."
+  }
+]

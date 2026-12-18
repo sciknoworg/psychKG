@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "social decision-making preferences",
+    "normalized_construct": null,
+    "measured_by": "discounting task",
+    "population": "undergraduate psychology subject pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Social decision-making preferences were assessed using a suite of discounting decisions."
+  },
+  {
+    "construct": "relationship quality",
+    "normalized_construct": null,
+    "measured_by": "Inventory of Parent and Peer Attachment",
+    "population": "undergraduate psychology subject pool",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Parent: ω = .96, ω-hierarchical = .76; Friend: ω = .96, ω-hierarchical = .71",
+    "justification": "As we had done in prior, related studies, relationship quality with parents and friends was assessed using the Inventory of Parent and Peer Attachment (IPPA; Armsden & Greenberg, 1987)."
+  },
+  {
+    "construct": "computational mechanisms",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "undergraduate psychology subject pool",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to understand the computational mechanisms of social decisionmaking preferences (i.e., an individual's tendency to prioritize their parent or friend), we employed a simple binary gambling task in which participants played for hypothetical monetary rewards."
+  }
+]

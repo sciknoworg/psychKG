@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "motivational biases",
+    "normalized_construct": null,
+    "measured_by": "Motivational Go/NoGo task",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed a well-established motivational Go/NoGo learning task that robustly evokes motivational biases (51,52)."
+  },
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "I-CAR",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a cognitive test (I-CAR: https://icar-project.org/)(63) containing 16 items from four areas (Letter and Number Series, 3-dimensional Rotation, Matrix and Verbal Reasoning). Scores on this test served as global measure for participants' cognitive abilities (64), used to correct for differences in cognitive ability."
+  },
+  {
+    "construct": "perfectionism",
+    "normalized_construct": null,
+    "measured_by": "Almost Perfect Scale (APS)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, in a more exploratory approach, we added additional items from a perfectionism questionnaire (APS) (which has been related to Obsessive-Compulsive symptoms (68,69)), and the Padua Inventory (PI) (59) measuring Obsessive-Compulsive symptoms with a focus on dissociating between obsessions and compulsions."
+  },
+  {
+    "construct": "OCD symptoms",
+    "normalized_construct": null,
+    "measured_by": "Padua Inventory (PI)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, in a more exploratory approach, we added additional items from a perfectionism questionnaire (APS) (which has been related to Obsessive-Compulsive symptoms (68,69)), and the Padua Inventory (PI) (59) measuring Obsessive-Compulsive symptoms with a focus on dissociating between obsessions and compulsions."
+  },
+  {
+    "construct": "OCD symptoms",
+    "normalized_construct": null,
+    "measured_by": "Revised Obsessive-Compulsive Inventory (OCI-R)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "OCI-R: Revised Obsessive-Compulsive Inventory (Foa et al. 2002)"
+  },
+  {
+    "construct": "schizotypy",
+    "normalized_construct": null,
+    "measured_by": "Short scales for measuring schizotypy (SSMS)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given the binary structure of item responses for the schizotypy questionnaire (SSMS) (2), we created a heterogeneous covariance matrix accounting for both continuous and binary correlations in line with other studies (3,4)."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAIT-T)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "STAIT-T: State-Trait Anxiety Inventory (62)."
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale (AES)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "AES: Apathy Evaluation Scale (53)"
+  },
+  {
+    "construct": "alcohol use",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorder Identification Test (AUDIT)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "AUDIT: Alcohol Use Disorder Identification Test (55)"
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale 11 (BIS-11)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "BIS-11: Barratt Impulsivity Scale 11 (56)"
+  },
+  {
+    "construct": "eating disorder symptoms",
+    "normalized_construct": null,
+    "measured_by": "Eating Attitudes Test (EAT-26)",
+    "population": "general population sample",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "EAT-26: Eating Attitudes Test (57)"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "proportion correct",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the forecasting and the general knowledge data set, we used proportion correct."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "balanced accuracy",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the medical data sets, we used balanced accuracy, defined as (Sensitivity + Specificity)/2."
+  },
+  {
+    "construct": "decision similarity",
+    "normalized_construct": null,
+    "measured_by": "percentage agreement",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we calculated each individual's average decision similarity. For this we used the percentage agreement, which ranges from 0 (never made the same decision for a case) to 1 (always made the same decision for all cases)."
+  },
+  {
+    "construct": "decision similarity",
+    "normalized_construct": null,
+    "measured_by": "percentage agreement with the majority outcome",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To determine how an individual's decision similarity to others relates to that individual's decision similarity to the majority, we calculated, within each data set, for each individual, its decision similarity to the majority rule (i.e., the percentage agreement with the majority outcome)."
+  }
+]

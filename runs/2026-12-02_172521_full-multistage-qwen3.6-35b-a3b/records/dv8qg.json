@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "explore-exploit dilemma",
+    "normalized_construct": null,
+    "measured_by": "observe or bet task",
+    "population": "USA-based participants recruited via Amazon Mechanical Turk and undergraduate students",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By separating information from reward so cleanly, the task provides a very pure means by to assay the explore-exploit dilemma (e.g., Mehlhorn et al., 2015;Cohen et al., 2007;Hills et al., 2015)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "observe or bet task",
+    "population": "USA-based participants recruited via Amazon Mechanical Turk and undergraduate students",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically we examine the \"observe or bet\" task introduced by Tversky & Edwards (1966), in which the decision maker has a number of options available, each of which may yield rewards or losses."
+  },
+  {
+    "construct": "information search",
+    "normalized_construct": null,
+    "measured_by": "observe or bet task",
+    "population": "USA-based participants recruited via Amazon Mechanical Turk and undergraduate students",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper we present experimental evidence from an \"observe or bet\" task, in which people have to determine when to engage in information-seeking behavior and when to switch to reward-taking actions."
+  },
+  {
+    "construct": "reward seeking",
+    "normalized_construct": null,
+    "measured_by": "observe or bet task",
+    "population": "USA-based participants recruited via Amazon Mechanical Turk and undergraduate students",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper we present experimental evidence from an \"observe or bet\" task, in which people have to determine when to engage in information-seeking behavior and when to switch to reward-taking actions."
+  },
+  {
+    "construct": "observation behavior",
+    "normalized_construct": null,
+    "measured_by": "observe or bet task",
+    "population": "USA-based participants recruited via Amazon Mechanical Turk and undergraduate students",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The proportion of participants making observations on each trial of the experiment is shown in Figure 3, broken down by condition and game number and averaged across the three different versions."
+  },
+  {
+    "construct": "front loading strategy",
+    "normalized_construct": null,
+    "measured_by": "observe or bet task",
+    "population": "USA-based participants recruited via Amazon Mechanical Turk and undergraduate students",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the static environment, the optimal strategy for any given instance of the observe or bet task is to have all observations precede all bets. We refer to this as the strict \"front loading\" strategy, in which all observations come first."
+  },
+  {
+    "construct": "front loading strategy",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "undergraduate students",
+    "setting": "post-task questionnaire",
+    "statistic": "73% indicated it would win most money, 77% would follow it next time",
+    "reliability": null,
+    "justification": "The strongest evidence comes from the post-task questionnaire, the results of which are plotted in Figure 11. Although only 5 of 30 participants (17%) front loaded all observations in the task, there were 12 participants (40%) who indicated that the front loading strategy was the one they had followed."
+  }
+]

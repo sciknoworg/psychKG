@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "change detection",
+    "normalized_construct": null,
+    "measured_by": "one-shot change detection task",
+    "population": "12 individuals with normal or corrected-to-normal vision from the University of Melbourne community",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task was a one-shot change detection task with either an OR or an AND response rule."
+  },
+  {
+    "construct": "processing architecture",
+    "normalized_construct": null,
+    "measured_by": "Systems Factorial Technology",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We make use of the double factorial paradigm, which allows us to use Systems Factorial Technology to compute a number of non-parametric measures for which the preceding models make qualitatively unique predictions"
+  },
+  {
+    "construct": "workload capacity",
+    "normalized_construct": null,
+    "measured_by": "capacity coefficient",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The capacity coefficient is computed using the integrated hazard functions, H(t), of the single and double targets."
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "item recognition paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the item recognition paradigm, participants study a list of items and at test are required to discriminate between items that they have just studied (i.e., targets), and items that they did not study (i.e., lures)."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "source memory paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the source memory paradigm, participants study a list of items that are presented in different source contexts (e.g., different font colours, different locations, different gendered speakers)."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "simultaneous design",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experiment utilized a simultaneous design to testing item and source memory, whereby participants provide an initial recognition judgement and a subsequent source judgement for each item before the next item is presented (see Figure 3)."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "simultaneous design",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The experiment utilized a simultaneous design to testing item and source memory, whereby participants provide an initial recognition judgement and a subsequent source judgement for each item before the next item is presented (see Figure 3)."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "blocked design",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, many other experiments revealing above-chance source accuracy for unrecognized items have utilized a blocked design (Ceci et al., 2010, Exp. 1;Chen et al., 2018;Osth et al., 2018;Starns et al., 2008, Exps. 1 & 2;Starns et al., 2013) that involves all items being tested for recognition, before a source memory test even occurs, followed by all items being tested for source memory (see Figure 3)."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "blocked design",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, many other experiments revealing above-chance source accuracy for unrecognized items have utilized a blocked design (Ceci et al., 2010, Exp. 1;Chen et al., 2018;Osth et al., 2018;Starns et al., 2008, Exps. 1 & 2;Starns et al., 2013) that involves all items being tested for recognition, before a source memory test even occurs, followed by all items being tested for source memory (see Figure 3)."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "reverse blocked design",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ceci et al. (2010, Exp. 2) and Chen et al. (2018, Exp. 1) also observed above-chance source accuracy for unrecognized items using a reverse blocked design (i.e., a block of source testing followed by a block of recognition testing)."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "reverse blocked design",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ceci et al. (2010, Exp. 2) and Chen et al. (2018, Exp. 1) also observed above-chance source accuracy for unrecognized items using a reverse blocked design (i.e., a block of source testing followed by a block of recognition testing)."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "jumbled design",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, Chen et al. (2018, Exp. 2) observed the phenomenon with a unique jumbled design that involved a continuous stream of recognition and source judgements, with recognition and source judgements for the same item being separated by six or more trials (recognition judgements would precede source judgements for half the items, and the reverse order would occur for the other half)."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "jumbled design",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, Chen et al. (2018, Exp. 2) observed the phenomenon with a unique jumbled design that involved a continuous stream of recognition and source judgements, with recognition and source judgements for the same item being separated by six or more trials (recognition judgements would precede source judgements for half the items, and the reverse order would occur for the other half)."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "six-point confidence scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1a, when participants were required to make a recognition judgement, they were instructed to respond using a six-point confidence scale (i.e., \"1\", \"2\", \"3\", \"4\", \"5\", \"6\") where \"1\" indicated that they thought the word was definitely \"OLD\", and \"6\" indicated that they thought the word was definitely \"NEW\"."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "six-point confidence scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When participants were required to make a source judgement, they were instructed to respond using another six-point confidence scale (i.e., \"1\", \"2\", \"3\", \"4\", \"5\", \"6\") where \"1\" indicated that they thought the word was definitely presented in the bottom-left corner, and \"6\" indicated that they thought the word was definitely presented in the top-right corner."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "yes-no ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1b, the test phase was identical to Experiment 1a, except that participants were required to response using binary yes-no judgements, such that the \"1\" key indicated that a word was \"OLD\" or from the bottom-left source, and the \"0\" key indicated that the word was \"NEW\" or from the top-right source."
+  },
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "yes-no ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1b, the test phase was identical to Experiment 1a, except that participants were required to response using binary yes-no judgements, such that the \"1\" key indicated that a word was \"OLD\" or from the bottom-left source, and the \"0\" key indicated that the word was \"NEW\" or from the top-right source."
+  },
+  {
+    "construct": "item recognition",
+    "normalized_construct": null,
+    "measured_by": "remember-forget task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The two experiments (one using confidence judgements and the other using yes-no judgements) substituted the source memory judgements in the aforementioned blocked and reverse blocked designs with a remember-forget task. This task, inspired by Koop et al. (2014), is distinct from a standard recognition task in that participants are only presented with targets (not targets and lures), and are simply asked whether they remember or forget seeing each item on the study list."
+  }
+]

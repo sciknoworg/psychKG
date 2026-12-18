@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "visual acuity",
+    "normalized_construct": null,
+    "measured_by": "Visual Acuity task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim of the first part was to measure each participant's visual acuity in order to tailor the second part to each individual."
+  },
+  {
+    "construct": "fixation strategy",
+    "normalized_construct": null,
+    "measured_by": "Decision Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fixations were coded as being either a central fixation (i.e., they fixated the centre box), or as a side fixation (i.e., they fixated one of the side boxes). A proportion was then calculated for how often the participant fixated one of the side boxes as a function of box distance."
+  },
+  {
+    "construct": "discrimination accuracy",
+    "normalized_construct": null,
+    "measured_by": "Decision Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were told that their task was to collect as many fish as possible for Pugadoo. To do so, they needed to choose one of three boxes, fixate it and correctly report whether the target dot was presented in the upper or lower half of one of the two side boxes ( Figure 2)."
+  }
+]

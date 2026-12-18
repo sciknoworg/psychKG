@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.6
+    },
+    "record": {
+      "construct": "Support for 161 order conditions",
+      "normalized_construct": null,
+      "measured_by": "Support for 161 Order Conditions measure",
+      "population": "people convicted of sexual offences against children, Canadian general public, and undergraduate students",
+      "setting": "online questionnaire and in-person",
+      "statistic": "F(3, 171) = 18.20, p < .0001, ηp 2 = .24",
+      "reliability": null,
+      "justification": "We created this measure to assess participants' degree of support for the specific conditions included in s. 161. Participants used a 6-point Likert scale from \"strongly disagree\" to \"strongly agree\" to respond to 10 statements regarding the clarity, practicality, and potential impact of each condition (e.g., \"is likely to protect children from sexual abuse\", \"has the potential to be misinterpreted\"). We included a factual manipulation check at the end of this measure asking participants to describe the purpose of a 161 order."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.6
+    },
+    "record": {
+      "construct": "Interpretation and enforcement of 161 order conditions",
+      "normalized_construct": null,
+      "measured_by": "Order Scenarios measure",
+      "population": "people convicted of sexual offences against children, Canadian general public, and undergraduate students",
+      "setting": "online questionnaire and in-person",
+      "statistic": "F(3, 375) = 0.503, p = .681, ηp 2 = .01; F(3, 375) = 10.70, p < .0001, ηp 2 = .16",
+      "reliability": null,
+      "justification": "We created this measure to identify inconsistencies in the interpretation and enforcement of 161 order conditions. It included 10 short scenarios describing situations that could technically constitute a breach of s. 161, some of which were based on true events (see Appendix B for full scenarios). Participants were first asked to read a verbatim copy of s. 161 (see Appendix A)."
+    }
+  }
+]

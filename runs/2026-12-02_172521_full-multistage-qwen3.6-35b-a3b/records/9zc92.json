@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "numerical comparison performance",
+    "normalized_construct": null,
+    "measured_by": "non-symbolic numerical comparison task",
+    "population": "adults and children",
+    "setting": "behavioral experiment",
+    "statistic": "median performance on the task is 69% correct",
+    "reliability": null,
+    "justification": "Performance on the numerical comparison task. Participants' performance was calculated as the number of correct responses on the task."
+  },
+  {
+    "construct": "estimation precision",
+    "normalized_construct": null,
+    "measured_by": "Free Response Estimation",
+    "population": "adults and children",
+    "setting": "behavioral experiment",
+    "statistic": "Participants' precision scores ranged from 0.09 to 0.42 with a median of 0.17",
+    "reliability": "Spearman coefficient using split half as r = 0.70",
+    "justification": "The stimuli in this task included multiple stimuli with the same number of objects in different configurations. This allows us to evaluate how consistent participants' estimations for the eight target values. Participant's precision score was the average coefficient of variation across the eight target values."
+  },
+  {
+    "construct": "estimation accuracy",
+    "normalized_construct": null,
+    "measured_by": "Free Response Estimation",
+    "population": "adults and children",
+    "setting": "behavioral experiment",
+    "statistic": "Participants' mean deviation ranged from 7.78 to 44.51 with a median of 17.33",
+    "reliability": "Spearman coefficient using split half as r = 0.70",
+    "justification": "Accuracy was calculated by taking the absolute value of the difference between the target value and participants' given estimate and dividing by the target value. This gives us a ratio--difference score, e.g., an estimation of 13 for the target value 10 would produce a score of 0.3."
+  },
+  {
+    "construct": "Mathematical Ability",
+    "normalized_construct": null,
+    "measured_by": "Test of Early Mathematics Ability 3rd Edition (TEMA)",
+    "population": "children",
+    "setting": "standardized early mathematics assessment",
+    "statistic": "Participant's scores ranged from 85 to 132 with a median of 114.",
+    "reliability": null,
+    "justification": "Mathematical Ability. Participants completed the Test of Early Mathematics Ability 3rd Edition (TEMA), a standardized early mathematics assessment (Ginsburg & Baroody, 2003). The TEMA is designed to assess children's overall mathematical knowledge including formal and informal mathematics."
+  }
+]

@@ -1,0 +1,13 @@
+# Core pipeline
+pydantic>=2.7
+pyyaml>=6.0
+python-dotenv>=1.0
+lxml>=5.0
+rapidfuzz>=3.0
+tqdm>=4.66
+openai>=1.40          # KISSKI Chat AI and OpenAI backends
+
+# Only for llm.provider: huggingface
+# transformers>=4.45
+# torch>=2.2
+# accelerate>=0.30

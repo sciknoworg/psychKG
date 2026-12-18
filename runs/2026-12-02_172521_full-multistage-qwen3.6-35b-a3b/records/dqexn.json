@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "attentional biases",
+    "normalized_construct": null,
+    "measured_by": "free sampling paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recording participants' sampling behavior in this paradigm makes it possible to measure the relative amount of attention that people pay to the available options before making a choice."
+  },
+  {
+    "construct": "attentional biases",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking studies",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This mechanism allows the aDDM to accommodate the common finding in eye-tracking studies that people are more likely to choose an option if they look at it for longer (e.g., Armel, Beaumel, & Rangel, 2008;Cavanagh, Wiecki, Kochar, & Frank, 2014;Konovalov & Krajbich, 2016;Krajbich et al., 2010;Krajbich & Rangel, 2011;Shimojo, Simion, Shimojo, & Scheier, 2003;Stewart, Hermens, & Matthews, 2016)-even if their attention is exogenously manipulated (Armel et al., 2008;Shimojo et al., 2003), and even if the option is objectively inferior."
+  },
+  {
+    "construct": "probability weighting",
+    "normalized_construct": null,
+    "measured_by": "Cumulative Prospect Theory (CPT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This notion of nonlinear probability weighting has entered cumulative prospect theory (CPT; Tversky & Kahneman, 1992), arguably the most influential theory of decision making under risk."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking studies",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this question, we analyzed data from two eye-tracking studies by Fiedler and Glöckner (2012), which contain information on both attention allocation and time stamps."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "free sampling paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used data from the free sampling paradigm that were compiled by Wulff et al. (2018)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "free sampling paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As Figure 9C shows, a greater proportion of samples drawn from the safe option was associated with a higher probability of the safe option being chosen."
+  }
+]

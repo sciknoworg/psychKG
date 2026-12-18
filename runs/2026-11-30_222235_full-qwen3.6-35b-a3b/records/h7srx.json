@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "feature preferences",
+    "normalized_construct": null,
+    "measured_by": "rank ordering task",
+    "population": "103 and 113 participants",
+    "setting": "online surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "It used individual feature preferences elicited through a rank ordering task."
+  },
+  {
+    "construct": "install choices",
+    "normalized_construct": null,
+    "measured_by": "app store offerings",
+    "population": "103 and 113 participants",
+    "setting": "online surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They saw 3 (study 1) and 2 (study 2) app store offerings of fictional smartphone apps related to travel or messaging and decided whether to use them."
+  }
+]

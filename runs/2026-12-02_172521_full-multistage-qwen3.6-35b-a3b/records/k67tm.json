@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "model-free reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The two-step task was initially designed to distinguish between model-based and model-free control of single-step, non-sequenced actions."
+  },
+  {
+    "construct": "model-based reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The two-step task was designed to produce divergent behavior for model-free and model-based controllers after a rare transition."
+  },
+  {
+    "construct": "action sequences",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, in two experiments, we modify the two-step task to induce an alternate reward structure in which action sequences cannot produce MF-like behavior, and show that people still exhibit the behavioral signatures of MF RL."
+  },
+  {
+    "construct": "habitual behavior",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our results also demonstrate that people are simultaneously using model-based selection of action sequences, thus demonstrating two distinct mechanisms of habitual control in a common experimental paradigm."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Human behavior in sequential decision making tasks is often modeled as the red squares: a mixture of model-based and model-free control of single-step actions."
+  }
+]

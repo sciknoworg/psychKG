@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "two-arm bandit task",
+    "population": "206 adults",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision-making task was a two-arm bandit task in which participants attempt to maximize their rewards by learning on one of two possible options (decks of cards) on each trial, for a total of 60 trials."
+  },
+  {
+    "construct": "recognition memory",
+    "normalized_construct": null,
+    "measured_by": "recognition memory task",
+    "population": "206 adults",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon completing the decision-making task, participants immediately began a recognition memory task in which these 60 image stimuli were shown, in addition to 60 novel lure images drawn from the same memorability database with matched d' scores."
+  },
+  {
+    "construct": "reward prediction errors",
+    "normalized_construct": null,
+    "measured_by": "Rescorla-Wagner model",
+    "population": "206 adults",
+    "setting": "online survey platform",
+    "statistic": "logistic-regression coefficient = 0.18, p < 0.001",
+    "reliability": null,
+    "justification": "We utilized a Rescorla-Wagner model to fit behavior in the decision-making task, in which RPEs modulate a learning rate (α) parameter, and RPE-based decisions are determined by an inverse-temperature parameter (β) modulating a softmax choice function."
+  },
+  {
+    "construct": "perceptual memorability",
+    "normalized_construct": null,
+    "measured_by": "database of face images with normed perceptual memorability ratings",
+    "population": "206 adults",
+    "setting": "online survey platform",
+    "statistic": "logistic-regression coefficient = 0.16, p < 0.001",
+    "reliability": null,
+    "justification": "We selected the image stimuli from a database of face images with normed perceptual memorability ratings (PM) 26 (see Methods)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "statetrait anxiety index (STAI-T)",
+    "population": "173 adults",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we collected the following psychometric surveys from a subset of task participants (n=173): the statetrait anxiety index (STAI-T), the Zung depression scale (SDS), and the obsessive-compulsive inventory (OCI-R) ( Fig. 4A)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Zung depression scale (SDS)",
+    "population": "173 adults",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we collected the following psychometric surveys from a subset of task participants (n=173): the statetrait anxiety index (STAI-T), the Zung depression scale (SDS), and the obsessive-compulsive inventory (OCI-R) ( Fig. 4A)."
+  },
+  {
+    "construct": "obsessive-compulsive disorder",
+    "normalized_construct": null,
+    "measured_by": "obsessive-compulsive inventory (OCI-R)",
+    "population": "173 adults",
+    "setting": "online survey platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we collected the following psychometric surveys from a subset of task participants (n=173): the statetrait anxiety index (STAI-T), the Zung depression scale (SDS), and the obsessive-compulsive inventory (OCI-R) ( Fig. 4A)."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "statetrait anxiety index (STAI-T)",
+    "population": "173 adults",
+    "setting": "online survey platform",
+    "statistic": "linear-regression coefficient = 1.8, p = 0.02",
+    "reliability": null,
+    "justification": "Specifically, we collected the following psychometric surveys from a subset of task participants (n=173): the statetrait anxiety index (STAI-T), the Zung depression scale (SDS), and the obsessive-compulsive inventory (OCI-R) ( Fig. 4A). Similar to prior studies 34,35 , we utilized a factor analysis to identify latent, transdiagnostic constructs and to derive synthesized affective symptom scores given the considerable overlap between depression and anxiety symptoms and effects on cognition (see Methods). Factor analysis identified three, non-overlapping prominent factors ( Fig. S3A): positive affect (factor 1; e.g. \"I am content\"), intrusive thoughts and rumination (factor 2; e.g. \"I lack self-confidence\"), and obsessive-compulsive behaviors (factor 3; e.g. \"I feel I have to repeat certain numbers\") ( Fig. 4B, Table 2)."
+  }
+]

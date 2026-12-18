@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "prosocial preferences",
+    "normalized_construct": null,
+    "measured_by": "Social Value Orientation (SVO) Slider Measure",
+    "population": "participants (mainly students)",
+    "setting": "administered online via unipark",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first stage of the study, administered online via unipark (www.unipark.de), we assessed participants' prosocial preferences with the Social Value Orientation (SVO) Slider Measure (Murphy, Ackermann, & Handgraaf, 2011)."
+  },
+  {
+    "construct": "identification with their in- and outgroups",
+    "normalized_construct": null,
+    "measured_by": "eight items",
+    "population": "participants",
+    "setting": "at the end of the experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, participants indicated (1 = strongly disagree, 7 = strongly agree) their identification with their in-and outgroups on eight items (\"I identify with the group Giants [Titans]\", \"I see myself as a member of the group Giants [Titans]\", Doosje, Ellemers, & Spears, 1995), and their explicit attitude towards their in-and outgroups on four items (\"I like the group Giants [Titans]\", \"The group Giants [Titans] is good\", Pinter & Greenwald, 2010)."
+  },
+  {
+    "construct": "explicit attitude towards their in- and outgroups",
+    "normalized_construct": null,
+    "measured_by": "four items",
+    "population": "participants",
+    "setting": "at the end of the experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, participants indicated (1 = strongly disagree, 7 = strongly agree) their identification with their in-and outgroups on eight items (\"I identify with the group Giants [Titans]\", \"I see myself as a member of the group Giants [Titans]\", Doosje, Ellemers, & Spears, 1995), and their explicit attitude towards their in-and outgroups on four items (\"I like the group Giants [Titans]\", \"The group Giants [Titans] is good\", Pinter & Greenwald, 2010)."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking technology",
+    "population": "participants",
+    "setting": "during the money allocation task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using eye-tracking technology, we accessed cognitive effort by considering the processing time required to make a choice, the number of fixations and the number of pieces of information being inspected."
+  }
+]

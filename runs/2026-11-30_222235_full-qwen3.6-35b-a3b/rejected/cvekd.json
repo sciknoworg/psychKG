@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.1
+    },
+    "record": {
+      "construct": "self-enhancement and social projection",
+      "normalized_construct": null,
+      "measured_by": "trait adjectives rating scales",
+      "population": "Participants (N = 198)",
+      "setting": "informal study conducted as part of a class project",
+      "statistic": "mean r = .26",
+      "reliability": null,
+      "justification": "Participants also rated themselves on the same trait adjectives, allowing us to see self-enhancement and social projection. Social projection was captured by the correlations-across respondents-between self-ratings and ratings of others (mean r = .26)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.7
+    },
+    "record": {
+      "construct": "preference for accommodation",
+      "normalized_construct": null,
+      "measured_by": "power game task",
+      "population": "students (N = 373)",
+      "setting": null,
+      "statistic": "47.7% preferred accommodation, whereas 75.5% wished to accommodate when in the role of the column player",
+      "reliability": null,
+      "justification": "When presenting students (N = 373) with the power game, we found that assuming the role of the row player, 47.7% preferred accommodation, whereas 75.5% wished to accommodate when in the role of the column player."
+    }
+  }
+]

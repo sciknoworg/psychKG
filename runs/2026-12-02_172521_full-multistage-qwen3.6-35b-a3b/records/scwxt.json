@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "reappraisal use",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "r = 0.16, 95% CI = [0.12, 0.21], t(1,965) = 7.35, P < 0.001",
+    "reliability": "α = 0.83",
+    "justification": "Reappraisal. We assessed reappraisal use via two items from the Emotion Regulation Questionnaire 63 , based on advice from the scale's creator: \"When I want to experience more positive emotions, I alter the way I'm thinking about the situation\" and \"When I want to reduce negative emotions, I change my perspective on the situation\" (α = 0.83)."
+  },
+  {
+    "construct": "emotional well-being",
+    "normalized_construct": null,
+    "measured_by": "composite factor",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "r = 0.16, 95% CI = [0.12, 0.21], t(1,965) = 7.35, P < 0.001",
+    "reliability": "α = 0.89",
+    "justification": "We preregistered our intention to create an overall index of emotional well-being by averaging the standardized scores of all items if the average inter-item correlation was above 0.40. The average inter-item correlation was 0.45, and exploratory factor analysis corroborated this decision for a one-factor structure. Therefore, we created an overall index of emotional wellbeing (α = 0.89)."
+  },
+  {
+    "construct": "job performance",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "r = 0.05, 95% CI = [0.01, 0.10], t(1,965) = 2.32, P = 0.020",
+    "reliability": null,
+    "justification": "Job performance. Adhering to our pre-registration, we assessed self-reported job performance with one item 72 . We asked, \"In the past year, how well have you performed your job duties?\" Participants rated their answers on a scale from 0 (not at all well) to 100 (extremely well)."
+  },
+  {
+    "construct": "reappraisal beliefs",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = 0.07, SE = 0.03, t(4051) = 2.46, P = 0.014, d = 0.08",
+    "reliability": null,
+    "justification": "Reappraisal beliefs I believe that changing how I think about a situation can change my emotions. Strongly disagree) to 7 (Strongly agree)"
+  },
+  {
+    "construct": "reappraisal intentions",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = 0.17, SE = 0.03, t(4051) = 5.97, P < 0.001, d = 0.19",
+    "reliability": null,
+    "justification": "Reappraisal intentions I plan to change how I think about a situation when I want to change my emotions."
+  },
+  {
+    "construct": "reflection intentions",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reflection intentions I plan to reflect on my feelings and thoughts."
+  },
+  {
+    "construct": "sadness",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = -0.02, SE = 0.02, t(4051) = -0.79, P = 0.428, d = -0.02",
+    "reliability": null,
+    "justification": "Sadness Right now, I'm feeling sad, downhearted, and unhappy 66"
+  },
+  {
+    "construct": "hope",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = 0.09, SE = 0.02, t(4051) = 3.56, P < 0.001, d = 0.11",
+    "reliability": null,
+    "justification": "Hope Right now, I'm feeling hopeful, optimistic, and encouraged66"
+  },
+  {
+    "construct": "job satisfaction",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = 0.08, SE = 0.02, t(4051) = 4.69, P < 0.001, d = 0.15",
+    "reliability": "α = 0.83",
+    "justification": "Job satisfaction (Among participants who worked in the last two weeks) 1. Right now, I'm feeling satisfied with my job. 2. Right now, I'm feeling negative about my job."
+  },
+  {
+    "construct": "resilience at work",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = 0.02, SE = 0.02, t(4051) = 1.16, P = 0.246, d = 0.04",
+    "reliability": null,
+    "justification": "Resilience at work (Among participants who worked in the last two weeks) In the last two weeks, to what extent have you been able to bounce back after illness or hardship in the workplace? From 0 (0% of the time) to 100 (100% of the time)"
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = -0.12, SE = 0.04, t(2344) = -3.10, P = 0.002, d = -0.13",
+    "reliability": null,
+    "justification": "Stress Over the last two weeks, how often have you had the following experiences: Feeling stressed Not at all) to 4 (Nearly every day)"
+  },
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = 0.02, SE = 0.04, t(2344) = 0.52, P = 0.606, d = 0.02",
+    "reliability": null,
+    "justification": "Happiness Over the last two weeks, how often have you had the following experiences: Feeling happy"
+  },
+  {
+    "construct": "sense of control over stressors",
+    "normalized_construct": null,
+    "measured_by": "single-item measure",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = 0.11, SE = 0.04, t(2344) = 2.62, P = 0.009, d = 0.11",
+    "reliability": null,
+    "justification": "Sense of control over stressors How controllable are the stressors you have experienced over the last two months?"
+  },
+  {
+    "construct": "impatience",
+    "normalized_construct": null,
+    "measured_by": "incentivized decision-making task",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = -0.10, SE = 0.04, t(2345) = -2.51, P = 0.012, d = -0.10",
+    "reliability": null,
+    "justification": "The reappraisal (vs. active control) condition led to significantly higher self-reported job performance (b = 0.10, SE = 0.04, t(2345) = 2.43, P = 0.015, d = 0.10, 95% CI = [0.02, 0.18]), stronger intentions to continue working in the current organization (b = 0.12, SE = 0.04, t(2181) = 2.80, P = 0.005, d = 0.12, 95% CI = [0.04, 0.20]), and less impatience in an incentivized measure of receiving $100 today or a larger amount later (a real lottery prize; b = -0.10, SE = 0.04, t(2345) = -2.51, P = 0.012, d = -0.10, 95% CI = [-0.18, -0.02])."
+  },
+  {
+    "construct": "workplace well-being",
+    "normalized_construct": null,
+    "measured_by": "composite factor",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = 0.10, SE = 0.03, t(4052) = 3.18, P = 0.001, d = 0.10",
+    "reliability": null,
+    "justification": "To provide a broader understanding of findings, we conducted an unregistered exploratory factor analysis on the six pre-registered outcomes (i.e., stress, happiness, sense of control, problem-solving, job satisfaction, and resilience at work). Results indicated a single \"workplace well-being\" factor (see factor loadings in supplementary information)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder scale (GAD-2)",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": "b = -0.10, SE = 0.04, t(2344) = -2.77, P = 0.006, d = -0.11",
+    "reliability": null,
+    "justification": "Adhering in all respects to our preregistration, the first facet asked about the frequency of negative emotions over the last two weeks, including two items on anxiety from the Generalized Anxiety Disorder scale (GAD-2) 64 , two items on depression from the Patient Health Questionnaire (PHQ-2) 65 , and one item on anger 66 ."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ-2)",
+    "population": "Head Start workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Adhering in all respects to our preregistration, the first facet asked about the frequency of negative emotions over the last two weeks, including two items on anxiety from the Generalized Anxiety Disorder scale (GAD-2) 64 , two items on depression from the Patient Health Questionnaire (PHQ-2) 65 , and one item on anger 66 ."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk-taking tendencies",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking scale (DOSPERT)",
+    "population": "US participants",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our empirical plan builds on a prominent existing scale for modeling domain and individual differences in everyday risky decisions, the Domain Specific Risk-Taking scale (DOSPERT) (Blais & Weber, 2006;Weber et al., 2002). DOSPERT measures people's tendencies to engage in several different types of common risky behaviors, which are presented to participants using short phrases and sentences."
+  },
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big Five personality inventory",
+    "population": "US participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also completed a Big Five personality inventory that measured their levels of extraversion, agreeableness, conscientiousness, neuroticism, and openness to experience. The inventory consisted of 10 items that were rated on a 5-point Likert scale from 1 (strongly disagree) to 5 (strongly agree) (Rammstedt & John, 2007)"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision-making processes",
+    "normalized_construct": null,
+    "measured_by": "Mouselab paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this challenge, Payne, Bettman, and Johnson (1988) introduced the Mouselab paradigm, which makes participants' decision-making processes observable."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "Mouselab task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our version of the task (shown in Figure 4), participants are faced with a multi-attribute decision-making problem displayed as a table, with columns corresponding to choice options and rows corresponding to features on which the options vary."
+  }
+]

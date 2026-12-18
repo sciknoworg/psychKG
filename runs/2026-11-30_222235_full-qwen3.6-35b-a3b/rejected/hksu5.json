@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.9
+    },
+    "record": {
+      "construct": "advantageous inequity",
+      "normalized_construct": null,
+      "measured_by": "Dictator Game",
+      "population": "Twenty-seven adults aged 19-46 years",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "We used a Dictator Game paradigm with variable exchange rates originally developed by Saez et al. (2015). On each of 20 trials, participants were asked how they would share an endowment of tokens. We focused on two dependent variables of interest, the amount of advantageous inequity created and the amount of disadvantageous inequity created."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.9
+    },
+    "record": {
+      "construct": "disadvantageous inequity",
+      "normalized_construct": null,
+      "measured_by": "Dictator Game",
+      "population": "Twenty-seven adults aged 19-46 years",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "We used a Dictator Game paradigm with variable exchange rates originally developed by Saez et al. (2015). On each of 20 trials, participants were asked how they would share an endowment of tokens. We focused on two dependent variables of interest, the amount of advantageous inequity created and the amount of disadvantageous inequity created."
+    }
+  }
+]

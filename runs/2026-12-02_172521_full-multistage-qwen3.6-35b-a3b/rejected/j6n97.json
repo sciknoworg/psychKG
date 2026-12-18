@@ -1,0 +1,28 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "decision-making",
+      "measured_by": "semi-structured interviews",
+      "population": "patients in Budapest, Hungary",
+      "setting": "semi-structured interview",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "illness experience",
+      "measured_by": "semi-structured interviews",
+      "population": "patients in Budapest, Hungary",
+      "setting": "semi-structured interview",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

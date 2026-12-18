@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Cooperation success",
+    "normalized_construct": null,
+    "measured_by": "Win rate",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "t(39)=4.75, p<0.001, Cohen's d=0.75, BF10=783",
+    "reliability": null,
+    "justification": "A repeated-measures t-test revealed a significant effect of Task (t(39)=4.75, p<0.001, Cohen's d=0.75, BF10=783) showing that participants obtained significantly more points in the cooperative than in the competitive task."
+  },
+  {
+    "construct": "Behavioral predictability",
+    "normalized_construct": null,
+    "measured_by": "Choice entropy",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "t(39)=5.68, p<0.001, Cohen's d=0.90, BF10=12253",
+    "reliability": null,
+    "justification": "Choice entropy: entropy of choices made by a participant within a block (measured in bits) and calculated as: ℎ = − ( p ) with p© being the probability that a certain symbol © (rock, paper, scissors) was chosen by the participant in each block. Choice entropy reflects the predictability of choices made by a participant."
+  },
+  {
+    "construct": "Communication effectiveness",
+    "normalized_construct": null,
+    "measured_by": "Signal informativeness",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "rho(38)=0.65, p<0.001",
+    "reliability": null,
+    "justification": "Signal informativeness is a measure of average informational content (in bits) conveyed by each participant within each block of the cooperative task and was calculated using the following formula: = − ( p ) With p1 being probability of sending a signal by a participant during a given block, and p0 reflecting probability of not sending the signal."
+  },
+  {
+    "construct": "Verbal communication",
+    "normalized_construct": null,
+    "measured_by": "Speech entropy",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "rho(38)=0.01, p=0.95",
+    "reliability": null,
+    "justification": "Speech entropy is a measure of average information (measured in bits) transmitted by each participant through speech within a block of the cooperative task and was calculated using the following formula: ℎ = − ( p ) With n being the number of unique words used by a participant within a given block and pi being the probability that a word i was used by a participant within a given block"
+  },
+  {
+    "construct": "Task errors",
+    "normalized_construct": null,
+    "measured_by": "Number of mistakes",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "t(39)=4.93, p<0.001",
+    "reliability": null,
+    "justification": "In the cooperative task 2.2% (SD=2.3%) trials were excluded because participants had made a mistake (pressing the button for the \"blocked\" option, pressing the same button twice etc.)."
+  },
+  {
+    "construct": "Choice preference",
+    "normalized_construct": null,
+    "measured_by": "Choice frequency",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": "F(2,78)=8.02, p<0.001, partial  2 =0.17",
+    "reliability": null,
+    "justification": "In the cooperative task we conducted a one-way ANOVA to test whether participants were more likely to choose some options over another and we discovered that participants displayed a strong preference (F(2,78)=8.02, p<0.001, partial  2 =0.17): rock was chosen most frequently (42.2%), while paper (28.7%) and scissors (28.2%) were chosen less often."
+  }
+]

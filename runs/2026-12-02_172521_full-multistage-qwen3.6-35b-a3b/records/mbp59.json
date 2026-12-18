@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "psychological well-being",
+    "normalized_construct": null,
+    "measured_by": "General Health Questionnaire (GHQ)",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychological well-being was measured using the General Health Questionnaire (GHQ) measured in each wave, a 12-item scale measuring psychological distress or 'disutility' (e.g., \"Have you recently lost much sleep over worry?' and 'Have you recently been feeling reasonably happy all things considered?\" [reverse-coded]). Responses are coded on a 4-point scoring system (items scored 0-1-2-3) that ranges from \"strongly disagree\" to \"strongly agree\"."
+  },
+  {
+    "construct": "anticipatory emotions",
+    "normalized_construct": null,
+    "measured_by": "financial expectations",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure an individual's anticipatory emotions to contemplating losses (dread) and gains (savoring) and reactive emotions to experiencing losses (displeasure) and gains (pleasure), we use a simple approach which looks at how individuals' current financial realizations (relative to the past year) and expectations about the next year's financial circumstances (relative to the current time) affects their current psychological well-being."
+  },
+  {
+    "construct": "reactive emotions",
+    "normalized_construct": null,
+    "measured_by": "financial realizations",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, in an identical fashion, Equation 5 repeats the analysis for financial realizations, :"
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "general risk question",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In estimating the effect of asymmetric anticipatory and reactive emotions on risk preferences, we use the general risk question (\"Are you generally a person who is fully prepared to take risks or do you try to avoid taking risks?\" from 1 (\"unwilling to take risks\") to 10 (\"fully prepared to take risks\")), which was only asked in the final wave (Wave 18) of the BHPS."
+  },
+  {
+    "construct": "time preferences",
+    "normalized_construct": null,
+    "measured_by": "delayed gratification scale",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": "a=0.66",
+    "justification": "In Wave 5 of USoc (2013), all adults completed a 10-item delayed gratification scale (a=0.66), taken from a longer scale (Hoerger et al., 2011)."
+  },
+  {
+    "construct": "asymmetric anticipatory emotions",
+    "normalized_construct": null,
+    "measured_by": "financial expectations",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, we calculate, for each individual, the effect on their current well-being of forecasting a better financial situation next year (savoring gains) or a worse financial situation next year (dreading losses). That is, we assess the relationship between financial expectations ( ) and utility ( ), by estimating the following linear random effects multilevel equation for the ℎ individual at :"
+  },
+  {
+    "construct": "asymmetric reactive emotions",
+    "normalized_construct": null,
+    "measured_by": "financial realizations",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, in an identical fashion, Equation 5 repeats the analysis for financial realizations, :"
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "financial realizations",
+    "population": "nationally representative sample from the UK",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similarly, if we define loss aversion at the group level as the ratio of the average within-person coefficients associated with realized financial loss and gain (i.e., \" / # ), the ratio is 2.05."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Reflective thinking",
+    "normalized_construct": null,
+    "measured_by": "Reflection tests",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reflection tests are tasks designed to lure people toward a particular, intuitively appealing response that -with a moment's reflection -they can realize is incorrect (Byrd 2023a)."
+  },
+  {
+    "construct": "Philosophical decisions",
+    "normalized_construct": null,
+    "measured_by": "Philosophical thought experiments",
+    "population": "adults in the U.S.",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Philosophical thought experiments were adapted into binary choices for general audiences. Each thought experiment's description and source can be found in Table 2. The vignettes' topics spanned epistemology, ethics, and philosophy of mind."
+  }
+]

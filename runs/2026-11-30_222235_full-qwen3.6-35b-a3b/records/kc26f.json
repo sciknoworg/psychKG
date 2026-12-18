@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "motor time (MT) and pre-motor time (PMT)",
+    "normalized_construct": null,
+    "measured_by": "electromyography (EMG)",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The high signal-to-noise ratio of EMG allows for a reliable decomposition of the RT of every single trial into two subcomponents: the time from stimulus onset to EMG onset (\"pre-motor time\", PMT ), and the time from EMG onset to the behavioral response (\"motor time\", MT ; Botwinick & Thompson, 1966;Burle, Possamaï, Vidal, Bonnet, & Hasbroucq, 2002; Figure 2)."
+  },
+  {
+    "construct": "response force",
+    "normalized_construct": null,
+    "measured_by": "force sensors",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were mounted on force sensors allowing to continuously measure the force produced (A/D rate 2048 Hz), and to set the force threshold needed for the response to be recorded."
+  },
+  {
+    "construct": "Drift Diffusion Model (DDM) parameters",
+    "normalized_construct": null,
+    "measured_by": "HDDM package",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this empirical exploration, we estimated the parameters of the Drift Diffusion Model (DDM; Ratcliff, 1978;Ratcliff & McKoon, 2008) from the data using a hierarchical Bayesian fitting method (Wiecki, Sofer, & Frank, 2013, HDDM package)."
+  }
+]

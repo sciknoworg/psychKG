@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "navigation performance",
+    "normalized_construct": null,
+    "measured_by": "virtual navigation task",
+    "population": "66 subjects from the University of Oregon Human Subjects Pool",
+    "setting": "online, at the participants' convenience",
+    "statistic": "F(2, 6097) = 55.263, p < 0.001, η2 = 0.018",
+    "reliability": null,
+    "justification": "The speed at which they return in subsequent trials determines navigational performance."
+  },
+  {
+    "construct": "task adaptation",
+    "normalized_construct": null,
+    "measured_by": "virtual navigation task",
+    "population": "66 subjects from the University of Oregon Human Subjects Pool",
+    "setting": "online, at the participants' convenience",
+    "statistic": "F(4, 6095) = 5.29, p < 0.001, η2 = 0.003",
+    "reliability": null,
+    "justification": "In this work, we examine the behavior of human participants in a virtual navigation task that requires task adaptation."
+  },
+  {
+    "construct": "decision-making strategy",
+    "normalized_construct": null,
+    "measured_by": "virtual navigation task",
+    "population": "66 subjects from the University of Oregon Human Subjects Pool",
+    "setting": "online, at the participants' convenience",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we utilize the experimental design consisting of blocks of trials with different change conditions to determine which kind of decision-making strategy best matches human behavior in a visually rich virtual navigational task."
+  }
+]

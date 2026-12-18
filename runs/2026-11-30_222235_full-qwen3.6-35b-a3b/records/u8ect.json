@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "preference test",
+    "population": "infants and preschoolers",
+    "setting": "quiet room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each child would undergo a preference test, followed by a probability condition and a baseline condition (within-subject design)."
+  },
+  {
+    "construct": "probability intuitions",
+    "normalized_construct": null,
+    "measured_by": "probability condition",
+    "population": "infants and preschoolers",
+    "setting": "quiet room",
+    "statistic": "17 out of 34 (50%) infants selected the cup with the sample drawn out of the favourable population, no different form chance (binomial test, p = 1; 95% Confidence interval [32,68]). Eighteen out of 34 (53%) preschoolers selected the cup with the sample drawn out of the favourable population, no different form chance (binomial test, p = .86; 95% Confidence interval [35,70])",
+    "reliability": null,
+    "justification": "We tested 12month-olds and 3-and 4-years-olds' intuitions about probabilities in a paradigm similar to the one used in Denison & Xu (2014) and Girotto et al. (2016) to which we made some changes."
+  }
+]

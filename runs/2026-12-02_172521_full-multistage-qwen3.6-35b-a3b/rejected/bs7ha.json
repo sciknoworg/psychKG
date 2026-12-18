@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "Feature selectivity",
+      "normalized_construct": null,
+      "measured_by": "visual search task",
+      "population": "first-year University of Canterbury psychology students",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "The limited capacity of VWM raises important questions about the selectivity of visual processing towards sensory information as it is entered into VWM. The VWM-driven attentional bias paradigm exploits the finding that information held in VWM automatically biases attention toward matching sensory items (Dowd et al., 2017;Downing, 2000;Olivers et al., 2006Olivers et al., , 2011Soto et al., 2008). In a typical trial, participants memorise a feature of a target object (e.g., the location of a distinctively coloured object), perform an unrelated visual search task, and then complete a memory test in which they report the memorised feature."
+    }
+  }
+]

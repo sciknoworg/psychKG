@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ-8)",
+    "population": "general population sample",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Of the discovery sample, 21.05% and 23.23% scored above established cutoffs for clinically-relevant symptom severity for anxiety (GAD-7) and depression (PHQ-8) respectively, a pattern that replicated in the replication sample (18.38% and 23.6%)."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "Generalised Anxiety Disorder assessment (GAD-7)",
+    "population": "general population sample",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured state depression and anxiety using the Patient Health Questionnaire (PHQ)(41) and the Generalised Anxiety Disorder assessment (GAD-7)(42)."
+  },
+  {
+    "construct": "model-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "Cannon Blast task",
+    "population": "discovery and replication samples",
+    "setting": "online gamified task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This was an adapted version of the well-validated \"two-step\" task (4,18,19), specifically a gamified version that has previously been shown to be sensitive to individual differences in model-based decision-making (3)."
+  },
+  {
+    "construct": "uncertainty about task structure",
+    "normalized_construct": null,
+    "measured_by": "Cannon Blast task",
+    "population": "discovery and replication samples",
+    "setting": "online gamified task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We exploit a gamified task that indexes participants' ability to learn task structure, combined with computational modelling that permits precise quantification of individuals' estimates of uncertainty throughout the task."
+  }
+]

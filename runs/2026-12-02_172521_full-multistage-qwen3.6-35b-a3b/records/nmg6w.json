@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "cognitive processing stages",
+    "normalized_construct": null,
+    "measured_by": "HsMM-MVPA",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The HsMM-MVPA analysis was applied to discover cognitive stages."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Shifted Wald model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a standard DDM model is not well suited for modelling tasks with very few errors (Royce Anders, Alario, & Maanen, 2016) we used the shifted Wald model instead (Heathcote, 2004;Matzke & Wagenmakers, 2009)."
+  },
+  {
+    "construct": "perceptual processing",
+    "normalized_construct": null,
+    "measured_by": "visual discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "we designed two EEG experiments in which participants were asked to perform a simple visual discrimination task. Each experiment consisted of two conditions where different visual stimuli were used to manipulate perceptual processing."
+  },
+  {
+    "construct": "decision difficulty",
+    "normalized_construct": null,
+    "measured_by": "Shifted Wald model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To summarize, Shifted Wald models were fitted to the RT data from all conditions. Consistent with our hypothesis, we found evidence that Decision Difficulty affected the drift rate of the decisionmaking process, and that Stimulus Type affected the non-decision time."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "visual discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Average error rates and reaction times (RT) along with within-subject standard errors (Morey, 2008) were computed for each condition and are shown in Figure 4."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "visual discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Average error rates and reaction times (RT) along with within-subject standard errors (Morey, 2008) were computed for each condition and are shown in Figure 4."
+  }
+]

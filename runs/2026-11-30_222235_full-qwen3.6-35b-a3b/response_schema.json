@@ -1,0 +1,83 @@
+{
+  "type": "object",
+  "properties": {
+    "records": {
+      "type": "array",
+      "items": {
+        "properties": {
+          "construct": {
+            "description": "The psychological construct, trait, state or topic that was measured, as a short noun phrase.",
+            "type": "string"
+          },
+          "measured_by": {
+            "description": "The instrument, scale, questionnaire, task or procedure used to measure the construct, using its name as written in the article.",
+            "type": "string"
+          },
+          "population": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The sample in which the construct was measured, as a short phrase. null if not reported."
+          },
+          "setting": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "How or where the measurement was administered (e.g. self-report survey, online questionnaire, laboratory task, clinical interview). null if not reported."
+          },
+          "statistic": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The main quantitative result reported for this construct (e.g. a correlation, effect size, mean and SD), copied as written. null if none."
+          },
+          "reliability": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Reliability of the instrument in this sample (e.g. Cronbach's alpha, omega, test-retest), copied as written. null if not reported."
+          },
+          "justification": {
+            "description": "1-3 consecutive sentences copied verbatim from the article that show the construct was measured with this instrument.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "construct",
+          "measured_by",
+          "population",
+          "setting",
+          "statistic",
+          "reliability",
+          "justification"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "records"
+  ],
+  "additionalProperties": false
+}

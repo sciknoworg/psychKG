@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "error estimation and tolerance",
+    "normalized_construct": null,
+    "measured_by": "normalized frequency format",
+    "population": "population-representative sample of members of private households in Germany",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Error rates for each algorithm and each expert were assessed with a normalized frequency format. The following is an item example for overlooking recidivism in algorithms: \"In the US judiciary, offenders are regularly reviewed for early release. The computer program COMPAS assesses whether a criminal will recidivate and commit another crime within the next 2 years. Now please imagine a group of 100 offenders who are actually at risk of recidivism: How many of them do you think the computer program incorrectly assesses as not being at risk of recidivism?\"; \"What would you personally find acceptable: At most, how many of these 100 criminals could be wrongly assessed as not being at risk of recidivism due to the computer program?\""
+  },
+  {
+    "construct": "risk attitude",
+    "normalized_construct": null,
+    "measured_by": "validated self-report item about risk attitude",
+    "population": "population-representative sample of members of private households in Germany",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A validated self-report item about risk attitude (24) was included (11-point)."
+  },
+  {
+    "construct": "self-rated health status",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": "population-representative sample of members of private households in Germany",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Standard demographic variables in the panel that we used were gender, age, household income (per month), event of unemployment (in the last ten years), health insurance status (statutory or private), and self-rated health status (5-point)."
+  }
+]

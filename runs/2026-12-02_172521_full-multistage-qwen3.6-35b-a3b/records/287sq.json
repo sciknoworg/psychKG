@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "risk-taking behavior",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The BART is a computerized task devised by Lejuez and colleagues (2002) to measure clinically relevant risky behavior, and performance has been shown to predict real-world risk-taking including substance use (Lejuez et al., 2003) and risky sexual behavior (Lejuez et al., 2004;see Lauriola et al., 2014 for meta-analysis)."
+  },
+  {
+    "construct": "prior belief",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The exponential-weight meanvariance (EWMV) model assumes that decision makers have a subjective probability ( ! \"#$%& ) that pumping the current balloon, k, will cause the balloon to burst. Psychologically, ! \"#$%& depends on the decision maker's prior belief and learning processes (via which prior beliefs are updated as they gain experience on the BART; Park et al., 2021)."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The weight given to accumulated evidence is determined by both the total evidence accumulated and the learning rate ( ), which indicates how readily the decision-maker incorporates new evidence into their prior experience."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "where, r is the amount of reward per pump, is the decision-maker's risk preference, and is their level of loss aversion."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Higher values for indicate higher risk propensities and higher values indicate greater aversion to loss."
+  },
+  {
+    "construct": "behavioral consistency",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "where the likelihood of pumping ( !0 (#)( ) is determined by the value difference between subjective utilities of stopping ( !0 %&1( ) and pumping ( !0 (#)( ), and the decision-maker's behavioral consistency ( ; i.e., inverse temperature) which is estimated from the data."
+  },
+  {
+    "construct": "executive functioning",
+    "normalized_construct": null,
+    "measured_by": "neurocognitive tests of executive functioning",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "neuropsychological testing",
+    "statistic": "F = 2.97, p > 0.05",
+    "reliability": null,
+    "justification": "A principal components analysis (PCA) was performed on standardized scores from these five neurocognitive tests to derive a single executive functioning component."
+  },
+  {
+    "construct": "behavioral inhibition",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition/Activation System Scale (BIS/BAS)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "self-report",
+    "statistic": "F = 3.61, p < 0.05",
+    "reliability": null,
+    "justification": "In summary, participants completed self-reports (Behavioral Inhibition/Activation System Scale [BIS/BAS; Carver & White, 1994], Sensation Seeking Scale [SSS; Zuckerman et al., 1964]) and a battery of five neurocognitive tests of executive functioning (see Supplement 1.3)."
+  },
+  {
+    "construct": "behavioral activation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition/Activation System Scale (BIS/BAS)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "self-report",
+    "statistic": "F = 0.54, p = 0.587",
+    "reliability": null,
+    "justification": "In summary, participants completed self-reports (Behavioral Inhibition/Activation System Scale [BIS/BAS; Carver & White, 1994], Sensation Seeking Scale [SSS; Zuckerman et al., 1964]) and a battery of five neurocognitive tests of executive functioning (see Supplement 1.3)."
+  },
+  {
+    "construct": "sensation seeking",
+    "normalized_construct": null,
+    "measured_by": "Sensation Seeking Scale (SSS)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "self-report",
+    "statistic": "F = 6.82, p = 0.002",
+    "reliability": null,
+    "justification": "In summary, participants completed self-reports (Behavioral Inhibition/Activation System Scale [BIS/BAS; Carver & White, 1994], Sensation Seeking Scale [SSS; Zuckerman et al., 1964]) and a battery of five neurocognitive tests of executive functioning (see Supplement 1.3)."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Hamilton Depression Rating Scale (HAM-D)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "clinician ratings",
+    "statistic": "p = 0.455",
+    "reliability": null,
+    "justification": "BD met criteria for either bipolar disorder I, II, or not otherwise specified (NOS) according to the Structured Clinical Interview for DSM-IV-TR (First et al., 2002) (SCID-IV), and euthymic state was confirmed via clinician ratings (i.e., < 10 on the Hamilton Depression Rating Scale [HAM-D;Hamilton, 1960] and < 7 on the Young Mania Rating Scale [YMRS; Young et al., 1978])."
+  },
+  {
+    "construct": "manic symptoms",
+    "normalized_construct": null,
+    "measured_by": "Young Mania Rating Scale (YMRS)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "clinician ratings",
+    "statistic": "p = 0.149",
+    "reliability": null,
+    "justification": "BD met criteria for either bipolar disorder I, II, or not otherwise specified (NOS) according to the Structured Clinical Interview for DSM-IV-TR (First et al., 2002) (SCID-IV), and euthymic state was confirmed via clinician ratings (i.e., < 10 on the Hamilton Depression Rating Scale [HAM-D;Hamilton, 1960] and < 7 on the Young Mania Rating Scale [YMRS; Young et al., 1978])."
+  }
+]

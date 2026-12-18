@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "pedestrian crossing decisions",
+    "normalized_construct": null,
+    "measured_by": "road-crossing task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Task one was a road-crossing task. Participants were informed: \" If you decide to cross, please walk naturally as you would do in everyday life and stop before that wall. If you decide not to cross, just wait for the vehicle to pass\"."
+  },
+  {
+    "construct": "vehicle behaviour estimation",
+    "normalized_construct": null,
+    "measured_by": "vehicle behaviour estimation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Task two was a vehicle behaviour estimation task. Participants were required to estimate if the vehicle was giving way to them or keeping a constant speed and passing by them after watching a segment of the traffic scenario ( Fig. 1B2)."
+  },
+  {
+    "construct": "confidence in estimation",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second one was \"How confident are you in your previous answer? \". Participants could select their confidence level from a scale of 1 to 9, where 1 and 9 meant not confident at all and totally confident, respectively."
+  },
+  {
+    "construct": "stopping judgment",
+    "normalized_construct": null,
+    "measured_by": "questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first one was \"Was the vehicle stopping for you, or was it maintaining its speed and passing you? \". Participants could answer either \"stopping\" or \"passing\"."
+  }
+]

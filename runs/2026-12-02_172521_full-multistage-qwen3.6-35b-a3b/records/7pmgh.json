@@ -1,0 +1,252 @@
+[
+  {
+    "construct": "choice-induced preference change",
+    "normalized_construct": null,
+    "measured_by": "free-choice paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This phenomenon of choice-induced preference change (a variety of what has been termed coherence shift) has been studied for more than 60 years, exploiting the free-choice paradigm to demonstrate such preference change via the spreading of alternatives (SoA)."
+  },
+  {
+    "construct": "spreading of alternatives (SoA)",
+    "normalized_construct": null,
+    "measured_by": "initial value rating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the initial value rating task (for all three conditions), all stimuli were displayed on the screen, one at a time, in a sequence randomized across participants."
+  },
+  {
+    "construct": "spreading of alternatives (SoA)",
+    "normalized_construct": null,
+    "measured_by": "final value rating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants in all three conditions made final ratings of overall value, exactly as for the initial ratings, except that the stimuli were presented in distinct random orders."
+  },
+  {
+    "construct": "spreading of alternatives (SoA)",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the simultaneous value ratings obtained during the choice task in the Standard + Implicit and Implicit conditions to compute intermediate (i.e., at the time of choice) measures of dV (which we label dV*)."
+  },
+  {
+    "construct": "spreading of alternatives (SoA)",
+    "normalized_construct": null,
+    "measured_by": "standard choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included the standard choice task to serve as a baseline, as results under that condition have been reported many times before."
+  },
+  {
+    "construct": "spreading of alternatives (SoA)",
+    "normalized_construct": null,
+    "measured_by": "implicit choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The key experimental condition was thus the implicit choice task."
+  },
+  {
+    "construct": "spreading of alternatives (SoA)",
+    "normalized_construct": null,
+    "measured_by": "standard plus implicit choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included the standard plus implicit choice task to verify that including rating scales during the choice task does not interfere with the usual pattern of results with respect to the choices and the post-choice ratings."
+  },
+  {
+    "construct": "spreading of alternatives (SoA)",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Implicit Choice, participants responded by providing ratings for each individual item on independent slider scales before clicking \"enter\" to continue."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Apart from SoA, we also examine choice consistency (defined as a choice in favor of the option that was rated with a higher value), response time (RT; measured from the presentation of the choice options until response), and confidence (for each choice). These variables always relate to the choice phase of the experiment and are independent from any of the rating phases."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "standard choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, the mean consistency was 83%, 84%, and 84% in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "implicit choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, the mean consistency was 83%, 84%, and 84% in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "standard plus implicit choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, the mean consistency was 83%, 84%, and 84% in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Apart from SoA, we also examine choice consistency (defined as a choice in favor of the option that was rated with a higher value), response time (RT; measured from the presentation of the choice options until response), and confidence (for each choice). These variables always relate to the choice phase of the experiment and are independent from any of the rating phases."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "standard choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, the mean RT was 1.8 seconds, 5.4 seconds, and 5.4 seconds in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "implicit choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, the mean RT was 1.8 seconds, 5.4 seconds, and 5.4 seconds in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "standard plus implicit choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, the mean RT was 1.8 seconds, 5.4 seconds, and 5.4 seconds in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Apart from SoA, we also examine choice consistency (defined as a choice in favor of the option that was rated with a higher value), response time (RT; measured from the presentation of the choice options until response), and confidence (for each choice). These variables always relate to the choice phase of the experiment and are independent from any of the rating phases."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "standard choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, mean confidence was 74%, 77%, and 83% in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "implicit choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, mean confidence was 74%, 77%, and 83% in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "standard plus implicit choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across participants, mean confidence was 74%, 77%, and 83% in the Standard, Standard + Implicit, and Implicit conditions, respectively."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants then responded to the question, \"How sure are you about your choice?\" using a horizontal slider scale."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "initial value rating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this rating of overall value, participants responded to the question, \"Do you like this snack?\" using a horizontal slider scale."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "final value rating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants in all three conditions made final ratings of overall value, exactly as for the initial ratings, except that the stimuli were presented in distinct random orders."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "slider scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this rating of overall value, participants responded to the question, \"Do you like this snack?\" using a horizontal slider scale."
+  },
+  {
+    "construct": "choice difficulty",
+    "normalized_construct": null,
+    "measured_by": "initial value rating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We define difficulty according to the difference in initial value ratings between the options (dV1), where higher values of |dV1| imply lower choice difficulty."
+  }
+]

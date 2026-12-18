@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "perceived effectiveness in wrestling styles",
+    "normalized_construct": null,
+    "measured_by": "single-item questions",
+    "population": "professional wrestling fans from various social media outlets",
+    "setting": "online survey",
+    "statistic": "F(3.41, 337.89)=246.60, p<0.001, ηp²=0.714",
+    "reliability": null,
+    "justification": "I tasked participants with indicating the extent to which targets appeared good at five broad wrestling styles ostensibly known broadly by wrestling fans: brawler, technician, high-flyer, powerhouse, and showman."
+  },
+  {
+    "construct": "perceived effectiveness in promos",
+    "normalized_construct": null,
+    "measured_by": "single-item questions",
+    "population": "professional wrestling fans from various social media outlets",
+    "setting": "online survey",
+    "statistic": "ts>2.12, ps<0.017, ds>0.21",
+    "reliability": null,
+    "justification": "Additional single-item questions assessed perceptions of targets as good at promos and working (i.e., ability to perform the match; Herzog, 1999)."
+  },
+  {
+    "construct": "perceived effectiveness in working",
+    "normalized_construct": null,
+    "measured_by": "single-item questions",
+    "population": "professional wrestling fans from various social media outlets",
+    "setting": "online survey",
+    "statistic": "ts>2.12, ps<0.017, ds>0.21",
+    "reliability": null,
+    "justification": "Additional single-item questions assessed perceptions of targets as good at promos and working (i.e., ability to perform the match; Herzog, 1999)."
+  },
+  {
+    "construct": "worthiness of a push",
+    "normalized_construct": null,
+    "measured_by": "single-item questions",
+    "population": "professional wrestling fans from various social media outlets",
+    "setting": "online survey",
+    "statistic": "ts>2.12, ps<0.017, ds>0.21",
+    "reliability": null,
+    "justification": "Another item assessed how worthy of a push the targets were (i.e., being positioned as a star within a promotion)."
+  }
+]

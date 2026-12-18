@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "Anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Snaith-Hamilton Pleasure Scale (SHAPS)",
+    "population": "1,000 pre-screened participants (mean age = 38, SD = 11, 54% female)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess anhedonia, validated tools such as the Snaith-Hamilton Pleasure Scale (SHAPS) and the Dimensional Anhedonia Rating Scale (DARS) are commonly used."
+  },
+  {
+    "construct": "Anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Dimensional Anhedonia Rating Scale (DARS)",
+    "population": "1,000 pre-screened participants (mean age = 38, SD = 11, 54% female)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "DARS (Rizvi et al., 2016) is a more recent tool, designed to provide a more granular and domain-specific assessment of anhedonia, allowing for the evaluation of hedonic capacity across four distinct areas: social interaction, physical sensations, hobbies, and food/drink."
+  },
+  {
+    "construct": "Anxiety",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder Assessment (GAD-7)",
+    "population": "1,000 pre-screened participants (mean age = 38, SD = 11, 54% female)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to these anhedonia measures, participants completed the GAD-7, which measures anxiety, with cut-off points of 5, 10, and 15 corresponding to mild, moderate, and severe anxiety, respectively (Spitzer et al., 2006)."
+  },
+  {
+    "construct": "Depression",
+    "normalized_construct": null,
+    "measured_by": "Zung Self-Rating Depression Scale (ZUNG)",
+    "population": "1,000 pre-screened participants (mean age = 38, SD = 11, 54% female)",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ZUNG was used to assess depressive symptoms, with a score of ≥50 indicating clinically significant depression (Zung, 1965)."
+  },
+  {
+    "construct": "Reward learning rate",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "Arew: M = 0.48, SD = 0.18; M = 0.45, SD = 0.20, t = 1.19, p = 0.24",
+    "reliability": null,
+    "justification": "To investigate how anhedonia affects learning from rewards and punishments, we applied hierarchical Bayesian modelling to the data from the 3AB task, estimating individual learning rates and sensitivity to rewards and punishments."
+  },
+  {
+    "construct": "Punishment learning rate",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "Apun: M = 0.34, SD = 0.14; M = 0.36, SD = 0.16, t = -0.72, p = 0.48",
+    "reliability": null,
+    "justification": "To investigate how anhedonia affects learning from rewards and punishments, we applied hierarchical Bayesian modelling to the data from the 3AB task, estimating individual learning rates and sensitivity to rewards and punishments."
+  },
+  {
+    "construct": "Reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "R: M = 5.89, SD = 3.13; M = 5.53, SD = 3.45, t = 0.77, p = 0.44",
+    "reliability": null,
+    "justification": "To investigate how anhedonia affects learning from rewards and punishments, we applied hierarchical Bayesian modelling to the data from the 3AB task, estimating individual learning rates and sensitivity to rewards and punishments."
+  },
+  {
+    "construct": "Punishment sensitivity",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "P: M = 4.07, SD = 2.48; M = 3.90, SD = 3.02, t = 0.45, p = 0.65",
+    "reliability": null,
+    "justification": "To investigate how anhedonia affects learning from rewards and punishments, we applied hierarchical Bayesian modelling to the data from the 3AB task, estimating individual learning rates and sensitivity to rewards and punishments."
+  },
+  {
+    "construct": "Win-stay strategy",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "win-stay strategy, the anhedonic group (M = 84.64, SD = 19.70) and the non-anhedonic group (M = 80.26, SD = 25.59) showed no statistically significant difference, t = 1.38, p = 0.168",
+    "reliability": null,
+    "justification": "In addition to learning rates, we also examined decision-making strategies using the model-agnostic \"win-stay\" and \"lose-shift\" metrics."
+  },
+  {
+    "construct": "Lose-shift strategy",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": "lose-shift strategy, the anhedonic group (M = 70.97, SD = 18.65) and the non-anhedonic group (M = 69.31, SD = 21.99) did not differ significantly, t = 0.59, p = 0.559",
+    "reliability": null,
+    "justification": "In addition to learning rates, we also examined decision-making strategies using the model-agnostic \"win-stay\" and \"lose-shift\" metrics."
+  },
+  {
+    "construct": "Reaction times",
+    "normalized_construct": null,
+    "measured_by": "3-arm bandit (3AB) task",
+    "population": "111 anhedonic and 95 non-anhedonic individuals",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additional assessments of win-stay/lose-shift strategies and reaction times also showed no significant differences."
+  },
+  {
+    "construct": "Reward learning rate",
+    "normalized_construct": null,
+    "measured_by": "4-arm bandit (4AB) task",
+    "population": "111 participants (mean age = 40, SD = 12, 50% female)",
+    "setting": "validation study",
+    "statistic": "r = 0.49",
+    "reliability": null,
+    "justification": "Hierarchical Bayesian modelling was applied to both tasks to estimate key parameters related to learning rates and sensitivity to rewards and punishments."
+  },
+  {
+    "construct": "Punishment learning rate",
+    "normalized_construct": null,
+    "measured_by": "4-arm bandit (4AB) task",
+    "population": "111 participants (mean age = 40, SD = 12, 50% female)",
+    "setting": "validation study",
+    "statistic": "r = 0.46",
+    "reliability": null,
+    "justification": "Hierarchical Bayesian modelling was applied to both tasks to estimate key parameters related to learning rates and sensitivity to rewards and punishments."
+  },
+  {
+    "construct": "Reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "4-arm bandit (4AB) task",
+    "population": "111 participants (mean age = 40, SD = 12, 50% female)",
+    "setting": "validation study",
+    "statistic": "r = 0.52",
+    "reliability": null,
+    "justification": "Hierarchical Bayesian modelling was applied to both tasks to estimate key parameters related to learning rates and sensitivity to rewards and punishments."
+  },
+  {
+    "construct": "Punishment sensitivity",
+    "normalized_construct": null,
+    "measured_by": "4-arm bandit (4AB) task",
+    "population": "111 participants (mean age = 40, SD = 12, 50% female)",
+    "setting": "validation study",
+    "statistic": "r = 0.61",
+    "reliability": null,
+    "justification": "Hierarchical Bayesian modelling was applied to both tasks to estimate key parameters related to learning rates and sensitivity to rewards and punishments."
+  }
+]

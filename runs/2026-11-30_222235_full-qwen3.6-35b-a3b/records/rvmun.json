@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "digit span",
+    "population": "undergraduate students of Indiana University",
+    "setting": "computer-based tasks in the laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The digit span is a classic short-term memory task involving simple number recall (method similar to Woods et al., 2011)."
+  },
+  {
+    "construct": "Working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "visual array task",
+    "population": "undergraduate students of Indiana University",
+    "setting": "computer-based tasks in the laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The visual array task involves identifying rapid color changes in arrays of 4, 6, 8, or 10 colored squares (method similar to Cowan et al., 2006)."
+  },
+  {
+    "construct": "Working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "symmetry span",
+    "population": "undergraduate students of Indiana University",
+    "setting": "computer-based tasks in the laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Symmetry and operation span involve short-term retention of information (spatial positions of colored squares for symmetry span and letters for operation span) across intervals of distractor processing tasks (symmetry or arithmetic accuracy judgements respectively; Oswald et al., 2015)."
+  },
+  {
+    "construct": "Working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "operation span",
+    "population": "undergraduate students of Indiana University",
+    "setting": "computer-based tasks in the laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Symmetry and operation span involve short-term retention of information (spatial positions of colored squares for symmetry span and letters for operation span) across intervals of distractor processing tasks (symmetry or arithmetic accuracy judgements respectively; Oswald et al., 2015)."
+  }
+]

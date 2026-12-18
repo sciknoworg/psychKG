@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "math anxiety",
+    "normalized_construct": null,
+    "measured_by": "short Mathematics Anxiety Rating Scale (sMARS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's αs = .97 for both Studies 1 and 2",
+    "justification": "To measure math anxiety, we administered the short Mathematics Anxiety Rating Scale (sMARS; (Alexander & Martray, 1989)). Participants responded to questions about how anxious they would feel in different math-related situations (e.g., \"signing up for a math course\", \"studying for a math test\") on a 5-point Likert scale (1 = not at all, 2 = a little, 3 = a fair amount, 4 = much, 5 = very much)."
+  },
+  {
+    "construct": "reading anxiety",
+    "normalized_construct": null,
+    "measured_by": "short Reading Anxiety Rating Scale (sRARS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "αs = .97 for both studies",
+    "justification": "To isolate math-specific component of math anxiety, we also used an adaptation of the sMARS designed to measure anxiety about reading (e.g., \"signing up for an English course\" and \"studying for an English test\"), dubbed the short Reading Anxiety Rating Scale (sRARS; αs = .97 for both studies)."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "trait component of the State-Trait Anxiety Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "αs = .96 for both Studies 1 and 2",
+    "justification": "Trait anxiety was assessed using the trait component of the State-Trait Anxiety Inventory (Spielberger, 1983), in which participants rated how frequently they experienced feelings of anxiety and calmness (e.g., \"I feel nervous and restless\" and \"I make decisions easily\")."
+  },
+  {
+    "construct": "test anxiety",
+    "normalized_construct": null,
+    "measured_by": "Test Anxiety Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "αs = .96",
+    "justification": "Test anxiety was assessed using the Test Anxiety Inventory (Spielberger, 1980), in which participants rated how anxious they feel in 20 test-related situations.(e.g., \"during tests I feel very tense\" and \"I feel confident and relaxed while taking tests\")."
+  },
+  {
+    "construct": "social desirability",
+    "normalized_construct": null,
+    "measured_by": "Marlowe-Crowne social desirability scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .89 for Study 1 and α = .88 for Study 2",
+    "justification": "Social desirability was measured using the Marlowe-Crowne social desirability scale ( (Crowne & Marlowe, 1960); α = .89 for Study 1 and α = .88 for Study 2) to check the underreporting of anxiety (Weinberger, Schwartz, & Davidson, 1979)."
+  },
+  {
+    "construct": "math effort avoidance",
+    "normalized_construct": null,
+    "measured_by": "choose-and-solve task (CAST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "test-retest correlations in all math/word ADL and HCP [.56, .78], all ps < .001",
+    "justification": "To test our hypothesis, we measured individuals' effort avoidance in math and non-math contexts by using a novel effort-based decision-making task, in which cognitive, effort-based costs for solving math and word spelling problems were pitted against monetary benefits."
+  }
+]

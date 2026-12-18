@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Habitual distancing",
+    "normalized_construct": null,
+    "measured_by": "Temporal Distancing Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.88",
+    "justification": "Individuals' general tendency to engage in distancing to regulate negative emotions was measured using the single-factor Temporal Distancing Questionnaire, developed by Bruehlman-Senecal et al. (2016)."
+  },
+  {
+    "construct": "Dispositional fear",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.97",
+    "justification": "Dispositional fear was measured using the Penn State Worry Questionnaire (PSWQ; Meyer et al., 1990)."
+  },
+  {
+    "construct": "Dispositional anger",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anger Expression Inventory (STAXI-II)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.90",
+    "justification": "We measured trait anger using the State-Trait Anger Expression Inventory (STAXI-II; Spielberger, 1999)."
+  },
+  {
+    "construct": "Dispositional fear",
+    "normalized_construct": null,
+    "measured_by": "Fear Survey Schedule-II",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.86",
+    "justification": "Trait fear was measured using the Fear Survey Schedule-II (Geer, 1965;Bernstein and Allen, 1969)."
+  },
+  {
+    "construct": "Dispositional anger",
+    "normalized_construct": null,
+    "measured_by": "Lerner and Keltner's (2001) 10-item anger scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two complementary measures of trait anger: the State-Trait Anger Expression Inventory (STAXI-II; Spielberger, 1999) and Lerner and Keltner's (2001) 10-item anger scale."
+  },
+  {
+    "construct": "Risk preference",
+    "normalized_construct": null,
+    "measured_by": "Unusual Disease Problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with three different framing problems that were modeled on the classic Unusual Disease Problem (Kahneman and Tversky, 1979) 2 : The Cancer Problem (Fagley and Miller, 1987), Plant Problem (Bazerman, 1984), and the Shareholding Problem (Teigen and Nikolaisen, 2009)."
+  },
+  {
+    "construct": "Risk preference",
+    "normalized_construct": null,
+    "measured_by": "The Cancer Problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with three different framing problems that were modeled on the classic Unusual Disease Problem (Kahneman and Tversky, 1979) 2 : The Cancer Problem (Fagley and Miller, 1987), Plant Problem (Bazerman, 1984), and the Shareholding Problem (Teigen and Nikolaisen, 2009)."
+  },
+  {
+    "construct": "Risk preference",
+    "normalized_construct": null,
+    "measured_by": "Plant Problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with three different framing problems that were modeled on the classic Unusual Disease Problem (Kahneman and Tversky, 1979) 2 : The Cancer Problem (Fagley and Miller, 1987), Plant Problem (Bazerman, 1984), and the Shareholding Problem (Teigen and Nikolaisen, 2009)."
+  },
+  {
+    "construct": "Risk preference",
+    "normalized_construct": null,
+    "measured_by": "Shareholding Problem",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with three different framing problems that were modeled on the classic Unusual Disease Problem (Kahneman and Tversky, 1979) 2 : The Cancer Problem (Fagley and Miller, 1987), Plant Problem (Bazerman, 1984), and the Shareholding Problem (Teigen and Nikolaisen, 2009)."
+  },
+  {
+    "construct": "Optimistic risk estimation",
+    "normalized_construct": null,
+    "measured_by": "optimistic risk estimation scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = 0.56",
+    "justification": "Risk estimation was measured with an adapted version of Lerner's shortened optimistic risk estimation scale (Lerner and Keltner, 2001;Winterich et al., 2010)."
+  }
+]

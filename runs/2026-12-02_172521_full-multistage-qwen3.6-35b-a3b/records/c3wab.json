@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "trait greed",
+    "normalized_construct": null,
+    "measured_by": "GR€€D scale",
+    "population": "105 subjects (54 males, 51 females)",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first part, demographic data (age, gender, monthly income and highest education) trait greed (\"the GR€€D scale\", Mussel & Hewig, 2016) and trait anxiety (\"State-Trait-anxiety inventory\", STAI, trait part Laux et al., 1981;Spielberger & Gorsuch, 1970;Spielberger, 1989). was used."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait-anxiety inventory (STAI)",
+    "population": "105 subjects (54 males, 51 females)",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first part, demographic data (age, gender, monthly income and highest education) trait greed (\"the GR€€D scale\", Mussel & Hewig, 2016) and trait anxiety (\"State-Trait-anxiety inventory\", STAI, trait part Laux et al., 1981;Spielberger & Gorsuch, 1970;Spielberger, 1989). was used."
+  },
+  {
+    "construct": "anger",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anger Expression Inventory (STAXI)",
+    "population": "105 subjects (54 males, 51 females)",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an additional control trait anger (\"State-Trait Anger Expression Inventory\", STAXI trait part, Schwenkmezger & Hodapp, 1991) was assessed."
+  },
+  {
+    "construct": "risky decision behavior",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "105 subjects (54 males, 51 females)",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Balloon Analogue Risk Task is a computer-based measure of risk behavior developed by Lejuez et al. (2002)."
+  }
+]

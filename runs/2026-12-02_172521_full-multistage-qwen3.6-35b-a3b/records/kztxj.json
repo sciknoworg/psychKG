@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "learning trap formation",
+    "normalized_construct": null,
+    "measured_by": "virtual beekeepers paradigm",
+    "population": "online participants via Amazon Mechanical Turk and Prolific",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study examined the impact of summative feedback on learning trap formation in a paradigm similar to that used by Rich and Gureckis (2018)."
+  },
+  {
+    "construct": "categorization rule use",
+    "normalized_construct": null,
+    "measured_by": "test phase",
+    "population": "online participants via Amazon Mechanical Turk and Prolific",
+    "setting": "online web browser",
+    "statistic": "odds ratio = 3.600, p = .004",
+    "reliability": null,
+    "justification": "The key outcome measure was the type of categorization rule that participants used to guide approach/avoid decisions during learning and test blocks."
+  },
+  {
+    "construct": "explicit beliefs about feature dimensions",
+    "normalized_construct": null,
+    "measured_by": "test phase",
+    "population": "online participants via Amazon Mechanical Turk and Prolific",
+    "setting": "online web browser",
+    "statistic": "χ 2 (6, N = 276) = 14.282, p = .027",
+    "reliability": null,
+    "justification": "Participants' explicit beliefs about which dimensions predicted category membership were assessed at the end of the test phase. Text descriptions corresponding to the four stimulus feature dimensions (\"wings\", \"legs\", \"body\", \"antennae\") were presented in random order and participants checked boxes to indicate the dimensions that they believed were most relevant to bee classification."
+  }
+]

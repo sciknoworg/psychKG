@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "continuous orientation judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then illustrate the advantages of the implementation by revisiting data from a continuous orientation judgment task. We develop a graphical model for the analysis that is based on the CDDM, but extends it with hierarchical and latent-mixture structures. We then demonstrate how these extensions are used to accommodate the design of the experiment and to implement psychological assumptions about individual differences, the difficulty of different stimulus conditions, and the impact of cues on decision making."
+  }
+]

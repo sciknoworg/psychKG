@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "truth ratings",
+    "normalized_construct": null,
+    "measured_by": "true-or-false quiz",
+    "population": "participants recruited through CloudResearch",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the testing phase for all participants consisted of a true-or-false quiz, where participants were asked to rate their confidence that each statement was true or false. These ratings were made on a 6-point scale from \"Definitely False\" to \"Definitely True\"."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "expanded 7 question version of the Cognitive Reflection Task (CRT)",
+    "population": "participants recruited through CloudResearch",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After their initial exposure to the statements, participants provided basic demographic information and were then presented with the expanded 7 question version of the Cognitive Reflection Task (CRT, Frederick, 2005;Toplak, West, & Stanovich, 2014)."
+  }
+]

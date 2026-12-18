@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ)-9",
+    "population": "adults (≥18 years) at Rochester Center for Behavioral Medicine",
+    "setting": "pre-visit survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pre-visit surveys screened for depression, anxiety, and ADHD using the Patient Health Questionnaire (PHQ)-9, [15] Generalized Anxiety Disorder (GAD) scale-2, [16] and the ADHD Symptom and Side Effect Tracking Scale (ASSET), respectively. [17] The PHQ-9 is a nineitem self-report tool used to screen for depression by indicating symptom severity, with responses scored from 0 (\"not at all\") to 3 (\"nearly every day\") with a maximum total score of 27."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder (GAD) scale-2",
+    "population": "adults (≥18 years) at Rochester Center for Behavioral Medicine",
+    "setting": "pre-visit survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The GAD-2 is a shortened version of the GAD-7, a seven-item scale for screening GAD, using two core anxiety questions rated from 0 (\"not at all\") to 3 (\"nearly every day\"). It has demonstrated validity and reliability, with a cutoff score of 3 or higher indicating likely anxiety. [19]"
+  },
+  {
+    "construct": "ADHD symptoms",
+    "normalized_construct": null,
+    "measured_by": "ADHD Symptom and Side Effect Tracking Scale (ASSET)",
+    "population": "adults (≥18 years) at Rochester Center for Behavioral Medicine",
+    "setting": "pre-visit survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ASSET is a 10-item self-report tool for assessing ADHD symptom severity with a companion list of assorted side effects."
+  },
+  {
+    "construct": "illness severity",
+    "normalized_construct": null,
+    "measured_by": "Clinical Global Impressions-Severity (CGI-S) scale",
+    "population": "adults (≥18 years) at Rochester Center for Behavioral Medicine",
+    "setting": "clinician assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, clinicians completed the Clinical Global Impressions-Severity (CGI-S) scale for patients at each visit to determine whether quantitative measurements taken during treatment visits reflect changes in treatment response for the patients. [14] The CGI, which includes three components assessing Severity of Illness (CGI-S), Global Improvement (CGI-I), and Efficacy Index, was developed by the National Institute of Mental Health and has since become a standard tool in clinical practice. The CGI-S, used in the current study, rates illness severity on a 7-point scale from 1 (\"normal\") to 7 (\"extremely ill\")."
+  }
+]

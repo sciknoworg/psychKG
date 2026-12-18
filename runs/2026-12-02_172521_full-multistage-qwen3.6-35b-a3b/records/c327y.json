@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "violations of stochastic dominance",
+    "normalized_construct": null,
+    "measured_by": "choice tasks",
+    "population": null,
+    "setting": null,
+    "statistic": "68% of participants violated dominance in the G- vs. G+ choice",
+    "reliability": null,
+    "justification": "The proportion of participants violating stochastic dominance is displayed in Figure 3, along with 95% confidence intervals."
+  },
+  {
+    "construct": "coalescing equivalence",
+    "normalized_construct": null,
+    "measured_by": "choice tasks",
+    "population": null,
+    "setting": null,
+    "statistic": "26.8% of these shifted to indifference after training",
+    "reliability": null,
+    "justification": "The experiment aimed first to determine whether these violations were due to failures in outcome monotonicity or coalescing equivalence, and second, to assess whether the training effectively reduced dominance violations."
+  },
+  {
+    "construct": "outcome monotonicity",
+    "normalized_construct": null,
+    "measured_by": "choice tasks",
+    "population": null,
+    "setting": null,
+    "statistic": "low rates of violations in the GS- vs. GS+ choice",
+    "reliability": null,
+    "justification": "The experiment aimed first to determine whether these violations were due to failures in outcome monotonicity or coalescing equivalence, and second, to assess whether the training effectively reduced dominance violations."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "choice tasks",
+    "population": null,
+    "setting": null,
+    "statistic": "402 participants changed their responses after the intervention",
+    "reliability": null,
+    "justification": "The experiment involved three choices (as shown in Table 1)."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "questionnaire items",
+    "population": null,
+    "setting": null,
+    "statistic": "77.2% to 61.3%",
+    "reliability": null,
+    "justification": "Condition 3 expanded on Condition 2 by introducing options to express indifference. Participants answered the same two questions as in Condition 2, with additional response options: \"I am indifferent\" for the preference question, and \"They are both equally likely to yield a better outcome\" for the likelihood question."
+  },
+  {
+    "construct": "likelihood of better outcome",
+    "normalized_construct": null,
+    "measured_by": "questionnaire items",
+    "population": null,
+    "setting": null,
+    "statistic": "correct responses dropping from 51.1% to 38.9% post-training",
+    "reliability": null,
+    "justification": "Condition 3 expanded on Condition 2 by introducing options to express indifference. Participants answered the same two questions as in Condition 2, with additional response options: \"I am indifferent\" for the preference question, and \"They are both equally likely to yield a better outcome\" for the likelihood question."
+  }
+]

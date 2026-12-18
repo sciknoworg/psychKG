@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "social self",
+    "normalized_construct": null,
+    "measured_by": "shape-label matching task",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "Cohen's d = .28",
+    "reliability": null,
+    "justification": "Using a shape-label matching task in a redundancy gain paradigm, we showed that mentally representing the self in a social, temporal, or spatial dimension is systematically structured in such a way that the social identity carries the temporal identity which carries the spatial identity within the mental construct of the self as a whole."
+  },
+  {
+    "construct": "temporal self",
+    "normalized_construct": null,
+    "measured_by": "shape-label matching task",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "Cohen's d = .25",
+    "reliability": null,
+    "justification": "Using a shape-label matching task in a redundancy gain paradigm, we showed that mentally representing the self in a social, temporal, or spatial dimension is systematically structured in such a way that the social identity carries the temporal identity which carries the spatial identity within the mental construct of the self as a whole."
+  },
+  {
+    "construct": "spatial self",
+    "normalized_construct": null,
+    "measured_by": "shape-label matching task",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "Cohen's d = .30",
+    "reliability": null,
+    "justification": "Using a shape-label matching task in a redundancy gain paradigm, we showed that mentally representing the self in a social, temporal, or spatial dimension is systematically structured in such a way that the social identity carries the temporal identity which carries the spatial identity within the mental construct of the self as a whole."
+  }
+]

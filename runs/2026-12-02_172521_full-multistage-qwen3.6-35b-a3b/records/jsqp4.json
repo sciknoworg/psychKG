@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "memory bias",
+    "normalized_construct": null,
+    "measured_by": "remember-and-decide task",
+    "population": "University of Basel participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "Images Experiment, gains: M = 0.27, SD = 0.07, 90% HDI = [0.16,0.39], losses: M = -0.07, SD = 0.07, 90% HDI:[-0.18,0.04]",
+    "reliability": null,
+    "justification": "Ultimately, the memory bias is quantified by the strength of preference for remembered over forgotten options."
+  },
+  {
+    "construct": "risk attitude",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "University of Basel participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "r images risk (34)=-0.13, p=0.45, r money risk (34)=-0.15, p=0.39",
+    "reliability": null,
+    "justification": "We found that neither the ambiguity nor the risk attitudes as measured by the gambles task were related to the memory bias (effect of ambiguity: p = .58; effect of risk: p = .95)."
+  },
+  {
+    "construct": "ambiguity attitude",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "University of Basel participants",
+    "setting": "computer-based laboratory task",
+    "statistic": "r images ambiguity (34)=-0.05, p=0.75, r money ambiguity (34)=0.24, p=0.16",
+    "reliability": null,
+    "justification": "We found that neither the ambiguity nor the risk attitudes as measured by the gambles task were related to the memory bias (effect of ambiguity: p = .58; effect of risk: p = .95)."
+  },
+  {
+    "construct": "memory confidence",
+    "normalized_construct": null,
+    "measured_by": "estimate-your-memory task",
+    "population": "University of Basel participants",
+    "setting": "computer-based laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, they performed the estimate-your-memory task, in which they indicated how well they remembered each possible item from the remember-and-decide task of session 1 (similar to Mechera-Ostrovsky and Gluth, 2018)."
+  }
+]

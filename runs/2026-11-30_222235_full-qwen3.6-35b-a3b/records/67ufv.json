@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": "subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both experiments featured 3-choice tasks (choosing between red, green, and blue) and subjects provided confidence on a 4-point scale after each response."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "dot numerosity task",
+    "population": "subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted two experiments in which subjects completed a dot numerosity task where they judged the dominant color in a cloud of dots with different colors ( Figure 1A)."
+  }
+]

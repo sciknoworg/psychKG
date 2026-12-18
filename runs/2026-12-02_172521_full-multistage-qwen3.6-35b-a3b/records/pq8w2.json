@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "computational modeling framework",
+    "population": "participants aged 14-22 years",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a computational modeling framework to derive risk tolerance and ambiguity aversion for each participant."
+  },
+  {
+    "construct": "ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "computational modeling framework",
+    "population": "participants aged 14-22 years",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a computational modeling framework to derive risk tolerance and ambiguity aversion for each participant."
+  },
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "power utility function",
+    "population": "participants aged 14-22 years",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a well-established power utility function to model the expected utility of each option (Blankenstein et al., 2016;Gilbo and Schmeidler, 1989;Levy et al., 2010;Tymula et al., 2012). In this utility function, both the risk and the ambiguity of the options are considered, resulting in separate parameter estimates for risk tolerance and ambiguity aversion."
+  },
+  {
+    "construct": "ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "power utility function",
+    "population": "participants aged 14-22 years",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a well-established power utility function to model the expected utility of each option (Blankenstein et al., 2016;Gilbo and Schmeidler, 1989;Levy et al., 2010;Tymula et al., 2012). In this utility function, both the risk and the ambiguity of the options are considered, resulting in separate parameter estimates for risk tolerance and ambiguity aversion."
+  }
+]

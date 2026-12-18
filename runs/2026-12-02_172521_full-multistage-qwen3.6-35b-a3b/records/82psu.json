@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "unit-decade compatibility effect",
+    "normalized_construct": null,
+    "measured_by": "two-digit number comparison task",
+    "population": "48 students from Loughborough University (43 females, mean age = 23.2 years, age range 18 to 29 years)",
+    "setting": "single session",
+    "statistic": "t(47) = 8.38, p < 0.001, Cohen's d = 1.21",
+    "reliability": null,
+    "justification": "In the two-digit number comparison task, participants were instructed to correctly identify the larger number as quickly as possible. There were two trial types imposed: compatible trials, where both the decades and units digit were greater than the comparison standard, and incompatible, where one digit was greater and the other was less than the comparison standard. The known consequence of introducing incompatible trials is a slowdown in the reaction time of individuals, a phenomenon known as the unit-decade compatibility effect."
+  },
+  {
+    "construct": "analytic processes",
+    "normalized_construct": null,
+    "measured_by": "ex-Gaussian model",
+    "population": "48 students from Loughborough University (43 females, mean age = 23.2 years, age range 18 to 29 years)",
+    "setting": null,
+    "statistic": "t(47) = 0.99, p = 0.163",
+    "reliability": null,
+    "justification": "The ex-Gaussian model decomposes a given distribution into two components: a Gaussian component with mean μ and an exponential tail component with mean . The normal mean has been previously discussed in the literature as a parameter representing nonanalytic processes, whereas the exponential component mean has been discussed as a parameter representing analytic processes."
+  },
+  {
+    "construct": "nonanalytic processes",
+    "normalized_construct": null,
+    "measured_by": "ex-Gaussian model",
+    "population": "48 students from Loughborough University (43 females, mean age = 23.2 years, age range 18 to 29 years)",
+    "setting": null,
+    "statistic": "t(47) = 2.53, p = 0.007",
+    "reliability": null,
+    "justification": "The ex-Gaussian model decomposes a given distribution into two components: a Gaussian component with mean μ and an exponential tail component with mean . The normal mean has been previously discussed in the literature as a parameter representing nonanalytic processes, whereas the exponential component mean has been discussed as a parameter representing analytic processes."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants (22 female, M age = 28.3, SD age = 7.5)",
+    "setting": "online via Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess how participants explored in the task's different contexts, we sought to predict exploration with a mixed effects model, using the same predictors as the transfer learning model, and random intercepts and slopes for the effect of round. We operationalized relative exploration through the Shannon entropy of the distribution over participants' choices over the two-dimensional feature space in each context."
+  },
+  {
+    "construct": "transfer learning",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants (22 female, M age = 28.3, SD age = 7.5)",
+    "setting": "online via Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test for transfer learning, we analysed the reward obtained on the first trial of each context. Compositional generalization is indicated by a higher reward for the first encounter with a compositional context than for the first encounter with the constituting simple contexts."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants (22 female, M age = 28.3, SD age = 7.5)",
+    "setting": "online via Prolific",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We implemented this bandit task in a game where participants had to sequentially choose which dish (arm) to offer to alien customers in order to maximise the customers' payment (reward)."
+  }
+]

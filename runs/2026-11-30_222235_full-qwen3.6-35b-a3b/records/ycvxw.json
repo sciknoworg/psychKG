@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "value of physical effort",
+    "normalized_construct": null,
+    "measured_by": "VoPE scale",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": "M = 4.28 ± 1.67",
+    "reliability": "McDonald's omega = .92",
+    "justification": "The value of physical effort was measured with the VoPE scale 21 . The VoPE scale consists of 4 items (sample item: \"I greatly enjoy sports activities that require physical effort.\") which have to be answered from 1 = Strongly disagree to 7 = Strongly agree. Scale reliability was excellent, McDonald's omega = .92."
+  },
+  {
+    "construct": "value of cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "NfC scale",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": "M = 4.64 ± 1.38",
+    "reliability": "McDonald's omega = .96",
+    "justification": "The value of cognitive effort was measured with the NfC scale 20,36 . The NfC scale consists of 18 items (sample item: \"I find satisfaction in deliberating hard and for long a Please note, that in the questionnaire we asked for gender but provided the answering options female/male/other/prefer not to say. hours\") which were answered on the same scale as the VoPE. Scale reliability was excellent, McDonald's omega = .96."
+  },
+  {
+    "construct": "boredom in mathematics and sports",
+    "normalized_construct": null,
+    "measured_by": "self-report scale",
+    "population": "pupils from a school in southern Germany",
+    "setting": "paper-and-pencil survey during class",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, pupils reported how boring they found mathematics and sports on a scale from 1 = does not apply to 5 = does fully apply."
+  }
+]

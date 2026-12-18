@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "trade-off between self-interest and other-interest",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": "human participants from 12 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consequently, the dictator game serves as a measure of the trade-off between self-interest (keeping all the money for the self) and other-interest (giving away some or all of the money to the other)."
+  },
+  {
+    "construct": "self-interest",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": "human participants from 12 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consequently, the dictator game serves as a measure of the trade-off between self-interest (keeping all the money for the self) and other-interest (giving away some or all of the money to the other)."
+  },
+  {
+    "construct": "interest of others",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": "human participants from 12 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consequently, the dictator game serves as a measure of the trade-off between self-interest (keeping all the money for the self) and other-interest (giving away some or all of the money to the other)."
+  },
+  {
+    "construct": "altruism",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": "human participants from 12 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We find that only GPT-4 (not Bard nor Bing) correctly captures qualitative behavioral patterns, identifying three major classes of behavior: self-interested, inequity-averse, and fully altruistic."
+  },
+  {
+    "construct": "inequity-aversion",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": "human participants from 12 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We find that only GPT-4 (not Bard nor Bing) correctly captures qualitative behavioral patterns, identifying three major classes of behavior: self-interested, inequity-averse, and fully altruistic."
+  },
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": "human participants from 12 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The disparity is evident in Figure 1, which shows that GPT-4 overestimates the level of prosociality in the majority of studies (74 out of 94)."
+  }
+]

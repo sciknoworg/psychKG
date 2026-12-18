@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "guilt estimate",
+    "normalized_construct": null,
+    "measured_by": "scale from 10 to 100% (with increments of 10)",
+    "population": "undergraduate law students",
+    "setting": "during lectures",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading the case file and the results of the three additional investigations, participants were asked to rate on a scale from 10 to 100% (with increments of 10) the likelihood of the suspect's guilt."
+  },
+  {
+    "construct": "conviction decision",
+    "normalized_construct": null,
+    "measured_by": "yes/no indication",
+    "population": "undergraduate law students",
+    "setting": "during lectures",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants had to indicate whether or not they would convict the suspect (yes/no)."
+  }
+]

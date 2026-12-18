@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "thoughts of God",
+    "normalized_construct": null,
+    "measured_by": "manipulation check",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants completed a manipulation check that assessed the extent to which they thought about God during the study (1 = not at all, 5 = a great deal)."
+  },
+  {
+    "construct": "preference for human vs. algorithm recommendations",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were then presented with the same set of 24 tasks from the original study and asked to, \"Please use the sliders to indicate how likely you are to follow the recommendation a computer algorithm (which is specialized in each of the tasks below) over the recommendation of an equally effective human counterpart to perform the task.\""
+  },
+  {
+    "construct": "strength of belief in God",
+    "normalized_construct": null,
+    "measured_by": "self-report item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants reported gender, age, race/ethnicity, strength of belief in god (0 = not at all believe, 100 = strongly believe), and their religious affiliation."
+  },
+  {
+    "construct": "small self",
+    "normalized_construct": null,
+    "measured_by": "Small Self measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .79",
+    "justification": "Participants completed a measure of small self using responses to the following items: \"Right now, I feel small,\" \"I feel the presence of something greater than me,\" \"I feel like I am in the presence of something grand,\" and \"I feel part of some greater entity\" (α = .79)."
+  },
+  {
+    "construct": "human imperfection",
+    "normalized_construct": null,
+    "measured_by": "Human Imperfection measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "Participants completed a measure of human imperfection using responses to the following items: \"We are all imperfect in many ways,\" \"All people have flaws,\" \"There is no perfect person,\" and \"We all make mistakes\" (α = .92)."
+  },
+  {
+    "construct": "state authenticity",
+    "normalized_construct": null,
+    "measured_by": "State Authenticity measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .82",
+    "justification": "We also added an exploratory measure of state authenticity. To measure state authenticity, we used a set of face-valid items as in prior research. Specifically, participants responded to the following prompt, \"Right now, I feel…\" with the following three items: \"authentic,\" \"like myself,\" and \"fake\"* (* = reverse-coded; α = .82)"
+  },
+  {
+    "construct": "religiosity",
+    "normalized_construct": null,
+    "measured_by": "self-report item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to this measure, we also added a measure of religiosity using responses to the following item, \"Overall, how religious do you consider yourself to be?\" Participants responded on a 7-point scale where 1 = Not religious at all and 5 = Extremely religious."
+  },
+  {
+    "construct": "preference for robo-advisor",
+    "normalized_construct": null,
+    "measured_by": "forced choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants answered the question: \"Which mutual fund would you invest in?\" Omega (recommended by robo-advisor) or Kappa (recommended by human advisor)."
+  },
+  {
+    "construct": "preference for algorithm recommendation",
+    "normalized_construct": null,
+    "measured_by": "forced choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were told to \"select the song that you think you will like more.\""
+  },
+  {
+    "construct": "song liking",
+    "normalized_construct": null,
+    "measured_by": "self-report item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subsequently, they were given the opportunity to listen to each song and rate how much they \"like this song\" and \"would be willing to explore similar songs\" on a 1 to 7 Likert scale ranging from \"strongly disagree\" to \"strongly agree.\""
+  },
+  {
+    "construct": "feelings of smallness",
+    "normalized_construct": null,
+    "measured_by": "self-report item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the writing task, participants completed a battery of measures designed to assess (1) feelings of smallness (e.g., \"Right now, I feel small\"), (2) beliefs about human fallibility (e.g., \"All people have flaws\"), (3) their current feelings, assessed by asking them to rate the extent to which they were feeling 20 different emotions (e.g., \"Interested\", \"Upset\"), and (4) their beliefs about the extent to which the world is deterministic (e.g., \"The future has already been determined by fate\")."
+  },
+  {
+    "construct": "beliefs about human fallibility",
+    "normalized_construct": null,
+    "measured_by": "self-report item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the writing task, participants completed a battery of measures designed to assess (1) feelings of smallness (e.g., \"Right now, I feel small\"), (2) beliefs about human fallibility (e.g., \"All people have flaws\"), (3) their current feelings, assessed by asking them to rate the extent to which they were feeling 20 different emotions (e.g., \"Interested\", \"Upset\"), and (4) their beliefs about the extent to which the world is deterministic (e.g., \"The future has already been determined by fate\")."
+  },
+  {
+    "construct": "current feelings",
+    "normalized_construct": null,
+    "measured_by": "20-item emotion scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the writing task, participants completed a battery of measures designed to assess (1) feelings of smallness (e.g., \"Right now, I feel small\"), (2) beliefs about human fallibility (e.g., \"All people have flaws\"), (3) their current feelings, assessed by asking them to rate the extent to which they were feeling 20 different emotions (e.g., \"Interested\", \"Upset\"), and (4) their beliefs about the extent to which the world is deterministic (e.g., \"The future has already been determined by fate\")."
+  },
+  {
+    "construct": "beliefs about determinism",
+    "normalized_construct": null,
+    "measured_by": "self-report item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the writing task, participants completed a battery of measures designed to assess (1) feelings of smallness (e.g., \"Right now, I feel small\"), (2) beliefs about human fallibility (e.g., \"All people have flaws\"), (3) their current feelings, assessed by asking them to rate the extent to which they were feeling 20 different emotions (e.g., \"Interested\", \"Upset\"), and (4) their beliefs about the extent to which the world is deterministic (e.g., \"The future has already been determined by fate\")."
+  },
+  {
+    "construct": "dental risk perceptions",
+    "normalized_construct": null,
+    "measured_by": "3-item scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then answered three questions designed to assess what the authors referred to as \"dental risk\". Specifically, they indicated their level of agreement with three statements (1 = Strongly disagree, 7 = Strongly agree): (1) It is likely that will be negative health consequences in this situation 7 , (2) If there are negative health consequences, these consequences will be significant, and (3) If I lose my health by choosing the wrong treatment, I will be able to cope with it very well."
+  },
+  {
+    "construct": "treatment preference",
+    "normalized_construct": null,
+    "measured_by": "forced choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They then indicated their preference by choosing between the two procedures."
+  },
+  {
+    "construct": "article believability",
+    "normalized_construct": null,
+    "measured_by": "4-item scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the next page, the participants were asked to indicate their extent of agreement with four statements about the article presented at the beginning of the survey, on a scale ranging from 1 = \"Strongly disagree\" to 7 = \"Strongly agree\". Those statements were: (1) The information in the article was believable; (2) I enjoyed reading the article; (3) The article was a good fit for the tech magazine or blog; and, (4) After reading the article, it is uncertain to me how AI systems make decisions."
+  },
+  {
+    "construct": "perception of AI as God-like",
+    "normalized_construct": null,
+    "measured_by": "self-report item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the first they were asked, \"To what extent do AI systems remind you of God or a higher power in how they work?\" (1 = \"Not at all\", 7 = \"To a very great extent\")."
+  },
+  {
+    "construct": "investment preference",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then asked to \"Please indicate below your relative preference of investment in the two funds,\" on a slider scale ranging from 0 to 100."
+  }
+]

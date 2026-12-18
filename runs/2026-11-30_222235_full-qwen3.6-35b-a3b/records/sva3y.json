@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "implicit gender attitudes",
+    "normalized_construct": null,
+    "measured_by": "Gender-Career IAT",
+    "population": "201 prosecutors from across the United States",
+    "setting": "online through the Project Implicit platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Gender-Career IAT (herein referred to as the \"gender IAT\") measures the extent to which an individual associates females with family and males with career."
+  },
+  {
+    "construct": "implicit attitudes regarding lesbian, gay, bisexual, and queer individuals",
+    "normalized_construct": null,
+    "measured_by": "Sexuality IAT",
+    "population": "201 prosecutors from across the United States",
+    "setting": "online through the Project Implicit platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Sexuality IAT (herein referred to as the \"LGBQ IAT\") measures the extent to which an individual associates valenced words with LGBQ symbols and \"straight\" symbols."
+  },
+  {
+    "construct": "prosecutorial decision making",
+    "normalized_construct": null,
+    "measured_by": "Case Appraisal Form",
+    "population": "201 prosecutors from across the United States",
+    "setting": "online through the Project Implicit platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A case appraisal form assessed dependent variables. Specifically, participants responded to a series of questions to ascertain their approach to case processing."
+  }
+]

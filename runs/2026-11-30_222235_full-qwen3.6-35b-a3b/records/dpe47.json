@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "subjective mental workload",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index (NASA-TLX)",
+    "population": "37 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The NASA Task Load Index (NASA-TLX) was used to measure subjective mental workload (Hart & Staveland, 1988) and consisted of 6 subscales; mental, physical, and temporal demands, as well as frustration, effort and performance."
+  }
+]

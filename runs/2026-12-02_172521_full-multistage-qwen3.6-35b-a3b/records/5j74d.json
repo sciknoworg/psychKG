@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "sampling rate",
+    "normalized_construct": null,
+    "measured_by": "optimal stopping task",
+    "population": "390 participants recruited via Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The key dependent variable of interest for all three of our studies is the number of samples before choice (i.e., the position of the chosen price in the sequence)."
+  },
+  {
+    "construct": "sampling biases",
+    "normalized_construct": null,
+    "measured_by": "optimal stopping task",
+    "population": "390 participants recruited via Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The current paper addresses this question by investigating various methodological task features that may affect sampling biases in three separate studies."
+  },
+  {
+    "construct": "attractiveness",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "390 participants recruited via Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated each price on its attractiveness using a slider scale from very unattractive (1) to very attractive (100)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": "390 participants recruited via Prolific",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim of the rating phase was not only to obtain participants' subjective values for each of the prices, but also to familiarise them with the distribution of prices from which options in phase two are sampled."
+  }
+]

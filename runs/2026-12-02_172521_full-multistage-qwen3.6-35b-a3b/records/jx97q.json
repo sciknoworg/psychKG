@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "objective comprehension",
+    "normalized_construct": null,
+    "measured_by": "objective comprehension test",
+    "population": "census-matched UK residents",
+    "setting": "online survey experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure knowledge (recall memory), they will see instructions and complete the objective comprehension test without any summary information (no message)."
+  },
+  {
+    "construct": "treatment decision",
+    "normalized_construct": null,
+    "measured_by": "decision measure",
+    "population": "census-matched UK residents",
+    "setting": "online survey experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision. Participants will be prompted to imagine that a relative is making a decision on this subject and the participant will be asked whether they would recommend the treatment. The response options were phrased around the particular intervention, e.g., antibiotics or vaccine, and are only summarised here: yes; no; unsure; no difference."
+  },
+  {
+    "construct": "informed decision making",
+    "normalized_construct": null,
+    "measured_by": "informed subscale of the Decisional Conflict Scale",
+    "population": "census-matched UK residents",
+    "setting": "online survey experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These items constitute the informed subscale of the Decisional Conflict Scale [27] and will be averaged into a composite."
+  },
+  {
+    "construct": "message engagement",
+    "normalized_construct": null,
+    "measured_by": "message engagement items",
+    "population": "census-matched UK residents",
+    "setting": "online survey experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants will rate how much others would want to read the message; whether the participant is interested in the information; and whether they like how it is presented, rated from 1 (not at all) to 5 (very much), adapted from [28]."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "adaptive Berlin Numeracy Scale",
+    "population": "census-matched UK residents",
+    "setting": "online survey experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants will complete the adaptive Berlin Numeracy Scale [29] to measure facility with numbers and mathematical operations."
+  },
+  {
+    "construct": "attitudes",
+    "normalized_construct": null,
+    "measured_by": "attitude items",
+    "population": "census-matched UK residents",
+    "setting": "online survey experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Baseline attitudes will be measured towards different treatment topics: influenza (flu) vaccine; teeth cleaning; genetic testing; antibiotics (randomised order). Participants will be asked to rate each of three items (presented in a randomised order) on whether they feel it is: effective; safe; based on high-quality science."
+  }
+]

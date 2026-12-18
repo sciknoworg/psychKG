@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence rating",
+    "population": "30 participants (aged 27-65)",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed an online 2AFC task of dot numerosity discrimination accompanying a 4-point confidence rating."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice (2AFC) task of dot numerosity discrimination",
+    "population": "30 participants (aged 27-65)",
+    "setting": "online experiment",
+    "statistic": "mean choice accuracy across participants between the more frame (71.0%) and the less frame (72.6%)",
+    "reliability": null,
+    "justification": "Besides, there was no significant difference in mean choice accuracy across participants between the more frame (71.0%) and the less frame (72.6%; χ 2 (1) = 1.38, adjusted p = 1), suggesting that participants in both framing conditions engaged in decision-making, appropriately comprehending their assigned task demands (for more detailed analyses of decision accuracy, see Appendix C and Supplementary Material)."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "preference-choice task",
+    "population": "previously reported data from Sepulveda et al. (2020)",
+    "setting": null,
+    "statistic": "mean choice accuracy across participants between the like frame (74%) and the dislike frame (71.7%)",
+    "reliability": null,
+    "justification": "Also, there was no significant difference in mean choice accuracy across participants between the like frame (74%) and the dislike frame (71.7%; χ 2 (1) = 2.93, adjusted p = .52), indicating the successful manipulation of decision frames (for further analyses of accuracy, see Appendix C)."
+  }
+]

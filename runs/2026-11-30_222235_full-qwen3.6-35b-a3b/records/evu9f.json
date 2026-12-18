@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "perceived CSA probability",
+    "normalized_construct": null,
+    "measured_by": "four scenarios",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each scenario, participants had to report their perceived probability (0-100%) that the child described had been victim of CSA."
+  },
+  {
+    "construct": "ability to identify CSA-related and unrelated background information",
+    "normalized_construct": null,
+    "measured_by": "four scenarios",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We next investigated police officers' performance in distinguishing between pieces of background information that have an influence on the CSA probability and ones that are irrelevant."
+  },
+  {
+    "construct": "interpretation of CSA-related variables",
+    "normalized_construct": null,
+    "measured_by": "four scenarios",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": "91.7%",
+    "reliability": null,
+    "justification": "The third column indicates that, when a CSA-related variable was included it was done in the correct direction most of the times (91.7%), hence in line with our hypothesis about the capacity of police officers in understanding if a variable would either increase or decrease the CSA probability."
+  },
+  {
+    "construct": "ability to categorize background information",
+    "normalized_construct": null,
+    "measured_by": "list of 44 variables",
+    "population": "Finnish police officers",
+    "setting": "online questionnaire",
+    "statistic": "49.8%",
+    "reliability": null,
+    "justification": "With Section 2 of the present study, we investigated if police officers were able to separate CSA-related variables from unrelated variables when presented outside the context of a mock scenario."
+  }
+]

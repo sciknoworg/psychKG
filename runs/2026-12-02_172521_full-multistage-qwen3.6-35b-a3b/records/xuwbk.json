@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "speeded decision making",
+    "normalized_construct": null,
+    "measured_by": "brightness discriminations",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this experiment, participants made brightness discriminations of pixel arrays displayed on a computer screen."
+  },
+  {
+    "construct": "speeded decision making",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ratcliff and Smith (2004) fit the DDM to data from a lexical decision task in which participants identified whether a string of letters was a word or a non-word."
+  },
+  {
+    "construct": "speeded decision making",
+    "normalized_construct": null,
+    "measured_by": "motion dots task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we fit the \"spaced\" condition from experiment 2, which was a motion dots task that required 5 participants to choose between 3, 5, 7, or 9 decision alternatives."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "brightness discriminations",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this experiment, participants made brightness discriminations of pixel arrays displayed on a computer screen."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ratcliff and Smith (2004) fit the DDM to data from a lexical decision task in which participants identified whether a string of letters was a word or a non-word."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "motion dots task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we fit the \"spaced\" condition from experiment 2, which was a motion dots task that required 5 participants to choose between 3, 5, 7, or 9 decision alternatives."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "brightness discriminations",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this experiment, participants made brightness discriminations of pixel arrays displayed on a computer screen."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ratcliff and Smith (2004) fit the DDM to data from a lexical decision task in which participants identified whether a string of letters was a word or a non-word."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "motion dots task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we fit the \"spaced\" condition from experiment 2, which was a motion dots task that required 5 participants to choose between 3, 5, 7, or 9 decision alternatives."
+  }
+]

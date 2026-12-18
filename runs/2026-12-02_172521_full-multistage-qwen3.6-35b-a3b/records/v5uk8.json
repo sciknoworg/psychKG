@@ -1,0 +1,202 @@
+[
+  {
+    "construct": "psychological distance",
+    "normalized_construct": null,
+    "measured_by": "Sorting Paired Features task (SPF)",
+    "population": "Project Implicit's participant pool",
+    "setting": "online",
+    "statistic": "mean SPF score, 0.09 (SD = 0.47), t(238) = 2.94, p < .005, d = 0.19",
+    "reliability": null,
+    "justification": "To measure an implicit association between the two dimensions, participants completed a sorting paired features task (SPF; Bar-Anan et al., 2009)."
+  },
+  {
+    "construct": "psychological distance",
+    "normalized_construct": null,
+    "measured_by": "Music matching task",
+    "population": "124 participants",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.78 (SD = 0.22), t(120) = 13.78, p < .0001, d = 1.25",
+    "reliability": null,
+    "justification": "We asked participants to follow their gut feeling in matching each of two words, one reflecting psychological distance and the other reflecting psychological proximity, to two boxes, one labeled \"slow music\" and the other \"fast music\"."
+  },
+  {
+    "construct": "speed",
+    "normalized_construct": null,
+    "measured_by": "Sorting Paired Features task (SPF)",
+    "population": "Project Implicit's participant pool",
+    "setting": "online",
+    "statistic": "mean SPF score, 0.09 (SD = 0.47), t(238) = 2.94, p < .005, d = 0.19",
+    "reliability": null,
+    "justification": "To measure an implicit association between the two dimensions, participants completed a sorting paired features task (SPF; Bar-Anan et al., 2009)."
+  },
+  {
+    "construct": "speed",
+    "normalized_construct": null,
+    "measured_by": "Music matching task",
+    "population": "124 participants",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.78 (SD = 0.22), t(120) = 13.78, p < .0001, d = 1.25",
+    "reliability": null,
+    "justification": "We asked participants to follow their gut feeling in matching each of two words, one reflecting psychological distance and the other reflecting psychological proximity, to two boxes, one labeled \"slow music\" and the other \"fast music\"."
+  },
+  {
+    "construct": "pace of life",
+    "normalized_construct": null,
+    "measured_by": "175 mm slider",
+    "population": "150 volunteers",
+    "setting": "online",
+    "statistic": "M= 35.52, SD = 28.26 compared with participants imagining physically close places (M= 59.68, SD = 23.62)",
+    "reliability": null,
+    "justification": "Next, they were asked to imagine the pace of life in that distant (close) place and to indicate it on a 175 mm slider anchored at \"very slow\" on the left and \"very fast\" on the right."
+  },
+  {
+    "construct": "perceived reality",
+    "normalized_construct": null,
+    "measured_by": "175 mm slider",
+    "population": "120 participants",
+    "setting": "online",
+    "statistic": "F(1, 111) = 32.04, p < .0001, η 2 p = .22",
+    "reliability": null,
+    "justification": "Their task was to indicate how imaginary versus real they experienced the behavior to be. They were asked to indicate their judgment on a 175 mm slider from \"real\" on the left to \"imaginary\" on the right."
+  },
+  {
+    "construct": "speed of change",
+    "normalized_construct": null,
+    "measured_by": "175 mm slider",
+    "population": "108 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Their task was to estimate how quickly or slowly the described situation would change, and to indicate its speed of change on a 175 mm slider anchored at \"Quickly\" on the left and \"Slowly\" on the right."
+  },
+  {
+    "construct": "construal level",
+    "normalized_construct": null,
+    "measured_by": "Sorting Paired Features task (SPF)",
+    "population": "Project Implicit's participant pool",
+    "setting": "online",
+    "statistic": "mean SPF score was relatively low, 0.002 (SD = 0.41), and was not significantly different from zero, t(475) = 0.15, p = .876, d = 0.01",
+    "reliability": null,
+    "justification": "In the SPF, participants categorized pairs of words (e.g., \"why\" + \"slowly\") into one of four pairs of categories (Abstract+Slow, Abstract+Fast, Concrete+Slow, Concrete+Fast) in three blocks of 40 trials (see Fig. 3)."
+  },
+  {
+    "construct": "construal level",
+    "normalized_construct": null,
+    "measured_by": "Music matching task",
+    "population": "122 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.60 (SD = 0.22)",
+    "reliability": null,
+    "justification": "We asked participants to follow their \"gut feeling\" in matching each of two words, one reflecting an abstract concept and the other a concrete concept, to two boxes, one labeled \"slow music\" and the other \"fast music\"."
+  },
+  {
+    "construct": "construal level",
+    "normalized_construct": null,
+    "measured_by": "Word embeddings",
+    "population": "39,954 English lemmas",
+    "setting": "computational analysis of natural language corpora",
+    "statistic": "r (30,953) =.24, p < .001",
+    "reliability": null,
+    "justification": "To assess the semantic proximity of each word to the concepts slow and fast we took a word-embeddings approacha latent representation of words derived from a large body of text (e.g., Mikolov et al., 2013;Pennington et al., 2014)."
+  },
+  {
+    "construct": "construal level",
+    "normalized_construct": null,
+    "measured_by": "Behavior Identification Form",
+    "population": "115 participants",
+    "setting": "online",
+    "statistic": "F(1, 108) = 28.62, p < .001, η 2 p = .21",
+    "reliability": null,
+    "justification": "Participants were then presented with a series of stimuli (22 stimuli in all), each comprising a short action together with two descriptions (the stimuli were borrowed from Vallacher & Wegner's [1989] Behavior Identification Form and translated into Hebrew)."
+  },
+  {
+    "construct": "regulatory scope",
+    "normalized_construct": null,
+    "measured_by": "Recorded messages",
+    "population": "131 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.69 (SD = 0.33), t(115) = 6.05, p < . 001, d = 0.56",
+    "reliability": null,
+    "justification": "In this study we examined whether the associations have implications for how observers infer the regulatory scope of a speaker allegedly describing a decision that she has to take. We hypothesized that people would associate a slow-paced spoken message with an expansive regulatory scope and a fast-paced spoken message with a contractive regulatory scope (H4)."
+  },
+  {
+    "construct": "regulatory scope",
+    "normalized_construct": null,
+    "measured_by": "Drag-and-drop task",
+    "population": "131 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.69 (SD = 0.33), t(115) = 6.05, p < . 001, d = 0.56",
+    "reliability": null,
+    "justification": "After listening to each pair of audios, participants were asked to make a judgment by dragging and dropping each audio into one of two boxes."
+  },
+  {
+    "construct": "audience size",
+    "normalized_construct": null,
+    "measured_by": "Recorded messages",
+    "population": "100 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.69 (SD = 0.35), t(98) = 5.35, p < .001, d = 0.54",
+    "reliability": null,
+    "justification": "If, as suggested by our findings, speed is associated with both psychological distance and construal level, then the pace of speech may also influence perceived audience size, with a slow-paced spoken message perceived as addressing a larger audience, and a fast-paced spoken message as addressing a smaller audience (H3c)."
+  },
+  {
+    "construct": "audience size",
+    "normalized_construct": null,
+    "measured_by": "Drag-and-drop task",
+    "population": "100 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.69 (SD = 0.35), t(98) = 5.35, p < .001, d = 0.54",
+    "reliability": null,
+    "justification": "The three sets of boxes were labeled \"For an audience spatially close to [/ spatially distant from] the speaker\"; \"For a socially close [/ socially distant] audience\"; and \"For a large [/ a single-person] audience.\""
+  },
+  {
+    "construct": "spatial distance",
+    "normalized_construct": null,
+    "measured_by": "Recorded messages",
+    "population": "100 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.72 (SD = 0.31), t(98) = 7.22, p < .001, d = 0.73",
+    "reliability": null,
+    "justification": "If indeed the speed of a stimulus affects its psychological distance (as suggested by the results of Study 4), then one possible implication is that slow-paced spoken messages will be perceived as addressing spatially and socially more distant audiences than fast-paced messages (H3a & H3b)."
+  },
+  {
+    "construct": "spatial distance",
+    "normalized_construct": null,
+    "measured_by": "Drag-and-drop task",
+    "population": "100 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.72 (SD = 0.31), t(98) = 7.22, p < .001, d = 0.73",
+    "reliability": null,
+    "justification": "The three sets of boxes were labeled \"For an audience spatially close to [/ spatially distant from] the speaker\"; \"For a socially close [/ socially distant] audience\"; and \"For a large [/ a single-person] audience.\""
+  },
+  {
+    "construct": "social distance",
+    "normalized_construct": null,
+    "measured_by": "Recorded messages",
+    "population": "100 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.75 (SD = 0.33), t(98) = 7.46, p < .001, d = 0.75",
+    "reliability": null,
+    "justification": "If indeed the speed of a stimulus affects its psychological distance (as suggested by the results of Study 4), then one possible implication is that slow-paced spoken messages will be perceived as addressing spatially and socially more distant audiences than fast-paced messages (H3a & H3b)."
+  },
+  {
+    "construct": "social distance",
+    "normalized_construct": null,
+    "measured_by": "Drag-and-drop task",
+    "population": "100 volunteers",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.75 (SD = 0.33), t(98) = 7.46, p < .001, d = 0.75",
+    "reliability": null,
+    "justification": "The three sets of boxes were labeled \"For an audience spatially close to [/ spatially distant from] the speaker\"; \"For a socially close [/ socially distant] audience\"; and \"For a large [/ a single-person] audience.\""
+  },
+  {
+    "construct": "speed",
+    "normalized_construct": null,
+    "measured_by": "Word embeddings",
+    "population": "39,954 English lemmas",
+    "setting": "computational analysis of natural language corpora",
+    "statistic": "r (30,953) =.24, p < .001",
+    "reliability": null,
+    "justification": "To assess the semantic proximity of each word to the concepts slow and fast we took a word-embeddings approacha latent representation of words derived from a large body of text (e.g., Mikolov et al., 2013;Pennington et al., 2014)."
+  }
+]

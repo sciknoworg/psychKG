@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.5
+    },
+    "record": {
+      "construct": "implicit attitudes",
+      "normalized_construct": null,
+      "measured_by": "Race IAT",
+      "population": "volunteers from the Project Implicit website",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Although their study included 10 pairs of social groups as well as self-reported criterion measures spanning across five criterion domains, we selected two IATs that are both widely used in the extant research literature and socially relevant (Race IAT and Sexuality IAT) along with self-report measures for two highly relevant criteria (internal motivation to respond without prejudice and prior intergroup contact)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.5
+    },
+    "record": {
+      "construct": "implicit attitudes",
+      "normalized_construct": null,
+      "measured_by": "Sexuality IAT",
+      "population": "volunteers from the Project Implicit website",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Although their study included 10 pairs of social groups as well as self-reported criterion measures spanning across five criterion domains, we selected two IATs that are both widely used in the extant research literature and socially relevant (Race IAT and Sexuality IAT) along with self-report measures for two highly relevant criteria (internal motivation to respond without prejudice and prior intergroup contact)."
+    }
+  }
+]

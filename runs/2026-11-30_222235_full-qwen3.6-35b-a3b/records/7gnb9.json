@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-Esteem Scale",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the Rosenberg Self-Esteem Scale 39"
+  },
+  {
+    "construct": "cognitive behavioral avoidance",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Behavioral Avoidance Scale",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Cognitive Behavioral Avoidance Scale 40"
+  },
+  {
+    "construct": "behavioral inhibition and activation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition and Behavioral Activation Scale",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Behavioral Inhibition and Behavioral Activation Scale 41"
+  },
+  {
+    "construct": "pleasure",
+    "normalized_construct": null,
+    "measured_by": "Snaith Hamilton Pleasure Scale",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Snaith Hamilton Pleasure Scale 42"
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-II",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Beck Depression Inventory-II (27)"
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Beck Anxiety Inventory",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Beck Anxiety Inventory 43"
+  },
+  {
+    "construct": "depression, anxiety, and stress",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Depression, Anxiety and Stress Scale 44"
+  },
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "Risk Tolerance Task",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This task was used to measure a participant's degree of risk tolerance."
+  },
+  {
+    "construct": "ambiguity tolerance",
+    "normalized_construct": null,
+    "measured_by": "Ambiguity Tolerance Task",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This task was used to measure a participant's degree of ambiguity tolerance."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "Delay Discounting Task",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This task was used to measure the extent to which a participant discounts delayed rewards."
+  },
+  {
+    "construct": "willingness to wait",
+    "normalized_construct": null,
+    "measured_by": "Persistence or Willingness to Wait (WTW) Task",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": "d =-.39",
+    "reliability": null,
+    "justification": "In the persistence task, decision makers faced the problem of optimizing persistence (in the form of waiting for a higher monetary reward) appropriately to their environment."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "Reward Learning Task",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": "d = .38",
+    "reliability": null,
+    "justification": "In this task, participants chose between two distinct fractal stimuli, which were positioned randomly across trials on the left or right of the screen."
+  },
+  {
+    "construct": "punishment learning",
+    "normalized_construct": null,
+    "measured_by": "Punishment Learning Task",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": "d =-.54",
+    "reliability": null,
+    "justification": "This task is similar to the reward learning task, except the goal for the participant was to avoid choosing the fractal leading to punishment feedback (red cross overlaying a coin)."
+  },
+  {
+    "construct": "social bargaining",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game, Proposer",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the social domain, we assessed bargaining in the ultimatum game as both proposers and responders 14,18,33 ."
+  },
+  {
+    "construct": "social bargaining",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game, Responder",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also played the responder's role in the ultimatum game."
+  },
+  {
+    "construct": "future reward expectations",
+    "normalized_construct": null,
+    "measured_by": "Prediction Question",
+    "population": "MDD patients and healthy controls",
+    "setting": null,
+    "statistic": "d =-.47",
+    "reliability": null,
+    "justification": "We used the answer to the first question to assess the accuracy of participants' future reward expectations."
+  }
+]

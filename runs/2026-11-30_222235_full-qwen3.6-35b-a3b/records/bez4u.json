@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "frequency of future thinking for various functions",
+    "normalized_construct": null,
+    "measured_by": "Functions of Future Thinking Scale (FoFTS)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "The internal reliability of the subscales ranged from good (problem-solving; McDonald's ω's = .78) to excellent (boredom reduction; McDonald's ω's = .91).",
+    "justification": "The aim of this study was to develop and psychometrically validate a self-report tool to measure the frequency of future thinking for various functions, henceforth referred as the Functions of Future Thinking Scale (FoFTS)."
+  },
+  {
+    "construct": "general future thinking",
+    "normalized_construct": null,
+    "measured_by": "general future thinking questions",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": "r = .16, p < .001",
+    "reliability": "both McDonald's ω = .82",
+    "justification": "Items to assess how frequently individuals thought about their future generally, at different time distances, were taken from Hallford (2019)."
+  },
+  {
+    "construct": "attitudes towards future thinking",
+    "normalized_construct": null,
+    "measured_by": "Zimbardo Time Perspective Scale (ZTPS)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "future negative McDonald's ω = .83, future positive McDonald's ω = .68",
+    "justification": "Three-item versions of the future negative and future positive subscales from the self-report ZTPS were used to assess how negative or positively-valenced people judged their future thinking as being"
+  },
+  {
+    "construct": "self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "New General Self-Efficacy Scale (NGSE)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .93",
+    "justification": "NGSE was used to assess self-efficacy, which has relevance for a range of emotional disorders and is considered a modifiable factor in mental health and interventions (Barlow et al., 2017)."
+  },
+  {
+    "construct": "worry",
+    "normalized_construct": null,
+    "measured_by": "Penn State Worry Questionnaire (PSWQ)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .90",
+    "justification": "The PSWQ assesses future-oriented, negativistic repetitive thinking, which is a transdiagnostic construct and is found to be increased in a range of disorders (Drost et al., 2014McEvoy, Watson, Watkins, & Nathan, 2013."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale (PANAS)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .88",
+    "justification": "The self-report, five-item positive affect subscale from the PANAS was used to assess positive affect, for which alterations are observed in many disorders (Carl, Soskin, Kerns, & Barlow, 2013)."
+  },
+  {
+    "construct": "clarity of future thought",
+    "normalized_construct": null,
+    "measured_by": "Future Selves Questionnaire (FSQ)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "McDonald's ω = .85",
+    "justification": "The clarity subscale of the FSQ was used to assess the clarity with which people have thoughts about themselves in the future (e.g., 'When I picture my future, I see clear and vivid images')."
+  },
+  {
+    "construct": "functions of autobiographical memory",
+    "normalized_construct": null,
+    "measured_by": "Thinking About Life Experiences Scale (TALE)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "self-function McDonald's ω = .88, directive-behavioural MacDonald's ω = .86, and social bonding McDonald's ω = .87",
+    "justification": "The TALE is a self-report 15 item measure of how frequently people use their autobiographical memory for specific functions."
+  },
+  {
+    "construct": "optimism",
+    "normalized_construct": null,
+    "measured_by": "Life Orientation Test (LOT-R)",
+    "population": null,
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The LOT-R was used to assess optimism, as defined by the tendency to hold positive generalized outcome expectancies."
+  },
+  {
+    "construct": "probable major depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire -9 item version (PHQ-9)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .93",
+    "justification": "To determine probable major depression, a cutoff of 11 points or higher on the Patient Health Questionnaire -9 item version (PHQ-9; Kroenke et al., 2010) was used."
+  }
+]

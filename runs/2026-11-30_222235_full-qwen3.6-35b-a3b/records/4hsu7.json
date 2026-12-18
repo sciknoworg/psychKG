@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "trust-related decision-making and learning",
+    "normalized_construct": null,
+    "measured_by": "Social Iowa Gambling Task (S-IGT)",
+    "population": "younger and older adults",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the newly developed Social Iowa Gambling Task (S-IGT), we examined age-group differences in the impact of facial trustworthiness on decision-making and learning."
+  },
+  {
+    "construct": "first deck choice",
+    "normalized_construct": null,
+    "measured_by": "Social Iowa Gambling Task (S-IGT)",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": "χ 2 (1,197) = 71.88, p < .001",
+    "reliability": null,
+    "justification": "To first determine if participants were more likely to make their initial choice from a deck represented by a trustworthy, over an untrustworthy, face (Hypothesis 1), we conducted a one-sample Chi-Square Test on participants' first deck choice in the S-IGT."
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "younger and older adults",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The outcome variable was performance, which was calculated as the total number of draws from advantageous decks minus the total number of draws from disadvantageous decks, across four 20-trial blocks."
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "Congruent Social Iowa Gambling Task (CS-IGT)",
+    "population": "younger and older adults",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The outcome variable was performance, which was calculated as the total number of draws from advantageous decks minus the total number of draws from disadvantageous decks, across four 20-trial blocks."
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "Incongruent Social Iowa Gambling Task (IS-IGT)",
+    "population": "younger and older adults",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The outcome variable was performance, which was calculated as the total number of draws from advantageous decks minus the total number of draws from disadvantageous decks, across four 20-trial blocks."
+  }
+]

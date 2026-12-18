@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "willingness to return to workspaces",
+    "normalized_construct": null,
+    "measured_by": "five-item scale",
+    "population": "energy workers",
+    "setting": "self-administered electronic surveys",
+    "statistic": null,
+    "reliability": "α = .73",
+    "justification": "The dependent variable of interest was respondents' willingness to return to workspaces and consists of five items (α = .73)."
+  },
+  {
+    "construct": "network exposure to COVID-19",
+    "normalized_construct": null,
+    "measured_by": "three-item scale",
+    "population": "energy workers",
+    "setting": "self-administered electronic surveys",
+    "statistic": null,
+    "reliability": "α = .70",
+    "justification": "Three items were used to measure the extent to which individuals in an employees' personal or work network were infected, hospitalized, or died due to COVID-19 (α = .70)."
+  },
+  {
+    "construct": "anticipated organizational COVID-19 transmission control strategies",
+    "normalized_construct": null,
+    "measured_by": "self-report items",
+    "population": "energy workers",
+    "setting": "self-administered electronic surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the anticipated organizational COVID-19 transmission control strategies, respondents indicated the anticipated likelihood that their employer would use the organizational strategy to control COVID-19 infection. The strategies included daily health scans, disinfection protocols, discouragement of presenteeism, and provisions of personal protective equipment. Response scales ranged from 1 (strongly disagree) to 5 (strongly agree)."
+  }
+]

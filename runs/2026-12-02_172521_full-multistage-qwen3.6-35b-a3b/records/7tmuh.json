@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "AID Attitudes",
+    "normalized_construct": null,
+    "measured_by": "single item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "AID Attitudes. Participants reported on their baseline attitudes toward driving after drinking with a single item, \"How dangerous do you think it is to drive within 2 hours after having 3 drinks?\" (Grube & Voas, 1996)."
+  },
+  {
+    "construct": "AID Behavior",
+    "normalized_construct": null,
+    "measured_by": "self-report item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "AID Behavior. Participants reported the number of times they had driven in the past 3 months and 1 year after consuming 3 or more drinks within a 2 hour period."
+  },
+  {
+    "construct": "Breath Alcohol Concentration (BrAC)",
+    "normalized_construct": null,
+    "measured_by": "FST-Alco-Sensor breathalyzer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Breath Alcohol Concentration (BrAC). An FST-Alco-Sensor breathalyzer (Intoximeters, Inc., St. Louis, MO, USA) was used to assess BrAC."
+  },
+  {
+    "construct": "Subjective Intoxication",
+    "normalized_construct": null,
+    "measured_by": "single item visual analogue scale (VAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective Intoxication. Participants reported on their levels of subjective intoxication with a single item, \"How intoxicated do you feel right now?\" Participants responded using a slider bar on a visual analogue scale (VAS) from 0 = \"not at all\" to 100 = \"extremely.\""
+  },
+  {
+    "construct": "Intoxicated Perceived Danger",
+    "normalized_construct": null,
+    "measured_by": "single item visual analogue scale (VAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Intoxicated Perceived Danger. Participants reported on how dangerous they perceived it would be for them to drive with a single item, \"How dangerous do you feel it is for you to drive right now?\" Participants responded using a slider bar on a VAS from 0 = \"not at all\" to 100 = \"extremely\" (Amlung, Morris, & McCarthy, 2014)."
+  },
+  {
+    "construct": "AID decision making strategies",
+    "normalized_construct": null,
+    "measured_by": "Intoxicated Driving Decision Making Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Intoxicated Driving Decision Making Task. A computerized task displayed hypothetical drinking scenarios to participants (see McCarthy et al., 2021). On each trial, participants were asked to decide whether they would choose to drive or seek a safe ride home using a taxi or ride service based on the scenario provided."
+  }
+]

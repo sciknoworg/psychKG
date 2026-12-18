@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "future performance evaluation",
+    "normalized_construct": null,
+    "measured_by": "single comparative (dichotomous) rating",
+    "population": null,
+    "setting": null,
+    "statistic": "Mdev = -0. (1) = .185, p = .667",
+    "reliability": null,
+    "justification": "After watching the animated stimulus display over all 17 trials, or two runs of 17 given Successive Mode, and observing which of the two teams finally won the competition, participants completed a single comparative (dichotomous) rating of future performance: \"Which of the two teams do you think will have the edge next season -Team E or Team Y?\""
+  },
+  {
+    "construct": "past performance evaluation",
+    "normalized_construct": null,
+    "measured_by": "three 11-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": "Mdev = 0.11 (SD = 3.72), t(285) = .478, p = .633, d = 0.03",
+    "reliability": null,
+    "justification": "When stimulus presentation was complete, participants provided comparative ratings of Team Y versus Team E on three 11-point Likert scales, with \"Team E\" and \"Team Y\" as left and right scale anchors, respectively. The three ratings, administered in constant order, referred to past performance,\"Which of the two teams was the better one in the past season you just watched?\", future performance, \"Which of the two teams do you think will have the edge next season?\", and a direct comparison of present performance, \"If the two teams were to play against each other right now, which team would win?\""
+  },
+  {
+    "construct": "present performance evaluation",
+    "normalized_construct": null,
+    "measured_by": "three 11-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": "Mdev = -1.02 (SD = 2.62), t(285) = -6.56, p < .001, d = -0.39",
+    "reliability": null,
+    "justification": "When stimulus presentation was complete, participants provided comparative ratings of Team Y versus Team E on three 11-point Likert scales, with \"Team E\" and \"Team Y\" as left and right scale anchors, respectively. The three ratings, administered in constant order, referred to past performance,\"Which of the two teams was the better one in the past season you just watched?\", future performance, \"Which of the two teams do you think will have the edge next season?\", and a direct comparison of present performance, \"If the two teams were to play against each other right now, which team would win?\""
+  },
+  {
+    "construct": "future performance evaluation",
+    "normalized_construct": null,
+    "measured_by": "three 11-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": "Mdev = -1.52 (SD = 2.68), t(285) = -9.59, p < .001, d = -0.57",
+    "reliability": null,
+    "justification": "When stimulus presentation was complete, participants provided comparative ratings of Team Y versus Team E on three 11-point Likert scales, with \"Team E\" and \"Team Y\" as left and right scale anchors, respectively. The three ratings, administered in constant order, referred to past performance,\"Which of the two teams was the better one in the past season you just watched?\", future performance, \"Which of the two teams do you think will have the edge next season?\", and a direct comparison of present performance, \"If the two teams were to play against each other right now, which team would win?\""
+  }
+]

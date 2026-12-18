@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "working memory usage",
+    "normalized_construct": null,
+    "measured_by": "virtual reality object-copying task",
+    "population": "30 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "WM usage was calculated by segmenting task behaviour into sequences, which each started and ended with an encoding period. For example, a sequence could consist of an initial gaze on the model, followed by gaze to the resource pool and workspace before concluding with another gaze on the model, which would mark the end of the current and beginning of the next sequence. To further qualify as a sequence, participants had to have either looked at the resource pool or workspace in between gaze on the model."
+  },
+  {
+    "construct": "encoding",
+    "normalized_construct": null,
+    "measured_by": "virtual reality object-copying task",
+    "population": "30 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify encoding, we first identified the periods in which participants looked at the model (i.e., the gaze intersected with the model)."
+  },
+  {
+    "construct": "visual search",
+    "normalized_construct": null,
+    "measured_by": "virtual reality object-copying task",
+    "population": "30 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similarly, we quantified visual search by first identifying periods in which participants searched for objects in the resource pool."
+  },
+  {
+    "construct": "sensorimnemonic decisions",
+    "normalized_construct": null,
+    "measured_by": "virtual reality object-copying task",
+    "population": "30 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We identified two discrete sensorimnemonic decisions (i.e., decisions of whether to rely on memory versus information in the external world) within the Object copying task."
+  },
+  {
+    "construct": "identity errors",
+    "normalized_construct": null,
+    "measured_by": "virtual reality object-copying task",
+    "population": "30 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Any pick-up of a non-target object (i.e., distractor object or previous target that has already been placed) from the resource pool was counted as an identity error."
+  },
+  {
+    "construct": "location errors",
+    "normalized_construct": null,
+    "measured_by": "virtual reality object-copying task",
+    "population": "30 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All placements in an incorrect workspace slot were counted as a location error."
+  },
+  {
+    "construct": "display completion time",
+    "normalized_construct": null,
+    "measured_by": "virtual reality object-copying task",
+    "population": "30 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Display completion time was calculated by summing up all frame durations from trial start to end."
+  },
+  {
+    "construct": "total head movement",
+    "normalized_construct": null,
+    "measured_by": "virtual reality object-copying task",
+    "population": "30 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The total head movement per display was determined by first calculating the Euclidian distance of the coordinates of the HMD between subsequent frames, which were then all summed up from trial start to end."
+  }
+]

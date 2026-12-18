@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "question \"How happy are you right now?\"",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For happiness, participants can rate between \"very unhappy\" and \"very happy\" for the question \"How happy are you right now?\" (Blain & Rutledge, 2020;Rutledge et al., 2014)."
+  },
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "question \"How good do you feel about yourself at this moment?\"",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For self-esteem, participants can rate between \"very bad\" and \"very good\" for the question \"How good do you feel about yourself at this moment?\" (Will et al., 2017."
+  },
+  {
+    "construct": "subjective feelings",
+    "normalized_construct": null,
+    "measured_by": "emoticons (Lang, 1980)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Throughout the task, participants rated their subjective feelings about the current offer using emoticons (Lang, 1980)."
+  },
+  {
+    "construct": "momentary affect",
+    "normalized_construct": null,
+    "measured_by": "ratings along valence and arousal dimensions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In an ultimatum game, participants rated their momentary affect along valence and arousal dimensions twice on each trial: once before the offer was made, capturing emotion expectations, and once after the offer was made, capturing emotion experience."
+  },
+  {
+    "construct": "mood instability",
+    "normalized_construct": null,
+    "measured_by": "standard clinical questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a learning task, mood instability assessed with a standard clinical questionnaire was associated with a mood bias parameter quantifying the impact of mood on learning (Eldar & Niv, 2015) (see section 3.3 for more information of the study)."
+  },
+  {
+    "construct": "positive and negative affect",
+    "normalized_construct": null,
+    "measured_by": "periodic reports",
+    "population": "students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In one study, students reported their positive and negative affect periodically over several hours each day on several days, and showed that real-life prediction errors resulting from exam results influenced mood for multiple days (Villano et al., 2020)."
+  },
+  {
+    "construct": "psychiatric symptoms",
+    "normalized_construct": null,
+    "measured_by": "self-reported symptom inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-reported symptom inventory scores capture a static snapshot in time that can be related to task data."
+  },
+  {
+    "construct": "emotion awareness",
+    "normalized_construct": null,
+    "measured_by": "questionnaires specifically about emotion awareness",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Last, we can collect questionnaires specifically about emotion awareness."
+  }
+]

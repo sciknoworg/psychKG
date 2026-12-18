@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 75.9
+    },
+    "record": {
+      "construct": "relational representations of action",
+      "normalized_construct": null,
+      "measured_by": "spatial task",
+      "population": "12 subjects (mean age = 21.08 years, SD = 2.47; 5 males, 7 females)",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "This would require a high-level relational representation of alternation and repetition (as in level 4 of Figure 3) that participants could use to adaptively generate completely novel sequences of behaviour that followed these relational structures. We found that most of our participants selected the optimal path on novel post-switch trials; of a total of 48 novel post-switch trials, behaviour on 37 of these trials was optimal ( 2 (1) = 14.08, < .001)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 75.9
+    },
+    "record": {
+      "construct": "relational representations of action",
+      "normalized_construct": null,
+      "measured_by": "procedural task",
+      "population": "12 subjects (mean age = 21.08 years, SD = 2.47; 5 males, 7 females)",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "This would require a high-level relational representation of alternation and repetition (as in level 4 of Figure 3) that participants could use to adaptively generate completely novel sequences of behaviour that followed these relational structures. We found that most of our participants selected the optimal path on novel post-switch trials; of a total of 48 novel post-switch trials, behaviour on 37 of these trials was optimal ( 2 (1) = 14.08, < .001)."
+    }
+  }
+]

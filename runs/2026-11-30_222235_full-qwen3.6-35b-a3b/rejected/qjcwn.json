@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.5
+    },
+    "record": {
+      "construct": "model-based decision making",
+      "normalized_construct": null,
+      "measured_by": "two-step task",
+      "population": "McMaster University students",
+      "setting": "web-based task",
+      "statistic": "r(301) = 0.186, p = 0.001",
+      "reliability": null,
+      "justification": "To quantify the contributions of model-based and model-free decision making, we used logistic regression following Solway et al. (2017), modelling the action repetition probability as a function of reward (coded 1 for reward and 0 for no reward), transition type (coded 1 for 70% probability and -1 for 30% probability), and their interaction. The regression coefficient for the main effect of reward was taken as a measure of model-free decision making, while the regression coefficient for the interaction between reward and transition was taken as a measure of model-based decision making."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.5
+    },
+    "record": {
+      "construct": "model-free decision making",
+      "normalized_construct": null,
+      "measured_by": "two-step task",
+      "population": "McMaster University students",
+      "setting": "web-based task",
+      "statistic": "r(301) = 0.02, p = 0.67",
+      "reliability": null,
+      "justification": "To quantify the contributions of model-based and model-free decision making, we used logistic regression following Solway et al. (2017), modelling the action repetition probability as a function of reward (coded 1 for reward and 0 for no reward), transition type (coded 1 for 70% probability and -1 for 30% probability), and their interaction. The regression coefficient for the main effect of reward was taken as a measure of model-free decision making, while the regression coefficient for the interaction between reward and transition was taken as a measure of model-based decision making."
+    }
+  }
+]

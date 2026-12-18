@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "context-dependent reward value encoding",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning (RL) task",
+    "population": "561 participants from 11 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our behavioural protocol consisted of a reinforcement learning (RL; i.e. experience-based) task, in the form of a previously validated two-armed bandit task 26 , followed by a description-based decision-making task consisting of choices between lotteries (Fig. 1A)."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Lottery task",
+    "population": "561 participants from 11 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Lottery task featured the same decision contexts used in the Transfer phase, and four additional contexts designed to better assess risk preferences."
+  },
+  {
+    "construct": "socioeconomic status",
+    "normalized_construct": null,
+    "measured_by": "perceived Socioeconomic status in childhood, adulthood and social hierarchy questionnaires",
+    "population": "561 participants from 11 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants completed individual questionnaires on socioeconomic status 41 , individualistic/collectivistic tendencies 42 , centrality of religiosity in their social environment 43 , and a cognitive reflection test 44 (see Methods for a detailed description of each metric)."
+  },
+  {
+    "construct": "individualistic/collectivistic tendencies",
+    "normalized_construct": null,
+    "measured_by": "Individualistic and collectivistic tendencies inventory",
+    "population": "561 participants from 11 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants completed individual questionnaires on socioeconomic status 41 , individualistic/collectivistic tendencies 42 , centrality of religiosity in their social environment 43 , and a cognitive reflection test 44 (see Methods for a detailed description of each metric)."
+  },
+  {
+    "construct": "centrality of religiosity",
+    "normalized_construct": null,
+    "measured_by": "Centrality of religiosity questionnaire",
+    "population": "561 participants from 11 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants completed individual questionnaires on socioeconomic status 41 , individualistic/collectivistic tendencies 42 , centrality of religiosity in their social environment 43 , and a cognitive reflection test 44 (see Methods for a detailed description of each metric)."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "561 participants from 11 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychometric questionnaires were incorporated for purely exploratory purposes, including the Ten Item Personality Inventory (TIPI)68 and the extended version of the Cognitive Reflection test (CRT)44 ."
+  },
+  {
+    "construct": "personality",
+    "normalized_construct": null,
+    "measured_by": "Ten Item Personality Inventory (TIPI)",
+    "population": "561 participants from 11 countries",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychometric questionnaires were incorporated for purely exploratory purposes, including the Ten Item Personality Inventory (TIPI)68 and the extended version of the Cognitive Reflection test (CRT)44 ."
+  }
+]

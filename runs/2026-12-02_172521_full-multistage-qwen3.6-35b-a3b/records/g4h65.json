@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": "36 adult participants",
+    "setting": "Prolific online research platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the \"Type-2-only\" condition, participants indicated their perceptual decision (Type-1 judgment) and then rated their decision confidence (Type-2 judgment) on a scale from 1 (\"very low confidence\") to 4 (\"very high confidence\"; Figure 2A)."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "binary Type-2 scale",
+    "population": "36 adult participants",
+    "setting": "Prolific online research platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the \"Type-2/Type-3\" condition, participants indicated their perceptual decision (Type-1 judgment) followed by binary Type-2 and Type-3 judgments ( Figure 2B)."
+  },
+  {
+    "construct": "meta-metacognition",
+    "normalized_construct": null,
+    "measured_by": "binary Type-3 scale",
+    "population": "36 adult participants",
+    "setting": "Prolific online research platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the \"Type-2/Type-3\" condition, participants indicated their perceptual decision (Type-1 judgment) followed by binary Type-2 and Type-3 judgments ( Figure 2B)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": "36 adult participants",
+    "setting": "Prolific online research platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the \"Type-2-only\" condition, participants indicated their perceptual decision (Type-1 judgment) and then rated their decision confidence (Type-2 judgment) on a scale from 1 (\"very low confidence\") to 4 (\"very high confidence\"; Figure 2A)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "binary Type-2 scale",
+    "population": "36 adult participants",
+    "setting": "Prolific online research platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the \"Type-2/Type-3\" condition, participants indicated their perceptual decision (Type-1 judgment) followed by binary Type-2 and Type-3 judgments ( Figure 2B)."
+  },
+  {
+    "construct": "certainty",
+    "normalized_construct": null,
+    "measured_by": "binary Type-3 scale",
+    "population": "36 adult participants",
+    "setting": "Prolific online research platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both cases, participants reported their Type-3 judgment as low (i.e., low certainty in the appropriateness of the Type-2 confidence rating) vs. high (i.e., high certainty in the appropriateness of the Type-2 confidence rating)."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": "36 adult participants",
+    "setting": "Prolific online research platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To further control for the influence of Type-1 task performance, we finally computed metacognitive efficiency, meta-d'/d' or Mratio, to represent the participant's metacognitive ability for a"
+  },
+  {
+    "construct": "metacognitive noise",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": "36 adult participants",
+    "setting": "Prolific online research platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As demonstrated by Shekhar and Rahnev (2021a), metacognitive noise expresses itself in the phenomenon where perceptual sensitivity (d') is lower when it is computed based on one of the confidence criteria rather than based on the decision criterion."
+  }
+]

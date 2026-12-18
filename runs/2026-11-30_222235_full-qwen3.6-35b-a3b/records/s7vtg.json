@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Expertise",
+    "normalized_construct": null,
+    "measured_by": "city-location task",
+    "population": "German panel participants",
+    "setting": "Online study",
+    "statistic": "r = 0.43 (t(279) = 7.91, p < .001)",
+    "reliability": null,
+    "justification": "In the first phase of Experiment 1, participants provided independent location judgments for the 17 cities which served as a measure of expertise."
+  },
+  {
+    "construct": "Expertise",
+    "normalized_construct": null,
+    "measured_by": "random-dots estimation task",
+    "population": "College students",
+    "setting": "Online study",
+    "statistic": "novices showing a mean error of 35.81% and experts showing a mean error of only 19.59%",
+    "reliability": null,
+    "justification": "To test whether the manipulation was successful, we examined whether experts showed a higher accuracy than novices for the five items shown without a previous judgment."
+  },
+  {
+    "construct": "Subjective knowledge",
+    "normalized_construct": null,
+    "measured_by": "self-reported knowledge",
+    "population": "German panel participants",
+    "setting": "Online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also provided demographic information and indicated their subjective knowledge concerning the locations of large European cities."
+  }
+]

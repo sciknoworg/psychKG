@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "random dot motion (RDM) task",
+    "population": "16 undergraduate students attending the Ohio State University",
+    "setting": null,
+    "statistic": "B=1.296, 95% CI [1.132, 1.458], p<0.001",
+    "reliability": null,
+    "justification": "Our first experiment used an RDM task to examine the effects of unequal-coherence and equal-coherence stimuli on decision-making variables."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "grating stimuli contrast judgment task",
+    "population": "23 undergraduate students attending the University of Virginia",
+    "setting": null,
+    "statistic": "B=4.731, 95% CI [4.272,5.191], p<0.001",
+    "reliability": null,
+    "justification": "To ensure that the results in our RDM task were not caused by perceptual effects that can affect responses in these kinds of tasks (Anstis, 1980;Pilly & Seitz, 2009), we also collected data in a similar task that used grating stimuli instead of RDM stimuli."
+  }
+]

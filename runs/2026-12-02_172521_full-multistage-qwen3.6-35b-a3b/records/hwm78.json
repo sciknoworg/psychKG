@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "somatic anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory-Trait version (STAIT), State-Trait Inventory of Cognitive and Somatic Anxiety-Trait version (STICSAT)",
+    "population": "80 subjects from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Fan et al. (2023), we used responses on the STAIT and STICSAT (41 total responses) and calculated scores on four factors for each subject. These oblique factors were identified on the basis of exploratory factor analysis and confirmatory factor analysis in an independent sample. These factors were labeled somatic anxiety, cognitive anxiety, negative affect, and low self-esteem on the basis of item loadings."
+  },
+  {
+    "construct": "cognitive anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory-Trait version (STAIT), State-Trait Inventory of Cognitive and Somatic Anxiety-Trait version (STICSAT)",
+    "population": "80 subjects from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Fan et al. (2023), we used responses on the STAIT and STICSAT (41 total responses) and calculated scores on four factors for each subject. These oblique factors were identified on the basis of exploratory factor analysis and confirmatory factor analysis in an independent sample. These factors were labeled somatic anxiety, cognitive anxiety, negative affect, and low self-esteem on the basis of item loadings."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory-Trait version (STAIT), State-Trait Inventory of Cognitive and Somatic Anxiety-Trait version (STICSAT)",
+    "population": "80 subjects from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Fan et al. (2023), we used responses on the STAIT and STICSAT (41 total responses) and calculated scores on four factors for each subject. These oblique factors were identified on the basis of exploratory factor analysis and confirmatory factor analysis in an independent sample. These factors were labeled somatic anxiety, cognitive anxiety, negative affect, and low self-esteem on the basis of item loadings."
+  },
+  {
+    "construct": "low self-esteem",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory-Trait version (STAIT), State-Trait Inventory of Cognitive and Somatic Anxiety-Trait version (STICSAT)",
+    "population": "80 subjects from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Fan et al. (2023), we used responses on the STAIT and STICSAT (41 total responses) and calculated scores on four factors for each subject. These oblique factors were identified on the basis of exploratory factor analysis and confirmatory factor analysis in an independent sample. These factors were labeled somatic anxiety, cognitive anxiety, negative affect, and low self-esteem on the basis of item loadings."
+  }
+]

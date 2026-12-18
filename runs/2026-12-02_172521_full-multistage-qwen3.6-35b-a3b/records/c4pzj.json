@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "metacognition task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Metacognition task. Stimuli were programmed in JavaScript using JSPsych (version 5.0.3) and hosted on the online research platform Gorilla (https://gorilla.sc//). Participants made 168 decisions across four blocks concerning which box was filled with a higher density of dots (left or right, indicated by pressing the \"W\" or \"E\" key, respectively without a time limit)."
+  },
+  {
+    "construct": "mentalizing",
+    "normalized_construct": null,
+    "measured_by": "Frith-Happé Triangle Task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mentalizing task. We used a validated online version of the Frith-Happé Triangle Task (Abell et al., 2000;Livingston et al., in press)."
+  },
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "Autism Quotient-10 (AQ-10)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "(1) the Autism Quotient-10 (AQ-10) a brief assessment of autistic traits (a higher score indicates more autistic traits; Allison et al., 2012);"
+  },
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "RAADS-14",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "(2) the RAADS-14, a screening tool for autistic traits in adult populations which asks whether each trait was present either in childhood, currently, both or neither (with a higher score indicating more autistic traits; Eriksson et al., 2013);"
+  },
+  {
+    "construct": "fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource (ICAR)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the International Cognitive Ability Resource (ICAR) a brief assessment of fluid intelligence (Condon & Revelle, 2016)."
+  },
+  {
+    "construct": "cognitive insight",
+    "normalized_construct": null,
+    "measured_by": "Beck Cognitive Insight Scale (BCIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Beck Cognitive Insight Scale (BCIS) an assessment of people's ability to distinguish between objective reality and subjective experience (Beck et al., 2004);"
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings (1-6 scale)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the remaining trials, participants did not receive feedback but had to rate their confidence that their decision was correct (on a scale from 1 \"Guessing\" to 6 \"Certainly correct\", without a time limit; Rouault et al., 2018)."
+  }
+]

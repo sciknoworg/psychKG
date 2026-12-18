@@ -1,0 +1,28 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "Envy",
+      "measured_by": "Dictator Game",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "Pride",
+      "measured_by": "Dictator Game",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

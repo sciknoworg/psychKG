@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "perceived policy impact on societal status",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1=Not at all, 7=Very much)",
+    "population": "U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After informed consent, participants rated how much (1=Not at all, 7=Very much) different policies would impact societal status and American identity."
+  },
+  {
+    "construct": "perceived policy impact on American identity",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1=Not at all, 7=Very much)",
+    "population": "U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After informed consent, participants rated how much (1=Not at all, 7=Very much) different policies would impact societal status and American identity."
+  },
+  {
+    "construct": "expected policy support by racial groups",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1=Strongly oppose, 7=Strongly in favor)",
+    "population": "U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then indicated their best guesses of the degree to which several U.S. racial groups (White Americans, Black Americans, Hispanic Americans, Asian Americans) support those policies (1=Strongly oppose, 7=Strongly in favor)."
+  },
+  {
+    "construct": "perceived policy support",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1=Strongly oppose, 7=Strongly in favor)",
+    "population": "U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After informed consent, participants reported their perceptions that White, Black, Hispanic, and Asian Americans support policies as in Study 1 (1=Strongly oppose, 7=Strongly in favor)."
+  },
+  {
+    "construct": "perceived policy affectedness",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1=Not at all, 7=A lot)",
+    "population": "U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, participants in Study 2b indicated their perceptions of how much groups are affected by these policies (1=Not at all, 7=A lot)."
+  },
+  {
+    "construct": "expected interracial coalitions",
+    "normalized_construct": null,
+    "measured_by": "sorting task",
+    "population": "U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 2b, participants also completed a sorting task to assess the extent to which they expected coalitions to form among different racial groups."
+  },
+  {
+    "construct": "participants' own policy support",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1=Strongly oppose, 7=Strongly in favor)",
+    "population": "U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test for actual racial group differences in policy support, all participants were asked about their personal support (1=Strongly oppose, 7=Strongly in favor) of the same policies."
+  },
+  {
+    "construct": "perceived societal status of novel group",
+    "normalized_construct": null,
+    "measured_by": "forced-choice items",
+    "population": "White U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first check used forced-choice items in which participants indicated whether Gestavians are more culturally similar to Americans or foreigners and whether Gestavians have relatively high-or low-social status."
+  },
+  {
+    "construct": "perceived cultural assimilation ('Americanness') of novel group",
+    "normalized_construct": null,
+    "measured_by": "forced-choice items",
+    "population": "White U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first check used forced-choice items in which participants indicated whether Gestavians are more culturally similar to Americans or foreigners and whether Gestavians have relatively high-or low-social status."
+  },
+  {
+    "construct": "expected policy support for novel group",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1=Strongly Oppose, 7=Strongly Support)",
+    "population": "White U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then reported their expectations of Gestavians' policy support (1=Strongly Oppose, 7=Strongly Support) for five status-related issues (e.g., welfare, the federal minimum wage) and four American identity-related issues (e.g., establishing English as the official U.S. language, increasing immigration)."
+  },
+  {
+    "construct": "actual policy support",
+    "normalized_construct": null,
+    "measured_by": "American National Election Studies Time-Series Study (ANES)",
+    "population": "U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Study 4a utilized data from the American National Election Studies Time-Series Study (ANES, 2018)."
+  },
+  {
+    "construct": "voting behavior on statewide propositions",
+    "normalized_construct": null,
+    "measured_by": "California state election exit polls",
+    "population": "California voters",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Study 4b utilized data from California state election exit polls."
+  },
+  {
+    "construct": "estimated group policy support and affectedness",
+    "normalized_construct": null,
+    "measured_by": "rating scale (1=Strongly against it, 7=Strongly support it)",
+    "population": "White U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated their personal support (1=Strongly against it, 7=Strongly support it) and estimated how much racial groups (White Americans, Black Americans, Asian Americans) support (1=Strongly against it, 7=Strongly support it) and are affected by (1=Hurt a lot, 7=Benefit a lot) the initiatives."
+  },
+  {
+    "construct": "strategic political decision-making",
+    "normalized_construct": null,
+    "measured_by": "voting method selection task",
+    "population": "White U.S. citizens",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, two types of voting (direct popular vote or indirect electoral vote) were briefly described. Participants were asked to select one to determine the initiative's success."
+  }
+]

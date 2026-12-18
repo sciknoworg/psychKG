@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": "Brazilian participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded participants' decisions in each PGG round, coded as 'Response' with '0' for 'Free-ride' and '1' for 'Cooperate.'"
+  },
+  {
+    "construct": "reputation perception",
+    "normalized_construct": null,
+    "measured_by": "Reputation Perception Scale",
+    "population": "Brazilian participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the PGG rounds, participants rated the perceived reputation of their group on a 6-point Likert scale from '0' (Not cooperative at all) to '5' (Very cooperative). We used this measure to assess the shared beliefs of the participants about the group they were playing with."
+  },
+  {
+    "construct": "generosity",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "Brazilian participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Post-reputation assessment, all participants played a round of the Dictator Game (DG) to measure their generosity (Forsythe et al., 1994)."
+  }
+]

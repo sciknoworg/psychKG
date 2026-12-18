@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "1-10 scale",
+    "population": "203 participants",
+    "setting": "online decision-making task",
+    "statistic": "mean confidence = 6.20, s.d = 2.35, range 1-10",
+    "reliability": null,
+    "justification": "After the image had disappeared, participants were asked to give an estimate of the correct number of animals by using a slider, and to rate their confidence in their estimate on a scale from 1 ('Not confident at all') to 10 ('Extremely confident')."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "Low or High confidence rating",
+    "population": "213 participants",
+    "setting": "online prediction task",
+    "statistic": "Participants reported \"Low\" confidence ratings on 44% of the rounds, and \"High\" confidence in the remaining 56%",
+    "reliability": null,
+    "justification": "First, participants completed a 'solo condition', in which they were prompted to provide a first prediction by using a slider, and rated their confidence in it by clicking on one of two buttons, 'low' or 'high'."
+  },
+  {
+    "construct": "social information use",
+    "normalized_construct": null,
+    "measured_by": "relative adjustment from first to second estimates",
+    "population": "participants in both experiments",
+    "setting": "online decision-making tasks",
+    "statistic": "Overall, participants revised their judgments in the direction of social information by .37 in experiment 1, and by .30 in experiment 2.",
+    "reliability": null,
+    "justification": "We measure social information use (s) as the relative adjustment from first to second estimates (see Fig. 1 for formal definition)."
+  },
+  {
+    "construct": "adjustment heuristics",
+    "normalized_construct": null,
+    "measured_by": "stay, compromise and copy strategies",
+    "population": "participants",
+    "setting": "online decision-making tasks",
+    "statistic": "Overall, 'compromise' was most frequent (experiment 1: 72%, experiment 2 60% of cases), followed by 'stay' (19% and 30%), while 'copy' was rare (9%, and 8%)",
+    "reliability": null,
+    "justification": "In addition to measuring adjustments in each round, we considered three heuristics: stay (ignore social information; = 0), compromise (move towards social information, 0 < < 1) and copy (adopt social information, = 1) (19,23)."
+  }
+]

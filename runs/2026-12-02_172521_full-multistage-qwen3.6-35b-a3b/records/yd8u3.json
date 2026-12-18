@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Financial literacy",
+    "normalized_construct": null,
+    "measured_by": "Financial literacy index",
+    "population": "1,110 Italian individuals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess financial literacy, respondents were asked to answer four questions regarding the investment domain."
+  },
+  {
+    "construct": "Financial risk attitude",
+    "normalized_construct": null,
+    "measured_by": "Kapteyn and Teppa (2011) scale",
+    "population": "1,110 Italian individuals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "ω = .661; ω = .757",
+    "justification": "Financial risk attitude (i.e., the general construct that consists of risk tolerance and risk aversion) was measured using a six-item scale retrieved from Kapteyn and Teppa (2011)."
+  },
+  {
+    "construct": "Financial self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "Financial Self-Efficacy Scale (FSES)",
+    "population": "1,110 Italian individuals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "ω = .730",
+    "justification": "The measure of financial self-efficacy has been assessed with the Financial Self-Efficacy Scale (FSES; Lown, 2011), a single-factor scale composed of six items (ω = .730) measuring individuals' perceived difficulties and confidence (e.g., \"When faced with a financial challenge, I have a hard time figuring out a solution\")."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "BIS-15",
+    "population": "1,110 Italian individuals",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "ω = .804; ω = .715; ω = .697",
+    "justification": "Levels of individual impulsivity were measured with BIS-15, a 15-item psychometric instrument developed by Spinella (2007)."
+  }
+]

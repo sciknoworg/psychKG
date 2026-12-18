@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "agentic anger",
+    "normalized_construct": null,
+    "measured_by": "Negative Activation Rating Scales",
+    "population": "healthy young adults",
+    "setting": "laboratory task",
+    "statistic": "r = +.559, p < .001",
+    "reliability": null,
+    "justification": "The separate 10-point rating scale of NARS negative activation (NA) assessed the relative absence to the strong presence of negatively valenced agentic emotion: 1=placid, 2=calm, 3=relaxed, 4=annoyed, 5=tense, 6=nervous, 7=distressed, 8=jittery, 9=hostile, 10=contemptful (Morrone et al., 2000;Weyandt et al., 2018)."
+  },
+  {
+    "construct": "exuberance",
+    "normalized_construct": null,
+    "measured_by": "Positive Activation Rating Scales",
+    "population": "healthy young adults",
+    "setting": "laboratory task",
+    "statistic": "r = +.559, p < .001",
+    "reliability": null,
+    "justification": "The 10 point rating scale of PARS positive activation (PA) assessed the relative absence to the strong presence of positively valenced agentic emotion: 1=depressed/sluggish, 2=dull/tired, 3=pleasant/fresh, 4=cheerful/lively, 5=delighted/energetic, 6=enthused/peppy, 7=thrilled/strong, 8=exuberant/vigorous, 9=elated/exhilarated, 10=ecstatic/invincible (Morrone et al., 2000)."
+  },
+  {
+    "construct": "trait agency",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form",
+    "population": "healthy young adults",
+    "setting": "self-report survey",
+    "statistic": "r = +.36, p = .011",
+    "reliability": null,
+    "justification": "Personality traits were assessed using the Multidimensional Personality Questionnaire Brief Form (MPQ-BF, (Patrick, Curtin, & Tellegen, 2002a)), an empirically-derived instrument with an orthogonal factor structure. The primary trait of interest was social potency (SP), a measure of trait agency."
+  },
+  {
+    "construct": "subjective elation",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scale",
+    "population": "healthy young adults",
+    "setting": "laboratory task",
+    "statistic": "r = .37, p = .011",
+    "reliability": null,
+    "justification": "Subjective elation was rated on a 100 mm visual analogue scale (VAS, (Wewers & Lowe, 1990)) ranging from 'not at all' to 'extremely,' providing a subjective measure of positive incentive tone."
+  },
+  {
+    "construct": "subjective arousal",
+    "normalized_construct": null,
+    "measured_by": "Profile of Mood States Arousal scale",
+    "population": "healthy young adults",
+    "setting": "laboratory task",
+    "statistic": "r = -.10, p = .55",
+    "reliability": null,
+    "justification": "The Profile of Mood States (POMS, (McNair & Droppleman, 1971)) Arousal scale provided a measure of subjective arousal."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "Profile of Mood States anxiety scale",
+    "population": "healthy young adults",
+    "setting": "laboratory task",
+    "statistic": "r = .19, p = .27",
+    "reliability": null,
+    "justification": "State anxiety was evaluated by the POMS anxiety scale (McNair & Droppleman, 1971) and a 100 mm VAS scale (Wewers & Lowe, 1990) with anxiety rated from 'not at all' to 'extremely.'"
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form Stress Reaction scale",
+    "population": "healthy young adults",
+    "setting": "self-report survey",
+    "statistic": "r = -.32, p = .044",
+    "reliability": null,
+    "justification": "Nonagentic traits were (1) stress reaction (SR), a measure of trait anxiety and sensitivity to uncertainty and negative evaluation, relevant to sensitivity to negative feedback;"
+  },
+  {
+    "construct": "trait impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form Control scale",
+    "population": "healthy young adults",
+    "setting": "self-report survey",
+    "statistic": "r = -.11, p = .52",
+    "reliability": null,
+    "justification": "(2) control (CON), a measure of trait behavioral planfulness as opposed to spontaneity, relevant to impulsivity;"
+  },
+  {
+    "construct": "trait affiliation",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form Social Closeness scale",
+    "population": "healthy young adults",
+    "setting": "self-report survey",
+    "statistic": "r = .34, p = .035",
+    "reliability": null,
+    "justification": "(3) social closeness (SC), a measure of trait affiliation rather than agency;"
+  },
+  {
+    "construct": "trait fear",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form Harm Avoidance scale",
+    "population": "healthy young adults",
+    "setting": "self-report survey",
+    "statistic": "r = -.02, p = .91",
+    "reliability": null,
+    "justification": "(4) harm avoidance (HA), a measure of trait fear rather than anxiety;"
+  },
+  {
+    "construct": "trait immersive emotion",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form Absorption scale",
+    "population": "healthy young adults",
+    "setting": "self-report survey",
+    "statistic": "r = -.16, p = .33",
+    "reliability": null,
+    "justification": "(5) absorption (ABS), a measure of mental-emotional flexibility and capacity for immersive emotion rather than behavioral flexibility;"
+  },
+  {
+    "construct": "trait interpersonal aggression",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Personality Questionnaire Brief Form Aggression scale",
+    "population": "healthy young adults",
+    "setting": "self-report survey",
+    "statistic": "r = -.17, p = .32",
+    "reliability": null,
+    "justification": "(6) aggression (AG), a measure of trait hostility and intent to harm (Childs, White, & de Wit, 2014;Depue & White, 2010;Grodin & White, 2015;Morrone et al., 2000;Patrick et al., 2002a;White & Depue, 1999;White, Grover, & de Wit, 2006)."
+  }
+]

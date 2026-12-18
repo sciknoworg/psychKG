@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "Leader narcissism",
+    "normalized_construct": null,
+    "measured_by": "Childhood Narcissism Scale",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "Children completed the 10-item Childhood Narcissism Scale (Thomaes et al., 2008), a well-validated method for assessing childhood narcissism as a unified and continuous personality trait (Thomaes & Brummelman, 2016)."
+  },
+  {
+    "construct": "Follower self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-Esteem Scale",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "Children completed the 10-item Rosenberg Self-Esteem Scale (Rosenberg, 1965; e.g., \"I am satisfied with myself as a person\"), a well-validated unidimensional scale widely used to measure global self-esteem in children on a continuum (Krauss et al., 2020;Lei DOMINANCE COMPLEMENTARITY IN CHILDHOOD et al., 2020;Thomaes et al., 2008Thomaes et al., , 2010."
+  },
+  {
+    "construct": "Perceived leader effectiveness",
+    "normalized_construct": null,
+    "measured_by": "4-item measure",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "After the group task, followers assessed the perceived effectiveness of their leader with a 4-item measure (De Hoogh et al., 2005)."
+  },
+  {
+    "construct": "Future leader preference",
+    "normalized_construct": null,
+    "measured_by": "leadership emergence scale",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the group task, followers rated their future leader preference with 3 items based on the leadership emergence scale (Smith & Foti, 1998)."
+  },
+  {
+    "construct": "State self-esteem",
+    "normalized_construct": null,
+    "measured_by": "State Self-Esteem Scale",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": "α = .83, α = .84",
+    "justification": "Followers reported on their state self-esteem with 3 items from the State Self-Esteem Scale (Thomaes et al., 2010; e.g., \"I feel satisfied with myself\")."
+  },
+  {
+    "construct": "State positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale for Children",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": "α = .89, α = .88",
+    "justification": "Followers reported on their positive state affect with 3 items from the Positive and Negative Affect Scale for Children (Laurent et al., 1999; e.g., \"I feel happy\")."
+  },
+  {
+    "construct": "Perceived inclusion",
+    "normalized_construct": null,
+    "measured_by": "The Children's Rejection Sensitivity Scale",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": "α = .62",
+    "justification": "After the group task, followers reported on the extent to which they felt included by their leader with 3 items from The Children's Rejection Sensitivity Scale (Downey et al., 1998; e.g., \"During the group task, I felt like the leader ignored me\"), which were reverse coded so that higher scores indicated higher inclusion (α = .62)."
+  },
+  {
+    "construct": "Perceived group cohesion",
+    "normalized_construct": null,
+    "measured_by": "Group Cohesiveness Scale",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "After the group task, followers reported on the perceived group cohesion with 3 items from the Group Cohesiveness Scale (O'Reilly et al., 1989;Seashore, 1954)."
+  },
+  {
+    "construct": "Exclusion of others",
+    "normalized_construct": null,
+    "measured_by": "coding protocol",
+    "population": "children ages 7-14",
+    "setting": "observer-coded behaviors",
+    "statistic": null,
+    "reliability": "ICC(A,1) > .78, p < .001",
+    "justification": "The observers were provided with a coding protocol and were trained by the first and fourth author."
+  },
+  {
+    "construct": "Leader aggression",
+    "normalized_construct": null,
+    "measured_by": "The Münster Behavior Coding-System (M-BeCoSy)",
+    "population": "children ages 7-14",
+    "setting": "observer-coded behaviors",
+    "statistic": null,
+    "reliability": "ICC(A,1) = .72, p < .001",
+    "justification": "Aggression of each group member was coded by four trained observers based on The Münster Behavior Coding-System (Grünberg et al., 2018;M-BeCoSy)."
+  },
+  {
+    "construct": "Perceived leader verbal bullying",
+    "normalized_construct": null,
+    "measured_by": "Verbal Bullying Scale",
+    "population": "children ages 7-14",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "Followers reported on the perceived verbal bullying by their leader with 2 items adapted from the Verbal Bullying Scale (Olweus, 1996;Wang et al., 2009; e.g., \"The leader teased me in a mean way\"; α = .85)."
+  },
+  {
+    "construct": "Leader exclusion of followers",
+    "normalized_construct": null,
+    "measured_by": "coding protocol",
+    "population": "children ages 7-14",
+    "setting": "observer-coded behaviors",
+    "statistic": null,
+    "reliability": "ICC(A,1) > .78, p < .001",
+    "justification": "Leaders' exclusion of followers was coded in the same way as for the DOMINANCE COMPLEMENTARITY IN CHILDHOOD followers' exclusion of others."
+  },
+  {
+    "construct": "Leader arrogance",
+    "normalized_construct": null,
+    "measured_by": "The Münster Behavior Coding-System (M-BeCoSy)",
+    "population": "children ages 7-14",
+    "setting": "observer-coded behaviors",
+    "statistic": null,
+    "reliability": "ICC(A,1) = .71, p < .001",
+    "justification": "Arrogance of each group member was coded by four trained observers based on the M-BeCoSy (Grünberg et al., 2018)."
+  }
+]

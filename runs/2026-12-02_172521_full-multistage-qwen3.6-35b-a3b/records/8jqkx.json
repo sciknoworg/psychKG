@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "racial identity",
+    "normalized_construct": null,
+    "measured_by": "self-report measures",
+    "population": "Chinese adults",
+    "setting": "self-report survey",
+    "statistic": "F(1, 78) = 67.65, p < .001, ηp² = .46",
+    "reliability": null,
+    "justification": "Before and after MTPs, the participants were asked to report their racial identities by answering two questions \"To what degree you identify yourself as Asian (or White)?\" on a 7point Likert scale (1 = not at all, and 7 = extremely identify)."
+  },
+  {
+    "construct": "racial identity",
+    "normalized_construct": null,
+    "measured_by": "racial face categorization task",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "F(1, 92) = 4.21, p = .043, ηp² = .04",
+    "reliability": null,
+    "justification": "To test WMTP effects on racial identity shift, we adopted a racial face categorization task (Ge et al., 2009;Zhang et al., 2023)."
+  },
+  {
+    "construct": "personal identity",
+    "normalized_construct": null,
+    "measured_by": "self-report measures",
+    "population": "Chinese adults",
+    "setting": "self-report survey",
+    "statistic": "F(1, 78) = 171.05, p < .001, ηp² = .69",
+    "reliability": null,
+    "justification": "Before and after MTPs, the participants were asked to rate the degree to which they shared personal identity of the wearing facial disguise by answering the question \"To what degree you identify yourself as the facial disguise?\" on a 7-point Likert scale (1 = not at all, 7 = extremely identify)."
+  },
+  {
+    "construct": "personal identity",
+    "normalized_construct": null,
+    "measured_by": "perceptual matching task",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "F(1, 58) = 26.24, p < .001, ηp² = .31",
+    "reliability": null,
+    "justification": "To further assess whether own facial disguise induced personal identity shift by WMTP or AMTP, we measured reaction times (RTs) and response accuracies in a perceptual matching task that revealed faster and more accurate responses to associate a shape with the self than others (i.e., a self-prioritization effect) (Sui et al., 2012)."
+  },
+  {
+    "construct": "racial ingroup bias",
+    "normalized_construct": null,
+    "measured_by": "EEG recording",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "F(1, 58) = 5.02, p = .029, ηp² = .08",
+    "reliability": null,
+    "justification": "Because our results in Experiments 1-4 indicate racial identity shift induced by WMTP, in Experiment 5, we tested the hypothesis that shifting racial identity from Asian toward White in Chinese adults may reduce their racial ingroup biases in empathy. Specifically, we examined whether WMTP relative to AMTP reduces racial ingroup favoritism in EEG response to painful (vs. neutral) expressions, which has been shown in previous studies (Li & Han, 2019;Sheng & Han, 2012;Sheng et al., 2016)."
+  },
+  {
+    "construct": "racial ingroup bias",
+    "normalized_construct": null,
+    "measured_by": "fMRI recording",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "F(1, 78) = 6.91, p = .010, ηp² = .08",
+    "reliability": null,
+    "justification": "We also conducted a whole-brain analysis to examine racial ingroup biases in empathic brain responses by calculating the difference in BOLD signals in response to painful (vs. non-painful) stimuli between perceived Asian and White models before MTPs."
+  },
+  {
+    "construct": "racial ingroup bias",
+    "normalized_construct": null,
+    "measured_by": "altruistic decision-making task",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "b = 0.19, p = .005",
+    "reliability": null,
+    "justification": "We tested this prediction in Experiment 7 by asking Chinese adults to perform an altruistic decisionmaking task before and after WMTP or AMTP (N = 80, 40 in each MTP group). This task was designed to assess how altruistic decision-making was sensitive to racerelated information in faces who were supposed to receive helps."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "EEG recording",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "F(1, 58) = 24.18, p < .001, ηp² = .29",
+    "reliability": null,
+    "justification": "We recorded EEG signals in response to painful and neutral expressions of Asian and White faces from Chinese adults who were randomly assigned to WMTP or AMTP groups (N = 60, 30 in each MTP group)."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "fMRI recording",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "F(1, 78) = 6.91, p = .010, ηp² = .08",
+    "reliability": null,
+    "justification": "The participants were scanned twice before and after MTPs using fMRI while viewing video clips, adopted from previous research (Luo, 2015;Wu & Han, 2021), in which a White or Asian model received a painful stimulation (syringe penetration) to the left or right cheek that induced a painful expression or received a non-painful stimulation (cotton-bud touch) and showed non-painful expressions."
+  },
+  {
+    "construct": "altruistic decision-making",
+    "normalized_construct": null,
+    "measured_by": "altruistic decision-making task",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "b = 0.32, p < .001",
+    "reliability": null,
+    "justification": "We tested this prediction in Experiment 7 by asking Chinese adults to perform an altruistic decisionmaking task before and after WMTP or AMTP (N = 80, 40 in each MTP group)."
+  },
+  {
+    "construct": "implicit attitudes",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": "Chinese adults",
+    "setting": "laboratory task",
+    "statistic": "t(39) = -2.83, p = .007, Cohen's d = -0.45",
+    "reliability": null,
+    "justification": "Finally, we estimated whether WMTP reduced implicit attitudes toward White faces by asking the participants in Experiment 7 to perform a race version of the Implicit Association Test (IAT, (Greenwald et al., 1998;Greenwald et al., 2003) before and after MTPs."
+  }
+]

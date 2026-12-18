@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "prior beliefs",
+    "normalized_construct": null,
+    "measured_by": "Robber task",
+    "population": "279 participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the robber task, participants are asked to imagine they are encountering a robber and must decide whether to relinquish their money or try to fight."
+  },
+  {
+    "construct": "prior beliefs",
+    "normalized_construct": null,
+    "measured_by": "Factory task",
+    "population": "279 participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the other task, referred to as the factory task, participants decide between trying to repair a machine or letting it break."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "279 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.912",
+    "justification": "To measure participants' degree of positive affect, we used the Positive and Negative Affect Schedule (PANAS) ."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Index - Trait (STAI-T)",
+    "population": "279 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.916",
+    "justification": "The trait subscale measures how anxious a person generally feels. For the focus of this study, we only considered the trait subscale STAI-T, but both scales were administered."
+  }
+]

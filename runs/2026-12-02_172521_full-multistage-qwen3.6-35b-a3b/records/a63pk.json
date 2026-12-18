@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "adolescents and young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure risky decision-making in the laboratory, we employed a computerized version of the cups task (Levin & Hart, 2003)."
+  },
+  {
+    "construct": "reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "adolescents and young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To probe how institutional caregiving influences distinct facets of risky decision-making (sensitivity to reward versus risk), we performed a risk-reward (also known as 'risk-return') decomposition to parse the cups task into orthogonal components"
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "adolescents and young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To probe how institutional caregiving influences distinct facets of risky decision-making (sensitivity to reward versus risk), we performed a risk-reward (also known as 'risk-return') decomposition to parse the cups task into orthogonal components"
+  },
+  {
+    "construct": "real-world risky behavior",
+    "normalized_construct": null,
+    "measured_by": "Domain Specific Risk-Taking Scale (DOSPERT)",
+    "population": "adolescents and young adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Child: ω = 0.931, ω-hierarchical = 0.455; Adolescent: ω = 0.887, ω-hierarchical = 0.398",
+    "justification": "In order to gather converging evidence on the impact of ELA on risky behavior, we used multiple regression models to examine whether any group differences in risky behavior (adjusting for age, gender, and IQ) on the cups task also extended to self-reported, 'real-world' risky behavior as assessed by the Domain Specific Risk Taking Scale (DOSPERT)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "adolescents and young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ρ parameter is termed risk aversion and λ is termed loss aversion."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "adolescents and young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ρ parameter is termed risk aversion and λ is termed loss aversion."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "adolescents and young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Where e is Euler's number and μ is known as a choice consistency parameter."
+  },
+  {
+    "construct": "target threshold",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "adolescents and young adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Substantively, we interpret the threshold parameter τ as the amount of reward (in terms of expected value) needed to justify the degree of risk (in terms of uncertainty) associated with a risky option."
+  }
+]

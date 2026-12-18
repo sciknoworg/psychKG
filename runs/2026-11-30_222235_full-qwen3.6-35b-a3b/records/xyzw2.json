@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "subjective risk-attitudes",
+    "normalized_construct": null,
+    "measured_by": "visual analog scales (VAS)",
+    "population": "Japanese university students",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective risk-attitudes were assessed before and after each block using visual analog scales."
+  },
+  {
+    "construct": "subjective satisfaction",
+    "normalized_construct": null,
+    "measured_by": "visual analog scales (VAS)",
+    "population": "Japanese university students",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective satisfaction was collected to assess how participants rated their own strategies."
+  },
+  {
+    "construct": "objective risk-attitudes",
+    "normalized_construct": null,
+    "measured_by": "computational model based on Bayesian decision theory",
+    "population": "Japanese university students",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on Bayesian decision theory, we estimated the optimal plan based on the variability of motor outcomes in each participant. We then assessed the objective risk-attitudes based on the distortion of the observed behavior from the optimal plan."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Explicit racial attitudes",
+    "normalized_construct": null,
+    "measured_by": "Symbolic Racism 2000 scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the nine-item Symbolic Racism 2000 scale (Henry & Sears, 2002) followed by a single-item measure of preferences for Black compared to White people that used a 7-point scale ranging from \"I strongly prefer Black people to White people\" (-3) to \"I strongly prefer White people to Black people\" (+3)."
+  },
+  {
+    "construct": "Implicit racial attitudes",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a seven-block Implicit Association Test (IAT; Greenwald et al., 1998; measuring the strength of the association between the concepts \"Pleasant\" and \"Unpleasant\" and the categories \"White American\" and \"Black American\"."
+  },
+  {
+    "construct": "Implicit racial attitudes",
+    "normalized_construct": null,
+    "measured_by": "Brief Implicit Association Test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a four-block, good-focal Brief Implicit Association Test (BIAT; Sriram & Greenwald, 2009) measuring the strength of the association between the concepts \"Good\" and \"Bad\" and the categories \"White people\" and \"Black people\"."
+  },
+  {
+    "construct": "Internal and External Motivation to Control Prejudice",
+    "normalized_construct": null,
+    "measured_by": "Internal and External Motivation to Control Prejudice scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the same single-item racial preference item as in Study 1, the 10-item Internal and External Motivation to Control Prejudice scale (Plant & Devine, 1998), and two items assessing attitudes toward affirmative action."
+  },
+  {
+    "construct": "Attitudes toward affirmative action",
+    "normalized_construct": null,
+    "measured_by": "Affirmative action items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each of the affirmative action items, participants read a scenario where a White American and Black American candidate were equally qualified for a position, and participants made a \"yes\" or \"no\" decision on whether it was justifiable for the position to more frequently be awarded to the Black American candidate."
+  },
+  {
+    "construct": "Perceived performance on the task",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of performance items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed two items regarding their performance on the task. In the first item, participants rated their perceived performance on the task using a seven-point scale ranging from \"I was extremely easier on Black applicants and tougher on White applicants\" (-3) to \"I was extremely easier on White applicants and tougher on Black applicants\" (+3), and a neutral midpoint of \"I treated both Black and White applicants equally\" (0)."
+  },
+  {
+    "construct": "Desired performance on the task",
+    "normalized_construct": null,
+    "measured_by": "Desired performance items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants reported how they wanted to perform on the task using a similar seven-point scale ranging from \"I wanted to be extremely easier on Black applicants and tougher on White applicants\" (-3) to \"I wanted to be extremely easier on White applicants and tougher on Black applicants\" (+3) and a neutral midpoint of \"I wanted to treat both Black and White applicants equally\" (0)."
+  },
+  {
+    "construct": "Political orientation",
+    "normalized_construct": null,
+    "measured_by": "Political orientation scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All Project Implicit participants reported political orientation on a 7-point scale (-3= Strongly conservative, 0 = Moderate/neutral, +3= Strongly liberal) when they first registered at the site."
+  }
+]

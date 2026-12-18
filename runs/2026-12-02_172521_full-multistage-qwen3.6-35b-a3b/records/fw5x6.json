@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "cumulative normal distribution function",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For choice, we fitted a cumulative normal distribution function Φ( , 2 ) with mean and standard deviation to the function that plots the probability of choosing distribution 2 as a function of the number presented."
+  },
+  {
+    "construct": "point of subjective equality",
+    "normalized_construct": null,
+    "measured_by": "cumulative normal distribution function",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In choice fitting, is the point of subjective equality (PSE)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After making the decision, participants rated their confidence about the accuracy of the decision on a 4-point scale by pressing \"1\", \"2\", \"3\", or \"4\" on the keyboard (\"1\" = low confidence, \"4\" = high confidence)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "raised Gaussian functions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For confidence and RT, we fit raised Gaussian functions × ϕ( , 2 ) + , where is the mean, is and standard deviation, is a parameter that \"raises\" the distribution so that it converges to (rather than 0) when extended to −∞ or ∞, and is a parameter that \"stretches\" the height of the distribution to match the units of the confidence and RT data."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "raised Gaussian functions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For confidence and RT, we fit raised Gaussian functions × ϕ( , 2 ) + , where is the mean, is and standard deviation, is a parameter that \"raises\" the distribution so that it converges to (rather than 0) when extended to −∞ or ∞, and is a parameter that \"stretches\" the height of the distribution to match the units of the confidence and RT data."
+  },
+  {
+    "construct": "drift rate bias",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift-diffusion model (HDDM) toolbox",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted drift-diffusion model analyses using the hierarchical drift-diffusion model (HDDM) toolbox (Wiecki et al., 2013)."
+  },
+  {
+    "construct": "starting point",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift-diffusion model (HDDM) toolbox",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted drift-diffusion model analyses using the hierarchical drift-diffusion model (HDDM) toolbox (Wiecki et al., 2013)."
+  }
+]

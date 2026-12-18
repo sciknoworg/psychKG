@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Objective numeracy",
+    "normalized_construct": null,
+    "measured_by": "11-item objective numeracy battery",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": "M = 6.58, Mdn = 7, SD = 2.86",
+    "reliability": null,
+    "justification": "We propose that one factor with the potential to moderate framing effects is objective numeracy, i.e., one's ability to understand and use numerical information, as assessed by a battery of questions that gauge respondents' understanding of basic mathematical concepts and probabilistic reasoning 13 ."
+  },
+  {
+    "construct": "Political knowledge",
+    "normalized_construct": null,
+    "measured_by": "series of six questions on the political system and US political issues",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given our use of Realpolitik frames on the May 2023 US debt ceiling debates in US Congress, we would expect that, in addition to objective Numeracy, Political Knowledge (assessed with a series of six questions on the political system and US political issues; see the Survey Question Wording and Coding and Figure SM2 in the Supplementary Materials for complete details) might also play a role in decision-making under risk."
+  },
+  {
+    "construct": "Decision-making under risk",
+    "normalized_construct": null,
+    "measured_by": "Jobs Gained and Jobs Lost frames",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": "M = 0.67, SD = 0.47",
+    "reliability": null,
+    "justification": "Following these questions, one-half of respondents were randomly assigned to receive the Jobs Gained frame; the other one-half of respondents received the Jobs Lost frame. All respondents were presented with the following question and asked to choose between two, objectively equivalent options:"
+  }
+]

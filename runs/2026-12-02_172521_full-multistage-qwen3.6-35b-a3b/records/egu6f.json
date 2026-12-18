@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "diagnostic impression",
+    "normalized_construct": null,
+    "measured_by": "forced choice from four pre-defined options",
+    "population": "Australian paramedics and undergraduate paramedicine students",
+    "setting": "experimental study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study used a repeated-measures experimental design that manipulated four levels of likelihood and measured self-reports of typicality and confidence on five-point ordinal scales and impression as a forced choice from four pre-defined options."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "five-point ordinal scale",
+    "population": "Australian paramedics and undergraduate paramedicine students",
+    "setting": "experimental study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study used a repeated-measures experimental design that manipulated four levels of likelihood and measured self-reports of typicality and confidence on five-point ordinal scales and impression as a forced choice from four pre-defined options."
+  },
+  {
+    "construct": "subjective typicality",
+    "normalized_construct": null,
+    "measured_by": "five-point ordinal scale",
+    "population": "Australian paramedics and undergraduate paramedicine students",
+    "setting": "experimental study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study used a repeated-measures experimental design that manipulated four levels of likelihood and measured self-reports of typicality and confidence on five-point ordinal scales and impression as a forced choice from four pre-defined options."
+  },
+  {
+    "construct": "answer fluency",
+    "normalized_construct": null,
+    "measured_by": "response time for the impression",
+    "population": "Australian paramedics and undergraduate paramedicine students",
+    "setting": "experimental study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Answer fluency was measured as the response time for the impression; timing commenced from when the options were presented and stopped with the participant's first recorded impression."
+  },
+  {
+    "construct": "experience",
+    "normalized_construct": null,
+    "measured_by": "self-reported years of experience",
+    "population": "practicing paramedics",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Comparatively, paramedic participants in this study were highly experienced in their roles, with a median 13 years of experience."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "category learning",
+    "normalized_construct": null,
+    "measured_by": "categorization task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were instructed that they would be shown simple objects composed of different features and that the task was to learn which object belonged to one of two categories through corrective feedback."
+  },
+  {
+    "construct": "category decision making",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Model (HDDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This relationship was evaluated with DDM simulations implemented with the Hierarchical Drift Diffusion Model (HDDM) library (Wiecki, Sofer, & Frank, 2013), which performs hierarchical Bayesian parameter estimation to predict response choices and times."
+  },
+  {
+    "construct": "category evidence",
+    "normalized_construct": null,
+    "measured_by": "Generalized Context Model (GCM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we generated predictions of category evidence with the GCM (Nosofsky, 1986)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Exemplar-Based Random Walk (EBRW) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Exemplar-Based Random Walk (EBRW) model (Nosofsky & Palmeri, 1997) formalizes category decisions as an evidence accumulation process."
+  },
+  {
+    "construct": "neural activation",
+    "normalized_construct": null,
+    "measured_by": "functional magnetic resonance imaging (fMRI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We uniquely combine functional magnetic resonance imaging with drift diffusion and exemplar-based categorization models to show that trial-by-trial fluctuations in neural activation from regions of occipital, cingulate, and lateral prefrontal cortices are linked to category decisions."
+  },
+  {
+    "construct": "BOLD response",
+    "normalized_construct": null,
+    "measured_by": "functional magnetic resonance imaging (fMRI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This approach provides whole brain voxel-level estimates of BOLD response for each trial across the entire experiment (i.e., the degree of brain activation on each trial for each participant)."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The brain-based DDM analysis offers a means for accounting for this trial-by-trial variability in response choices and times with neural function."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "categorization task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Test performance showed typical accuracy (middle) and median reaction time (bottom) performance as in previous reports (e.g., Medin & Schaffer, 1978)."
+  }
+]

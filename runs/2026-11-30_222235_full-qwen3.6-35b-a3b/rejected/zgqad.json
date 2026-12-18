@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.2
+    },
+    "record": {
+      "construct": "crash decisions",
+      "normalized_construct": null,
+      "measured_by": "driving simulator",
+      "population": "undergraduate participants",
+      "setting": "driving simulator",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants were faced with the decision to (a) continue driving straight and hit the pedestrian, (b) veer to the left and hit the car (or pedestrian and car), or (c) swerve to the right and hit a barrier."
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "drug craving",
+    "normalized_construct": null,
+    "measured_by": "Obsessive Compulsive Drug Use Scale (OCDUS)",
+    "population": "female opioid and/or methamphetamine users",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will use the total score of Obsessive Compulsive Drug Use Scale (OCDUS) 35 as a primary outcome measure for drug craving in the past week."
+  },
+  {
+    "construct": "diagnosis",
+    "normalized_construct": null,
+    "measured_by": "Mini-International Neuropsychiatric Interview (MINI)",
+    "population": "female opioid and/or methamphetamine users",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To participate in this trial, subjects must (1) be 18 and 55 years old; (2) enrolled in WIR within 6 months, (3) diagnosed with OUD and/or MUD (based on the Mini-International Neuropsychiatric Interview (MINI) diagnostic interview for DSM-5 21 ) over the last 12 months;"
+  }
+]

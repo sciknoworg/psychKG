@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Meta-Cognitive Awareness",
+    "normalized_construct": null,
+    "measured_by": "MCAI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "S1 will be done with validated questionnaires: e.g. MCAI (Schraw & Dennison, 1994), SRQ (Aubrey et al., 1994), REQ (Gross & John, 2003), IRI (Davis, 1983), CIS (de Vries et al., 2013), SIMS (Guay et al., 2002)."
+  },
+  {
+    "construct": "Perspective Taking",
+    "normalized_construct": null,
+    "measured_by": "IRI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "S1 will be done with validated questionnaires: e.g. MCAI (Schraw & Dennison, 1994), SRQ (Aubrey et al., 1994), REQ (Gross & John, 2003), IRI (Davis, 1983), CIS (de Vries et al., 2013), SIMS (Guay et al., 2002)."
+  },
+  {
+    "construct": "Communication Styles",
+    "normalized_construct": null,
+    "measured_by": "CIS",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "S1 will be done with validated questionnaires: e.g. MCAI (Schraw & Dennison, 1994), SRQ (Aubrey et al., 1994), REQ (Gross & John, 2003), IRI (Davis, 1983), CIS (de Vries et al., 2013), SIMS (Guay et al., 2002)."
+  },
+  {
+    "construct": "Self-Regulation",
+    "normalized_construct": null,
+    "measured_by": "SRQ",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "S1 will be done with validated questionnaires: e.g. MCAI (Schraw & Dennison, 1994), SRQ (Aubrey et al., 1994), REQ (Gross & John, 2003), IRI (Davis, 1983), CIS (de Vries et al., 2013), SIMS (Guay et al., 2002)."
+  },
+  {
+    "construct": "Motivational structures",
+    "normalized_construct": null,
+    "measured_by": "SIMS",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "S1 will be done with validated questionnaires: e.g. MCAI (Schraw & Dennison, 1994), SRQ (Aubrey et al., 1994), REQ (Gross & John, 2003), IRI (Davis, 1983), CIS (de Vries et al., 2013), SIMS (Guay et al., 2002)."
+  },
+  {
+    "construct": "Judgement of self",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Mannequin",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the CyO (P1) commences the Cyber Task he/she will answer a SAM relating to performance prediction/judgement of self."
+  }
+]

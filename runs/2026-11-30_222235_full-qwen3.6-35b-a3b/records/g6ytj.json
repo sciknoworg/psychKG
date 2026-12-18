@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Fixation duration",
+    "normalized_construct": null,
+    "measured_by": "VR simulation",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "There was found to be an overall increase in fixation durations from pre to post [F(1,35) = 11.86, p = .002, η 2 = 0.07]",
+    "reliability": null,
+    "justification": "Fixation duration refers to the average length of the fixations (periods in which the eye dwells in a single location) within a selected time period."
+  },
+  {
+    "construct": "Search rate",
+    "normalized_construct": null,
+    "measured_by": "VR simulation",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "An overall reduction in search rate was found [F(1,35) = 35.35, p < .001, η 2 = 0.18]",
+    "reliability": null,
+    "justification": "Search rate is calculated from the number of fixations divided by their average duration and indicates whether the performer is using a visual strategy of a few long fixations (low search rate) or more frequent and shorter fixations (high search rate)."
+  },
+  {
+    "construct": "Gaze transition entropy",
+    "normalized_construct": null,
+    "measured_by": "VR simulation",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "There was an overall reduction in entropy from pre to post [F(1,35) = 9.33, p = .004, η 2 = 0.06]",
+    "reliability": null,
+    "justification": "To characterise the randomness of the room searches we adopted a simple measure of entropy described by Shannon and Weaver (1949), known as Gaze Transition Entropy (Lounis et al., 2021)."
+  },
+  {
+    "construct": "Saccadic angle and intersaccadic shifts",
+    "normalized_construct": null,
+    "measured_by": "VR simulation",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "There was, however, a narrowly significant group-by-time interaction [F(2,34) = 3.54, p = .04, η 2 = 0.07].",
+    "reliability": null,
+    "justification": "We calculated saccadic angle (θ) using the following formula"
+  },
+  {
+    "construct": "Time to fixate first target",
+    "normalized_construct": null,
+    "measured_by": "VR simulation",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "There was no overall change in the time to fixate the first target from pre to post [F(1,35) = 0.01, p = .93, η 2 = 0.00]",
+    "reliability": null,
+    "justification": "To assess whether participants were locating threats in the room more quickly after training, we calculated the time to fixate first target, which represented the duration (in seconds) from entering the room to when the participant's gaze vector first intersected with a target."
+  },
+  {
+    "construct": "Search order met",
+    "normalized_construct": null,
+    "measured_by": "VR simulation",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "The pairwise comparisons showed no differences at either baseline (ps > .06) or post-training (ps = .21), but the interaction was driven by a significant increase in how often the search order was met in the FBEMT group (p = .05)",
+    "reliability": null,
+    "justification": "A proxy measure for correct search order was used that was based on whether participants made a fixation to the back wall before one of the corners near the door."
+  },
+  {
+    "construct": "Failures to inhibit fire",
+    "normalized_construct": null,
+    "measured_by": "VR simulation software",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "The ANOVA showed an overall reduction in failures to inhibit fire [F(1,35) = 15.47, p < .001, η 2 = 0.11]",
+    "reliability": null,
+    "justification": "Failures to inhibit fire -number of instances where shots landed on non-threatening targets, which was automatically detected by the VR simulation (calculated as a proportion of non-threat targets);"
+  },
+  {
+    "construct": "Time to shoot all hostiles",
+    "normalized_construct": null,
+    "measured_by": "VR simulation software",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "There was no overall change in time to clear hostiles from pre to post [F(1,34) = 0.49, p = .49, η 2 = 0.00]",
+    "reliability": null,
+    "justification": "Time to shoot all hostiles -the time from entering the room until all hostile targets had been shot, as calculated by the VR software (in seconds);"
+  },
+  {
+    "construct": "Proportion of hostiles cleared",
+    "normalized_construct": null,
+    "measured_by": "VR simulation software",
+    "population": "British Army and Royal Navy personnel",
+    "setting": "virtual reality simulation",
+    "statistic": "There was an overall increase in the percent of hostiles cleared [F(1,35) = 9.22, p = .005, η 2 = 0.11]",
+    "reliability": null,
+    "justification": "Missed hostiles -whether there were any threatening targets left in the room that were not successfully shot, as calculated by the VR software (as a proportion of all hostile targets)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "impartial intergenerational beneficence",
+    "normalized_construct": null,
+    "measured_by": "Impartial Intergenerational Beneficence Inventory (IIBI)",
+    "population": "U.S. American participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "all as ≥ 0.97",
+    "justification": "In all studies, IIB was measured with the Impartial Intergenerational Beneficence Inventory (IIBI 21 )."
+  },
+  {
+    "construct": "moral obligation",
+    "normalized_construct": null,
+    "measured_by": "moral obligation measure",
+    "population": "U.S. American participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The moral obligation measure was captured on a 0-10 slider scale, with 0 = no moral obligation, 5 = half as much obligation as the present generation, and 10 = the same moral obligation as the present generation."
+  },
+  {
+    "construct": "moral concern",
+    "normalized_construct": null,
+    "measured_by": "zero-sum moral concern measure",
+    "population": "U.S. American participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the zero-sum measure of moral concern, participants were instructed that they had a total of 100 moral concern points that could be distributed to different future generations."
+  },
+  {
+    "construct": "moral concern",
+    "normalized_construct": null,
+    "measured_by": "Moral Expansiveness Scale (MES)",
+    "population": "U.S. American participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 2, positive-sum moral concern for future generations was captured with an intergenerationally adapted version of the Moral Expansiveness Scale (MES 45 ) that has been validated and utilized in the emerging published literature on intergenerational beneficence 7 ."
+  },
+  {
+    "construct": "intergenerational concern",
+    "normalized_construct": null,
+    "measured_by": "single-item measures with open-ended responses",
+    "population": "U.S. American participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Single-item measures with open ended responses allowing participants to enter their beliefs regarding the number of generations that should be considered in collective decisions made by individuals and governments were utilized in Studies 1a and 1b respectively."
+  }
+]

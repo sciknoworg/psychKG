@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiological Studies Depression Scale (CES-D)",
+    "population": "community sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine whether motivation and pleasure had a unique relationship to learning strategies, beyond depression symptoms, we assessed depression symptoms using the Center for Epidemiological Studies Depression Scale(CES-D; Radloff, 1977)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Running Span task",
+    "population": "community sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a Running Span task to assess working memory."
+  },
+  {
+    "construct": "model-free and model-based learning",
+    "normalized_construct": null,
+    "measured_by": "two-stage decision-making task",
+    "population": "community sample",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The current study utilizes a two-stage decisionmaking task to assess the relative contribution of model-free vs model-based learning in relation to measures that assess motivation, pleasure, and cognition in a community sample (n=127)."
+  }
+]

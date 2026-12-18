@@ -1,0 +1,28 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "zero-shot compositional reasoning",
+      "measured_by": "multi-armed bandit paradigm",
+      "population": "adults recruited via Prolific",
+      "setting": "online behavioural study",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "zero-shot compositional reasoning",
+      "measured_by": "compositional bandit task",
+      "population": "adults recruited via Prolific",
+      "setting": "online behavioural study",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

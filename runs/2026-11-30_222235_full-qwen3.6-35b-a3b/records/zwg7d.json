@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "core symptoms of Generalized Anxiety Disorder",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder Questionnaire (GAD7)",
+    "population": "adults aged 18-60 recruited via Amazon's Mechanical Turk",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Internal consistency in the present study was excellent ( = .93).",
+    "justification": "The GAD7 is a 7-item scale designed to measure the core symptoms of Generalized Anxiety Disorder per the DSM-5 (American Psychiatric Association [AMA], 2013). Participants reported the extent to which they experienced each symptom over a retrospective period of 2 weeks using a Likert scale ranging from 0 (not at all) to 3 (nearly every day). Internal consistency in the present study was excellent ( = .93)."
+  },
+  {
+    "construct": "negative affect, physiological arousal, and general anxiety/tension",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": "adults aged 18-60 recruited via Amazon's Mechanical Turk",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Internal consistency in the present study was excellent for Depression ( = .94), Anxiety ( = .90), and Stress ( = .90).",
+    "justification": "The DASS is a 21-item scale designed to measure negative affect (depression), physiological arousal (anxiety), and general anxiety/tension (stress). Participants reported how much each statement applied to them over the past week using a Likert scale ranging from 0 (did not apply at all) to 3 (applied very much or most of the time). Internal consistency in the present study was excellent for Depression ( = .94), Anxiety ( = .90), and Stress ( = .90)."
+  },
+  {
+    "construct": "aversion to the uncertainty of a negative event occurring",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale -Short form (IUS-SF)",
+    "population": "adults aged 18-60 recruited via Amazon's Mechanical Turk",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Internal consistency in the present study was excellent for the total score ( = .94), Inhibitory Anxiety ( = .91), and Prospective Anxiety ( = .90).",
+    "justification": "The IUS-SF is a 12-item scale designed to measure one's aversion to the uncertainty of a negative event occurring (Carleton et al., 2007). Participants rated how much they agreed with each statement on a Likert scale from 1 (not at all characteristic of me) to 5 (entirely characteristic of me). Internal consistency in the present study was excellent for the total score ( = .94), Inhibitory Anxiety ( = .91), and Prospective Anxiety ( = .90)."
+  },
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "Decision Under Ambiguity and Risk Task (DART)",
+    "population": "adults aged 18-60 recruited via Amazon's Mechanical Turk",
+    "setting": "online behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision under ambiguity and risk task (DART) was developed to expand on the principles of a similar task (Levy et al., 2010). In contrast to the previously used version, wherein participants were only presented with one option at a time, to be compared to an option that was not visually presented (i.e., a fixed reference), the DART required participants to choose between two lotteries displayed side-by-side on each trial (which reduced memory load as compared to the original version)."
+  }
+]

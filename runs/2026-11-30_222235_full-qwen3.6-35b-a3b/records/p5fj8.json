@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Traditionalism",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire (MFQ-r)",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.88, McDonald's ω = 0.88",
+    "justification": "The first factor was labelled 'Traditionalism' and was comprised of items such as \"Respect for authority is something all children need to learn\" and \"Whether or not someone conformed to the traditions of society\". This cluster of items relate to the binding principles (Cronbach's α = 0.88, McDonald's ω = 0.88)."
+  },
+  {
+    "construct": "Compassion",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire (MFQ-r)",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.76, McDonald's ω = 0.77",
+    "justification": "The second factor was labelled 'Compassion' and contained items such as \"Whether or not someone cared for someone weak or vulnerable\" and \"Whether or not someone suffered emotionally\". This cluster pertains to the individualizing principles of respect for individuality, fair treatment, and the elimination of judgments based on established social hierarchy or group membership (Cronbach's α = 0.76, McDonald's ω = 0.77)."
+  },
+  {
+    "construct": "Liberty",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire (MFQ-r)",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.72, McDonald's ω = 0.73",
+    "justification": "The third factor was labelled 'Liberty' and contained items such as \"The government interferes far too much in our everyday lives\" and \"People who are successful in business have a right to enjoy their wealth as they see fit\". This collection of items exclusively came from Iyer et al.'s (2012) liberty questionnaire, suggesting that these items related to a distinct orientation toward individuality and freedom from external control (Cronbach's α = 0.72, McDonald's ω = 0.73)."
+  },
+  {
+    "construct": "Moral foundations",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire (MFQ)",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 32-item MFQ (Graham et al., 2009) was administered to examine participants' endorsement of each of established moral foundations (care, fairness, authority, loyalty, and purity). Each foundation is assessed using six items, with these being scored using a six-point Likert scale."
+  },
+  {
+    "construct": "Political orientation",
+    "normalized_construct": null,
+    "measured_by": "11-point scale",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants provided personal information about their sex, age, level of education (pre-/post-degree), party vote at the last general election, planned vote in the EU referendum, and their general political views (measured using an 11-point scale anchored from -5 to +5; negative scores = liberal, positive scores = conservative)."
+  },
+  {
+    "construct": "EU referendum voting intentions",
+    "normalized_construct": null,
+    "measured_by": "self-reported voting intentions",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the predictive validity of the MFQ-r, a binary logistic regression was run to predict self-reported EU referendum voting intentions."
+  }
+]

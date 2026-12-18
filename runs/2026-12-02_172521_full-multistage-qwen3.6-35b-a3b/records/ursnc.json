@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "trustworthiness perceptions",
+    "normalized_construct": null,
+    "measured_by": "trustworthiness ratings",
+    "population": "students from the University of Zurich and U.S. American participants recruited from Amazon Mechanical Turk",
+    "setting": "laboratory and online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After participants indicated their decisions, they viewed the facial photographs again and rated how trustworthy they appear. I refer to these ratings as participants' individual judgments."
+  },
+  {
+    "construct": "trust decisions",
+    "normalized_construct": null,
+    "measured_by": "trust game",
+    "population": "students from the University of Zurich and U.S. American participants recruited from Amazon Mechanical Turk",
+    "setting": "laboratory and online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first learned the rules of the trust game and then played a series of 32 rounds in the role of the trustor."
+  }
+]

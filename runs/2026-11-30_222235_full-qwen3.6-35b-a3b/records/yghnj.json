@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "decision conflict",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "undergraduate students and online participants",
+    "setting": "laboratory and online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify conflict in resource allocation decisions, we use a mouse-tracking paradigm."
+  },
+  {
+    "construct": "decision conflict",
+    "normalized_construct": null,
+    "measured_by": "reaction times",
+    "population": "undergraduate students and online participants",
+    "setting": "laboratory and online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to mouse movement, we also measure reaction time (RT), i.e., the time it takes to react to a stimulus. RT is also considered a measure of cognitive conflict, with longer reaction times indicating greater difficulty in overcoming conflicting responses (Berlyne, 1957;Stroop, 1935)."
+  },
+  {
+    "construct": "decision conflict",
+    "normalized_construct": null,
+    "measured_by": "maximum absolute deviation (MAD)",
+    "population": "undergraduate students and online participants",
+    "setting": "laboratory and online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded mouse trajectories and used MAD, AUC, prototype classification, and reaction times as measures of conflict."
+  },
+  {
+    "construct": "decision conflict",
+    "normalized_construct": null,
+    "measured_by": "area under the curve (AUC)",
+    "population": "undergraduate students and online participants",
+    "setting": "laboratory and online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded mouse trajectories and used MAD, AUC, prototype classification, and reaction times as measures of conflict."
+  },
+  {
+    "construct": "decision conflict",
+    "normalized_construct": null,
+    "measured_by": "prototypical classification",
+    "population": "undergraduate students and online participants",
+    "setting": "laboratory and online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded mouse trajectories and used MAD, AUC, prototype classification, and reaction times as measures of conflict."
+  }
+]

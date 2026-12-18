@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "perceived financial affluence",
+    "normalized_construct": null,
+    "measured_by": "Material and Time Affluence Scale (MATAS)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": "r = 0.243, P = 0.001",
+    "reliability": null,
+    "justification": "We assessed participants' perceptions of their financial affluence using the material affluence subscale from the Material and Time Affluence Scale (MATAS) 44 ."
+  },
+  {
+    "construct": "performance-related anxiety",
+    "normalized_construct": null,
+    "measured_by": "short math anxiety rating scale (sMARS)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": "math anxiety: r169 = -0.303, corrected P < 0.001",
+    "reliability": null,
+    "justification": "Performance-related anxiety levels were measured using the short math anxiety rating scale (sMARS) 45 and the test anxiety inventory (TAI) 46 ."
+  },
+  {
+    "construct": "performance-related anxiety",
+    "normalized_construct": null,
+    "measured_by": "test anxiety inventory (TAI)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": "test anxiety: r169 = -0.227, corrected P = 0.003",
+    "reliability": null,
+    "justification": "Performance-related anxiety levels were measured using the short math anxiety rating scale (sMARS) 45 and the test anxiety inventory (TAI) 46 ."
+  },
+  {
+    "construct": "growth vs. fixed mindset",
+    "normalized_construct": null,
+    "measured_by": "'Kind of Person' Implicit Theory Scale (KPIT)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, we included the scales measuring individual differences related to motivated behavior: the 'Kind of Person' Implicit Theory Scale (KPIT) 47 to measure a growth vs. fixed mindset, the Regulatory Focus Questionnaire (RFQ) 48 , from which we calculated the delta value between promotion and prevention focus, and the New Generalized Self-Efficacy Scale (NGSE) 49 to measure self-efficacy."
+  },
+  {
+    "construct": "regulatory focus",
+    "normalized_construct": null,
+    "measured_by": "Regulatory Focus Questionnaire (RFQ)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, we included the scales measuring individual differences related to motivated behavior: the 'Kind of Person' Implicit Theory Scale (KPIT) 47 to measure a growth vs. fixed mindset, the Regulatory Focus Questionnaire (RFQ) 48 , from which we calculated the delta value between promotion and prevention focus, and the New Generalized Self-Efficacy Scale (NGSE) 49 to measure self-efficacy."
+  },
+  {
+    "construct": "self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "New Generalized Self-Efficacy Scale (NGSE)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, we included the scales measuring individual differences related to motivated behavior: the 'Kind of Person' Implicit Theory Scale (KPIT) 47 to measure a growth vs. fixed mindset, the Regulatory Focus Questionnaire (RFQ) 48 , from which we calculated the delta value between promotion and prevention focus, and the New Generalized Self-Efficacy Scale (NGSE) 49 to measure self-efficacy."
+  },
+  {
+    "construct": "materialism",
+    "normalized_construct": null,
+    "measured_by": "Material Values Scale (MVS)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included the Material Values Scale (MVS) 50 as well, to consider a potential influence of materialism on the pursuit of monetary gains."
+  },
+  {
+    "construct": "sense of life control",
+    "normalized_construct": null,
+    "measured_by": "single-item question",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also responded to single-item questions assessing their sense of life control and optimism 10 , asking, 'To what extent do you feel in control of your life?'"
+  },
+  {
+    "construct": "optimism",
+    "normalized_construct": null,
+    "measured_by": "single-item question",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also responded to single-item questions assessing their sense of life control and optimism 10 , asking, 'To what extent do you feel in control of your life?' and 'To what extent do you expect good things to happen in the future?'"
+  },
+  {
+    "construct": "perceived social support",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Scale of Perceived Social Support (MSPSS)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": "average HCP: r169 = -0.084, P = 0.273",
+    "reliability": null,
+    "justification": "Furthermore, to determine whether the choice of difficult, high-reward problems was driven primarily by perceived financial states rather than the availability of non-financial resources, such as social support, we assessed participants' perceived social support 41 ."
+  },
+  {
+    "construct": "willingness to exert effort",
+    "normalized_construct": null,
+    "measured_by": "choose-and solve task (CAST)",
+    "population": null,
+    "setting": "online questionnaire",
+    "statistic": "average HCP: 0.724 ± 0.297",
+    "reliability": null,
+    "justification": "To test this hypothesis, we utilized an effort-based decision-making paradigm, which has been widely used in recent studies to measure human motivation, specifically the choose-and solve task (CAST) 15 ."
+  }
+]

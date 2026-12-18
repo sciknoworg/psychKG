@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "gap acceptance decision",
+    "normalized_construct": null,
+    "measured_by": "keyboard button presses",
+    "population": "24 volunteers",
+    "setting": "video-based experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The raw data recorded during the experiment included participants' gaze position of the left and right eyes (in pixels, recorded at 1000Hz), the decision outcome (based on the button pressed: LSHIFT -accept the gap; RSHIFT -reject the gap) and response time (the time between the start of video playback and the moment the participant pressed one of the response buttons)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "keyboard button presses",
+    "population": "24 volunteers",
+    "setting": "video-based experiment",
+    "statistic": "∆ = 0.69s, t = 11.4, p < 0.001",
+    "reliability": null,
+    "justification": "Participants pressed either the accept or reject button on a keyboard as soon as they reached their decision, which allowed us to measure the duration of their decision process (response time)."
+  },
+  {
+    "construct": "visual attention",
+    "normalized_construct": null,
+    "measured_by": "SR Research EyeLink 1000 Plus eye tracker",
+    "population": "24 volunteers",
+    "setting": "video-based experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, the recordings of participants' eye movements during the task provided the means to measure how their visual attention was distributed during a decision."
+  },
+  {
+    "construct": "relative dwell time on the mirror",
+    "normalized_construct": null,
+    "measured_by": "SR Research EyeLink 1000 Plus eye tracker",
+    "population": "24 volunteers",
+    "setting": "video-based experiment",
+    "statistic": "β = −0.32, z = −4.9, p < 0.001",
+    "reliability": null,
+    "justification": "For every trial, we then calculated the relative dwell time on the mirror -the percentage of trial time (until the response button was pressed) the participant spent looking in the side mirror."
+  }
+]

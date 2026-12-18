@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "prosocial behavior",
+    "normalized_construct": null,
+    "measured_by": "donation task",
+    "population": "university students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined the potential effects of time pressure (Study 1) and psychosocial stress (Study 2) on prosocial behavior using a newly developed economic game. In the game, participants were asked to donate hypothetical money ranging from $0 to $100 to different target individuals in need of medical care for the treatment of diabetes."
+  },
+  {
+    "construct": "subjective stress",
+    "normalized_construct": null,
+    "measured_by": "Subjective Ratings of Stress Scale (SRSS)",
+    "population": "university students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the Subjective Ratings of Stress Scale (SRSS). The SRSS is a four-item scale designed to measure an individual's subjective reports of stress after completing a task (Gaab, Rohleder, Nater, & Ehlert, 2005)."
+  },
+  {
+    "construct": "cortisol",
+    "normalized_construct": null,
+    "measured_by": "immunoassay kit with chemiluminescence detection (CLIA)",
+    "population": "university students",
+    "setting": "saliva collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cortisol samples were measured with an immunoassay kit with chemiluminescence detection (CLIA; IBL Hamburg, Germany), and sAA was measured by the quantitative enzyme kinetic method (see Granger et al. 2007;Nater & Rohleder, 2009)."
+  },
+  {
+    "construct": "salivary alpha amylase (sAA)",
+    "normalized_construct": null,
+    "measured_by": "quantitative enzyme kinetic method",
+    "population": "university students",
+    "setting": "saliva collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cortisol samples were measured with an immunoassay kit with chemiluminescence detection (CLIA; IBL Hamburg, Germany), and sAA was measured by the quantitative enzyme kinetic method (see Granger et al. 2007;Nater & Rohleder, 2009)."
+  }
+]

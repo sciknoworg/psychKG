@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "pandemic-related worry",
+    "normalized_construct": null,
+    "measured_by": "Fear of Coronavirus Questionnaire",
+    "population": "US-based participants",
+    "setting": "online task battery",
+    "statistic": "MApril= 29.81;SDApril = 6.40;MJune= 28.42; SDJune = 6.73",
+    "reliability": null,
+    "justification": "We measured self-reported pandemic-related worry using the validated \"Fear of Coronavirus\" questionnaire (Mertens, Gerritsen, et al., 2020), and subsequently probed the relationship between pandemic worry and cognitive performance across these tasks, controlling for both financial and overall perceived stress levels."
+  },
+  {
+    "construct": "financial stress",
+    "normalized_construct": null,
+    "measured_by": "Financial Strain Scale",
+    "population": "US-based participants",
+    "setting": "self-report questionnaire",
+    "statistic": "MFSS = 8.35; SDFSS = 3.22",
+    "reliability": null,
+    "justification": "As depicted in Figures 1C&D, participants reported experiencing both moderate financial (MFSS = 8.35; SDFSS = 3.22) and overall perceived stress (MPSS= 18.63; SDPSS= 7.42) as measured by the FSS (Vinokur et al., 1996) and the PSS (S. Cohen et al., 1994) respectively."
+  },
+  {
+    "construct": "overall perceived stress",
+    "normalized_construct": null,
+    "measured_by": "Perceived Stress Scale",
+    "population": "US-based participants",
+    "setting": "self-report questionnaire",
+    "statistic": "MPSS= 18.63; SDPSS= 7.42",
+    "reliability": null,
+    "justification": "As depicted in Figures 1C&D, participants reported experiencing both moderate financial (MFSS = 8.35; SDFSS = 3.22) and overall perceived stress (MPSS= 18.63; SDPSS= 7.42) as measured by the FSS (Vinokur et al., 1996) and the PSS (S. Cohen et al., 1994) respectively."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Digit-Symbol Coding task",
+    "population": "US-based participants",
+    "setting": "online task battery",
+    "statistic": "= -5.470, CI = [-7.640, -3.300], p <0.001",
+    "reliability": null,
+    "justification": "We measured participants' ability to quickly process information (Kail & Salthouse, 1994), using the digit-symbol coding task, where participants were required to indicate, for as many stimuli as possible within 90 seconds, whether the digit-symbol pair matched according to a displayed digit-symbol key (Kail & Salthouse, 1994) (Figure 2A)."
+  },
+  {
+    "construct": "task-set shifting ability",
+    "normalized_construct": null,
+    "measured_by": "Task-Switching Paradigm",
+    "population": "US-based participants",
+    "setting": "online task battery",
+    "statistic": "= 0.1037, CI = [0.0930, 0.1144], p <0.001",
+    "reliability": null,
+    "justification": "To measure task-set shifting ability, we asked participants to complete a task switching paradigm (Monsell, 2003;Otto & Daw, 2019) in which participants were shown a square either on the top or bottom half of the screen (see Figure 3A)."
+  },
+  {
+    "construct": "proactive cognitive control",
+    "normalized_construct": null,
+    "measured_by": "Dot Pattern Expectancy task",
+    "population": "US-based participants",
+    "setting": "online task battery",
+    "statistic": "= -0.0020, CI = [-0.0034, -0.0005] , p = 0.010",
+    "reliability": null,
+    "justification": "We assessed proactive cognitive control by using the DPX dot-pattern expectancy task (MacDonald, 2008)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Risky Decision-Making Task",
+    "population": "US-based participants",
+    "setting": "online task battery",
+    "statistic": "gain/loss frame = -1.3200, CI = [-1.4430 --1.1969], p <0.001",
+    "reliability": null,
+    "justification": "Participants' risk preferences were assessed using a simple risky decision-making task in which they were presented with 120 binary choices and 5 practice trials between a risky and a certain option."
+  },
+  {
+    "construct": "self-reported ability to focus",
+    "normalized_construct": null,
+    "measured_by": "Self-reported ability to focus scale",
+    "population": "US-based participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the cognitive tasks, participants were asked to rate their ability to focus during the experiment using a 9-item scale which assessed the degree of understanding (e.g, \"all instructions were clear\"), motivation (e.g, \"I did my best on the task at hand\"), and distraction (e.g, \"I was distracted during the experiment\") (Zwaan et al., 2018)."
+  }
+]

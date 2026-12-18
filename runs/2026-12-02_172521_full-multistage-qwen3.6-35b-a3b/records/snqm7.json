@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "family communication",
+    "normalized_construct": null,
+    "measured_by": "10-item FACESIV Family Communication scale",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 10-item FACESIV Family Communication scale 23 was used to measure whether participants perceived they had healthy communication about information, ideas, thoughts, and feelings with family members (\"family members can calmly discuss problems with each other\"). Items were scored 1 strongly disagree to 5 strongly agree."
+  },
+  {
+    "construct": "disgust",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Disgust (\"the idea of organ donation disgusts me\"), bodily integrity (\"my body should be kept whole for burial\"), medical mistrust (\"I trust that doctors and hospitals use donated organs as they are intended to be used\"), and fear of not being dead (\"I am scared that I would not really be dead if I am a donor and my organs are taken for transplantation\") were each measured with one item. 11"
+  },
+  {
+    "construct": "bodily integrity",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Disgust (\"the idea of organ donation disgusts me\"), bodily integrity (\"my body should be kept whole for burial\"), medical mistrust (\"I trust that doctors and hospitals use donated organs as they are intended to be used\"), and fear of not being dead (\"I am scared that I would not really be dead if I am a donor and my organs are taken for transplantation\") were each measured with one item. 11"
+  },
+  {
+    "construct": "medical mistrust",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Disgust (\"the idea of organ donation disgusts me\"), bodily integrity (\"my body should be kept whole for burial\"), medical mistrust (\"I trust that doctors and hospitals use donated organs as they are intended to be used\"), and fear of not being dead (\"I am scared that I would not really be dead if I am a donor and my organs are taken for transplantation\") were each measured with one item. 11"
+  },
+  {
+    "construct": "fear of not being dead",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Disgust (\"the idea of organ donation disgusts me\"), bodily integrity (\"my body should be kept whole for burial\"), medical mistrust (\"I trust that doctors and hospitals use donated organs as they are intended to be used\"), and fear of not being dead (\"I am scared that I would not really be dead if I am a donor and my organs are taken for transplantation\") were each measured with one item. 11"
+  },
+  {
+    "construct": "anxiety about discussing donation wishes",
+    "normalized_construct": null,
+    "measured_by": "8-item Index of Dental Anxiety and Fear",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adapted the 8-item Index of Dental Anxiety and Fear 22 to measure anxiety about discussing donation wishes with family (\"I generally avoid telling my family my donation preference because I know I will find the experience unpleasant or distressing\"). All items were scored 1 strongly disagree to 5 strongly agree."
+  },
+  {
+    "construct": "attitude",
+    "normalized_construct": null,
+    "measured_by": "2-item measures of attitude, self-efficacy, and subjective norm, and a 3-item measure of intention",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "TPB constructs were assessed with 2-item measures of attitude (\"It would be valuable for me to…\"), self-efficacy (\"It would be easy for me to …\"), and subjective norm (\"People who are important to me think I should …\"), and a 3-item measure of intention (\"I intend to…\"). 21 Items ended with \"…tell my family my donation preference in the next fortnight\", scored 1 strongly disagree to 5 strongly agree."
+  },
+  {
+    "construct": "subjective norm",
+    "normalized_construct": null,
+    "measured_by": "2-item measures of attitude, self-efficacy, and subjective norm, and a 3-item measure of intention",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "TPB constructs were assessed with 2-item measures of attitude (\"It would be valuable for me to…\"), self-efficacy (\"It would be easy for me to …\"), and subjective norm (\"People who are important to me think I should …\"), and a 3-item measure of intention (\"I intend to…\"). 21 Items ended with \"…tell my family my donation preference in the next fortnight\", scored 1 strongly disagree to 5 strongly agree."
+  },
+  {
+    "construct": "self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "2-item measures of attitude, self-efficacy, and subjective norm, and a 3-item measure of intention",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "TPB constructs were assessed with 2-item measures of attitude (\"It would be valuable for me to…\"), self-efficacy (\"It would be easy for me to …\"), and subjective norm (\"People who are important to me think I should …\"), and a 3-item measure of intention (\"I intend to…\"). 21 Items ended with \"…tell my family my donation preference in the next fortnight\", scored 1 strongly disagree to 5 strongly agree."
+  },
+  {
+    "construct": "intention",
+    "normalized_construct": null,
+    "measured_by": "2-item measures of attitude, self-efficacy, and subjective norm, and a 3-item measure of intention",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "TPB constructs were assessed with 2-item measures of attitude (\"It would be valuable for me to…\"), self-efficacy (\"It would be easy for me to …\"), and subjective norm (\"People who are important to me think I should …\"), and a 3-item measure of intention (\"I intend to…\"). 21 Items ended with \"…tell my family my donation preference in the next fortnight\", scored 1 strongly disagree to 5 strongly agree."
+  },
+  {
+    "construct": "past discussion behaviour",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior family discussion about donation wishes was measured with \"have you told your partner or a family member about your preference for organ donation?\" (yes, no, unsure). Participants then indicated using free-response who they had told. 21"
+  },
+  {
+    "construct": "discussion behaviour",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Discussion behaviour was measured with the item, \"In the past fortnight, did you tell your family your donation preference\" (yes, no)."
+  },
+  {
+    "construct": "self-rated organ donation knowledge",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-rated knowledge about donation (\"Overall, how would you rate your knowledge of organ donation\", excellent to very poor), donation preference (yes, no, unsure), and donor registration status (yes, no, unsure) were assessed using 1-item measures."
+  },
+  {
+    "construct": "donation preference",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-rated knowledge about donation (\"Overall, how would you rate your knowledge of organ donation\", excellent to very poor), donation preference (yes, no, unsure), and donor registration status (yes, no, unsure) were assessed using 1-item measures."
+  },
+  {
+    "construct": "donor registration status",
+    "normalized_construct": null,
+    "measured_by": "1-item measures",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-rated knowledge about donation (\"Overall, how would you rate your knowledge of organ donation\", excellent to very poor), donation preference (yes, no, unsure), and donor registration status (yes, no, unsure) were assessed using 1-item measures."
+  },
+  {
+    "construct": "satisfaction with conversation",
+    "normalized_construct": null,
+    "measured_by": "1-5 scale",
+    "population": "first-year psychology students and community members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated who they told (partner/spouse, mother, father, sibling, child/ren, another relative/guardian, other), and how satisfied they were with their conversation (1 very dissatisfied to 5 extremely satisfied). 21"
+  }
+]

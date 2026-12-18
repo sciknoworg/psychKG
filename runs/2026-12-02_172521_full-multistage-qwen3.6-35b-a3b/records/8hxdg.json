@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceived expertise in COVID-19 vaccination",
+    "normalized_construct": null,
+    "measured_by": "six-point unnumbered scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our primary variable of interest was ratings of perceived expertise in COVID-19 vaccination. For each profile, participants answered the question \"To what extent do you believe this user is an expert on the topic of COVID-19 vaccination?\" on a six-point unnumbered scale from \"not at all\" (coded as 1) to \"very much\" (coded as 6)."
+  },
+  {
+    "construct": "vaccination attitudes",
+    "normalized_construct": null,
+    "measured_by": "COVID-19 Vaccine Hesitancy Scale (VHS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For vaccination attitudes, participants rated nine statements from a COVID-19 Vaccine Hesitancy Scale (VHS; Grossman-Giron et al., 2023) on a five-point scale from \"strongly disagree\" to \"strongly agree\"."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "adapted measure from the American National Election Studies (ANES) surveys",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For political orientation, we used an adapted measure from the American National Election Studies (ANES) surveys. Participants were told \"Here is a 7-point scale on which the political views that people might hold are arranged from extremely liberal (left) to extremely conservative (right). Where would you place yourself on this scale?\" and responded on a seven-point scale from \"extremely liberal\" (coded as 1) and \"extremely conservative\" (coded as 7) with \"neither liberal nor conservative\" as the center label."
+  }
+]

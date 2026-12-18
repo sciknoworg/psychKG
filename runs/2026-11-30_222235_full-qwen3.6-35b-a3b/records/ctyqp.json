@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "subjective confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence scale",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported which of the two boxes contained more dots, and how confident they are in their response on a scale ranging from 50% (guess) to 100% (sure)."
+  }
+]

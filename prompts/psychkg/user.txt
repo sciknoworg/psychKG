@@ -1,0 +1,46 @@
+<Task-Description>
+You are given the text of a psychology research article (in <Article> below; tables and figure captions are included as "## [Table]" blocks). Extract records that link the psychological constructs investigated in THIS study to the instruments used to measure them, together with their context. The records build a knowledge graph. Ignore constructs and instruments that are only mentioned as related work or cited from other studies. Return all records in a "records" array.
+
+What one record is: $record_description
+</Task-Description>
+
+<Required-Fields>
+Fill these for every record. A record that lacks any of them is discarded.
+$required_fields
+</Required-Fields>
+
+<Conditional-Fields>
+Fill these ONLY when the article explicitly states them for this record. If not stated, use null. Do NOT guess, and do not infer values from other studies or prior knowledge.
+$conditional_fields
+</Conditional-Fields>
+
+<Critical-Rules>
+1. OWN STUDY ONLY: Extract only what was investigated in THIS paper's own studies (usually described in the Method, Measures, Materials or Participants sections). Instruments named only in the introduction or discussion, or cited from other studies, are not records.
+2. ONE RECORD PER COMBINATION: Create one record per unique combination of construct, measured_by, study_id and population. If one construct was measured with two instruments, create two records. If one instrument measured several constructs (e.g. subscales), create one record per construct. If the same combination appears in two studies or two populations, create one record for each.
+3. MULTIPLE VALUES IN ONE RECORD: Several results or reliability estimates for the same combination go into the SAME record, as several items of the statistic or reliability array. Never create a second record for the same combination.
+4. NO DUPLICATES: List each combination only ONCE, even if the article mentions it several times.
+5. STUDY IDS: Use the authors' labels (e.g. "Study 1", "Experiment 2"). If the studies are not labelled, number them in order of appearance; a paper with one unlabelled study uses "Study 1". Use the same study_id in every record of the same study.
+6. ENTITY NAMES: construct, measured_by, experimental_task and non_psychological_predictor are short noun phrases usable as knowledge-graph nodes, not sentences. Keep official names and abbreviations as written in the article (e.g. "Rosenberg Self-Esteem Scale (RSES)").
+7. CONTEXT IS VERBATIM: Every field ending in "_context", and the "context" of every statistic and reliability item, must be copied VERBATIM from the article: 1-3 consecutive sentences, no paraphrasing, no shortening inside a sentence, no merging of text from different places. Every context is checked against the article: a record whose construct_context or measured_by_context cannot be found is discarded, and any other value whose context cannot be found is removed.
+8. EVERY VALUE NEEDS ITS CONTEXT: Whenever you fill a field that has a context field (population -> population_context, setting -> setting_context, experimental_task -> experimental_task_context, non_psychological_predictor -> non_psychological_predictor_context, study_id -> study_context), fill the context too. If you cannot quote text that supports a value, set the value to null. Only study_context may be null when you assigned the study_id yourself because the article does not label its studies.
+9. STATISTIC AND RELIABILITY: Each is either null or an array of {"value", "context"} objects, one object per reported result, each with its own verbatim context. Copy values exactly as written, numbers and symbols included (e.g. "α = .88", "r(212) = .34, p < .001"). Reliability must be computed on this study's data, not cited from earlier studies. Tables may be the source of values; prefer exact values from table cells.
+10. DESCRIPTIONS ARE EXPECTED: Fill construct_description and measured_by_description whenever the article says anything about them, which most articles do in the Introduction, Method or Measures sections. construct_description: how the authors define or conceptualise the construct (definition, theory, dimensions or facets). measured_by_description: what the article says about the instrument (number of items, subscales, response scale and anchors, example items, scoring, administration, translation or adaptation). Summarise only what THIS article states, in a few sentences; do not add knowledge from outside the article. Use null only if the article really says nothing about the construct or the instrument beyond its name.
+11. RELIABILITY: Look for reliability in the Method/Measures section, usually in the paragraph describing each instrument, and in tables (e.g. "α = .86 in the present sample", "ω = .91", "test-retest r = .78"). Add one reliability item per reported estimate for the instrument or subscale of this record.
+12. JUSTIFICATION: justification is a brief explanation IN YOUR OWN WORDS (1-2 sentences) of why these values were extracted and which parts of the article support them. It is not a quote.
+13. NO MEASUREMENT: If the article measures no psychological construct (e.g. a review, theory or simulation paper), return {"records": []}.
+</Critical-Rules>
+
+<Default>
+Create a record only when both the construct and the instrument are identifiable in the article. For conditional fields, always prefer null over guessing when the article does not state the value, but do not leave a field null when the article does state it.
+</Default>
+
+<Response-Format>
+Return JSON only, no prose, in exactly this format:
+$output_example
+</Response-Format>
+
+<Article-Title>$title</Article-Title>
+
+<Article>
+$paper_text
+</Article>

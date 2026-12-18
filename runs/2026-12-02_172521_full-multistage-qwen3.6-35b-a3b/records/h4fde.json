@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Berlin Intelligence Test",
+    "population": "141 participants",
+    "setting": null,
+    "statistic": "correlations between r = 0.12 and 0.43 across cognitive ability test subscales",
+    "reliability": null,
+    "justification": "Participants in that study completed the Berlin Intelligence Test (Jäger et al., 1997) to assess cognitive ability (see Löffler et al., 2024, for details)."
+  },
+  {
+    "construct": "boundary parameter",
+    "normalized_construct": null,
+    "measured_by": "Eriksen flanker task",
+    "population": "89 subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mattes et al. (2022) found evidence that a single-trial EEG measure, thought to reflect response monitoring after an experimental trial (the error/correct positivity Pe/c), was negatively associated with single-trial boundaries on the subsequent trials of an Eriksen flanker task (Eriksen and Eriksen, 1974)."
+  },
+  {
+    "construct": "boundary parameter",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mattes et al. (2022) found evidence that a single-trial EEG measure, thought to reflect response monitoring after an experimental trial (the error/correct positivity Pe/c), was negatively associated with single-trial boundaries on the subsequent trials of an Eriksen flanker task (Eriksen and Eriksen, 1974)."
+  },
+  {
+    "construct": "evidence accumulation rate",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These models are often used as measurement models to assess individual differences in cognitive processes such as evidence accumulation rate and response caution."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These models are often used as measurement models to assess individual differences in cognitive processes such as evidence accumulation rate and response caution."
+  },
+  {
+    "construct": "internal noise",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "An underlying assumption of these models is that there is internal noise in the evidence accumulation process. We argue that this internal noise is a relevant psychological construct that is likely to vary over participants and explain differences in cognitive ability."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When fitting DDMs to data from individuals , we can interpret an individual's parameter estimates as measures of their speed of processing decision-relevant information (i.e., their drift rate ), their caution (i.e., their criterion parameter ), their internal noise in the decision-making process (i.e., their diffusion coefficient ), their initial bias for a choice (i.e. their proportional start point parameter ), and their speed of non-decision processes ( )."
+  },
+  {
+    "construct": "boundary parameter",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When fitting DDMs to data from individuals , we can interpret an individual's parameter estimates as measures of their speed of processing decision-relevant information (i.e., their drift rate ), their caution (i.e., their criterion parameter ), their internal noise in the decision-making process (i.e., their diffusion coefficient ), their initial bias for a choice (i.e. their proportional start point parameter ), and their speed of non-decision processes ( )."
+  },
+  {
+    "construct": "diffusion coefficient",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When fitting DDMs to data from individuals , we can interpret an individual's parameter estimates as measures of their speed of processing decision-relevant information (i.e., their drift rate ), their caution (i.e., their criterion parameter ), their internal noise in the decision-making process (i.e., their diffusion coefficient ), their initial bias for a choice (i.e. their proportional start point parameter ), and their speed of non-decision processes ( )."
+  },
+  {
+    "construct": "start point parameter",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When fitting DDMs to data from individuals , we can interpret an individual's parameter estimates as measures of their speed of processing decision-relevant information (i.e., their drift rate ), their caution (i.e., their criterion parameter ), their internal noise in the decision-making process (i.e., their diffusion coefficient ), their initial bias for a choice (i.e. their proportional start point parameter ), and their speed of non-decision processes ( )."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When fitting DDMs to data from individuals , we can interpret an individual's parameter estimates as measures of their speed of processing decision-relevant information (i.e., their drift rate ), their caution (i.e., their criterion parameter ), their internal noise in the decision-making process (i.e., their diffusion coefficient ), their initial bias for a choice (i.e. their proportional start point parameter ), and their speed of non-decision processes ( )."
+  },
+  {
+    "construct": "initial bias",
+    "normalized_construct": null,
+    "measured_by": "Diffusion Decision Models (DDMs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "When fitting DDMs to data from individuals , we can interpret an individual's parameter estimates as measures of their speed of processing decision-relevant information (i.e., their drift rate ), their caution (i.e., their criterion parameter ), their internal noise in the decision-making process (i.e., their diffusion coefficient ), their initial bias for a choice (i.e. their proportional start point parameter ), and their speed of non-decision processes ( )."
+  }
+]

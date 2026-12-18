@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "operant task",
+    "population": "pigeons and humans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first experiment developed a new operant task for comparing risky choice across pigeons and humans (see Figure 1)."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "computer-based task",
+    "population": "humans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pigeons' choices were compared to those of humans who participated in a computer-based task with doors that similarly led to risky and safe amounts of points exchangeable for money."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "foraging procedure",
+    "population": "pigeons",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because catch-trial performance of Experiment 1 and initial pilot data suggested that pigeons had more difficulty learning the necessary discriminations with the new values in an operant-chamber setting, the same type of foraging procedure described in Ludvig et al. (2014b) was used."
+  },
+  {
+    "construct": "reinforcer magnitude discrimination",
+    "normalized_construct": null,
+    "measured_by": "reinforcer magnitude discrimination task",
+    "population": "pigeons",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similar to Experiment 3, pigeons were presented with coloured choice circles that led to a horizontal array of token circles, each of which required a single peck to obtain 1 s of access to food."
+  }
+]

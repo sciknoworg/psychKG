@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "like-ratio",
+    "population": "Robozzle players",
+    "setting": "online game platform",
+    "statistic": "linear: β = 0.09, z = 44.37, p < .001, quadratic: β = −0.04, z = −22.98, p < .001",
+    "reliability": null,
+    "justification": "Players could also up-and downvote levels, which we transformed into an enjoyment measure by dividing the upvotes by the total number of votes to get a like-ratio."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "awards",
+    "population": "Trackmania players",
+    "setting": "online game platform",
+    "statistic": "linear: β = 1.10, z = 16.62, p < .001, quadratic: β = −0.47, z = −10.63, p < .001",
+    "reliability": null,
+    "justification": "Players could give awards to levels, of which we used the absolute number per level as an enjoyment approximation."
+  },
+  {
+    "construct": "enjoyment",
+    "normalized_construct": null,
+    "measured_by": "star ratings",
+    "population": "Super Mario Maker players",
+    "setting": "online game platform",
+    "statistic": "linear: β = 0.001, z = 3.62, p < .001, quadratic: β = −0.002, z = −8.63, p < .001",
+    "reliability": null,
+    "justification": "We defined our enjoyment measure as the proportion of players attempting a level, who also gave a star to this particular level."
+  },
+  {
+    "construct": "engagement",
+    "normalized_construct": null,
+    "measured_by": "number of guesses",
+    "population": "98 participants",
+    "setting": "online guessing game experiment",
+    "statistic": "linear: β = 0.07, z = 2.99, p = .003, while the squared component had a significant negative effect (β = −0.03, z = −3.40, p < .001)",
+    "reliability": null,
+    "justification": "We measured how many guesses participants played with each machine as an approximation of how much they enjoyed interacting with it."
+  },
+  {
+    "construct": "engagement",
+    "normalized_construct": null,
+    "measured_by": "number of tiles opened",
+    "population": "44 participants",
+    "setting": "online grid exploration game experiment",
+    "statistic": "linear: β = 0.12, z = 4.90, p < .001 and a significant negative squared effect (β = −0.06, z = −3.41, p < .001)",
+    "reliability": null,
+    "justification": "We approximated engagement by measuring how many tiles participants opened in each grid."
+  }
+]

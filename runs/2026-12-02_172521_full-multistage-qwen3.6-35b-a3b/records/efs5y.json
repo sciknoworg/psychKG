@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "win-win denial",
+    "normalized_construct": null,
+    "measured_by": "welfare-change rating scale",
+    "population": "U.S. participants from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": "94.2%",
+    "reliability": null,
+    "justification": "Participants were then asked to rate the welfare-change of the buyer and seller-that is, how each party's welfare compares after versus before the transaction (e.g., \"How well off do you think Sally now is?\" and \"How well off do you think Tony now is?\") on a scale anchored at -5 (\"Worse than before\"), 0 (\"Same as before\"), and 5 (\"Better than before\")."
+  },
+  {
+    "construct": "zero-sum thinking",
+    "normalized_construct": null,
+    "measured_by": "welfare-change rating scale",
+    "population": "U.S. participants from Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": "88.4%",
+    "reliability": null,
+    "justification": "Participants were then asked to rate the welfare-change of the buyer and seller-that is, how each party's welfare compares after versus before the transaction (e.g., \"How well off do you think Sally now is?\" and \"How well off do you think Tony now is?\") on a scale anchored at -5 (\"Worse than before\"), 0 (\"Same as before\"), and 5 (\"Better than before\")."
+  }
+]

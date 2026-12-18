@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "risky choice task",
+    "population": "US residents recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": "district condition estimate = 3.0062, individual condition estimate = 7.6859, p < 0.0001 for both",
+    "reliability": null,
+    "justification": "To determine the effects of prior probabilities on people's risk preferences, we ran a large online experiment in which participants chose between safe and risky options."
+  }
+]

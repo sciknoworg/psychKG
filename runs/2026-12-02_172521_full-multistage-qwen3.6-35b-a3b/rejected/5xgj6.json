@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.1
+    },
+    "record": {
+      "construct": "numerical translation",
+      "normalized_construct": null,
+      "measured_by": "numerical interpretation task",
+      "population": "Japanese undergraduates and general participants",
+      "setting": "computer-based and online tasks",
+      "statistic": null,
+      "reliability": null,
+      "justification": "The two main tasks in the experiments were 1) the decision task and 2) a numerical interpretation task for verbal probabilities 1 . We conducted a task to measure the membership function of verbal probability to examine the interpretations of verbal probabilities. In the numerical translation of verbal probabilities, the peak of the membership function (the probability with the highest membership value) is one of the most discriminative features (Budescu et al., 2003;Juanchich et al., 2013)."
+    }
+  }
+]

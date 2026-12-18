@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Autonomy",
+    "normalized_construct": null,
+    "measured_by": "nine items",
+    "population": "Dutch adult population",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Autonomy was measured with nine items (e.g., 'I felt free to choose what I wanted') on a 5 point scale, ranging from 1 = \"totally disagree\" to 5 = \"totally agree\" (Vugts, Van den Hoven, De Vet, & Verweij, 2019)."
+  },
+  {
+    "construct": "Decision Making Competence",
+    "normalized_construct": null,
+    "measured_by": "six items",
+    "population": "Dutch adult population",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Competence was measured with six items (e.g., 'I was pretty skilled at making this decision') on a 5 point scale, ranging from 1 = \"totally disagree\" to 5 = \"totally agree\" (Wachner et al., 2020a)."
+  },
+  {
+    "construct": "Decision Satisfaction",
+    "normalized_construct": null,
+    "measured_by": "slightly adjusted questionnaire (Sainfort & Booske, 2000)",
+    "population": "Dutch adult population",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision Satisfaction was measured with a slightly adjusted questionnaire (Sainfort & Booske, 2000) comprising five items (e.g., 'My choice is the right one for my situation') on a 5 point scale, ranging from 1 = \"totally disagree\" to 5 = \"totally agree\"."
+  },
+  {
+    "construct": "Pressure to register as a donor",
+    "normalized_construct": null,
+    "measured_by": "slider from 0 to 100",
+    "population": "Dutch adult population",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated on a slider from 0 to 100 how much pressure they experienced to make a decision about donor registration."
+  }
+]

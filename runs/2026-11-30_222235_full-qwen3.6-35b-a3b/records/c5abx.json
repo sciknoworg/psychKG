@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "metacognitive bias",
+    "normalized_construct": null,
+    "measured_by": "Meta Mind",
+    "population": "unpaid citizen scientists and paid participants",
+    "setting": "smartphone app",
+    "statistic": "r(50)=0.64, p<0.001",
+    "reliability": "r(50)=0.91, p<0.001",
+    "justification": "We developed a gamified smartphone task designed to measure metacognitive (confidence) bias and investigated its psychometric properties across two studies (N=3410 unpaid citizen scientists, N=52 paid participants)."
+  },
+  {
+    "construct": "metacognitive bias",
+    "normalized_construct": null,
+    "measured_by": "traditional metacognitive task",
+    "population": "paid participants",
+    "setting": "web-browser",
+    "statistic": null,
+    "reliability": "r(50)=0.98, p<0.001",
+    "justification": "A sunflower-themed visuo-perceptual decision-making task was used as the traditional metacognition task ( Figure 1A) 13 , from which Meta Mind was designed ( Figure 1B)."
+  },
+  {
+    "construct": "global self-performance evaluations",
+    "normalized_construct": null,
+    "measured_by": "Meta Mind",
+    "population": "unpaid citizen scientists",
+    "setting": "smartphone app",
+    "statistic": "r(50)=0.75, p<0.001",
+    "reliability": null,
+    "justification": "After 20 trials, players evaluate their overall accuracy on that round, forming a 'global' self-performance evaluation based on round performance."
+  },
+  {
+    "construct": "anxious-depression",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaires",
+    "population": "unpaid citizen scientists",
+    "setting": "smartphone app",
+    "statistic": "b=-0.23, SE=0.02, p<0.001",
+    "reliability": null,
+    "justification": "Participants completed 49 items taken from six self-report questionnaires that assess a variety of psychiatric symptoms, including depression (Zung Self-Rating Depression Scale) 53 , trait anxiety (State Trait Anxiety Inventory) 54 , impulsivity (Barratt Impulsiveness Scale 11) 55 , obsessivecompulsive disorder (Obsessive-Compulsive Inventory-Revised) 56 , eating disorders (Eating Attitudes Test) 57 , apathy (Apathy Evaluation Scale) 58"
+  },
+  {
+    "construct": "compulsivity and intrusive thought",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaires",
+    "population": "unpaid citizen scientists",
+    "setting": "smartphone app",
+    "statistic": "b=0.07, SE=0.02, p<0.001",
+    "reliability": null,
+    "justification": "Participants completed 49 items taken from six self-report questionnaires that assess a variety of psychiatric symptoms, including depression (Zung Self-Rating Depression Scale) 53 , trait anxiety (State Trait Anxiety Inventory) 54 , impulsivity (Barratt Impulsiveness Scale 11) 55 , obsessivecompulsive disorder (Obsessive-Compulsive Inventory-Revised) 56 , eating disorders (Eating Attitudes Test) 57 , apathy (Apathy Evaluation Scale) 58"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "groupthink",
+    "normalized_construct": null,
+    "measured_by": "Baptist (2015) survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The survey items were taken from a study conducted directly for groupthink testing (Baptist, 2015)."
+  },
+  {
+    "construct": "Highly Cohesive",
+    "normalized_construct": null,
+    "measured_by": "Baptist (2015) survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form self-report survey",
+    "statistic": "Mean = 4.14, SD = 0.64",
+    "reliability": null,
+    "justification": "The survey included eight scales measuring groupthink: Highly Cohesive, Promotional Leadership, Conformity, Concurrence Seeking, Anxiety, Collective Efficacy, Hidden Profiles, and Trust."
+  },
+  {
+    "construct": "Conformity",
+    "normalized_construct": null,
+    "measured_by": "Baptist (2015) survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form self-report survey",
+    "statistic": "Mean = 3.82, SD = 0.91",
+    "reliability": null,
+    "justification": "The survey included eight scales measuring groupthink: Highly Cohesive, Promotional Leadership, Conformity, Concurrence Seeking, Anxiety, Collective Efficacy, Hidden Profiles, and Trust."
+  },
+  {
+    "construct": "Concurrence Seeking",
+    "normalized_construct": null,
+    "measured_by": "Baptist (2015) survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form self-report survey",
+    "statistic": "Mean = 4.27, SD = 0.83",
+    "reliability": null,
+    "justification": "The survey included eight scales measuring groupthink: Highly Cohesive, Promotional Leadership, Conformity, Concurrence Seeking, Anxiety, Collective Efficacy, Hidden Profiles, and Trust."
+  },
+  {
+    "construct": "Anxiety",
+    "normalized_construct": null,
+    "measured_by": "Baptist (2015) survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form self-report survey",
+    "statistic": "Mean = 4.09, SD = 0.87",
+    "reliability": null,
+    "justification": "The survey included eight scales measuring groupthink: Highly Cohesive, Promotional Leadership, Conformity, Concurrence Seeking, Anxiety, Collective Efficacy, Hidden Profiles, and Trust."
+  },
+  {
+    "construct": "Collective Efficacy",
+    "normalized_construct": null,
+    "measured_by": "Baptist (2015) survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form self-report survey",
+    "statistic": "Mean = 2.27, SD = 0.77",
+    "reliability": null,
+    "justification": "The survey included eight scales measuring groupthink: Highly Cohesive, Promotional Leadership, Conformity, Concurrence Seeking, Anxiety, Collective Efficacy, Hidden Profiles, and Trust."
+  },
+  {
+    "construct": "Trust",
+    "normalized_construct": null,
+    "measured_by": "Baptist (2015) survey",
+    "population": "high school students aged 15-18",
+    "setting": "Google Form self-report survey",
+    "statistic": "Mean = 3.91, SD = 0.81",
+    "reliability": null,
+    "justification": "The survey included eight scales measuring groupthink: Highly Cohesive, Promotional Leadership, Conformity, Concurrence Seeking, Anxiety, Collective Efficacy, Hidden Profiles, and Trust."
+  }
+]

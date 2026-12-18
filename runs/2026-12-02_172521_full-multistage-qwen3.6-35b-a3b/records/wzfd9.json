@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "Primary psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Levenson Self-Report Psychopathy Scale",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.88",
+    "justification": "The scale consists of two subscales, apart from the overall score: primary psychopathy with ten items, which measures the psychopathic emotional affect, and secondary psychopathy with sixteen items, which measures the psychopathic lifestyle."
+  },
+  {
+    "construct": "Secondary psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Levenson Self-Report Psychopathy Scale",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.72",
+    "justification": "The scale consists of two subscales, apart from the overall score: primary psychopathy with ten items, which measures the psychopathic emotional affect, and secondary psychopathy with sixteen items, which measures the psychopathic lifestyle."
+  },
+  {
+    "construct": "Self-centered impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Psychopathic Personality Inventory-Revised",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.93",
+    "justification": "The factor of self-centered impulsivity is created from the domains ME, RN, BE, and CN."
+  },
+  {
+    "construct": "Fearless dominance",
+    "normalized_construct": null,
+    "measured_by": "Psychopathic Personality Inventory-Revised",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.93",
+    "justification": "The factor of fearless dominance from the domains SOI, F, and STI."
+  },
+  {
+    "construct": "Coldheartedness",
+    "normalized_construct": null,
+    "measured_by": "Psychopathic Personality Inventory-Revised",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.88",
+    "justification": "The factor of coldheartedness from the domain C."
+  },
+  {
+    "construct": "Disinhibition",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.85",
+    "justification": "We used the Triarchic Psychopathy Measure (TriPM; Patrick, 2010b) in a Polish adaptation (Pilch et al., 2015), which estimates three distinct aspects of psychopathy, apart from the overall score (1) disinhibition, which consists of sixteen items reflecting an inclination toward problems with impulse control,"
+  },
+  {
+    "construct": "Meanness",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.91",
+    "justification": "(2) meanness with ten items measuring the tendency towards aggressive behavior and disregard for others,"
+  },
+  {
+    "construct": "Boldness",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.87",
+    "justification": "and (3) boldness with fifteen items, which measures a syndrome that contains social dominance, emotional resiliency, and venturesomeness."
+  },
+  {
+    "construct": "Positive self-image",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they uncovered seven subscales, i.e., positive self-image, leadership, and stress immunity (all three uncovered from boldness),"
+  },
+  {
+    "construct": "Leadership",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they uncovered seven subscales, i.e., positive self-image, leadership, and stress immunity (all three uncovered from boldness),"
+  },
+  {
+    "construct": "Stress immunity",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, they uncovered seven subscales, i.e., positive self-image, leadership, and stress immunity (all three uncovered from boldness),"
+  },
+  {
+    "construct": "Callousness",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "callousness and enjoy hurting (uncovered from meanness),"
+  },
+  {
+    "construct": "Enjoy hurting",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "callousness and enjoy hurting (uncovered from meanness),"
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "impulsivity, and overt antisociality (uncovered from disinhibition)."
+  },
+  {
+    "construct": "Overt antisociality",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "impulsivity, and overt antisociality (uncovered from disinhibition)."
+  },
+  {
+    "construct": "Trolley dilemma judgment",
+    "normalized_construct": null,
+    "measured_by": "Trolley Problems",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with the switch dilemma (Foot, 1967) and the footbridge dilemma (Thomson, 1976) and asked whether they would perform the described action on the 7-point rating scale."
+  },
+  {
+    "construct": "Instrumental harm",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.68",
+    "justification": "The instrumental harm subscale includes four items measuring willingness to cause harm to achieve positive consequences for the greater good (e.g., \"It is morally right to harm an innocent person if harming them is a necessary means to helping several other innocent people\")."
+  },
+  {
+    "construct": "Impartial beneficence",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.74",
+    "justification": "The impartial beneficence subscale includes five items measuring the extent to which people endorse the utilitarian demand for impartial helping (e.g., \"It is morally wrong to keep money that one doesn't really need if one can donate it to causes that provide effective help to those who will benefit a great deal\")."
+  },
+  {
+    "construct": "Traditional dilemma score",
+    "normalized_construct": null,
+    "measured_by": "CNI dilemmas",
+    "population": "Polish participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we aggregated the number of yes responses to one of the four dilemmas variants in which the described action is prohibited by a moral norm but produces greater benefits than costs. The resulting scores reflect the relative preference for utilitarian over deontological judgment and will be referred to as the traditional dilemma score."
+  }
+]

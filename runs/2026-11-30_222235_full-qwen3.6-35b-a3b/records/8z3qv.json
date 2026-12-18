@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "goal-directed planning",
+    "normalized_construct": null,
+    "measured_by": "structured foraging task",
+    "population": "younger adults",
+    "setting": "online research crowdsourcing platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, we developed a new structured foraging task to study how people employ goal-directed planning during foraging."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "dual-system RL model",
+    "population": "younger adults",
+    "setting": null,
+    "statistic": "mean w of 0.52 (SD = 0.18)",
+    "reliability": null,
+    "justification": "To measure whether participants used model-based control to plan towards islands, we fit a dual-system RL model to their travel choices."
+  }
+]

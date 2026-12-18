@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Diminishing marginal utility",
+    "normalized_construct": null,
+    "measured_by": "Four scenarios (Happy, Sad, Recover, Gain)",
+    "population": "children (ages 5 through 8)",
+    "setting": "children's museums, parks, laboratory, and private school",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each kind of prediction, such responses would suggest that the child with fewer resources values each resource unit more highly, in line with diminishing marginal utility (DMU)."
+  },
+  {
+    "construct": "Resource valuation",
+    "normalized_construct": null,
+    "measured_by": "Four scenarios (Happy, Sad, Recover, Gain)",
+    "population": "children (ages 5 through 8)",
+    "setting": "children's museums, parks, laboratory, and private school",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our key question was whether participants would view changes to resources as more impactful to the child with fewer resources than the child with greater resources."
+  },
+  {
+    "construct": "Emotional intensity",
+    "normalized_construct": null,
+    "measured_by": "Four scenarios (Happy, Sad, Recover, Gain)",
+    "population": "children (ages 5 through 8)",
+    "setting": "children's museums, parks, laboratory, and private school",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the two \"emotion\" scenarios, impact was operationalized in terms of emotional intensity. Participants guessed which child would be happier for gaining one toy (Happy scenario) or sadder for losing one toy (Sad scenario)."
+  },
+  {
+    "construct": "Effort",
+    "normalized_construct": null,
+    "measured_by": "Four scenarios (Happy, Sad, Recover, Gain)",
+    "population": "children (ages 5 through 8)",
+    "setting": "children's museums, parks, laboratory, and private school",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the two \"action\" scenarios, impact was operationalized in terms of willingness to perform effortful actions. Participants guessed which child would exert effort to recover a lost toy (Recover scenario) or obtain an additional toy (Gain scenario) instead of doing an enjoyable activity."
+  },
+  {
+    "construct": "Preferences",
+    "normalized_construct": null,
+    "measured_by": "Four scenarios (Happy, Sad, Recover, Gain)",
+    "population": "children (ages 5 through 8)",
+    "setting": "children's museums, parks, laboratory, and private school",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Rather than asking participants to reassess the same individual's resource valuations after changes to their resource quantities, we ask them to compare two individuals who have equally strong preferences for a given resource type but differ in how many resources they possess"
+  }
+]

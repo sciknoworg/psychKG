@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "values",
+    "normalized_construct": null,
+    "measured_by": "values survey",
+    "population": "U.S.-based audiologists",
+    "setting": "online survey",
+    "statistic": "Kendall's distance (Kd) = 0.346",
+    "reliability": null,
+    "justification": "Section 2 consisted of the values survey, in which respondents were asked to sort and rank a list of 18 items that represent values in hearing healthcare."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "gaze fixation location",
+    "normalized_construct": null,
+    "measured_by": "Tobii-Pro eye tracker",
+    "population": "50 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded eye gaze fixation location (with a particular interest in the x-coordinates) continuously throughout the experiment using a Tobii-Pro eye tracker."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "vertical slider scale for choice confidence",
+    "population": "50 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reporting their choice on each trial, the options disappeared, and a vertical slider scale for choice confidence appeared at the center of the screen. Participants were asked, \"How sure are you about your choice?\" They used the up and down arrow keys to move a cursor along the scale anywhere from \"Not at all!\" (minimum confidence) to \"Absolutely!\" (maximum confidence)."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "computer keyboard",
+    "population": "50 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants used the left and right arrows on the computer keyboard to enter their choice of the left or right option, respectively."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "self-paced trials",
+    "population": "50 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trials were self-paced; the displays continued to update until participants entered a response."
+  }
+]

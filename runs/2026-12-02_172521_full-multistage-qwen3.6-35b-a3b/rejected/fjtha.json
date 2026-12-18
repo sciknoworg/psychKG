@@ -1,0 +1,15 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "volatility clustering",
+      "measured_by": "price prediction task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

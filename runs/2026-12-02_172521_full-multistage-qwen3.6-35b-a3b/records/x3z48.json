@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Right-Wing Authoritarianism",
+    "normalized_construct": null,
+    "measured_by": "RWA (11 items; Altemeyer, 1981)",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .88",
+    "justification": "Specifically, we administered RWA (11 items; Altemeyer, 1981), SDO (16 items; Pratto et al., 1994), the self-placement on a social conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on social issues?' 1 = very liberal, 7 = very conservative), and the self-placement on an economic conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on economic issues?' 1 = very liberal, 7 = very conservative)."
+  },
+  {
+    "construct": "Social Dominance Orientation",
+    "normalized_construct": null,
+    "measured_by": "SDO (16 items; Pratto et al., 1994)",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .94",
+    "justification": "Specifically, we administered RWA (11 items; Altemeyer, 1981), SDO (16 items; Pratto et al., 1994), the self-placement on a social conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on social issues?' 1 = very liberal, 7 = very conservative), and the self-placement on an economic conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on economic issues?' 1 = very liberal, 7 = very conservative)."
+  },
+  {
+    "construct": "social conservatism",
+    "normalized_construct": null,
+    "measured_by": "self-placement on a social conservatism continuum",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we administered RWA (11 items; Altemeyer, 1981), SDO (16 items; Pratto et al., 1994), the self-placement on a social conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on social issues?' 1 = very liberal, 7 = very conservative), and the self-placement on an economic conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on economic issues?' 1 = very liberal, 7 = very conservative)."
+  },
+  {
+    "construct": "economic conservatism",
+    "normalized_construct": null,
+    "measured_by": "self-placement on an economic conservatism continuum",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we administered RWA (11 items; Altemeyer, 1981), SDO (16 items; Pratto et al., 1994), the self-placement on a social conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on social issues?' 1 = very liberal, 7 = very conservative), and the self-placement on an economic conservatism continuum (1 item; 'In general, how would you describe yourself with regard to your position on economic issues?' 1 = very liberal, 7 = very conservative)."
+  },
+  {
+    "construct": "rationality",
+    "normalized_construct": null,
+    "measured_by": "cognitive reflection test (CRT)",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .74",
+    "justification": "cognitive reflection test (CRT) was assessed as an indicator of rationality. This combined scale consists of seven mathematical problems that require only basic mathematical abilities to solve, but that have intuitively compelling incorrect answers."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Ammons Quick Test",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .93",
+    "justification": "Finally, participants completed the Ammons Quick Test (Ammons & Ammons, 1962)."
+  },
+  {
+    "construct": "preference for color-blindness over multiculturalism",
+    "normalized_construct": null,
+    "measured_by": "policy preference scale",
+    "population": "White US citizens",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to indicate which policy they preferred on a scale from 1 (strongly prefer policy 1) to 7 (strongly prefer policy 2). Responses were recoded such that higher scores indicated a relative preference for color-blindness over multiculturalism."
+  }
+]

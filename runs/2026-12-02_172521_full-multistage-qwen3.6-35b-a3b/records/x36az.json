@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "advice taking",
+    "normalized_construct": null,
+    "measured_by": "Mixed-Effects Regression Weights (MER-WOA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our goal is to extend the toolbox for quantifying advice weighting by proposing a method which is technically more advanced than state-of-the-art modeling as assessed by the above-mentioned criteria. We will show that, by accounting for the (temporal) dependency of final judgments on exogenous sources of information, our approach will enable researchers to more flexibly measure the psychological construct \"advice taking.\""
+  },
+  {
+    "construct": "advice taking",
+    "normalized_construct": null,
+    "measured_by": "mixed-effects regression (MER) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our goal is to extend the toolbox for quantifying advice weighting by proposing a method which is technically more advanced than state-of-the-art modeling as assessed by the above-mentioned criteria. We will show that, by accounting for the (temporal) dependency of final judgments on exogenous sources of information, our approach will enable researchers to more flexibly measure the psychological construct \"advice taking.\""
+  },
+  {
+    "construct": "advice taking",
+    "normalized_construct": null,
+    "measured_by": "dyadic judge-advisor system (JAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychologists, economists, and other social scientists often rely on experiments to generate insights with respect to peoples' advice taking behavior. In the dyadic judge-advisor system (JAS) as introduced by Sniezek and Buckley (1995), the participant is asked to judge stimulus items with the help of passively presented or actively sampled pieces of external information from one or multiple advisors."
+  },
+  {
+    "construct": "belief updating",
+    "normalized_construct": null,
+    "measured_by": "mixed-effects regression (MER) model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper, we highlight critical aspects of common variants of the established modeling approach that is based on calculating descriptive weighting indices. More importantly, as a solution to the most crucial limitations of the state-of-the-art, we propose to alternatively implement a temporally consistent mixed-effects regression (MER) 1 model of belief updating."
+  },
+  {
+    "construct": "informational influence",
+    "normalized_construct": null,
+    "measured_by": "Mixed-Effects Regression Weights (MER-WOA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As informational influences can still be estimated using the proposed analytical method, MER-WOA also helps to avoid confounding anchoring effects by resolving this critical paradigmatic peculiarity of advice taking research."
+  },
+  {
+    "construct": "algorithm appreciation",
+    "normalized_construct": null,
+    "measured_by": "Mixed-Effects Regression Weights (MER-WOA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on the original analysis of variance of ROD-WOA, there was significant evidence for algorithm appreciation. In our reanalysis, the difference between the average weighting of quantitatively equivalent algorithmic and human advice is significant only for one-tailed testing of treatment effects on MER-WOA."
+  },
+  {
+    "construct": "social information use",
+    "normalized_construct": null,
+    "measured_by": "Mixed-Effects Regression Weights (MER-WOA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Advice weighting, or what the authors originally referred to as \"social information use,\" was measured as shifting towards the sample mean of a particular distribution, that is, implicitly assuming equal weighting of all three sources of information."
+  },
+  {
+    "construct": "anchoring effects",
+    "normalized_construct": null,
+    "measured_by": "Mixed-Effects Regression Weights (MER-WOA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nevertheless, the proposed method is not restricted to situations of people taking advice but can also be applied to other information acquisition phenomena such as anchoring effects, hindsight bias, or attitude change."
+  },
+  {
+    "construct": "hindsight bias",
+    "normalized_construct": null,
+    "measured_by": "Mixed-Effects Regression Weights (MER-WOA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nevertheless, the proposed method is not restricted to situations of people taking advice but can also be applied to other information acquisition phenomena such as anchoring effects, hindsight bias, or attitude change."
+  }
+]

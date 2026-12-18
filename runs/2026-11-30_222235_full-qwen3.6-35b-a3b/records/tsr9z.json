@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "six-point confidence scale",
+    "population": "human participants (N = 176 across 9 datasets; N = 32 in preregistered experiment)",
+    "setting": "perceptual color averaging task",
+    "statistic": "b = -0.94, SE = 0.08, z = -11.41, p < 0.001",
+    "reliability": null,
+    "justification": "We asked participants to decide, as fast and accurately as possible, whether the average color of eight elements was red or blue ( Figure 1A) and to then indicate how confident they felt about having made the correct choice on a six-point scale running from ("
+  }
+]

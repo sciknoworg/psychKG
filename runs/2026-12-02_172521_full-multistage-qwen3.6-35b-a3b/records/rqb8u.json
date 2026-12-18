@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "memory precision",
+    "normalized_construct": null,
+    "measured_by": "Mnemonic Similarity Task (MST)",
+    "population": "Participants across the lifespan",
+    "setting": "separate session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Mnemonic Similarity Task was used as an individual difference measure of memory precision for each participant, which we reasoned would play a role in the degree to which participants would be influenced by evoked memories following probe trials in the second phase of the choice task."
+  },
+  {
+    "construct": "mnemonic discrimination ability",
+    "normalized_construct": null,
+    "measured_by": "Lure Discrimination Index (LDI)",
+    "population": "Participants across the lifespan",
+    "setting": "separate session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A lure discrimination index (LDI) was computed for each participant using the following formula: LDI = p(\"similar\"|Lure)p(\"similar\"|Foil). The LDI is widely used to measure individual and age-related differences in mnemonic discrimination, with higher scores being associated with better memory precision 27,28,[35][36][37][38] ."
+  },
+  {
+    "construct": "pattern separation",
+    "normalized_construct": null,
+    "measured_by": "Mnemonic Similarity Task (MST)",
+    "population": "Participants across the lifespan",
+    "setting": "separate session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we examined whether a behavioral measure of pattern separation -mnemonic discrimination ability in the Mnemonic Similarity Task (MST; 27 ) -indexed the contribution of memory sampling to behavior in a repeated choice task where outcomes were linked with trial-unique memoranda 16,31 ."
+  },
+  {
+    "construct": "memory sampling",
+    "normalized_construct": null,
+    "measured_by": "hybrid computational model",
+    "population": "Participants across the lifespan",
+    "setting": "three-armed bandit task",
+    "statistic": "τ(225) = .228, p < .001",
+    "reliability": null,
+    "justification": "To answer this question, we fit to choice behavior a hybrid computational model implementing two distinct approaches to value-based decision-making. The key measure of interest in this model is the degree to which an individual's choices reflect values estimated by memory sampling 15,16 and also values estimated using standard temporal-difference reinforcement learning 43 ."
+  },
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "hybrid computational model",
+    "population": "Participants across the lifespan",
+    "setting": "three-armed bandit task",
+    "statistic": "τ(359) = -.087, p = .015",
+    "reliability": null,
+    "justification": "The first process, reinforcement learning, is an incremental, error-driven updating process which learns an expected value, V t,RL (x) for each card deck, x, at each timepoint t (Eqn. 4; 34 )."
+  },
+  {
+    "construct": "perseveration",
+    "normalized_construct": null,
+    "measured_by": "hybrid computational model",
+    "population": "Participants across the lifespan",
+    "setting": "three-armed bandit task",
+    "statistic": "τ(359) = .101, p = .0048",
+    "reliability": null,
+    "justification": "A third parameter ( reflected the influence of perseveration, or \"stickiness\" of recent choices, independent of the estimated action values."
+  },
+  {
+    "construct": "choice noise",
+    "normalized_construct": null,
+    "measured_by": "hybrid computational model",
+    "population": "Participants across the lifespan",
+    "setting": "three-armed bandit task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with previous findings that choice noise increases with age, participants exhibited less influence of Reinforcement Learning-derived values with age."
+  },
+  {
+    "construct": "gist memory",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "Participants across the lifespan",
+    "setting": "three-armed bandit task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we designed a variant of the previous task in which sampled context memories could be identified as specific or 'gist'-level (e.g. 'beaches' as opposed to 'that one particular beach'), with each having distinct, opposing effects on choice."
+  },
+  {
+    "construct": "specific memory",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "Participants across the lifespan",
+    "setting": "three-armed bandit task",
+    "statistic": "τ(95) = 0.144, p = 0.038",
+    "reliability": null,
+    "justification": "Specifically, we designed a variant of the previous task in which sampled context memories could be identified as specific or 'gist'-level (e.g. 'beaches' as opposed to 'that one particular beach'), with each having distinct, opposing effects on choice."
+  },
+  {
+    "construct": "decision-making strategies",
+    "normalized_construct": null,
+    "measured_by": "hybrid computational model",
+    "population": "Participants across the lifespan",
+    "setting": "three-armed bandit task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To answer this question, we fit to choice behavior a hybrid computational model implementing two distinct approaches to value-based decision-making."
+  }
+]

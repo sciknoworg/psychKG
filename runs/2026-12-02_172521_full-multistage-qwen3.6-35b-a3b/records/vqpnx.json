@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "strategic behavior",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "young adults",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure strategic behavior in social contexts, we used the Dictator Game (DG; [12]) and Ultimatum Game (UG; [13])."
+  },
+  {
+    "construct": "strategic behavior",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "young adults",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure strategic behavior in social contexts, we used the Dictator Game (DG; [12]) and Ultimatum Game (UG; [13])."
+  },
+  {
+    "construct": "social context",
+    "normalized_construct": null,
+    "measured_by": "Shared Reward Task",
+    "population": "young adults",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured the responses associated with winning or losing money contingent on the social context of partner type."
+  },
+  {
+    "construct": "social reward",
+    "normalized_construct": null,
+    "measured_by": "Social Doors Task",
+    "population": "young adults",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On social reward trials, feedback indicated that the peer liked them."
+  },
+  {
+    "construct": "punishment",
+    "normalized_construct": null,
+    "measured_by": "Social Doors Task",
+    "population": "young adults",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Social Doors: differences in response to social or monetary reward (liked by a peer/win money) and punishment (disliked by a peer/lose money);"
+  },
+  {
+    "construct": "monetary reward",
+    "normalized_construct": null,
+    "measured_by": "Monetary Incentive Delay Task",
+    "population": "young adults",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The monetary incentive delay (MID) task (e.g., [18] ; Figure 4) is comprised of five conditions in which participants respond to visual cues indicating potential monetary outcomes: high gain (orange triangle), low gain (orange square), high loss (blue triangle), low loss (blue square), and neutral (no gain or loss; white circle)."
+  },
+  {
+    "construct": "social reward processing",
+    "normalized_construct": null,
+    "measured_by": "Shared Reward Task",
+    "population": "young adults",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured the responses associated with winning or losing money contingent on the social context of partner type."
+  },
+  {
+    "construct": "nonsocial reward processing",
+    "normalized_construct": null,
+    "measured_by": "Social Doors Task",
+    "population": "young adults",
+    "setting": "fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This design eliminates task switching costs while sKll preserving our ability to directly contrast responses associated with social and nonsocial reward."
+  }
+]

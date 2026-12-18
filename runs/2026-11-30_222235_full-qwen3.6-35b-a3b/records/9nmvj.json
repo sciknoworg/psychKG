@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "overharvesting",
+    "normalized_construct": null,
+    "measured_by": "patch leaving task",
+    "population": "human participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a patch leaving task, we show that human participants adapt their foraging to the richness and dynamics of the environment in ways consistent with our model."
+  },
+  {
+    "construct": "patch residence times",
+    "normalized_construct": null,
+    "measured_by": "serial stay-switch task",
+    "population": "human participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' planet residence times, or PRTs, were compared to those prescribed by MVT."
+  },
+  {
+    "construct": "decision times",
+    "normalized_construct": null,
+    "measured_by": "serial stay-switch task",
+    "population": "human participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "we next examined participants' reaction times (z-scored and logtransformed) for the decision following the first depletion on a planet."
+  }
+]

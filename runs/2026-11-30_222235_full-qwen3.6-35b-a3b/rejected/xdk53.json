@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.5
+    },
+    "record": {
+      "construct": "phishing discrimination accuracy",
+      "normalized_construct": null,
+      "measured_by": "Phishing discrimination task",
+      "population": "employees of a large Australian financial organization",
+      "setting": "online questionnaire",
+      "statistic": "The overall accuracy in the phishing discrimination task was 82%",
+      "reliability": null,
+      "justification": "The phishing task comprised of 46 items, of which 23 are legitimate emails and 23 are phishes, and the presentation order of which is randomised. Upon presentation, participants were asked to observe the image and to make a judgement about whether each item was legitimate or a phish, and then asked to rate their confidence in that judgement on a scale from 0 to 100 scale tool, anchored only by 0 and 100 with no incremental tick marks between them."
+    }
+  }
+]

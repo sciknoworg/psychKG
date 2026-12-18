@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory formulas",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each block, we computed sensitivity (d') and response criterion (c) based on the signal detection theory (Green & Swets, 1966) formulas:"
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second question asked participants to rate their confidence using a 4-point scale (not confident at all, somewhat confident, very confident, extremely confident)."
+  },
+  {
+    "construct": "subjective distortion rating",
+    "normalized_construct": null,
+    "measured_by": "4-point distortion rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the third question (not analyzed in the current paper) asked participants to provide a subjective rating of the level of distortion (not distorted, minor distortion, major distortion, extreme distortion)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "response time measurement",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RT was computed as the time it took participants to respond to the initial question regarding whether either of the two faces was distorted."
+  }
+]

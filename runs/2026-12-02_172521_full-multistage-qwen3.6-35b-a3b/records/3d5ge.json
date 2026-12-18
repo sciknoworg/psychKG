@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "confidence leak",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": "average β = .3",
+    "reliability": null,
+    "justification": "We then employed linear regression to compute both choice and confidence serial dependence by fitting the lagged series (t-1) of trials as a predictor of the regular time series for repeat-hand and switch-hand trials separately:"
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "orientation discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": "high contrast = 82% correct; low contrast = 69% correct",
+    "reliability": null,
+    "justification": "In both experiments, subjects completed a 2-choice orientation discrimination task."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": "t(41) = 9.29, p = 1.21 x 10 -11 , Cohen's d = 1.43",
+    "reliability": null,
+    "justification": "After they made a choice, subjects gave a confidence rating on a 4-point scale where 1 is the lowest and 4 is the highest confidence rating."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "orientation discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": "t(41) = 11.67, p = 1.29 x 10 -14 , Cohen's d = 1.8",
+    "reliability": null,
+    "justification": "We first excluded trials with response times (RTs) over 3000 ms in either the perceptual or confidence judgment (2.24% and 4.65% of trials were excluded in Experiments 1 and 2, respectively)."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-d'",
+    "population": null,
+    "setting": null,
+    "statistic": "t(41) = 0.002, p = .998",
+    "reliability": null,
+    "justification": "To assess the effect of hand switching on metacognitive sensitivity, we used the metadpy package for Python (Fleming, 2017) and computed meta-d' (Maniscalco & Lau, 2012; separately for repeat-hand and switch-hand trials."
+  }
+]

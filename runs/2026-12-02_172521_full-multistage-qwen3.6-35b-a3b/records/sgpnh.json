@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "target detection",
+    "normalized_construct": null,
+    "measured_by": "virtual reality visual detection task",
+    "population": null,
+    "setting": null,
+    "statistic": "average hit rate (0.81)",
+    "reliability": null,
+    "justification": "In pursuit of this aim, we created a new detection task using virtual reality: on each trial, observers were passengers in a moving car in a suburban environment and were instructed to fixate on specific traffic signs (i.e., red stop signs), while making decisions about when a green soldier emerged in the periphery."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": "M=2.80, SE=0.13 and M=2.78, SE=0.11; t(19)=0.12, p-value=0.90",
+    "reliability": null,
+    "justification": "This action paused the autonomous driving, and caused a confidence rating box to appear ( Figure 1D), which allowed participants to rate their confidence in their target-present judgment on a scale of 1 (not confident at all) to 4 (very confident)."
+  }
+]

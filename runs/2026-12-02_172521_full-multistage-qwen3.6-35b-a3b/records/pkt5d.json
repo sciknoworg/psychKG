@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "novelty-seeking",
+    "normalized_construct": null,
+    "measured_by": "Tridimensional Personality Questionnaire",
+    "population": "50 healthy participants",
+    "setting": "online session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They completed the novelty seeking dimension of the Tridimensional personality ques�onnaire (TPQ-NS) during an online session, and the state and trait anxiety ques�onnaire (STAI-S, STAI-T) in person, and subsequently underwent neuroimaging, during which a structural brain scan was acquired."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory",
+    "population": "50 healthy participants",
+    "setting": "in person",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They completed the novelty seeking dimension of the Tridimensional personality ques�onnaire (TPQ-NS) during an online session, and the state and trait anxiety ques�onnaire (STAI-S, STAI-T) in person, and subsequently underwent neuroimaging, during which a structural brain scan was acquired."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory",
+    "population": "50 healthy participants",
+    "setting": "in person",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They completed the novelty seeking dimension of the Tridimensional personality ques�onnaire (TPQ-NS) during an online session, and the state and trait anxiety ques�onnaire (STAI-S, STAI-T) in person, and subsequently underwent neuroimaging, during which a structural brain scan was acquired."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory",
+    "population": "50 healthy participants",
+    "setting": "in person",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They completed the novelty seeking dimension of the Tridimensional personality ques�onnaire (TPQ-NS) during an online session, and the state and trait anxiety ques�onnaire (STAI-S, STAI-T) in person, and subsequently underwent neuroimaging, during which a structural brain scan was acquired."
+  }
+]

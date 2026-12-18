@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "counterfactual learning",
+    "normalized_construct": null,
+    "measured_by": "2-arm bandit task",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the present study, we used a 2-arm bandit task with complete information 10 , where participants received feedback on each trial about both the outcome of the chosen option and the outcome of the unchosen one. The latter represents the counterfactual feed-back of their decision, or what they would have received if they had selected a different option."
+  },
+  {
+    "construct": "attentional allocation",
+    "normalized_construct": null,
+    "measured_by": "eye-tracking device",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While subjects performed the task, they wore an eye-tracking device that recorded their gaze and pupil size. Focusing on their gaze first, we analyzed the targets of their attention allocation around the decision onset and the feedback presentation ( Figure 1A)."
+  },
+  {
+    "construct": "pupil dilation",
+    "normalized_construct": null,
+    "measured_by": "Pupil Core headset",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pupil diameter was recorded using a Pupil Core headset 39 , through the binocular 200Hz eye cameras and the high-speed world camera."
+  },
+  {
+    "construct": "confirmation bias",
+    "normalized_construct": null,
+    "measured_by": "2-arm bandit task",
+    "population": "36 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects performed a 2-arm bandit task with full information replicated from 10 (see Figure 1). In this task, subjects must learn through trial and error which of the two options presented on the computer screen is more rewarding."
+  }
+]

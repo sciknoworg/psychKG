@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "probability matching behaviour",
+    "normalized_construct": null,
+    "measured_by": "simple decision making tasks",
+    "population": "adult humans and Guinea baboons",
+    "setting": "touch screen and web experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper we present three experiments which systematically test the development of probability matching behaviour over time in simple decision making tasks, across species (humans and Guinea baboons), task complexity, and task domain (linguistic vs non-linguistic)."
+  },
+  {
+    "construct": "maximising behaviour",
+    "normalized_construct": null,
+    "measured_by": "binary and ternary prediction tasks",
+    "population": "baboons and humans",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "So far results suggest that both baboons and humans ultimately use maximising and overmatching rather than probability matching strategies to solve binary and ternary prediction tasks."
+  },
+  {
+    "construct": "probability learning",
+    "normalized_construct": null,
+    "measured_by": "linguistic and non-linguistic tasks",
+    "population": "primate species",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "It also casts doubt on the suggested domain-specific sources of maximising behaviour in linguistic tasks by providing evidence of shared mechanisms in probability learning not only across primate species but across linguistic and non-linguistic tasks."
+  }
+]

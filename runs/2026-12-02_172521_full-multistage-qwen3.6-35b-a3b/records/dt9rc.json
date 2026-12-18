@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "random-dot motion stimulus",
+    "population": "20 volunteers (12 females, mean age = 23.7)",
+    "setting": "laboratory task",
+    "statistic": "p > 0.1",
+    "reliability": null,
+    "justification": "To test these hypotheses, our participants judged the direction (leftward or rightward) of a dynamic random dot motion stimulus [20], [21] whose difficulty (i.e. coherence) level varied randomly across trials."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "scale of 0-6",
+    "population": "20 volunteers (12 females, mean age = 23.7)",
+    "setting": "laboratory task",
+    "statistic": "p > 0.1",
+    "reliability": null,
+    "justification": "Then, participants reported the confidence level of the decision on a scale of 0-6."
+  },
+  {
+    "construct": "metacognitive accuracy",
+    "normalized_construct": null,
+    "measured_by": "ROC curve",
+    "population": "20 volunteers (12 females, mean age = 23.7)",
+    "setting": "laboratory task",
+    "statistic": "t(19) = 0.25, p=0.8",
+    "reliability": null,
+    "justification": "Metacognitive accuracy based on force conditions. a: ROC curve of subjects in 0N (red) and 6N (blue) conditions."
+  }
+]

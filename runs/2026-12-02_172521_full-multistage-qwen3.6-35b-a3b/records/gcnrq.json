@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "strength judgments",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first saw the lift outcome of Round 1 and made strength judgments (1-10; 1 means extremely weak and 10 means extremely strong) and effort judgments (0-100%) for each contestant."
+  },
+  {
+    "construct": "effort",
+    "normalized_construct": null,
+    "measured_by": "effort judgments",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": "t(49.0) = −5.160, p < .0001",
+    "reliability": null,
+    "justification": "Participants first saw the lift outcome of Round 1 and made strength judgments (1-10; 1 means extremely weak and 10 means extremely strong) and effort judgments (0-100%) for each contestant."
+  },
+  {
+    "construct": "strength",
+    "normalized_construct": null,
+    "measured_by": "strength judgments",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first saw the lift outcome of Round 1 and made strength judgments (1-10; 1 means extremely weak and 10 means extremely strong) and effort judgments (0-100%) for each contestant."
+  },
+  {
+    "construct": "lift probability",
+    "normalized_construct": null,
+    "measured_by": "lift probability judgments",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": "t(49) = 10.42, p < .0001",
+    "reliability": null,
+    "justification": "For Round 2 and Round 3, they predicted the probability of the contestants lifting the box (0-100%) before seeing the outcome, then observed the actual outcome and made strength and effort judgments."
+  },
+  {
+    "construct": "incentive allocation",
+    "normalized_construct": null,
+    "measured_by": "incentive selection task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": "t(1167.0) = −12.595, p < .0001",
+    "reliability": null,
+    "justification": "Participants decided how much incentive to provide each pair of contestants to lift the box together."
+  },
+  {
+    "construct": "team selection",
+    "normalized_construct": null,
+    "measured_by": "team selection task",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each contest, participants first selected two contestants to do the lifting together, then decided the incentive they would provide to each contestant."
+  }
+]

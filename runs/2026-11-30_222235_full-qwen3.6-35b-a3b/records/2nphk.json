@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "perceived masculinity",
+    "normalized_construct": null,
+    "measured_by": "sliding scale rating (0-not at all to 100-extremely)",
+    "population": "147 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived masculinity was measured by rating the target image from 0-not at all to 100-extremely (sliding scale)."
+  },
+  {
+    "construct": "perceived risk-taking",
+    "normalized_construct": null,
+    "measured_by": "sliding scale rating (0-not at all to 100-extremely)",
+    "population": "147 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived risk-taking was measured with a rating from 0-not at all to 100-extremely."
+  },
+  {
+    "construct": "phenotypic Blackness-to-Whiteness",
+    "normalized_construct": null,
+    "measured_by": "9-point bipolar scale (1 = Eurocentric to 9 = Afrocentric)",
+    "population": "402 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Race perception was measured on a single continuum, using a 9-point bipolar scale from 1 = Eurocentric to 9 = Afrocentric."
+  },
+  {
+    "construct": "phenotypic masculinity-to-femininity",
+    "normalized_construct": null,
+    "measured_by": "9-point bipolar scale (1 = masculine to 9 = feminine)",
+    "population": "402 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Gender perception was measured on a single dimension, using a 9-point bipolar scale from 1 = masculine to 9 = feminine."
+  },
+  {
+    "construct": "warmth",
+    "normalized_construct": null,
+    "measured_by": "5-item scale",
+    "population": "402 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "Cronbach's α = .96",
+    "justification": "Warmth was measured with five items (Cronbach's α = .96) using the following scale anchors: (w1) uncaring/caring, (w2) cold with others/warm with others, (w3) not empathetic/empathetic, (w4) unaffectionate/affectionate, and (w5) unfriendly/friendly."
+  },
+  {
+    "construct": "morality",
+    "normalized_construct": null,
+    "measured_by": "5-item scale",
+    "population": "402 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .95",
+    "justification": "Morality (m) was measured with five items (α = .95): (m1) unjust/just, (m2) unfair/fair, (m3) inconsiderate/considerate, (m4) untrustworthy/trustworthy, and (m5) unreliable/reliable."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "5-item scale",
+    "population": "402 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "Competence (c) was measured with five items (α = .93): (c1) inefficient/efficient, (c2) incapable/capable, (c3) incompetent/competent, (c4) unintelligent/intelligent, and (c5) not clever/clever."
+  },
+  {
+    "construct": "assertiveness",
+    "normalized_construct": null,
+    "measured_by": "5-item scale",
+    "population": "402 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .86",
+    "justification": "Assertiveness (a) was measured with five items (α = .86): (a1) not selfconfident/self-confident, (a2) go to pieces under pressure/stand up well under pressure, (a3) give up very easily/never give up easily, (a4) lack leadership qualities/have leadership qualities, and (a5) feel inferior/feel superior."
+  },
+  {
+    "construct": "financial investment propensity",
+    "normalized_construct": null,
+    "measured_by": "3-item scale",
+    "population": "250 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .69",
+    "justification": "The first measure examined participants' likelihood/willingness to invest in financial assets if in such a situation with three items, averaged (α = .69; Blais & Weber, 2006)."
+  },
+  {
+    "construct": "investing efficacy",
+    "normalized_construct": null,
+    "measured_by": "3-item scale",
+    "population": "250 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "The second variable measured participants' efficacy with making personal investment decisions with three items, averaged (α = .93; adapted from Montford & Goldsmith, 2016)."
+  },
+  {
+    "construct": "investing literacy",
+    "normalized_construct": null,
+    "measured_by": "4-item scale",
+    "population": "250 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The final variable tested participants' basic knowledge and literacy of financial investing with four items (adapted from Lusardi & Mitchell, 2011)."
+  },
+  {
+    "construct": "stereotype application",
+    "normalized_construct": null,
+    "measured_by": "0-100 scale",
+    "population": "262 MTurk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested stereotype application by directing participants to indicate the degree to which each of the stereotypic traits likely applies to the target, from 0 = Not at all to 100 = Extremely."
+  }
+]

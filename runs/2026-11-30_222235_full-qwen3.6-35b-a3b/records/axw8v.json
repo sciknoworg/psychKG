@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "clustering",
+    "normalized_construct": null,
+    "measured_by": "Adjusted Ratio of Clustering (ARC)",
+    "population": "undergraduate students",
+    "setting": "online game",
+    "statistic": "mean ARC across all responses was -0.009 (SD=1.33)",
+    "reliability": null,
+    "justification": "Clustering was measured via the Adjusted Ratio of Clustering (ARC; Roenker et al., 1971), which estimates the expected distribution of items across a given set categories."
+  },
+  {
+    "construct": "semantic similarity",
+    "normalized_construct": null,
+    "measured_by": "random walk associative model based on the Small World of Words (SWOW) dataset",
+    "population": "undergraduate students",
+    "setting": "online game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Semantic similarity was operationalized via an random walk associative model based on the Small World of Words (SWOW) dataset (De Deyne et al., 2019)."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Racing Diffusion Model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RDM replaced the between-trial variability in drift rate with within-trial variability in drift rate and was able to fit data as well as the LBA, accounting for both RT and accuracy rates in tasks involving lexical decisions, brightness discriminations, motion dots, and manipulations of response set size, stimulus difficulty and speed/accuracy emphasis."
+  },
+  {
+    "construct": "response threshold",
+    "normalized_construct": null,
+    "measured_by": "Racing Diffusion Model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The parameters of the RDM that we estimate are v, B, A, and T er , where s is fixed to 1 unless mentioned otherwise."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Racing Diffusion Model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The parameters of the RDM that we estimate are v, B, A, and T er , where s is fixed to 1 unless mentioned otherwise."
+  },
+  {
+    "construct": "starting point variability",
+    "normalized_construct": null,
+    "measured_by": "Racing Diffusion Model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The parameters of the RDM that we estimate are v, B, A, and T er , where s is fixed to 1 unless mentioned otherwise."
+  },
+  {
+    "construct": "speed of information processing",
+    "normalized_construct": null,
+    "measured_by": "Racing Diffusion Model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The quality of evidence sampled from the stimulus governs the drift rate, which can be interpreted as the speed of information processing."
+  },
+  {
+    "construct": "caution",
+    "normalized_construct": null,
+    "measured_by": "Racing Diffusion Model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Higher response thresholds mean that a person needs more evidence to trigger a response, and so, threshold settings represent how cautious a person is."
+  },
+  {
+    "construct": "perceptual encoding and motor response time",
+    "normalized_construct": null,
+    "measured_by": "Racing Diffusion Model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The time necessary for processes outside of evidence accumulation is the non-decision time, which includes the time needed for perceptual encoding and overtly executing a motor response."
+  }
+]

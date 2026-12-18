@@ -1,0 +1,210 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "subjective cognitive functioning",
+      "measured_by": "PROMIS Cog General (PROMIS-CG)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "objective neuropsychological functioning",
+      "measured_by": "PROMIS Cog Abilities (PROMIS-CA)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "depression",
+      "measured_by": "Patient-Reported Outcomes Measurement Information System (PROMIS)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "anxiety",
+      "measured_by": "Patient-Reported Outcomes Measurement Information System (PROMIS)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "impulsive behavior",
+      "measured_by": "UPPS Impulsive Behavior Scale (UPPS-P)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "emotion regulation",
+      "measured_by": "Difficulties in Emotion Regulation Scale (DERS)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "behavioral inhibition",
+      "measured_by": "Behavioral Inhibition System/Behavioral Approach Scale (BIS/BAS)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "behavioral approach",
+      "measured_by": "Behavioral Inhibition System/Behavioral Approach Scale (BIS/BAS)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "traumatic events",
+      "measured_by": "Traumatic Events Questionnaire (TEQ)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "desire for drugs",
+      "measured_by": "Desire for Drug Questionnaire (DDQ)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "drinking and drug use",
+      "measured_by": "Customary Drinking and Drug Use Record (CDDR)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "addiction severity",
+      "measured_by": "Addiction Severity Index (ASI)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "services engagement",
+      "measured_by": "Services Engagement Scale (SES)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "client evaluation of self and treatment",
+      "measured_by": "Client Evaluation of Self and Treatment (CEST)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "homework rating",
+      "measured_by": "Homework Rating Scale (HRS)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "working alliance",
+      "measured_by": "Working Alliance Inventory (WAI)",
+      "population": "female opioid and/or methamphetamine users",
+      "setting": null,
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

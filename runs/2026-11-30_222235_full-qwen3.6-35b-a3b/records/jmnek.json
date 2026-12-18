@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "probabilistic selection task (PST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we test whether and how cognitive distancing alters reinforcement learning, using a probabilistic selection task (PST) 30,31 combined with an established computational model to decompose components of participant behaviour."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "visual digit span task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To control for working memory differences, a visual digit span task (adapted from here 58 ) was administered following the PST."
+  },
+  {
+    "construct": "transdiagnostic psychiatric symptom dimensions",
+    "normalized_construct": null,
+    "measured_by": "psychiatric questionnaire question battery",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Nine hundred and ninety-five participants completed a learning task (PST 30,31 , Figure 1C) alongside a psychiatric questionnaire question battery used to predict scores on three transdiagnostic factors 21 ( Figure 1B,D)."
+  },
+  {
+    "construct": "anhedonia",
+    "normalized_construct": null,
+    "measured_by": "dimensional anhedonia rating scale (DARS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, full questionnaires were included for anhedonia (dimensional anhedonia rating scale (DARS) 67 ), schizotypy (schizotypal personality questionnaire -brief revised (updated) (SPQ-BRU) 68 ), body perception (body perception questionnaire -very short form (BPQ-VSF) 69 ), and fatigue impact (modified fatigue impact scale (MFIS) 70 )."
+  },
+  {
+    "construct": "schizotypy",
+    "normalized_construct": null,
+    "measured_by": "schizotypal personality questionnaire -brief revised (updated) (SPQ-BRU)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, full questionnaires were included for anhedonia (dimensional anhedonia rating scale (DARS) 67 ), schizotypy (schizotypal personality questionnaire -brief revised (updated) (SPQ-BRU) 68 ), body perception (body perception questionnaire -very short form (BPQ-VSF) 69 ), and fatigue impact (modified fatigue impact scale (MFIS) 70 )."
+  },
+  {
+    "construct": "body perception",
+    "normalized_construct": null,
+    "measured_by": "body perception questionnaire -very short form (BPQ-VSF)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, full questionnaires were included for anhedonia (dimensional anhedonia rating scale (DARS) 67 ), schizotypy (schizotypal personality questionnaire -brief revised (updated) (SPQ-BRU) 68 ), body perception (body perception questionnaire -very short form (BPQ-VSF) 69 ), and fatigue impact (modified fatigue impact scale (MFIS) 70 )."
+  },
+  {
+    "construct": "fatigue impact",
+    "normalized_construct": null,
+    "measured_by": "modified fatigue impact scale (MFIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, full questionnaires were included for anhedonia (dimensional anhedonia rating scale (DARS) 67 ), schizotypy (schizotypal personality questionnaire -brief revised (updated) (SPQ-BRU) 68 ), body perception (body perception questionnaire -very short form (BPQ-VSF) 69 ), and fatigue impact (modified fatigue impact scale (MFIS) 70 )."
+  },
+  {
+    "construct": "affect",
+    "normalized_construct": null,
+    "measured_by": "self-report affect questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After eachtrial, participants were asked to indicate their current feelings (0-100) on one of three questions (analysis of affect questions will be reported separately): \"How happy are you at this moment?\", \"How engaged are you feeling at this mo-ment?\", or \"How confident are you feeling in your answers at this moment?\"."
+  }
+]

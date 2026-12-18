@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "risk perception",
+    "normalized_construct": null,
+    "measured_by": "three-wave national panel survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured psychological wellbeing (\"happiness\"), risk perception (overall threat, probability of infection, consequence of COVID-19 infection), engagement in preventative behaviours (such as facemask use, staying at home, social distancing, washing hands, etc.), and daily activities (such as dining indoors, social gatherings, meeting strangers, visiting crowded places, taking rideshare or public transport, traveling etc.) in the preceding four weeks, and expected relative frequency of the same behaviours in the next 4 weeks, as dependent variables (see Table S1 for survey questions)."
+  },
+  {
+    "construct": "psychological wellbeing",
+    "normalized_construct": null,
+    "measured_by": "three-wave national panel survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured psychological wellbeing (\"happiness\"), risk perception (overall threat, probability of infection, consequence of COVID-19 infection), engagement in preventative behaviours (such as facemask use, staying at home, social distancing, washing hands, etc.), and daily activities (such as dining indoors, social gatherings, meeting strangers, visiting crowded places, taking rideshare or public transport, traveling etc.) in the preceding four weeks, and expected relative frequency of the same behaviours in the next 4 weeks, as dependent variables (see Table S1 for survey questions)."
+  },
+  {
+    "construct": "happiness",
+    "normalized_construct": null,
+    "measured_by": "three-wave national panel survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured psychological wellbeing (\"happiness\"), risk perception (overall threat, probability of infection, consequence of COVID-19 infection), engagement in preventative behaviours (such as facemask use, staying at home, social distancing, washing hands, etc.), and daily activities (such as dining indoors, social gatherings, meeting strangers, visiting crowded places, taking rideshare or public transport, traveling etc.) in the preceding four weeks, and expected relative frequency of the same behaviours in the next 4 weeks, as dependent variables (see Table S1 for survey questions)."
+  },
+  {
+    "construct": "overall threat",
+    "normalized_construct": null,
+    "measured_by": "three-wave national panel survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured psychological wellbeing (\"happiness\"), risk perception (overall threat, probability of infection, consequence of COVID-19 infection), engagement in preventative behaviours (such as facemask use, staying at home, social distancing, washing hands, etc.), and daily activities (such as dining indoors, social gatherings, meeting strangers, visiting crowded places, taking rideshare or public transport, traveling etc.) in the preceding four weeks, and expected relative frequency of the same behaviours in the next 4 weeks, as dependent variables (see Table S1 for survey questions)."
+  },
+  {
+    "construct": "probability of infection",
+    "normalized_construct": null,
+    "measured_by": "three-wave national panel survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured psychological wellbeing (\"happiness\"), risk perception (overall threat, probability of infection, consequence of COVID-19 infection), engagement in preventative behaviours (such as facemask use, staying at home, social distancing, washing hands, etc.), and daily activities (such as dining indoors, social gatherings, meeting strangers, visiting crowded places, taking rideshare or public transport, traveling etc.) in the preceding four weeks, and expected relative frequency of the same behaviours in the next 4 weeks, as dependent variables (see Table S1 for survey questions)."
+  },
+  {
+    "construct": "consequence of COVID-19 infection",
+    "normalized_construct": null,
+    "measured_by": "three-wave national panel survey",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured psychological wellbeing (\"happiness\"), risk perception (overall threat, probability of infection, consequence of COVID-19 infection), engagement in preventative behaviours (such as facemask use, staying at home, social distancing, washing hands, etc.), and daily activities (such as dining indoors, social gatherings, meeting strangers, visiting crowded places, taking rideshare or public transport, traveling etc.) in the preceding four weeks, and expected relative frequency of the same behaviours in the next 4 weeks, as dependent variables (see Table S1 for survey questions)."
+  },
+  {
+    "construct": "preventative behaviours",
+    "normalized_construct": null,
+    "measured_by": "indices of overall protective behaviour",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.83",
+    "justification": "For ease of reporting, our analyses in the main text combines these measures into indices of overall protective behaviour (4 items), recent daily activities(13 items), and future activities (13 items) which are supported by a factor analysis and have reliability values of (Cronbach's α in wave-1) 0.83, 0.93, and 0.93, respectively (See SI for details)."
+  },
+  {
+    "construct": "protective behaviours",
+    "normalized_construct": null,
+    "measured_by": "indices of overall protective behaviour",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.83",
+    "justification": "For ease of reporting, our analyses in the main text combines these measures into indices of overall protective behaviour (4 items), recent daily activities(13 items), and future activities (13 items) which are supported by a factor analysis and have reliability values of (Cronbach's α in wave-1) 0.83, 0.93, and 0.93, respectively (See SI for details)."
+  },
+  {
+    "construct": "risk mitigation behaviours",
+    "normalized_construct": null,
+    "measured_by": "indices of overall protective behaviour",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.83",
+    "justification": "For ease of reporting, our analyses in the main text combines these measures into indices of overall protective behaviour (4 items), recent daily activities(13 items), and future activities (13 items) which are supported by a factor analysis and have reliability values of (Cronbach's α in wave-1) 0.83, 0.93, and 0.93, respectively (See SI for details)."
+  },
+  {
+    "construct": "daily activities",
+    "normalized_construct": null,
+    "measured_by": "indices of recent daily activities",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.93",
+    "justification": "For ease of reporting, our analyses in the main text combines these measures into indices of overall protective behaviour (4 items), recent daily activities(13 items), and future activities (13 items) which are supported by a factor analysis and have reliability values of (Cronbach's α in wave-1) 0.83, 0.93, and 0.93, respectively (See SI for details)."
+  },
+  {
+    "construct": "future activities",
+    "normalized_construct": null,
+    "measured_by": "indices of future activities",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.93",
+    "justification": "For ease of reporting, our analyses in the main text combines these measures into indices of overall protective behaviour (4 items), recent daily activities(13 items), and future activities (13 items) which are supported by a factor analysis and have reliability values of (Cronbach's α in wave-1) 0.83, 0.93, and 0.93, respectively (See SI for details)."
+  }
+]

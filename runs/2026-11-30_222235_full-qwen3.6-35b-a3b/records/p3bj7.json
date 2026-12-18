@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "social information use",
+    "normalized_construct": null,
+    "measured_by": "3D immersive-reality collective foraging paradigm",
+    "population": "adults recruited from the Max Planck Institute for Human Development",
+    "setting": "behavioral laboratory at the MPIB in Berlin, Germany",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We present a naturalistic immersive-reality experiment where groups of participants searched for rewards in different environments, studying how individuals weigh personal and social information and how this shapes individual and collective outcomes."
+  },
+  {
+    "construct": "scrounging",
+    "normalized_construct": null,
+    "measured_by": "3D immersive-reality collective foraging paradigm",
+    "population": "adults recruited from the Max Planck Institute for Human Development",
+    "setting": "behavioral laboratory at the MPIB in Berlin, Germany",
+    "statistic": "group incentives: 0.44 [0.37,0.50], ER > 100; individual incentives: 0.48 [0.42,0.54], ER > 100",
+    "reliability": null,
+    "justification": "To account for the influence of participants' unique visual perspectives, we next computed scrounging rates as conditional probabilities for players to join a patch where they had observed one (or more) exploiting group member(s)."
+  },
+  {
+    "construct": "foraging performance",
+    "normalized_construct": null,
+    "measured_by": "3D immersive-reality collective foraging paradigm",
+    "population": "adults recruited from the Max Planck Institute for Human Development",
+    "setting": "behavioral laboratory at the MPIB in Berlin, Germany",
+    "statistic": "-0.05 [-8.9,8.1], ER = 1.05",
+    "reliability": null,
+    "justification": "Participants incentivized on the group level showed no difference in performance between environments (-0.05 [-8.9,8.1], ER = 1.05; Fig. 2a; Supplementary Table 1), whereas participants incentivized on the individual level performed worse in concentrated than distributed environments (-8.4 [-16.7, -0.5], ER = 20.7)."
+  },
+  {
+    "construct": "individual exploration",
+    "normalized_construct": null,
+    "measured_by": "Social Hidden Markov Decision model",
+    "population": "adults recruited from the Max Planck Institute for Human Development",
+    "setting": "behavioral laboratory at the MPIB in Berlin, Germany",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our model uses time series of three state-dependent variables (on a one-second resolution; Fig.1d and Supplementary Fig. 7) to probabilistically assign participants to one of two latent states at each point in time: individual exploration or social relocation (see Methods)."
+  },
+  {
+    "construct": "social relocation",
+    "normalized_construct": null,
+    "measured_by": "Social Hidden Markov Decision model",
+    "population": "adults recruited from the Max Planck Institute for Human Development",
+    "setting": "behavioral laboratory at the MPIB in Berlin, Germany",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our model uses time series of three state-dependent variables (on a one-second resolution; Fig.1d and Supplementary Fig. 7) to probabilistically assign participants to one of two latent states at each point in time: individual exploration or social relocation (see Methods)."
+  },
+  {
+    "construct": "collective performance",
+    "normalized_construct": null,
+    "measured_by": "3D immersive-reality collective foraging paradigm",
+    "population": "adults recruited from the Max Planck Institute for Human Development",
+    "setting": "behavioral laboratory at the MPIB in Berlin, Germany",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By contrast, collective performance was higher if, on average, fewer players exploited a patch (Fig. 2d, bottom) and, to a lesser degree, if group members kept greater inter-individual distance (Fig. 2e, bottom Fig. 4)."
+  }
+]

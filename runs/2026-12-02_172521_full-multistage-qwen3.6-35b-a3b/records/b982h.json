@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "pain ratings",
+    "normalized_construct": null,
+    "measured_by": "10-point scale",
+    "population": "63 dyads",
+    "setting": "experimental room",
+    "statistic": "z = 23.16, p <0.001",
+    "reliability": null,
+    "justification": "Finally, participants were asked to rate the pain of the trial outcome on a 10-point scale."
+  },
+  {
+    "construct": "pain ratings",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "63 dyads",
+    "setting": "experimental room",
+    "statistic": "z = 23.16, p <0.001",
+    "reliability": null,
+    "justification": "Finally, DAs were asked to rate the received pain on a visual analogue scale."
+  },
+  {
+    "construct": "willingness to pay",
+    "normalized_construct": null,
+    "measured_by": "bid",
+    "population": "63 dyads",
+    "setting": "experimental room",
+    "statistic": "z = 7.15, p <0.001",
+    "reliability": null,
+    "justification": "In a first instance, we analyzed mean payout (how much money participants retained); mean willingness to pay (WTP, the bid made for each trial); and mean pain outcome (the actual stimulation delivered, using a scalar ranging between 0 and 3)."
+  },
+  {
+    "construct": "choice selection",
+    "normalized_construct": null,
+    "measured_by": "probabilistic pain task",
+    "population": "63 dyads",
+    "setting": "experimental room",
+    "statistic": "t = 3.96, p <0.001",
+    "reliability": null,
+    "justification": "The task included 2 blocks of 10 trials each of a probabilistic pain task."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "probabilistic pain task",
+    "population": "63 dyads",
+    "setting": "experimental room",
+    "statistic": "59.17%",
+    "reliability": null,
+    "justification": "Participants selected risky options more often across all trials and targets (59.17%), a tendency reflected in overall risk aversion values."
+  }
+]

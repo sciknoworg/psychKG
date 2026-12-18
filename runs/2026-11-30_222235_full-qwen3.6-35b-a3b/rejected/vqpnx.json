@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 2,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.1
+    },
+    "record": {
+      "construct": "motivational impact",
+      "normalized_construct": null,
+      "measured_by": "Monetary Incentive Delay task",
+      "population": "young adults (N=59)",
+      "setting": "fMRI scanner",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Reaction time serves as a proxy for motivational impact of these distinct incentive conditions."
+    }
+  }
+]

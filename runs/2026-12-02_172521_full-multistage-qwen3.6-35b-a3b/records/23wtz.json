@@ -1,0 +1,182 @@
+[
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Remote Associates Test (RAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive load was assessed prior to exposure, immediately after exposure and at a later follow-up using a 15item Remote Associates Test (RAT)."
+  },
+  {
+    "construct": "expectations",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess expectations, participants were asked how much positive and negative emotion they anticipated experiencing prior to exposure on a 5-point Likert scale."
+  },
+  {
+    "construct": "fear",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked how fearful they felt, how sensitive they were to startling stimuli, how much they enjoy haunted houses, and how much they enjoy feeling fear (all assessed on Likert scales)."
+  },
+  {
+    "construct": "sensitivity to startling stimuli",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked how fearful they felt, how sensitive they were to startling stimuli, how much they enjoy haunted houses, and how much they enjoy feeling fear (all assessed on Likert scales)."
+  },
+  {
+    "construct": "enjoyment of haunted houses",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked how fearful they felt, how sensitive they were to startling stimuli, how much they enjoy haunted houses, and how much they enjoy feeling fear (all assessed on Likert scales)."
+  },
+  {
+    "construct": "enjoyment of feeling fear",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked how fearful they felt, how sensitive they were to startling stimuli, how much they enjoy haunted houses, and how much they enjoy feeling fear (all assessed on Likert scales)."
+  },
+  {
+    "construct": "motivations to participate",
+    "normalized_construct": null,
+    "measured_by": "100-point sliding scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Motivations to participate were assessed using 100-point sliding scales and included payment, thrills, novel experiences, challenges, social pressure, scientific interest or duty, and boredom."
+  },
+  {
+    "construct": "affective intensity",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated how intense their emotion felt (\"During [this event], how intense was the [emotion] you experienced?\") on a 5-point Likert scale (labels included, in order of increasing intensity: 'None at all', 'A little', 'A moderate amount', 'A lot', and 'A great deal')."
+  },
+  {
+    "construct": "affective intensity",
+    "normalized_construct": null,
+    "measured_by": "linear sliding scale",
+    "population": null,
+    "setting": null,
+    "statistic": "x̄ = 47.1",
+    "reliability": null,
+    "justification": "Before each stimulus, participants were asked, \"How intense are the negative emotions that you feel before starting this clip?\" with responses captured on a linear sliding scale ranging in values from 0 (labelled \"Not at all Intense\") to 100 (labelled \"Extremely Intense\")."
+  },
+  {
+    "construct": "regulation attempts",
+    "normalized_construct": null,
+    "measured_by": "free-response",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also tasked with describing how they tried to regulate each emotion, if at all (\"Did you attempt to reduce or intensify this [emotion]?\"), via free response (\"Please describe how you attempted to reduce or intensify this [emotion]\")."
+  },
+  {
+    "construct": "strategy usage",
+    "normalized_construct": null,
+    "measured_by": "free-response",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also tasked with describing how they tried to regulate each emotion, if at all (\"Did you attempt to reduce or intensify this [emotion]?\"), via free response (\"Please describe how you attempted to reduce or intensify this [emotion]\")."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "BDI-II",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Examples measured in this study include emotion expectations (Denny et al., 2014), motivations to participate (Tamir, 2016), attitudes towards fear and haunted houses (Argyriou & Lee, 2020), participant sex (McRae et al., 2008), age (Blanchard-Fields et al., 2004), depression (BDI-II), anxiety (STAI), intolerance of uncertainty (IUS) (Aldao et al., 2010), regulation tendencies (ERQ) (Gross & John, 2003), time of day, and presence of peers."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "STAI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Examples measured in this study include emotion expectations (Denny et al., 2014), motivations to participate (Tamir, 2016), attitudes towards fear and haunted houses (Argyriou & Lee, 2020), participant sex (McRae et al., 2008), age (Blanchard-Fields et al., 2004), depression (BDI-II), anxiety (STAI), intolerance of uncertainty (IUS) (Aldao et al., 2010), regulation tendencies (ERQ) (Gross & John, 2003), time of day, and presence of peers."
+  },
+  {
+    "construct": "intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale (IUS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Examples measured in this study include emotion expectations (Denny et al., 2014), motivations to participate (Tamir, 2016), attitudes towards fear and haunted houses (Argyriou & Lee, 2020), participant sex (McRae et al., 2008), age (Blanchard-Fields et al., 2004), depression (BDI-II), anxiety (STAI), intolerance of uncertainty (IUS) (Aldao et al., 2010), regulation tendencies (ERQ) (Gross & John, 2003), time of day, and presence of peers."
+  },
+  {
+    "construct": "regulation tendencies",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Examples measured in this study include emotion expectations (Denny et al., 2014), motivations to participate (Tamir, 2016), attitudes towards fear and haunted houses (Argyriou & Lee, 2020), participant sex (McRae et al., 2008), age (Blanchard-Fields et al., 2004), depression (BDI-II), anxiety (STAI), intolerance of uncertainty (IUS) (Aldao et al., 2010), regulation tendencies (ERQ) (Gross & John, 2003), time of day, and presence of peers."
+  },
+  {
+    "construct": "negative affective intensity",
+    "normalized_construct": null,
+    "measured_by": "linear sliding scale",
+    "population": null,
+    "setting": null,
+    "statistic": "x̄ = 47.1",
+    "reliability": null,
+    "justification": "Before each stimulus, participants were asked, \"How intense are the negative emotions that you feel before starting this clip?\" with responses captured on a linear sliding scale ranging in values from 0 (labelled \"Not at all Intense\") to 100 (labelled \"Extremely Intense\")."
+  },
+  {
+    "construct": "regulation effort",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scales",
+    "population": null,
+    "setting": null,
+    "statistic": "x̄ user = 3.11, x̄ forecaster = 2.60",
+    "reliability": null,
+    "justification": "Participants also either answered how effortful it was to use a strategy and how successfully they could use it, or how effortful that they predict it might be and how successfully they predict it could be used. These were each captured on 7-point Likert scales."
+  },
+  {
+    "construct": "enjoyment of horror movies",
+    "normalized_construct": null,
+    "measured_by": "0-6 scale",
+    "population": null,
+    "setting": null,
+    "statistic": "x̄ = 2.95",
+    "reliability": null,
+    "justification": "In response to the question, \"How much do you enjoy watching horror movies\", the average participant response was a 2.95 on a scale from 0 to 6, with 0 corresponding to \"Not at all\" and 6 corresponding to \"Extremely\" (median = 3, sd = 2.16)."
+  }
+]

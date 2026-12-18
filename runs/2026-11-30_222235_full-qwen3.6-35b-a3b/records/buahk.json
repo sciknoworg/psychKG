@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "meta-d'/d'",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Metacognitive efficiency was estimated by computing the measure meta-d'/d', also known as Mratio, developed by Maniscalco & Lau (2012)."
+  },
+  {
+    "construct": "metacognitive bias",
+    "normalized_construct": null,
+    "measured_by": "average confidence",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also computed the metacognitive bias of each subject as their average confidence."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Confidence was reported on a 4-point scale in Tasks 1 and 2, and on a 11-point scale in Task 3."
+  }
+]

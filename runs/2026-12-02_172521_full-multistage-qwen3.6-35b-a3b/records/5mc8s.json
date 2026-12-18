@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "political knowledge",
+    "normalized_construct": null,
+    "measured_by": "d'",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure the accuracy of participants' political knowledge, we used d ′ as specified in an SDT framework (Macmillan & Creelman, 2004) to quantify participants' ability to discern true from false political statements based on their true-positive and false-positive rates."
+  },
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-d'",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we computed metacognitive sensitivity at the level of knowledge distributions. This approach defines an additional d ′ -meta-d ′ -as the level of knowledge that a metacognitively ideal respondent would need to produce the observed confidence data."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "M ratio",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": "median M ratio = 0.95, 95% CI = 0.92-0.98",
+    "reliability": null,
+    "justification": "Therefore, relative metacognitive sensitivity-metacognitive efficiency-can be calculated as either a ratio (M ratio = meta-d ′ /d ′ ) or a difference score (M dif f = meta-d ′ − d ′ ) , factoring out the confounding influence of object-level performance (i.e., political knowledge) by quantifying metacognition relative to a given level of knowledge ."
+  },
+  {
+    "construct": "metacognitive efficiency",
+    "normalized_construct": null,
+    "measured_by": "M diff",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": "M dif f = 0",
+    "reliability": null,
+    "justification": "As preregistered, we used the difference score (M dif f )-instead of the ratio (M ratio)-of participants' individual-level estimates of metacognitive efficiency in order to explore the relationship of metacognitive efficiency with epistemic beliefs and age because more than 10% of the individual-level M ratio estimates were uninterpretable (i.e., M ratio ≤ 0 or NA)."
+  },
+  {
+    "construct": "confidence in truth judgments",
+    "normalized_construct": null,
+    "measured_by": "4-point scale: (1) Definitely True; (2) Probably True; (3) Probably False; (4) Definitely False",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They then judged whether each statement was true or false (knowledge; \"True\" or \"False\") and how confident they were in their decision (confidence; \"Definitely\" [high] or \"Probably\" [low]) on the following scale: (1) Definitely True; (2) Probably True; (3) Probably False; (4) Definitely False."
+  },
+  {
+    "construct": "political party affiliation",
+    "normalized_construct": null,
+    "measured_by": "political party affiliation",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Political party affiliation | | Democrat | 404 | 33.9 Republican | 322 | 27.0 Independent | 336 | 28.2 Other | 52 | 4.4 Not sure | 77 | 6.5"
+  },
+  {
+    "construct": "political ideology",
+    "normalized_construct": null,
+    "measured_by": "political ideology",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Political ideology | | Very liberal | 101 | 8.5 Liberal | 155 | 13.0 Somewhat liberal | 137 | 11.5 Moderate | 319 | 26.8 Somewhat conservative | 150 | 12.6 Conservative | 206 | 17.3 Very conservative | 123 | 10.3"
+  },
+  {
+    "construct": "political extremism",
+    "normalized_construct": null,
+    "measured_by": "political ideology",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We visually inspected and compared the 95% CIs of the separate group-level posterior distributions for the seven ideological subgroups from 1 = very liberal to 7 = very conservative. As preregistered, if the 95% CIs are credibly lower with increasing political extremism (i.e., non-overlapping 95% CIs going from the midpoint 4 = moderate towards either 1 = very liberal or 7 = very conservative), we accept the hypothesis."
+  },
+  {
+    "construct": "age",
+    "normalized_construct": null,
+    "measured_by": "age",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": "rho = .13, p < .001; BF 10 = 2780.6",
+    "reliability": null,
+    "justification": "Age | | 18-29 | 175 | 14.7 30-44 | 285 | 23.9 45-59 | 295 | 24.8 60+ | 436 | 36.6"
+  },
+  {
+    "construct": "faith in intuition for facts",
+    "normalized_construct": null,
+    "measured_by": "faith in intuition for facts",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": "rho = .08, p = .004; BF 10 = 3.91",
+    "reliability": null,
+    "justification": "Our results revealed that participants who had higher faith in their intuition for facts (H3.1; rho = .08, p = .004; BF 10 = 3.91; see Fig. 3, Panel A) and belief that truth is political (H3.2; rho = .10, p < .001; BF 10 = 17.3; see Fig. 3, Panel B) had slightly higher metacognitive efficiency."
+  },
+  {
+    "construct": "belief that truth is political",
+    "normalized_construct": null,
+    "measured_by": "belief that truth is political",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": "rho = .10, p < .001; BF 10 = 17.3",
+    "reliability": null,
+    "justification": "Our results revealed that participants who had higher faith in their intuition for facts (H3.1; rho = .08, p = .004; BF 10 = 3.91; see Fig. 3, Panel A) and belief that truth is political (H3.2; rho = .10, p < .001; BF 10 = 17.3; see Fig. 3, Panel B) had slightly higher metacognitive efficiency."
+  },
+  {
+    "construct": "need for evidence",
+    "normalized_construct": null,
+    "measured_by": "need for evidence",
+    "population": "representative U.S. sample (N = 1,191)",
+    "setting": "longitudinal survey",
+    "statistic": "rho = −.04, p = .23; BF 10 = 0.14",
+    "reliability": null,
+    "justification": "Participants' need for evidence was not predictive of their metacognitive efficiency (H3.3; rho = −.04, p = .23; BF 10 = 0.14; see Fig. 3, Panel C)."
+  }
+]

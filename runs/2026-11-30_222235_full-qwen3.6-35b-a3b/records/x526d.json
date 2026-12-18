@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "trait ambivalence",
+    "normalized_construct": null,
+    "measured_by": "Trait Ambivalence Scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .90",
+    "justification": "In all studies, we measured trait ambivalence using the Trait Ambivalence Scale, which we describe below."
+  },
+  {
+    "construct": "correspondence bias",
+    "normalized_construct": null,
+    "measured_by": "correspondence bias task",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each scenario, a protagonist engaged in certain behavior. After reading each scenario, participants indicated their agreement/disagreement with four statements. Two statements measured the participants' attribution to external factors (i.e., the situation), and two measured the attribution to internal factors (i.e., the person) on seven-point rating scales (1 = strongly disagree; 7 = strongly agree)."
+  }
+]

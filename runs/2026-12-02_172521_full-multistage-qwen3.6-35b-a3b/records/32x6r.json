@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "decision-making structures",
+    "normalized_construct": null,
+    "measured_by": "\"Which ones had someone who is in charge?\" question",
+    "population": "children, ages 4 to 8 years",
+    "setting": "children's museum",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, to check whether children differentiated between the two groups we asked, \"Which ones had someone who is in charge? Which ones had a boss?\""
+  },
+  {
+    "construct": "decision-making structures",
+    "normalized_construct": null,
+    "measured_by": "\"What is different about the Wugs and the Flurps?\" question",
+    "population": "children between the ages of 6 and 8 years",
+    "setting": "video chat",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After children heard about the two groups, they answered two questions in a fixed order: 'What is different about the Wugs and the Flurps?' and, 'Did you notice anything else?'"
+  },
+  {
+    "construct": "group preference",
+    "normalized_construct": null,
+    "measured_by": "\"Would you rather be a Wug or a Flurp?\" question",
+    "population": "children, ages 4 to 8 years",
+    "setting": "children's museum",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After hearing both stories, children were asked three questions (always in the same order): \"Would you rather be a Wug or a Flurp?\", \"Who would you rather go camping with?\", and \"Who do you think shares more with each other?\""
+  },
+  {
+    "construct": "group preference",
+    "normalized_construct": null,
+    "measured_by": "\"Who would you rather go camping with?\" question",
+    "population": "children, ages 4 to 8 years",
+    "setting": "children's museum",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After hearing both stories, children were asked three questions (always in the same order): \"Would you rather be a Wug or a Flurp?\", \"Who would you rather go camping with?\", and \"Who do you think shares more with each other?\""
+  },
+  {
+    "construct": "resource sharing",
+    "normalized_construct": null,
+    "measured_by": "\"Who do you think shares more with each other?\" question",
+    "population": "children, ages 4 to 8 years",
+    "setting": "children's museum",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After hearing both stories, children were asked three questions (always in the same order): \"Would you rather be a Wug or a Flurp?\", \"Who would you rather go camping with?\", and \"Who do you think shares more with each other?\""
+  },
+  {
+    "construct": "resource sharing",
+    "normalized_construct": null,
+    "measured_by": "\"How many strawberries do you think this [Flurp/Wug] will share with another [Flurp/Wug]?\" question",
+    "population": "children between the ages of 6 and 8 years",
+    "setting": "video chat",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Five strawberries appeared next to one of the characters, and we asked the children, 'How many strawberries do you think this [Flurp/Wug] will share with another [Flurp/Wug]?'"
+  }
+]

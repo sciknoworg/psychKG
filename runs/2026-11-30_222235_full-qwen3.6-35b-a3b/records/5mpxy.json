@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "BFI",
+    "population": "55 participants from Israel",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the interaction with the robots began, each participant was given two personality related questionnaires, namely, BFI and NARS."
+  },
+  {
+    "construct": "attitudes towards robots",
+    "normalized_construct": null,
+    "measured_by": "NARS",
+    "population": "55 participants from Israel",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before the interaction with the robots began, each participant was given two personality related questionnaires, namely, BFI and NARS."
+  },
+  {
+    "construct": "perception of (social) Human-Robot Interaction",
+    "normalized_construct": null,
+    "measured_by": "Godspeed questionnaire",
+    "population": "55 participants from Israel",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the interaction with the robots: participants were asked several types of questions: (i) a comparative Godspeed questionnaire (60) which consists of five scales that are relevant to evaluate the perception of (social) Human-Robot Interaction; Anthropomorphism, Animacy, Likeability, Perceived Intelligence, and Perceived Safety."
+  }
+]

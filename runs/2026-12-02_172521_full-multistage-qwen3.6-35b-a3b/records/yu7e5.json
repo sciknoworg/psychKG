@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "gaze cueing effect",
+    "normalized_construct": null,
+    "measured_by": "gaze cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Empirically, the gaze cueing effect has been demonstrated using the gaze cueing paradigm (see Driver et al., 1999; Friesen & Kingstone, 1998, for seminal studies)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "gaze cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The gaze cueing effect describes the typical finding that faster mean response times arise for cued versus miscued trials."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "gaze cueing paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Further, any participants with less than 80% accuracy were excluded (as is common practice in gaze cueing experiments, see Chen et al., 2021; Coy et al., 2018)."
+  }
+]

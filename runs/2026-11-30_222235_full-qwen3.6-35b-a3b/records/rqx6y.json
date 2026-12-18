@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": "16-19 year olds",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Barratt Impulsiveness Scale (BIS-11) is a selfreport questionnaire designed to assess impulsivity through 30 items."
+  },
+  {
+    "construct": "impulsivity related behaviours",
+    "normalized_construct": null,
+    "measured_by": "Youth Self Report (YSR)",
+    "population": "16-19 year olds",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Youth Self-Report (YSR) consists of 112 items, each rated on a 3-point Likert scale (0 = 'Not true', 1 = 'Somewhat or sometimes true', and 2 = 'Very true or often true')."
+  }
+]

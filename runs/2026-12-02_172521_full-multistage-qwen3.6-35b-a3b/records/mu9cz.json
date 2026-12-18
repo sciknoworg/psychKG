@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Callous-unemotional traits",
+    "normalized_construct": null,
+    "measured_by": "Inventory of Callous-Unemotional Traits (ICU)",
+    "population": "87 adolescents (ages 12-14)",
+    "setting": "self-report measure",
+    "statistic": "30.23±6.68",
+    "reliability": "α = 0.78",
+    "justification": "CU traits was assessed using the 24-item self-report measure Inventory of Callous-Unemotional Traits (ICU; Frick, 2004)."
+  },
+  {
+    "construct": "Conduct problems",
+    "normalized_construct": null,
+    "measured_by": "Strengths and Difficulties Questionnaire (SDQ)",
+    "population": "87 adolescents (ages 12-14)",
+    "setting": "self-report measure",
+    "statistic": "1.51±1.71",
+    "reliability": "α = 0.86",
+    "justification": "The Strengths and Difficulties Questionnaire (SDQ) was used to assess conduct problems (Goodman, 1997;Goodman et al., 2003)."
+  },
+  {
+    "construct": "Prosocial behavior",
+    "normalized_construct": null,
+    "measured_by": "AlAn's game",
+    "population": "87 adolescents (ages 12-14)",
+    "setting": "costly helping behavioral paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A costly helping behavioral paradigm called the altruistic/antisocial or AlAn's game (Sakai et al., 2019) was used to assess prosocial behavior."
+  }
+]

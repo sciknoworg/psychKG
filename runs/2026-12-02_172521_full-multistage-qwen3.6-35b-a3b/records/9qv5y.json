@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "causal learning strategies",
+    "normalized_construct": null,
+    "measured_by": "switch box task",
+    "population": "7-to 13-year-old children",
+    "setting": "museums",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We presented 7-to 13-year-old children with an unfamiliar 'box-of-switches' and asked them to determine how it worked."
+  },
+  {
+    "construct": "Control of Variables Strategy (CVS)",
+    "normalized_construct": null,
+    "measured_by": "switch box task",
+    "population": "7-to 13-year-old children",
+    "setting": "museums",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We manipulated children's expectations about the causal sparsity of the system and measured if this changed how they approached the problem, with a particular attention to the spontaneous use of CVS."
+  }
+]

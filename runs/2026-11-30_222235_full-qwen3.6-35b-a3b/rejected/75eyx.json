@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.2
+    },
+    "record": {
+      "construct": "depressive symptomatology",
+      "normalized_construct": null,
+      "measured_by": "Beck Depression Inventory-II (BDI-II)",
+      "population": null,
+      "setting": "self-report questionnaire",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Beck Depression Inventory-II (BDI-II) 16 -a 12-item self-report questionnaire that examines depressive symptomatology over the prior 2 weeks."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.4
+    },
+    "record": {
+      "construct": "state anxiety and trait anxiety",
+      "normalized_construct": null,
+      "measured_by": "State-Trait Anxiety Inventory (STAI)",
+      "population": null,
+      "setting": "self-report questionnaire",
+      "statistic": null,
+      "reliability": null,
+      "justification": "State-Trait Anxiety Inventory (STAI) 38 -a self-report questionnaire that differentiates between the temporary condition of \"state anxiety\" and the more general and long-standing quality of \"trait anxiety.\""
+    }
+  }
+]

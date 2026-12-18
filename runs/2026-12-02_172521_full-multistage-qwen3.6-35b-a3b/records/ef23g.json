@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "dishonesty",
+    "normalized_construct": null,
+    "measured_by": "Spot-The-Differences Task",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "estimated mean equal to 1.25, 95% credible interval (CI) of [1.10; 1.40], and p-value < .001",
+    "reliability": null,
+    "justification": "To explore the effects of acute stress on (dis)honest behavior, a mixed pretest-posttest design was implemented, in which participants made (dis)honest decisions in the two blocks of the SPOT: one block before the MAST or the associated control condition and one block after."
+  },
+  {
+    "construct": "moral default",
+    "normalized_construct": null,
+    "measured_by": "Spot-The-Differences Task",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": "estimated mean equal to 1.25, 95% credible interval (CI) of [1.10; 1.40], and p-value < .001",
+    "reliability": null,
+    "justification": "An individual's level of cheating in the first block of the SPOT is taken as a measure of the participant's moral default."
+  },
+  {
+    "construct": "acute stress",
+    "normalized_construct": null,
+    "measured_by": "Maastricht Acute Stress Test",
+    "population": "university students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MAST combines social with physical stressors and has been found to reliably induce elevated cortisol levels and subjective ratings of stress."
+  }
+]

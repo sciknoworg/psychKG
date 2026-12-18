@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "curriculum learning",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": "200 participants",
+    "setting": "web-based experiment",
+    "statistic": "Cohen's d = 0.98",
+    "reliability": null,
+    "justification": "In this study, we investigated curriculum learning in a perceptual decision-making task for both humans and parsimonious neural networks."
+  },
+  {
+    "construct": "perceptual learning",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": "200 participants",
+    "setting": "web-based experiment",
+    "statistic": "Cohen's d = 0.98",
+    "reliability": null,
+    "justification": "We exposed participants to a perceptual decision-making task in which they had to identify the majority motion direction or majority color of dots in a random-dot-motion kinematograms (RDK)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "home attachment",
+    "normalized_construct": null,
+    "measured_by": "author-created items for this survey",
+    "population": "106 volunteer participants",
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α score of 0.95",
+    "justification": "Participants first responded to the various demographic items and then to individual difference measures of home attachment (author-created items for this survey), rationality and 2 Racially, they were 96 European-American, 4 Latino/a, 3 Hispanic, 2 African-American individuals, 1 bi-or multiracial individual, and 3 people from one or more other, unspecified backgrounds recruited through posts on Facebook (80, including 8 specifically from the \"Weather Center '' page), Twitter (9), and other social media sites such as Reddit (8)."
+  },
+  {
+    "construct": "rationality",
+    "normalized_construct": null,
+    "measured_by": "Decision Styles Scale",
+    "population": "106 volunteer participants",
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α = 0.90",
+    "justification": "Next, rationality and intuition were measured with the Decision Styles Scale (DSS; Hamilton et al. 2016)."
+  },
+  {
+    "construct": "intuition",
+    "normalized_construct": null,
+    "measured_by": "Decision Styles Scale",
+    "population": "106 volunteer participants",
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α = 0.88",
+    "justification": "Next, rationality and intuition were measured with the Decision Styles Scale (DSS; Hamilton et al. 2016)."
+  },
+  {
+    "construct": "trust in the news media",
+    "normalized_construct": null,
+    "measured_by": "Trust in News Media Scale",
+    "population": "106 volunteer participants",
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α = 0.96",
+    "justification": "Media trust was assessed with 12 items (excepting the journalist-specific subscale) from the Trust in News Media Scale (Prochazka and Schweiger 2018)."
+  },
+  {
+    "construct": "fear of weather",
+    "normalized_construct": null,
+    "measured_by": "Fear of Weather Scale",
+    "population": "106 volunteer participants",
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α of 0.93",
+    "justification": "To measure weather fear more generally, we used 10 items HURRICANE MEDIA EFFECTS 7 from a scale created by one of the authors (FOWS, Fear of Weather Scale, Stewart, unpublished)."
+  },
+  {
+    "construct": "hurricane fear",
+    "normalized_construct": null,
+    "measured_by": "Losee, Smith, and Webster methodology",
+    "population": "106 volunteer participants",
+    "setting": "online, Qualtrics-hosted survey",
+    "statistic": null,
+    "reliability": "α of 0.89",
+    "justification": "To measure hurricane fear, we followed methodology established by Losee, Smith, and Webster (Losee et al. 2019), who instructed participants to rate their agreement with a statement about several fear-and interest-based descriptive adjectives, scores for which were then summed to yield a total score."
+  }
+]

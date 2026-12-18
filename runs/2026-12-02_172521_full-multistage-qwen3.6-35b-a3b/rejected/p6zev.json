@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.7
+    },
+    "record": {
+      "construct": "confidence",
+      "normalized_construct": null,
+      "measured_by": "estimation task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "We constrained the range for the estimates to be between 0 and 50, while the confidence ratings were entered on a scale from 1 (low confidence) to 10 (high confidence)."
+    }
+  }
+]

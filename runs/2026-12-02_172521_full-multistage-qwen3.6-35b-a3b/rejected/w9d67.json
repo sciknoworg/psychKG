@@ -1,0 +1,78 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.3
+    },
+    "record": {
+      "construct": "accuracy",
+      "normalized_construct": null,
+      "measured_by": "random dot motion discrimination task",
+      "population": "local, credit, local, paid, and online, paid participants",
+      "setting": "laboratory and online tasks",
+      "statistic": "local, paid minus local, credit = (0.002, 0.029)",
+      "reliability": null,
+      "justification": "The participants in Experiment 1 performed a random dot motion discrimination task. In each trial, they were presented with a cloud of 40 moving dots (see Figure 3). The participant's task was to identify whether the dots were moving mostly to the left (in which case, they responded by pressing the \"z\" key) or mostly to the right (\"/\" key response)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.1
+    },
+    "record": {
+      "construct": "accuracy",
+      "normalized_construct": null,
+      "measured_by": "brightness discrimination task",
+      "population": "local, credit, local, paid, and online, paid participants",
+      "setting": "laboratory and online tasks",
+      "statistic": "local, paid minus local, credit = (0.023, 0.049)",
+      "reliability": null,
+      "justification": "The participants in Experiment 2 performed a brightness discrimination task. In each trial, they were presented with a static 64 x 64 square of black and white pixels on a 320 x 200 pixel grey background. The participant's task was to identify whether the patch was dark, where there are more black pixels than white (\"z\" key response); or light, where there are more white pixels than black (\"/\" key response)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.3
+    },
+    "record": {
+      "construct": "response time",
+      "normalized_construct": null,
+      "measured_by": "random dot motion discrimination task",
+      "population": "local, credit, local, paid, and online, paid participants",
+      "setting": "laboratory and online tasks",
+      "statistic": "accuracy minus speed in motion discrimination = (415.86, 465.49)",
+      "reliability": null,
+      "justification": "The participants in Experiment 1 performed a random dot motion discrimination task. In each trial, they were presented with a cloud of 40 moving dots (see Figure 3). The participant's task was to identify whether the dots were moving mostly to the left (in which case, they responded by pressing the \"z\" key) or mostly to the right (\"/\" key response)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 74.1
+    },
+    "record": {
+      "construct": "response time",
+      "normalized_construct": null,
+      "measured_by": "brightness discrimination task",
+      "population": "local, credit, local, paid, and online, paid participants",
+      "setting": "laboratory and online tasks",
+      "statistic": "accuracy minus speed in brightness discrimination = (215.67, 247.37)",
+      "reliability": null,
+      "justification": "The participants in Experiment 2 performed a brightness discrimination task. In each trial, they were presented with a static 64 x 64 square of black and white pixels on a 320 x 200 pixel grey background. The participant's task was to identify whether the patch was dark, where there are more black pixels than white (\"z\" key response); or light, where there are more white pixels than black (\"/\" key response)."
+    }
+  }
+]

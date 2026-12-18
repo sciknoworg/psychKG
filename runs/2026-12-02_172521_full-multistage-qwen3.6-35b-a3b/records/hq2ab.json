@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "identity judgment",
+    "normalized_construct": null,
+    "measured_by": "7-point identity judgment scale",
+    "population": "forensic facial examiners and super-recognizers",
+    "setting": "facial comparison task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Identity judgments were obtained using a 7-point identity judgment scale (-3: the observations strongly support that it is not the same person; -2: the observations support that it is not the same person; -1: the observations support to some extent that it is not the same person; 0: the observations support neither that it is the same person nor that it is different persons; +1: the observations support to some extent that it is the same person; +2: the observations support that it is the same person; +3: the observations strongly support that it is the same person)."
+  },
+  {
+    "construct": "difficulty rating",
+    "normalized_construct": null,
+    "measured_by": "5-point difficulty rating scale",
+    "population": "forensic facial examiners and super-recognizers",
+    "setting": "facial comparison task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to providing an identity judgment, participants rated the difficulty of the comparison on a 5-point difficulty rating scale (1: Easy, The comparison was easier than most facial comparisons; 2: Moderate, The comparison was a typical facial comparison; 3: Difficult, The comparison was more difficult than most facial comparisons; 4: Very Difficult, The comparison was unusually difficult, involving significant photometric illumination, or pose changes, other red flags; 5: Not Possible, The comparison was virtually impossible, due to a lack of detail in the image(s))."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "area under the receiver operating characteristic curve (AUC)",
+    "population": "forensic facial examiners and super-recognizers",
+    "setting": "facial comparison task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Accuracy was measured using the area under the receiver operating characteristic curve (AUC) for each individual."
+  },
+  {
+    "construct": "inter-rater reliability",
+    "normalized_construct": null,
+    "measured_by": "Cohen's Kappa",
+    "population": "forensic facial examiners and super-recognizers",
+    "setting": "facial comparison task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Interrater reliability was computed using Cohen's Kappa, weighted for ordinal data (̂! ʹ ) (Jacob Gwet, 2014b)."
+  },
+  {
+    "construct": "facial comparison ability",
+    "normalized_construct": null,
+    "measured_by": "facial comparison task",
+    "population": "forensic facial examiners and super-recognizers",
+    "setting": "facial comparison task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One of the objectives in the original study was to measure facial comparison ability under conditions that mirrored real-world casework."
+  }
+]

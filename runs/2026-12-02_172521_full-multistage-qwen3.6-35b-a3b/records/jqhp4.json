@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Public Goods Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To study cooperation with more than two players, a situation more representative of many important real-life social dilemmas, researchers use the public goods game (PGG; see Figure 2)."
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Prisoner's Dilemma",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A simple cooperative dilemma is represented in the well-known Prisoner's Dilemma. In the Prisoner's Dilemma, two players are faced with two choicescooperate or defect."
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a study that directly compared the effects of providing descriptive (e.g., Most Player 1s give $0.20 or more to Player 2) versus injunctive norm information (e.g., It is suggested that Player 1 give $0.20 or more to Player 2) in the context of a Dictator Game, found that injunctive norms increased compliance relative to the control condition."
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The most commonly used of these economic games includes the Prisoner's Dilemma (PD), the Dictator Game (DG), Ultimatum Game (UG), and the Public Goods Game (PGG), although there are many other games used to study social decision-making (e.g., the Trust Game or A Simple cooperative dilemma is represented in the well-known Prisoner's Dilemma."
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The most commonly used of these economic games includes the Prisoner's Dilemma (PD), the Dictator Game (DG), Ultimatum Game (UG), and the Public Goods Game (PGG), although there are many other games used to study social decision-making (e.g., the Trust Game or A Simple cooperative dilemma is represented in the well-known Prisoner's Dilemma."
+  },
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "Social Value Orientation index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For instance, researchers measured how prosocial (vs. selfish) participants were using an index called Social Value Orientation (i.e., a person's preference about how to allocate resources between the self and another person; see Van Lange, De Bruin, Otten, & Joireman, 1997)."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "remote eye-tracker",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While the participants played the game their eye-movements were recorded using a remote eye-tracker."
+  },
+  {
+    "construct": "implicit intergroup bias",
+    "normalized_construct": null,
+    "measured_by": "evaluative priming task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior to playing the trust games, participants completed an evaluative priming task with White and Black faces."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this research, White participants learned that they would play a series of trust games with White and Black interaction partners, and half were informed that there would be a monitoring institution present to sanction non-cooperation."
+  },
+  {
+    "construct": "generosity",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They found that participants were more generous towards ingroup members when making monetary allocations between themselves and another person, but also that when participants were matched with ingroup partners the overall rate of socially welfare maximizing choices-cooperative choices-increased."
+  },
+  {
+    "construct": "fairness",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with its role in representing norms, insula activation has been found to be correlated with receiving unfair offers and with consequent rejection of such offers (Sanfey, Rilling, Aronson, Nystrom, & Cohen, 2003)."
+  }
+]

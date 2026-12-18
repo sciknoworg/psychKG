@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "adaptive learning",
+    "normalized_construct": null,
+    "measured_by": "implicit spatial prediction paradigm",
+    "population": "Boston University community",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used an implicit spatial prediction paradigm (Bakst & McGuire, 2021) across two experiments to evaluate how successfully people could learn through experience to interpret surprising events either as meaningful changes or random outliers"
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "gaze-based prediction update",
+    "population": "Boston University community",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Per-trial learning rate was empirically estimated as the gaze-based prediction update (from trial t to t+1) expressed as a proportion of the gaze-based prediction error (on trial t)."
+  },
+  {
+    "construct": "explicit awareness",
+    "normalized_construct": null,
+    "measured_by": "open-ended question",
+    "population": "Boston University community",
+    "setting": "post-experiment survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the experiment, participants were asked to respond to an open-ended question that asked, \"What do you think the study was about?\" Answers including any reference to digit locations/patterns or prediction were considered evidence of explicit awareness of task structure."
+  },
+  {
+    "construct": "odd/even judgment accuracy",
+    "normalized_construct": null,
+    "measured_by": "odd/even judgment task",
+    "population": "Boston University community",
+    "setting": "laboratory task",
+    "statistic": "82% (SD=5.6%) for peripheral trials and 98% (SD=1.4%) for central trials",
+    "reliability": null,
+    "justification": "Participants performed the nominal task with high accuracy for both central and peripheral trial types in both the CP and RW conditions. Mean accuracy for odd/even judgments in Experiment 1 was 82% (SD=5.6%) for peripheral trials and 98% (SD=1.4%) for central trials"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "aliveness judgements",
+    "normalized_construct": null,
+    "measured_by": "aliveness classification task",
+    "population": "undergraduate students",
+    "setting": "online on a laptop or desktop computer",
+    "statistic": "average accuracy of 82% (range 75 -92)",
+    "reliability": null,
+    "justification": "Participants were presented with a single word in the centre of the screen and asked to indicate whether it was alive or not by pressing the 'F' or 'J' key on their keyboard ( Figure 1A)."
+  },
+  {
+    "construct": "familiarity",
+    "normalized_construct": null,
+    "measured_by": "familiarity task",
+    "population": "undergraduate students",
+    "setting": "online on a laptop or desktop computer",
+    "statistic": "average familiarity rating ( Figure 2C) was 89.03/100",
+    "reliability": null,
+    "justification": "For the familiarity task, participants were asked to rate “…how familiar you are with each word” ( Figure 1B)."
+  },
+  {
+    "construct": "imageability",
+    "normalized_construct": null,
+    "measured_by": "imageability task",
+    "population": "undergraduate students",
+    "setting": "online on a laptop or desktop computer",
+    "statistic": "mean imageability rating was 80.44/100",
+    "reliability": null,
+    "justification": "For the imageability task, participants were asked to rate “…how easy each thing is to visualise, or how well you are able to picture an example of the thing in your mind's eye” ( Figure 1C)."
+  },
+  {
+    "construct": "movement characteristics",
+    "normalized_construct": null,
+    "measured_by": "movement ratings",
+    "population": "undergraduate students",
+    "setting": "online on a laptop or desktop computer",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants answered eight questions relating to how each item was able to move, shown in Table 2."
+  },
+  {
+    "construct": "word recall",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": "undergraduate students",
+    "setting": "online on a laptop or desktop computer",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As recent findings have shown categorical biases in recall (Bonin et al., 2014;Popp & Serra, 2018;VanArsdall et al., 2017), we also had participants recall as many words as they could at the end of the experiment."
+  },
+  {
+    "construct": "manipulability",
+    "normalized_construct": null,
+    "measured_by": "manipulability ratings",
+    "population": "undergraduate students",
+    "setting": "online on a laptop or desktop computer",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, we also queried the motor-relevance of objects by asking about how easy items were to manipulate."
+  }
+]

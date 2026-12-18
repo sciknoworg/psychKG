@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "economic decision making",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "adults recruited via Amazon's Mechanical Turk",
+    "setting": "online via Amazon's Mechanical Turk",
+    "statistic": null,
+    "reliability": null,
+    "justification": "measured how this change in physical humanness affected decision-making in two economic games: Ultimatum Game (Experiment 1) and Trust Game (Experiment 2)."
+  },
+  {
+    "construct": "economic decision making",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "adults recruited via Amazon's Mechanical Turk",
+    "setting": "online via Amazon's Mechanical Turk",
+    "statistic": null,
+    "reliability": null,
+    "justification": "measured how this change in physical humanness affected decision-making in two economic games: Ultimatum Game (Experiment 1) and Trust Game (Experiment 2)."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "explicit ratings",
+    "population": "adults recruited via Amazon's Mechanical Turk",
+    "setting": "online via Amazon's Mechanical Turk",
+    "statistic": "t(251) = -3.7, p = .002",
+    "reliability": null,
+    "justification": "After the experimental block, participants explicitly rated each of the 6 agents (from 1 -7) on how trustworthy they believed the agents to be (Trust) and how readily they would approach each agent (Approachability)."
+  },
+  {
+    "construct": "approachability",
+    "normalized_construct": null,
+    "measured_by": "explicit ratings",
+    "population": "adults recruited via Amazon's Mechanical Turk",
+    "setting": "online via Amazon's Mechanical Turk",
+    "statistic": "t(251) = -2.11, p = .036",
+    "reliability": null,
+    "justification": "After the experimental block, participants explicitly rated each of the 6 agents (from 1 -7) on how trustworthy they believed the agents to be (Trust) and how readily they would approach each agent (Approachability)."
+  }
+]

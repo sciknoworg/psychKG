@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "2-choice perceptual decision task with 4-point confidence ratings",
+    "population": "participants in the Bang, Haddara1, and Haddara2 datasets",
+    "setting": "computer keyboard task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All datasets featured 2-choice perceptual decisions with 4-point confidence ratings given with separate button presses. The decisions and confidence ratings were untimed and were given with a computer keyboard."
+  },
+  {
+    "construct": "confidence response time (cRT)",
+    "normalized_construct": null,
+    "measured_by": "2-choice perceptual decision task with 4-point confidence ratings",
+    "population": "participants in the Bang, Haddara1, and Haddara2 datasets",
+    "setting": "computer keyboard task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All datasets featured 2-choice perceptual decisions with 4-point confidence ratings given with separate button presses. The decisions and confidence ratings were untimed and were given with a computer keyboard."
+  }
+]

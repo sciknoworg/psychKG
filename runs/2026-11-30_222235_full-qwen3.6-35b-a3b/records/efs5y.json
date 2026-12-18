@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "win-win denial",
+    "normalized_construct": null,
+    "measured_by": "scale anchored at -5 to 5",
+    "population": "U.S. participants from Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then rated the welfare-change of the buyer and seller (or traders, in the case of barter), relative to before the transaction."
+  },
+  {
+    "construct": "economics knowledge",
+    "normalized_construct": null,
+    "measured_by": "scale from 0 to 10",
+    "population": "U.S. participants from Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This included educational information, including education level, college major (if applicable), economics knowledge (\"Please rate your knowledge of economics\" on a scale from 0 [\"Not knowledgeable\"] to 10 [\"Very knowledgeable\"]), and number of economics courses."
+  },
+  {
+    "construct": "political beliefs",
+    "normalized_construct": null,
+    "measured_by": "continuous 0 to 10 scales",
+    "population": "U.S. participants from Amazon Mechanical Turk",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked about their political beliefs, including party affiliation, values on social issues, and values on economic issues, each on continuous 0 (Democrat/liberal) to 10 (Republican/conservative) scales."
+  }
+]

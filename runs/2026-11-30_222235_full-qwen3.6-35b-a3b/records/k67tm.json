@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "model-free control",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We modified a popular set of \"two-step\" behavioral tasks to isolate unique behavioral signatures of each."
+  },
+  {
+    "construct": "model-based control of action sequences",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the modified tasks, we demonstrate both (a) model-based control of action sequences (consistent with DB), but (b) model-free control of single, non-sequenced actions (inconsistent with DB)."
+  }
+]

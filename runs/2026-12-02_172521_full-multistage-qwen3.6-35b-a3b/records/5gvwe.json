@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "false memory",
+    "normalized_construct": null,
+    "measured_by": "Deese-Roediger-McDermott (DRM) task",
+    "population": "71 native Italian students",
+    "setting": "online platform Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Different experimental paradigms have been developed to account for false memories formation, with the Deese-Roediger-McDermott (DRM;Deese, 1959;Roediger & McDermott, 1995) task being one of the most widely used method in the verbal domain."
+  },
+  {
+    "construct": "veridical memory",
+    "normalized_construct": null,
+    "measured_by": "Deese-Roediger-McDermott (DRM) task",
+    "population": "71 native Italian students",
+    "setting": "online platform Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Despite mouse-tracking has been taken as a real-time window into different aspects of human decision-making processes, currently little is known about how the decision process unfolds in veridical and false memory retrieval. Here, we directly investigated these processes by predicting participants' performance in a mouse-tracking version of a typical Deese-Roediger-McDermott (DRM) task through distributional semantic models, a usage-based approach to meaning."
+  },
+  {
+    "construct": "decision-making processes",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "71 native Italian students",
+    "setting": "online platform Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we directly investigated these processes by predicting participants' performance in a mouse-tracking version of a typical Deese-Roediger-McDermott (DRM) task through distributional semantic models, a usage-based approach to meaning."
+  },
+  {
+    "construct": "response conflict",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "71 native Italian students",
+    "setting": "online platform Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These cognitive components are generally measured through other methodological approaches such as mouse-tracking, a paradigm which is particularly reliable in isolating the dynamics of response conflict and indecision, as well as the evolution of the choice (Freeman, 2018)."
+  },
+  {
+    "construct": "indecision",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "71 native Italian students",
+    "setting": "online platform Pavlovia",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These cognitive components are generally measured through other methodological approaches such as mouse-tracking, a paradigm which is particularly reliable in isolating the dynamics of response conflict and indecision, as well as the evolution of the choice (Freeman, 2018)."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "moral appropriateness of investing",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "Mechanical Turk participants (N = 335)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked participants to judge the moral appropriateness of holding stocks from each of the industries (Would it be morally appropriate if you invested in companies from the following industries?) and how comfortable they would feel if their pension fund invested in these stocks (Would you feel comfortable if your pension fund invested in companies from the following industries?). For both types of judgments, participants used a 7-point Likert scale, with endpoints labelled 1 (not at all) and 7 (completely)."
+  },
+  {
+    "construct": "comfort level",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "Mechanical Turk participants (N = 335)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked participants to judge the moral appropriateness of holding stocks from each of the industries (Would it be morally appropriate if you invested in companies from the following industries?) and how comfortable they would feel if their pension fund invested in these stocks (Would you feel comfortable if your pension fund invested in companies from the following industries?). For both types of judgments, participants used a 7-point Likert scale, with endpoints labelled 1 (not at all) and 7 (completely)."
+  },
+  {
+    "construct": "subjective risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "two-item subjective risk tolerance scale",
+    "population": "Mechanical Turk participants (N = 335)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then stated their age and biological sex, and answered two items that assessed their subjective risk tolerance (Dohmen et al., 2011) and their subjective investment knowledge."
+  },
+  {
+    "construct": "subjective investment knowledge",
+    "normalized_construct": null,
+    "measured_by": "two-item subjective investment knowledge scale",
+    "population": "Mechanical Turk participants (N = 335)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then stated their age and biological sex, and answered two items that assessed their subjective risk tolerance (Dohmen et al., 2011) and their subjective investment knowledge."
+  },
+  {
+    "construct": "objective investment knowledge",
+    "normalized_construct": null,
+    "measured_by": "six-item investment knowledge test",
+    "population": "Mechanical Turk participants (N = 335)",
+    "setting": null,
+    "statistic": "d = -0.24",
+    "reliability": null,
+    "justification": "Additionally, participants completed a six-item investment knowledge test that was meant to assess their objective investment knowledge (e.g., Considering a long time period (e.g., 10 or 20 years), which asset normally gives the highest return: savings accounts, bonds or stocks? (van Rooij et al., 2011))."
+  }
+]

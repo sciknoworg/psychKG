@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "reasoning ability",
+    "normalized_construct": null,
+    "measured_by": "Belief Bias (BB)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Note that CRT and BB scores are our indices of reasoning ability, while NFC, AOT, and REI scores are taken to gauge cognitive style of thinking."
+  },
+  {
+    "construct": "reasoning ability",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Note that CRT and BB scores are our indices of reasoning ability, while NFC, AOT, and REI scores are taken to gauge cognitive style of thinking."
+  },
+  {
+    "construct": "cognitive style of thinking",
+    "normalized_construct": null,
+    "measured_by": "Need For Cognition (NFC)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Note that CRT and BB scores are our indices of reasoning ability, while NFC, AOT, and REI scores are taken to gauge cognitive style of thinking."
+  },
+  {
+    "construct": "cognitive style of thinking",
+    "normalized_construct": null,
+    "measured_by": "Rational Experiential Inventory (REI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Note that CRT and BB scores are our indices of reasoning ability, while NFC, AOT, and REI scores are taken to gauge cognitive style of thinking."
+  },
+  {
+    "construct": "cognitive style of thinking",
+    "normalized_construct": null,
+    "measured_by": "Actively Open-Minded Thinking (AOT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Note that CRT and BB scores are our indices of reasoning ability, while NFC, AOT, and REI scores are taken to gauge cognitive style of thinking."
+  },
+  {
+    "construct": "utilitarian moral judgment",
+    "normalized_construct": null,
+    "measured_by": "Moral dilemma task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For Study 1b, participants came to the lab and completed the 6-item CRT (among other questionnaires) and the moral dilemma task (with 4 items)."
+  },
+  {
+    "construct": "utilitarian inclinations",
+    "normalized_construct": null,
+    "measured_by": "Process Dissociation (PD) method",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conway and Gawronski (2013) have outlined a PD approach that allows independent measurement of individual differences in the strength of deontological and utilitarian tendencies."
+  },
+  {
+    "construct": "deontological inclinations",
+    "normalized_construct": null,
+    "measured_by": "Process Dissociation (PD) method",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conway and Gawronski (2013) have outlined a PD approach that allows independent measurement of individual differences in the strength of deontological and utilitarian tendencies."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "Two-step reinforcement learning tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' degree of model-based control using both the Daw (2011) and Kool (2016) versions of the two-step task, applying each of these in two different framings."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "Daw version of the two-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' degree of model-based control using both the Daw (2011) and Kool (2016) versions of the two-step task, applying each of these in two different framings."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "Kool version of the two-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured participants' degree of model-based control using both the Daw (2011) and Kool (2016) versions of the two-step task, applying each of these in two different framings."
+  },
+  {
+    "construct": "model-free control",
+    "normalized_construct": null,
+    "measured_by": "Two-step reinforcement learning tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For all of these studies, we used the dual-system RL model to measure participants' relative balance between model-free and model-based control (see Supplemental Text S1 in the online supplemental materials for more detail; scripts for all RL tasks available at: https://github.com/wkool/shockgames)."
+  },
+  {
+    "construct": "model-free control",
+    "normalized_construct": null,
+    "measured_by": "Daw version of the two-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For all of these studies, we used the dual-system RL model to measure participants' relative balance between model-free and model-based control (see Supplemental Text S1 in the online supplemental materials for more detail; scripts for all RL tasks available at: https://github.com/wkool/shockgames)."
+  },
+  {
+    "construct": "model-free control",
+    "normalized_construct": null,
+    "measured_by": "Kool version of the two-step task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For all of these studies, we used the dual-system RL model to measure participants' relative balance between model-free and model-based control (see Supplemental Text S1 in the online supplemental materials for more detail; scripts for all RL tasks available at: https://github.com/wkool/shockgames)."
+  }
+]

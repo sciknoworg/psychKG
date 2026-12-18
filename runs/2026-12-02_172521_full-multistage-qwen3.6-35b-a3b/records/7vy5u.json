@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "moral decision making",
+    "normalized_construct": null,
+    "measured_by": "moral dilemma situations",
+    "population": "157 young adults",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A well-established research approach into moral decision making is the use of moral dilemma situations [cf. 2] in which potential courses for actions violate either deontic or utilitarian rules."
+  },
+  {
+    "construct": "utilitarianism",
+    "normalized_construct": null,
+    "measured_by": "process dissociation approach",
+    "population": "157 young adults",
+    "setting": "laboratory",
+    "statistic": "F1,154 = 4.77, p = .031, η 2 = 0.030",
+    "reliability": null,
+    "justification": "Following, independent estimates of deontology (D) and utilitarianism (U) were calculated using a process dissociation (PD) approach [22]."
+  },
+  {
+    "construct": "deontology",
+    "normalized_construct": null,
+    "measured_by": "process dissociation approach",
+    "population": "157 young adults",
+    "setting": "laboratory",
+    "statistic": "F1,154 = 2.93, p = .089, η 2 = 0.019",
+    "reliability": null,
+    "justification": "Following, independent estimates of deontology (D) and utilitarianism (U) were calculated using a process dissociation (PD) approach [22]."
+  },
+  {
+    "construct": "perceived difficulty",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scales",
+    "population": "157 young adults",
+    "setting": "laboratory",
+    "statistic": "t156 = 18.95, p < 0.001, d = 1.51",
+    "reliability": null,
+    "justification": "Following each dilemma, participants rated the perceived difficulty of their decision on 5-point Likert scales ranging from 1 (very easy) to 5 (very difficult)."
+  }
+]

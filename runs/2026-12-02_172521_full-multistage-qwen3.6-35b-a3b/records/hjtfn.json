@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "negative emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "experience-sampling method",
+    "population": "605 participants from CloudResearch",
+    "setting": "single experimental session",
+    "statistic": "r = .104, p = .040",
+    "reliability": null,
+    "justification": "In study 1, we adapted these authors' method to the consumer behavior context to measure participants' experiencesampling-based granularity in negative emotions."
+  },
+  {
+    "construct": "negative emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "BERT Large Language Model",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": "r = .118, p = .019",
+    "reliability": null,
+    "justification": "We utilize the BERT Large Language Model (Devlin et al. 2018) to develop a novel deep-learning-based method that enables us to measure the granularity with which consumers describe their emotions in online reviews."
+  },
+  {
+    "construct": "negative emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "Cronbach's alpha statistic",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Once the feature vectors for each emotion label in a given piece of text are calculated, we use the Cronbach's alpha statistic to capture the degree of differentiation between the contexts in which these words are used."
+  },
+  {
+    "construct": "positive emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "BERT Large Language Model",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": "b = -.16, S.E. = .0006, t = -251.56, p = .000",
+    "reliability": null,
+    "justification": "We used the same method to also compute granularity in positive emotions (but this time by considering positive emotion labels) to be used as a control variable and to explore the effects of granularity in positive emotions."
+  },
+  {
+    "construct": "positive emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "Cronbach's alpha statistic",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Once the feature vectors for each emotion label in a given piece of text are calculated, we use the Cronbach's alpha statistic to capture the degree of differentiation between the contexts in which these words are used."
+  },
+  {
+    "construct": "perceived experience quality",
+    "normalized_construct": null,
+    "measured_by": "LIWC software",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a measure of the overall positivity of the service experience, we computed a perceived experience quality index for each review using the LIWC software (Pennebaker et al. 2001) by subtracting the percentage of negative words from the percentage of positive words in each review."
+  },
+  {
+    "construct": "historical negative emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "BERT Large Language Model",
+    "population": "Yelp reviewers",
+    "setting": "prior online reviews",
+    "statistic": "b = .02, S.E. = 0.001, t = 27.29, p = .000",
+    "reliability": null,
+    "justification": "We computed a historical negative granularity index for each reviewer at the time of writing each review by averaging all negative granularity scores of the reviewer for their reviews that were written prior to the focal review."
+  },
+  {
+    "construct": "historical positive emotional granularity",
+    "normalized_construct": null,
+    "measured_by": "BERT Large Language Model",
+    "population": "Yelp reviewers",
+    "setting": "prior online reviews",
+    "statistic": "b = -.04, S.E. = 0.001, t = -41.52, p = .000",
+    "reliability": null,
+    "justification": "We also computed similar historical indices for positive granularity and linguistic precision."
+  },
+  {
+    "construct": "linguistic precision",
+    "normalized_construct": null,
+    "measured_by": "BERT Large Language Model",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To remedy this concern, as a control variable, we calculated a linguistic precision index for each review by applying our method to all non-emotional words in the review, excluding stop words (e.g., \"this\", \"and\", etc.)."
+  },
+  {
+    "construct": "linguistic precision",
+    "normalized_construct": null,
+    "measured_by": "Cronbach's alpha statistic",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Once the feature vectors for each emotion label in a given piece of text are calculated, we use the Cronbach's alpha statistic to capture the degree of differentiation between the contexts in which these words are used."
+  },
+  {
+    "construct": "self-reported coping and emotional self-regulation abilities",
+    "normalized_construct": null,
+    "measured_by": "5-item self-report scale",
+    "population": "502 participants from CloudResearch",
+    "setting": "self-report survey",
+    "statistic": "r = .111, p = .013",
+    "reliability": "Cronbach's alpha = .94",
+    "justification": "We then asked participants to self-report their general coping and emotional self-regulation abilities using five items ranging from 1 = strongly disagree to 5 = Strongly agree: \"I feel confident and composed in high-pressure situations\"; \"I am able to effectively control and reduce my stress and anxiety levels before and during stressful events\"; \"I can stay focused and maintain my composure when unexpected challenges arise\"; \"I am able to remain calm before and after stressful events\"; \"I am skilled at managing my emotions and maintaining a positive attitude when I encounter challenging situations\" (a = .94)."
+  },
+  {
+    "construct": "self-reported coping and emotional self-regulation abilities",
+    "normalized_construct": null,
+    "measured_by": "5-item self-report scale",
+    "population": "200 participants from Prolific",
+    "setting": "self-report survey",
+    "statistic": "r = .169, p = .022",
+    "reliability": "Cronbach's alpha = .93",
+    "justification": "We then asked participants to self-report their general coping and emotional self-regulation abilities using five items ranging from 1 = strongly disagree to 5 = Strongly agree: \"I feel confident and composed in high-pressure situations\"; \"I am able to effectively control and reduce my stress and anxiety levels before and during stressful events\"; \"I can stay focused and maintain my composure when unexpected challenges arise\"; \"I am able to remain calm before and after stressful events\"; \"I am skilled at managing my emotions and maintaining a positive attitude when I encounter challenging situations\" (a = .94)."
+  },
+  {
+    "construct": "extremity of negative emotions",
+    "normalized_construct": null,
+    "measured_by": "The Lexical Suite",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, to assess the distinctiveness of granularity in negative emotions from extremity of negative emotions, emotional certainty (Rocklage et al. 2023), and participants' degree of focus on negative emotions (i.e., negative \"emotionality\"; Rocklage et al. 2015), we used The Lexical Suite (see Rocklage and Fazio 2015 for operationalization of variables in The Lexical Suite), to compute the review text's score on each of these constructs."
+  },
+  {
+    "construct": "emotional certainty",
+    "normalized_construct": null,
+    "measured_by": "The Lexical Suite",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, to assess the distinctiveness of granularity in negative emotions from extremity of negative emotions, emotional certainty (Rocklage et al. 2023), and participants' degree of focus on negative emotions (i.e., negative \"emotionality\"; Rocklage et al. 2015), we used The Lexical Suite (see Rocklage and Fazio 2015 for operationalization of variables in The Lexical Suite), to compute the review text's score on each of these constructs."
+  },
+  {
+    "construct": "negative emotionality",
+    "normalized_construct": null,
+    "measured_by": "The Lexical Suite",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, to assess the distinctiveness of granularity in negative emotions from extremity of negative emotions, emotional certainty (Rocklage et al. 2023), and participants' degree of focus on negative emotions (i.e., negative \"emotionality\"; Rocklage et al. 2015), we used The Lexical Suite (see Rocklage and Fazio 2015 for operationalization of variables in The Lexical Suite), to compute the review text's score on each of these constructs."
+  },
+  {
+    "construct": "extremity of negative emotions",
+    "normalized_construct": null,
+    "measured_by": "Evaluative Lexicon",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To check the robustness of our results if controlling for extremity of negative emotions, emotional certainty and the negative \"emotionality\" expressed in the reviews, we conducted the two regressions above while controlling for these variables as calculated by the Evaluative Lexicon."
+  },
+  {
+    "construct": "emotional certainty",
+    "normalized_construct": null,
+    "measured_by": "Evaluative Lexicon",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To check the robustness of our results if controlling for extremity of negative emotions, emotional certainty and the negative \"emotionality\" expressed in the reviews, we conducted the two regressions above while controlling for these variables as calculated by the Evaluative Lexicon."
+  },
+  {
+    "construct": "negative emotionality",
+    "normalized_construct": null,
+    "measured_by": "Evaluative Lexicon",
+    "population": "Yelp reviewers",
+    "setting": "online reviews",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To check the robustness of our results if controlling for extremity of negative emotions, emotional certainty and the negative \"emotionality\" expressed in the reviews, we conducted the two regressions above while controlling for these variables as calculated by the Evaluative Lexicon."
+  },
+  {
+    "construct": "review rating",
+    "normalized_construct": null,
+    "measured_by": "star rating",
+    "population": "participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rating (usually on a 5-star scale) that a consumer posts on review platforms indicates a decision that they make about the business after a consumption experience (Sridhar and Srinivasan 2012)."
+  }
+]

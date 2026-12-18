@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "moral judgements",
+    "normalized_construct": null,
+    "measured_by": "online survey on Unipark with five moral scenarios and 7-point Likert-item",
+    "population": "expert ethicists and laypeople",
+    "setting": "online survey",
+    "statistic": "F(1, 450) = 25.68, p < .001,  2 = .054",
+    "reliability": null,
+    "justification": "The experiment was conducted online on Unipark (https://www.unipark.com/en/surveysoftware/). Participants were first presented with general instructions that familiarized them with the question mode, asked them to read the case descriptions carefully, and appealed to them to take the task seriously. Participants were then randomly assigned to one of two framing direction conditions (Positive or Negative), and presented with five moral scenarios that we used to implement five different framing effects (Focus, Prospect, Accounting, Perspective, and Decoy)."
+  }
+]

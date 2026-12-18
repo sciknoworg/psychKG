@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Subjective Value",
+    "normalized_construct": null,
+    "measured_by": "EVT-Ratings",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "EVT-Ratings. Participants were presented with a fictional scenario in which they were tasked with planning routes for a general cargo vessel engaged in tramp (i.e. without fixed route schedules) shipping in Northern European waters, using an ECDIS and without any charter contract restrictions. This approach aimed to establish a uniform context for all participants, to increase internal validity and reliability. Participants were then asked to evaluate 23 specific tasks identified from the HTA."
+  },
+  {
+    "construct": "Success Expectancy",
+    "normalized_construct": null,
+    "measured_by": "EVT-Ratings",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "EVT-Ratings. Participants were presented with a fictional scenario in which they were tasked with planning routes for a general cargo vessel engaged in tramp (i.e. without fixed route schedules) shipping in Northern European waters, using an ECDIS and without any charter contract restrictions. This approach aimed to establish a uniform context for all participants, to increase internal validity and reliability. Participants were then asked to evaluate 23 specific tasks identified from the HTA."
+  },
+  {
+    "construct": "Cost",
+    "normalized_construct": null,
+    "measured_by": "EVT-Ratings",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "EVT-Ratings. Participants were presented with a fictional scenario in which they were tasked with planning routes for a general cargo vessel engaged in tramp (i.e. without fixed route schedules) shipping in Northern European waters, using an ECDIS and without any charter contract restrictions. This approach aimed to establish a uniform context for all participants, to increase internal validity and reliability. Participants were then asked to evaluate 23 specific tasks identified from the HTA."
+  },
+  {
+    "construct": "Autonomy",
+    "normalized_construct": null,
+    "measured_by": "Basic Psychological Need Satisfaction and Frustration Scale (BPNSWS)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .66",
+    "justification": "Dimensions were autonomy (e.g. \"I feel that the decisions I make at work reflect what I really want\", α = .66), competence (e.g. \"I feel confident that I can do things well at work\", α = .83), and relatedness (e.g. \"I feel that the relations I have at work are only superficial\", α = .82)."
+  },
+  {
+    "construct": "Competence",
+    "normalized_construct": null,
+    "measured_by": "Basic Psychological Need Satisfaction and Frustration Scale (BPNSWS)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "Dimensions were autonomy (e.g. \"I feel that the decisions I make at work reflect what I really want\", α = .66), competence (e.g. \"I feel confident that I can do things well at work\", α = .83), and relatedness (e.g. \"I feel that the relations I have at work are only superficial\", α = .82)."
+  },
+  {
+    "construct": "Relatedness",
+    "normalized_construct": null,
+    "measured_by": "Basic Psychological Need Satisfaction and Frustration Scale (BPNSWS)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .82",
+    "justification": "Dimensions were autonomy (e.g. \"I feel that the decisions I make at work reflect what I really want\", α = .66), competence (e.g. \"I feel confident that I can do things well at work\", α = .83), and relatedness (e.g. \"I feel that the relations I have at work are only superficial\", α = .82)."
+  },
+  {
+    "construct": "Information Acquisition",
+    "normalized_construct": null,
+    "measured_by": "Preference for Automation Types (PAT)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .88",
+    "justification": "The PATS has four sub-scales: information acquisition (e.g. \"Gather data from multiple sources or sensors\", α = .88), information analysis (e.g. \"Perform calculations with current data\", α = .87), decision selection (e.g. \"Make a decision on which action(s) to carry out based on current data.\", α = .78), and action implementation (e.g. \"Put a decision into action.\", α = .73)."
+  },
+  {
+    "construct": "Information Analysis",
+    "normalized_construct": null,
+    "measured_by": "Preference for Automation Types (PAT)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "The PATS has four sub-scales: information acquisition (e.g. \"Gather data from multiple sources or sensors\", α = .88), information analysis (e.g. \"Perform calculations with current data\", α = .87), decision selection (e.g. \"Make a decision on which action(s) to carry out based on current data.\", α = .78), and action implementation (e.g. \"Put a decision into action.\", α = .73)."
+  },
+  {
+    "construct": "Decision Selection",
+    "normalized_construct": null,
+    "measured_by": "Preference for Automation Types (PAT)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .78",
+    "justification": "The PATS has four sub-scales: information acquisition (e.g. \"Gather data from multiple sources or sensors\", α = .88), information analysis (e.g. \"Perform calculations with current data\", α = .87), decision selection (e.g. \"Make a decision on which action(s) to carry out based on current data.\", α = .78), and action implementation (e.g. \"Put a decision into action.\", α = .73)."
+  },
+  {
+    "construct": "Action Implementation",
+    "normalized_construct": null,
+    "measured_by": "Preference for Automation Types (PAT)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .73",
+    "justification": "The PATS has four sub-scales: information acquisition (e.g. \"Gather data from multiple sources or sensors\", α = .88), information analysis (e.g. \"Perform calculations with current data\", α = .87), decision selection (e.g. \"Make a decision on which action(s) to carry out based on current data.\", α = .78), and action implementation (e.g. \"Put a decision into action.\", α = .73)."
+  },
+  {
+    "construct": "Propensity to Trust in Automation",
+    "normalized_construct": null,
+    "measured_by": "Propensity to Trust in Automation (PTT)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": "M = 3.8, SD = 0.4",
+    "reliability": null,
+    "justification": "PTT, which measures an individual's natural tendency to trust automated systems (Jessup et al., 2019), was rated on a 6-point Likert scale from \"Completely disagree\" to \"Completely agree\" (M = 3.8, SD = 0.4)."
+  },
+  {
+    "construct": "Affinity for Technology Interaction",
+    "normalized_construct": null,
+    "measured_by": "Affinity for Technology Interaction (ATI)",
+    "population": "seafarers",
+    "setting": "online survey",
+    "statistic": "M = 4.3, SD = 0.8",
+    "reliability": null,
+    "justification": "ATI evaluates a person's tendency to engage actively in technology interaction (Franke et al., 2019)."
+  }
+]

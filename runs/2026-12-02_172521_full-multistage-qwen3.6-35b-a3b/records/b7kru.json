@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "orientation discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, we independently manipulated size, duration, noise, and tilt offset in an orientation discrimination task."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects subsequently rated their confidence on a 4-point scale, where 1 corresponds to low confidence and 4 corresponds to high confidence."
+  }
+]

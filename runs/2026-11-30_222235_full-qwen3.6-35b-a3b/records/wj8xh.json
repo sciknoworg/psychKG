@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Bayesian belief updating",
+    "normalized_construct": null,
+    "measured_by": "Coin Task",
+    "population": "participants (n = 37)",
+    "setting": "online",
+    "statistic": "ICC(2, k) = 0.86, 95%CI [0.72, 0.93]",
+    "reliability": "ICC(2, k) = 0.86, 95%CI [0.72, 0.93]",
+    "justification": "Overall sensory weight showed good to excellent test re-test reliability (ICC(2, k) = 0.86, 95%CI [0.72, 0.93]) with a strong positive correlation between timepoint 1 and timepoint 2 (r = 0.74, p = 1.52 x10 -6 , bootstrapped 95%CI [0.56, 0.96]) as shown in Figure 3."
+  },
+  {
+    "construct": "Subjective likelihood variance",
+    "normalized_construct": null,
+    "measured_by": "Likelihood-only task",
+    "population": "participants (n = 37)",
+    "setting": "online",
+    "statistic": "ICC(2, k) = 0.17, 95%CI [-0.71, 0.59]",
+    "reliability": "ICC(2, k) = 0.17, 95%CI [-0.71, 0.59]",
+    "justification": "Additionally, ICC analysis of overall subjective likelihood variance scores demonstrated weak test re-test reliability between timepoint 1 and timepoint 2 (ICC(2, k) = 0.17, 95%CI [-0.71, 0.59]; seeFigure 4)."
+  },
+  {
+    "construct": "Subjective prior variance",
+    "normalized_construct": null,
+    "measured_by": "Coin Task",
+    "population": "participants (n = 37)",
+    "setting": "online",
+    "statistic": "ICC(2, k) = 0.84, 95%CI [0.69, 0.92]",
+    "reliability": "ICC(2, k) = 0.84, 95%CI [0.69, 0.92]",
+    "justification": "We found high test re-test reliability (ICC(2, k) = 0.84, 95%CI [0.69, 0.92]), with a positive correlation between timepoint 1 and timepoint 2 (r = 0.69, p = 9.73 x10 -6 , bootstrapped 95%CI [0.48, 0.92]; see Figure 5)."
+  }
+]

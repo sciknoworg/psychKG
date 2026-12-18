@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.3
+    },
+    "record": {
+      "construct": "face matching performance",
+      "normalized_construct": null,
+      "measured_by": "Expertise in Facial Comparison Test (EFCT)",
+      "population": "UK residents aged 18 or older",
+      "setting": "online using Qualtrics survey software",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Participants completed the Expertise in Facial Comparison Test (EFCT; Carragher & Hancock, 2023), with and without assistance from an AFRS that provided a binary \"same\" or \"different\" judgment for the stimulus faces each trial."
+    }
+  }
+]
