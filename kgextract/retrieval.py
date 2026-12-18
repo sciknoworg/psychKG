@@ -17,8 +17,8 @@ the most relevant chunks to the LLM, each labelled with its ``chunk_id``.
             ``max_chunks`` / ``max_context_chars`` is reached.
 4. Prompt - the chosen chunks are put back in document order, each under a
             ``[c012 | Measures]`` header.
-5. Trace  - after validation, every accepted record gets the ``chunk_id`` of
-            the chunk its justification was copied from.
+5. Trace  - after validation, every accepted record gets ``chunk_ids``: for
+            each of its context quotes, the chunk it was copied from.
 
 Retrieval is per paper (one paper is one extraction unit), lexical, and
 needs no extra dependencies or GPU.
@@ -317,18 +317,23 @@ def format_chunks(chunks: list[Chunk]) -> str:
 
 
 # ------------------------------------------------------------- provenance ---
-def attach_chunk_ids(records: list[dict], chunks: list[Chunk], evidence_field: str) -> None:
-    """Add ``chunk_id`` to each record: the chunk its quote comes from (in place)."""
+def attach_chunk_ids(records: list[dict], chunks: list[Chunk], schema) -> None:
+    """Add ``chunk_ids`` to each record (in place): for every context quote,
+    the chunk it was copied from, e.g. {"construct_context": "c012",
+    "statistic[0].context": "c031"}."""
     from .validation import normalise           # local import: avoids a cycle
 
     norm = [(c.chunk_id, normalise(c.text)) for c in chunks]
     for rec in records:
-        quote = normalise(rec.get(evidence_field) or "")
-        best_id, best = None, 0.0
-        for cid, text in norm:
-            score = 100.0 if quote and quote in text else fuzz.partial_ratio(quote, text)
-            if score > best:
-                best_id, best = cid, score
-                if score == 100.0:
-                    break
-        rec["chunk_id"] = best_id
+        ids = {}
+        for _field, path, quote in schema.evidence(rec):
+            q = normalise(quote)
+            best_id, best = None, 0.0
+            for cid, text in norm:
+                score = 100.0 if q and q in text else fuzz.partial_ratio(q, text)
+                if score > best:
+                    best_id, best = cid, score
+                    if score == 100.0:
+                        break
+            ids[path] = best_id
+        rec["chunk_ids"] = ids

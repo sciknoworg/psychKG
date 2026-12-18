@@ -1,17 +1,15 @@
 """LLM calls with structured output, with every raw answer saved in a dated
-run folder. Used by both extraction modes: single pass (one call per paper,
-see validation.py) and multi stage (three calls per paper, see multistage.py).
+run folder. One call per paper (plus a retry, see validation.py).
 
 Run folder layout (``<runs_dir>/<YYYY-MM-DD_HHMMSS>_<provider>_<model>/``)::
 
     config.yaml           exact config used (for reproducibility)
-    run_info.json         start time, backend, schema, mode, package version
-    response_schema.json  JSON Schema(s) sent to the LLM (one per stage in multi-stage mode)
-    raw/<paper_id>.attempt<N>.json           raw LLM answer + request metadata (single pass)
-    raw/<paper_id>.<stage>.attempt<N>.json   same, per stage (multi stage)
+    run_info.json         start time, backend, schema, package version
+    response_schema.json  JSON Schema sent to the LLM
+    raw/<paper_id>.attempt<N>.json   raw LLM answer + request metadata
     prompts/<paper_id>.json          full prompt (only if run.save_prompts)
     records/<paper_id>.json          accepted records          (validation)
-    rejected/<paper_id>.json         rejected records + reason (validation)
+    rejected/<paper_id>.json         rejected records / removed values + reason (validation)
     manifest.jsonl        one status line per processed paper
     summary.json          totals at the end of the run
     run.log               log output
@@ -34,16 +32,27 @@ from .schemas import ExtractionRecord
 
 
 # ------------------------------------------------------- response schema ---
+# Keys that are documentation or pipeline-only, or that strict structured
+# output does not accept everywhere; validation still enforces minLength.
+_DROP_KEYS = {"default", "title", "examples", "llm", "context_required", "context_of",
+              "minLength", "maxLength"}
+
+
 def _strictify(node: Any) -> Any:
-    """Make a Pydantic JSON Schema valid for strict structured output:
-    every object lists all properties as required, has
-    additionalProperties=false, and carries no defaults/titles."""
+    """Make a JSON Schema valid for strict structured output: every object
+    lists all properties as required, has additionalProperties=false, and
+    carries no defaults/titles/examples or pipeline-only keys."""
     if isinstance(node, dict):
-        node = {k: _strictify(v) for k, v in node.items() if k not in ("default", "title")}
-        if node.get("type") == "object" and "properties" in node:
-            node["required"] = list(node["properties"])
-            node["additionalProperties"] = False
-        return node
+        out = {}
+        for k, v in node.items():
+            if k == "properties" and isinstance(v, dict):   # property NAMES are kept as is
+                out[k] = {name: _strictify(p) for name, p in v.items()}
+            elif k not in _DROP_KEYS:
+                out[k] = _strictify(v)
+        if out.get("type") == "object" and "properties" in out:
+            out["required"] = list(out["properties"])
+            out["additionalProperties"] = False
+        return out
     if isinstance(node, list):
         return [_strictify(v) for v in node]
     return node
@@ -52,9 +61,6 @@ def _strictify(node: Any) -> Any:
 def list_json_schema(key: str, item: dict) -> dict:
     """Strict JSON Schema of an answer {key: [<item>, ...]}."""
     item = copy.deepcopy(item)
-    item.pop("examples", None)
-    for prop in item.get("properties", {}).values():
-        prop.pop("examples", None)
     defs = item.pop("$defs", None)
     wrapper = {"type": "object", "properties": {key: {"type": "array", "items": item}}}
     if defs:
@@ -62,15 +68,13 @@ def list_json_schema(key: str, item: dict) -> dict:
     return _strictify(wrapper)
 
 
-def response_json_schema(schema: type[ExtractionRecord],
-                         fields: Optional[list[str]] = None) -> dict:
+def response_json_schema(schema: type[ExtractionRecord]) -> dict:
     """JSON Schema of the expected answer: {"records": [<record>, ...]}.
 
-    Optional fields stay nullable (anyOf string/null) but are required keys,
-    which is what strict mode expects. Hidden fields are not included;
-    ``fields`` restricts the record to a subset of the LLM fields.
+    Optional fields stay nullable (anyOf .../null) but are required keys,
+    which is what strict mode expects. Hidden fields are not included.
     """
-    return list_json_schema("records", schema.llm_model(fields).model_json_schema())
+    return list_json_schema("records", schema.llm_json_schema())
 
 
 # ------------------------------------------------------------ run folder ---
@@ -104,7 +108,6 @@ class RunStore:
     # metadata --------------------------------------------------------------
     def write_run_info(self, cfg, llm: LLMClient, schema: type[ExtractionRecord],
                        response_schema: dict, extra: Optional[dict] = None) -> None:
-        """``response_schema``: the answer schema, or {stage: schema} in multi-stage mode."""
         cfg_dump = cfg.model_dump(mode="json")
         (self.dir / "config.yaml").write_text(
             yaml.safe_dump(cfg_dump, sort_keys=False, allow_unicode=True), encoding="utf-8")
@@ -118,7 +121,6 @@ class RunStore:
             "schema": cfg.domain.record_schema,
             "schema_fields": list(schema.model_fields),
             "llm_fields": schema.llm_field_names(),
-            "extraction_mode": cfg.extraction.mode,
             "retrieval": cfg.retrieval.enabled,
             **(extra or {}),
         })
@@ -126,10 +128,8 @@ class RunStore:
         _write_json(self.dir / "response_schema.json", response_schema)
 
     # per-paper files ----------------------------------------------------------
-    def save_raw(self, paper_id: str, attempt: int, data: dict,
-                 stage: Optional[str] = None) -> Path:
-        name = f"{paper_id}.{stage}.attempt{attempt}" if stage else f"{paper_id}.attempt{attempt}"
-        path = self.dir / "raw" / f"{name}.json"
+    def save_raw(self, paper_id: str, attempt: int, data: dict) -> Path:
+        path = self.dir / "raw" / f"{paper_id}.attempt{attempt}.json"
         _write_json(path, data)
         return path
 
@@ -176,22 +176,17 @@ class Extractor:
         self.response_schema = response_json_schema(schema)
 
     def call(self, paper_id: str, messages: list[dict], attempt: int = 1,
-             temperature: Optional[float] = None, stage: Optional[str] = None,
-             json_schema: Optional[dict] = None, schema_name: Optional[str] = None) -> dict:
+             temperature: Optional[float] = None) -> dict:
         """Call the LLM once; returns (and stores) the raw answer record.
-
-        ``temperature`` overrides the configured one (None = configured).
-        ``stage``/``json_schema``/``schema_name`` are set by multi-stage
-        extraction; by default the full record schema is used."""
+        ``temperature`` overrides the configured one (None = configured)."""
         called_at = datetime.now(timezone.utc).isoformat()
-        response = self.llm.generate(messages, json_schema or self.response_schema,
-                                     schema_name or self.schema_name, temperature=temperature)
+        response = self.llm.generate(messages, self.response_schema, self.schema_name,
+                                     temperature=temperature)
         raw = {
             "paper_id": paper_id,
-            **({"stage": stage} if stage else {}),
             "attempt": attempt,
             "called_at": called_at,
             **response.to_dict(),
         }
-        self.store.save_raw(paper_id, attempt, raw, stage)
+        self.store.save_raw(paper_id, attempt, raw)
         return raw

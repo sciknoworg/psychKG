@@ -5,6 +5,8 @@ Templates are plain text files using ``$name`` placeholders
 Available placeholders:
 
     $domain_name, $domain_description   from config.domain
+    $record_description                  the schema's top-level description
+                                         (what one record is)
     $required_fields                     bullet list of the schema's required fields
     $conditional_fields                  bullet list of the optional fields
     $field_spec                          both in one list, labelled (required)/(optional)
@@ -22,28 +24,26 @@ the template files, the code does not parse them.
 The field lists and ``$output_example`` come from the schema's field
 descriptions and examples, so changing the schema updates the prompt; only
 fields the LLM fills are included (``normalized_construct`` is not).
-
-The paper text for one paper is built once (:class:`PaperContext`) and
-reused by every call for that paper. In multi-stage mode the three stage
-prompts all start with the same system message and article block, followed
-by the stage instructions, so servers with prefix caching can reuse the
-article between the stages.
 """
 
 from __future__ import annotations
 
 import json
+import typing
 from dataclasses import dataclass, field
 from string import Template
-from typing import TYPE_CHECKING, Optional
+from typing import TYPE_CHECKING, Any, Optional
+
+from pydantic import BaseModel
 
 from .config import Config
 from .schemas import ExtractionRecord
+from .schemas.base import CONTEXT_SUFFIX, ITEM_CONTEXT_KEY
 
 if TYPE_CHECKING:
     from .retrieval import Chunk, Retriever
 
-ARTICLE_BLOCK = Template("<Article-Title>$title</Article-Title>\n\n<Article>\n$paper_text\n</Article>")
+QUOTE_PLACEHOLDER = "<verbatim text from the article>"
 
 
 @dataclass
@@ -61,12 +61,11 @@ class PaperContext:
 
 @dataclass
 class BuiltPrompt:
-    """Single-pass prompt for one paper."""
+    """The prompt for one paper."""
     context: PaperContext
     messages: list[dict]
     meta: dict = field(default_factory=dict)
 
-    # kept for callers of the single-pass API
     @property
     def paper_id(self) -> str:
         return self.context.paper_id
@@ -147,11 +146,41 @@ def field_values(schema: type[ExtractionRecord], names: list[str]) -> dict:
     }
 
 
+def _item_model(annotation: Any) -> Optional[type[BaseModel]]:
+    """The object model inside ``Optional[list[Model]]``, if any."""
+    for arg in typing.get_args(annotation):
+        found = _item_model(arg)
+        if found:
+            return found
+    if isinstance(annotation, type) and issubclass(annotation, BaseModel):
+        return annotation
+    return None
+
+
+def _item_example(model: type[BaseModel]) -> dict:
+    return {n: (QUOTE_PLACEHOLDER if n == ITEM_CONTEXT_KEY
+                else f.examples[0] if f.examples else "...")
+            for n, f in model.model_fields.items()}
+
+
 def example_record(schema: type[ExtractionRecord], names: list[str]) -> dict:
-    example = {}
+    """One example record: field examples where the schema has them; for an
+    optional field without an example, null (and null for its context)."""
+    example: dict[str, Any] = {}
     for name in names:
         f = schema.model_fields[name]
-        example[name] = f.examples[0] if f.examples else "..."
+        item = _item_model(f.annotation)
+        if f.examples:
+            example[name] = f.examples[0]
+        elif item is not None:
+            example[name] = [_item_example(item)]
+        elif name.endswith(CONTEXT_SUFFIX) and name[:-len(CONTEXT_SUFFIX)] in schema.model_fields:
+            example[name] = None   # filled below if its value has an example
+        else:
+            example[name] = "..." if f.is_required() else None
+    for value_field, ctx in schema.context_pairs():
+        if example.get(value_field) is not None and ctx in example:
+            example[ctx] = QUOTE_PLACEHOLDER
     return example
 
 
@@ -163,10 +192,6 @@ class PromptBuilder:
         self.retriever = retriever
         self.system_template = self._load(cfg.domain.system_prompt)
         self.user_template = self._load(cfg.domain.user_prompt)
-        self.stage_templates: dict[str, Template] = {}
-        if cfg.domain.stage_prompts is not None:
-            for stage in ("entities", "relations", "evidence"):
-                self.stage_templates[stage] = self._load(getattr(cfg.domain.stage_prompts, stage))
         names = schema.llm_field_names()
         self.field_values = field_values(schema, names)
         self.output_example = json.dumps({"records": [example_record(schema, names)]},
@@ -192,30 +217,16 @@ class PromptBuilder:
         return {
             "domain_name": self.cfg.domain.name,
             "domain_description": self.cfg.domain.description,
+            "record_description": self.schema.record_description,
             "title": ctx.title,
             "paper_text": ctx.text,
         }
 
-    def system_message(self, ctx: PaperContext) -> dict:
-        return {"role": "system", "content": self.system_template.substitute(self._base_values(ctx))}
-
-    # ---- single pass -------------------------------------------------------
     def build(self, paper: dict, ctx: Optional[PaperContext] = None) -> BuiltPrompt:
         ctx = ctx or self.context(paper)
         values = {**self._base_values(ctx), **self.field_values,
                   "output_example": self.output_example}
-        messages = [self.system_message(ctx),
+        messages = [{"role": "system", "content": self.system_template.substitute(values)},
                     {"role": "user", "content": self.user_template.substitute(values)}]
         return BuiltPrompt(ctx, messages,
                            meta={"prompt_chars": sum(len(m["content"]) for m in messages)})
-
-    # ---- multi stage -------------------------------------------------------
-    def stage_messages(self, ctx: PaperContext, stage: str, values: dict) -> list[dict]:
-        """System message + [article block, stage instructions] for one stage."""
-        if stage not in self.stage_templates:
-            raise ValueError(f"No prompt template for stage {stage!r} (domain.stage_prompts)")
-        base = self._base_values(ctx)
-        article = ARTICLE_BLOCK.substitute(base)
-        instructions = self.stage_templates[stage].substitute({**base, **values})
-        return [self.system_message(ctx),
-                {"role": "user", "content": f"{article}\n\n{instructions}"}]

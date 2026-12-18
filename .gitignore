@@ -13,3 +13,4 @@ runs/*/raw/*
 runs/*/run.log
 data/processed/
 data/IE_output/llama3_1_8b/
+data/datasets/ 

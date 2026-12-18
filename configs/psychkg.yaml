@@ -9,17 +9,13 @@
 project_root: ..
 
 # ---------------------------------------------------------------- domain ---
-# A new domain = a new schema class + prompt templates + a copy of this file.
+# A new domain = a new JSON Schema file + prompt templates + a copy of this file.
 domain:
   name: psychology
   description: psychological constructs and the instruments used to measure them
-  record_schema: kgextract.schemas.psychology:PsychMeasurementRecord
+  record_schema: schemas/psychkg_record.json     # JSON Schema of one record
   system_prompt: prompts/psychkg/system.txt
-  user_prompt: prompts/psychkg/user.txt          # single_pass mode
-  stage_prompts:                                 # multi_stage mode (one per call)
-    entities: prompts/psychkg/stages/entities.txt
-    relations: prompts/psychkg/stages/relations.txt
-    evidence: prompts/psychkg/stages/evidence.txt
+  user_prompt: prompts/psychkg/user.txt
 
 # ----------------------------------------------------------------- paths ---
 paths:
@@ -37,7 +33,8 @@ llm:
   provider: kisski
   model: qwen3.6-35b-a3b
   temperature: 0.0              # null = not sent (needed for OpenAI reasoning models like o3)
-  max_output_tokens: 16000      # includes the model's hidden reasoning tokens
+  max_output_tokens: 32000      # includes the model's hidden reasoning tokens; 16000 cut off
+                                # 3 of 6 papers with the v2 schema (reasoning used 11-15k)
   structured_output: json_schema  # json_schema | json_object | none (prompt-only)
   timeout: 300                  # seconds per request; long papers + reasoning can exceed 180
   max_retries: 3                # transport retries on rate limits / timeouts
@@ -54,17 +51,10 @@ llm:
 #   device_map: auto
 #   torch_dtype: bfloat16
 
-# ------------------------------------------------------------ extraction ---
-# single_pass  one call per paper returns complete records (default)
-# multi_stage  three calls per paper: 1) entities  2) relations + context
-#              3) verbatim evidence per relation. Same validation afterwards.
-extraction:
-  mode: single_pass
-
 # ------------------------------------------------------------- retrieval ---
 # RAG: instead of the whole paper, pass the chunks that best match the queries
-# below, each labelled [chunk_id | section]. Works with both extraction modes.
-# Accepted records then carry the chunk_id their justification came from.
+# below, each labelled [chunk_id | section]. Accepted records then carry
+# chunk_ids: the chunk each of their context quotes came from.
 retrieval:
   enabled: false
   index_dir: data/processed/index   # one BM25 index per paper, rebuilt when the paper changes
@@ -85,7 +75,12 @@ retrieval:
     - Cronbach alpha omega reliability internal consistency test-retest
     - results correlation regression effect size mean SD
     - online survey laboratory experiment administered
-    # phrased like the measurement sentences that become justifications
+    # construct definitions, tasks, predictors, studies (fields added in schema v2)
+    - defined as conceptualized refers to the tendency
+    - experimental task paradigm trials stimuli condition
+    - predictor age income gender predicted associated with
+    - Study 1 Study 2 Experiment 1 Experiment 2
+    # phrased like the measurement sentences that become context quotes
     - was measured with the scale
     - participants completed the questionnaire
     - was assessed using the test
@@ -106,7 +101,7 @@ prompt:
 validation:
   max_retries: 1                # re-ask once if the answer breaks the schema
   retry_temperature: 0.4        # retries use this, so they don't repeat a looping answer; null = llm.temperature
-  grounding_threshold: 90       # 0-100 fuzzy match score for justifications; 100 = exact only
+  grounding_threshold: 90       # 0-100 fuzzy match score for context quotes; 100 = exact only
 
 # ------------------------------------------------------------------- run ---
 run:

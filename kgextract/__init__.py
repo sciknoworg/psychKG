@@ -2,15 +2,15 @@
 from scholarly papers (TEI XML) with an LLM.
 
 The pipeline is domain-agnostic. A domain (e.g. psychology / PsychKG) is
-defined entirely by a config file, a record schema and a prompt template.
+defined entirely by a config file, a JSON Schema of one record and a prompt
+template.
 
 Steps:
     ingestion       TEI XML  -> paper.json
     retrieval       (optional) paper.json -> chunks -> BM25 index -> top chunks
-    prompt_builder  paper.json / chunks + template + config -> chat messages
-    extraction      messages -> LLM -> raw answer saved in a dated run folder
-                    (single_pass: 1 call; multistage: entities, relations, evidence)
-    validation      raw answer -> schema check (+1 retry) -> grounding check
+    prompt_builder  paper.json / chunks + template + schema -> chat messages
+    extraction      messages -> LLM (one call per paper) -> raw answer saved in a run folder
+    validation      raw answer -> schema check (+1 retry) -> grounding of every context quote
 """
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"

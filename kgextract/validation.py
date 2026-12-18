@@ -1,23 +1,3 @@
-"""Validation of LLM answers.
-
-1. Parse   - read the JSON object (tolerates ```json fences and text around it).
-2. Schema  - validate every record with the Pydantic schema.
-             If the answer cannot be parsed, or any record is invalid, the LLM
-             is asked ONCE more (``validation.max_retries``), with the errors.
-3. Ground  - reject records whose justification does not occur in the paper.
-             Text is normalised (case, quotes, dashes, whitespace, punctuation)
-             and compared exactly, then by fuzzy partial match
-             (``validation.grounding_threshold``, 0-100).
-4. Dedupe  - drop exact duplicate records.
-
-Every rejected record is kept with its reason, so rejections can be audited.
-
-The pieces are reusable: :func:`call_with_retry` (call, parse, retry once)
-is also used by each stage of multi-stage extraction, and
-:func:`ground_records` (schema result -> dedupe -> grounding) is applied to
-the merged multi-stage records, so both modes are judged by the same rules.
-"""
-
 from __future__ import annotations
 
 import json
@@ -163,21 +143,25 @@ class GroundingChecker:
 @dataclass
 class ValidationOutcome:
     accepted: list[dict] = field(default_factory=list)
-    rejected: list[dict] = field(default_factory=list)
-    attempts: int = 0                     # most attempts any single call needed
-    calls: int = 0                        # LLM calls made for this paper
+    rejected: list[dict] = field(default_factory=list)   # whole records
+    removed: list[dict] = field(default_factory=list)    # values removed from accepted records
+    attempts: int = 0                     # LLM calls made for this paper
+    calls: int = 0
     parse_ok: bool = False
     final_error: Optional[str] = None     # set if no attempt could be parsed
     attempt_errors: list[str] = field(default_factory=list)
-    stages: dict = field(default_factory=dict)   # multi-stage: items per stage
+
+    @property
+    def n_removed_values(self) -> int:
+        return sum(len(r["detail"]) for r in self.removed)
 
 
-def records_format_hint(schema: type[ExtractionRecord],
-                        fields: Optional[list[str]] = None) -> str:
-    names = ", ".join(fields if fields is not None else schema.llm_field_names())
-    return ('Return the complete, corrected answer as a single JSON object of the form '
-            '{"records": [...]} where each record has exactly these keys: '
-            f"{names}. Use null for unreported optional fields. Return only the JSON.")
+def records_format_hint(schema: type[ExtractionRecord]) -> str:
+    names = ", ".join(schema.llm_field_names())
+    return ('Return the complete, corrected answer (all records, not only the corrected ones) '
+            'as a single JSON object of the form {"records": [...]} where each record has '
+            f"exactly these keys: {names}. Use null for unreported optional fields. "
+            "Return only the JSON.")
 
 
 def _retry_message(problem: str, format_hint: str) -> str:
@@ -229,8 +213,8 @@ def validate_with_retry(extractor: Extractor, paper_id: str, messages: list[dict
 
     valid, invalid = result.value
     out.parse_ok = True
-    out.accepted, out.rejected = ground_records(valid, invalid, result.attempt,
-                                                paper_text, grounding_threshold)
+    out.accepted, out.rejected, out.removed = ground_records(
+        valid, invalid, result.attempt, paper_text, grounding_threshold, schema)
     return out
 
 
@@ -266,18 +250,14 @@ def record_parser(schema: type[ExtractionRecord]) -> Parser:
 
 def call_with_retry(extractor: Extractor, paper_id: str, messages: list[dict],
                     parse: Parser, format_hint: str, max_retries: int = 1,
-                    retry_temperature: Optional[float] = None, *,
-                    stage: Optional[str] = None, json_schema: Optional[dict] = None,
-                    schema_name: Optional[str] = None) -> CallResult:
+                    retry_temperature: Optional[float] = None) -> CallResult:
     """One LLM call, parsed by ``parse``; retried up to ``max_retries`` times
     if the answer is unusable (see :func:`validate_with_retry`)."""
     result = CallResult()
-    conversation = list(messages)
-    label = f"{stage} " if stage else ""
+    conversation = list(messages) # The prompt message sent to the LLM
     for attempt in range(1, max_retries + 2):
         temperature = retry_temperature if attempt > 1 else None
-        raw = extractor.call(paper_id, conversation, attempt, temperature=temperature,
-                             stage=stage, json_schema=json_schema, schema_name=schema_name)
+        raw = extractor.call(paper_id, conversation, attempt, temperature=temperature)
         result.attempts = attempt
         cut_off = raw.get("finish_reason") == "length"
         try:
@@ -290,38 +270,92 @@ def call_with_retry(extractor: Extractor, paper_id: str, messages: list[dict],
 
         if problem is None:
             break
-        result.errors.append(f"{label}attempt {attempt}: {problem}")
+        result.errors.append(f"attempt {attempt}: {problem}")
         if cut_off:
             conversation = _fresh_retry(messages)
         else:
             conversation = list(messages) + [
-                {"role": "assistant", "content": raw["text"]},
+                {"role": "assistant", "content": raw["text"]}, #the model's previous answer
                 {"role": "user", "content": _retry_message(problem, format_hint)},
             ]
     return result
 
 
+_ITEM_PATH = re.compile(r"^(\w+)\[(\d+)\]\.")
+
+
+def record_key(data: dict, schema: type[ExtractionRecord]) -> str:
+    """Identity of a record for deduplication (normalised ``record_key`` values)."""
+    if not schema.record_key:
+        return json.dumps(data, sort_keys=True, ensure_ascii=False)
+    return json.dumps([normalise(str(data.get(k) or "")) for k in schema.record_key])
+
+
+def _remove_ungrounded(data: dict, failures: list[dict],
+                       schema: type[ExtractionRecord]) -> list[dict]:
+    """Remove the values whose context was not found (in place); returns what was removed."""
+    removed = []
+    items_to_drop: dict[str, set[int]] = {}
+    for f in failures:
+        m = _ITEM_PATH.match(f["path"])
+        if m:                                      # one statistic/reliability item
+            name, idx = m.group(1), int(m.group(2))
+            items_to_drop.setdefault(name, set()).add(idx)
+            removed.append({**f, "removed": data[name][idx]})
+        elif f["field"] in schema.context_optional:  # keep the value, drop its quote
+            removed.append({**f, "removed": {f["path"]: data[f["path"]]}})
+            data[f["path"]] = None
+        else:                                      # drop value and quote
+            removed.append({**f, "removed": {f["field"]: data[f["field"]], f["path"]: data[f["path"]]}})
+            data[f["field"]] = None
+            data[f["path"]] = None
+    for name, idxs in items_to_drop.items():
+        kept = [it for i, it in enumerate(data[name]) if i not in idxs]
+        data[name] = kept or None
+    return removed
+
+
 def ground_records(valid: list[ExtractionRecord], invalid: list[dict], attempt: int,
-                   paper_text: str, grounding_threshold: float
-                   ) -> tuple[list[dict], list[dict]]:
-    """Schema-checked records -> (accepted, rejected): drop duplicates and
-    records whose evidence quote is not found in ``paper_text``."""
+                   paper_text: str, grounding_threshold: float,
+                   schema: type[ExtractionRecord]
+                   ) -> tuple[list[dict], list[dict], list[dict]]:
+    """Schema-checked records -> (accepted, rejected, removed).
+
+    rejected: whole records (schema_invalid, context_not_found, duplicate).
+    removed:  one entry per accepted record that lost optional values
+              because their context was not found in ``paper_text``.
+    """
     accepted: list[dict] = []
     rejected: list[dict] = [{"reason": "schema_invalid", "attempt": attempt,
                              "detail": e["error"], "record": e["record"]} for e in invalid]
+    removed: list[dict] = []
     checker = GroundingChecker(paper_text, grounding_threshold)
     seen: set[str] = set()
     for rec in valid:
         data = rec.model_dump()
-        key = json.dumps(data, sort_keys=True, ensure_ascii=False)
+        failed_required, failed_optional = [], []
+        for value_field, path, quote in schema.evidence(data):
+            g = checker.check(quote)
+            if not g["found"]:
+                entry = {"field": value_field, "path": path, "quote": quote,
+                         "method": g["method"], "score": g["score"]}
+                (failed_required if schema.is_required(value_field) else failed_optional).append(entry)
+        if failed_required:
+            rejected.append({"reason": "context_not_found", "attempt": attempt,
+                             "detail": failed_required + failed_optional, "record": data})
+            continue
+
+        lost = _remove_ungrounded(data, failed_optional, schema) if failed_optional else []
+        key = record_key(data, schema)
         if key in seen:
-            rejected.append({"reason": "duplicate", "attempt": attempt, "record": data})
+            rejected.append({"reason": "duplicate", "attempt": attempt,
+                             "detail": {k: data.get(k) for k in schema.record_key}, "record": data})
             continue
         seen.add(key)
-        grounding = checker.check(rec.evidence())
-        if grounding["found"]:
-            accepted.append(data)
-        else:
-            rejected.append({"reason": "justification_not_found", "attempt": attempt,
-                             "detail": grounding, "record": data})
-    return accepted, rejected
+        accepted.append(data)
+        if lost:
+            removed.append({"reason": "value_removed_context_not_found", "attempt": attempt,
+                            "record_index": len(accepted) - 1,
+                            "record_key": {k: data.get(k) for k in schema.record_key},
+                            "detail": lost})
+    return accepted, rejected, removed

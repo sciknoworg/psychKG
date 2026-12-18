@@ -48,21 +48,12 @@ class _Section(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
 
-class StagePrompts(_Section):
-    """Instruction templates for the three calls of multi-stage extraction."""
-    entities: Path
-    relations: Path
-    evidence: Path
-
-
 class DomainConfig(_Section):
     name: str = Field(description="Short domain name, used in prompts and run metadata.")
     description: str = Field(description="One-line description of what is extracted.")
-    record_schema: str = Field(description="Import path 'module:Class' of the record schema.")
+    record_schema: str = Field(description="JSON Schema file of one record (or 'module:Class').")
     system_prompt: Path
     user_prompt: Path
-    stage_prompts: Optional[StagePrompts] = Field(
-        None, description="Needed when extraction.mode is multi_stage.")
 
 
 class PathsConfig(_Section):
@@ -125,15 +116,7 @@ class ValidationConfig(_Section):
     )
     grounding_threshold: float = Field(
         90.0, ge=0, le=100,
-        description="Min fuzzy score (0-100) for a justification to count as found. 100 = exact.",
-    )
-
-
-class ExtractionConfig(_Section):
-    mode: Literal["single_pass", "multi_stage"] = Field(
-        "single_pass",
-        description="single_pass: one call per paper returns full records. "
-                    "multi_stage: three calls - entities, then relations + context, then evidence.",
+        description="Min fuzzy score (0-100) for a context quote to count as found. 100 = exact.",
     )
 
 
@@ -178,18 +161,10 @@ class Config(_Section):
     domain: DomainConfig
     paths: PathsConfig
     llm: LLMConfig
-    extraction: ExtractionConfig = ExtractionConfig()
     retrieval: RetrievalConfig = RetrievalConfig()
     prompt: PromptConfig = PromptConfig()
     validation: ValidationConfig = ValidationConfig()
     run: RunConfig = RunConfig()
-
-    @model_validator(mode="after")
-    def _check_mode(self) -> "Config":
-        if self.extraction.mode == "multi_stage" and self.domain.stage_prompts is None:
-            raise ValueError("extraction.mode=multi_stage needs domain.stage_prompts "
-                             "(entities, relations, evidence templates)")
-        return self
 
     def resolve(self, path: Path) -> Path:
         return path if path.is_absolute() else (self.project_root / path).resolve()

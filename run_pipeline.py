@@ -3,9 +3,9 @@
 
     ingestion -> [retrieval] -> prompt builder -> extraction -> validation
 
-    extraction.mode: single_pass (1 call per paper) or multi_stage (3 calls:
-    entities, relations + context, evidence). retrieval.enabled: pass the
-    top-ranked chunks of each paper instead of the whole text.
+    One LLM call per paper (plus one retry if the answer breaks the schema).
+    retrieval.enabled: pass the top-ranked chunks of each paper instead of
+    the whole text.
 
 Examples:
     # whole corpus with the backend set in the config
@@ -21,8 +21,7 @@ Examples:
     # retrieval index when retrieval is enabled)
     python run_pipeline.py --dry-run
 
-    # three-call extraction, and/or retrieval of the most relevant chunks
-    python run_pipeline.py --set extraction.mode=multi_stage
+    # retrieval of the most relevant chunks instead of the full text
     python run_pipeline.py --set retrieval.enabled=true
 
     # continue an interrupted run (finished papers are skipped, errors retried)
@@ -36,7 +35,6 @@ import json
 import logging
 import sys
 import time
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -46,10 +44,10 @@ from kgextract.config import load_config
 from kgextract.extraction import Extractor, RunStore
 from kgextract.ingestion import ingest_dir
 from kgextract.llm import create_llm
-from kgextract.multistage import MultiStageExtractor
 from kgextract.prompt_builder import PromptBuilder
 from kgextract.retrieval import Retriever, attach_chunk_ids
 from kgextract.schemas import load_schema
+from kgextract.stats import build_summary
 from kgextract.validation import validate_with_retry
 
 log = logging.getLogger("kgextract")
@@ -95,7 +93,7 @@ def main() -> int:
     args = parse_args()
     setup_logging(None)
     cfg = load_config(args.config, args.overrides)
-    schema = load_schema(cfg.domain.record_schema)
+    schema = load_schema(cfg.domain.record_schema, cfg.project_root)
 
     # 1. Ingestion ------------------------------------------------------------
     papers_dir = cfg.resolve(cfg.paths.papers_dir)
@@ -110,9 +108,8 @@ def main() -> int:
         retriever = Retriever(cfg.retrieval, cfg.resolve(cfg.retrieval.index_dir),
                               cfg.prompt.include_tables, cfg.prompt.include_back_matter)
     builder = PromptBuilder(cfg, schema, retriever)
-    multi = cfg.extraction.mode == "multi_stage"
-    log.info("Extraction mode: %s; retrieval: %s", cfg.extraction.mode,
-             "on" if retriever else "off (full text)")
+    log.info("Schema: %s (%d LLM fields); retrieval: %s", cfg.domain.record_schema,
+             len(schema.llm_field_names()), "on" if retriever else "off (full text)")
 
     if args.dry_run:  # 2. prompts only ---------------------------------------
         if args.limit:
@@ -135,12 +132,10 @@ def main() -> int:
                     "mean": round(sum(xs) / max(len(xs), 1))}
         report = {
             "papers": len(sizes),
-            "extraction_mode": cfg.extraction.mode,
             "retrieval": bool(retriever),
-            "single_pass_prompt_chars": describe(sizes),
+            "prompt_chars": describe(sizes),
             "paper_context_chars": describe(ctx_sizes),
-            # multi-stage sends the paper context with each of up to 3 calls
-            "approx_input_tokens_total": (sum(ctx_sizes) * 3 if multi else sum(sizes)) // 4,
+            "approx_input_tokens_total": sum(sizes) // 4,
             "truncated": len(truncated), "truncated_ids": truncated,
         }
         if retriever:
@@ -158,13 +153,7 @@ def main() -> int:
 
     llm = create_llm(cfg.llm)
     extractor = Extractor(llm, schema, store)
-    staged = None
-    if multi:
-        staged = MultiStageExtractor(extractor, builder, schema, cfg.validation.max_retries,
-                                     cfg.validation.retry_temperature,
-                                     cfg.validation.grounding_threshold, cfg.run.save_prompts)
-    store.write_run_info(cfg, llm, schema,
-                         staged.json_schemas if staged else extractor.response_schema,
+    store.write_run_info(cfg, llm, schema, extractor.response_schema,
                          {"ingestion": {k: v for k, v in stats.items() if k != "failures"}})
 
     done = {pid for pid, e in store.read_manifest().items() if e["status"] in DONE_STATUSES}
@@ -174,8 +163,6 @@ def main() -> int:
     log.info("%d papers to process (%d already done in this run)", len(todo), len(done))
 
     # 4. Extraction + validation per paper --------------------------------------
-    counts: Counter = Counter()
-    rejected_reasons: Counter = Counter()
     for path in tqdm(todo, desc="Extracting", unit="paper"):
         paper = json.loads(path.read_text(encoding="utf-8"))
         pid = paper["paper_id"]
@@ -190,22 +177,18 @@ def main() -> int:
                 log.warning("%s: paper text truncated from %d to %d chars",
                             pid, ctx.n_chars, len(ctx.text))
 
-            if staged:
-                outcome = staged.run(ctx)
-            else:
-                built = builder.build(paper, ctx)
-                if cfg.run.save_prompts:
-                    store.save_prompt(pid, built.messages)
-                outcome = validate_with_retry(
-                    extractor, pid, built.messages, schema, ctx.full_text,
-                    cfg.validation.max_retries, cfg.validation.grounding_threshold,
-                    cfg.validation.retry_temperature)
+            built = builder.build(paper, ctx)
+            if cfg.run.save_prompts:
+                store.save_prompt(pid, built.messages)
+            outcome = validate_with_retry(
+                extractor, pid, built.messages, schema, ctx.full_text,
+                cfg.validation.max_retries, cfg.validation.grounding_threshold,
+                cfg.validation.retry_temperature)
             if ctx.chunks is not None:
-                attach_chunk_ids(outcome.accepted, ctx.chunks, schema.evidence_field)
+                attach_chunk_ids(outcome.accepted, ctx.chunks, schema)
 
             store.save_records(pid, outcome.accepted)
-            store.save_rejected(pid, outcome.rejected)
-            rejected_reasons.update(r["reason"] for r in outcome.rejected)
+            store.save_rejected(pid, outcome.rejected + outcome.removed)
             if not outcome.parse_ok:
                 status = "invalid_response"
                 log.warning("%s: no valid answer after %d attempts: %s",
@@ -214,9 +197,8 @@ def main() -> int:
                 status = "ok" if outcome.accepted else "no_records"
             entry.update(status=status, attempts=outcome.attempts, calls=outcome.calls,
                          accepted=len(outcome.accepted), rejected=len(outcome.rejected),
+                         values_removed=outcome.n_removed_values,
                          truncated=ctx.truncated, errors=outcome.attempt_errors)
-            if outcome.stages:
-                entry["stages"] = outcome.stages
             if "retrieval" in ctx.meta:
                 entry["retrieval"] = ctx.meta["retrieval"]
         except KeyboardInterrupt:
@@ -230,32 +212,15 @@ def main() -> int:
                 entry["finished_at"] = datetime.now(timezone.utc).isoformat()
                 entry["seconds"] = round(time.perf_counter() - started, 2)
                 store.append_manifest(entry)
-                counts[entry["status"]] += 1
-                counts["records_accepted"] += entry.get("accepted", 0)
 
     # 5. Summary (over the whole run folder, including resumed parts) -----------
-    manifest = store.read_manifest()
-    statuses = Counter(e["status"] for e in manifest.values())
-    summary = {
-        "run_dir": str(store.dir),
-        "finished_at": datetime.now(timezone.utc).isoformat(),
-        "extraction_mode": cfg.extraction.mode,
-        "retrieval": cfg.retrieval.enabled,
-        "papers_in_run": len(manifest),
-        "llm_calls": sum(e.get("calls", e.get("attempts", 0)) for e in manifest.values()),
-        "status_counts": dict(statuses),
-        "records_accepted": sum(e.get("accepted", 0) for e in manifest.values()),
-        "records_rejected": sum(e.get("rejected", 0) for e in manifest.values()),
-        "papers_retried": sum(1 for e in manifest.values() if e.get("attempts", 0) > 1),
-        "papers_truncated": sum(1 for e in manifest.values() if e.get("truncated")),
-        "this_session": dict(counts),
-        "rejected_reasons_this_session": dict(rejected_reasons),
-    }
+    summary = build_summary(store.dir, schema, finished_at=datetime.now(timezone.utc).isoformat())
     store.write_summary(summary)
-    print(json.dumps(summary, indent=2))
-    if statuses.get("error"):
+    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    n_errors = summary["papers"]["by_status"].get("error", 0)
+    if n_errors:
         log.warning("%d papers failed with errors; rerun with --resume %s to retry them.",
-                    statuses["error"], store.dir)
+                    n_errors, store.dir)
     return 0
 
 
