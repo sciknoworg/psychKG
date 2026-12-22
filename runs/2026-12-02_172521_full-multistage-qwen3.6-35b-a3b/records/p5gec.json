@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "financial risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "self-report on a 10-point scale",
+    "population": "older adults (ages 58-101)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Financial risk tolerance is a self-report on a 10-point scale with 10 being complete willingness to take financial risk."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "10 questions assessing risk aversion",
+    "population": "older adults (ages 58-101)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk aversion is assessed with 10 questions that ask participants if they would hypothetically prefer $15 for sure OR a coin toss in which they could get $[an amount greater than $15] if they flip heads or nothing if they flipped tails."
+  },
+  {
+    "construct": "time discounting",
+    "normalized_construct": null,
+    "measured_by": "10 questions assessing temporal discounting",
+    "population": "older adults (ages 58-101)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Temporal discounting is assessed with 10 questions that ask participants if they would prefer a smaller monetary reward now or a larger reward later."
+  },
+  {
+    "construct": "financial literacy",
+    "normalized_construct": null,
+    "measured_by": "23 questions assessing financial knowledge and numeracy",
+    "population": "older adults (ages 58-101)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Financial literacy is assessed with 23 questions designed to measure knowledge of financial information and concepts and numeracy."
+  },
+  {
+    "construct": "confidence in financial knowledge",
+    "normalized_construct": null,
+    "measured_by": "9-item confidence rating scale",
+    "population": "older adults (ages 58-101)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Confidence in financial knowledge is based on the average of 9 questions. Specifically, after answering a financial knowledge question, participants are asked, \"How confident are you that you answered that question correctly?\" on a 4-point rating scale (1 = Not at all confident, 2 = A little confident, 3 = Fairly confident, 4 = Extremely confident) with a higher rating indicating greater confidence."
+  },
+  {
+    "construct": "scam susceptibility",
+    "normalized_construct": null,
+    "measured_by": "self-report scale based on content from AARP and questions from the Financial Industry Regulatory Authority's Risk Meter",
+    "population": "older adults (ages 58-101)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Scam susceptibility is measured using a self-report scale based on content from AARP and questions from the Financial Industry Regulatory Authority's Risk Meter."
+  },
+  {
+    "construct": "fraud victimization",
+    "normalized_construct": null,
+    "measured_by": "dichotomous question",
+    "population": "older adults (ages 58-101)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fraud victimhood is a dichotomous variable for which participants respond to the question, \"In the past year, were you a victim of financial fraud or have you been told you were a victim of financial fraud?\" with Yes or No."
+  },
+  {
+    "construct": "overconfidence",
+    "normalized_construct": null,
+    "measured_by": "z-scored confidence minus z-scored literacy",
+    "population": "older adults (ages 58-101)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overconfidence is z-scored confidence minus z-scored literacy based on whole sample means and standard deviations."
+  }
+]

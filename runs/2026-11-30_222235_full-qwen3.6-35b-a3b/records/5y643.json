@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "exploratory behaviour in choice",
+    "normalized_construct": null,
+    "measured_by": "two-armed contextual bandit task",
+    "population": "undergraduate students from UNSW Sydney",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We indexed exploratory behaviour in choice as the amount of low-value responses (the response that on average yielded less reward) made during the task."
+  },
+  {
+    "construct": "attentional exploration",
+    "normalized_construct": null,
+    "measured_by": "Tobii TX-300 eye-tracker",
+    "population": "undergraduate students from UNSW Sydney",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In attention, an increased proportion of trial time attending to the predictive cue over the non-predictive cue was interpreted to indicate attentional exploitation, while an increased proportion of trial time attending to cues overall was interpreted to indicate attentional exploration."
+  }
+]

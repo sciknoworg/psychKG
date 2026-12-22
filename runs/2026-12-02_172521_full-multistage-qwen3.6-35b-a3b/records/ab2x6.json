@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "inductive generalization",
+    "normalized_construct": null,
+    "measured_by": "computer-based induction problems",
+    "population": "undergraduates",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked about three different induction problems, presented in a random order via computer."
+  },
+  {
+    "construct": "sampling assumptions",
+    "normalized_construct": null,
+    "measured_by": "one-dimensional generalization tasks",
+    "population": "undergraduates",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In two experiments, we show that most people complete simple one-dimensional generalization tasks in a way that is consistent with their believing in some mixture of strong and weak sampling, but that there are large individual differences in the relative emphasis different people given to each type of sampling."
+  },
+  {
+    "construct": "generalization gradients",
+    "normalized_construct": null,
+    "measured_by": "slider bar",
+    "population": "undergraduates",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Responses were obtained by allowing people to position a slider bar using the mouse, with response values ranging from 0% probability to 100% probability."
+  },
+  {
+    "construct": "generalization gradients",
+    "normalized_construct": null,
+    "measured_by": "nine-point Likert scale",
+    "population": "general university community",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants responded using the keyboard, indicating their confidence on a nine-point Likert scale (1 = very low confidence and 9 = very high confidence)."
+  }
+]

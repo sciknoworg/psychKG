@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "digit-sorting task",
+    "population": "children and young adults",
+    "setting": null,
+    "statistic": "t(30.9) = −4.3, p < .001",
+    "reliability": null,
+    "justification": "Participants completed a digit-sorting task as a measure of working memory. For each trial, a set of numbers was verbally read out by the experimenter. After the last number was presented, participants were asked to write down the numbers in the ascending order on the answer sheet."
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Stroop task",
+    "population": "children and young adults",
+    "setting": null,
+    "statistic": "t(39.6) = 2.0, p = .049",
+    "reliability": null,
+    "justification": "A Stroop task was used as a measure of inhibition. The task consisted of 40 congruent, 40 incongruent, and 40 neutral trials. Participants were instructed to respond according to the font color of the stimulus word (e.g., for words shown in blue color, press the blue key)."
+  },
+  {
+    "construct": "strategy discovery",
+    "normalized_construct": null,
+    "measured_by": "Spontaneous Strategy Switch Task",
+    "population": "children and young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 1 tested children and young adults with the Spontaneous Strategy Switch Task, which assesses the ability to discover and implement a novel strategy (Schuck et al., 2015;Gaschler, Schuck, Reverberi, Frensch, & Wenke, 2019)."
+  }
+]

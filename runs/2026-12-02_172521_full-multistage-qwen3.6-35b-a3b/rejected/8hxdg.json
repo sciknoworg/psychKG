@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.7
+    },
+    "record": {
+      "construct": "vaccination status",
+      "normalized_construct": null,
+      "measured_by": "vaccination status question",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "For vaccination status, participants were asked \"What is your COVID-19 vaccination status?\" and chose from the following: I have received the full primary vaccination (2 doses of Moderna/Pfizer or 1 dose of J&J) and at least one booster or additional dose; I have received the full primary vaccination (2 doses of Moderna/Pfizer or 2 doses of J&J); I have received one dose of Pfizer or Moderna; I have not received any COVID-19 vaccinations; Other (please specify)."
+    }
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.1
+    },
+    "record": {
+      "construct": "non-decision time",
+      "normalized_construct": null,
+      "measured_by": "Diffusion Decision Model (DDM)",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Using the DDM evidence accumulation model specifically (Ratcliff & Rouder, 1998), in this study we consider three potential components that could plausibly subserve gaze cueing effects: starting point (z), drift rate (v), and/or non-decision time (t0)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.1
+    },
+    "record": {
+      "construct": "starting point",
+      "normalized_construct": null,
+      "measured_by": "Diffusion Decision Model (DDM)",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Using the DDM evidence accumulation model specifically (Ratcliff & Rouder, 1998), in this study we consider three potential components that could plausibly subserve gaze cueing effects: starting point (z), drift rate (v), and/or non-decision time (t0)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 80.1
+    },
+    "record": {
+      "construct": "drift rate",
+      "normalized_construct": null,
+      "measured_by": "Diffusion Decision Model (DDM)",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Using the DDM evidence accumulation model specifically (Ratcliff & Rouder, 1998), in this study we consider three potential components that could plausibly subserve gaze cueing effects: starting point (z), drift rate (v), and/or non-decision time (t0)."
+    }
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "attitudes towards risk",
+    "normalized_construct": null,
+    "measured_by": "outdoor activity",
+    "population": "university students",
+    "setting": "outdoor classroom experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This paper presents an outdoor activity that enables students to experience decisionmaking under uncertainty and introduces them to concepts such as payoffs, expected payoffs, and attitudes toward risk."
+  },
+  {
+    "construct": "attitudes towards risk",
+    "normalized_construct": null,
+    "measured_by": "paper airplane task",
+    "population": "university students",
+    "setting": "outdoor classroom experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The purpose of this task is to provide students with a teaching and learning experience on risky decision-making, specifically attitudes towards risk in a payoff environment."
+  },
+  {
+    "construct": "risk attitudes",
+    "normalized_construct": null,
+    "measured_by": "outdoor activity",
+    "population": "university students",
+    "setting": "outdoor classroom experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' choices across the outdoor activity are used to classify them according to the model and determine whether they play optimally or not."
+  },
+  {
+    "construct": "risk attitudes",
+    "normalized_construct": null,
+    "measured_by": "paper airplane task",
+    "population": "university students",
+    "setting": "outdoor classroom experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The utility function U(G(d)), widely used in rational choice, measures participants' welfare as a function of their decision, which allows us to classify subjects into different risk attitudes."
+  }
+]

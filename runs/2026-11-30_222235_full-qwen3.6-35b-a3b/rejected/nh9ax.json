@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 83.8
+    },
+    "record": {
+      "construct": "Pay deservingness",
+      "normalized_construct": null,
+      "measured_by": "Sliding scale for deserved pay",
+      "population": "U.S. adults",
+      "setting": "self-report survey",
+      "statistic": "t(383) = 6.64, p < .001, d = 0.34, 95% CI [0.24, 0.44]",
+      "reliability": null,
+      "justification": "Additionally, one item assessed how much participants believed each target deserved to be paid per hour 3 . For the deserved pay measure in Study 2a, participants responded on a sliding scale ranging from $6-$18 anchored at the scale midpoint of $12 the factory condition, while in the accounting condition the range of pay [$16-$28] and scale anchor [$22] differed but spanned the same range."
+    }
+  }
+]

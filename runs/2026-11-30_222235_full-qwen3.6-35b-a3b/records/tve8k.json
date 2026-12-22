@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "openness",
+    "normalized_construct": null,
+    "measured_by": "44-item Big Five Personality Inventory",
+    "population": "American and Chinese CEOs",
+    "setting": "zero-acquaintance raters reading social media messages",
+    "statistic": null,
+    "reliability": "ICCopenness = .69 (p < .001) for the Twitter sample and ICCopenness = .87 (p < .001) for the Weibo sample",
+    "justification": "The 44-item Big Five Personality Inventory (John et al., 1991) was used to rate the personality of Twitter users and its Chinese version 2 was used to rate the Weibo users."
+  },
+  {
+    "construct": "extraversion",
+    "normalized_construct": null,
+    "measured_by": "44-item Big Five Personality Inventory",
+    "population": "American and Chinese CEOs",
+    "setting": "zero-acquaintance raters reading social media messages",
+    "statistic": null,
+    "reliability": "ICCextraversion = .68 (p < .001) for the Twitter sample and ICCextraversion = .84 (p < .001) for the Weibo sample",
+    "justification": "The 44-item Big Five Personality Inventory (John et al., 1991) was used to rate the personality of Twitter users and its Chinese version 2 was used to rate the Weibo users."
+  }
+]

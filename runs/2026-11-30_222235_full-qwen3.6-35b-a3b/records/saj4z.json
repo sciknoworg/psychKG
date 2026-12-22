@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "language processing effort",
+    "normalized_construct": null,
+    "measured_by": "instruction screen dwell time (is_dwell)",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we use dwell time as a proxy for language processing effort (is_dwell) and perspective taking effort (fs_dwell), because dwell time is an established measure of cognitive processing effort in a number of cognitive domains (reading: Ehrlich & Rayner, 1981;Rayner, 1998;Rayner & Duffy, 1986; mental rotation, sentence processing, and quantitative comparisons: Just & Carpenter, 1976;visual search: Tikhomirov & Poznyanskaya, 1966;problem solving: Grant & Spivey, 2003)."
+  },
+  {
+    "construct": "perspective taking effort",
+    "normalized_construct": null,
+    "measured_by": "dwell time on the feedback screen (fs_dwell)",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The fs_dwell measure provides a more objective measure of perspective taking when dwell time on the pseudo-confederate's objects on the feedback screen is measured."
+  },
+  {
+    "construct": "indecision and hesitation",
+    "normalized_construct": null,
+    "measured_by": "x-flips",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "X-flips consist of the number of reversals in direction of the mouse movement along the horizontal axis; they provide a measure of indecision and hesitation (see Dale, Roche, Snyder, & McCall, 2008;McKinstry, Dale, & Spivey, 2008;Roche, Peters, & Dale, 2015)."
+  },
+  {
+    "construct": "cognitive pull",
+    "normalized_construct": null,
+    "measured_by": "maximum deviation",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Maximum deviation characterizes how much a trajectory deviates from the ideal, straight-line path between the bullseye button and the chosen object, measuring cognitive pull or competition between the response options."
+  }
+]

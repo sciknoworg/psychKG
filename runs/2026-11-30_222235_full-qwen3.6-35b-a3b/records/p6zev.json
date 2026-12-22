@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "preferences for novel options",
+    "normalized_construct": null,
+    "measured_by": "feature-based multi-armed bandit task",
+    "population": "participants recruited through Amazon's Mechanical Turk",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We test these predictions in three preregistered experiments in which we examine participants' preferences for novel options using a feature-based multi-armed bandit task in which rewards are a noisy function of observable features."
+  },
+  {
+    "construct": "expected rewards",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hence, in addition to the main task, participants also completed an estimation task on two occasions (Figure 2), where we asked them to estimate the mean reward for each option, as well as rate their confidence in those estimates."
+  },
+  {
+    "construct": "confidence in estimates",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hence, in addition to the main task, participants also completed an estimation task on two occasions (Figure 2), where we asked them to estimate the mean reward for each option, as well as rate their confidence in those estimates."
+  },
+  {
+    "construct": "functional knowledge",
+    "normalized_construct": null,
+    "measured_by": "functional knowledge task",
+    "population": "participants in the FMAB conditions",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To distinguish those who learned the function from those who only tracked rewards, participants in the FMAB conditions completed a functional knowledge task immediately after the main bandit task. Achieving good performance in this task required participants to generalize functional knowledge they had acquired during the bandit task."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "attention check questionnaire",
+    "population": "participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading the instructions, participants completed an attention check questionnaire and were sent back to the instructions if they had answered any of the questions incorrectly"
+  }
+]

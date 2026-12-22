@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 87.2
+    },
+    "record": {
+      "construct": "Conscientiousness facets",
+      "normalized_construct": null,
+      "measured_by": "International Personality Item Pool",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": "self-efficacy: α = .82, orderliness: α = .77, achievement striving: α = .77, self-discipline: α = .84, cautiousness: α = .85, and dutifulness: α = .87",
+      "justification": "We measured each of the six conscientiousness facets within the NEO framework with 10 items from the International Personality Item Pool (https://ipip.ori.org/newNEOFacetsKey.htm). The facets showed good reliability (self-efficacy: α = .82, orderliness: α = .77, achievement striving: α = .77, self-discipline: α = .84, cautiousness: α = .85, and dutifulness: α = .87, respectively)."
+    }
+  }
+]

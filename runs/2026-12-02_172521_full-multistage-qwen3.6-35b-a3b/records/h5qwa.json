@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "road-crossing decisions",
+    "normalized_construct": null,
+    "measured_by": "road-crossing task",
+    "population": "24 participants",
+    "setting": "online session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The road-crossing task simulated a first-person perspective scenario, where participants acted as pedestrians about to cross a road."
+  },
+  {
+    "construct": "signal suppression",
+    "normalized_construct": null,
+    "measured_by": "event-related potentials (ERPs)",
+    "population": "24 participants",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we explore the signal suppression in ERP data during road crossing, where individuals are explicitly motivated to suppress the decision to walk when faced with imminent collision risk."
+  },
+  {
+    "construct": "decision variable",
+    "normalized_construct": null,
+    "measured_by": "Centro-parietal potential (CPP)",
+    "population": "24 participants",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recent studies have suggested that the unobservable decision variable can be indirectly observed by analyzing ERPs, particularly the CPP component (Twomey et al., 2015)."
+  },
+  {
+    "construct": "time-to-arrival (TTA) estimation",
+    "normalized_construct": null,
+    "measured_by": "road-crossing task",
+    "population": "24 participants",
+    "setting": "online session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This continuous information change differs from the discrete changes often employed in previous studies, adding a layer of complexity to TTA judgments."
+  }
+]

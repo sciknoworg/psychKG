@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used an acoustic discrimination task to characterize the mechanisms underlying the timing and choices of rats' perceptual decisions."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reaction time (RT) was defined as the time elapsed from stimulus onset to center port withdrawal (Fig. 1b)."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found however, that categorization accuracy for express responses was well above chance and increased with stimulus strength in all animals, demonstrating that rats used the stimulus to determine their choice even in express responses (Fig. 2c)."
+  },
+  {
+    "construct": "proactive responses",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our results show that, in addition to reactive responses triggered by sensory evidence accumulation, animals exhibit informed proactive responses whose timing is independent of the stimulus."
+  },
+  {
+    "construct": "reactive responses",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our results show that, in addition to reactive responses triggered by sensory evidence accumulation, animals exhibit informed proactive responses whose timing is independent of the stimulus."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our results show that, in addition to reactive responses triggered by sensory evidence accumulation, animals exhibit informed proactive responses whose timing is independent of the stimulus."
+  },
+  {
+    "construct": "action initiation",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To capture the partial stimulus-independence of rat reaction times, we introduced a novel model, the Parallel Sensory Integration and Action Model (PSIAM) composed of: (1) a standard Evidence Accumulation process (EA) that integrates stimulus evidence over time and that is bounded by left and right decision bounds, i.e. a standard DDM (Fig. 3b, top) (Ratcliff, 1978;Bogacz et al. , 2006;Ratcliff and McKoon, 2008) ; (2) an independent Action Initiation process (AI) which reflects the preparation of a response."
+  },
+  {
+    "construct": "satiety",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of completed trials and the amount of consumed reward since the beginning of the session provided proxies for fatigue and satiety, respectively."
+  },
+  {
+    "construct": "fatigue",
+    "normalized_construct": null,
+    "measured_by": "reaction-time auditory discrimination task",
+    "population": "male Long-Evans rats",
+    "setting": "free reaction time auditory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of completed trials and the amount of consumed reward since the beginning of the session provided proxies for fatigue and satiety, respectively."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Policy impact on societal status and American identity",
+    "normalized_construct": null,
+    "measured_by": "Self-report rating scale",
+    "population": "U.S. citizens",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After informed consent, participants rated how much (1=Not at all, 7=Very much) different policies would impact societal status and American identity. Participants viewed a list of policies (e.g., increasing immigration; see Table 1) and were asked a) \"How much would implementing these changes to the following policy issues influence people's levels of status, resources, or prestige in society?\" and b) \"How much would implementing these changes to the following policy issues influence who fits in American culture and identity, or who is seen as American?\""
+  },
+  {
+    "construct": "Expected policy support",
+    "normalized_construct": null,
+    "measured_by": "Self-report rating scale",
+    "population": "U.S. citizens",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then indicated their best guesses of the degree to which several U.S. racial groups (White Americans, Black Americans, Hispanic Americans, Asian Americans) support those policies (1=Strongly oppose, 7=Strongly in favor)."
+  },
+  {
+    "construct": "Perceived policy impact on groups",
+    "normalized_construct": null,
+    "measured_by": "Self-report rating scale",
+    "population": "U.S. citizens",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, participants in Study 2b indicated their perceptions of how much groups are affected by these policies (1=Not at all, 7=A lot)."
+  },
+  {
+    "construct": "Expected interracial coalitions",
+    "normalized_construct": null,
+    "measured_by": "Coalition sorting task",
+    "population": "U.S. citizens",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 2b, participants also completed a sorting task to assess the extent to which they expected coalitions to form among different racial groups. Participants were asked to imagine that the political issues were under debate and coalitions were being formed to advocate for a position [in favor, opposed, would not advocate for a position (neutral)]. Participants sorted racial groups into as many or few coalitions as desired (e.g., all groups could be placed in the \"in favor\" group)."
+  },
+  {
+    "construct": "Personal policy support",
+    "normalized_construct": null,
+    "measured_by": "Self-report rating scale",
+    "population": "U.S. citizens",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test for actual racial group differences in policy support, all participants were asked about their personal support (1=Strongly oppose, 7=Strongly in favor) of the same policies."
+  },
+  {
+    "construct": "Perceived status and Americanness of novel group",
+    "normalized_construct": null,
+    "measured_by": "Manipulation check items",
+    "population": "White U.S. citizens",
+    "setting": "university sample",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants answered two manipulation checks: the first used forced-choice items in which participants indicated whether Gestavians are more culturally similar to Americans or foreigners and whether Gestavians have relatively high-or low-social status. The second check included two items in which participants rated (1=Not at all, 7=Very much) how much Gestavians a) fit into American culture and b) have resources, status, and prestige in society."
+  },
+  {
+    "construct": "Expected policy support for novel group",
+    "normalized_construct": null,
+    "measured_by": "Self-report rating scale",
+    "population": "White U.S. citizens",
+    "setting": "university sample",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then reported their expectations of Gestavians' policy support (1=Strongly Oppose, 7=Strongly Support) for five status-related issues (e.g., welfare, the federal minimum wage) and four American identity-related issues (e.g., establishing English as the official U.S. language, increasing immigration). The status policies formed a reliable index (α=.76), but the American-identity policies did not (α=.43), so, as was preregistered, we examined the Americanidentity policy items separately."
+  },
+  {
+    "construct": "Expected interracial coalitions for novel group",
+    "normalized_construct": null,
+    "measured_by": "Coalition coalescence variables",
+    "population": "White U.S. citizens",
+    "setting": "university sample",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similar to Study 2b, participants also reported the extent to which they expected coalitions to form among racial groups (Asian Americans, Black Americans, Hispanic Americans, White Americans, Gestavians) surrounding four policies (i.e., welfare, low-income housing, establishing English as the official language, immigration). We created variables indicating whether or not (1=Yes, 0=No) Gestavians were expected to coalesce a) with Hispanic and Black Americans for status-related policies as well as b) with Hispanic and Asian Americans for American-identity related policies."
+  },
+  {
+    "construct": "Strategic political decision-making",
+    "normalized_construct": null,
+    "measured_by": "Voting method selection task",
+    "population": "White U.S. citizens",
+    "setting": "university sample",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to select one to determine the initiative's success. Critically, one voting type allegedly increased the political influence of Black Americans (coded as 1) and the other increased Asian American influence (coded as 0; the community benefited by a given voting type was counterbalanced across participants)."
+  },
+  {
+    "construct": "Time and effort allocation for voter turnout",
+    "normalized_construct": null,
+    "measured_by": "Self-report rating scale",
+    "population": "White U.S. citizens",
+    "setting": "university sample",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants reported how much time and effort (1=None at all, 7=All of their time) should be devoted to each community to increase turnout, separately."
+  }
+]

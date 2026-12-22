@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "foraging heuristics",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": "894 Finnish mushroom foragers",
+    "setting": "online survey",
+    "statistic": "77% of foragers report that they often use rules of thumb when foraging",
+    "reliability": null,
+    "justification": "Heuristics I often make use of rules of thumb when I forage."
+  },
+  {
+    "construct": "hunch of expected mushrooms",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": "894 Finnish mushroom foragers",
+    "setting": "online survey",
+    "statistic": "90% of respondents report that they have a \"strong hunch\" of the mushrooms they will find prior to going on a foraging trip",
+    "reliability": null,
+    "justification": "Hunch When I go mushroom foraging, I have a strong hunch of which mushrooms I expect to find."
+  },
+  {
+    "construct": "anticipation of mushrooms in terrain",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": "894 Finnish mushroom foragers",
+    "setting": "online survey",
+    "statistic": "76% report that they can anticipate what mushrooms grow in a patch based on a quick glance",
+    "reliability": null,
+    "justification": "Glance With a quick glance of a given terrain, I know which mushrooms could grow in the area."
+  },
+  {
+    "construct": "foraging experience",
+    "normalized_construct": null,
+    "measured_by": "online survey",
+    "population": "894 Finnish mushroom foragers",
+    "setting": "online survey",
+    "statistic": "mean experience of 25 years of foraging",
+    "reliability": null,
+    "justification": "Experience I consider myself an experienced mushroom forager."
+  },
+  {
+    "construct": "search task responses",
+    "normalized_construct": null,
+    "measured_by": "online survey search task",
+    "population": "894 Finnish mushroom foragers",
+    "setting": "online survey",
+    "statistic": "adjusted R 2 = 0.075",
+    "reliability": null,
+    "justification": "Foragers were asked the question \"What mushroom species would you search for in the terrain in this picture?\", with an open response field."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "perceived freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "free-sliding visual analogue scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following each block, participants provided a rating of their perceived level of freedom for the left and right rooms on a free-sliding visual analogue scale with 'Not free' (0) at one end and 'Very free' at the other (10) (Filevich et al., 2013)."
+  },
+  {
+    "construct": "preference for choice",
+    "normalized_construct": null,
+    "measured_by": "two-step decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this, we designed two two-step decision studies in a virtual environment, where participants freely navigated through two consecutive rooms to find rewards."
+  }
+]

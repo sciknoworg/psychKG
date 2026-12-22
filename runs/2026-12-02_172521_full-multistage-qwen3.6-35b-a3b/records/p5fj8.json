@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "moral foundations",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundations Questionnaire",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "The 32-item MFQ (Graham et al., 2009) was administered to examine participants' endorsement of each of established moral foundations (care, fairness, authority, loyalty, and purity)."
+  },
+  {
+    "construct": "political orientation",
+    "normalized_construct": null,
+    "measured_by": "Demographic questionnaire",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants provided personal information about their sex, age, level of education (pre-/post-degree), party vote at the last general election, planned vote in the EU referendum, and their general political views (measured using an 11-point scale anchored from -5 to +5; negative scores = liberal, positive scores = conservative)."
+  },
+  {
+    "construct": "voting behavior",
+    "normalized_construct": null,
+    "measured_by": "Demographic questionnaire",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants provided personal information about their sex, age, level of education (pre-/post-degree), party vote at the last general election, planned vote in the EU referendum, and their general political views (measured using an 11-point scale anchored from -5 to +5; negative scores = liberal, positive scores = conservative)."
+  },
+  {
+    "construct": "social change insecurities",
+    "normalized_construct": null,
+    "measured_by": "OIS",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the concurrent validity of the revised MFQ (the 'MFQ-r'), the three factors were correlated against each other, as well as against the age and political orientation demographic variables, and the 'social change' and 'systemic inequality' OIS factors (Table 3)."
+  },
+  {
+    "construct": "systemic inequality insecurities",
+    "normalized_construct": null,
+    "measured_by": "OIS",
+    "population": "British voters",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the concurrent validity of the revised MFQ (the 'MFQ-r'), the three factors were correlated against each other, as well as against the age and political orientation demographic variables, and the 'social change' and 'systemic inequality' OIS factors (Table 3)."
+  },
+  {
+    "construct": "fear of COVID-19",
+    "normalized_construct": null,
+    "measured_by": "fear of COVID-19 scale",
+    "population": "UK residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As part of the broader project, we also asked participants to complete a measure pertaining to their levels of fear of COVID-19, and to respond to some scenarios about the flouting of governmental public health advice."
+  }
+]

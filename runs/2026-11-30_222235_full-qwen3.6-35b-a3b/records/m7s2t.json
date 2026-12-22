@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Executive functions",
+    "normalized_construct": null,
+    "measured_by": "Wisconsin Card Sorting Test (WCST)",
+    "population": "adults aged 20 to 60 with depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this randomized controlled experiment, the effects of exergames on executive functions are measured by using a classical experimental task: the Wisconsin Card Sorting Test (WCST) [24][25][26], which consists of classifying a card following changing rules according to three different criteria: matching the color, the shape, or the number of symbols."
+  },
+  {
+    "construct": "Severity of depression",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-Second Edition (BDI-II)",
+    "population": "adults aged 20 to 60 with depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will use the Beck Depression Inventory-Second Edition [84] to measure the severity of depression. It consists of twenty-one items."
+  },
+  {
+    "construct": "Expectations, motivation, and engagement",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert-type scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants will report their expectations before and after evaluation using a 5-point Likert-type scale (1 = the results will be much worse, 3 = there will not be any change, 5 = the results will be much better). Moreover, they will provide information about their motivation and engagement during training using a similar 5point Likert-type scale (1 = not motivated to 5 = extremely motivated; 1 = not engaged to 5 = extremely immersed)."
+  }
+]

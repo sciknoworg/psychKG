@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "shooting success rate",
+    "normalized_construct": null,
+    "measured_by": "jump shot task with LED cues",
+    "population": "ten skilled basketball players",
+    "setting": "laboratory experiment",
+    "statistic": "F 8,81 = 1.85, p = 0.08, η 2 = 0.15",
+    "reliability": null,
+    "justification": "To statistically examine these changes in success rates, we performed a one-way ANOVA for the nine conditions and found that shooting trials did not show a main effect (F 8,81 = 1.85, p = 0.08, η 2 = 0.15)."
+  },
+  {
+    "construct": "passing success rate",
+    "normalized_construct": null,
+    "measured_by": "jump shot task with LED cues",
+    "population": "ten skilled basketball players",
+    "setting": "laboratory experiment",
+    "statistic": "F 8,81 = 32.50, p < 0.001, η 2 = 0.76",
+    "reliability": null,
+    "justification": "On the other hand, pass trials did show a main effect (F 8,81 = 32.50, p < 0.001, η 2 = 0.76)."
+  },
+  {
+    "construct": "hang time",
+    "normalized_construct": null,
+    "measured_by": "force plate",
+    "population": "ten skilled basketball players",
+    "setting": "preliminary experiment",
+    "statistic": "520 ms",
+    "reliability": null,
+    "justification": "When the participants were instructed to jump as they would when making a jump shot after dribbling, which was done in the actual experiments, the mean hang time for all participants was 520 ms."
+  },
+  {
+    "construct": "elbow joint angle",
+    "normalized_construct": null,
+    "measured_by": "high-speed camera and 2D DLT method",
+    "population": "one participant",
+    "setting": "verification experiment",
+    "statistic": "77.9 ± 18.7 vs. 55.1 ± 3.2 deg, p < 0.05, d = 1.7",
+    "reliability": null,
+    "justification": "Paired t tests were performed for each temporal point to examine significant differences, and a significant difference was noted between the angles at point C (77.9 ± 18.7 vs. 55.1 ± 3.2 deg, p < 0.05, d = 1.7) and point D (138.7 ± 4.8 vs. 146.8 ± 6.1 deg, p < 0.05, d = 1.48)."
+  }
+]

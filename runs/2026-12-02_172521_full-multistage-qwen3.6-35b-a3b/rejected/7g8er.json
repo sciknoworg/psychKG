@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.2
+    },
+    "record": {
+      "construct": "mushroom identification",
+      "normalized_construct": null,
+      "measured_by": "open questions",
+      "population": "894 Finnish or Finnish-speaking mushroom foragers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Mushroom foraging heuristics were surveyed by asking the following open questions: 2. What rules of thumb do you use pertaining to the identification of edible or poisonous mushrooms?"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.5
+    },
+    "record": {
+      "construct": "search strategies",
+      "normalized_construct": null,
+      "measured_by": "open questions",
+      "population": "894 Finnish or Finnish-speaking mushroom foragers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Mushroom foraging heuristics were surveyed by asking the following open questions: 3. What rules of thumb do you use pertaining to identifying good foraging patches or finding mushrooms?"
+    }
+  }
+]

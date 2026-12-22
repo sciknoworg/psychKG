@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "temporal decision-making",
+    "normalized_construct": null,
+    "measured_by": "temporal decision-making task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the current study, we designed a temporal decision-making task where participants could adjust the sensitivity parameter (i.e., risk-return trade-off) of the gain function, in order to testify whether people could optimize the responses for asymmetric gain configuration by adjusting the sensitivity parameter."
+  },
+  {
+    "construct": "individual optimality",
+    "normalized_construct": null,
+    "measured_by": "Relative Optimality (RO)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To analyze the individual optimality, we adopted the Relative Optimality (RO) [6] , October 7, 2020 10/24 that is, the observed mean point p obs divided by the corresponding optimal point p opt : RO = p obs p opt(9)"
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "timing difference (Δt = t obs − t opt)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we focused on the relationship between the mean observed timing response t obs and the optimal timing response t opt ( = t obs − t opt ). Focusing October 7, 2020 12/24 on their relative values, the timing strategy was considered as risk-seeking if t obs > t opt in the risk-after condition and if t obs < t opt in the risk-before condition, and conversely for a risk-aversive strategy."
+  },
+  {
+    "construct": "timing variance",
+    "normalized_construct": null,
+    "measured_by": "Bayesian decision-making model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The timing variance of each participant was estimated using the dataset excluding the first 10 trials to avoid the effect of warming-up. We used the data in Block 5 where the response variance was limited within 20 degrees to estimate the motor variance."
+  }
+]

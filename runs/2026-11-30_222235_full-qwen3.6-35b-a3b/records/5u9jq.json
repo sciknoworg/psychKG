@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "reliance on model-free and model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "sequential decision-making task",
+    "population": "97 adolescents (12-17 years) and 104 adults (18-25 years)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a sequential decision-making task (adapted from Kool, Cushman, and Gershman (2016)) to determine reliance on model-free and model-based decision making in a sample of 97 adolescents (12-17 years) and 104 adults (18-25 years; see Figure 1 for age distribution)."
+  },
+  {
+    "construct": "reliance on model-based decision making",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Bayesian version of an established reinforcement-learning model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To analyze how reliance on model-based decision making differed between experimental conditions and across development, we used a hierarchical Bayesian version of an established reinforcement-learning model (Daw et al., 2011;Kool et al., 2016)."
+  }
+]

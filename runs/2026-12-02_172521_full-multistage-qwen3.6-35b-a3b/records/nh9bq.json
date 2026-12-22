@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Identical Picture test",
+    "population": "children, adolescents, younger adults, and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To compare basic psychometric profiles across our data sets and to previous work, we measured the participants' processing speed and verbal knowledge using the Identical Picture and Spot-a-Word test ."
+  },
+  {
+    "construct": "verbal knowledge",
+    "normalized_construct": null,
+    "measured_by": "Spot-a-Word test",
+    "population": "children, adolescents, younger adults, and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across both experiments, participants completed the Identical Picture test measuring processing speed and the Spot-a-Word test measuring verbal knowledge ."
+  },
+  {
+    "construct": "learning behavior",
+    "normalized_construct": null,
+    "measured_by": "helicopter task",
+    "population": "children, adolescents, younger adults, and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the experimental task, participants were instructed to maximize the collection of coins in bags dropped off by an invisible helicopter ( Fig. 2a; . Participants tried to catch the dropped bags by placing a virtual bucket at the next expected bag location."
+  },
+  {
+    "construct": "perseveration",
+    "normalized_construct": null,
+    "measured_by": "helicopter task",
+    "population": "children, adolescents, younger adults, and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line with this prediction, all four age groups showed perseveration in the task, that is, they repeated the same prediction across two or more consecutive trials (Fig. 3c)."
+  },
+  {
+    "construct": "anchoring bias",
+    "normalized_construct": null,
+    "measured_by": "helicopter task",
+    "population": "children, adolescents, younger adults, and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with our sampling account, age-related performance differences in the anchoring condition were driven by anchoring biases. The anchoring bias was significantly different between the age groups ( Fig. 5c; H = 27.356, p < 0.001)."
+  },
+  {
+    "construct": "estimation errors",
+    "normalized_construct": null,
+    "measured_by": "helicopter task",
+    "population": "children, adolescents, younger adults, and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine task performance, we compared the estimation errors across age groups, which reflect the absolute difference between the true but unknown location of the helicopter and the participants' prediction of the next outcome ( Fig. 3a)."
+  },
+  {
+    "construct": "prediction errors",
+    "normalized_construct": null,
+    "measured_by": "helicopter task",
+    "population": "children, adolescents, younger adults, and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After that, a red line indicated the prediction error, defined as the distance between the actual and predicted location of the bag (Prediction Error)."
+  },
+  {
+    "construct": "learning rates",
+    "normalized_construct": null,
+    "measured_by": "helicopter task",
+    "population": "children, adolescents, younger adults, and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "An analysis of the average learning rates showed that, on average, children and older adults updated their predictions to a lesser degree compared to the other two age groups ( Fig. 3b and Average learning-rate analysis)."
+  }
+]

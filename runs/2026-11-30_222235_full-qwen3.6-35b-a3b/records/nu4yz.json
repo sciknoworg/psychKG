@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "personality facets",
+    "normalized_construct": null,
+    "measured_by": "single statements rating scale",
+    "population": "undergraduate students from the United States and China",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We selected 100 items based on item extremities from the Comprehensive Personality Scale (CPS; Wang, 2013) that measure five facets underlying the Big Five dimensions (Costa & McCrae, 1992)."
+  },
+  {
+    "construct": "personality facets",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice (2AFC) pairs",
+    "population": "undergraduate students from the United States and China",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the section with single statements, participants also receive a section with 2AFC pairs. For this section, participants were presented with 100 forced-choice pairs, each consisting of two personality statements, and they were asked to choose the statement from each pair that they considered a better description of themselves."
+  }
+]

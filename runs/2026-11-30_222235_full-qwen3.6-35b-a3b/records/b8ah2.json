@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "internal decisional evidence",
+    "normalized_construct": null,
+    "measured_by": "fine-scale orientation categorization task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we empirically test how a particular stimulus feature -orientation -is transformed into internal decision evidence, and further test whether this transformation holds for similar decisions with highly different task demands. Experiment 1 demonstrated that in a highcontrast fine-discrimination task (Figure 2A), orientation is linearly transformed into internal evidence such that stimulus sensitivity is proportionate to the magnitude of the stimulus' tilt away from the decision boundary."
+  },
+  {
+    "construct": "internal decisional evidence",
+    "normalized_construct": null,
+    "measured_by": "coarse-scale orientation categorization task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 1 demonstrated that in a highcontrast fine-discrimination task (Figure 2A), orientation is linearly transformed into internal evidence such that stimulus sensitivity is proportionate to the magnitude of the stimulus' tilt away from the decision boundary. However, Experiment 2 showed that a low-contrast coarsediscrimination task ( Figure 2B) produces a very different relationship with orientation having little influence on the internal evidence."
+  },
+  {
+    "construct": "internal evidence",
+    "normalized_construct": null,
+    "measured_by": "artificial neural network (ANN) models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then analyzed the models' output layer activation in response to the Gabor stimuli for each orientation category and for each tilt magnitude condition (Shekhar & Rahnev, 2024). These activation distributions represent the internal evidence for each stimulus category (clockwise and counterclockwise) and provide a way to evaluate how the internal evidence of the ANN is affected by increasing the magnitude of tilt."
+  },
+  {
+    "construct": "discriminability",
+    "normalized_construct": null,
+    "measured_by": "artificial neural network (ANN) models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then quantified the discriminability of the two stimulus categories as the distance between the means of the internal evidence distributions, and we quantified their noisiness as the standard deviation of the two evidence distributions."
+  }
+]

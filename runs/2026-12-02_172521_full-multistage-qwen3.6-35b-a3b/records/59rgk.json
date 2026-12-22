@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "personality type",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a personality model, we employed the widely used Myers-Briggs-Type-Indicator (MBTI) that divides the general population based on four dichotomous dimensions into 16 mutually exclusive subpopulations with distinct personalities and distinct expected preferences and behaviors under various circumstances [12]."
+  },
+  {
+    "construct": "Thinking",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The third dimension, \"Thinking\" (T) versus \"Feeling\" (F), is about judging based on objective, logical judgments versus intra-or interpersonal values."
+  },
+  {
+    "construct": "Feeling",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The third dimension, \"Thinking\" (T) versus \"Feeling\" (F), is about judging based on objective, logical judgments versus intra-or interpersonal values."
+  },
+  {
+    "construct": "Introversion",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first dimension is \"Introversion\" (I) versus \"Extroversion\" (E) describes how different personalities relate to other people and the inner versus the outer world."
+  },
+  {
+    "construct": "Extroversion",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first dimension is \"Introversion\" (I) versus \"Extroversion\" (E) describes how different personalities relate to other people and the inner versus the outer world."
+  },
+  {
+    "construct": "Intuition",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The \"Intuition\" (N) versus \"Sensing\" dichotomy constitutes the second dimension that focuses on preferring abstract over concrete information."
+  },
+  {
+    "construct": "Sensing",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The \"Intuition\" (N) versus \"Sensing\" dichotomy constitutes the second dimension that focuses on preferring abstract over concrete information."
+  },
+  {
+    "construct": "Perceiving",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "\"Perceiving\" (P) versus \"Judging\" (J) is the last dimension that is about spontaneous adaptation versus adherence to plans."
+  },
+  {
+    "construct": "Judging",
+    "normalized_construct": null,
+    "measured_by": "Myers-Briggs Type Indicator",
+    "population": "bots",
+    "setting": "web-based simulation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "\"Perceiving\" (P) versus \"Judging\" (J) is the last dimension that is about spontaneous adaptation versus adherence to plans."
+  }
+]

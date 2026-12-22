@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.6
+    },
+    "record": {
+      "construct": "self-serving bias",
+      "normalized_construct": null,
+      "measured_by": "self-serving bias task",
+      "population": "Amazon Mechanical Turk workers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Self-serving bias was assessed using a 2 (achievement: success vs. failure) by 2 (attribution: internal vs. external) within-subjects design. To assess self-serving bias, we adapted a well-established paradigm (Sedikides et al., 1998) . Two of the statements related to internal factors (i.e., \"My skills\" and \"The effort I put into answering the questions\") and two related to external factors (i.e., \"The selection of anagrams\" and \"(Bad) luck\")."
+    }
+  }
+]

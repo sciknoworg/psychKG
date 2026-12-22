@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "selection bias",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "undergraduate and graduate students",
+    "setting": "computer-based behavioral experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Selection bias was calculated as the difference between the target mean and the selection relative to position of the non-target."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "undergraduate and graduate students",
+    "setting": "computer-based behavioral experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reaction time was recorded at the first mouse movement detected after stimulus offset."
+  },
+  {
+    "construct": "movement time",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "undergraduate and graduate students",
+    "setting": "computer-based behavioral experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The spatial location of a selection, the time between stimulus offset and movement onset, as well as total movement time were recorded for every completed trial across all participants."
+  },
+  {
+    "construct": "maximum movement velocity",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "undergraduate and graduate students",
+    "setting": "computer-based behavioral experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By recording mouse cursor positions, sampled at the screen refresh rate of 60 Hz across the duration of a trial, and button presses along with RT and MT, we computed the maximum and average velocity of the mouse cursor movements during selections on each trial."
+  },
+  {
+    "construct": "average movement velocity",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "undergraduate and graduate students",
+    "setting": "computer-based behavioral experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "By recording mouse cursor positions, sampled at the screen refresh rate of 60 Hz across the duration of a trial, and button presses along with RT and MT, we computed the maximum and average velocity of the mouse cursor movements during selections on each trial."
+  },
+  {
+    "construct": "selection variability",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "undergraduate and graduate students",
+    "setting": "computer-based behavioral experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As part of a series of exploratory analyses on other metrics of selection behavior, we also obtained data on the following outcome variables: selection variability, reaction time (RT), movement time (MT), peak (i.e., maximum) mouse cursor velocity (maxV), and average mouse cursor velocity (avgV)."
+  }
+]

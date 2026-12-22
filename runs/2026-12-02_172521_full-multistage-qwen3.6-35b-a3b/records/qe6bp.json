@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "social norms",
+    "normalized_construct": null,
+    "measured_by": "2-player iterated decision-making task",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We evaluated the predictions of the model against participant interactions in a 2-player iterated decision-making task."
+  },
+  {
+    "construct": "norm formation",
+    "normalized_construct": null,
+    "measured_by": "2-player iterated decision-making task",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants developed norms over the course of their interactions across all 3 conditions. The task is designed in such a way that better performance, in the form of a lower cost incurred, requires a coherent strategy on the part of the two players; thus, the cost paid by participants in a pair is a key behavioral indicator of effective norm formation."
+  },
+  {
+    "construct": "cooperative decision-making",
+    "normalized_construct": null,
+    "measured_by": "2-player iterated decision-making task",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a 2-player iterated cooperative decisionmaking task (Figure 1)."
+  }
+]

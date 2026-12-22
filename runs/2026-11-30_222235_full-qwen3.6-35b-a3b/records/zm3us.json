@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "intertemporal choice behavior",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The intertemporal choice task (Figurec) was adapted from the replication study of Amasino et al. (2019). The participants made repeated choices between two options on the top and the bottom of the screen by pressing the up-and down arrow keys on the keyboard."
+  },
+  {
+    "construct": "discounting parameter k",
+    "normalized_construct": null,
+    "measured_by": "hyperbolic discounting model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In line of the replication efforts for the choice task and for manipulation checks, we fitted a participant-specific discounting parameter k based on the participants choice behavior in a hyperbolic discounting model, using maximum likelihood estimation."
+  },
+  {
+    "construct": "eye-tracking data quality",
+    "normalized_construct": null,
+    "measured_by": "fixation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The quality of the eye-tracking data and influence factors on data quality were measured in the fixation task (Figureb) (Semmelmann & Weigelt, 2018;Yang & Krajbich, 2020)."
+  },
+  {
+    "construct": "eye-tracking indices",
+    "normalized_construct": null,
+    "measured_by": "Webgazer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Gaze distribution and gaze movements were described by three indices that are adapted from Amasino et al. (2019): The Option Index, Attribute Index, and Payne Index."
+  }
+]

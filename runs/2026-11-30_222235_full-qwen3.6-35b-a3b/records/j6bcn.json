@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "adoption of the intentional stance",
+    "normalized_construct": null,
+    "measured_by": "Instance Test (IST)",
+    "population": "121 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "this test is a tool used in HRI to assess the adoption of the intentional stance (i.e., attributing intentionality) towards a humanoid robot."
+  },
+  {
+    "construct": "perception of the robot as a possible moral agent",
+    "normalized_construct": null,
+    "measured_by": "Moral Character Questionnaire (MCQ)",
+    "population": "121 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this context, we asked participants to rate the iCub on the MCQ scales to explore their perception of the robot as a possible moral agent."
+  },
+  {
+    "construct": "moral foundations",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundation Questionnaire (MFQ)",
+    "population": "121 participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "this questionnaire investigates both the relevance of and the judgments about the five morally relevant dimensions: Harm, Fairness, Ingroup, Authority, and Purity."
+  }
+]

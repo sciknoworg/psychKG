@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scales of Intelligence, 2 nd edition",
+    "population": "children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All children included in the dataset had normal or corrected-to-normal acuity, as measured by a Snellen acuity chart, and no evidence of intellectual disability (verbal IQ > 70 and performance IQ > 70 on the Wechsler Abbreviated Scales of Intelligence, 2 nd edition [WASI-II 39 ])."
+  },
+  {
+    "construct": "autism symptoms",
+    "normalized_construct": null,
+    "measured_by": "Social Communication Questionnaire",
+    "population": "typically developing children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All typically developing children included in the dataset scored below the cut-off for autism (<15) on the Social Communication Questionnaire (SCQ 40 ) completed by parents."
+  },
+  {
+    "construct": "reading ability",
+    "normalized_construct": null,
+    "measured_by": "Test of Word Reading Efficiency - 2 nd Edition",
+    "population": "all participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As we expected a relationship between dyslexia and perceptual decision-making 42 , we measured reading ability with the Test of Word Reading Efficiency - 2 nd Edition (TOWRE-2 43 ) and measured spelling ability using the Wechsler Individual Achievement Test (WIAT-III 44 ) in all participants (see Table 1 for standard scores)."
+  },
+  {
+    "construct": "spelling ability",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Individual Achievement Test",
+    "population": "all participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As we expected a relationship between dyslexia and perceptual decision-making 42 , we measured reading ability with the Test of Word Reading Efficiency - 2 nd Edition (TOWRE-2 43 ) and measured spelling ability using the Wechsler Individual Achievement Test (WIAT-III 44 ) in all participants (see Table 1 for standard scores)."
+  },
+  {
+    "construct": "ADHD symptoms",
+    "normalized_construct": null,
+    "measured_by": "Swanson, Nolan and Pelham-IV Questionnaire",
+    "population": "children",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As decision-making parameters have also been shown to diverge in children with inattentive and hyperactive symptoms 20,45 , we also collected parent-report ratings on 9 items assessing children's inattention and 9 items assessing hyperactivity/impulsivity, from the DSM-IV 46 criteria for ADHD as used in the Swanson, Nolan and Pelham-IV Questionnaire (SNAP-IV 47 ; https://www.amerihealth.com/pdfs/providers/resources/worksheets/prevhealth_swan.pdf)."
+  }
+]

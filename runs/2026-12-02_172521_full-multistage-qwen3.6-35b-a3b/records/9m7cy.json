@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Experientiality",
+    "normalized_construct": null,
+    "measured_by": "Pacini and Epstein's experientiality scale",
+    "population": "participants with hiring experience (N = 308)",
+    "setting": null,
+    "statistic": "r = -.02",
+    "reliability": "α = .83",
+    "justification": "We measured the preference for making judgments based on feelings with Pacini and Epstein's (1999) 20-item experientiality scale, which showed good reliability (α = .83)."
+  },
+  {
+    "construct": "Predictor validity beliefs",
+    "normalized_construct": null,
+    "measured_by": "percentage weight assignment task",
+    "population": "participants with hiring experience (N = 308)",
+    "setting": null,
+    "statistic": "r = .31",
+    "reliability": null,
+    "justification": "Participants indicated how important they believed the predictors were by assigning percentage weights (e.g., 70% cognitive ability, 20% conscientiousness, 10% interview)."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource",
+    "population": "participants with hiring experience (N = 308)",
+    "setting": null,
+    "statistic": "r = -.22",
+    "reliability": "α = .75",
+    "justification": "We measured cognitive ability using the International Cognitive Ability Resource (Condon & Revelle, 2014) 11-item matrix reasoning (α = .64) and 9-item letter and number series test (α = .77)."
+  }
+]

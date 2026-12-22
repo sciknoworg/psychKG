@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.8
+    },
+    "record": {
+      "construct": "Need for Cognition",
+      "normalized_construct": null,
+      "measured_by": "Need for Cognition (NFC) scale",
+      "population": null,
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "We used the German short version of the Need for Cognition (NFC) scale (Bless et al., 1994), comprising of sixteen items (e.g., I consider finding new solutions to problems a fun activity), to assess NFC. The items were rated on a seven-point scale, anchored at 1 = strong disagreement and 7 = strong agreement. We calculated a sum score (Table 1)."
+    }
+  }
+]

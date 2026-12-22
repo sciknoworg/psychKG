@@ -1,0 +1,10 @@
+# Core pipeline
+pydantic>=2.8
+pyyaml>=6.0
+python-dotenv>=1.0
+lxml>=5.0
+rapidfuzz>=3.0
+tqdm>=4.66
+instructor>=1.18,<2     # structured output
+openai>=2.0             # client for all OpenAI-compatible backends
+

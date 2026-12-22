@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "paired comparison task",
+    "population": "participants",
+    "setting": "laboratory",
+    "statistic": "mean accuracy of 0.76 in the linear and 0.68 in the nonlinear environment",
+    "reliability": null,
+    "justification": "Participants performed substantially better than chance already in the first block, achieving a mean accuracy of 0.76 in the linear and 0.68 in the nonlinear environment."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "paired comparison task",
+    "population": "participants",
+    "setting": "laboratory",
+    "statistic": "from 4.61 to 2.85 seconds, M diff = 1.76, Z = 1225, p ≤ .0001",
+    "reliability": null,
+    "justification": "The time to make a choice in both environments almost halved by the last block in the training phase, from 4.61 to 2.85 seconds, M diff = 1.76, Z = 1225, p ≤ .0001."
+  },
+  {
+    "construct": "decision strategy use",
+    "normalized_construct": null,
+    "measured_by": "cue-abstraction model (CAM_u)",
+    "population": "participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used cognitive modeling to investigate which decision strategies participants relied on in the linear and nonlinear environments."
+  },
+  {
+    "construct": "decision strategy use",
+    "normalized_construct": null,
+    "measured_by": "generalized context model (GCM)",
+    "population": "participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used cognitive modeling to investigate which decision strategies participants relied on in the linear and nonlinear environments."
+  }
+]

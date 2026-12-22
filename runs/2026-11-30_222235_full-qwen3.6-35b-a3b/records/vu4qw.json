@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiologic Studies Depression Scale",
+    "population": "undergraduate emerging adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "alpha = .90",
+    "justification": "The Center for Epidemiologic Studies Depression Scale (Radloff, 1977) includes 20 items on the frequency of various symptoms of depression (e.g., ''I was bothered by things that don't usually bother me.\") with ratings of 1-4 (rarely -most of the time) (alpha = .90)."
+  },
+  {
+    "construct": "satisfaction with life",
+    "normalized_construct": null,
+    "measured_by": "Satisfaction With Life Scale",
+    "population": "undergraduate emerging adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "alpha = .87",
+    "justification": "The Satisfaction With Life Scale (SWLS; Diener, Emmons, Larsen, & Griffin, 1985) contained 5 items (e.g., ''in most ways, my life is close to ideal\") rated from 1 to 7 (strongly disagree -strongly agree) (alpha = .87)."
+  },
+  {
+    "construct": "physical symptoms",
+    "normalized_construct": null,
+    "measured_by": "Pennebaker Inventory of Limbic Languidness",
+    "population": "undergraduate emerging adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Pennebaker Inventory of Limbic Languidness (PILL: Pennebaker, 1982) includes 54 physical symptoms (e.g., insomnia, dizziness), which are rated on a 5-point scale assessing the frequency with each symptom is experienced (never -more than once a week)."
+  },
+  {
+    "construct": "five personality traits",
+    "normalized_construct": null,
+    "measured_by": "60-item NEO",
+    "population": "late-midlife adults",
+    "setting": "self-report measures",
+    "statistic": null,
+    "reliability": "agreeableness, alpha = .72; conscientiousness, alpha = .85; extraversion, alpha = .76; neuroticism, alpha = .86; and openness to experience, alpha = .76",
+    "justification": "The 60-item NEO (McCrae & Costa, 2004) was used to assess the five personality traits, each item rated on a 5-point scale (agreeableness, alpha = .72; conscientiousness, alpha = .85; extraversion, alpha = .76; neuroticism, alpha = .86; and openness to experience, alpha = .76.)."
+  },
+  {
+    "construct": "five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory",
+    "population": "college students",
+    "setting": "self-report measures",
+    "statistic": null,
+    "reliability": "extraversion, alpha = .76; neuroticism, alpha = .86; openness, alpha = .76; agreeableness, alpha = .72; and conscientiousness, alpha = .85",
+    "justification": "The 44-item Big Five Inventory (John & Srivastava, 1999) was used to assess the five personality traits of extraversion (alpha = .76), neuroticism (alpha = .86), openness (alpha = .76), agreeableness (alpha = .72), and conscientiousness (alpha = .85)."
+  },
+  {
+    "construct": "growth",
+    "normalized_construct": null,
+    "measured_by": "Growth coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs, range from .73 -.77 across datasets",
+    "justification": "Growth was rated on a four-point scale, and was broadly defined as any kind of positive change, development, new insight or lesson, etc. that enhances the person in some way. A rating of one was given if the narrative displayed no evidence whatsoever of growth."
+  },
+  {
+    "construct": "exploratory processing",
+    "normalized_construct": null,
+    "measured_by": "Exploratory processing coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .71 -.81 across datasets",
+    "justification": "Exploratory processing was rated on a four-point scale, with 1 being minimally exploratory and four being highly exploratory, as evidenced by the narrative being exploratory in both style and content, with several indicators of exploration present and exploratory processing being a central theme of the narrative (ICCs range from .71 -.81 across datasets)."
+  },
+  {
+    "construct": "meaning-making",
+    "normalized_construct": null,
+    "measured_by": "Meaning-making coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .73 -1.00 across datasets",
+    "justification": "Meaning is defined as the degree to which the participant narrates selfknowledge derived from reflecting on the past experience (e.g., learning lessons, gaining insights), which directs behavior, or changes thoughts or understanding of self, other, or one's worldview (McLean & Pratt, 2006). Narratives was coded on a four-point scale."
+  },
+  {
+    "construct": "self-event connections",
+    "normalized_construct": null,
+    "measured_by": "Self-event connections coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "percent agreement ranged from 76% -82% across datasets",
+    "justification": "Each narrative was coded for the presence of absence of four types of self-event connections (see Pasupathi et al., 2007). Explain/illustrate was defined as connection that illustrates an existing trait or quality of self. Discount was defined as a connection that defines the self by what he or she normally does, in reference to something atypical."
+  },
+  {
+    "construct": "elaboration of facts and interpretations",
+    "normalized_construct": null,
+    "measured_by": "Elaboration of Facts and Interpretations coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .73 -.80 across datasets",
+    "justification": "Narratives were coded on a 0 (complete absence of fact/interpretation) to three (rich factual detail that transports the reader to the event/rich detail about motivations, intentions, and internal states that offer insight into the narrator's mind) scale for facts and interpretations (ICCs range from .73 -.80 across datasets) (adapted from Pasupathi & Hoyt, 2009)."
+  },
+  {
+    "construct": "coherence",
+    "normalized_construct": null,
+    "measured_by": "Coherence coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .80 -.95 across datasets",
+    "justification": "The coherence of the narratives was evaluated with a coding scheme developed by Reese et al. (2012). This scheme allows identification of three dimensions of coherence on a scale of zero (complete absence of the dimension) to three (fully coherent use of the dimension). The dimensions are: context which places the event in time and location; chronology, the degree to which the narrative is temporally organized; and theme, which assesses the clarity of topic in the narrative (ICCs range from .80 -.95 across datasets)."
+  },
+  {
+    "construct": "affective tone",
+    "normalized_construct": null,
+    "measured_by": "Affective tone coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .71 -.91 across datasets",
+    "justification": "Affective tone captures the overall emotional tone of narratives 2 . This coding system relies upon a five-point ranging from one (very negative or pessimistic) to five (very positive or optimistic). A score of three indicates a neutral emotional tone. Coders were instructed to consider the entire narrative when formulating their codes."
+  },
+  {
+    "construct": "ending valence",
+    "normalized_construct": null,
+    "measured_by": "Ending Valence coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from = .86 -.90 across datasets",
+    "justification": "Adapted from coding for positive resolution (Pals, 2006), the valence of the ending of the narrative was coded using a five-point scale (from very negative to very positive). Coders were instructed to focus on the emotional and evaluative tone conveyed in how the participant concluded the narrative, independent of the objective circumstances of the event."
+  },
+  {
+    "construct": "redemption and contamination",
+    "normalized_construct": null,
+    "measured_by": "Redemption and Contamination coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .74 -.87 across datasets",
+    "justification": "Redemption is defined as a narrative that begins in a negative state (e.g., loss, illness, divorce), and ends in a positive state (e.g., health, recovery, insights gained). Contamination is the reverse -the story begins in a positive or neutral state, and ends in a negative state. This coding system was applied in two different ways."
+  },
+  {
+    "construct": "agency",
+    "normalized_construct": null,
+    "measured_by": "Agency coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs ranged from .77 -.84 across datasets",
+    "justification": "Narratives high in agency are fundamentally concerned with the autonomy of the protagonist. Highly agentic narratives describe protagonists who can affect their own lives (Lysaker et al., 2002), initiate changes on their own (Adler, Skalina, & McAdams, 2008), and who achieve some degree of control over the course of their experiences. This theme is only coded only as it pertains to the protagonist of the narrative, not other characters."
+  },
+  {
+    "construct": "communion",
+    "normalized_construct": null,
+    "measured_by": "Communion coding system",
+    "population": "emerging and mid-life adults",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs ranged from .78 -.84 across datasets",
+    "justification": "Narratives are high in communion are fundamentally concerned with the connection, intimacy, love, belonging, union, friendship, and caring of the protagonist. Highly communal narratives describe protagonists who experience satisfying romantic and friendship relationships, involve nurture and caretaking, and are rich with themes of unity and togetherness (McAdams, 1993). Communion is scored on a zero (protagonists are completely disconnected, isolated, or rejected) to four (protagonists are highly connected to others and rich connection language is predominant) (ICCs ranged from .78 -.84 across datasets)."
+  }
+]

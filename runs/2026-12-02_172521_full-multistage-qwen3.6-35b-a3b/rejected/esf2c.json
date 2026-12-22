@@ -1,0 +1,135 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 66.7
+    },
+    "record": {
+      "construct": "verbal intelligence",
+      "normalized_construct": null,
+      "measured_by": "NLV",
+      "population": "100 healthy young adults",
+      "setting": null,
+      "statistic": "93.5(7.7)",
+      "reliability": null,
+      "justification": "Verbal intelligence | NLV | 93.5(7.7) | 75 -114"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.3
+    },
+    "record": {
+      "construct": "need for cognition",
+      "normalized_construct": null,
+      "measured_by": "NCS",
+      "population": "100 healthy young adults",
+      "setting": null,
+      "statistic": "63.3 (10.5)",
+      "reliability": null,
+      "justification": "Need for Cognition | NCS | 63.3 (10.5) | 38 -82 | 18 -90"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.0
+    },
+    "record": {
+      "construct": "depressive symptoms",
+      "normalized_construct": null,
+      "measured_by": "BDI",
+      "population": "100 healthy young adults",
+      "setting": null,
+      "statistic": "3.6 (3.9)",
+      "reliability": null,
+      "justification": "Depressive symptoms | BDI | 3.6 (3.9) | 0 -21 | 0 -63"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.0
+    },
+    "record": {
+      "construct": "behavioral activation",
+      "normalized_construct": null,
+      "measured_by": "BAS",
+      "population": "100 healthy young adults",
+      "setting": null,
+      "statistic": "23.3 (4.0)",
+      "reliability": null,
+      "justification": "Behavioral activation | BAS: total score | 23.3 (4.0) | 15 -34 | 13 -52"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 75.0
+    },
+    "record": {
+      "construct": "behavioral inhibition",
+      "normalized_construct": null,
+      "measured_by": "BIS",
+      "population": "100 healthy young adults",
+      "setting": null,
+      "statistic": "16.3 (3.6)",
+      "reliability": null,
+      "justification": "Behavioral inhibition | BIS | 16.3 (3.6) | 7 -23 | 7 -28"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.6
+    },
+    "record": {
+      "construct": "anxiety symptoms",
+      "normalized_construct": null,
+      "measured_by": "STAI",
+      "population": "100 healthy young adults",
+      "setting": null,
+      "statistic": "32.5 (6.9)",
+      "reliability": null,
+      "justification": "Anxiety symptoms | STAI | 32.5 (6.9) | 23 -55 | 20 -80"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.8
+    },
+    "record": {
+      "construct": "aggressive dominance",
+      "normalized_construct": null,
+      "measured_by": "SADQ",
+      "population": "100 healthy young adults",
+      "setting": null,
+      "statistic": "2.6 (0.6)",
+      "reliability": null,
+      "justification": "Aggressive dominance SADQ: | 2.6 (0.6) | 1.3 -4.6 | 1 -7"
+    }
+  }
+]

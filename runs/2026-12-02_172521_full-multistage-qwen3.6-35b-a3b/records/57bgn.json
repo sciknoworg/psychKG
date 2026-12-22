@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Target accuracy",
+    "normalized_construct": null,
+    "measured_by": "Intention Offloading Task",
+    "population": "52 participants",
+    "setting": "web-based task",
+    "statistic": "F(1.81, 92.50) = 47.13, p < .001, ηp 2 = .48",
+    "reliability": null,
+    "justification": "Target accuracy: the proportion of special circles correctly dragged to their target sides of matching colour, instead of to the bottom of the square (adopted from Gilbert, 2015a)."
+  },
+  {
+    "construct": "Externalizing proportion",
+    "normalized_construct": null,
+    "measured_by": "Intention Offloading Task",
+    "population": "52 participants",
+    "setting": "web-based task",
+    "statistic": "F(1.88, 95.92) = 38.83, p < .001, ηp 2 = .43",
+    "reliability": null,
+    "justification": "Externalizing proportion: the proportion of special circles for which the participant set an external reminder. In common with previous studies (e.g., Gilbert, 2015a), this was measured by calculating the likelihood of dragging a target circle when it was not the next in the numerical sequence, then subtracting the equivalent likelihood from nontarget circles. This corrects for any general tendency to accidentally click the wrong circle."
+  },
+  {
+    "construct": "Metacognitive evaluation",
+    "normalized_construct": null,
+    "measured_by": "Intention Offloading Task",
+    "population": "52 participants",
+    "setting": "web-based task",
+    "statistic": "F(1, 51) = 118.78, p < .001, ηp 2 = .70",
+    "reliability": null,
+    "justification": "Metacognitive evaluation: a self-predictive measure with a range of 0% to 100% showing how confident participants thought they could accurately perform the task without external reminders (adopted from Gilbert et al., 2020)."
+  },
+  {
+    "construct": "Underconfidence",
+    "normalized_construct": null,
+    "measured_by": "Intention Offloading Task",
+    "population": "52 participants",
+    "setting": "web-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The difference between these two measures indicated metacognitive bias, i.e., the extent of underconfidence."
+  },
+  {
+    "construct": "Offloading behaviour",
+    "normalized_construct": null,
+    "measured_by": "Intention Offloading Task",
+    "population": "52 participants",
+    "setting": "web-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Externalizing proportion: the proportion of special circles for which the participant set an external reminder."
+  }
+]

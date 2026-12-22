@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "communication success",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we introduce the group confidence judgment task, a novel approach for assessing communication success designed to address the limitations of existing communication tasks."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "touch-screen tablet",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants were instructed to select an option and provide a confidence level, expressed as a percentage between 50% and 100%, with 50% indicating no preference for either option, while 100% meant absolute certainty in the decision (Figure 1a)."
+  },
+  {
+    "construct": "stay/switch behavior",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three outcome measures—stay/switch behavior, decision convergence, and voting strategy—were employed to assess how participants modified their posterior decisions relative to their initial decisions."
+  },
+  {
+    "construct": "decision convergence",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three outcome measures—stay/switch behavior, decision convergence, and voting strategy—were employed to assess how participants modified their posterior decisions relative to their initial decisions."
+  },
+  {
+    "construct": "voting strategy",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three outcome measures—stay/switch behavior, decision convergence, and voting strategy—were employed to assess how participants modified their posterior decisions relative to their initial decisions."
+  }
+]

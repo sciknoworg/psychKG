@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "perceived damage",
+    "normalized_construct": null,
+    "measured_by": "7-point damage scale",
+    "population": "undergraduate students",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Your task is to estimate the level of damage that the platform will incur based on the depicted forecast of the hurricane path on a scale of 1 to 7 where 1 is no damage and 7 is severe."
+  },
+  {
+    "construct": "confidence in judgments",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate students",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also reported their confidence in their judgments for each trial using a Likert scale ranging from 1 (not at all confident) to 7 (very confident), along with follow-up questions about the visualizations."
+  },
+  {
+    "construct": "decision-making strategies",
+    "normalized_construct": null,
+    "measured_by": "concurrent verbal protocol and retrospective protocol",
+    "population": "undergraduate and graduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on prior work that examined the use of strategies in a mental rotation task that included visual information (Hegarty, 2017), we used a concurrent verbal protocol and a retrospective protocol to elicit participants' strategies while they completed 10 randomly sampled trials from Experiment 1."
+  },
+  {
+    "construct": "comprehension of hurricane forecasts",
+    "normalized_construct": null,
+    "measured_by": "post-experiment survey questions",
+    "population": "undergraduate students",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, at the end of the experiment, participants answered three questions related to comprehension of the hurricane forecasts."
+  }
+]

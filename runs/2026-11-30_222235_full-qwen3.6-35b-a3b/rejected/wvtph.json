@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.9
+    },
+    "record": {
+      "construct": "bet amount",
+      "normalized_construct": null,
+      "measured_by": "card and chip recognition systems",
+      "population": "6,625 baccarat gamblers",
+      "setting": "land-based casino",
+      "statistic": null,
+      "reliability": null,
+      "justification": "The playing data are electronically recorded via card and chip recognition systems, which track all baccarat wagers made by customers throughout the day. In the present study, the main variables in the playing data were customer ID, game ID, bet amount (KRW) per hand, game outcomes (i.e., player win, banker win, or tie), and the table at which the customer played."
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "processing noise",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandit task",
+    "population": "first-year students from the University of New South Wales",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we adapt a two-armed bandit task, in which participants are asked to play a \"Safer\" or a \"Riskier\" slot-machine. To manipulate risk, the machines generated outcomes from low-variance (Safer) or high-variance (Riskier) distributions, respectively. Figure 1A shows how we manipulated processing noise."
+  },
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandit task",
+    "population": "first-year students from the University of New South Wales",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we adapt a two-armed bandit task, in which participants are asked to play a \"Safer\" or a \"Riskier\" slot-machine."
+  },
+  {
+    "construct": "decision making under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandit task",
+    "population": "first-year students from the University of New South Wales",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined how people adapt to processing noise in decision making under uncertainty. We assume that processing noise increases as the number of mental operations required for executing a decision increase. We gave participants repeated choices between \"Safer\" and \"Riskier\" slot-machines that paid out points with different long-run averages."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "creativity",
+    "normalized_construct": null,
+    "measured_by": "asking which creative product is more creative (novel and useful)",
+    "population": "real participants",
+    "setting": null,
+    "statistic": "The accuracy for GPT-4V and Google Gemini and other multimodal to distinguish the more successful product from a less one is 80%, which is much more accurate than human participants.",
+    "reliability": null,
+    "justification": "Randomly select 8 crowdfunding project and 3 of its image, input it to multimodals and ask: which creative product is more creative (novel and useful), We ask the real participants the same question."
+  }
+]

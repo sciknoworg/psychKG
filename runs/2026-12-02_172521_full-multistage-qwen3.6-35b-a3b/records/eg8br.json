@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion model (DDM)",
+    "population": "university experimental research subject pool",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the drift diffusion model, applied to accept-reject decisions for mixed gambles, to show that loss aversion can be decomposed into multiple psychological mechanisms."
+  },
+  {
+    "construct": "pre-valuation bias",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion model (DDM)",
+    "population": "university experimental research subject pool",
+    "setting": "laboratory",
+    "statistic": "posterior mean = -0.20, SD = 0.24",
+    "reliability": null,
+    "justification": "This new mechanism, the pre-valuation bias, takes the form of a starting point (z) in the drift diffusion model."
+  },
+  {
+    "construct": "utility weighting bias",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion model (DDM)",
+    "population": "university experimental research subject pool",
+    "setting": "laboratory",
+    "statistic": "posterior mean = 1.88, SD = 1.22",
+    "reliability": null,
+    "justification": "Therefore, the ratio between the loss vs. gain coefficient in the drift rate, v_loss / v_gain, is the DDM-equivalent measure of the prospect theory utility weighting bias, λ,"
+  },
+  {
+    "construct": "fixed utility bias",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion model (DDM)",
+    "population": "university experimental research subject pool",
+    "setting": "laboratory",
+    "statistic": "posterior mean = -0.03, SD = 0.49",
+    "reliability": null,
+    "justification": "whereas v_0 is a DDM-based measure of the fixed utility bias (i.e., the intercept in a logistic regression)."
+  }
+]

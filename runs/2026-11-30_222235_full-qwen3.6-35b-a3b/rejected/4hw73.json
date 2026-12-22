@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.0
+    },
+    "record": {
+      "construct": "impulsivity",
+      "normalized_construct": null,
+      "measured_by": "Cambridge gambling task",
+      "population": "lifetime substance dependent and healthy control participants in Bulgaria",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Impulsivity in this paradigm is measured as a function of how long participants are willing to wait for the ticker to go up or down before they terminate the process and make a bet."
+    }
+  }
+]

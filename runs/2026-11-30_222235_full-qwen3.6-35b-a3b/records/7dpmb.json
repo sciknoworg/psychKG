@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "lottery choices",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": "z = -2.45, n = 1205, p = .0142",
+    "reliability": null,
+    "justification": "We created 64 lottery choices, where participants had to choose between two alternatives."
+  },
+  {
+    "construct": "distance to indifference point",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online survey",
+    "statistic": "t(4801) = 6.54, p < 6.26x10 −11",
+    "reliability": null,
+    "justification": "In this study we use a Likert scale rather than binary choices. The Likert scale will let us to compute distances to the indifference point for each individual answer."
+  }
+]

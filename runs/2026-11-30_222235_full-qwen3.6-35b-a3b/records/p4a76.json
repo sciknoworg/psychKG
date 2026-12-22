@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "probability discounting",
+    "normalized_construct": null,
+    "measured_by": "Probability Discounting Questionnaire (PDQ)",
+    "population": "adults living in Brazil",
+    "setting": "online survey",
+    "statistic": "F(1, 78) = 6.46, ꞵDiff = -2.51, SE = 0.99, t(78) = -2.54, p = .013",
+    "reliability": null,
+    "justification": "In the present study, we used a standardized instrument, the Probability Discounting Questionnaire (PDQ; Madden et al., 2009), to investigate the relationship between probability discounting and people's adherence to the preventive behaviors against COVID-19."
+  },
+  {
+    "construct": "adherence to preventive behaviors",
+    "normalized_construct": null,
+    "measured_by": "10-item assessment of adherence to preventive behaviors",
+    "population": "adults living in Brazil",
+    "setting": "online survey",
+    "statistic": "Mindex = 0.73 and 0.96, respectively",
+    "reliability": null,
+    "justification": "Participants completed an online survey composed of 151 questions, including a 30-item Probability Discounting Questionnaire (Madden et al., 2009), three questions of sociodemographic data (gender, age, and level of education), and a 10-item assessment to determine the individual level of adherence to the preventive behaviors against COVID-19 (World Health Organization, n.d.)."
+  }
+]

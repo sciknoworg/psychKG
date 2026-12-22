@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "selection bias",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "healthy adult participants",
+    "setting": "laboratory task",
+    "statistic": "Cohen's d = 0.326",
+    "reliability": null,
+    "justification": "In our experimental task, that we call \"Drone Strike,\" we used a wartime scenario to develop two moral dilemmas that provided contextual frames for the same risky spatial decision."
+  },
+  {
+    "construct": "risky spatial decision-making",
+    "normalized_construct": null,
+    "measured_by": "risky spatial decision-making task",
+    "population": "healthy adult participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our experimental task, that we call \"Drone Strike,\" we used a wartime scenario to develop two moral dilemmas that provided contextual frames for the same risky spatial decision."
+  },
+  {
+    "construct": "subjective aversion to loss",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "healthy adult participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We specifically address the hypothesis that if risky spatial decision-making behavior is impacted by the subjective aversion to potential loss, then selection bias away from the penalizing non-target in the context of harm (i.e., ally casualties) will be significantly greater than in the help context (i.e., ammunition interception by enemies)."
+  },
+  {
+    "construct": "harm avoidance",
+    "normalized_construct": null,
+    "measured_by": "Drone Strike task",
+    "population": "healthy adult participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Together, these results more fully characterize avoidant selection behavior during risky spatial decisions."
+  }
+]

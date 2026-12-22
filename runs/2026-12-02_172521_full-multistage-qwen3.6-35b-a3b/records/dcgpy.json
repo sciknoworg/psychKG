@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "willingness-to-pay",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "Americans",
+    "setting": "online survey",
+    "statistic": "F(1, 2324) = 20.05, p < .001, η 2 = .009",
+    "reliability": null,
+    "justification": "In all conditions, participants used a $0 to $3.00 slider to indicate their willingness-to-pay to increase their winning chances."
+  },
+  {
+    "construct": "anticipated regret",
+    "normalized_construct": null,
+    "measured_by": "exploratory measures",
+    "population": "1,607 Americans",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a series of exploratory measures which asked how much regret they would anticipate experiencing if they did not purchase the pill and did catch the cold."
+  },
+  {
+    "construct": "suboptimal choice",
+    "normalized_construct": null,
+    "measured_by": "choice trials",
+    "population": "medical professionals, gig workers, and lay participants",
+    "setting": "online survey",
+    "statistic": "56% of participants chose the smaller improvement in the nine p.p. trials",
+    "reliability": null,
+    "justification": "Across all three waves of data collection, all participants made choices in seven different domains (see Table 3); in each domain, participants completed four choice trials."
+  },
+  {
+    "construct": "valuation of improvements",
+    "normalized_construct": null,
+    "measured_by": "slider scale",
+    "population": "Americans",
+    "setting": "online survey",
+    "statistic": "F(1, 2324) = 20.05, p < .001, η 2 = .009",
+    "reliability": null,
+    "justification": "Willingness-to-pay was elicited on a slider scale ranging from $0.00 to $100.00."
+  }
+]

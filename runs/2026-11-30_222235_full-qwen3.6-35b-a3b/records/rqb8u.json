@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "memory precision",
+    "normalized_construct": null,
+    "measured_by": "Mnemonic Similarity Task",
+    "population": "lifespan sample of individuals (ages 18-77)",
+    "setting": "separate session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Mnemonic Similarity Task was used as an individual difference measure of memory precision for each participant, which we reasoned would play a role in the degree to which participants would be influenced by evoked memories following probe trials in the second phase of the choice task."
+  },
+  {
+    "construct": "mnemonic discrimination",
+    "normalized_construct": null,
+    "measured_by": "Lure Discrimination Index",
+    "population": "lifespan sample of individuals (ages 18-77)",
+    "setting": "separate session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A lure discrimination index (LDI) was computed for each participant using the following formula: LDI = p(\"similar\"|Lure)p(\"similar\"|Foil). The LDI is widely used to measure individual and age-related differences in mnemonic discrimination, with higher scores being associated with better memory precision 27,28,[35][36][37][38] ."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "lifespan sample of individuals (ages 18-77)",
+    "setting": "online and in-person",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants (total N=361; ages 18-77) performed one of two variants of a standard reward-guided decision experiment with additional trial-unique mnemonic content and a separately-administered task for assessing memory precision."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "primary response accuracy",
+    "normalized_construct": null,
+    "measured_by": "meta-SDT model",
+    "population": "539 individuals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each dataset, we first constructed confidence-based ROCs for individuals and analyzed them using a meta-SDT model (Maniscalco & Lau, 2012). This model provides d′-an index of primary response accuracy-and meta-d′-an index that quantifies the diagnostic value of the secondary variable (confidence in this case) regarding primary response correctness."
+  },
+  {
+    "construct": "metacognitive accuracy",
+    "normalized_construct": null,
+    "measured_by": "meta-SDT model",
+    "population": "539 individuals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each dataset, we first constructed confidence-based ROCs for individuals and analyzed them using a meta-SDT model (Maniscalco & Lau, 2012). This model provides d′-an index of primary response accuracy-and meta-d′-an index that quantifies the diagnostic value of the secondary variable (confidence in this case) regarding primary response correctness."
+  },
+  {
+    "construct": "response correctness",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced-choice (2AFC) task",
+    "population": "539 individuals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The datasets were selected based on the following criteria: two-alternative forced-choice (2AFC) task design, availability of both RT and confidence data, and constant task difficulty (or stimulus strength) across trials within a single experimental condition (Bang et al., 2019;Rahnev & Fleming, 2019)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": "539 individuals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The datasets were selected based on the following criteria: two-alternative forced-choice (2AFC) task design, availability of both RT and confidence data, and constant task difficulty (or stimulus strength) across trials within a single experimental condition (Bang et al., 2019;Rahnev & Fleming, 2019)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "response time (RT)",
+    "population": "539 individuals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The datasets were selected based on the following criteria: two-alternative forced-choice (2AFC) task design, availability of both RT and confidence data, and constant task difficulty (or stimulus strength) across trials within a single experimental condition (Bang et al., 2019;Rahnev & Fleming, 2019)."
+  }
+]

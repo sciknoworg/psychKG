@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "predictions",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task involved trial-by-trial predictions of the price of a fictional financial asset: on each trial t, participants were asked to predict the immediately subsequent price (p t+1 ) of the asset given only their experience with its price history up to that point (p 1:t )."
+  },
+  {
+    "construct": "forecasting",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In contrast, we focus here on general statistical features displayed by participants in our random walk prediction task, testing whether models produce similar patterns of deviation in the higher-level properties of their forecasts."
+  },
+  {
+    "construct": "human judgments",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The 'noise' observed in these predictions thus appears to be an inherent aspect of human judgment, and so could speak to the nature of the underlying cognitive mechanisms."
+  },
+  {
+    "construct": "cognitive mechanisms",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We suggest that such deviations reflect general statistical signatures of human cognition displayed across multiple tasks, offering a window into underlying cognitive mechanisms."
+  },
+  {
+    "construct": "statistical signatures",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These patterns link to a wider literature on the features of repeated human estimation beyond random walk targets which has found evidence of specific statistical signatures such as long-range dependencies in both estimates and response times, and power-law distributions of movements between estimates (Gilden, Thornton, & Mallon, 1995;Gilden, 2001;)."
+  },
+  {
+    "construct": "autocorrelations",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use two measures of this property given by existing studies: the autocorrelation function in changes between subsequent log predictions and the power spectral density of the log prediction series."
+  },
+  {
+    "construct": "excess volatility",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measure this property here according to the variance in the distribution of changes between subsequent log predictions (i.e., Var[ln(p e t )− ln(p e t−1 )]); following this property, this variance should exceed that of the true distribution of price changes in the underlying random walk (from Equation 2), though we here directly use this variance to provide a continuous measure rather than a binary comparison."
+  },
+  {
+    "construct": "heavy tails",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We again use multiple measures to assess this features based on suggestions from past research: first, we estimate the tail index of the distribution of changes between log predictions by fitting a Generalised Pareto distribution to the top 5% of these changes and taking the resulting shape parameter (Embrechts, Klüppelberg, & Mikosch, 1997;Kotz & Nadarajah, 2000), where an index of 0 implies Gaussian tails while positive values imply heavier tails."
+  },
+  {
+    "construct": "psychophysical kernel",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The psychophysical kernel is a statistical tool used to examine the dependence of responses on previous observations (Neri & Heeger, 2002;Nienborg & Cumming, 2009;Okazawa, Sha, Purcell, & Kiani, 2018;Waskom, Okazawa, & Kiani, 2019). In the present task, this can be used to capture the relation of new predictions to previous price points; while new values in the random walk target by definition depend only on their immediate predecessors, this may not apply to human forecasts of this series given the deviations from rationality described previously. The kernel is captured here via a regression of predictions over the recent history of prices, examining the influence of past values on subsequent forecasts."
+  },
+  {
+    "construct": "deviation from rational predictions",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To provide a quantitative measure of deviation from rationality, we used the mean absolute difference between each log prediction and its preceding log price for each participant and simulation, where perfectly rational responses should produce a value of zero."
+  },
+  {
+    "construct": "optimism",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As the present random walk target has no consistent trend, this would thus be expressed here as a bias towards positive movements in price; we therefore measured optimism according to the mean expected movement from the most recent price point, again using log space to account for differences in scale."
+  },
+  {
+    "construct": "trend damping",
+    "normalized_construct": null,
+    "measured_by": "price prediction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This also allows for assessment of another feature considered in past studies of forecasting, 'trend damping', in which forecasters seemingly mute actual trends in observed series when predicting future data points: compared to their expected value, new values are underestimated for series with positive trends but overestimated for series with negative trends."
+  }
+]

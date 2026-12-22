@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "harm aversion",
+    "normalized_construct": null,
+    "measured_by": "utility model",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We modeled participants' behavior at baseline and post-influence using a utility model (Eq. 1) that quantifies the exchange rate between money and pain using: ∆V = (1-κ)∆m -κ∆s."
+  },
+  {
+    "construct": "prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "prediction task",
+    "population": "One hundred U.K residents",
+    "setting": "online",
+    "statistic": "78%",
+    "reliability": null,
+    "justification": "Prediction accuracy data indicated that participants were able to predict peers' choices with an overall accuracy of 78% by the final 10 trials of the prediction stage."
+  },
+  {
+    "construct": "impressions of peers",
+    "normalized_construct": null,
+    "measured_by": "impression ratings",
+    "population": "One hundred U.K residents",
+    "setting": "online",
+    "statistic": "B = 0.20±0.04, CI = [0.13, 0.28], t = 5.43, P < 0.001",
+    "reliability": null,
+    "justification": "Subjective impression ratings also indicated that participants distinguished between peers on the basis of moral character."
+  },
+  {
+    "construct": "morality",
+    "normalized_construct": null,
+    "measured_by": "post-task manipulation check ratings",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "post-task",
+    "statistic": "z = -6.76, P < 0.001",
+    "reliability": null,
+    "justification": "Post-task ratings confirmed that participants viewed the prosocial peer as more moral than the antisocial peer, and held more favorable attitudes toward the prosocial than the antisocial peer ( Fig. S1b)."
+  },
+  {
+    "construct": "competence",
+    "normalized_construct": null,
+    "measured_by": "post-task manipulation check ratings",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "post-task",
+    "statistic": "z = -1.95, P = 0.052",
+    "reliability": null,
+    "justification": "Consistent with the impression ratings during the prediction stage, post-task manipulation check ratings indicated that the prosocial peer was perceived as more moral (Mann-Whitney U test: z = -6.76, P < 0.001, Fig. S1b) but only marginally more competent (Mann-Whitney U test: z = -1.95, P = 0.052, Fig. S1c) than the antisocial peer."
+  },
+  {
+    "construct": "attitude",
+    "normalized_construct": null,
+    "measured_by": "post-task manipulation check ratings",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "post-task",
+    "statistic": "z = -4.96, P < 0.001",
+    "reliability": null,
+    "justification": "Attitudes toward the prosocial peer were significantly more favorable than attitudes toward the antisocial peer (Mann-Whitney U test: z = -4.96, P < 0.001, Fig. S1d)."
+  },
+  {
+    "construct": "awareness of influence",
+    "normalized_construct": null,
+    "measured_by": "continuous analog scale",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "post-task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the study, we asked the participants \"To what extent did you choose differently after you observed [initials of the peer] compared with before?\" on a 0 (not at all) -100 (very much) continuous analog scale, as a measure of their perceived shift of moral preference."
+  },
+  {
+    "construct": "similarity",
+    "normalized_construct": null,
+    "measured_by": "post-task questions",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "post-task debriefing questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested whether similar effects of similarity would be observed when considering participants' subjective perceptions of similarity reported in the post-task debriefing questionnaire (\"How similar do you feel to [peer's initial]?\"; continuous scale ranging from 0 = not at all similar to 100 = very similar)."
+  },
+  {
+    "construct": "goals",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "One hundred U.K residents",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants evaluated the extent to which they agreed or disagreed with the following statements about the peer's goals on a 7-point Likert sale (1 = strongly disagree, 4 = neither agree nor disagree, 7 = strongly agree):"
+  },
+  {
+    "construct": "moral decision-making",
+    "normalized_construct": null,
+    "measured_by": "moral decision-making task",
+    "population": "One hundred U.K residents",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the baseline and post-influence decision stages, participants (in the role of the \"decider\") completed a decision task as described in Study 1: in each stage, they made 48 private choices that involved trading money for themselves against moderately painful electric shocks for an anonymous stranger (the \"receiver\"), who was a real participant sitting in a neighboring testing room."
+  },
+  {
+    "construct": "peer influence",
+    "normalized_construct": null,
+    "measured_by": "Bayesian hierarchical drift diffusion model (HDDM)",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a Bayesian hierarchical drift diffusion model (HDDM) framework suited for estimating trial-by-trial parametric modulations on latent decision processes (Wiecki et al., 2013)."
+  },
+  {
+    "construct": "value computation",
+    "normalized_construct": null,
+    "measured_by": "drift-diffusion model (DDM)",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We next examined the extent to which value accumulation in moral decision-making was driven by relative money (∆m) and relative pain (∆s) between choice options. To this end, we combined the choice data of both groups from the baseline decision stage and modeled choices and RT with a multi-attribute drift-diffusion model (DDM) in which choice results from the noisy accumulation of a relative value signal that applies linear weights to money and pain (Wiecki et al., 2013)."
+  },
+  {
+    "construct": "choice bias",
+    "normalized_construct": null,
+    "measured_by": "Bayesian hierarchical drift diffusion model (HDDM)",
+    "population": "healthy volunteers aged 18-40 years",
+    "setting": "laboratory setting",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our DDM framework allowed us to identify peer influence effects on both choice biases and valuation processes, which are separately parameterized in the model."
+  }
+]

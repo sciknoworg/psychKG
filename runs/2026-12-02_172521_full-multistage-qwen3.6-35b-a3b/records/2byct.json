@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "intended climate action",
+    "normalized_construct": null,
+    "measured_by": "personal carbon calculator",
+    "population": "general public",
+    "setting": "online survey",
+    "statistic": "-1.42 tCO2e (-12.60%) per capita from 2019 to 2023",
+    "reliability": null,
+    "justification": "Afterward, participants in both conditions indicated their future consumption intentions in 2023 using the same carbon calculator."
+  },
+  {
+    "construct": "civic intentions",
+    "normalized_construct": null,
+    "measured_by": "questionnaire on seven pro-climate civic actions",
+    "population": "general public",
+    "setting": "online survey",
+    "statistic": "t(788)=1.72, padj.=.69; d=0. 12",
+    "reliability": "Cronbach's alpha=0.90",
+    "justification": "We measured intention to engage in seven pro-climate civic actions in the next year: donate to an environmental non-profit; email or write a letter to one of their elected officials about their support for climate change policy; sign a petition to stop subsidizing the oil and gas industry; avoid purchasing products from companies that are environmentally irresponsible; attend a virtual or in-person climate rally; volunteer with an environmental group; and vote (if applicable) for candidates or political parties based on the strength of their climate action plans."
+  },
+  {
+    "construct": "eco-guilt",
+    "normalized_construct": null,
+    "measured_by": "5-item measure originally developed by Mallett (2012) and adapted by Moore and Yang (2020)",
+    "population": "general public",
+    "setting": "online survey",
+    "statistic": "t(788)=0.49, p=.63; d=0.03, 95% CI [-0.11, 0.17]",
+    "reliability": "Cronbach's alpha=0.91",
+    "justification": "Eco-guilt was assessed on a 5-item measure originally developed by Mallett (2012) and adapted by Moore and Yang (2020) (42,44). The items measured participants' guilt associated with actions (Cronbach's alpha=0.91, see SI.1 part 5)."
+  },
+  {
+    "construct": "perceived climate mitigation responsibility",
+    "normalized_construct": null,
+    "measured_by": "questionnaire on perceived climate mitigation responsibility",
+    "population": "general public",
+    "setting": "online survey",
+    "statistic": "no significant difference between conditions (p's>.3)",
+    "reliability": null,
+    "justification": "We measured perceived mitigation responsibilities for various groups of people and organizations (see SI.1 part 7)."
+  },
+  {
+    "construct": "climate concern",
+    "normalized_construct": null,
+    "measured_by": "single-item self-assessment of climate concern",
+    "population": "general public",
+    "setting": "online survey",
+    "statistic": "74.68% identified as either concerned or alarmed",
+    "reliability": null,
+    "justification": "We used a single item developed by Swim and Geiger (2017) to assess climate concern."
+  },
+  {
+    "construct": "climate worry",
+    "normalized_construct": null,
+    "measured_by": "5-point scale",
+    "population": "general public",
+    "setting": "online survey",
+    "statistic": "49.37% felt quite or very worried",
+    "reliability": null,
+    "justification": "As many participants fall in the upper categories of this scale (i.e., concerned and alarmed), we additionally measured climate worry on a 5-point scale (1 = not at all worried, 2 = a little worried, 3 = somewhat worried, 4 = quite worried, 5 = very worried) as this was a more sensitive measure in pilot studies."
+  }
+]

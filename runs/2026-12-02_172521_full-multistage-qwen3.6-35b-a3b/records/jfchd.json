@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "Risk Attitude",
+    "normalized_construct": null,
+    "measured_by": "Risk Attitude Scale",
+    "population": "unbalanced Chinese-English (L1-L2) bilinguals",
+    "setting": null,
+    "statistic": "M = 2.81, SD = 0.60",
+    "reliability": null,
+    "justification": "At the end of the session, participants completed a Risk Attitude Scale ranging from 1 (= conservative) to 5 (= adventure), M = 2.81, SD = 0.60 (Weber et al., 2002;Appendix B)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Gambling task",
+    "population": "unbalanced Chinese-English (L1-L2) bilinguals",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We aimed at assessing the influence of these three factors and their interaction on participants' subsequent decisions in an even-probability Gambling task (Gao et al., 2015;Zheng et al., 2019)."
+  }
+]

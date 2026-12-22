@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "choice response-time task",
+    "population": "young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Healthy young (n = 21) and older (n = 20) adults completed a choice response-time task requiring left-or right-hand responses to imperative stimuli."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "choice response-time task",
+    "population": "young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response time and accuracy data were analysed using the racing diffusion evidence-accumulation model to test the selective influence assumption."
+  },
+  {
+    "construct": "response threshold",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion evidence-accumulation model",
+    "population": "young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response times for correct responses were slower on incongruent than congruent trials, and older adults' responses were slower, but more accurate, than young adults. Evidence-accumulation modelling favoured an effect of prior probability on both response thresholds and nondecision time."
+  },
+  {
+    "construct": "evidence accumulation rate",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion evidence-accumulation model",
+    "population": "young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mean evidence-accumulation rate, v, was parameterised separately for the (correct) accumulator that matched the stimulus ('matching v') and the (incorrect) accumulator that mismatched the stimulus ('mismatching v')."
+  },
+  {
+    "construct": "nondecision time",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion evidence-accumulation model",
+    "population": "young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response times for correct responses were slower on incongruent than congruent trials, and older adults' responses were slower, but more accurate, than young adults. Evidence-accumulation modelling favoured an effect of prior probability on both response thresholds and nondecision time."
+  },
+  {
+    "construct": "response execution time",
+    "normalized_construct": null,
+    "measured_by": "racing diffusion evidence-accumulation model",
+    "population": "young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Firstly, it was reasoned that (any) effects of prior probability on the nondecision time parameter was reflective of effects on the response execution time, and not the stimulus encoding time, component."
+  },
+  {
+    "construct": "cognitive integrity",
+    "normalized_construct": null,
+    "measured_by": "Mini-Mental State Examination",
+    "population": "older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Mini-Mental State Examination [36] was used to screen older adults for cognitive integrity and everyone scored within the normal range (score ≥ 26; [37])."
+  }
+]

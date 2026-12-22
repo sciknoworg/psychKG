@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "decision preference",
+    "normalized_construct": null,
+    "measured_by": "hypothetical job and medication choice scenarios",
+    "population": "1072 US participants",
+    "setting": "online survey",
+    "statistic": "Odds Ratio (OR) = 0.46, 95% CI [0.29, 0.72], p < .001",
+    "reliability": null,
+    "justification": "In part 1 of the experiment, participants in the No-default conditions were able to freely choose or reject one of the job alternatives based on their preference-i.e., without a preselected answer. On the other hand, participants assigned to any of the default conditions were informed that they were already employed in a job with a certain salary and holiday benefits. They were then given the opportunity to choose (or reject) between their current job and an alternative option."
+  }
+]

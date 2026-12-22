@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "adaptation to fluctuating cooperative/competitive intentions",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' task",
+    "population": "children aged 3 to 9",
+    "setting": "card-matching game on two tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested the MIIL model and other models (see supp. Mat) in children. To do this, we used the 'tracking fluctuating intentions' task 15 , that requires children to detect fluctuating cooperative/competitive intentions of others."
+  },
+  {
+    "construct": "mentalizing abilities",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' task",
+    "population": "children aged 3 to 9",
+    "setting": "card-matching game on two tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This indicates that the ability to mentalize and to track the intentions of others for strategic decision-making actually appears around the age of 8 years old, when children are in the third year of primary school (in China)."
+  },
+  {
+    "construct": "cooperativity",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' task",
+    "population": "children aged 3 to 9",
+    "setting": "card-matching game on two tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure cooperation, we defined the \"cooperativity signature\" as a binary variable that is equal to 1 if: (a) the participant won on the previous trial and the artificial agent (AA) stayed on the same target for the next trial, or (b) the participant lost on the previous trial and the AA switched to the other target for the next trial."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "'tracking fluctuating intentions' task",
+    "population": "children aged 3 to 9",
+    "setting": "card-matching game on two tablets",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Intuitively, the entropy of choice strategy (H(Str)) captures the randomness or uncertainty of the adopted strategy, trial-by-trial. Thus, it signals the overall stochasticity in the choice behavior."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 69.4
+    },
+    "record": {
+      "construct": "first-order performance",
+      "normalized_construct": null,
+      "measured_by": "random dot kinematograms (RDKs) task",
+      "population": "full-time students at Peking University and University College London",
+      "setting": "psychophysical task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "As a result of the calibration procedure, the accuracy of participants' initial decisions (first-order performance) was not statistically different between sites (MPKU = 83% (SE = 0.01), MUCL = 83% (SE = 0.01), independent samples t-test, t76 = -0.20, 95% CI = [-0.03, 0.02], P = 0.85)."
+    }
+  }
+]

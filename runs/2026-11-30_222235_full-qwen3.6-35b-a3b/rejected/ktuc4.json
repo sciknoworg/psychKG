@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 76.3
+    },
+    "record": {
+      "construct": "fluid intelligence",
+      "normalized_construct": null,
+      "measured_by": "International Cognitive Ability Resource",
+      "population": "583 users of the Polish research panel",
+      "setting": "online platform",
+      "statistic": null,
+      "reliability": null,
+      "justification": "To measure fluid intelligence, we used four matrix reasoning items chosen from the International Cognitive Ability Resource (ICAR; Condon & Revelle, 2014). Reasoning problems were presented in the form of three-by-three matrices of elements with one missing element."
+    }
+  }
+]

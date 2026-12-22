@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "semi-continuous confidence scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participant expresses his/her opinion on a semi-continuous confidence scale ranging from \"100% sure left\" to \"100% sure right\"."
+  },
+  {
+    "construct": "advisor trust",
+    "normalized_construct": null,
+    "measured_by": "brief questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After every two experimental blocks, participants answered a brief questionnaire about their explicit opinions about the four advisers. Four questions asked participants to directly rate on a scale from 1 (Not at all) to 50 (Extremely) how much they thought each adviser was accurate (Q1), confident (Q2), trustworthy (Q3) and influential on their own choices (Q4)"
+  },
+  {
+    "construct": "advice influence",
+    "normalized_construct": null,
+    "measured_by": "implicit measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, the degree to which participants updated their judgments and associated confidence from pre- to post-advice provided another measure of judged reliability, with larger updates indicating greater advice influence (Bonaccio & Dalal, 2006). We call this measure \"implicit\" as participants were not explicitly prompted to report it."
+  }
+]

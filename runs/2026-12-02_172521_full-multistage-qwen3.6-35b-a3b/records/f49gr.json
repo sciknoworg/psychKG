@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Inventory of Cognitive and Somatic Anxiety Trait scale (STICSA-T)",
+    "population": "general population",
+    "setting": "self-report questionnaire",
+    "statistic": "β = 0.38 [0.22, 0.54], p < .001",
+    "reliability": null,
+    "justification": "E) Correlation between trait anxiety (STICSA-T) scores and fear ratings in the game."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "GAD-7",
+    "population": "general population",
+    "setting": "self-report questionnaire",
+    "statistic": "β = 0.86 [0.25, 1.48], p = .006",
+    "reliability": null,
+    "justification": "E) Correlation between state anxiety (GAD-7) and fear ratings."
+  },
+  {
+    "construct": "goal-directed decision-making",
+    "normalized_construct": null,
+    "measured_by": "Predator-prey task",
+    "population": "general population",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We exploit a recently-developed predator-prey task 2 in which participants must infer a virtual predator's behaviour and predict its goal-directed actions."
+  },
+  {
+    "construct": "model-based inference",
+    "normalized_construct": null,
+    "measured_by": "Predator-prey task",
+    "population": "general population",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This enabled us to assess how participants used a model of the task to predict another agent's behaviour."
+  },
+  {
+    "construct": "prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "Predator-prey task",
+    "population": "general population",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Results showed that participants were accurate in predicting the predator's movements and performed significantly better than would be expected by chance (mean (SD) correct = 54% (10%), t(998) = 113.99, p < .001, d = 7.21, Figure 3A)."
+  },
+  {
+    "construct": "confidence in predictions",
+    "normalized_construct": null,
+    "measured_by": "Predator-prey task",
+    "population": "general population",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We followed this by examining how these dimensions related to reported confidence in predictions about the predator's behaviour ( Figure 3D)."
+  },
+  {
+    "construct": "preference estimates",
+    "normalized_construct": null,
+    "measured_by": "Predator-prey task",
+    "population": "general population",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Block 1, participants were not informed of the predator's preference and instead were asked to report their estimate of its preference for each of the three features (trees, red ground, robot) using sliding scales at the end of each game, alongside reporting their confidence in these ratings."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "decision making under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "single-agent Tiger Task (TT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The goals of this study were to adapt the Tiger Problem from AI to the domains of human action and interaction, under both cooperative and competitive contexts. We adapted the Tiger Problem and the Interactive Tiger Problem to a single-agent Tiger Task (TT) and a dyadic Interactive Tiger Task (ITT), respectively."
+  },
+  {
+    "construct": "decision making under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The goals of this study were to adapt the Tiger Problem from AI to the domains of human action and interaction, under both cooperative and competitive contexts. We adapted the Tiger Problem and the Interactive Tiger Problem to a single-agent Tiger Task (TT) and a dyadic Interactive Tiger Task (ITT), respectively."
+  },
+  {
+    "construct": "Theory of Mind (ToM)",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We introduced this element as a way of facilitating explicit focus on the other person and their actions, which increases the likelihood of participants engaging ToM processing [22,23]."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "single-agent Tiger Task (TT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participant gathered sufficient evidence about the tiger location through a series of L actions (incurring a small loss each time) before opening a door (OL/OR action)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This would be achieved by prolonged evidence gathering, leading to an increased evidence differences observed in the cooperative ITT, which is a measure of the consistency of the evidence of the tiger location."
+  },
+  {
+    "construct": "evidence threshold",
+    "normalized_construct": null,
+    "measured_by": "single-agent Tiger Task (TT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, the average evidence regarding the tiger's location prior to an agent's open action operationalizes that agent's evidence threshold and allows an estimation of deviation from computationally optimal evidence accumulation."
+  },
+  {
+    "construct": "evidence threshold",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, the average evidence regarding the tiger's location prior to an agent's open action operationalizes that agent's evidence threshold and allows an estimation of deviation from computationally optimal evidence accumulation."
+  },
+  {
+    "construct": "prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prediction accuracy. This is clearly the purest behavioral measure of the veracity of a participants' mental model of the other participant: if one participant can accurately predict the other participant's actions, then the mentalizing capacity is clearly successful."
+  },
+  {
+    "construct": "mentalizing",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A requirement for the most successful task performance in the ITT is that agents build mental models of the other participant, which they can query implicitly or explicitly to predict the other participant's next action. To partially access and assess these representations, we used several behavioral indices from the prediction data."
+  },
+  {
+    "construct": "consistent actions",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We define consistent actions as those participant choices that logically follow their predictions."
+  },
+  {
+    "construct": "learning",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We expected that participants would learn about the other participants' preferences and beliefs through repeated interactions in the ITT, so we should therefore observe a change in these indices across all three sessions."
+  },
+  {
+    "construct": "risk sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Interactive Tiger Task (ITT)",
+    "population": "182 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Just as with the number of listen actions above, the number of listen predictions can be interpreted as the expected risk sensitivity of the other participant."
+  }
+]

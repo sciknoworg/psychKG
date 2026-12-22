@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Attribute framing",
+    "normalized_construct": null,
+    "measured_by": "questionnaire designed using the Qualtrics XM software",
+    "population": "adults aged 18 to 71",
+    "setting": "online survey",
+    "statistic": "B = 0.008, SE = 0.005, t(692) = 1.71, p = .087",
+    "reliability": null,
+    "justification": "Participants were given a monetary incentive for completing a questionnaire designed using the Qualtrics XM software to assess how adults respond to attribute framing, goal framing, and risky choice framing."
+  },
+  {
+    "construct": "Goal framing",
+    "normalized_construct": null,
+    "measured_by": "questionnaire designed using the Qualtrics XM software",
+    "population": "adults aged 18 to 71",
+    "setting": "online survey",
+    "statistic": "B = 0.013, SE = 0.008, t(692) = 1.60, p = .111",
+    "reliability": null,
+    "justification": "Participants were given a monetary incentive for completing a questionnaire designed using the Qualtrics XM software to assess how adults respond to attribute framing, goal framing, and risky choice framing."
+  },
+  {
+    "construct": "Risky choice framing",
+    "normalized_construct": null,
+    "measured_by": "questionnaire designed using the Qualtrics XM software",
+    "population": "adults aged 18 to 71",
+    "setting": "online survey",
+    "statistic": "B = -0.019, SE = 0.009, t(691) = -2.15, p = .032",
+    "reliability": null,
+    "justification": "Participants were given a monetary incentive for completing a questionnaire designed using the Qualtrics XM software to assess how adults respond to attribute framing, goal framing, and risky choice framing."
+  }
+]

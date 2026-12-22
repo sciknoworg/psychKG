@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "communication success",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we introduce the group confidence judgment task, a novel approach for assessing communication success designed to address the limitations of existing communication tasks."
+  },
+  {
+    "construct": "group decision-making",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This approach is commonly employed in studies on group decisionmaking (Bahrami et al., 2010; Bang et al., 2014; Koriat, 2012) and may enable the quantification of the detrimental effects of communication-inhibiting factors, such as background noise or hearing loss."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants were instructed to select an option and provide a confidence level, expressed as a percentage between 50% and 100%, with 50% indicating no preference for either option, while 100% meant absolute certainty in the decision (Figure 1a)."
+  },
+  {
+    "construct": "stay/switch behavior",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The terms staying and switching refer to the post conversation decisions of individuals when another group member disagrees with their initial decision."
+  },
+  {
+    "construct": "decision convergence",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Convergence was defined in two distinct ways: at the pairwise level and at the group level."
+  },
+  {
+    "construct": "voting strategy",
+    "normalized_construct": null,
+    "measured_by": "group confidence judgment task",
+    "population": "ten triads of normal-hearing participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The third outcome measure examined individual's voting strategy. Specifically, two existing models of group decision-making—majority voting and confidence slanting—were compared."
+  }
+]

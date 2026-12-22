@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.4
+    },
+    "record": {
+      "construct": "status quo bias",
+      "normalized_construct": null,
+      "measured_by": "decision questions",
+      "population": "Amazon Mechanical Turk (MTurk) participants",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Four decision questions (Question 1, 6, 2, and 4, referred to as Scenarios 1 to 4 in our replications) were adopted from Samuelson and Zeckhauser (1988)."
+    }
+  }
+]

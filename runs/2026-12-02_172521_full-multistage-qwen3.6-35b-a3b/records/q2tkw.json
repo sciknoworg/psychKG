@@ -1,0 +1,202 @@
+[
+  {
+    "construct": "Review rating",
+    "normalized_construct": null,
+    "measured_by": "Nine-point scale",
+    "population": "530 academic conference submissions",
+    "setting": "peer review process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with precedent in the society, in both conditions, reviewers rated each abstract on a nine-point scale from 1 (Poor) to 9 (Excellent)."
+  },
+  {
+    "construct": "Judged talk quality",
+    "normalized_construct": null,
+    "measured_by": "Composite measure of significance, methods, results, innovation, and uniqueness",
+    "population": "108 conference talks",
+    "setting": "conference presentation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They independently rated each talk on its significance, methods, results, innovation, and uniqueness, which we, in turn, used to form a composite measure of overall judged quality."
+  },
+  {
+    "construct": "Talk attendance",
+    "normalized_construct": null,
+    "measured_by": "Research assistant observation",
+    "population": "108 conference talks",
+    "setting": "conference presentation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also had two research assistants assigned to each talk. They counted attendance (at five minutes into the talk), the number of hands raised to ask a question throughout the talk, and the number of questions answered."
+  },
+  {
+    "construct": "Number of audience questions",
+    "normalized_construct": null,
+    "measured_by": "Research assistant observation",
+    "population": "108 conference talks",
+    "setting": "conference presentation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They counted attendance (at five minutes into the talk), the number of hands raised to ask a question throughout the talk, and the number of questions answered."
+  },
+  {
+    "construct": "Judged poster quality",
+    "normalized_construct": null,
+    "measured_by": "Student poster competition rating scale",
+    "population": "56 posters",
+    "setting": "student poster competition",
+    "statistic": null,
+    "reliability": null,
+    "justification": "There were a total of N = posters that were submitted for the student-poster competition during the 2018 conference and judged on a similar set of dimensions as those used to judge the quality of the talks."
+  },
+  {
+    "construct": "Publication status",
+    "normalized_construct": null,
+    "measured_by": "Google Scholar search",
+    "population": "530 submissions",
+    "setting": "post-conference tracking",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we tracked the publication status of all the submissions via Google Scholar searches and by emailing contact authors for submissions."
+  },
+  {
+    "construct": "Publication status",
+    "normalized_construct": null,
+    "measured_by": "Email contact",
+    "population": "530 submissions",
+    "setting": "post-conference tracking",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then we contacted via email all of the corresponding authors of the remaining submissions and asked if their submission had been published in a peer-reviewed journal and what the journal was."
+  },
+  {
+    "construct": "Journal impact factor",
+    "normalized_construct": null,
+    "measured_by": "Web of Science",
+    "population": "276 published submissions",
+    "setting": "post-conference tracking",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also separately identified the impact factor of each journal via Web of Science and Google Scholar. We used the (logged) impact factor from Web of Science as a metric of impact."
+  },
+  {
+    "construct": "Preference for review process",
+    "normalized_construct": null,
+    "measured_by": "Preference for review process survey",
+    "population": "173 SJDM members",
+    "setting": "online survey",
+    "statistic": "M = 5.8, [5.5, 6.1]",
+    "reliability": null,
+    "justification": "Overall, when asked to rate their preference on a 1 (strongly prefer single-blind) to 7 (strongly prefer double-blind) point scale, respondents reported a preference for double-blind review from the viewpoint of a prospective author (M = 5.8, [5.5, 6.1]), reviewer (M = 5.6, [5.3, 5.8]), or conference attendee (M = 5.4, [5.1, 5.7])."
+  },
+  {
+    "construct": "Fairness of review process",
+    "normalized_construct": null,
+    "measured_by": "Fairness of review process survey item",
+    "population": "173 SJDM members",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fairness of review process Rate each review process according to its fairness (1 = very unfair, 7 = very fair)."
+  },
+  {
+    "construct": "Institutional prestige",
+    "normalized_construct": null,
+    "measured_by": "Prestige Rating Survey",
+    "population": "65 reviewers",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other measure we collected was reviewers' subjective ratings of the prestige of the institutions. To do this, in the Spring of 2023 we contacted the reviewers and asked them to rate the prestige of a random subset of the institutions."
+  },
+  {
+    "construct": "Author gender",
+    "normalized_construct": null,
+    "measured_by": "Demographic information collection",
+    "population": "456 corresponding authors",
+    "setting": "submission process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the corresponding authors, we asked for information on gender, race, citizenship, year of Ph.D., area of Ph.D., and position."
+  },
+  {
+    "construct": "Author race/ethnicity",
+    "normalized_construct": null,
+    "measured_by": "Demographic information collection",
+    "population": "456 corresponding authors",
+    "setting": "submission process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the corresponding authors, we asked for information on gender, race, citizenship, year of Ph.D., area of Ph.D., and position."
+  },
+  {
+    "construct": "Author position",
+    "normalized_construct": null,
+    "measured_by": "Demographic information collection",
+    "population": "456 corresponding authors",
+    "setting": "submission process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the corresponding authors, we asked for information on gender, race, citizenship, year of Ph.D., area of Ph.D., and position."
+  },
+  {
+    "construct": "Coauthor seniority",
+    "normalized_construct": null,
+    "measured_by": "Demographic information collection",
+    "population": "530 submissions",
+    "setting": "submission process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the co-authors, we asked for gender and position, and we also have the institution for each author."
+  },
+  {
+    "construct": "Proportion of male authors",
+    "normalized_construct": null,
+    "measured_by": "Demographic information collection",
+    "population": "530 submissions",
+    "setting": "submission process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the co-authors, we asked for gender and position, and we also have the institution for each author."
+  },
+  {
+    "construct": "First-author position",
+    "normalized_construct": null,
+    "measured_by": "Demographic information collection",
+    "population": "456 corresponding authors",
+    "setting": "submission process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the corresponding authors, we asked for information on gender, race, citizenship, year of Ph.D., area of Ph.D., and position."
+  },
+  {
+    "construct": "First-author race",
+    "normalized_construct": null,
+    "measured_by": "Demographic information collection",
+    "population": "456 corresponding authors",
+    "setting": "submission process",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the corresponding authors, we asked for information on gender, race, citizenship, year of Ph.D., area of Ph.D., and position."
+  },
+  {
+    "construct": "Submission topic",
+    "normalized_construct": null,
+    "measured_by": "Topic model",
+    "population": "530 long abstracts",
+    "setting": "NLP analysis",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then used the model to calculate the posterior probability that each long abstract belonged to each of these three topics and assigned each submission the topic with the greatest posterior probability."
+  },
+  {
+    "construct": "Submission sentiment",
+    "normalized_construct": null,
+    "measured_by": "Sentiment analysis",
+    "population": "530 long abstracts",
+    "setting": "NLP analysis",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sentiment analysis assigned a score to each long abstract according to whether it had on average a positive or negative sentiment."
+  }
+]

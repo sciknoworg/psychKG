@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "time preferences",
+    "normalized_construct": null,
+    "measured_by": "truck task",
+    "population": "4,830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The truck task is a visual version of the Multiple Price List task of Coller and Williams (1999) used to elicit time preferences as developed by Alfonso et al. (2023)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "gumball machine task",
+    "population": "4,830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The gumball machine is a graphical version of the risk preferences task of Holt and Laury (2002), introduced by Vasco and Vazquez (2023)."
+  },
+  {
+    "construct": "cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "4,830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, we administered the Cognitive Reflection Test (CRT ) of Frederick (2005), with a version adapted for teenagers."
+  },
+  {
+    "construct": "probability understanding",
+    "normalized_construct": null,
+    "measured_by": "Delavande Test",
+    "population": "4,830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we included six questions to assess subjects' accuracy in probability understanding, as outlined by Delavande and Kohler (2009) 20 ."
+  },
+  {
+    "construct": "academic performance",
+    "normalized_construct": null,
+    "measured_by": "number of A grades (#As)",
+    "population": "4,830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then captured academic performance by summing these three variables in the number of A grades (#As)."
+  },
+  {
+    "construct": "expectations of university attendance",
+    "normalized_construct": null,
+    "measured_by": "expectations of achieving a university degree",
+    "population": "4,830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also have a dummy variable to identify repeaters and the expectations of subjects to achieve a university degree (expect)."
+  },
+  {
+    "construct": "social network characteristics",
+    "normalized_construct": null,
+    "measured_by": "friendship network measures",
+    "population": "4,830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employ network analysis for two distinct purposes: i) to assess the integration of students within the classroom, measuring factors such as popularity and centrality in the network, to which we propose a metric based on Gower and Legendre, 1986; and ii) to examine student relationships, probing potential peer effects on time and risk preferences stemming from direct friends."
+  },
+  {
+    "construct": "class characteristics",
+    "normalized_construct": null,
+    "measured_by": "class characteristics",
+    "population": "4,830 non-self-selected teenagers from 22 Spanish schools",
+    "setting": "self-administered questionnaire programmed in a tailored online platform named SAND",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our experiment was conducted in 207 classes. In addition to our primary variables of interest (gender and grade), our dataset includes several class characteristics, such as size 13 , the number of repeaters within the class, the number of students who did not complete the experiment (hereafter slackers), the number of migrants within the class, and the level of cohesion within the class (hereafter cohesivity)."
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = 26.85, SD = 7.41",
+    "reliability": "Cronbach's alpha = .88",
+    "justification": "Positive and negative affect were measured using the Positive and Negative Affect Schedule (PANAS) 21,22 ."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = 21.74, SD = 7.22",
+    "reliability": "Cronbach's alpha = .87",
+    "justification": "Positive and negative affect were measured using the Positive and Negative Affect Schedule (PANAS) 21,22 ."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = .81, SD = .70",
+    "reliability": "Cronbach's alpha = .90",
+    "justification": "Mental health status was measured using the short form of the Depression, Anxiety and Stress Scale (DASS-21) 23,24 . This questionnaire contains 21 items, 7 for each sub-scale: depression (e.g., \"I couldn't seem to experience any positive feeling at all\"), anxiety (e.g., \"I was aware of dryness in my mouth\"), and stress (e.g., \"I found it hard to wind down\")."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = .47, SD = .52",
+    "reliability": "Cronbach's alpha = .82",
+    "justification": "Mental health status was measured using the short form of the Depression, Anxiety and Stress Scale (DASS-21) 23,24 . This questionnaire contains 21 items, 7 for each sub-scale: depression (e.g., \"I couldn't seem to experience any positive feeling at all\"), anxiety (e.g., \"I was aware of dryness in my mouth\"), and stress (e.g., \"I found it hard to wind down\")."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = .86, SD = .58",
+    "reliability": "Cronbach's alpha = .82",
+    "justification": "Mental health status was measured using the short form of the Depression, Anxiety and Stress Scale (DASS-21) 23,24 . This questionnaire contains 21 items, 7 for each sub-scale: depression (e.g., \"I couldn't seem to experience any positive feeling at all\"), anxiety (e.g., \"I was aware of dryness in my mouth\"), and stress (e.g., \"I found it hard to wind down\")."
+  },
+  {
+    "construct": "mental health status",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mental health status was measured using the short form of the Depression, Anxiety and Stress Scale (DASS-21) 23,24 ."
+  },
+  {
+    "construct": "cognitive state empathy",
+    "normalized_construct": null,
+    "measured_by": "Measure of State Empathy (MSE)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = 14.07, SD = 3.04",
+    "reliability": "Cronbach's alpha = .84",
+    "justification": "State empathy was measured using the Measure of State Empathy (MSE) 25 scale. This is a 9-item scale containing three 3-item 7-point Likert sub-scales (0 = Not at all, 6 = Entirely) to measure state levels of cognitive (\"understanding how someone is feeling, but not necessarily also feeling it\"), affective (\"physically feeling the same way as another person is feeling\"), and compassionate empathy (\"in-the-moment feelings of compassion, sympathy or concern\") 40 ."
+  },
+  {
+    "construct": "affective state empathy",
+    "normalized_construct": null,
+    "measured_by": "Measure of State Empathy (MSE)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = 11.36, SD = 4.01",
+    "reliability": "Cronbach's alpha = .82",
+    "justification": "State empathy was measured using the Measure of State Empathy (MSE) 25 scale. This is a 9-item scale containing three 3-item 7-point Likert sub-scales (0 = Not at all, 6 = Entirely) to measure state levels of cognitive (\"understanding how someone is feeling, but not necessarily also feeling it\"), affective (\"physically feeling the same way as another person is feeling\"), and compassionate empathy (\"in-the-moment feelings of compassion, sympathy or concern\") 40 ."
+  },
+  {
+    "construct": "compassionate state empathy",
+    "normalized_construct": null,
+    "measured_by": "Measure of State Empathy (MSE)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = 13.92, SD = 3.25",
+    "reliability": "Cronbach's alpha = .66",
+    "justification": "State empathy was measured using the Measure of State Empathy (MSE) 25 scale. This is a 9-item scale containing three 3-item 7-point Likert sub-scales (0 = Not at all, 6 = Entirely) to measure state levels of cognitive (\"understanding how someone is feeling, but not necessarily also feeling it\"), affective (\"physically feeling the same way as another person is feeling\"), and compassionate empathy (\"in-the-moment feelings of compassion, sympathy or concern\") 40 ."
+  },
+  {
+    "construct": "psychological impact",
+    "normalized_construct": null,
+    "measured_by": "Impact of Event Scale-Revised (IES-R)",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = 1.58, SD = .94",
+    "reliability": "Cronbach's alpha = .93",
+    "justification": "The psychological impact of COVID-19 was measured using the Impact of Event Scale-Revised (IES-R) 26,27 ."
+  },
+  {
+    "construct": "altruistic behavior",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = 40.08, SD = 19.84",
+    "reliability": null,
+    "justification": "In the dictator game, participants were asked to imagine that they entered a room together with a stranger. There, participants would be allocated with 100 euros, and the stranger would not receive any money. They were told that they might give the stranger any sum of money, from 0 to 100 euros, and that the stranger would have to accept any offer."
+  },
+  {
+    "construct": "altruistic behavior",
+    "normalized_construct": null,
+    "measured_by": "altruistic/egoistic moral dilemmas",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "M = .54, SD = .12",
+    "reliability": null,
+    "justification": "Finally, we presented participants with 20 altruistic/egoistic moral dilemmas 10 . Each of the 20 dilemmas offered a more altruistic and a more egoistic decision alternative."
+  },
+  {
+    "construct": "egoistic behavior",
+    "normalized_construct": null,
+    "measured_by": "altruistic/egoistic moral dilemmas",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we presented participants with 20 altruistic/egoistic moral dilemmas 10 . Each of the 20 dilemmas offered a more altruistic and a more egoistic decision alternative."
+  },
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "framing problems",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "77.6% safe responses in Financial crisis-Gain frame",
+    "reliability": null,
+    "justification": "In all framing problems, Medicine/Action A were considered the safest option, and Medicine/Action B the risky option."
+  },
+  {
+    "construct": "utilitarian decision-making",
+    "normalized_construct": null,
+    "measured_by": "classic utilitarian/non-utilitarian moral dilemmas",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "74.3% 'Do nothing' in Footbridge vs 20.1% in Switch",
+    "reliability": null,
+    "justification": "In these dilemmas, utilitarian alternatives allow participants to sacrifice one person in order to save the lives of a group of people, hence maximizing the overall benefit."
+  },
+  {
+    "construct": "self-sacrifice",
+    "normalized_construct": null,
+    "measured_by": "classic utilitarian/non-utilitarian moral dilemmas",
+    "population": "641 participants from Spain",
+    "setting": "online survey",
+    "statistic": "14.2% of responses in both dilemmas",
+    "reliability": null,
+    "justification": "Additionally, we added the alternative option of self-sacrifice to both dilemmas 45 . Therefore, in the Switch dilemma, three options were available for participants: 1) Do nothing; 2) Flip the switch to the right (\"Sacrifice 1\"); and 3) Flip the switch to the left (\"Self-sacrifice\")."
+  }
+]

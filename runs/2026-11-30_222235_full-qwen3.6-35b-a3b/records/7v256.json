@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "preference for X",
+    "normalized_construct": null,
+    "measured_by": "preference learning task",
+    "population": "undergraduates and Amazon Mechanical Turk participants",
+    "setting": "laboratory and online tasks",
+    "statistic": "rank correlation ρ = 0.98 [0.97, 0.99]",
+    "reliability": null,
+    "justification": "All of our experiments used a preference learning task in which a hypothetical person makes a choice between multiple discrete options, each with multiple attributes."
+  }
+]

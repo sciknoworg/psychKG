@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "reciprocity",
+    "normalized_construct": null,
+    "measured_by": "modified iterated Ultimatum Game",
+    "population": "38 males comprising 19 dyads",
+    "setting": "simultaneous fMRI scanning",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate whether reciprocity during real-world, repeated dyadic exchanges elicits patterns of neural alignment, the present study performed functional magnetic resonance imaging on pairs of individuals simultaneously (dual-fMRI) while they played a modified iUG designed to encourage reciprocity."
+  },
+  {
+    "construct": "neural alignment",
+    "normalized_construct": null,
+    "measured_by": "dual-fMRI",
+    "population": "38 males comprising 19 dyads",
+    "setting": "simultaneous fMRI scanning",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate whether reciprocity during real-world, repeated dyadic exchanges elicits patterns of neural alignment, the present study performed functional magnetic resonance imaging on pairs of individuals simultaneously (dual-fMRI) while they played a modified iUG designed to encourage reciprocity."
+  },
+  {
+    "construct": "personality variables",
+    "normalized_construct": null,
+    "measured_by": "Action Control Scale (ACS-90)",
+    "population": "38 males comprising 19 dyads",
+    "setting": "exploratory analysis",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an exploratory analysis, we assessed whether performance of either player on the iUG was related to personality variables measured with the Action Control Scale (ACS-90) 31 ; and Interpersonal Reactivity Index (IRI) 32 ."
+  },
+  {
+    "construct": "personality variables",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI)",
+    "population": "38 males comprising 19 dyads",
+    "setting": "exploratory analysis",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an exploratory analysis, we assessed whether performance of either player on the iUG was related to personality variables measured with the Action Control Scale (ACS-90) 31 ; and Interpersonal Reactivity Index (IRI) 32 ."
+  },
+  {
+    "construct": "trait empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI)",
+    "population": "38 males comprising 19 dyads",
+    "setting": "exploratory analysis",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As an exploratory analysis, we assessed whether performance of either player on the iUG was related to personality variables measured with the Action Control Scale (ACS-90) 31 ; and Interpersonal Reactivity Index (IRI) 32 ."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Emotional N-back task",
+    "population": "children aged 9-10",
+    "setting": "scanner while collecting functional MRI data",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied the drift diffusion model (DDM) (33) to performance on the N-back task, a decision-making task probing working memory capacity, from 3707 children aged 9 to 10 in the Adolescent Brain Cognitive Development SM (ABCD) study (34)(35)(36)(37) baseline sample."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Emotional N-back task",
+    "population": "children aged 9-10",
+    "setting": "scanner while collecting functional MRI data",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We applied the drift diffusion model (DDM) (33) to performance on the N-back task, a decision-making task probing working memory capacity, from 3707 children aged 9 to 10 in the Adolescent Brain Cognitive Development SM (ABCD) study (34)(35)(36)(37) baseline sample."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Drift diffusion model",
+    "population": "children aged 9-10",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DDM has four main parameters. Drift rate (v) reflects the rate of evidence accumulation, where stronger drift rate leads to faster and more accurate decisions, due to less impact of noise."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Drift diffusion model",
+    "population": "children aged 9-10",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, non-decision time (ndt) captures the time spent on encoding the stimulus and motor response, where shorter nondecision time reflects that less time is spent on stimulus encoding and motor response."
+  },
+  {
+    "construct": "starting point bias",
+    "normalized_construct": null,
+    "measured_by": "Drift diffusion model",
+    "population": "children aged 9-10",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were more biased towards responding target in the 2-back condition, reflected in an increased starting point bias towards the target boundary."
+  },
+  {
+    "construct": "general cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "NIH toolbox",
+    "population": "children aged 9-10",
+    "setting": "computerized test battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We performed principal component analysis on uncorrected scores from all 7 tasks and included the first component in analyses as a measure of general cognitive ability."
+  },
+  {
+    "construct": "task accuracy",
+    "normalized_construct": null,
+    "measured_by": "Emotional N-back task",
+    "population": "children aged 9-10",
+    "setting": "scanner while collecting functional MRI data",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants with a task accuracy below 60% (N=468) were excluded, resulting in a sample of 7609 participants."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "Emotional N-back task",
+    "population": "children aged 9-10",
+    "setting": "scanner while collecting functional MRI data",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the python package HDDM (57) to model choice and response time data from the N-back task with Bayesian hierarchical estimation."
+  },
+  {
+    "construct": "speed-accuracy tradeoff",
+    "normalized_construct": null,
+    "measured_by": "Drift diffusion model",
+    "population": "children aged 9-10",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision threshold (a) captures the speed-accuracy tradeoff, where wider decision thresholds require more evidence to be accumulated to reach a decision."
+  }
+]

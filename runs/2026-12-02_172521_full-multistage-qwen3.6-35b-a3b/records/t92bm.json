@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "behavioral adaptation",
+    "normalized_construct": null,
+    "measured_by": "Object-Sorting Task",
+    "population": "Airport Scanner players",
+    "setting": "mobile application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first experiment, the relationship between prior experience and behavior adaptation was quantified in a simple binary decision task on the basis of trial condition."
+  },
+  {
+    "construct": "behavioral adaptation",
+    "normalized_construct": null,
+    "measured_by": "Visual Search Task",
+    "population": "Airport Scanner players",
+    "setting": "mobile application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiment 2 looked to replicate the data-driven analysis of Experiment 1 in a visual search task, to show that the same precise, statistical function held in a more complex task."
+  },
+  {
+    "construct": "behavioral adaptation",
+    "normalized_construct": null,
+    "measured_by": "Airport Scanner",
+    "population": "Airport Scanner players",
+    "setting": "mobile application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data were collected anonymously from users playing the publicly available mobile application, Airport Scanner (Kedlin Co., www.airportscannergame.com /airportscanner), as outlined in the Terms and Conditions agreed upon download and approved by the Institutional Review Board at The George Washington University."
+  },
+  {
+    "construct": "prior experience",
+    "normalized_construct": null,
+    "measured_by": "Object-Sorting Task",
+    "population": "Airport Scanner players",
+    "setting": "mobile application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Performance on each trial was evaluated as a function of the prior exposure to the current trial condition (i.e., prohibited or allowed item), across the first ten trials of the players' first session."
+  },
+  {
+    "construct": "prior experience",
+    "normalized_construct": null,
+    "measured_by": "Visual Search Task",
+    "population": "Airport Scanner players",
+    "setting": "mobile application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Performance on the current trial was evaluated as a function of the exposure to the current trial condition (target present or target absent)."
+  },
+  {
+    "construct": "prior experience",
+    "normalized_construct": null,
+    "measured_by": "Airport Scanner",
+    "population": "Airport Scanner players",
+    "setting": "mobile application",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data were collected from the same mobile application, Airport Scanner."
+  }
+]

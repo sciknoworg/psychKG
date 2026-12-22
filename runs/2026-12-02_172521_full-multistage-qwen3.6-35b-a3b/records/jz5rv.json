@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "information bias learning task",
+    "population": "online participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Studies that employ information bias learning tasks have reported that the learning rate is adjusted depending on the context."
+  },
+  {
+    "construct": "inverse temperature",
+    "normalized_construct": null,
+    "measured_by": "information bias learning task",
+    "population": "online participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Online participants, N=453, completed self-report measures and a probabilistic learning task twice 1.5 months apart, and data from the task were fitted using several reinforcement learning models."
+  },
+  {
+    "construct": "perseveration",
+    "normalized_construct": null,
+    "measured_by": "information bias learning task",
+    "population": "online participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Online participants, N=453, completed self-report measures and a probabilistic learning task twice 1.5 months apart, and data from the task were fitted using several reinforcement learning models."
+  },
+  {
+    "construct": "win-stay probability",
+    "normalized_construct": null,
+    "measured_by": "information bias learning task",
+    "population": "online participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we used the data from Time 1 as there were no noted differences between blocks and between time points, and focused on the four aspects of behaviors: choice accuracy before and after reversal, stay probability before and after reversal, stay probability per feedback condition, and win-stay/loss-shift probabilities."
+  },
+  {
+    "construct": "loss-shift probability",
+    "normalized_construct": null,
+    "measured_by": "information bias learning task",
+    "population": "online participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we used the data from Time 1 as there were no noted differences between blocks and between time points, and focused on the four aspects of behaviors: choice accuracy before and after reversal, stay probability before and after reversal, stay probability per feedback condition, and win-stay/loss-shift probabilities."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "information bias learning task",
+    "population": "online participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we used the data from Time 1 as there were no noted differences between blocks and between time points, and focused on the four aspects of behaviors: choice accuracy before and after reversal, stay probability before and after reversal, stay probability per feedback condition, and win-stay/loss-shift probabilities."
+  },
+  {
+    "construct": "stay probability",
+    "normalized_construct": null,
+    "measured_by": "information bias learning task",
+    "population": "online participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we used the data from Time 1 as there were no noted differences between blocks and between time points, and focused on the four aspects of behaviors: choice accuracy before and after reversal, stay probability before and after reversal, stay probability per feedback condition, and win-stay/loss-shift probabilities."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "crossing onset times",
+    "normalized_construct": null,
+    "measured_by": "button-pressing approach",
+    "population": "University participants",
+    "setting": "virtual reality experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "An alternative approach would have been to let the pedestrians physically walk to cross the virtual road, but in Study 1 we opted for this button-pressing approach instead, to make it easier to identify the timing of the crossing decision, and to minimise the impact of different preferred walking speeds between participants as a possible source of variability in their crossing decisions."
+  }
+]

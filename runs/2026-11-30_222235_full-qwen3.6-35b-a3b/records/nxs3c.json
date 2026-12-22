@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "fingerprint identification performance",
+    "normalized_construct": null,
+    "measured_by": "12-point scale",
+    "population": "professional fingerprint examiners and novice participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each pair consisted of a crime-scene \"latent\" fingerprint and a fully rolled \"arrest\" fingerprint, and participants were asked to provide a rating on a 12-point scale ranging from 1 (Sure Different) to 12 (Sure Same)."
+  },
+  {
+    "construct": "absolute confidence",
+    "normalized_construct": null,
+    "measured_by": "12-point scale",
+    "population": "professional fingerprint examiners and novice participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured people's absolute confidence on each trial by first collapsing across same and different on our 12-point scale, which ranged from 1 (Sure Different) to 12 (Sure Same), so each rating ranged from 1 (Unsure) to 6 (Sure)."
+  },
+  {
+    "construct": "formal experience",
+    "normalized_construct": null,
+    "measured_by": "self-report question",
+    "population": "professional fingerprint examiners and novice participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the beginning of the experiment, each participant was asked to indicate how many years of formal experience they have with fingerprints."
+  }
+]

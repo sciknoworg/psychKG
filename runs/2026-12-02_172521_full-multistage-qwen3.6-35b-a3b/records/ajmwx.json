@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "subjective ratings",
+    "normalized_construct": null,
+    "measured_by": "scale from -10 to 10",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the rating phase, subjects rated 70 snack food items on a scale from -10 to 10."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "choice phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the choice phase, subjects chose between two previously rated items."
+  },
+  {
+    "construct": "fixation time",
+    "normalized_construct": null,
+    "measured_by": "eye fixation series",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, the data of interest consisted of the previously collected ratings of the presented items and the eye fixation series summarized as a binary sequence with values \"left\" and \"right\", with the corresponding fixation times."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "total fixation time",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We are not fitting reaction times, but instead total fixation time."
+  }
+]

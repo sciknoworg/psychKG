@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.3
+    },
+    "record": {
+      "construct": "performance prediction",
+      "normalized_construct": null,
+      "measured_by": "performance prediction probabilities",
+      "population": "MTurk participants",
+      "setting": "online survey",
+      "statistic": "F(1, 214) = 34.89, p < .001, η 2 = .10",
+      "reliability": null,
+      "justification": "In this study, participants provided a percentage chance prediction for each of the ten contestants to score in the top-half on a new ten-item geography test."
+    }
+  }
+]

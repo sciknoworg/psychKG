@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "unrealistic optimism",
+    "normalized_construct": null,
+    "measured_by": "variable target age task",
+    "population": "English population over age 50",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We call this measure of the \"variable target age task\"."
+  },
+  {
+    "construct": "unrealistic optimism",
+    "normalized_construct": null,
+    "measured_by": "static target age task",
+    "population": "English population over age 50",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We call this measure of the \"static target age task\"."
+  },
+  {
+    "construct": "perception of memory",
+    "normalized_construct": null,
+    "measured_by": "word recall task",
+    "population": "English population over age 50",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all Waves of data, ELSA also assessed respondents' memory, using an immediate and delayed word recall task."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Midlife Development Inventory",
+    "population": "English population over age 50",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = 0.75 to 0.80",
+    "justification": "To test this proposition, we use data on the Big Five personality traits-Extraversion, Agreeableness, Conscientiousness, Neuroticism and Openness to experience-which were assessed at Wave 5 using a version of the Midlife Development Inventory, which has previously used in the US Health and Retirement Survey (Lachman & Weaver, 1997)."
+  }
+]

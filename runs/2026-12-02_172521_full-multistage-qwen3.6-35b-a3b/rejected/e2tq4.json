@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 79.4
+    },
+    "record": {
+      "construct": "cognitive reflection",
+      "normalized_construct": null,
+      "measured_by": "Cognitive Reflection Test (CRT)",
+      "population": "participants from the Heidelberg Psychology Department",
+      "setting": "laboratory session",
+      "statistic": "4.21 (SD = 2.15)",
+      "reliability": "α = .75",
+      "justification": "Cognitive reflection was assessed with an extended version of the CRT that included four additional problems (Frederick, 2005; Toplak et al., 2014)"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 71.7
+    },
+    "record": {
+      "construct": "fluid intelligence",
+      "normalized_construct": null,
+      "measured_by": "Raven's Advanced Progressive Matrices (APM)",
+      "population": "participants from the Heidelberg Psychology Department",
+      "setting": "laboratory session",
+      "statistic": "11.01 (SD = 2.27)",
+      "reliability": "α = .78",
+      "justification": "To assess individual differences in cognitive abilities, we measured working memory capacity with the operation span task (Turner & Engle, 1989) following the recommendations for partial scoring by Conway et al. (2005) and fluid intelligence with an 18-item version of Raven's Advanced Progressive Matrices (APM; Raven et al., 1994)."
+    }
+  }
+]

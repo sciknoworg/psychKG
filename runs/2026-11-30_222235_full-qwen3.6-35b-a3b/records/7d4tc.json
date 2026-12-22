@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory (BDI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The screening questionnaire also included a basic demographic survey, Beck Depression Inventory (BDI: to index depression symptoms; Beck, Steer, and Carbin, 1988), Beck Anxiety Inventory (BAI: to index clinical anxious symptoms; , State-Trait Anxiety Inventory (STAI: to index stateand trait-anxiety; Spielberger et al., 1983) and Positive and Negative affect schedule (PANAS: to index currently positive and negative affect; Watson, Clark, and Tellegen, 1988)."
+  },
+  {
+    "construct": "clinical anxious symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Anxiety Inventory (BAI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The screening questionnaire also included a basic demographic survey, Beck Depression Inventory (BDI: to index depression symptoms; Beck, Steer, and Carbin, 1988), Beck Anxiety Inventory (BAI: to index clinical anxious symptoms; , State-Trait Anxiety Inventory (STAI: to index stateand trait-anxiety; Spielberger et al., 1983) and Positive and Negative affect schedule (PANAS: to index currently positive and negative affect; Watson, Clark, and Tellegen, 1988)."
+  },
+  {
+    "construct": "state and trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The screening questionnaire also included a basic demographic survey, Beck Depression Inventory (BDI: to index depression symptoms; Beck, Steer, and Carbin, 1988), Beck Anxiety Inventory (BAI: to index clinical anxious symptoms; , State-Trait Anxiety Inventory (STAI: to index stateand trait-anxiety; Spielberger et al., 1983) and Positive and Negative affect schedule (PANAS: to index currently positive and negative affect; Watson, Clark, and Tellegen, 1988)."
+  },
+  {
+    "construct": "currently positive and negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative affect schedule (PANAS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The screening questionnaire also included a basic demographic survey, Beck Depression Inventory (BDI: to index depression symptoms; Beck, Steer, and Carbin, 1988), Beck Anxiety Inventory (BAI: to index clinical anxious symptoms; , State-Trait Anxiety Inventory (STAI: to index stateand trait-anxiety; Spielberger et al., 1983) and Positive and Negative affect schedule (PANAS: to index currently positive and negative affect; Watson, Clark, and Tellegen, 1988)."
+  },
+  {
+    "construct": "emotional states",
+    "normalized_construct": null,
+    "measured_by": "exit questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The exit questionnaire required subjects to retrieve and report their emotional state on a 7-point scale and to explain the strategies they used in the task. For the self-reported emotions, subjects were asked to separately rate how often they felt seven emotional-states (i.e., Anxiety, Fear, Happiness, Sadness, Anger, Surprise and Disgust) during the threat condition (from 0 (never) to 7 (every time))."
+  },
+  {
+    "construct": "skin conductance responses",
+    "normalized_construct": null,
+    "measured_by": "Skin Conductance Responses (SCRs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The SCRs were measured by Ag/AgCl electrodes filled with gel, and recorded via an amplifier and the software Vsrrp98 (version 7.29)."
+  },
+  {
+    "construct": "learning performance",
+    "normalized_construct": null,
+    "measured_by": "probabilistic instrumental learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects performed a probabilistic instrumental learning task adapted from previous imaging, developmental and clinical studies (Palminteri et al., 2015;Palminteri et al., 2016;Salvador et al., 2017)."
+  },
+  {
+    "construct": "post-learning preferences",
+    "normalized_construct": null,
+    "measured_by": "transfer task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the learning task, subjects performed a transfer task (Palminteri et al., 2015)."
+  },
+  {
+    "construct": "pain threshold",
+    "normalized_construct": null,
+    "measured_by": "visual analog scaling",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This was achieved using a staircase procedure asking subjects to evaluate the painfulness of delivered electric shocks on a visual analog scaling ranging from 0 (not painful at all) to 10 (Extremely painful) (Engelmann et al., 2015;Engelmann et al., 2019;Story et al., 2013)."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "reaction times",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We inspected this possibility by analyzing reaction times across the two conditions, which is generally considered one of the hallmark measures of cognitive load (Pashler, 1994)."
+  }
+]

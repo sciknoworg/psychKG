@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "confidence in ability to handle financial shock",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants were asked how confident they were in their ability to handle a specific type and size of financial shock, and rated their confidence on a scale from 1 to 4 (1=could, 2=probably could, 3=probably could not, 4=could not)."
+  },
+  {
+    "construct": "coping methods",
+    "normalized_construct": null,
+    "measured_by": "coping methods question",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were subsequently asked what methods they would use to handle a financial shock by answering the question: \"If you were to face this unexpected $400 ($2,000) shortage (expense) in the next month, what methods would you use to (attempt to) handle this situation?\""
+  },
+  {
+    "construct": "coping difficulty",
+    "normalized_construct": null,
+    "measured_by": "7-point coping difficulty scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, participants rated how difficult it would be to cope with the scenario (1=I will not have any difficulty, 7=I will have significant difficulties), how much impact it would have on their daily life (1=It will have no negative impact whatsoever, 7=It will have significant negative impacts), how much they agreed with the statement that the shock felt like a pure loss to them (1=completely disagree, 4=neutral, 7=completely agree), and how willing they would be to save money for future unexpected shocks (1=not willing at all, 4=neutral, 7=very willing)."
+  },
+  {
+    "construct": "impact on daily life",
+    "normalized_construct": null,
+    "measured_by": "7-point impact on daily life scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, participants rated how difficult it would be to cope with the scenario (1=I will not have any difficulty, 7=I will have significant difficulties), how much impact it would have on their daily life (1=It will have no negative impact whatsoever, 7=It will have significant negative impacts), how much they agreed with the statement that the shock felt like a pure loss to them (1=completely disagree, 4=neutral, 7=completely agree), and how willing they would be to save money for future unexpected shocks (1=not willing at all, 4=neutral, 7=very willing)."
+  },
+  {
+    "construct": "perception of loss",
+    "normalized_construct": null,
+    "measured_by": "7-point loss perception scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, participants rated how difficult it would be to cope with the scenario (1=I will not have any difficulty, 7=I will have significant difficulties), how much impact it would have on their daily life (1=It will have no negative impact whatsoever, 7=It will have significant negative impacts), how much they agreed with the statement that the shock felt like a pure loss to them (1=completely disagree, 4=neutral, 7=completely agree), and how willing they would be to save money for future unexpected shocks (1=not willing at all, 4=neutral, 7=very willing)."
+  },
+  {
+    "construct": "willingness to save",
+    "normalized_construct": null,
+    "measured_by": "7-point willingness to save scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, participants rated how difficult it would be to cope with the scenario (1=I will not have any difficulty, 7=I will have significant difficulties), how much impact it would have on their daily life (1=It will have no negative impact whatsoever, 7=It will have significant negative impacts), how much they agreed with the statement that the shock felt like a pure loss to them (1=completely disagree, 4=neutral, 7=completely agree), and how willing they would be to save money for future unexpected shocks (1=not willing at all, 4=neutral, 7=very willing)."
+  },
+  {
+    "construct": "savings amount",
+    "normalized_construct": null,
+    "measured_by": "monthly savings amount question",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then asked how much money they would be able to save on a monthly basis for financial emergencies, and provided a long answer text box to describe how their lifestyle would change and whether it would require them to make sacrifices that have long-term consequences."
+  },
+  {
+    "construct": "feeling about oneself",
+    "normalized_construct": null,
+    "measured_by": "self-feeling scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After writing out the description, participants responded to two questions that measured how they were feeling about themselves at the moment: \"How do you feel about yourself right now?\" (1=not positive at all, 4=neutral, 7=very positive); and \"How confident are you that you will be able to handle problems arising in the future?\" (1=not confident at all, 4=neutral, 7=very confident)."
+  },
+  {
+    "construct": "self-confidence",
+    "normalized_construct": null,
+    "measured_by": "future self-confidence scale",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After writing out the description, participants responded to two questions that measured how they were feeling about themselves at the moment: \"How do you feel about yourself right now?\" (1=not positive at all, 4=neutral, 7=very positive); and \"How confident are you that you will be able to handle problems arising in the future?\" (1=not confident at all, 4=neutral, 7=very confident)."
+  }
+]

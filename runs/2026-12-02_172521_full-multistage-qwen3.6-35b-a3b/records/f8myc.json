@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Hare Psychopathy Checklist-Revised",
+    "population": "male prison inmates",
+    "setting": "semi-structured interview and file review",
+    "statistic": "16.9 (SD = 7.0)",
+    "reliability": null,
+    "justification": "The Psychopathy Checklist -Revised (PCL-R) is a psychological assessment tool developed by Robert D. Hare and currently the standard method for measuring and identifying psychopathic personality traits in offenders."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "male prison inmates",
+    "setting": "economic game administered in prison",
+    "statistic": "59/41 (€ self/€ other)",
+    "reliability": null,
+    "justification": "We found no evidence for a relationship between any of the tasks measuring social preferences in our study (Dictator and Ultimatum Games, Social Value Orientation, and one-shot 2x2 games) and psychopathy as measured by the overall Hare Psychopathy Checklist-Revised score or either of the two factors."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "male prison inmates",
+    "setting": "economic game administered in prison",
+    "statistic": "50/50",
+    "reliability": null,
+    "justification": "We found no evidence for a relationship between any of the tasks measuring social preferences in our study (Dictator and Ultimatum Games, Social Value Orientation, and one-shot 2x2 games) and psychopathy as measured by the overall Hare Psychopathy Checklist-Revised score or either of the two factors."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "Social Value Orientation",
+    "population": "male prison inmates",
+    "setting": "economic game administered in prison",
+    "statistic": "86% prosocial",
+    "reliability": null,
+    "justification": "We found no evidence for a relationship between any of the tasks measuring social preferences in our study (Dictator and Ultimatum Games, Social Value Orientation, and one-shot 2x2 games) and psychopathy as measured by the overall Hare Psychopathy Checklist-Revised score or either of the two factors."
+  },
+  {
+    "construct": "social preferences",
+    "normalized_construct": null,
+    "measured_by": "2x2 games",
+    "population": "male prison inmates",
+    "setting": "economic game administered in prison",
+    "statistic": "r = -0.0050, p = 0.9814",
+    "reliability": null,
+    "justification": "We found no evidence for a relationship between any of the tasks measuring social preferences in our study (Dictator and Ultimatum Games, Social Value Orientation, and one-shot 2x2 games) and psychopathy as measured by the overall Hare Psychopathy Checklist-Revised score or either of the two factors."
+  }
+]

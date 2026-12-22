@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "cooperative decision-making",
+    "normalized_construct": null,
+    "measured_by": "modified Public Goods Game",
+    "population": "37 Chinese adults",
+    "setting": "fMRI experiment",
+    "statistic": "M=53.77%, SD= 29.92% (gain context), M=50.18%, SD=27.15% (loss context)",
+    "reliability": null,
+    "justification": "On average across all trials, the mean percentage of contribution in the gain context (M=53.77%, SD= 29.92%) was not significant different as compared to the loss context (M=50.18%, SD=27.15%), t=0.628, p>0.05 (Figure 2a)."
+  },
+  {
+    "construct": "reciprocal behavior",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "37 Chinese adults",
+    "setting": "behavioral experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The mean and the standard deviation of the percentage of repayment were calculated for each participant (Supplementary)."
+  }
+]

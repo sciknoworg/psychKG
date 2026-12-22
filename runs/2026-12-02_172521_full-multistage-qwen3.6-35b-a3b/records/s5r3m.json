@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "diffusion modelling",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We combined diffusion modelling with high-density EEG to identify which processing stages differ between 50 autistic and 50 typically developing children aged 6-14 years during two visual motion tasks."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "high-density EEG",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We combined diffusion modelling with high-density EEG to identify which processing stages differ between 50 autistic and 50 typically developing children aged 6-14 years during two visual motion tasks."
+  },
+  {
+    "construct": "sensory evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "diffusion modelling",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The drift-rate reflects the rate of evidence accumulation, with information being accumulated more rapidly in more sensitive individuals and in conditions with stronger sensory evidence."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "diffusion modelling",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Boundary separation, a, reflects the distance between the two bounds, indexing response caution."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "diffusion modelling",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Non-decision time, ter, is the time taken for nondecision processes including sensory encoding and response generation."
+  },
+  {
+    "construct": "ADHD symptoms",
+    "normalized_construct": null,
+    "measured_by": "Swanson, Nolan and Pelham-IV Questionnaire (SNAP-IV)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As decision-making parameters have also been shown to diverge in children with inattentive and hyperactive symptoms 20,45 , we also collected parent-report ratings on 9 items assessing children's inattention and 9 items assessing hyperactivity/impulsivity, from the DSM-IV 46 criteria for ADHD as used in the Swanson, Nolan and Pelham-IV Questionnaire (SNAP-IV 47 ; https://www.amerihealth.com/pdfs/providers/resources/worksheets/prevhealth_swan.pdf)."
+  },
+  {
+    "construct": "inattention",
+    "normalized_construct": null,
+    "measured_by": "Swanson, Nolan and Pelham-IV Questionnaire (SNAP-IV)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As decision-making parameters have also been shown to diverge in children with inattentive and hyperactive symptoms 20,45 , we also collected parent-report ratings on 9 items assessing children's inattention and 9 items assessing hyperactivity/impulsivity, from the DSM-IV 46 criteria for ADHD as used in the Swanson, Nolan and Pelham-IV Questionnaire (SNAP-IV 47 ; https://www.amerihealth.com/pdfs/providers/resources/worksheets/prevhealth_swan.pdf)."
+  },
+  {
+    "construct": "hyperactivity/impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Swanson, Nolan and Pelham-IV Questionnaire (SNAP-IV)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As decision-making parameters have also been shown to diverge in children with inattentive and hyperactive symptoms 20,45 , we also collected parent-report ratings on 9 items assessing children's inattention and 9 items assessing hyperactivity/impulsivity, from the DSM-IV 46 criteria for ADHD as used in the Swanson, Nolan and Pelham-IV Questionnaire (SNAP-IV 47 ; https://www.amerihealth.com/pdfs/providers/resources/worksheets/prevhealth_swan.pdf)."
+  },
+  {
+    "construct": "reading ability",
+    "normalized_construct": null,
+    "measured_by": "Test of Word Reading Efficiency - 2nd Edition (TOWRE-2)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As we expected a relationship between dyslexia and perceptual decision-making 42 , we measured reading ability with the Test of Word Reading Efficiency - 2 nd Edition (TOWRE-2 43 ) and measured spelling ability using the Wechsler Individual Achievement Test (WIAT-III 44 ) in all participants (see Table 1 for standard scores)."
+  },
+  {
+    "construct": "spelling ability",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Individual Achievement Test (WIAT-III)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As we expected a relationship between dyslexia and perceptual decision-making 42 , we measured reading ability with the Test of Word Reading Efficiency - 2 nd Edition (TOWRE-2 43 ) and measured spelling ability using the Wechsler Individual Achievement Test (WIAT-III 44 ) in all participants (see Table 1 for standard scores)."
+  },
+  {
+    "construct": "performance IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scales of Intelligence, 2nd edition (WASI-II)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All children included in the dataset had normal or corrected-to-normal acuity, as measured by a Snellen acuity chart, and no evidence of intellectual disability (verbal IQ > 70 and performance IQ > 70 on the Wechsler Abbreviated Scales of Intelligence, 2 nd edition [WASI-II 39 ])."
+  },
+  {
+    "construct": "autism",
+    "normalized_construct": null,
+    "measured_by": "Autism Diagnostic Observation Schedule, 2nd edition (ADOS-2)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The autistic children also completed module 3 or 4 of the ADOS-2."
+  },
+  {
+    "construct": "autism",
+    "normalized_construct": null,
+    "measured_by": "Social Communication Questionnaire (SCQ)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All typically developing children included in the dataset scored below the cut-off for autism (<15) on the Social Communication Questionnaire (SCQ 40 ) completed by parents. All autistic children included in the dataset had an independent clinical diagnosis of autism, and scored above the cut-off for an autism spectrum condition on the Social Communication Questionnaire (≥15)"
+  },
+  {
+    "construct": "visual acuity",
+    "normalized_construct": null,
+    "measured_by": "Snellen acuity test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants initially completed a Snellen acuity test to confirm normal or corrected-to-normal vision."
+  },
+  {
+    "construct": "motion processing sensitivity",
+    "normalized_construct": null,
+    "measured_by": "motion coherence task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first task was a motion coherence task, which has been used extensively with autistic populations (see [26], for review). In this task, participants are required to discriminate the direction of motion carried by coherently moving signal dots in a field of randomly moving noise dots [22][23][24] ."
+  },
+  {
+    "construct": "motion processing sensitivity",
+    "normalized_construct": null,
+    "measured_by": "direction integration task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second task was a direction integration task in which participants are required to discriminate the average direction of dots moving in directions sampled from a Gaussian distribution, with difficulty being manipulated by increasing the variability of dot directions 22,27 ."
+  },
+  {
+    "construct": "motion processing sensitivity",
+    "normalized_construct": null,
+    "measured_by": "diffusion modelling",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The drift-rate reflects the rate of evidence accumulation, with information being accumulated more rapidly in more sensitive individuals and in conditions with stronger sensory evidence."
+  }
+]

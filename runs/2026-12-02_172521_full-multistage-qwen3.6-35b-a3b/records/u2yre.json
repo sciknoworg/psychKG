@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "mathematics achievement",
+    "normalized_construct": null,
+    "measured_by": "Épreuves Standardisées (ÉpStan)",
+    "population": "7,016 students in 151 primary schools in Luxembourg",
+    "setting": "paper-and-pencil format",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ÉpStan assesses all students in Grades 1, 3, 5, 7, and 9 in Luxembourg at the beginning of every school year. By doing so, every student who follows the usual path through school is tested every other year. Data on the students are collected in three main areas: academic competencies (in mathematics and languages), motivation and emotion, and background variables (e.g., language background and SES)."
+  },
+  {
+    "construct": "language achievement",
+    "normalized_construct": null,
+    "measured_by": "Épreuves Standardisées (ÉpStan)",
+    "population": "7,016 students in 151 primary schools in Luxembourg",
+    "setting": "paper-and-pencil format",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ÉpStan assesses all students in Grades 1, 3, 5, 7, and 9 in Luxembourg at the beginning of every school year. By doing so, every student who follows the usual path through school is tested every other year. Data on the students are collected in three main areas: academic competencies (in mathematics and languages), motivation and emotion, and background variables (e.g., language background and SES)."
+  },
+  {
+    "construct": "migration status",
+    "normalized_construct": null,
+    "measured_by": "parent questionnaire",
+    "population": "7,016 students in 151 primary schools in Luxembourg",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To indicate a child's migration status, parents further specified where they and their child were born. This was translated into three categories of migration status: \"native,\" \"first generation,\" and \"second generation.\""
+  },
+  {
+    "construct": "language spoken at home",
+    "normalized_construct": null,
+    "measured_by": "parent questionnaire",
+    "population": "7,016 students in 151 primary schools in Luxembourg",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To complement their parents' answers to the questionnaire, the first graders also answered a questionnaire on the language(s) they spoke with their parents. Not speaking any Luxembourgish at home could be considered a disadvantage for students in Grade 1 because both the testing and the preschool instruction were in Luxembourgish. Therefore, we coded the language(s) spoken at home as a dummy variable to distinguish between students who spoke Luxembourgish with at least one parent (reference category) and those who did not speak any Luxembourgish at home."
+  },
+  {
+    "construct": "sex",
+    "normalized_construct": null,
+    "measured_by": "Ministry of National Education, Students, and Youth data set",
+    "population": "7,016 students in 151 primary schools in Luxembourg",
+    "setting": "data set",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, a data set from the Ministry of National Education, Students, and Youth provided information on the students' sex, with 50% (2015-2017) and 49% (2017-2019) girls in the samples."
+  }
+]

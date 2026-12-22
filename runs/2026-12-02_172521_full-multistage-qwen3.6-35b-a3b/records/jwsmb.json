@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "motion discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected behavioural and EEG data from 96 six-to twelve-year-olds and 20 adults completing a motion discrimination task."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Bayesian diffusion models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we used hierarchical Bayesian diffusion models to decompose performance in a perceptual task into separate processing components, testing age-related differences in model parameters and links to neural data."
+  },
+  {
+    "construct": "boundary separation",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Bayesian diffusion models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Younger children had lower drift rates (reduced sensitivity), wider boundary separation (increased response caution) and longer non-decision times than older children and adults."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Bayesian diffusion models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Younger children had lower drift rates (reduced sensitivity), wider boundary separation (increased response caution) and longer non-decision times than older children and adults."
+  },
+  {
+    "construct": "response caution",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Bayesian diffusion models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Younger children had lower drift rates (reduced sensitivity), wider boundary separation (increased response caution) and longer non-decision times than older children and adults."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "hierarchical Bayesian diffusion models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The drift rate reflects the within-trial average rate of evidence accumulation (δ; Figure 1), which is determined by the quality of sensory evidence (e.g., higher drift rates will be obtained if there is a higher signal-to-noise ratio in a stimulus) and the observer's sensitivity to a given stimulus."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "electroencephalography",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The slope of ramping activity in similar components has been related to drift rates, with steeper slopes reflecting higher drift rates (Dmochowski & Norcia, 2015;Kelly & O'Connell, 2013)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Reliable Components Analysis",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As in Manning et al. (2019), we used a dimensionality reduction techniquereliable components analysis (RCA; Dmochowski et al., 2012;Dmochowski et al., 2014; Dmochowski & Norcia, 2015)to identify components that maximised spatiotemporal trialto-trial reliability."
+  }
+]

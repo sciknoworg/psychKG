@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "deceptive behaviour",
+    "normalized_construct": null,
+    "measured_by": "Temptation to Lie Card Game",
+    "population": "124 adults",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Temptation to Lie Card Game is an experimental paradigm that investigates intentional deceiving related to monetary reward."
+  },
+  {
+    "construct": "impression management",
+    "normalized_construct": null,
+    "measured_by": "Balance Inventory of Desirable Responding - Short Version",
+    "population": "124 adults",
+    "setting": "online questionnaire",
+    "statistic": "ρ = -0.40, p < 0.001",
+    "reliability": null,
+    "justification": "Moreover, the rate of egoistic lies during both reputation conditions was negatively correlated with the scores at the Impression Management subscale of the BIDR (low reputation risk: ρ = -0.40, p < 0.001; high reputation risk: ρ = -0.38, p < 0.001), which measures a bias towards pleasing others (Hart et al., 2015)."
+  },
+  {
+    "construct": "amorality",
+    "normalized_construct": null,
+    "measured_by": "Machiavellian Personality Scale",
+    "population": "124 adults",
+    "setting": "online questionnaire",
+    "statistic": "ρ = 0.37, p < 0.001",
+    "reliability": null,
+    "justification": "A higher rate of egoistic lies during both reputation conditions was associated with higher scores at the Amorality subscale of the MPS (low reputation risk: ρ = 0.37, p < 0.001; high reputation risk: ρ = 0.30, p = 0.001), which measures a tendency to disregard moral standards and value behaviours that benefit oneself at the expense of others (amoral manipulation) (Dahling et al., 2009)."
+  }
+]

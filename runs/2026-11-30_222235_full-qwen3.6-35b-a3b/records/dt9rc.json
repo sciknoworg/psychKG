@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "random-dot motion stimulus task",
+    "population": "20 volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to decide about the net direction of the dot-motion and indicate their decision, as fast and accurately as possible by pressing one of the two keys on the keyboard with their left hand."
+  },
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "scale of 0-6",
+    "population": "20 volunteers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, participants reported the confidence level of the decision on a scale of 0-6."
+  },
+  {
+    "construct": "metacognitive accuracy",
+    "normalized_construct": null,
+    "measured_by": "ROC curve analysis",
+    "population": "20 volunteers",
+    "setting": null,
+    "statistic": "t(19) = 0.25, p=0.8",
+    "reliability": null,
+    "justification": "Metacognitive accuracy [19] , i.e. how the confidence is correctly associated with the accuracy of decision, was calculated and compared between different force levels."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "random-dot motion stimulus task",
+    "population": "20 volunteers",
+    "setting": null,
+    "statistic": "average RT; 1025ms for the force condition, 1047 for the non-force condition, p<0.001",
+    "reliability": null,
+    "justification": "Participants were asked to decide about the net direction of the dot-motion and indicate their decision, as fast and accurately as possible by pressing one of the two keys on the keyboard with their left hand."
+  }
+]

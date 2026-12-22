@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "line length identification task",
+    "population": "university students",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For both discrete and continuous responses, we scored accuracy in terms of the proportion of responses that fell within equal-width adjoining ranges around the stimulus values (e.g., , and 350-500 pixels for three stimuli)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "hue identification task",
+    "population": "graduate students",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to match the accuracy criterion across all conditions, responses were considered correct if they were within 7 degrees of the center of the location of the true dominant dot color."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "line length identification task",
+    "population": "university students",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response times are the time to move the mouse from the center to the edge of the semi-circle."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "hue identification task",
+    "population": "graduate students",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As soon as the mouse cursor crossed this boundary, their response time was recorded and their response was graded as correct or incorrect."
+  },
+  {
+    "construct": "response deviations",
+    "normalized_construct": null,
+    "measured_by": "line length identification task",
+    "population": "university students",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response deviations are the raw difference between the response a participant gave and the response they were supposed to give, whether that was the center of a stimulus category (discrete condition) or the actual position of the stimulus length on the response scale (continuous condition)."
+  },
+  {
+    "construct": "similarity",
+    "normalized_construct": null,
+    "measured_by": "similarity rating task",
+    "population": "graduate students",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants simply had to compare the two colors on the screen and assign a value from 0 (opposite) to 100 (identical) indicating how similar to one another they thought the colors were."
+  },
+  {
+    "construct": "hue discrimination",
+    "normalized_construct": null,
+    "measured_by": "hue identification task",
+    "population": "graduate students",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants' task was to identify which color was the dominant color in the display, match it to the alternatives shown surrounding the dot display (Figure 12, top right), and respond by moving their mouse to the corresponding hue in the display of alternatives."
+  }
+]

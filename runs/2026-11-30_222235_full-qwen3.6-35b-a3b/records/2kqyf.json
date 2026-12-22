@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "6-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants reported the confidence in their decision on a 6-point scale with the following labels: \"sure error\", \"probably error\", \"guess error\", \"guess correct\", \"probably correct\" and \"certainly correct\" (reversed order for half of the participants), using the keys 1, 2, 3, 8, 9 and 0 with the ring, middle and index finger of both hands."
+  },
+  {
+    "construct": "awareness of feedback manipulation",
+    "normalized_construct": null,
+    "measured_by": "open-ended question",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first question was an open-ended question inviting participants to share anything unusual they noticed about the experiment."
+  },
+  {
+    "construct": "perceived helpfulness of feedback",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The next two questions prompted how much participants felt feedback helped them assess how well they performed, and how much they felt feedback closely tracked their performance. Answers for these two questions were made on a 5-point Likert scale."
+  },
+  {
+    "construct": "understanding of feedback",
+    "normalized_construct": null,
+    "measured_by": "multiple choice list",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, we checked the level of understanding of feedback by showing an example feedback of 81%. Participants were instructed to select all true propositions within a list."
+  }
+]

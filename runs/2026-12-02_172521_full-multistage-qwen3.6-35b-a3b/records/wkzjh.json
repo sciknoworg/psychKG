@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "goal-directed planning",
+    "normalized_construct": null,
+    "measured_by": "two-stage binary choice task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, to maximize reinforcement in this task, responses must remain sensitive to these \"reversals\" and adjust by either \"staying\" on the same stage 1 action or \"switching\" to the other based on the most recent trial outcome (reinforced/nonreinforced) in a goal-directed manner."
+  },
+  {
+    "construct": "habitual action sequences",
+    "normalized_construct": null,
+    "measured_by": "two-stage binary choice task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, our aim was to assess whether stress prompted the usage of habitual action sequences over the selection of discrete goaldirected actions in a serial decision task. We trained 16 female Long Evans rats in a two-stage binary choice task and performed two probe tests, one following acute restraint stress and one under control conditions, to identify how stress affected higher-level planning of behavior and intermediate action structures."
+  },
+  {
+    "construct": "action chunking",
+    "normalized_construct": null,
+    "measured_by": "probe tests",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Probe tests were conducted to assess whether rats were using chunked action sequences to approximate optimal stay/switch behavior."
+  },
+  {
+    "construct": "hierarchical planning",
+    "normalized_construct": null,
+    "measured_by": "two-stage binary choice task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The effects of acute stress on the integration of goal-direction and habit in hierarchical planning to solve dynamic tasks remain unclear. Here, our aim was to assess whether stress prompted the usage of habitual action sequences over the selection of discrete goaldirected actions in a serial decision task. We trained 16 female Long Evans rats in a two-stage binary choice task and performed two probe tests, one following acute restraint stress and one under control conditions, to identify how stress affected higher-level planning of behavior and intermediate action structures."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "two-stage binary choice task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": "Mean S0 RTs were longer under stressed conditions (M = 1.64s, SD = 0.71) than non-stressed (M = 1.40s, SD = 0.56)",
+    "reliability": null,
+    "justification": "Additional measures of acquisition included reaction time (RT) to assess automaticity in sequential actions within the trial, discrimination accuracy, trial attempt rates, and percent of rewarded responses to assess overall task performance across training."
+  },
+  {
+    "construct": "discrimination accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-stage binary choice task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": "Mean accuracy exceeded 90% on the final day of discrimination training (Day 3: M = 93.27%, SD = 7.44)",
+    "reliability": null,
+    "justification": "Additional measures of acquisition included reaction time (RT) to assess automaticity in sequential actions within the trial, discrimination accuracy, trial attempt rates, and percent of rewarded responses to assess overall task performance across training."
+  },
+  {
+    "construct": "trial attempt rates",
+    "normalized_construct": null,
+    "measured_by": "two-stage binary choice task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": "When stressed, rats attempted significantly fewer trials per min (M = 19.16, SD = 4.57) compared to non-stressed (M = 22.80, SD = 5.08; t(15) = -5.63, p < .001)",
+    "reliability": null,
+    "justification": "Additional measures of acquisition included reaction time (RT) to assess automaticity in sequential actions within the trial, discrimination accuracy, trial attempt rates, and percent of rewarded responses to assess overall task performance across training."
+  },
+  {
+    "construct": "percent of rewarded responses",
+    "normalized_construct": null,
+    "measured_by": "two-stage binary choice task",
+    "population": "16 female Long Evans rats",
+    "setting": "laboratory task",
+    "statistic": "Obtained reward rates were slightly lower when stressed (M = 36.60%, SD = 5.74) compared to non-stressed (M = 38.81%, SD = 7.76); although, this difference was not statistically significant, t(15) = -1.91, p = .08",
+    "reliability": null,
+    "justification": "Additional measures of acquisition included reaction time (RT) to assess automaticity in sequential actions within the trial, discrimination accuracy, trial attempt rates, and percent of rewarded responses to assess overall task performance across training."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ-9)",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": "SUDs: 6.58 (5.70), HCs: 0.80 (1.28)",
+    "reliability": null,
+    "justification": "The T1000 study included individuals 18-55 years old, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (Kroenke et al., 2001)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (Norman et al., 2006)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (Bohn et al., 1991)) score > 3."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Overall Anxiety Severity and Impairment Scale (OASIS)",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": "SUDs: 5.84 (4.63), HCs: 1.35 (1.94)",
+    "reliability": null,
+    "justification": "The T1000 study included individuals 18-55 years old, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (Kroenke et al., 2001)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (Norman et al., 2006)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (Bohn et al., 1991)) score > 3."
+  },
+  {
+    "construct": "drug abuse severity",
+    "normalized_construct": null,
+    "measured_by": "Drug Abuse Screening Test (DAST-10)",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": "SUDs: 7.54 (2.22), HCs: 0.11 (0.37)",
+    "reliability": null,
+    "justification": "The T1000 study included individuals 18-55 years old, screened on the basis of dimensional psychopathology scores: Patient Health Questionnaire (PHQ-9 (Kroenke et al., 2001)) ≥ 10, Overall Anxiety Severity and Impairment Scale (OASIS (Norman et al., 2006)) ≥ 8, and/or Drug Abuse Screening Test (DAST-10 (Bohn et al., 1991)) score > 3."
+  },
+  {
+    "construct": "premorbid IQ",
+    "normalized_construct": null,
+    "measured_by": "Wide Range Achievement Test (WRAT)",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "laboratory assessment",
+    "statistic": "SUDs: 58.47 (5.85), HCs: 63.53 (4.93)",
+    "reliability": null,
+    "justification": "We focus on the clinical measures indicated above, as well as the Wide Range Achievement Test (WRAT), a common measure of premorbid IQ (Johnstone et al., 1996)."
+  },
+  {
+    "construct": "substance use disorders",
+    "normalized_construct": null,
+    "measured_by": "Mini International Neuropsychiatric Inventory (MINI)",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were grouped based on DSM-IV or DSM-5 diagnosis using the Mini International Neuropsychiatric Inventory (MINI) (Sheehan et al., 1998)."
+  },
+  {
+    "construct": "decision dynamics",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed a commonly used three-armed bandit task to assess decision dynamics in the context of the explore/exploit dilemma (Zhang and Yu, 2013) consisting of 20 blocks of 16 trials."
+  },
+  {
+    "construct": "explore-exploit dilemma",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed a commonly used three-armed bandit task to assess decision dynamics in the context of the explore/exploit dilemma (Zhang and Yu, 2013) consisting of 20 blocks of 16 trials."
+  },
+  {
+    "construct": "action selection",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Actions at each time point are chosen based on sampling from the distribution over policies, = ( ); the determinacy of action selection is modulated by an inverse temperature or action precision parameter α (see Supplementary Materials and Figure 1)."
+  },
+  {
+    "construct": "learning rates",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The learning rate and 0 (which can be understood as a measure of sensitivity to new information; see Supplementary Materials) were fit to participant behavior."
+  },
+  {
+    "construct": "reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The value of observing a win was a model parameter reflecting reward sensitivity; the value of all other observations was set to 0. The value of was fit to participant behavior."
+  },
+  {
+    "construct": "goal-directed information seeking",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Importantly, goal-directed exploration implies futureoriented cognition, in that behaviors are strategically chosen to gather information benefiting future choices one will need to make."
+  },
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "three-armed bandit task",
+    "population": "treatment-seeking individuals with SUDs and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, individuals can simply act more randomly (\"random exploration\") to sample the outcomes of different choices; or they can strategically seek out observations that are expected to provide the most useful information (\"goal-directed exploration\"; (Wilson et al., 2014))."
+  }
+]

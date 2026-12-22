@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "urgency to act",
+    "normalized_construct": null,
+    "measured_by": "Voluntary action only task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": "virtual reality environment",
+    "statistic": "F(2,50) = 4.23, p = 0.02, partial η2 = 0.15",
+    "reliability": null,
+    "justification": "To assess the effect of distance on action initiation, we calculated mean action initiation times for each task, defined as the elapsed time between the clock's rotation onset and the key press."
+  },
+  {
+    "construct": "temporal awareness of decision to act",
+    "normalized_construct": null,
+    "measured_by": "Decision baseline task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": "virtual reality environment",
+    "statistic": "F(1,25) = 4.75, p = 0.039, partial η² = 0.16",
+    "reliability": null,
+    "justification": "To evaluate the impact of distance on the subjective awareness of decision to act and the presence of temporal binding due to the tone, we calculated estimated decision times on the Decision baseline and Decision operant tasks."
+  },
+  {
+    "construct": "temporal awareness of action execution",
+    "normalized_construct": null,
+    "measured_by": "Action baseline task",
+    "population": "22 participants (19 females, age = 27.14 ± 4.81 years old)",
+    "setting": "virtual reality environment",
+    "statistic": "F(1,21) = 5.03, p = 0.036, partial η² = 0.193",
+    "reliability": null,
+    "justification": "In Experiment 2, we aimed to examine action initiation times and subjective awareness when participants were required to estimate the timing of their action execution, both in the presence and absence of a subsequent action outcome (the tone) (Table 1)."
+  },
+  {
+    "construct": "temporal binding",
+    "normalized_construct": null,
+    "measured_by": "Decision operant task",
+    "population": "26 participants (18 females, age = 25.38 ± 4.76 years old)",
+    "setting": "virtual reality environment",
+    "statistic": "t (25) = 0.50, p = 0.62",
+    "reliability": null,
+    "justification": "To examine distance effects on temporal binding, we calculated the binding effect by subtracting the estimated decision time in the Baseline task from that in the Operant task for each distance."
+  }
+]

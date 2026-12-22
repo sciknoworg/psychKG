@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "spatial ability",
+    "normalized_construct": null,
+    "measured_by": "Santa Barbara Sense of Direction (SBSOD) scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to these spatial memory tasks, participants also completed various self-report measures for spatial ability, including the Santa Barbara Sense of Direction (SBSOD) scale (Hegarty et al., 2002)."
+  },
+  {
+    "construct": "emotional stability",
+    "normalized_construct": null,
+    "measured_by": "Big Five personality test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, it should also be noted that the SBSOD is also positively correlated with emotional stability as assessed with the Big Five personality test, so it could also be that just expecting to perform poorly on a navigation task could lead to anxiety (Condon et al., 2015)."
+  },
+  {
+    "construct": "reliance on distal as compared to proximal cues for navigation",
+    "normalized_construct": null,
+    "measured_by": "Morris water maze task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "One common task that has been used to test for reliance on distal as compared to proximal cues for navigation is the Morris water maze task."
+  },
+  {
+    "construct": "navigation strategy preference",
+    "normalized_construct": null,
+    "measured_by": "dual-solution paradigm (DSP)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This ability to apply different strategies -either place-based (potentially take a shortcut when possible) or response-based (take the previously learned route even if it takes longer) -to retrieval of target locations allowed for assessment of individual differences in navigation strategy in a behavioral task rather than relying on self report only."
+  },
+  {
+    "construct": "fidelity of cognitive map",
+    "normalized_construct": null,
+    "measured_by": "pointing between learned locations",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following learning, participants pointed between learned locations as a measure of the fidelity of their cognitive map."
+  },
+  {
+    "construct": "path integration",
+    "normalized_construct": null,
+    "measured_by": "triangle completion task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This task is referred to as triangle completion when there are two outbound path segments (see Figure 3 for a detailed example of the triangle completion task)."
+  },
+  {
+    "construct": "spatial memory",
+    "normalized_construct": null,
+    "measured_by": "map construction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Older adults also showed poorer map constructions and greater use of proximal cues as compared to geometrical room cues (Moffat & Resnick, 2002)."
+  },
+  {
+    "construct": "navigation strategy (allocentric place vs egocentric response)",
+    "normalized_construct": null,
+    "measured_by": "virtual \"plus\" maze",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A virtual \"plus\" maze can test for the use of an allocentric place strategy, an egocentric response strategy, or switching between strategies Harris & Wolbers, 2014), similar to the goals of the DSP described above."
+  },
+  {
+    "construct": "navigation strategy preference",
+    "normalized_construct": null,
+    "measured_by": "Y-maze",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a different \"Y-maze,\" Rodgers et al. (2012) found strong preference for egocentric navigation strategies in older adults, as compared to younger adults who showed an equal distribution of egocentric and allocentric."
+  },
+  {
+    "construct": "path integration",
+    "normalized_construct": null,
+    "measured_by": "distance or rotation reproduction tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a purely visual path integration task (i.e., a virtual environment presenting optic flow with joystick control), older adults tended to overshoot shorter distances/turns and undershoot longer distances/turns in distance or rotation reproduction tasks, respectively ."
+  },
+  {
+    "construct": "spatial learning",
+    "normalized_construct": null,
+    "measured_by": "route learning and landmark knowledge task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a route learning and landmark knowledge task, older adults showed worse memory for routes and landmarks, although when given additional time to learn the routes, some differences were attenuated."
+  },
+  {
+    "construct": "perspective taking ability",
+    "normalized_construct": null,
+    "measured_by": "perspective taking task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "One HMD study Negen et al. (2019) tested 3 to 8 year olds on a perspective taking task where they had to point to a remembered location after being teleported to a new location in the environment (see Figure 8)."
+  },
+  {
+    "construct": "reliance on visual information",
+    "normalized_construct": null,
+    "measured_by": "spatial updating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In two other studies testing cue use and integration with HMDs, both Petrini et al. (2016) and Barhorst-Cates, Stoker, et al. (2021) showed increased reliance on visual information in a spatial updating task compared to adults and Petrini et al. (2016) found optimal cue integration in children that was not seen in adults in their task."
+  },
+  {
+    "construct": "route integration ability",
+    "normalized_construct": null,
+    "measured_by": "virtual route integration task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The findings of this virtual route integration task replicated that of the real world tasks; there were individuals who were superior in performance."
+  },
+  {
+    "construct": "spatial learning",
+    "normalized_construct": null,
+    "measured_by": "goal-oriented spatial learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also performed better in an unrelated, but virtual, goal-oriented spatial learning task (akin to a rodent T-maze and discussed further below (see Marchette et al., 2011)."
+  },
+  {
+    "construct": "spatial memory",
+    "normalized_construct": null,
+    "measured_by": "map landmark placement task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Men performed better than women on both a pointing to targets task as well as a map landmark placement task."
+  },
+  {
+    "construct": "spatial memory",
+    "normalized_construct": null,
+    "measured_by": "pointing to targets task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Men performed better than women on both a pointing to targets task as well as a map landmark placement task."
+  }
+]

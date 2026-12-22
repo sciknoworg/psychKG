@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "choice proportions",
+    "normalized_construct": null,
+    "measured_by": "multi-attribute choice task",
+    "population": "students from the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a multi-attribute choice task similar to the task used in Experiment 1, the participants were asked to choose one out of two books for themselves, based on the recommendations of six reviewers."
+  },
+  {
+    "construct": "information search in memory",
+    "normalized_construct": null,
+    "measured_by": "Eyelink 1000 eye tracker",
+    "population": "students of the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded gaze data during the task with an eye tracker to study information search in memory."
+  },
+  {
+    "construct": "amount of option-wise as opposed to attribute-wise transitions",
+    "normalized_construct": null,
+    "measured_by": "Strategy Index (SI)",
+    "population": "students of the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": "t(39) = .52, p =.60, BF10 < 1",
+    "reliability": null,
+    "justification": "We used the SI index to measure the amount of option-wiseas opposed to attribute-wisetransitions (Ettlin, Bröder, & Henninger, 2015;Payne, 1976)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "students of the University of Geneva",
+    "setting": "controlled lab experiments",
+    "statistic": ".998 sec (SD = 1.11)",
+    "reliability": null,
+    "justification": "The median response time in the choice task was .998 sec (SD = 1.11) and 93% of all response times were less than 2 sec."
+  }
+]

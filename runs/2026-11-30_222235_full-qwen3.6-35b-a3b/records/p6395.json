@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceptual confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence forced-choice method",
+    "population": "16 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the confidence forced-choice method (Mamassian, 2020; Mamassian and de Gardelle, 2021): after two consecutive perceptual decisions, the observer reports whether they had greater confidence in the first or second decision."
+  },
+  {
+    "construct": "spatial discrimination accuracy",
+    "normalized_construct": null,
+    "measured_by": "suprathreshold spatial discrimination task",
+    "population": "16 participants",
+    "setting": null,
+    "statistic": "0.91 ± 0.002",
+    "reliability": null,
+    "justification": "First, we examined whether the confidence reports meaningfully distinguished accuracy in the Type 1 spatial task (Figure 3A). Observers had an overall high level of accuracy of 0.91 ± 0.002 (mean ± SEM, µ = 0 trials excluded from calculation)."
+  },
+  {
+    "construct": "confidence agreement",
+    "normalized_construct": null,
+    "measured_by": "N-pass analysis",
+    "population": "15 observers",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "An accidental repetition of some sessions also allowed for the measurement of confidence agreement for identical pairs of stimuli. This N-pass analysis revealed that human observers were more consistent than their best-fitting model would predict, indicating there are still aspects of confidence that are not captured by our model."
+  }
+]

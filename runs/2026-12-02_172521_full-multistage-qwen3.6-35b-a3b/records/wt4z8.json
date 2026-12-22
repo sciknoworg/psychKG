@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "EV-consistent choices",
+    "normalized_construct": null,
+    "measured_by": "Lottery Task",
+    "population": "students at SWPS University",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each correct responsedefined as selecting the option with the higher expected value (EV)-was worth one point, allowing participants to achieve a maximum score of 10."
+  },
+  {
+    "construct": "emotional responses",
+    "normalized_construct": null,
+    "measured_by": "Emotional Response to Task Scale (ERTS)",
+    "population": "students at SWPS University",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess participants' emotional responses to the task, we used the Emotional Response to Task Scale (ERTS), which included five items-four measuring negative affect (\"The study was difficult,\" \"The study was unpleasant,\" \"The study was boring,\" and \"The study was stressful for me\") and one measuring positive affect (\"I liked the study\")."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "Emotional Response to Task Scale (ERTS)",
+    "population": "students at SWPS University",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .81",
+    "justification": "Negative affect was calculated as the sum of responses to the four negative items, with higher scores indicating a stronger negative emotional response (Cronbach's α = .81)."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Emotional Response to Task Scale (ERTS)",
+    "population": "students at SWPS University",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Positive affect was measured on a 1-5 scale, with higher scores reflecting a more positive response."
+  },
+  {
+    "construct": "objective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test (BNT)",
+    "population": "students at SWPS University",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Scores ranged from 0 to 4, with higher scores indicating greater objective numeracy."
+  },
+  {
+    "construct": "subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale (SNS)",
+    "population": "students at SWPS University",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the SNS, participants rated their perceived numerical competence on a 6-point scale."
+  },
+  {
+    "construct": "math anxiety",
+    "normalized_construct": null,
+    "measured_by": "Math Anxiety Questionnaire for Adults (MAQA)",
+    "population": "students at SWPS University",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MAQA was designed so that higher scores reflect greater math anxiety."
+  },
+  {
+    "construct": "math attitudes",
+    "normalized_construct": null,
+    "measured_by": "Mathematics Attitude Scale for Adults (MASA)",
+    "population": "students at SWPS University",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MASA, on the other hand, measures individuals' attitudes toward mathematics across three dimensions: cognitive, affective, and behavioral."
+  }
+]

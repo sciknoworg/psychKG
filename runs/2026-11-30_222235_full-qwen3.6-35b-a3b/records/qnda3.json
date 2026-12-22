@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "judgment of guilt",
+    "normalized_construct": null,
+    "measured_by": "Is Harrison guilty of theft?",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": "93% of prosecutors said that the defendant was guilty, compared to just 55% of defense attorneys.",
+    "reliability": null,
+    "justification": "After reading the case file, participants were asked to indicate whether Harrison stole the jewelry, yes or no (binary forced choice)."
+  },
+  {
+    "construct": "certainty of guilt",
+    "normalized_construct": null,
+    "measured_by": "Likert scale from −3 to 3",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": "M = 2.69, SD = 0.93",
+    "reliability": null,
+    "justification": "Participants indicated the extent to which they agreed or disagreed with the following statements: \"I'm 100% certain that Harrison is guilty of theft\" and \"Given the evidence, I should be 100% certain that Harrison is guilty of theft.\" Responses were on a Likert scale from −3 (\"Strongly disagree\") to 3 (\"Strongly agree\")."
+  },
+  {
+    "construct": "plausibility of absurd theories",
+    "normalized_construct": null,
+    "measured_by": "probability rating scale (0% to 100%)",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": "β = 6.51, SE = 1.94, t = 3.35, p < 0.001",
+    "reliability": null,
+    "justification": "Participants rated the probability that each theory was true, from 0% to 100%."
+  },
+  {
+    "construct": "global evaluations of the defendant",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": "β = 0.56, SE = 0.20, t = 2.37, p = 0.02",
+    "reliability": null,
+    "justification": "Participants responded to each question on a 7-point scale."
+  },
+  {
+    "construct": "reservation point in plea negotiation",
+    "normalized_construct": null,
+    "measured_by": "response scale ranging from one to fourteen years",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": "β = −1.16, SE = 0.26, t = −4.44, p < 0.001",
+    "reliability": null,
+    "justification": "The response scale ranged from one to fourteen years. Answers constituted participants' reservation points--the least attractive offers they found acceptable."
+  }
+]

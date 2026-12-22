@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "affective state",
+    "normalized_construct": null,
+    "measured_by": "affect grid",
+    "population": "University of Bristol students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to report their current mood using a 9 by 9 computerised self-report affect grid [39,40]."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "judgement bias task",
+    "population": "University of Bristol students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The judgement bias task was originally designed [13], and has since been widely used [14,15], as a translational paradigm in which decision-making under ambiguity could be used as an indicator of an individual's affective state."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "judgement bias task",
+    "population": "University of Bristol students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The judgement bias task is a widely-used paradigm to investigate putative affect and decision-making in non-human animals [14,15]; in particular it assesses whether an animal makes a risky ('optimistic') or safe ('pessimistic') action when sensory information about the outcome of the risky action is ambiguous."
+  },
+  {
+    "construct": "time estimation",
+    "normalized_construct": null,
+    "measured_by": "judgement bias task",
+    "population": "University of Bristol students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given that uncertainty in time estimation is fundamental to the task, given that the trial will 'timeout' and the risky choice made, de facto, if the participants do not make a decision prior to the end of the trial, two parameters were included to encompass errors in time estimation; ζ and φ."
+  },
+  {
+    "construct": "reward experience",
+    "normalized_construct": null,
+    "measured_by": "judgement bias task",
+    "population": "University of Bristol students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We investigated the impact of on-going reward and loss experience on decisions on each trial, and on self-reported affective state at intervals during the task."
+  },
+  {
+    "construct": "loss experience",
+    "normalized_construct": null,
+    "measured_by": "judgement bias task",
+    "population": "University of Bristol students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the fluctuating loss condition, the losses shown to the participant varied between £0.87 and £19.16 and the reward was fixed at £10 (Fig. 4)."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "judgement bias task",
+    "population": "University of Bristol students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We focused on how the most recent decision outcome, recent prediction errors (difference between actual and expected decision outcomes), recent squared prediction errors (magnitude of unpredictability of outcomes) and the average earning rate during a task influence both decision-making and self-reported affective state."
+  },
+  {
+    "construct": "average earning rate",
+    "normalized_construct": null,
+    "measured_by": "judgement bias task",
+    "population": "University of Bristol students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These included the average earning rate (reflecting what a participant has learnt about their earnings from previous trial outcomes), prediction error (the difference between the actual and expected outcome on recent trials) and squared prediction error (magnitude of unpredictability of outcomes on recent trials)."
+  }
+]

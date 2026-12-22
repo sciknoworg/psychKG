@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "categorisation performance",
+    "normalized_construct": null,
+    "measured_by": "label → picture categorisation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All studies used a label → picture categorisation task similar to that used by , where participants judged (yes/no) whether the pictured item belonged to the category named in the preceding label."
+  },
+  {
+    "construct": "typicality",
+    "normalized_construct": null,
+    "measured_by": "typicality rating scale",
+    "population": "naïve participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to rate how good an example of the basic-level category (e.g., fish) they thought each subordinate category member (e.g., salmon) to be, on a scale from 1 (very poor) to 5 (very good); alternatively, they could select a \"don't know\" option if they were not familiar with the category or member concept in question."
+  },
+  {
+    "construct": "sensorimotor experience",
+    "normalized_construct": null,
+    "measured_by": "Lynott et al.'s (2020) sensorimotor norms",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used Lynott et al.'s (2020) sensorimotor norms for 40,000 concepts, in which people rated the extent to which they experienced a particular concept via six perceptual modalities (auditory, gustatory, haptic, interoceptive, olfactory, visual) and by performing an action with five action effectors (foot, hand, head, mouth, torso), where each dimension was separately rated on a scale from 0 (not at all) to 5 (greatly)."
+  },
+  {
+    "construct": "linguistic distributional information",
+    "normalized_construct": null,
+    "measured_by": "subtitle corpus consisting of 200 million words in British English",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a subtitle corpus consisting of 200 million words in British English (see van Heuven et al., 2014), we calculated log co-occurrence frequencies around each word with a context radius of five."
+  }
+]

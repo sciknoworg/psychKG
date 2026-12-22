@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "online card game",
+    "population": null,
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants played an online card game presented using jsPsych (De Leeuw, 2015)."
+  },
+  {
+    "construct": "beliefs about advisor's strategy",
+    "normalized_construct": null,
+    "measured_by": "Likelihood Estimation task",
+    "population": null,
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a Likelihood Estimation task twice, before and after the main card game (Figure 4a). On each trial (8 trials total, randomized across all card values), participants saw the card game from Alice's perspective, with only the \"hidden\" card visible, and answered the question: \"What are the chances that Alice will say 'switch' ?\". Participants responded using a slider ranging from 0% (\"Definitely 'stay'\") to 100% (\"Definitely 'switch'\")."
+  }
+]

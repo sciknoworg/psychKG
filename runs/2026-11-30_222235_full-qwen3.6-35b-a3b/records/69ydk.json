@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk-taking propensity",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "student participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To fill this gap, we utilised the Balloon Analogue Risk Task (BART; Lejuez et al., 2002), a popular and intuitive paradigm that measures risk-taking propensity by emulating an uncertain decision context with probabilistic rewards."
+  },
+  {
+    "construct": "risk-taking propensity",
+    "normalized_construct": null,
+    "measured_by": "adjusted score",
+    "population": "student participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure risk-taking propensity, we utilised the adjusted score, i.e., the mean number of pumps in trials with unexploded balloons."
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "total points earned",
+    "population": "student participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We quantified participants' performance as the number of points earned in each phase."
+  },
+  {
+    "construct": "learning bias",
+    "normalized_construct": null,
+    "measured_by": "Scaled Target Learning model with Decay (STL-D)",
+    "population": "student participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "we fit hierarchical STL and STL-D models to a modified version of the BART paradigm to investigate the degree to which learning bias characterises sequential decision making under different levels of uncertainty."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision-making competence",
+    "normalized_construct": null,
+    "measured_by": "modified decision-making competence (mADMC)",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory setting",
+    "statistic": "t=-1.58, p=0.11",
+    "reliability": null,
+    "justification": "Participant performed ten task sets of a modified decision-making competence (mADMC). It has been utilized to evaluate task based decision making competence, comprises six components: resistance to framing (Parker & Fischhoff, 2005), recognition of social norms (Jacobs et al., 1995), under or overconfidence (Parker & Fischhoff, 2005), applying decision rules (Payne et al., 1993), consistency in risk perception (Parker & Fischhoff, 2005) and sunk costs (Arkes & Blumer, 1985)."
+  },
+  {
+    "construct": "cognitive biases",
+    "normalized_construct": null,
+    "measured_by": "DACOBS assessment of biases in cognition",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory setting",
+    "statistic": "r = 0.32, p = 0.01, r² = 0.10",
+    "reliability": "α = 0.90",
+    "justification": "At the end, we delivered a complete set of post-experimental measures including attributes independant to the task, like Affinity for technology interaction, (9-items rated at a 6-point Likert scale) and DACOBS assessment of biases in cognition (42 items on a 7-point scale)."
+  },
+  {
+    "construct": "technology interaction",
+    "normalized_construct": null,
+    "measured_by": "Affinity for technology interaction",
+    "population": "psychology undergraduate students",
+    "setting": "laboratory setting",
+    "statistic": "r = -0.01, p > 0.05, r² = 0.00",
+    "reliability": "α = 0.92",
+    "justification": "At the end, we delivered a complete set of post-experimental measures including attributes independant to the task, like Affinity for technology interaction, (9-items rated at a 6-point Likert scale) and DACOBS assessment of biases in cognition (42 items on a 7-point scale)."
+  }
+]

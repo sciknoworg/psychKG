@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "Autism-Spectrum Quotient (AQ)",
+    "population": "Ghent University student population",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 103.16, SD = 18.21",
+    "reliability": "Cronbach's alpha = 0.89",
+    "justification": "The AQ is the most well-known questionnaire for measuring autistic traits (Baron-Cohen et al., 2001;Dutch version: Hoekstra, Bartels, Cath & Boomsma, 2008)."
+  },
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "Social Responsiveness Scale -Adult version (SRS-A)",
+    "population": "Ghent University student population",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 40.17, SD = 18.96",
+    "reliability": "Cronbach's alpha = 0.76",
+    "justification": "The SRS-A measures social symptoms of ASD (Constantino et al., 2003;Dutch version: Noens, De la Marche & Scholte, 2012)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "affect positivity",
+    "normalized_construct": null,
+    "measured_by": "BERRI",
+    "population": "210 participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The BERRI scale contains six adjectives (positive: assured, hopeful, relieved; negative: anxious, afraid, worried), and items from Brooks and Schweitzer contain four (positive: excited, enthusiastic; negative: tense, nervous)."
+  },
+  {
+    "construct": "affect negativity",
+    "normalized_construct": null,
+    "measured_by": "BERRI",
+    "population": "210 participants",
+    "setting": "questionnaire",
+    "statistic": "t(208) = 1.90, p = .029, d = 0.26",
+    "reliability": null,
+    "justification": "We found that participants from the experimental condition reported significantly lower intensity of negative emotions measured by a negative component of the BERRI scale, t(208) = 1.90, p = .029, d = 0.26, than those from the control condition (M = 1.81, SD = 0.99; M = 2.10, SD = 1.23; respectively)."
+  },
+  {
+    "construct": "statistical numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test (BNT)",
+    "population": "210 participants",
+    "setting": "test",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Berlin Numeracy Test (BNT; Cokely et al., 2012). BNT contains four tasks requiring the use of statistical and probability information. Scores on the test ranged from 0 to 4 points, with higher scores indicating higher statistical numeracy."
+  },
+  {
+    "construct": "subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale",
+    "population": "210 participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective numeracy was measured with the eight-item Subjective Numeracy Scale (Fagerlin et al., 2007). Participants answered each question using a six-point scale to assess their perceived numerical abilities and preference for numerical information. Higher scores indicated being more confident with numbers."
+  },
+  {
+    "construct": "math anxiety",
+    "normalized_construct": null,
+    "measured_by": "Math Anxiety Questionnaire for Adults (MAQA)",
+    "population": "210 participants",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Math Anxiety Questionnaire for Adults (MAQA; Szczygieł, 2022). For each of the 19 items, participants are asked to declare the level of anxiety that they would feel in hypothetical situations involving numbers. The higher the score, the higher of math anxiety."
+  },
+  {
+    "construct": "lottery choices",
+    "normalized_construct": null,
+    "measured_by": "lottery task",
+    "population": "210 participants",
+    "setting": "task",
+    "statistic": "t(208) = 1.43, p = .077, d = 0.20",
+    "reliability": null,
+    "justification": "This task consisted of 10 items with two possible options to choose from (Cokely & Kelley, 2009). Participants had to decide which option was more attractive. Order and the position of option A or B on the page were randomized."
+  }
+]

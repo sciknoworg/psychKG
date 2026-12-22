@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "animal/non-animal categorization task",
+    "population": "20 participants aged 18-25",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed an animal/non-animal categorization task 19 ( Figure 2B)."
+  },
+  {
+    "construct": "speed of evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift diffusion model (HDDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "By considering response time distributions for both correct and incorrect choices, the DDM models the speed of evidence accumulation, as well as the amount of evidence required to make a decision."
+  },
+  {
+    "construct": "amount of evidence required",
+    "normalized_construct": null,
+    "measured_by": "hierarchical drift diffusion model (HDDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "By considering response time distributions for both correct and incorrect choices, the DDM models the speed of evidence accumulation, as well as the amount of evidence required to make a decision."
+  }
+]

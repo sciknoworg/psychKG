@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "beliefs about B-12 injections efficacy",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": "participants recruited through Amazon's Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After responding to these questions, participants were then asked on a five-point Likert scale whether they believe B-12 injections are an effective medical treatment (1 = \"Not effective at all\", 5 = \"Extremely effective\")."
+  },
+  {
+    "construct": "willingness to try B-12 injections",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": "participants recruited through Amazon's Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, participants were asked how likely it was they would try B-12 injections on a five-point Likert scale."
+  },
+  {
+    "construct": "willingness to give B-12 injections to their child",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert scale",
+    "population": "participants recruited through Amazon's Mechanical Turk",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, they were asked how likely they were to give B-12 injections to their child (if applicable)."
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "construct": "conjunction fallacy",
+    "normalized_construct": null,
+    "measured_by": "Linda problem",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We began our investigations of GPT-3's decision-making by prompting the canonical \"Linda problem\" 15 (Linda, see Figure 1A). This problem has been known to assess the conjunction fallacy, a formal fallacy that occurs when it is assumed that specific conditions are more probable than a single general one."
+  },
+  {
+    "construct": "base-rate fallacy",
+    "normalized_construct": null,
+    "measured_by": "cab problem",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we prompted the so-called \"cab problem\" 16 (Cab, see SI Appendix), in which participants commonly fail to take the base rate of different colors of taxis in a city into account when judging the probability of the color of a cab that was involved in an accident."
+  },
+  {
+    "construct": "heuristics and biases",
+    "normalized_construct": null,
+    "measured_by": "hospital problem",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we asked GPT-3 to provide an answer to the \"hospital problem\" 17 (Hospital, see SI Appendix), in which participants are asked which of two hospitals, a smaller or a larger one, is more likely to report more days on which more than 60% of all born children were boys."
+  },
+  {
+    "construct": "information search",
+    "normalized_construct": null,
+    "measured_by": "Toma",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ruggeri et al. 18 manipulated the particular reasons for why a fictitious character named Toma was repeatedly late to school (Toma, see SI Appendix)."
+  },
+  {
+    "construct": "information search",
+    "normalized_construct": null,
+    "measured_by": "Test",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Secondly, we confronted GPT-3 with a scenario originally presented by Baron et al. 19 in which subjects need to choose an appropriate test to discriminate between two illnesses (Test, see SI Appendix)."
+  },
+  {
+    "construct": "information search",
+    "normalized_construct": null,
+    "measured_by": "Wason's Card Selection Task",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we presented Wason's well-known \"Card Selection Task\" 20 to GPT-3, explaining that the visible faces of four cards showed A, K, 4 and 7, and that the truth of the proposition \"If a card shows a vowel on one face, then its opposite face shows an even number\" needed to be tested (Wason, see SI Appendix)."
+  },
+  {
+    "construct": "deliberation",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also tried to estimate GPT-3's tendency to override an incorrect fast response with answers derived by further deliberation. For this, we prompted the three items of the Cognitive Reflection Test 21 (CRT1-CRT3, see SI Appendix)."
+  },
+  {
+    "construct": "causal reasoning",
+    "normalized_construct": null,
+    "measured_by": "Blicket experiment",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a first test, we prompted GPT-3 with a version of the well-known \"Blicket\" experiment 23 (Blicket, see SI Appendix)."
+  },
+  {
+    "construct": "causal reasoning",
+    "normalized_construct": null,
+    "measured_by": "Intervene task",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a second test, we asked GPT-3 to intervene in a scenario by removing the correct object to prevent an effect after having read about three different objects, one causing and two not causing the effect (in this case, an allergic reaction; Intervene, see SI Appendix)."
+  },
+  {
+    "construct": "causal reasoning",
+    "normalized_construct": null,
+    "measured_by": "Mature causal reasoning task",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the final test, we probed GPT-3's ability of mature causal reasoning 24 (Mature, see SI Appendix)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Decisions from descriptions",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether GPT-3 can reliably solve such problems, we presented the model with over 13, 000 problems taken from a recent benchmark data-set 26 ."
+  },
+  {
+    "construct": "framing effect",
+    "normalized_construct": null,
+    "measured_by": "Decisions from descriptions",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, it displayed a framing effect, meaning that its preferences changed depending on whether a choice was presented in terms of gains or losses."
+  },
+  {
+    "construct": "certainty effect",
+    "normalized_construct": null,
+    "measured_by": "Decisions from descriptions",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "GPT-3 was also subject to a certainty effect, meaning that it preferred guaranteed outcomes to risky ones even when they had slightly lower expected values."
+  },
+  {
+    "construct": "overweighting bias",
+    "normalized_construct": null,
+    "measured_by": "Decisions from descriptions",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, GPT-3 showed an overweighting bias and assigned higher importance to a difference between two small probabilities (e.g., 1% and 2%) than to the same differences between two larger probabilities (e.g., 41% and 42%)."
+  },
+  {
+    "construct": "directed exploration",
+    "normalized_construct": null,
+    "measured_by": "Wilson's horizon task",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Wilson's horizon task is the canonical experiment to test whether a decision-maker applies the two aforementioned forms of exploration 30 ."
+  },
+  {
+    "construct": "random exploration",
+    "normalized_construct": null,
+    "measured_by": "Wilson's horizon task",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the equal information condition, a choice is classified as random exploration if it corresponds to the option with the lower estimated mean."
+  },
+  {
+    "construct": "exploration-exploitation trade-off",
+    "normalized_construct": null,
+    "measured_by": "multi-armed bandit task",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Previous research suggests that people solve this exploration-exploitation trade-off by applying a combination of two distinct strategies: directed and random exploration 30 ."
+  },
+  {
+    "construct": "model-based reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These two modes of learning can be disentangled empirically in the two-step task paradigm 35 ."
+  },
+  {
+    "construct": "model-free reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "two-step task",
+    "population": "GPT-3",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These two modes of learning can be disentangled empirically in the two-step task paradigm 35 ."
+  }
+]

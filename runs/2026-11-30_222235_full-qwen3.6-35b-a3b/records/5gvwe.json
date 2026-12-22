@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "false memory",
+    "normalized_construct": null,
+    "measured_by": "Deese-Roediger-McDermott (DRM) task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the DRM task (Deese, 1959;Roediger & McDermott, 1995), a typical false memories paradigm. Participants were first instructed to memorize several lists of words and then to perform a recognition task."
+  },
+  {
+    "construct": "decision conflict",
+    "normalized_construct": null,
+    "measured_by": "maximum deviation from direct path (MD)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "MD is defined as the furthest point on the actual trajectory from the idealized straight trajectory and is thought to quantify the conflict in the choice."
+  },
+  {
+    "construct": "decision evolution",
+    "normalized_construct": null,
+    "measured_by": "sample entropy",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Sample entropy is defined as the degree of irregularity and unpredictability in movement across the x-axis and is thought to measure the evolution of the choice (i.e., with higher values indicating higher irregularity)."
+  },
+  {
+    "construct": "decision-making time",
+    "normalized_construct": null,
+    "measured_by": "initiation reaction times (RTs)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Initiation RT is computed as the time elapsed between the click on the START button and the first hand-movement, while MDtime indexes the time at which the trajectory reaches the MD. These two dependent variables are considered to measure two different time windows of decision-making, with the former (initiation RTs) indicating the time at which the decisional process starts and the latter (MDtime) indicating the time at which a decision is finally achieved"
+  },
+  {
+    "construct": "explicit memory judgements",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking recognition task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Besides participants' explicit memory judgements (i.e., \"new\" responses were scored as 0, whereas \"old\" responses as 1), our main dependent variables were: maximum deviation from direct path (MD), sample entropy, initiation reaction times (RTs) and maximum deviation from direct path time (MDtime)."
+  }
+]

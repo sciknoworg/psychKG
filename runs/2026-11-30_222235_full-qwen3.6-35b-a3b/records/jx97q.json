@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Attitudes",
+    "normalized_construct": null,
+    "measured_by": "Likert scales",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Baseline attitudes will be measured towards different treatment topics: influenza (flu) vaccine; teeth cleaning; genetic testing; antibiotics (randomised order). Participants will be asked to rate each of three items (presented in a randomised order) on whether they feel it is: effective; safe; based on high-quality science. Each item will be measured on Likert scales ranging from 1 (not at all) to 5 (very much)."
+  },
+  {
+    "construct": "Objective comprehension",
+    "normalized_construct": null,
+    "measured_by": "12-item comprehension test",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The key outcome will be objective comprehension of the study results. Of 12 questions, eight will be multiple-choice questions with five options, and four will be open-response requests for numbers. The questions were designed to cover both gist and verbatim understanding, were adapted from a range of previous papers using comprehension measures, and were pilot tested (see below)."
+  },
+  {
+    "construct": "Treatment decision",
+    "normalized_construct": null,
+    "measured_by": "Recommendation question",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants will be prompted to imagine that a relative is making a decision on this subject and the participant will be asked whether they would recommend the treatment. The response options were phrased around the particular intervention, e.g., antibiotics or vaccine, and are only summarised here: yes; no; unsure; no difference."
+  },
+  {
+    "construct": "Informed decision making",
+    "normalized_construct": null,
+    "measured_by": "Informed subscale of the Decisional Conflict Scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants will report whether they felt they understood the available options; the benefits; and the risks and side effects, rated from 1 (strongly disagree) to 7 (strongly agree). These items constitute the informed subscale of the Decisional Conflict Scale [27] and will be averaged into a composite."
+  },
+  {
+    "construct": "Message engagement",
+    "normalized_construct": null,
+    "measured_by": "Self-report rating items",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants will rate how much others would want to read the message; whether the participant is interested in the information; and whether they like how it is presented, rated from 1 (not at all) to 5 (very much), adapted from [28]."
+  },
+  {
+    "construct": "Numeracy",
+    "normalized_construct": null,
+    "measured_by": "Adaptive Berlin Numeracy Scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants will complete the adaptive Berlin Numeracy Scale [29] to measure facility with numbers and mathematical operations. This will serve as a quality check for the comprehension measure: they are expected to relate moderately positively (see objective comprehension)."
+  }
+]

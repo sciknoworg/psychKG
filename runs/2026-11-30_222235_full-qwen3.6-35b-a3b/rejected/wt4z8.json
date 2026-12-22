@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.8
+    },
+    "record": {
+      "construct": "math anxiety",
+      "normalized_construct": null,
+      "measured_by": "Math Anxiety Questionnaire for Adults (MAQA)",
+      "population": "SWPS University students",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "To assess individual differences in math anxiety and math attitudes, we used the Math Anxiety Questionnaire for Adults (MAQA) and the Mathematics Attitude Scale for Adults (MASA) (Szczygieł, 2021(Szczygieł, , 2023. The MAQA was designed so that higher scores reflect greater math anxiety."
+    }
+  }
+]

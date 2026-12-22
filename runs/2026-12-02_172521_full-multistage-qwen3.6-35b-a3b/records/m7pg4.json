@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Operation Span task",
+    "population": "undergraduate participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the risky decision-making tasks, participants completed well-established complex span tasks, the operation span (OSpan) task and the symmetry span (SymSpan) task 85 to measure individual differences in working memory capacity."
+  },
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Symmetry Span task",
+    "population": "undergraduate participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the risky decision-making tasks, participants completed well-established complex span tasks, the operation span (OSpan) task and the symmetry span (SymSpan) task 85 to measure individual differences in working memory capacity."
+  },
+  {
+    "construct": "habitual use of cognitive reappraisal",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire",
+    "population": "undergraduate participants",
+    "setting": "post-task questionnaire",
+    "statistic": "M = 4.95, SD = .91, range = 2.3-7",
+    "reliability": null,
+    "justification": "Participants also completed the 10-item Emotion Regulation Questionnaire (ERQ) 86 to assess individual differences in the habitual use of cognitive reappraisal and suppression."
+  },
+  {
+    "construct": "habitual use of expressive suppression",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire",
+    "population": "undergraduate participants",
+    "setting": "post-task questionnaire",
+    "statistic": "M = 3.72, SD = 1.37, range = 1-6.75",
+    "reliability": null,
+    "justification": "Participants also completed the 10-item Emotion Regulation Questionnaire (ERQ) 86 to assess individual differences in the habitual use of cognitive reappraisal and suppression."
+  },
+  {
+    "construct": "motivation",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "undergraduate participants",
+    "setting": "post-task questionnaire",
+    "statistic": "M = 5.17, SD = 1.12, range = 2-7",
+    "reliability": null,
+    "justification": "After participants completed the two rounds of the gambling task and the working memory tasks, they completed a post-task questionnaire to assess their subjective experiences throughout the task including their overall motivation and the extent to which the two rounds of the task felt independent."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "contextually structured gambling task",
+    "population": "undergraduate participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "124 participants completed two rounds of a contextually structured gambling task with trial-by-trial feedback, the Emotion Regulation Questionnaire, and working memory capacity tasks."
+  },
+  {
+    "construct": "experienced difficulty",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "undergraduate participants",
+    "setting": "post-task questionnaire",
+    "statistic": "natural M = 30.95, SD = 22.18; strategy M = 34.18, SD = 26.37",
+    "reliability": null,
+    "justification": "Participants then rated the difficulty of following the instructions in the first round and the frequency in which they followed the instructions (continuous scale from 0-100)."
+  },
+  {
+    "construct": "frequency of following instructions",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "undergraduate participants",
+    "setting": "post-task questionnaire",
+    "statistic": "natural M = 75.17, SD = 18.71; strategy M = 75.06, SD = 19.90",
+    "reliability": null,
+    "justification": "Participants then rated the difficulty of following the instructions in the first round and the frequency in which they followed the instructions (continuous scale from 0-100)."
+  },
+  {
+    "construct": "perceived round independence",
+    "normalized_construct": null,
+    "measured_by": "post-task questionnaire",
+    "population": "undergraduate participants",
+    "setting": "post-task questionnaire",
+    "statistic": "M = 4.99(1.55), median = 5, range = 1-7",
+    "reliability": null,
+    "justification": "After participants completed the two rounds of the gambling task and the working memory tasks, they completed a post-task questionnaire to assess their subjective experiences throughout the task including their overall motivation and the extent to which the two rounds of the task felt independent."
+  }
+]

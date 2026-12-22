@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Visual working memory",
+    "normalized_construct": null,
+    "measured_by": "copying task",
+    "population": "46 participants (35 females and 10 males)",
+    "setting": "laboratory",
+    "statistic": "β = 0.65; SE = 0.12; z-value = 5.42; p < 0.001",
+    "reliability": null,
+    "justification": "Most of these studies employed some variation of a \"copying task\". The goal for a participant in such a task is typically to recreate an arrangement of items from an example (which is somewhat reminiscent of assembling a jigsaw puzzle by looking at the cover)."
+  },
+  {
+    "construct": "Visual working memory",
+    "normalized_construct": null,
+    "measured_by": "Continuous colour report task",
+    "population": "60 participants",
+    "setting": "online study",
+    "statistic": "β = 1.29; 95% Cred. Int. = [0.73,2.29]; BF incl = 2.49 × 10 7",
+    "reliability": null,
+    "justification": "The task was generally based on the \"Continuous colour report\" task described in Schurgin et al., 2020."
+  },
+  {
+    "construct": "memory performance",
+    "normalized_construct": null,
+    "measured_by": "copying task",
+    "population": "46 participants (35 females and 10 males)",
+    "setting": "laboratory",
+    "statistic": "β = -0.34; SE = 0.028; z-value = -12.11; p < 0.001",
+    "reliability": null,
+    "justification": "The y axes represent the memory performance in the copying task. More specifically, it shows the percentage of cases in which an item was viewed, and a successful action followed (i.e., placing the item in the correct grid cell)."
+  },
+  {
+    "construct": "memory performance",
+    "normalized_construct": null,
+    "measured_by": "Continuous colour report task",
+    "population": "60 participants",
+    "setting": "online study",
+    "statistic": "β = 1.29; 95% Cred. Int. = [0.73,2.29]; BF incl = 2.49 × 10 7",
+    "reliability": null,
+    "justification": "The dependent variable was the precision of the reports on the color wheel."
+  },
+  {
+    "construct": "memory representation strength",
+    "normalized_construct": null,
+    "measured_by": "copying task",
+    "population": "46 participants (35 females and 10 males)",
+    "setting": "laboratory",
+    "statistic": "β = 0.075; SE = 0.018; z-value = 4.30; p < 0.001",
+    "reliability": null,
+    "justification": "To visualize the VWM representation strength across viewing time and delay, we binned all listed items (across all participants and all trials) into nine bins based on the items' viewing times (short, medium and long) and their delays (short, medium and long)."
+  },
+  {
+    "construct": "memory representation strength",
+    "normalized_construct": null,
+    "measured_by": "Continuous colour report task",
+    "population": "60 participants",
+    "setting": "online study",
+    "statistic": "β = 1.29; 95% Cred. Int. = [0.73,2.29]; BF incl = 2.49 × 10 7",
+    "reliability": null,
+    "justification": "We chose to base our paradigm on a continuous color report task used in Schurgin et al., 2020, as they demonstrated a presentation time and delay effect on memory strength using this paradigm."
+  }
+]

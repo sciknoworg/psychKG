@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "depression severity",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory (BDI)",
+    "population": "depressed patients",
+    "setting": "self-report measure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Symptoms of depression were assessed in all samples with the original version of the Beck Depression Inventory (BDI; Beck, Ward, Mendelsohn, Mock, & Erbaugh, 1961). The Beck Depression Inventory (BDI) is a widely-used, 21-item self-report measure of the severity of depressive symptoms."
+  }
+]

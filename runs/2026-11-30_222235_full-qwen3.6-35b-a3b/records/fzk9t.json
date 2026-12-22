@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "subjective value of rewards",
+    "normalized_construct": null,
+    "measured_by": "Explicit valuation task",
+    "population": "adults and children",
+    "setting": "self-report survey",
+    "statistic": "Adults preferred secondary (M = 5.15 +-0.248) over primary (M = 4.28 +-0.21) rewards (t25 = 2.78, 95% CI [0.226, 1.52], p = 0.01) whereas children did not (M = 4.72 (0.249), M = 4.49 (0.31); (t22 = 0.62, 95% CI",
+    "reliability": null,
+    "justification": "In this task participants were shown either a picture of a juice carton indicating primary reward or a pound coin indicating secondary reward. Crucially, children were told that the pound coin corresponds to the points they will be able to earn and exchange for a reward and not actual money. Participants were asked to provide answers to three questions on a scale from 1 (least) to 6 (most): \"How pleasant do you find this reward? How much would you like to receive this reward? How happy would you feel right now about this reward?\""
+  },
+  {
+    "construct": "willingness to exert cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "Willingness to work task",
+    "population": "adults and children",
+    "setting": "laboratory task",
+    "statistic": "There was a significant interaction between group and reward for the discounting rate (k) parameter of the hyperbolic model which measures how strongly rewards are discounted as a function of cognitive effort that needs to be exerted to attain them (F(1, 92) = 9.09, p < .01, Figure 3b).",
+    "reliability": null,
+    "justification": "We used a novel and age-adapted cognitive effort task where we parametrically varied reward size and difficulty level of a cognitively effortful task for both primary and secondary rewards and investigated how this modulated participants' willingness to exert cognitive effort ( Figure 1b)."
+  },
+  {
+    "construct": "cognitive control",
+    "normalized_construct": null,
+    "measured_by": "Go-no-go task",
+    "population": "adults and children",
+    "setting": "laboratory task",
+    "statistic": "We observed a similar interaction as in the other two tasks where adults performed better on go trials when rewarded with secondary compared to primary rewards (t25 = 4.73, p < .001), while children's performance was comparable across both reward types (Figure 4a, χ2 = 8.11, p = 0.004; see also Table S1).",
+    "reliability": null,
+    "justification": "We used a standard go-no-go task as used previously (Brydges et al., 2013; Bunge. et al., 2002) with an instruction procedure that was modelled after 58 . Participants were required to press \"f\" or \"k\" depending on the direction of a visual stimulus in the shape of a fish (left f, rightk) or omit an answer depending on the color (red -omit response on 33% trials, bluepress on 66% trials)."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index",
+    "population": "adults and children",
+    "setting": "self-report questionnaire",
+    "statistic": "Both groups rated more difficult items as cognitively more effortful (children: F(3, 79) = 9.97, p < .001; adults: F(3, 91) = 2.9, p = 0.04, Figure 3c).",
+    "reliability": null,
+    "justification": "They were given unlimited time to solve the individual items and after each answer they were required to provide answers on the NASA Task Load Index 63 . We used the cognitive load question as an indicator of exerted cognitive effort."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for cognition scale",
+    "population": "adults and children",
+    "setting": "self-report questionnaire",
+    "statistic": "We found no difference between both groups on the need for cognition scale (Madults = 3.56, Mchildren = 3.35, t44.423 = 1.23, 95% CI [-0.14, 0.58], p = 0.23).",
+    "reliability": null,
+    "justification": "We compared both groups on the need for cognition scale because we wanted to ensure that one group would not be inherently more willing to exert cognitive effort because they would find the exertion of cognitive effort rewarding in itself 69 ."
+  },
+  {
+    "construct": "perceived worth of juice",
+    "normalized_construct": null,
+    "measured_by": "Self-report question",
+    "population": "adults and children",
+    "setting": "self-report survey",
+    "statistic": "The observed developmental interaction was not explained by groups differences in their perception of how much juice is worth in pounds (t44.27 = 1.12, p = 0.26, Figure 2b)",
+    "reliability": null,
+    "justification": "The observed developmental interaction was not explained by groups differences in their perception of how much juice is worth in pounds (t44.27 = 1.12, p = 0.26, Figure 2b), with the interaction remaining significant when this information was added as a covariate."
+  }
+]

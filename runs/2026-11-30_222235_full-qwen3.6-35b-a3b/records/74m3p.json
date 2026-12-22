@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "social distancing",
+    "normalized_construct": null,
+    "measured_by": "distance matching task",
+    "population": "United States adults",
+    "setting": "online natural experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "An online distance matching task was used as a behavioural task to assess social distancing judgements, as this was a convenient method being fairly inexpensive to utilise."
+  },
+  {
+    "construct": "vaccine belief",
+    "normalized_construct": null,
+    "measured_by": "short survey",
+    "population": "668 participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants are asked to answer a short survey to understand more about participants (demographic) as well as their vaccine status, and beliefs about the vaccines and COVID-19 virus."
+  },
+  {
+    "construct": "perceived risk of COVID-19 infection",
+    "normalized_construct": null,
+    "measured_by": "subjective risk assessment",
+    "population": "668 participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Initial exploration of subjective risk of acquiring COVID-19 was shown to be non-normally distributed (skewness = 2.00; kurtosis = 8.11) as was subjective risk of hospitalization from COVID-19 (skewness = 1.81; kurtosis = 5.66)."
+  },
+  {
+    "construct": "perceived vaccine status distribution",
+    "normalized_construct": null,
+    "measured_by": "subjective judgements",
+    "population": "668 participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants are asked to provide subjective judgements of vaccine status distributions (out of 10 people how many are unvaccinated, partially and fully vaccinated)."
+  }
+]

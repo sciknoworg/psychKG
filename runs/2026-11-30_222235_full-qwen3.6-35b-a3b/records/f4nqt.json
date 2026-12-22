@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "vaccination intention",
+    "normalized_construct": null,
+    "measured_by": "single-option choice",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Vaccination intention (Studies 1 and 4) was assessed with single-option choice (\"Vaccines against the Corona virus are now available. If you get the chance, will you get vaccinated against Corona?\": Definitely yes, probably yes, probably not, definitely not, I cannot yet say / am still undecided, I am already vaccinated (not at T0 and T1))."
+  },
+  {
+    "construct": "benefit-harm ratio evaluation",
+    "normalized_construct": null,
+    "measured_by": "11-point rating scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants of all studies evaluated the benefit-harm ratio of COVID-19 vaccination in question on an 11-point rating scale."
+  },
+  {
+    "construct": "vaccination knowledge",
+    "normalized_construct": null,
+    "measured_by": "four items on potential harms and uncertainty",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Knowledge (Study 1) was assessed with a focus on vaccination decisions: four items on potential harms (e.g. headache with and without vaccine), and uncertainty (e.g. reduction of contagiousness)."
+  },
+  {
+    "construct": "fear of getting or spreading COVID-19",
+    "normalized_construct": null,
+    "measured_by": "five items",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk perception and fear (Study 3). Five items measured the fear of getting or spreading COVID-19"
+  },
+  {
+    "construct": "numeric disease risk perception",
+    "normalized_construct": null,
+    "measured_by": "frequency format",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A frequency format elicited to which extent participants could provide estimates of the probability of developing COVID-19 within a correct range spanning the best available evidence (5-28%, Table S8 on the evidence)."
+  },
+  {
+    "construct": "perceived severity of developing the disease",
+    "normalized_construct": null,
+    "measured_by": "rating item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The responses were scored according to the best available evidence in Dec 2020 (Table S7) (\"How much do you fear…\"), its perceived severity (\"How severe would be for you personally…\"), and numerical risk perception."
+  }
+]

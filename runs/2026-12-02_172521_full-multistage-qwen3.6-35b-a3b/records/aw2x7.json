@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "online and laboratory participants",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a binary choice task featuring a sure and a risky option in each trial."
+  },
+  {
+    "construct": "risk propensity",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "online and laboratory participants",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Dependent variables, i.e., the propensity to choose the risky option (R-rate) or the optimal -EV maximizing -option (O-rate) were analyzed using a generalized linear mixed effect (GLME) model with the task factors (presence of feedback and option optimality) as independent variables (see Methods for more details)."
+  },
+  {
+    "construct": "expected value maximization",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "online and laboratory participants",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The main analyses included two dependent variables: risky choice (1 if one chooses the risky option and if one chooses the sure/safe one) and optimal choice (1 if one chooses the Expected Value-maximizing choice; 0 otherwise)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "online and laboratory participants",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The presence of feedback consistently increases risktaking, without any detectable impact on expected value maximization."
+  },
+  {
+    "construct": "risky choice rate",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "online and laboratory participants",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "R-rate (risky-choice rate) and O-rate (optimal-choice rate, namely Expected Value maximizing rates) as a function of the presence or absence of feedback (F and nF, respectively) across the seven experiments."
+  },
+  {
+    "construct": "optimal choice rate",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "online and laboratory participants",
+    "setting": "online and laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "O-rate (optimal-choice rate, namely Expected Value maximizing rates) as a function of the presence or absence of feedback (F and nF, respectively) across the seven experiments."
+  }
+]

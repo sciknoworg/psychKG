@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "individual temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The intertemporal choice task was split into two parts: A measurement part intended to measure participants' individual temporal discounting and a choice bias part with individually tailored trials intended to induce choice biases."
+  },
+  {
+    "construct": "choice repetition bias",
+    "normalized_construct": null,
+    "measured_by": "intertemporal choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a series of two experiments (including a pre-registered, eye-tracking study), we find that the choice repetition bias exists in intertemporal choice, but that it is not reflected in attentional biases towards the previous choice option or corresponding attributes."
+  },
+  {
+    "construct": "attentional processes",
+    "normalized_construct": null,
+    "measured_by": "Eyelink 1000 desk-mounted system",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For eye-tracking, we used an Eyelink 1000 desk-mounted system (SR Research, Ontario, Canada) to track the right pupil with a sample rate of 500 Hz."
+  }
+]

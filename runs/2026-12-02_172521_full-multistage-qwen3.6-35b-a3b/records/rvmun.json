@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "symmetry span",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Symmetry and operation span involve short-term retention of information (spatial positions of colored squares for symmetry span and letters for operation span) across intervals of distractor processing tasks (symmetry or arithmetic accuracy judgements respectively; Oswald et al., 2015)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "digit span",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The digit span is a classic short-term memory task involving simple number recall (method similar to Woods et al., 2011)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "visual array",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The visual array task involves identifying rapid color changes in arrays of 4, 6, 8, or 10 colored squares (method similar to Cowan et al., 2006)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "operation span",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Symmetry and operation span involve short-term retention of information (spatial positions of colored squares for symmetry span and letters for operation span) across intervals of distractor processing tasks (symmetry or arithmetic accuracy judgements respectively; Oswald et al., 2015)."
+  },
+  {
+    "construct": "recency",
+    "normalized_construct": null,
+    "measured_by": "probability learning task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The collected data was fit with a recency and a random Bernoulli model. We assumed that participants who were better fit by random Bernoulli were using an alternate unaccounted strategy (e.g., random guessing, pattern matching) while participants who were better fit by the recency model were using some variation of recency. Therefore, we estimated the frequency of recency in the sample (in comparison to random Bernoulli) and by fitting the recency parameter, we estimated the strength of recency."
+  }
+]

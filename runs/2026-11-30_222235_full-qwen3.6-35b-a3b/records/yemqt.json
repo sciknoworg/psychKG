@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "automatic product appraisals",
+    "normalized_construct": null,
+    "measured_by": "Implicit Attribute Classification Task",
+    "population": "undergraduate students and online participants",
+    "setting": "online and laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we present the Implicit Attribute Classification Task ('IMPACT'), a new measure of automatic product appraisals that, crucially, was designed specifically to reflect the multidimensionality of products by assessing automatic product appraisals of multiple product facets simultaneously."
+  },
+  {
+    "construct": "explicit evaluations",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate students and online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated each target stimulus across the four attributes used in the IMPACT by indicating their agreement with statements such as 'I think this food product is healthy' on a 7-point Likert scale (1 = Extremely disagree, 7 = Extremely agree)."
+  },
+  {
+    "construct": "mental strain",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "undergraduate students and online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On a scale from 1 -7 (1 = Not at all straining, 7 = Extremely straining), respondents were asked how mentally straining they felt by the cognitive load manipulation."
+  }
+]

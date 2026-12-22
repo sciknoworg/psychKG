@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Number of future generations considered in collective decisions",
+    "normalized_construct": null,
+    "measured_by": "Single-item open-ended question",
+    "population": "U.S. American participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Single-item measures with open ended responses allowing participants to enter their beliefs regarding the number of generations that should be considered in collective decisions made by individuals and governments were utilized in Studies 1a and 1b respectively."
+  },
+  {
+    "construct": "Moral obligation to future generations",
+    "normalized_construct": null,
+    "measured_by": "Moral obligation measure",
+    "population": "U.S. American participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The moral obligation measure was captured on a 0-10 slider scale, with 0 = no moral obligation, 5 = half as much obligation as the present generation, and 10 = the same moral obligation as the present generation."
+  },
+  {
+    "construct": "Zero-sum moral concern for future generations",
+    "normalized_construct": null,
+    "measured_by": "Zero-sum moral concern measure",
+    "population": "U.S. American participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the zero-sum measure of moral concern, participants were instructed that they had a total of 100 moral concern points that could be distributed to different future generations."
+  },
+  {
+    "construct": "Positive-sum moral concern for future generations",
+    "normalized_construct": null,
+    "measured_by": "Intergenerationally adapted Moral Expansiveness Scale",
+    "population": "U.S. American participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 2, positive-sum moral concern for future generations was captured with an intergenerationally adapted version of the Moral Expansiveness Scale (MES 45 ) that has been validated and utilized in the emerging published literature on intergenerational beneficence 7 ."
+  },
+  {
+    "construct": "Impartial Intergenerational Beneficence",
+    "normalized_construct": null,
+    "measured_by": "Impartial Intergenerational Beneficence Inventory",
+    "population": "U.S. American participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "this continuous composite measure displayed high reliability across all studies (all as ≥ 0.97).",
+    "justification": "In all studies, IIB was measured with the Impartial Intergenerational Beneficence Inventory (IIBI 21 )."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "economic decision-making task",
+    "population": "healthy adult participants",
+    "setting": "laboratory and online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed economic preference using a well-validated decision-making task that independently quantified risk and ambiguity preferences (5,7,8,10,15)."
+  },
+  {
+    "construct": "ambiguity preferences",
+    "normalized_construct": null,
+    "measured_by": "economic decision-making task",
+    "population": "healthy adult participants",
+    "setting": "laboratory and online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed economic preference using a well-validated decision-making task that independently quantified risk and ambiguity preferences (5,7,8,10,15)."
+  },
+  {
+    "construct": "lifetime stress exposure",
+    "normalized_construct": null,
+    "measured_by": "Stress and Adversity Inventory for Adults (STRAIN)",
+    "population": "healthy adult participants",
+    "setting": "online stress assessment system",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To acquire a comprehensive assessment of participants' stressor exposure across the life course, participants completed the Stress and Adversity Inventory for Adults (STRAIN; 36)."
+  },
+  {
+    "construct": "early life stress exposure",
+    "normalized_construct": null,
+    "measured_by": "Stress and Adversity Inventory for Adults (STRAIN)",
+    "population": "healthy adult participants",
+    "setting": "online stress assessment system",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We calculated the two primary indices of lifetime stress exposure produced by the STRAIN: (a) total lifetime stressor count (i.e., objective stressor exposure) and (b) total lifetime stressor severity (i.e., subjective stress experience), and further focused on the timing of stress exposure (i.e., early life vs. adulthood)."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Raven's Progressive Matrices (RPM)",
+    "population": "adult participants",
+    "setting": "online version",
+    "statistic": null,
+    "reliability": null,
+    "justification": "IQ scores were estimated using an online version of the Raven's Progressive Matrices (RPM score), which is a test widely used in the psychology literature to measure abstract reasoning and non-verbal fluid intelligence (38)."
+  },
+  {
+    "construct": "psychological distress",
+    "normalized_construct": null,
+    "measured_by": "Kessler 6-Item Psychological Distress Inventory",
+    "population": "adult participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported their annual household income range over the last year as an estimate of their socioeconomic status and their mental health status using the Psychological Distress Inventory (39), which is a self-report survey that measures psychological distress over the past month particularly related to anxiety and depression."
+  }
+]

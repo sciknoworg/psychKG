@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "Conditional Associative Learning paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a Conditional Associative Learning paradigm (Petrides, 1985), adapted to investigate the contributions of RL and WM in learning (Collins & Frank, 2012;Collins, Brown, Gold, Waltz, & Frank, 2014)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Conditional Associative Learning paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a Conditional Associative Learning paradigm (Petrides, 1985), adapted to investigate the contributions of RL and WM in learning (Collins & Frank, 2012;Collins, Brown, Gold, Waltz, & Frank, 2014)."
+  },
+  {
+    "construct": "stimulus discriminability",
+    "normalized_construct": null,
+    "measured_by": "stimulus-response association learning task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we investigate stimulus discriminability in a stimulus-action association task in which both reinforcement learning (RL) and working memory (WM) processes are utilized (e.g., Collins & Frank, 2012)."
+  },
+  {
+    "construct": "learning performance",
+    "normalized_construct": null,
+    "measured_by": "Conditional Associative Learning paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Learning was successful in all conditions, indicated by an increasing proportion of correct responses as a function of stimulus iteration ( Figure 1C)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Conditional Associative Learning paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, a two-way repeated measures ANOVA with stimulus condition, set size, and their interaction showed that while the difference between the set sizes was significant (p < .001), there was no effect of stimulus condition (p = .62) on reaction time, nor an interaction between condition and set size (p = .57)."
+  },
+  {
+    "construct": "value confusion",
+    "normalized_construct": null,
+    "measured_by": "Conditional Associative Learning paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our results extend previous studies by demonstrating that RL, and not WM, is affected by stimulus distinctness: people learn slower and have higher across-stimulus value confusion at decision when stimuli are more similar to each other."
+  }
+]

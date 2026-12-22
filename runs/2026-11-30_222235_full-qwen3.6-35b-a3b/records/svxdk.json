@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "delay discounting rate",
+    "normalized_construct": null,
+    "measured_by": "monetary choice questionnaire (MCQ-27)",
+    "population": "psychology students at Erasmus University Rotterdam",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The EEG was recorded during the classic monetary choice questionnaire (MCQ-27)."
+  },
+  {
+    "construct": "behavioral inhibition system and behavioral activation system",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS questionnaire",
+    "population": "psychology students at Erasmus University Rotterdam",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The order of the experiment was as follows: time estimation task/ Eriksen-flanker task (counterbalanced), the DD-task (Kirby et al., 1999), demographics, smoking questionnaire, BIS/BAS questionnaire, and alcohol use questionnaire (Lemmens et al., 1992)."
+  },
+  {
+    "construct": "smoking behavior",
+    "normalized_construct": null,
+    "measured_by": "smoking questionnaire",
+    "population": "psychology students at Erasmus University Rotterdam",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The order of the experiment was as follows: time estimation task/ Eriksen-flanker task (counterbalanced), the DD-task (Kirby et al., 1999), demographics, smoking questionnaire, BIS/BAS questionnaire, and alcohol use questionnaire (Lemmens et al., 1992)."
+  },
+  {
+    "construct": "alcohol use",
+    "normalized_construct": null,
+    "measured_by": "alcohol use questionnaire",
+    "population": "psychology students at Erasmus University Rotterdam",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The order of the experiment was as follows: time estimation task/ Eriksen-flanker task (counterbalanced), the DD-task (Kirby et al., 1999), demographics, smoking questionnaire, BIS/BAS questionnaire, and alcohol use questionnaire (Lemmens et al., 1992)."
+  }
+]

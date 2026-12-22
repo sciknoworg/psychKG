@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "subjective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "FoC scale",
+    "population": "participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective FoC was measured by the mean rating of freedom on the FoC scale."
+  },
+  {
+    "construct": "objective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "percentage of motion congruent responses on detach trials",
+    "population": "participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Objective FoC was measured as the percentage of motion congruent responses on detach trials (chance level = 50%)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Type 1 perceptual decision",
+    "normalized_construct": null,
+    "measured_by": "suprathreshold spatial discrimination task",
+    "population": "Sixteen participants (21 - 43 years old, ten female)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These metrics are rarely tested against one another, so we examined models of all three types on a suprathreshold spatial discrimination task."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence forced-choice method",
+    "population": "Sixteen participants (21 - 43 years old, ten female)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the confidence forced-choice method (Mamassian, 2020; Mamassian and de Gardelle, 2021): after two consecutive perceptual decisions, the observer reports whether they had greater confidence in the first or second decision."
+  },
+  {
+    "construct": "Type 2 metacognitive judgement",
+    "normalized_construct": null,
+    "measured_by": "confidence forced-choice method",
+    "population": "Sixteen participants (21 - 43 years old, ten female)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After every two stimulus presentations (denoted Interval 1 and Interval 2), the participant reported if they had greater confidence that their first decision or second decision was correct (i.e., a Type 2, metacognitive judgement)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "N-pass analysis",
+    "population": "Sixteen participants (21 - 43 years old, ten female)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "An accidental repetition of some sessions also allowed for the measurement of confidence agreement for identical pairs of stimuli. This N-pass analysis revealed that human observers were more consistent than their best-fitting model would predict, indicating there are still aspects of confidence that are not captured by our model."
+  }
+]

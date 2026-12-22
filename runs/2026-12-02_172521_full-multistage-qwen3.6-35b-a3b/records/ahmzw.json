@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "Pre-Teen Questionnaire, Early Youth Questionnaire, Youth Questionnaire",
+    "population": "German adolescents aged 11-12, 13-14, and 16-17",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha estimates are .57 (ages 11-12), .64 (ages 13-14), and .73 (ages 16-17)",
+    "justification": "For the groups of youths ages 11-12, 13-14, and 16-17, the youths completed self-report questions about the Big Five traits in the Pre-Teen Questionnaire, Early Youth Questionnaire, and Youth Questionnaire, respectively. The same Big Five measure was administered in each questionnaire and items were selected from the Big Five Inventory (BFI; John & Srivastava, 1999). Extraversion, agreeableness, conscientiousness, and neuroticism all had three items while openness had four items."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Pre-Teen Questionnaire, Early Youth Questionnaire, Youth Questionnaire",
+    "population": "German adolescents aged 11-12, 13-14, and 16-17",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha estimates are .54 (ages 11-12), .51 (ages 13-14), and .47 (ages 16-17)",
+    "justification": "For the groups of youths ages 11-12, 13-14, and 16-17, the youths completed self-report questions about the Big Five traits in the Pre-Teen Questionnaire, Early Youth Questionnaire, and Youth Questionnaire, respectively. The same Big Five measure was administered in each questionnaire and items were selected from the Big Five Inventory (BFI; John & Srivastava, 1999). Extraversion, agreeableness, conscientiousness, and neuroticism all had three items while openness had four items."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Pre-Teen Questionnaire, Early Youth Questionnaire, Youth Questionnaire",
+    "population": "German adolescents aged 11-12, 13-14, and 16-17",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha estimates are .69 (ages 11-12), .70 (ages 13-14), and .66 (ages 16-17)",
+    "justification": "For the groups of youths ages 11-12, 13-14, and 16-17, the youths completed self-report questions about the Big Five traits in the Pre-Teen Questionnaire, Early Youth Questionnaire, and Youth Questionnaire, respectively. The same Big Five measure was administered in each questionnaire and items were selected from the Big Five Inventory (BFI; John & Srivastava, 1999). Extraversion, agreeableness, conscientiousness, and neuroticism all had three items while openness had four items."
+  },
+  {
+    "construct": "Neuroticism",
+    "normalized_construct": null,
+    "measured_by": "Pre-Teen Questionnaire, Early Youth Questionnaire, Youth Questionnaire",
+    "population": "German adolescents aged 11-12, 13-14, and 16-17",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha estimates are .51 (ages 11-12), .53 (ages 13-14), and .55 (ages 16-17)",
+    "justification": "For the groups of youths ages 11-12, 13-14, and 16-17, the youths completed self-report questions about the Big Five traits in the Pre-Teen Questionnaire, Early Youth Questionnaire, and Youth Questionnaire, respectively. The same Big Five measure was administered in each questionnaire and items were selected from the Big Five Inventory (BFI; John & Srivastava, 1999). Extraversion, agreeableness, conscientiousness, and neuroticism all had three items while openness had four items."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "Pre-Teen Questionnaire, Early Youth Questionnaire, Youth Questionnaire",
+    "population": "German adolescents aged 11-12, 13-14, and 16-17",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": "Cronbach's alpha estimates are .58 (ages 11-12), .60 (ages 13-14), and .59 (ages 16-17)",
+    "justification": "For the groups of youths ages 11-12, 13-14, and 16-17, the youths completed self-report questions about the Big Five traits in the Pre-Teen Questionnaire, Early Youth Questionnaire, and Youth Questionnaire, respectively. The same Big Five measure was administered in each questionnaire and items were selected from the Big Five Inventory (BFI; John & Srivastava, 1999). Extraversion, agreeableness, conscientiousness, and neuroticism all had three items while openness had four items."
+  }
+]

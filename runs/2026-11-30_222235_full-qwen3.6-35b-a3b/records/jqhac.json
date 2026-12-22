@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "decision-making performance",
+    "normalized_construct": null,
+    "measured_by": "gridworld game",
+    "population": "Amazon MTurk participants",
+    "setting": "computerized online task",
+    "statistic": ".94, 95% CI .93-.95",
+    "reliability": null,
+    "justification": "We asked participants to solve a series of railway operations problems structured as finite Markov decision processes (Fig. 2). Their objective was to maximize points by pushing cargo onto target locations, earning 2 points for high value cargo and 1 point for low value cargo, while avoiding collisions with the train."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "problem gambling",
+    "normalized_construct": null,
+    "measured_by": "National Opinion Research Center DSM Screen for Gambling Problems (NODS)",
+    "population": "individuals with problem gambling and healthy controls",
+    "setting": "structured interview",
+    "statistic": "r = -.396, p = .015",
+    "reliability": "α = .88",
+    "justification": "The NODS is a structured interview used to determine past-year and lifetime problem gambling. This measure consists of 17 questions reflecting the DSM-IV criteria and was devised by the National Opinion Research Center for the 1999 National Survey of Gambling Behavior; scoring for this measure was changed to reflect the new DSM-5 criteria."
+  },
+  {
+    "construct": "gambling behavior",
+    "normalized_construct": null,
+    "measured_by": "Gambling Timeline Followback (GTLFB)",
+    "population": "individuals with problem gambling",
+    "setting": "calendar prompts",
+    "statistic": null,
+    "reliability": "test-retest reliability among frequent (r = .75 -.96) and disordered gamblers (r = .73 -.93)",
+    "justification": "The GTLFB assesses the dollar amount wagered and frequency of gambling behavior over the past 60 days using calendar prompts (Weinstock, Whelan, & Meyers, 2004)."
+  },
+  {
+    "construct": "diurnal cortisol profile",
+    "normalized_construct": null,
+    "measured_by": "Salivette collection devices",
+    "population": "Thirty individuals with problem gambling and 29 healthy individuals",
+    "setting": "salivary cortisol collection over two consecutive days",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants collected saliva samples using Salivette collection devices (Sarstedt, Nümbrecht, Germany) at 10 time points over two consecutive weekdays outside the laboratory to reliably assess the cortisol awakening response and the post-awakening diurnal fall of cortisol (Hellhammer et al., 2007;Smyth, Thorn, Hucklebridge, Evans, & Clow, 2015)."
+  },
+  {
+    "construct": "cortisol awakening response",
+    "normalized_construct": null,
+    "measured_by": "Salivette collection devices",
+    "population": "Thirty individuals with problem gambling and 29 healthy individuals",
+    "setting": "salivary cortisol collection",
+    "statistic": "t[57] = -1.81; p = .076",
+    "reliability": null,
+    "justification": "Participants collected saliva samples using Salivette collection devices (Sarstedt, Nümbrecht, Germany) at 10 time points over two consecutive weekdays outside the laboratory to reliably assess the cortisol awakening response and the post-awakening diurnal fall of cortisol (Hellhammer et al., 2007;Smyth, Thorn, Hucklebridge, Evans, & Clow, 2015)."
+  },
+  {
+    "construct": "diurnal cortisol slope",
+    "normalized_construct": null,
+    "measured_by": "Salivette collection devices",
+    "population": "Thirty individuals with problem gambling and 29 healthy individuals",
+    "setting": "salivary cortisol collection",
+    "statistic": "t[57] = 3.12; p = .003",
+    "reliability": null,
+    "justification": "Participants collected saliva samples using Salivette collection devices (Sarstedt, Nümbrecht, Germany) at 10 time points over two consecutive weekdays outside the laboratory to reliably assess the cortisol awakening response and the post-awakening diurnal fall of cortisol (Hellhammer et al., 2007;Smyth, Thorn, Hucklebridge, Evans, & Clow, 2015)."
+  },
+  {
+    "construct": "decision making under risk",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task",
+    "population": "Thirty individuals with problem gambling and 29 healthy individuals",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined the relationship between diurnal cortisol, assessed over the course of two days, and a battery of tasks that assessed decision making under risk, including the Columbia Card Task and the Cups Task."
+  },
+  {
+    "construct": "decision making under risk",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "Thirty individuals with problem gambling and 29 healthy individuals",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We examined the relationship between diurnal cortisol, assessed over the course of two days, and a battery of tasks that assessed decision making under risk, including the Columbia Card Task and the Cups Task."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task",
+    "population": "Thirty individuals with problem gambling and 29 healthy individuals",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Columbia Card Task (Figner, Mackinlay, Wilkening, & Weber, 2009) is a dynamic computerized card game that assesses risk taking levels and information use strategies."
+  },
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "Thirty individuals with problem gambling and 29 healthy individuals",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Cups Task (Levin & Hart, 2003;Weller, Levin, Shiv, & Bechara, 2007). In the Cups Task, participants made 54 choices between a certain and uncertain option, comprised of gain trials (in which money can be won) and loss trials (in which money can be lost)."
+  },
+  {
+    "construct": "risk perception",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "Thirty individuals with problem gambling and 29 healthy individuals",
+    "setting": "self-report",
+    "statistic": "t[57] = 2.55, p = .017",
+    "reliability": null,
+    "justification": "Participants rated each of these options using a visual analogue scale (scored 0-100). These ratings were used to assess risk perception and whether those with problem gambling used different information in making their choices than did the control group."
+  }
+]

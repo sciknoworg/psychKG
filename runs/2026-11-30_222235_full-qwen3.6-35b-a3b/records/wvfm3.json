@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "collective error",
+    "normalized_construct": null,
+    "measured_by": "estimation and forecasting tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To compare different conditions in a properly balanced way, we developed a resampling bootstrapping strategy. For each crowd size, we randomly selected with replacement a fixed number of individuals and estimated the collective error, predictive diversity, and mean individual error for that crowd size and that iteration."
+  },
+  {
+    "construct": "predictive diversity",
+    "normalized_construct": null,
+    "measured_by": "estimation and forecasting tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To compare different conditions in a properly balanced way, we developed a resampling bootstrapping strategy. For each crowd size, we randomly selected with replacement a fixed number of individuals and estimated the collective error, predictive diversity, and mean individual error for that crowd size and that iteration."
+  },
+  {
+    "construct": "mean individual error",
+    "normalized_construct": null,
+    "measured_by": "estimation and forecasting tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To compare different conditions in a properly balanced way, we developed a resampling bootstrapping strategy. For each crowd size, we randomly selected with replacement a fixed number of individuals and estimated the collective error, predictive diversity, and mean individual error for that crowd size and that iteration."
+  },
+  {
+    "construct": "anchoring weight",
+    "normalized_construct": null,
+    "measured_by": "anchoring question",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We estimated the strength of the anchoring effect by calculating the anchoring weight, which has very similar properties to the \"anchoring index\" from previous literature (Jacowitz & Kahneman, 1995)."
+  }
+]

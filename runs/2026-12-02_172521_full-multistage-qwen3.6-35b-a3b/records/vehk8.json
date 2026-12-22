@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "probability of child sexual abuse",
+    "normalized_construct": null,
+    "measured_by": "Finnish Investigative Instrument of Child Sexual Abuse (FICSA)",
+    "population": "forensic experts and psychology students",
+    "setting": "mock evaluations",
+    "statistic": "r = .43, p < .01",
+    "reliability": null,
+    "justification": "The Finnish Investigative Instrument of Child Sexual Abuse (FICSA, [1]) is a decision-making support tool that uses Bayesian statistics to estimate the probability of a child being victim of child sexual abuse (CSA) without requiring any proximate information about the alleged event."
+  }
+]

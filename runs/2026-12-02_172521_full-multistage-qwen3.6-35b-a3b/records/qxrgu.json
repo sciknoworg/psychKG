@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "ambiguity attitude",
+    "normalized_construct": null,
+    "measured_by": "staircase method",
+    "population": "77 healthy participants",
+    "setting": "laboratory task",
+    "statistic": "t[76] = 3.43, p = 0.001",
+    "reliability": null,
+    "justification": "By employing a staircase method (Fig 1C) borrowed from sensory psychophysics, we estimated the risky equivalent of each partially ambiguous gamble. This equivalent risky gamble allowed us to infer each participant's subjective fractionation of ambiguity ( Fig 1D)."
+  },
+  {
+    "construct": "trait optimism/pessimism",
+    "normalized_construct": null,
+    "measured_by": "Revised Life Orientation Test (LOT-R)",
+    "population": "77 healthy participants",
+    "setting": "questionnaire",
+    "statistic": "r = 0.03, p = 0.81",
+    "reliability": null,
+    "justification": "After the experiment, the participants completed the Revised Life Orientation Test (LOT-R) [13]. We used this questionnaire as a measure of trait optimism/pessimism and its results did not affect the participant's payment."
+  }
+]

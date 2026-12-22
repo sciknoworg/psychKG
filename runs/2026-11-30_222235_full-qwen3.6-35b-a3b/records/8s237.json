@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "objective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Numeracy block contained the Berlin Numeracy Test (Cokely et al., 2012), the Abbreviated Numeracy Scale (Weller et al., 2012), the numeracy scale developed by Lipkus et al. (2001), three items from the Cognitive Reflection Test (Primi et al., 2016), the Subjective Numeracy Scale (Fagerlin et al., 2007), the Symbolic-number mapping task (Sobkow, Olszewska, et al., 2020)."
+  },
+  {
+    "construct": "subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Numeracy block contained the Berlin Numeracy Test (Cokely et al., 2012), the Abbreviated Numeracy Scale (Weller et al., 2012), the numeracy scale developed by Lipkus et al. (2001), three items from the Cognitive Reflection Test (Primi et al., 2016), the Subjective Numeracy Scale (Fagerlin et al., 2007), the Symbolic-number mapping task (Sobkow, Olszewska, et al., 2020)."
+  },
+  {
+    "construct": "approximate numeracy",
+    "normalized_construct": null,
+    "measured_by": "Symbolic-number mapping task",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Numeracy block contained the Berlin Numeracy Test (Cokely et al., 2012), the Abbreviated Numeracy Scale (Weller et al., 2012), the numeracy scale developed by Lipkus et al. (2001), three items from the Cognitive Reflection Test (Primi et al., 2016), the Subjective Numeracy Scale (Fagerlin et al., 2007), the Symbolic-number mapping task (Sobkow, Olszewska, et al., 2020)."
+  },
+  {
+    "construct": "decision rules",
+    "normalized_construct": null,
+    "measured_by": "Adult Decision Making Competence",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "r = .53, p < .001",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception;"
+  },
+  {
+    "construct": "resistance to sunk cost",
+    "normalized_construct": null,
+    "measured_by": "Adult Decision Making Competence",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "r = .09, p = .102",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception;"
+  },
+  {
+    "construct": "consistency in risk perception",
+    "normalized_construct": null,
+    "measured_by": "Adult Decision Making Competence",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "r = .192, p = .003",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception;"
+  },
+  {
+    "construct": "expected value choices",
+    "normalized_construct": null,
+    "measured_by": "monetary lotteries",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "r = .26, p < .001",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception; 12 items measuring medical risk comprehension (Rolison et al., 2020); a set of ten monetary lotteries (Sobkow, Olszewska, et al., 2020);"
+  },
+  {
+    "construct": "medical risk comprehension",
+    "normalized_construct": null,
+    "measured_by": "12 items measuring medical risk comprehension",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "r = .57, p < .001",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception; 12 items measuring medical risk comprehension (Rolison et al., 2020);"
+  },
+  {
+    "construct": "financial well-being",
+    "normalized_construct": null,
+    "measured_by": "ten questions measuring financial well-being",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "r = .09, p = .107",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception; 12 items measuring medical risk comprehension (Rolison et al., 2020); a set of ten monetary lotteries (Sobkow, Olszewska, et al., 2020); ten questions measuring financial well-being (Peters, Tompkins, et al., 2019);"
+  },
+  {
+    "construct": "financial knowledge",
+    "normalized_construct": null,
+    "measured_by": "20 questions measuring financial knowledge",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "r = .28, p < .001",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception; 12 items measuring medical risk comprehension (Rolison et al., 2020); a set of ten monetary lotteries (Sobkow, Olszewska, et al., 2020); ten questions measuring financial well-being (Peters, Tompkins, et al., 2019); 20 questions measuring financial knowledge (Houts & Knoll, 2020, as cited in Peters, Tompkins, et al., 2019);"
+  },
+  {
+    "construct": "framing effect susceptibility",
+    "normalized_construct": null,
+    "measured_by": "attribute framing task",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "F(1, 205) = 0.157, p = .693, η²p = .001",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception; 12 items measuring medical risk comprehension (Rolison et al., 2020); a set of ten monetary lotteries (Sobkow, Olszewska, et al., 2020); ten questions measuring financial well-being (Peters, Tompkins, et al., 2019); 20 questions measuring financial knowledge (Houts & Knoll, 2020, as cited in Peters, Tompkins, et al., 2019); the attribute framing task (Peters et al., 2006);"
+  },
+  {
+    "construct": "attractiveness of bets",
+    "normalized_construct": null,
+    "measured_by": "loss-bet lottery task",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "t(103) = 5.387, p < .001, d = 1.052",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception; 12 items measuring medical risk comprehension (Rolison et al., 2020); a set of ten monetary lotteries (Sobkow, Olszewska, et al., 2020); ten questions measuring financial well-being (Peters, Tompkins, et al., 2019); 20 questions measuring financial knowledge (Houts & Knoll, 2020, as cited in Peters, Tompkins, et al., 2019); the attribute framing task (Peters et al., 2006); the loss-bet lottery task (Peters et al., 2006);"
+  },
+  {
+    "construct": "diagnostic inference performance",
+    "normalized_construct": null,
+    "measured_by": "diagnostic inferences task",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "F(1, 205) = 1.459, p = .228, η²p = .007",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception; 12 items measuring medical risk comprehension (Rolison et al., 2020); a set of ten monetary lotteries (Sobkow, Olszewska, et al., 2020); ten questions measuring financial well-being (Peters, Tompkins, et al., 2019); 20 questions measuring financial knowledge (Houts & Knoll, 2020, as cited in Peters, Tompkins, et al., 2019); the attribute framing task (Peters et al., 2006); the loss-bet lottery task (Peters et al., 2006); the diagnostic inferences task (Garcia-Retamero, Cokely, et al., 2015);"
+  },
+  {
+    "construct": "preference for suboptimal options",
+    "normalized_construct": null,
+    "measured_by": "suboptimal choice task",
+    "population": "Polish-speaking Prolific users",
+    "setting": "online study",
+    "statistic": "r = .18, p = .004",
+    "reliability": null,
+    "justification": "The judgment and decision making (JDM) block contained three scales from the Adult-Decision Making Competence (Bruine de Bruin et al., 2007): sunk cost, decision rules, and consistency in risk perception; 12 items measuring medical risk comprehension (Rolison et al., 2020); a set of ten monetary lotteries (Sobkow, Olszewska, et al., 2020); ten questions measuring financial well-being (Peters, Tompkins, et al., 2019); 20 questions measuring financial knowledge (Houts & Knoll, 2020, as cited in Peters, Tompkins, et al., 2019); the attribute framing task (Peters et al., 2006); the loss-bet lottery task (Peters et al., 2006); the diagnostic inferences task (Garcia-Retamero, Cokely, et al., 2015); and the suboptimal choice task (jellybeans task; Peters et al., 2006)."
+  }
+]

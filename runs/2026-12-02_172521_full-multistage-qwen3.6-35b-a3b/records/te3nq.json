@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "face ratings",
+    "normalized_construct": null,
+    "measured_by": "face ratings procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then completed the face ratings procedure as described above, with the additional instruction that they should \"think about everything they have learned about the individuals shown in the photos\" when making their ratings."
+  },
+  {
+    "construct": "learning accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-arm bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "No significant difference was observed in learning accuracy for actions leading to the to-be devalued and non-devalued outcomes on the two-arm bandit task ( L.M.M. Bayes β = 0.22 [-0.06, 0.52]; L.M.M. Freq t(73) = 1.53, p >0.05)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "two-arm bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similarly, there was no significant difference in reaction time for actions leading to the to-be devalued and non-devalued outcomes on the two-arm bandit task ( L.M.M. Bayes β = -0.02 [-0.08, 0.04]; L.M.M. Freq t(73) = -0.73, p >0.05)."
+  },
+  {
+    "construct": "action preference",
+    "normalized_construct": null,
+    "measured_by": "preference task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants chose the symbol to the left or the right of fixation by pressing either the j or the l key on their keyboard. No feedback was provided during this preference task."
+  }
+]

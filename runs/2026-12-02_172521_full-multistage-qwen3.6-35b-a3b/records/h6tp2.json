@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Weight of Advice (WoA)",
+    "normalized_construct": null,
+    "measured_by": "Weight of Advice (WoA) formula",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first is the Weight of Advice (WoA; Harvey & Fischer, 1997), a widely used metric for advice utilization 2 ."
+  },
+  {
+    "construct": "accuracy of final judgment",
+    "normalized_construct": null,
+    "measured_by": "distance between final judgment and target",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study also used the distance betweenand (hereinafter, we call . ! ) to directly evaluate the accuracy of the final judgment with advice."
+  },
+  {
+    "construct": "confidence in judgment",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The judges indicated their confidence in each judgment on a 10-point Likert scale."
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "numeracy score",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After all the tasks, the judges provided numeracy scores (Fagerlin, Zikmund-Fisher, Ubel, Jankovic, Derry, & Smith, 2007)."
+  },
+  {
+    "construct": "prior belief of error",
+    "normalized_construct": null,
+    "measured_by": "self-reported average error estimation",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The judges also indicated the average error they thought each advice source made in answering the corresponding task and the average error they thought they have made when answering the corresponding task: these values are called \"prior belief of error\" (e.g., if the judge answered that the AI's prediction has been 3.0 off from on average, then the judge's prior belief of error of AI is 3.0; see subsequent section of Analysis 4)."
+  },
+  {
+    "construct": "algorithm priority",
+    "normalized_construct": null,
+    "measured_by": "Weight of Advice (WoA) formula",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each judge, the difference in WoA between AI and human as an advice source according to &)*+,% was estimated using a state-space model, and the sum of the differences at 10 types of &)*+,% was used as the algorithm priority for that judge."
+  }
+]

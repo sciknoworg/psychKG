@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "gaze",
+    "normalized_construct": null,
+    "measured_by": "WebGazer",
+    "population": "participants from Amazon MTurk",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given that WebGazer uses participants' webcams to monitor their gaze location, privacy concerns naturally arise."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "hypothetical food choice task",
+    "population": "participants from Amazon MTurk",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After passing the initial calibration and validation, participants proceeded to the choice task ( Fig. 1B). This paradigm was initially used in Krajbich et al. (2010) to study how gaze influences value-based decisions."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "binary choice task",
+    "population": "participants from Amazon MTurk",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants began the binary choice task. 100 trials were randomly generated using pairs of the rated items, excluding the disliked items. Participants were told to choose their preferred food in each trial."
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.2
+    },
+    "record": {
+      "construct": "consideration set",
+      "normalized_construct": null,
+      "measured_by": "retrospective self-report method",
+      "population": "U.S. residents",
+      "setting": "online self-report survey",
+      "statistic": "3.7 [3.5, 3.9]",
+      "reliability": null,
+      "justification": "To accomplish this, after presenting people with a decision problem (e.g., choose a food to eat for dinner), we asked them to retrospectively report every candidate they had considered before settling on their final answer, even if the candidate was quickly rejected."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.1
+    },
+    "record": {
+      "construct": "context-specific value",
+      "normalized_construct": null,
+      "measured_by": "1-7 rating scale",
+      "population": "U.S. residents",
+      "setting": "online self-report survey",
+      "statistic": "r = .072",
+      "reliability": null,
+      "justification": "First, on their context-specific values: \"In this situation, how good it would be to make this food (given the current doctor restrictions)?\", reported on a scale ranging from 1 (labeled as \"this food is among the worst dishes I could make in this situation\") to 7 (\"this food is among the best dishes I could make in this situation\"), with 4 labeled as \"this food would be average among the dishes I could make in this situation\"."
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "continuous confidence scale",
+    "population": "20 subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects' task was to indicate the tilt direction (left/right) of the stimulus, while simultaneously rating their confidence using a continuous confidence scale. This scale ranged from 50% to 100% accuracy for each type of response, and subjects were required to indicate their confidence level through a single click of the mouse."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "6-point confidence scale",
+    "population": "20 subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The confidence ratings were originally given on a continuous scale but were rescaled to a 6-point confidence scale before analyses as in the original publication."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "RT-derived confidence",
+    "population": "20 subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we converted raw RT values into a measure we call \"RT-derived confidence\" by coding the faster 25% of RTs as RT-derived confidence of 4, the next 25% of RTs as RT-derived confidence of 3, the next 25% of RTs as RT-derived confidence of 2, and the slowest 25% of RTs as RT-derived confidence of 1."
+  }
+]

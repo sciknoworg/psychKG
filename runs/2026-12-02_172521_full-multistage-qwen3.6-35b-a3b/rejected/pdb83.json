@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.4
+    },
+    "record": {
+      "construct": "approach-avoid decision making",
+      "normalized_construct": null,
+      "measured_by": "mushroom-foraging game",
+      "population": "Amazon Mechanical Turk participants",
+      "setting": "online experiments",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In Experiment Sequence 1, we conducted two experiments to investigate whether the length of a finite horizon affects approach-avoid decision-making, and whether this effect is linked to information-seeking. Participants completed a sequence of one-armed bandit problems in the form of a mushroom-foraging game."
+    }
+  }
+]

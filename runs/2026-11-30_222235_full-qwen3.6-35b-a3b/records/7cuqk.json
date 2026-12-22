@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Dominance and prestige",
+    "normalized_construct": null,
+    "measured_by": "17-item dominance-prestige scale",
+    "population": "U.S. financial professionals",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α_prestige = .87 and α_dominance = .86",
+    "justification": "Participants rated their dominance and prestige tendencies using the validated 17-item dominance-prestige scale . Prestige items included \"Members of my peer group respect and admire me\" and \"Others seek my advice on a variety of matters.\" Dominance items included \"I enjoy having control over others\" and \"Some people are afraid of me\" (1 = not at all to 7 = very much; aprestige = .87 and adominance = .86)."
+  },
+  {
+    "construct": "Accountability preference",
+    "normalized_construct": null,
+    "measured_by": "three-item accountability preference scale",
+    "population": "MBA students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "To accurately assess accountability preference, we asked participants to imagine themselves as the CEO of a large company who was choosing between the two types of accountability systems: process accountability and outcome accountability. In line with the relevant literature, we described a process accountability system as one wherein employees were evaluated on the processes, procedures, or means they used to obtain bottom-line results (e.g., adopting best practices), but not solely on whether they achieved the results (Tetlock et al., 2013). Likewise, outcome accountability was described as a system wherein employees were evaluated on their ability to obtain results (e.g., profits in business and other bottom-line indicators in other pursuits), but not on the processes, procedures, or means they used to obtain those results (Tetlock et al., 2013)."
+  },
+  {
+    "construct": "Moral hazard behavior",
+    "normalized_construct": null,
+    "measured_by": "investment decision scenarios",
+    "population": "U.S. financial professionals",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To capture moral hazard behavior, we ensured that the non-guaranteed option had a lower expected value on the investment return than the guaranteed option for the client and the investor always had a larger expected value in the non-guaranteed option than the guaranteed option."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory (BFI-2-S)",
+    "population": "U.S. participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α_extraversion = .80, α_agreeableness = .76, α_conscientiousness = .83, α_negativeemotionality = .87, α_open-mindedness = .82",
+    "justification": "Participants completed a 30-item five factor personality assessment with six items assessing each factor. Participants read the following before responding, \"Here are a number of characteristics that may or may not apply to you. For example, do you agree that you are someone who likes to spend time with others? Please indicate the extent to which you agree or disagree with that statement.\"; 1 = \"disagree strongly\" to 5 = \"agree strongly\" (Soto & John, 2017)."
+  },
+  {
+    "construct": "Machiavellianism",
+    "normalized_construct": null,
+    "measured_by": "nine-item Machiavellianism scale",
+    "population": "U.S. participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "Participants indicated their agreement with a nine-item Machiavellianism scale; 1 = \"disagree strongly\" to 5 = \"agree strongly\" (Jones & Paulhus, 2014)."
+  },
+  {
+    "construct": "Narcissism",
+    "normalized_construct": null,
+    "measured_by": "nine-item Narcissism scale",
+    "population": "U.S. participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .80",
+    "justification": "Participants indicated their agreement with a nine-item Narcissism scale; 1 = \"disagree strongly\" to 5 = \"agree strongly\" (Jones & Paulhus, 2014)."
+  },
+  {
+    "construct": "Empathy",
+    "normalized_construct": null,
+    "measured_by": "seven-item Empathy scale",
+    "population": "U.S. participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .87",
+    "justification": "Participants indicated their agreement with a seven-item Empathy scale; 1 = \"does not describe me at all\" to 5 = \"describes me very well\" (Davis, 1983)."
+  },
+  {
+    "construct": "Sense of power",
+    "normalized_construct": null,
+    "measured_by": "eight-item scale",
+    "population": "U.S. participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "Participants indicated their agreement with an eight-item scale; 1 = \"disagree strongly\" to 7 = \"agree strongly\" (Anderson et al., 2012)."
+  },
+  {
+    "construct": "Self-concern",
+    "normalized_construct": null,
+    "measured_by": "three-item scale",
+    "population": "U.S. participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .76",
+    "justification": "Participants indicated their agreement with a three-item scale; 1 = \"disagree strongly\" to 7 = \"agree strongly\" (De Dreu & Nauta, 2009)."
+  }
+]

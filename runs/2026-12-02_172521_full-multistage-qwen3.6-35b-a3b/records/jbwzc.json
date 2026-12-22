@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "verdict",
+    "normalized_construct": null,
+    "measured_by": "forced-choice binary",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": "ExpB = .696, Wald χ 2 (1) = .216, p = .642",
+    "reliability": null,
+    "justification": "The two dependant measures were verdict (forced-choice binary) and confidence rating (Likert scale)."
+  },
+  {
+    "construct": "confidence rating",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": "F(1,90) = .367, p = .546, JZS BF10 = 0.19",
+    "reliability": null,
+    "justification": "For the burglary case they were asked to state if they felt the defendant was \"guilty\" or \"not guilty\", state how confident they were in their verdict (using a 5-point Likert scale) and specify which type of evidence they relied on to make the decision phrased as \"Which type of evidence did you rely on most when making your decision?\" (Options: Eyewitness Account, Large Sum of Money Found, Fingerprint Evidence)."
+  },
+  {
+    "construct": "television viewing habits",
+    "normalized_construct": null,
+    "measured_by": "post-test questions",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": "χ 2 (8) = 6.88, p = .550, JZS BF10 = 0.05",
+    "reliability": null,
+    "justification": "The post-test questions were created to understand participant's television viewing habits, assess if participants were aware of different types of evidence, and the perceived reliability of each form of evidence."
+  },
+  {
+    "construct": "knowledge of evidence",
+    "normalized_construct": null,
+    "measured_by": "post-test questions",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": "χ 2 (2)s ≤ 1.81, p ≥ .405, JZS BF10 ≤ 0.95",
+    "reliability": null,
+    "justification": "The post-test questions were created to understand participant's television viewing habits, assess if participants were aware of different types of evidence, and the perceived reliability of each form of evidence."
+  },
+  {
+    "construct": "perceived reliability of evidence",
+    "normalized_construct": null,
+    "measured_by": "post-test questions",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": "F(2,86) = .543, p = .583, JZS BF10 = 0.15",
+    "reliability": null,
+    "justification": "The post-test questions were created to understand participant's television viewing habits, assess if participants were aware of different types of evidence, and the perceived reliability of each form of evidence."
+  },
+  {
+    "construct": "evidence reliance",
+    "normalized_construct": null,
+    "measured_by": "post-test questions",
+    "population": "92 individuals",
+    "setting": "online questionnaire",
+    "statistic": "χ 2 (4) = .99, p = .910, JZS BF10 = 0.33",
+    "reliability": null,
+    "justification": "For the burglary case they were asked to state if they felt the defendant was \"guilty\" or \"not guilty\", state how confident they were in their verdict (using a 5-point Likert scale) and specify which type of evidence they relied on to make the decision phrased as \"Which type of evidence did you rely on most when making your decision?\" (Options: Eyewitness Account, Large Sum of Money Found, Fingerprint Evidence)."
+  }
+]

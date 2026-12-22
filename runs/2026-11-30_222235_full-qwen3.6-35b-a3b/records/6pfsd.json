@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence scale",
+    "population": "50 human participants using Prolific",
+    "setting": "online browser-based task",
+    "statistic": "F(1, 42), 55.95, p < .001",
+    "reliability": null,
+    "justification": "Four times per block, at the end of a trial participants had to use a confidence scale to simultaneously judge which of the two decks delivered higher average reward and give their confidence on that judgment."
+  }
+]

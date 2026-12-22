@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "moral decision-making",
+    "normalized_construct": null,
+    "measured_by": "Moral Decision Task",
+    "population": "28 participants aged 18-35",
+    "setting": "laboratory task",
+    "statistic": "mean ratio = 0.865, p < 0.001",
+    "reliability": null,
+    "justification": "We developed a moral decision-making paradigm (Crockett et al., 2014(Crockett et al., , 2015(Crockett et al., , 2017 where participants made 204 decisions that involved a trade-off between real monetary rewards and mildly painful electric shocks (Figure 2a)."
+  },
+  {
+    "construct": "blame judgments",
+    "normalized_construct": null,
+    "measured_by": "Moral Judgment Task",
+    "population": "152 UK university students",
+    "setting": "online crowdsourcing platform, Prolific",
+    "statistic": "t = 5.563, p < .001, d = 0.976",
+    "reliability": null,
+    "justification": "The moral judgment task implemented in Study 2 asked participants to judge how blameworthy they thought it would be for an agent (known as a 'Decider') to make each of 42 moral decisions."
+  }
+]

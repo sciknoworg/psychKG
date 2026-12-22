@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "positive driving practices",
+    "normalized_construct": null,
+    "measured_by": "Positive Driver Behavior Questionnaire (P-DBQ)",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .69",
+    "justification": "We adapted 26 items derived from the Positive Driver Behavior Questionnaire (P-DBQ) (Özkan & Lajunen, 2005), which assesses positive driving practices, driving errors, aggressive driving (e.g., following too closely to annoy another driver), and violations (e.g., speeding)."
+  },
+  {
+    "construct": "driving errors",
+    "normalized_construct": null,
+    "measured_by": "Positive Driver Behavior Questionnaire (P-DBQ)",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .71",
+    "justification": "We adapted 26 items derived from the Positive Driver Behavior Questionnaire (P-DBQ) (Özkan & Lajunen, 2005), which assesses positive driving practices, driving errors, aggressive driving (e.g., following too closely to annoy another driver), and violations (e.g., speeding)."
+  },
+  {
+    "construct": "aggressive driving",
+    "normalized_construct": null,
+    "measured_by": "Positive Driver Behavior Questionnaire (P-DBQ)",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .70",
+    "justification": "We adapted 26 items derived from the Positive Driver Behavior Questionnaire (P-DBQ) (Özkan & Lajunen, 2005), which assesses positive driving practices, driving errors, aggressive driving (e.g., following too closely to annoy another driver), and violations (e.g., speeding)."
+  },
+  {
+    "construct": "violations",
+    "normalized_construct": null,
+    "measured_by": "Positive Driver Behavior Questionnaire (P-DBQ)",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .67",
+    "justification": "We adapted 26 items derived from the Positive Driver Behavior Questionnaire (P-DBQ) (Özkan & Lajunen, 2005), which assesses positive driving practices, driving errors, aggressive driving (e.g., following too closely to annoy another driver), and violations (e.g., speeding)."
+  },
+  {
+    "construct": "driving style",
+    "normalized_construct": null,
+    "measured_by": "Positive Driver Behavior Questionnaire (P-DBQ)",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .78",
+    "justification": "Driving styles have been well-documented in the transportation literature, and the Driver Behavior Questionnaire (DBQ) (Reason et al., 1990;Sullman et al., 2019) has been updated (Positive-DBQ; Özkan & Lajunen, 2005) and used to differentiate prosocial or aberrant driving styles (Basu et al., 2017;Özkan & Lajunen, 2005;Xu et al., 2015)."
+  },
+  {
+    "construct": "value priorities",
+    "normalized_construct": null,
+    "measured_by": "Schwartz Values Instrument",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used 57 statements from the Schwartz Values Instrument (Schwartz, 1992) to assess value priorities."
+  },
+  {
+    "construct": "benevolence",
+    "normalized_construct": null,
+    "measured_by": "Schwartz Values Instrument",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .84",
+    "justification": "Power statements were Social Power, Being a Leader, Being in Authority, Power from Wealth, Being Wealthy, and Having Status (α = .90); in contrast, Benevolence statements were Loyalty, Being Responsible, Being Reliable, Helpfulness, Forgiveness, and Caring (α = .84)."
+  },
+  {
+    "construct": "power",
+    "normalized_construct": null,
+    "measured_by": "Schwartz Values Instrument",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .90",
+    "justification": "Power statements were Social Power, Being a Leader, Being in Authority, Power from Wealth, Being Wealthy, and Having Status (α = .90); in contrast, Benevolence statements were Loyalty, Being Responsible, Being Reliable, Helpfulness, Forgiveness, and Caring (α = .84)."
+  },
+  {
+    "construct": "security",
+    "normalized_construct": null,
+    "measured_by": "Schwartz Values Instrument",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .79",
+    "justification": "Security statements were Personal and Family Safety, Social Order, Secure Environment, National Security, and Strong State (α = .79); in contrast, Stimulation statements were Creativity, Originality, Curiosity, Choosing own Goals, Independence, and Freedom (α = .80)."
+  },
+  {
+    "construct": "stimulation",
+    "normalized_construct": null,
+    "measured_by": "Schwartz Values Instrument",
+    "population": "psychology undergraduates",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = .80",
+    "justification": "Security statements were Personal and Family Safety, Social Order, Secure Environment, National Security, and Strong State (α = .79); in contrast, Stimulation statements were Creativity, Originality, Curiosity, Choosing own Goals, Independence, and Freedom (α = .80)."
+  },
+  {
+    "construct": "crash decisions",
+    "normalized_construct": null,
+    "measured_by": "Moral Machines project",
+    "population": "Amazon Mechanical Turk (MTurk) workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used six crash scenarios with diagrams adapted from the Moral Machines project (Awad et al., 2018), which present \"trolley-problem\" crash scenarios that pose ethical dilemmas. We investigated whether participants' Values Profiles and driving styles could predict these crash decisions."
+  },
+  {
+    "construct": "crash decisions",
+    "normalized_construct": null,
+    "measured_by": "CARLA",
+    "population": "undergraduate participants",
+    "setting": "driving simulator",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 3, we investigated whether the values of power and benevolence are associated with moral decision-making in real-time crash scenarios using a driving simulator. We designed a virtual urban driving environment using the open-source driving simulator CARLA (Dosovitskiy et al., 2017)."
+  }
+]

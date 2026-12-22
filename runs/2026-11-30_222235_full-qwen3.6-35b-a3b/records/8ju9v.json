@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confirmation bias",
+    "normalized_construct": null,
+    "measured_by": "list of 20 possible investigations",
+    "population": "law students",
+    "setting": null,
+    "statistic": "37% (SD = 22%) was incriminating",
+    "reliability": null,
+    "justification": "For this purpose, they were presented with a list of 20 possible investigations (see Table 1). In fact, half of these investigations were framed in such a way that they were directed at obtaining further evidence against the suspect. The other half was framed so as to obtain exonerating information, by either reducing the strength of existing incriminating evidence, or by obtaining evidence for an alternative scenario."
+  },
+  {
+    "construct": "preliminary judgment of guilt",
+    "normalized_construct": null,
+    "measured_by": "circling the word 'innocent' or 'guilty'",
+    "population": "law students",
+    "setting": null,
+    "statistic": "46 (i.e. 58%) concluded that the suspect was innocent, whereas the remaining 33 believed that he was guilty",
+    "reliability": null,
+    "justification": "After having studied the case fi le, participants were given the following written instruction: 'Now that you have read the case fi le, you must decide whether the suspect is innocent or guilty. Do so by circling the word \"innocent\" or \"guilty\" below'."
+  },
+  {
+    "construct": "ultimate decision on guilt",
+    "normalized_construct": null,
+    "measured_by": "indicating whether they would convict or acquit the suspect",
+    "population": "law students",
+    "setting": null,
+    "statistic": "The overall conviction rate was 83%",
+    "reliability": null,
+    "justification": "After obtaining the outcomes to the requested investigations, and having had as much time as desired to contemplate, participants were asked to indicate whether they would convict or acquit the suspect."
+  }
+]

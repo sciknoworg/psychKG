@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "alcohol outcome expectancies",
+    "normalized_construct": null,
+    "measured_by": "Brief Comprehensive Effects of Alcohol Questionnaire (B-CEOA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's = .71",
+    "justification": "The Brief Comprehensive Effects of Alcohol Questionnaire (B-CEOA; Ham et al., 2005) is a fifteen-item measure of alcohol outcome expectancies and valuations."
+  },
+  {
+    "construct": "perceptions of police",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of Police Scale (POPS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Perceptions of Police Scale (POPS; Nadal & Davidoff, 2015) was included as a distractor task."
+  },
+  {
+    "construct": "perceived credibility",
+    "normalized_construct": null,
+    "measured_by": "seven-item measure adapted from Berman & Cutler (1996)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's = .91",
+    "justification": "A seven-item measure adapted from Berman & Cutler (1996) assessed the perceived credibility of the victim/witness at trial."
+  },
+  {
+    "construct": "perceived cognitive impairment",
+    "normalized_construct": null,
+    "measured_by": "single 7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A single 7-point Likert scale assessed the perceived cognitive impairment of the victim/witness during the crime (1 = not at all, 7 = very)."
+  },
+  {
+    "construct": "personal alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test -Consumption (AUDIT-C)",
+    "population": null,
+    "setting": null,
+    "statistic": "3.1 (SD = 2.4)",
+    "reliability": "Cronbach's = .72",
+    "justification": "The Alcohol Use Disorders Identification Test -Consumption (AUDIT-C; Bush et al., 1998) measured participants' personal alcohol consumption."
+  },
+  {
+    "construct": "alcohol-related work and training experiences",
+    "normalized_construct": null,
+    "measured_by": "two items adapted from Monds et al. (2022)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported whether they had worked in alcohol service and completed training for this purpose via two items adapted from Monds et al. (2022)."
+  },
+  {
+    "construct": "verdict rating",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants delivered a dichotomous verdict (i.e., 'guilty' or 'not guilty') and rated the probability that the defendant committed the crime on a 7-point Likert scale (1 = not likely at all, 7 = very likely)."
+  }
+]

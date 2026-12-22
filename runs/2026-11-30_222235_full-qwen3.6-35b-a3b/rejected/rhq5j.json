@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.3
+    },
+    "record": {
+      "construct": "overt attention",
+      "normalized_construct": null,
+      "measured_by": "infra-red videobased eye tracker (EyeLink 1000)",
+      "population": "10 participants",
+      "setting": null,
+      "statistic": "ρ = 0.535 ± 0.024, t(9) = 21, p < 0.001",
+      "reliability": null,
+      "justification": "To analyze eye movements, we conducted an experiment in which 10 participants played against computer opponents while we tracked their eye movements with an infra-red videobased eye tracker (EyeLink 1000; SR Research, Ltd., Mississauga, Ontario, Canada[56]) with a 1 kHz sampling rate and ≈ 0.01 degree precision."
+    }
+  }
+]

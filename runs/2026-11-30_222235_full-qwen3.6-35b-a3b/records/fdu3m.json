@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "information adequacy",
+    "normalized_construct": null,
+    "measured_by": "information adequacy scale",
+    "population": "high school students and adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": " = .74",
+    "justification": "The information adequacy scale ( = .74) consisted of five self-report items with fullylabeled verbal response options designed to assess the extent to which students felt as though the information they read in the article was sufficient, credible, and comprehensive enough to give them a reasonably complete sense of the overall situation."
+  },
+  {
+    "construct": "decision-making competence",
+    "normalized_construct": null,
+    "measured_by": "decision-making competence scale",
+    "population": "high school students and adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": " = .37",
+    "justification": "The decision-making competence scale ( = .37) also consisted of five self-report items with fully-labeled verbal response options. This measure assessed students' perceptions that they could make a competent recommendation regarding the fate of the school based on the article that they read, e.g., \"How thoughtfully did you weigh all the information in the article?\""
+  },
+  {
+    "construct": "decision outcome",
+    "normalized_construct": null,
+    "measured_by": "decision outcome",
+    "population": "high school students and adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision outcome was a binary choice, \"What decision would you recommend that the school board make.\" Response options were \"Merge Prairie View into Landon\" or \"Keep the schools separate.\""
+  },
+  {
+    "construct": "false-consensus effect",
+    "normalized_construct": null,
+    "measured_by": "consensus outcome",
+    "population": "high school students and adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our consensus outcome was a single item designed to assess the false-consensus effect (Ross, Greene, et al., 1977) using a 0-to-100 slider that asked, \"About what percentage of people do you think would make the same decision as you did?\""
+  },
+  {
+    "construct": "confidence in decision",
+    "normalized_construct": null,
+    "measured_by": "confidence in decision",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On 0-100 slider bar scales, all participants were asked to rate their confidence in their decision using a single item, \"How confident are you that this is the smartest action for the school board to take?\""
+  },
+  {
+    "construct": "information comparison",
+    "normalized_construct": null,
+    "measured_by": "information comparison scale",
+    "population": "adults",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": ".88",
+    "justification": "These participants then completed an information comparison scale (.88) which asked participants to compare the information between the first and second articles on criteria like relevance, trustworthiness, and importance."
+  }
+]

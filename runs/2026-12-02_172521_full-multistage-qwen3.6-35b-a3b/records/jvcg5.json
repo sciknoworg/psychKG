@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "sensitivity to grouping by proximity",
+    "normalized_construct": null,
+    "measured_by": "Gestalt-psychophysical task",
+    "population": "healthy subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim of the task was to measure, for each subject, the threshold for differentiating between two stimuli of 12 dots arranged in a row."
+  },
+  {
+    "construct": "attraction effect",
+    "normalized_construct": null,
+    "measured_by": "Decoy task",
+    "population": "healthy subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim of the task was to examine, for each subject, the existence of the attraction effect, as well as its strength."
+  }
+]

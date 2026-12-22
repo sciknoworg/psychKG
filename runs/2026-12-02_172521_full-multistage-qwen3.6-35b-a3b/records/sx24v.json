@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "behavioral predictability",
+    "normalized_construct": null,
+    "measured_by": "choice entropy",
+    "population": "40 volunteers",
+    "setting": "laboratory task",
+    "statistic": "t(39)=5.68, p<0.001, Cohen's d=0.90",
+    "reliability": null,
+    "justification": "Choice entropy reflects the predictability of choices made by a participant."
+  },
+  {
+    "construct": "communication",
+    "normalized_construct": null,
+    "measured_by": "signal informativeness",
+    "population": "40 volunteers",
+    "setting": "laboratory task",
+    "statistic": "rho(38)=-0.52, p<0.001",
+    "reliability": null,
+    "justification": "Signal informativeness was added as an additional dependent variable. Signal informativeness is a measure of average informational content (in bits) conveyed by each participant within each block of the cooperative task and was calculated using the following formula:"
+  },
+  {
+    "construct": "verbal communication",
+    "normalized_construct": null,
+    "measured_by": "speech entropy",
+    "population": "40 volunteers",
+    "setting": "laboratory task",
+    "statistic": "rho(38)=0.21, p=0.19",
+    "reliability": null,
+    "justification": "There were two reasons why we decided to use speech entropy as a quantitative measure of the amount of verbal signaling used by the participants."
+  },
+  {
+    "construct": "cooperation",
+    "normalized_construct": null,
+    "measured_by": "win rate",
+    "population": "40 volunteers",
+    "setting": "laboratory task",
+    "statistic": "t(39)=4.75, p<0.001, Cohen's d=0.75",
+    "reliability": null,
+    "justification": "The dependent variables were: (1) Win rate: average percentage of wins in a block or a task, with chance level of 33% because there were three possible choices,"
+  },
+  {
+    "construct": "coordination",
+    "normalized_construct": null,
+    "measured_by": "modified Rock-Paper-Scissors game",
+    "population": "40 volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The goal of the first experiment was to investigate whether people spontaneously use behavioral predictability to boost coordination with another person during a multi-trial joint decision-making task. Pairs of participants' played a modified Rock-Paper-Scissors (RPS) game."
+  }
+]

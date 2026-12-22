@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "hunger",
+    "normalized_construct": null,
+    "measured_by": "condensed visual analog scale from 0-10",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": "p < 0.001",
+    "reliability": null,
+    "justification": "At each time point, participants first rated their subjective perception of hunger, fullness, thirst, nausea, and stress on a condensed visual analog scale from 0-10."
+  },
+  {
+    "construct": "fullness",
+    "normalized_construct": null,
+    "measured_by": "condensed visual analog scale from 0-10",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": "p < 0.001",
+    "reliability": null,
+    "justification": "At each time point, participants first rated their subjective perception of hunger, fullness, thirst, nausea, and stress on a condensed visual analog scale from 0-10."
+  },
+  {
+    "construct": "thirst",
+    "normalized_construct": null,
+    "measured_by": "condensed visual analog scale from 0-10",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": "p < 0.001",
+    "reliability": null,
+    "justification": "At each time point, participants first rated their subjective perception of hunger, fullness, thirst, nausea, and stress on a condensed visual analog scale from 0-10."
+  },
+  {
+    "construct": "nausea",
+    "normalized_construct": null,
+    "measured_by": "condensed visual analog scale from 0-10",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At each time point, participants first rated their subjective perception of hunger, fullness, thirst, nausea, and stress on a condensed visual analog scale from 0-10."
+  },
+  {
+    "construct": "stress",
+    "normalized_construct": null,
+    "measured_by": "condensed visual analog scale from 0-10",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": "p = 0.02, η G 2 = 0.008",
+    "reliability": null,
+    "justification": "At each time point, participants first rated their subjective perception of hunger, fullness, thirst, nausea, and stress on a condensed visual analog scale from 0-10."
+  },
+  {
+    "construct": "food amount preference",
+    "normalized_construct": null,
+    "measured_by": "electronic questionnaires with visual food",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": "p = 0.02, η G 2 = 0.03",
+    "reliability": null,
+    "justification": "Food amount preferences and intertemporal food preferences (preference for immediate vs. delayed consumption) were assessed using electronic questionnaires with visual food."
+  },
+  {
+    "construct": "intertemporal food preference",
+    "normalized_construct": null,
+    "measured_by": "electronic questionnaires with visual food",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": "p = 0.03, d = 0.36",
+    "reliability": null,
+    "justification": "Food amount preferences and intertemporal food preferences (preference for immediate vs. delayed consumption) were assessed using electronic questionnaires with visual food."
+  }
+]

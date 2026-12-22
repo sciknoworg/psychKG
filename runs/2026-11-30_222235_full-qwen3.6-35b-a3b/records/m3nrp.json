@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "perceived discrimination",
+    "normalized_construct": null,
+    "measured_by": "perceived discrimination index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .96",
+    "justification": "We assessed perceived discrimination with three items: \"SigmaEvalu8 (The HR specialist) discriminated against women\", \"SigmaEvalu8 (The HR specialist) treated people differently according to their gender\" and \"SigmaEvalu8 (The HR specialist) treated men and women differently\". We created a perceived discrimination index by averaging all three items, Cronbach's α = .96."
+  },
+  {
+    "construct": "perceptions of objectivity",
+    "normalized_construct": null,
+    "measured_by": "perceived data-driven behavior index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .87",
+    "justification": "We assessed perceptions of objectivity with three items: \"SigmaEvalu8 (The HR specialist) is data-driven\", \"SigmaEvalu8 (The HR specialist) relies on facts\", and \"SigmaEvalu8 (The HR specialist) is unaffected by personal opinions\". We created a perceived data-driven behavior index by averaging all three items, Cronbach's α = .87."
+  },
+  {
+    "construct": "perceived prejudiced motivation",
+    "normalized_construct": null,
+    "measured_by": "composite perceived prejudiced motivation index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .91",
+    "justification": "We then assessed perceived prejudiced motivation with four items: SigmaEvalu8 (The HR specialist) is sexist\", \"SigmaEvalu8 (The HR specialist) does not want to hire women for high-skilled jobs\", \"SigmaEvalu8 (The HR specialist) dislikes women\", and \"SigmaEvalu8 (The HR specialist) is prejudiced\". We created a composite perceived prejudiced motivation index by averaging all four items, Cronbach's α = .91."
+  },
+  {
+    "construct": "moral outrage",
+    "normalized_construct": null,
+    "measured_by": "moral outrage index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .96",
+    "justification": "We created a moral outrage index by averaging these three items, Cronbach's α = .96."
+  },
+  {
+    "construct": "perceived intentionality",
+    "normalized_construct": null,
+    "measured_by": "single item measuring intentionality",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To control for intention, we then measured perceived intentionality by asking participants to rate their agreement with the following item: \"The HR specialist/the algorithm intended not to hire women\"."
+  },
+  {
+    "construct": "permissibility",
+    "normalized_construct": null,
+    "measured_by": "index of permissibility",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .82",
+    "justification": "We then measured how permissible they thought it was for the agent to screen resumes by asking them to rate their agreement with the following three items (adapted from Bigman & Gray, 2018 : \"It is appropriate for SigmaEvalu8 (the HR specialist) to screen resumes\", \"SigmaEvalu8 (The HR specialist) should be the one to screen resumes\" and \"SigmaEvalu8 (The HR specialist) should be forbidden from screening resumes\" (reversed scored). We created an index of permissibility by averaging all three items (Cronbach's α = .82)."
+  },
+  {
+    "construct": "perceived fairness",
+    "normalized_construct": null,
+    "measured_by": "index of fairness",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .94",
+    "justification": "We then measured how fair participants thought the company's hiring process was, by asking participants to rate their agreement with the following four items (adapted from Newman et al., 2020): \"The way AeonTech decides who to hire seems fair\", \"AeonTech's process for deciding who to hire was fair\", \"The decision who to hire was fair\" and \"The outcome of the hiring process at AeonTech was fair\" (Cronbach's α = .94)."
+  },
+  {
+    "construct": "positive moral evaluations",
+    "normalized_construct": null,
+    "measured_by": "index of positive moral evaluations",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's αs > .92",
+    "justification": "We created indices of negative moral evaluations by averaging the three negative items (Cronbach's αs > .89), and for positive moral evaluations by averaging the three positive items (Cronbach's αs > .92)."
+  },
+  {
+    "construct": "negative moral evaluations",
+    "normalized_construct": null,
+    "measured_by": "index of negative moral evaluations",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's αs > .89",
+    "justification": "We created indices of negative moral evaluations by averaging the three negative items (Cronbach's αs > .89), and for positive moral evaluations by averaging the three positive items (Cronbach's αs > .92)."
+  },
+  {
+    "construct": "worry and concern about discrimination",
+    "normalized_construct": null,
+    "measured_by": "inter-item correlation measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "inter-item correlation: r = .61, p < .001",
+    "justification": "We asked participants how worried and how concerned they would be about such discrimination (inter-item correlation: r = .61, p < .001), to what extent they thought that the human or the algorithm should be fired and replaced/discarded, and the extent to which they thought the company should make a public apology, do an internal audit and make an effort to hire more women (Cronbach's α = .69)."
+  },
+  {
+    "construct": "knowledge about AI",
+    "normalized_construct": null,
+    "measured_by": "self-reported knowledge item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then asked participants \"compared to the average Norwegian, how knowledgeable are you about AI\" (1 = much less knowledgeable; 7 = much more knowledgeable)."
+  },
+  {
+    "construct": "perceived human-likeness",
+    "normalized_construct": null,
+    "measured_by": "index of perceived human-likeness",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "r = .61",
+    "justification": "Two items measured perceptions of human-likeness: \"SigmanEvalu8 behaves like a human being\" and \"SigmaEvalu8 has a mind\". We created an index of perceived human-likeness by averaging these two items, r =.61."
+  },
+  {
+    "construct": "perceived machine-likeness",
+    "normalized_construct": null,
+    "measured_by": "index of perceived machine-likeness",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "r = .71",
+    "justification": "The other two items measured perceived machine-likeness: \"SigmaEvalu8 operates like a tool\" and \"SigmaEvalu8 works like a machine\". We created an index of perceived machine-likeness by averaging these two items, r =.71."
+  },
+  {
+    "construct": "perceived legal liability",
+    "normalized_construct": null,
+    "measured_by": "composite stereotype endorsement index",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's α = .90",
+    "justification": "We then created a composite stereotype endorsement index by averaging all three items, Cronbach's α = .90."
+  }
+]

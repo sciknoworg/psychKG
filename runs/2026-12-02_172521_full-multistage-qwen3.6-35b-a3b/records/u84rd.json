@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "negative affective bias",
+    "normalized_construct": null,
+    "measured_by": "ambiguous-cue decision-making task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We replicated the online version of the original ambiguous-cue decision-making task (Daniel-Watanabe et al., 2022) to obtain the original negative affective bias measure."
+  },
+  {
+    "construct": "reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reward learning task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adapted Norton et al. (2019) task to a probabilistic reward learning task to probe the relationship between our negative affective bias signature, reward sensitivity and learning rate."
+  },
+  {
+    "construct": "reward learning rate",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reward learning task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adapted Norton et al. (2019) task to a probabilistic reward learning task to probe the relationship between our negative affective bias signature, reward sensitivity and learning rate."
+  },
+  {
+    "construct": "value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We predicted that diminished representations of the subjective value of rewards, as modelled by our risk aversion parameter, would be associated with more negative affective bias on the ambiguous-cue decision-making task."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a gambling task, and we modelled their risk aversion, loss aversion and inverse temperature parameter through a Prospect Theory model."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a gambling task, and we modelled their risk aversion, loss aversion and inverse temperature parameter through a Prospect Theory model."
+  },
+  {
+    "construct": "inverse temperature",
+    "normalized_construct": null,
+    "measured_by": "gambling task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed a gambling task, and we modelled their risk aversion, loss aversion and inverse temperature parameter through a Prospect Theory model."
+  },
+  {
+    "construct": "setting noise",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reward learning task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The predictor variables from the dynamic SDT model were the learning rate (a), the reward sensitivity (i.e., gain, ln|G|), the bias parameter (b), and the setting noise parameter (s)."
+  },
+  {
+    "construct": "conservatism",
+    "normalized_construct": null,
+    "measured_by": "ambiguous-cue decision-making task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a signal detection theory (SDT) model, a reanalysis of the data of the original ambiguous-cue decision-making task testing negative affective bias in a human clinical population (Aylward et al., 2020) linked mood disorders to decision conservatism (Locke & Robinson, 2021)."
+  },
+  {
+    "construct": "choice variability",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reward learning task",
+    "population": "148 participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Many participants had a high noise parameter. This could indicate a high choice variability or misunderstanding of the task."
+  }
+]

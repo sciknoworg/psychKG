@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "interactive novel",
+    "population": "234 adult participants",
+    "setting": "online",
+    "statistic": ".37",
+    "reliability": null,
+    "justification": "We present elements that support the use of interactive novels as a relevant risk-taking measure instrument."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Dohmen's one item risk-taking scale",
+    "population": "234 adult participants",
+    "setting": "online",
+    "statistic": ".23",
+    "reliability": null,
+    "justification": "The first instrument is the one-item risk-taking tendency scale used by Dohmen et al. (2011). Participants were asked \"are you generally a person who is fully prepared to take risks or do you try to avoid taking risks?\" and answered on a 11-point-scale ranging from \"1\" (not at all willing to take risks) to \"11\" (very willing to take risks)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "DOSPERT scale",
+    "population": "234 adult participants",
+    "setting": "online",
+    "statistic": ".27",
+    "reliability": null,
+    "justification": "The second instrument is the French version of the Domain-Specific Risk-Taking scale (Dospert, Blais & Weber, 2006). This 30 items scale assess projected risk-taking on five different domains."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "self-report risk-taking questionnaire",
+    "population": "234 adult participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The last instrument was a self-report risk-taking questionnaire that was specifically built to mirror the risk-taking behaviours available during the interactive novel."
+  }
+]

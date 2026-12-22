@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "narcissism",
+    "normalized_construct": null,
+    "measured_by": "NPI-15",
+    "population": "car buyers, panel members, and MBA students",
+    "setting": "online survey, paper-and-pencil study, and lab study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed narcissism using the NPI-15 . For the scale, participants were given 15 pairs of phrases; one phrase represented a narcissistic response (e.g., \"I am going to be a great person\"), the other a non-narcissistic response (e.g., \"I hope I am going to be successful\")."
+  },
+  {
+    "construct": "choice satisfaction",
+    "normalized_construct": null,
+    "measured_by": "choice satisfaction scale",
+    "population": "MBA students",
+    "setting": "lab study",
+    "statistic": "F(1, 155) = 6.05, p = .02",
+    "reliability": null,
+    "justification": "Choice satisfaction was measured with five items (Homburg et al., 2005) both before (1) and after (2) participants read the message."
+  },
+  {
+    "construct": "pride of authorship",
+    "normalized_construct": null,
+    "measured_by": "pride of authorship scale",
+    "population": "MBA students",
+    "setting": "lab study",
+    "statistic": "F(1, 155) = 6.90, p < .01",
+    "reliability": null,
+    "justification": "Pride of authorship (three items; Franke et al., 2010), fit of configured options (one item; Till & Busler, 2000), and the willingness to reconfigure one's car (one item) were measured after participants had read the message."
+  },
+  {
+    "construct": "fit of configured options",
+    "normalized_construct": null,
+    "measured_by": "fit of configured options measure",
+    "population": "MBA students",
+    "setting": "lab study",
+    "statistic": "F(1, 155) = 8.50, p < .01",
+    "reliability": null,
+    "justification": "Pride of authorship (three items; Franke et al., 2010), fit of configured options (one item; Till & Busler, 2000), and the willingness to reconfigure one's car (one item) were measured after participants had read the message."
+  },
+  {
+    "construct": "willingness to reconfigure",
+    "normalized_construct": null,
+    "measured_by": "willingness to reconfigure measure",
+    "population": "MBA students",
+    "setting": "lab study",
+    "statistic": "F(1, 155) = 24.21, p < .001",
+    "reliability": null,
+    "justification": "Pride of authorship (three items; Franke et al., 2010), fit of configured options (one item; Till & Busler, 2000), and the willingness to reconfigure one's car (one item) were measured after participants had read the message."
+  },
+  {
+    "construct": "car expertise",
+    "normalized_construct": null,
+    "measured_by": "car expertise scale",
+    "population": "panel members",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants configured their car a second time, before completing a four-item car expertise scale (adapted from Hildebrand et al., 2014) and demographics."
+  },
+  {
+    "construct": "use of first-person singular pronouns",
+    "normalized_construct": null,
+    "measured_by": "social network post writing task",
+    "population": "car buyers",
+    "setting": "online survey",
+    "statistic": "b = .06, SE = .03, t = 2.07, p = .04",
+    "reliability": null,
+    "justification": "Importantly, when asked to write a post for their preferred SN, consumers' narcissistic tendencies predicted their use of the first-person singular (b = .06, SE = .03, t = 2.07, p = .04)."
+  }
+]

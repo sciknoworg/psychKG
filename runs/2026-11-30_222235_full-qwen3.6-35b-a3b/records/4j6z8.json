@@ -1,0 +1,212 @@
+[
+  {
+    "construct": "depression symptom severity",
+    "normalized_construct": null,
+    "measured_by": "Quick Inventory of Depressive Symptomatology -Self-Report",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The primary outcome measure for this study is percent change in depression symptom severity on the Quick Inventory of Depressive Symptomatology -Self-Report (QIDS-SR) (24)."
+  },
+  {
+    "construct": "general impairment in psychosocial functioning",
+    "normalized_construct": null,
+    "measured_by": "Work and Social Adjustment Scale",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants completed the Work and Social Adjustment Scale (WSAS) (23), which was used to determine eligibility."
+  },
+  {
+    "construct": "obsessive-compulsive disorder",
+    "normalized_construct": null,
+    "measured_by": "Obsessive-Compulsive Inventory -Revised",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Self-Rating Depression Scale",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "alcohol addiction",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorder Identification Test",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "eating disorders",
+    "normalized_construct": null,
+    "measured_by": "Eating Attitude Test",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "schizotypy",
+    "normalized_construct": null,
+    "measured_by": "Short Scales for Measuring Schizotypy",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "social anxiety",
+    "normalized_construct": null,
+    "measured_by": "Liebowitz Social Anxiety Scale",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess specific clinical changes, we administered a range of clinical self-report scales assessing obsessive-compulsive disorder measured by the Obsessive-Compulsive Inventory -Revised (OCI-R) (26), depression measured by the Self-Rating Depression Scale (SDS) (27), trait anxiety measured by the trait portion of the State-Trait Anxiety Inventory (STAI) (28), alcohol addiction measured by the Alcohol Use Disorder Identification Test (AUDIT) (29), apathy measured by the Apathy Evaluation Scale (AES) (30), eating disorders measured by the Eating Attitude Test (EAT-26) (31), impulsivity measured by the Barratt Impulsivity Scale (BIS-10) (32), schizotypy measured by the Short Scales for Measuring Schizotypy (SSMS) (33), and social anxiety measured by the Liebowitz Social Anxiety Scale (LSAS) (34)."
+  },
+  {
+    "construct": "perceived social support",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Scale of Perceived Social Support",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived social support was assessed using the 12-item Multidimensional Scale of Perceived Social Support (MSPSS) (48)"
+  },
+  {
+    "construct": "perceived stress",
+    "normalized_construct": null,
+    "measured_by": "Perceived Stress Scale",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "perceived stress was assessed using the 10-item Perceived Stress Scale (PSS) (49)"
+  },
+  {
+    "construct": "experience of stressful life events",
+    "normalized_construct": null,
+    "measured_by": "Social Readjustment Rating Scale",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "experience of stressful life events in the past 12 months was assessed using the Social Readjustment Rating Scale (SRRS) (50)"
+  },
+  {
+    "construct": "childhood traumatic experiences",
+    "normalized_construct": null,
+    "measured_by": "Childhood Trauma Questionnaire",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "childhood traumatic experiences were measured by the Childhood Trauma Questionnaire (CTQ) (51)"
+  },
+  {
+    "construct": "physical health comorbidities",
+    "normalized_construct": null,
+    "measured_by": "Cumulative Illness Rating Scale",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Physical health comorbidities were measured by the Cumulative Illness Rating Scale (CIRS) (52)"
+  },
+  {
+    "construct": "somatic symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire-15",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "internet-based self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "somatic symptoms were measured by the five items pertaining to stomach, back, limbs, head, and chest pain in the Patient Health Questionnaire-15 (PHQ-15) (53)"
+  },
+  {
+    "construct": "reinforcement learning parameters",
+    "normalized_construct": null,
+    "measured_by": "two-step decision making task",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "browser-based gamified cognitive task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a two-step decision making task (39,40) which estimates various reinforcement learning parameters, including separate estimates of model-based and model-free learning, choice perseveration, and learning rate."
+  },
+  {
+    "construct": "learning rate adjustment to volatility",
+    "normalized_construct": null,
+    "measured_by": "aversive learning task",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "browser-based gamified cognitive task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second task in our battery is an aversive learning task that manipulates environmental volatility (44) to assess the extent to which participants adjust their learning rate appropriately as volatility increases."
+  },
+  {
+    "construct": "metacognitive bias and sensitivity",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision making task",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "browser-based gamified cognitive task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The third task we included is a task measuring metacognitive bias and sensitivity in the context of perceptual decision making."
+  },
+  {
+    "construct": "abstract reasoning",
+    "normalized_construct": null,
+    "measured_by": "computerised adaptive task based on Raven's Standard Progressive Matrices",
+    "population": "patients receiving iCBT or antidepressant medication",
+    "setting": "browser-based gamified cognitive task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our final cognitive assessment was abstract reasoning using a computerised adaptive task based on Raven's Standard Progressive Matrices (46)."
+  }
+]

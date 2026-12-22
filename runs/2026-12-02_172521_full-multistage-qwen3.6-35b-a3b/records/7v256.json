@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "preferences",
+    "normalized_construct": null,
+    "measured_by": "preference learning task",
+    "population": "Carnegie Mellon University undergraduates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All of our experiments used a preference learning task in which a hypothetical person makes a choice between multiple discrete options, each with multiple attributes."
+  },
+  {
+    "construct": "tolerance",
+    "normalized_construct": null,
+    "measured_by": "preference learning task",
+    "population": "Carnegie Mellon University undergraduates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the negative-attributes condition, we told participants that the decision maker in each choice had been part of an experiment involving electric shocks, and the decision maker was given a choice between different sets of electric shocks that he or she would receive. Participants then ordered the choices by how strongly each choice suggested that the decision maker had a tolerance for X."
+  },
+  {
+    "construct": "inferences about preferences",
+    "normalized_construct": null,
+    "measured_by": "numerical scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants answered the following question: \"Based only on the above information, which person do you think likes candy X more?\" They provided their responses on a numerical scale from 1 (Lee likes candy X more) to 8 (Rachel likes candy X more)."
+  }
+]

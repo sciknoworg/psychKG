@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "behavioural inhibition",
+    "normalized_construct": null,
+    "measured_by": "BIS-BAS scale",
+    "population": "undergraduate participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .69",
+    "justification": "Participants further indicated their behavioural inhibition (7 items, Cronbach's alpha = .69) and approach style (13 items, Cronbach's alpha = .79) on a 4-point-Likert scale ranging from \"strongly disagree\" to \"strongly agree\" using the BIS-BAS scale (Carver & White, 1994)."
+  },
+  {
+    "construct": "approach style",
+    "normalized_construct": null,
+    "measured_by": "BIS-BAS scale",
+    "population": "undergraduate participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha = .79",
+    "justification": "Participants further indicated their behavioural inhibition (7 items, Cronbach's alpha = .69) and approach style (13 items, Cronbach's alpha = .79) on a 4-point-Likert scale ranging from \"strongly disagree\" to \"strongly agree\" using the BIS-BAS scale (Carver & White, 1994)."
+  },
+  {
+    "construct": "risk aversion",
+    "normalized_construct": null,
+    "measured_by": "10 binary choices (Holt & Laury, 2002)",
+    "population": "undergraduate participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants indicated their risk aversion by deciding on 10 binary choices (Holt & Laury, 2002; for example: \"Which of the following two investment options would you choose from each pair?\", e.g., \"240 $ with 10 % probability & 192 $ with 90 % probability\" vs. \"462 $ with 10 % probability & 21 $ with 90 % probability\"."
+  },
+  {
+    "construct": "positive feelings",
+    "normalized_construct": null,
+    "measured_by": "1 to 10 rating scale",
+    "population": "undergraduate participants",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After every portfolio, participants were asked to rate their feelings when being offered the respective choices by entering a number from 1 (not at all) to 10 (absolutely). We alternated ratings on positive and anxious feelings so that we asked about participants' positive feelings after four portfolios, and about their anxious feelings after the remaining four portfolios."
+  },
+  {
+    "construct": "anxious feelings",
+    "normalized_construct": null,
+    "measured_by": "1 to 10 rating scale",
+    "population": "undergraduate participants",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After every portfolio, participants were asked to rate their feelings when being offered the respective choices by entering a number from 1 (not at all) to 10 (absolutely). We alternated ratings on positive and anxious feelings so that we asked about participants' positive feelings after four portfolios, and about their anxious feelings after the remaining four portfolios."
+  },
+  {
+    "construct": "liking",
+    "normalized_construct": null,
+    "measured_by": "Likert-type questions",
+    "population": "undergraduate participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, participants answered a series of Likert-type questions assessing a number of dimensions that are potentially relevant to investment decisions (\"How much do you like these companies?\"; \"How much do you trust these companies?\" and \"How much do you think these companies stand for a good investment?\")."
+  },
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "Likert-type questions",
+    "population": "undergraduate participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, participants answered a series of Likert-type questions assessing a number of dimensions that are potentially relevant to investment decisions (\"How much do you like these companies?\"; \"How much do you trust these companies?\" and \"How much do you think these companies stand for a good investment?\")."
+  },
+  {
+    "construct": "perception of good investment",
+    "normalized_construct": null,
+    "measured_by": "Likert-type questions",
+    "population": "undergraduate participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, participants answered a series of Likert-type questions assessing a number of dimensions that are potentially relevant to investment decisions (\"How much do you like these companies?\"; \"How much do you trust these companies?\" and \"How much do you think these companies stand for a good investment?\")."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition Scale",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Pain Catastrophizing",
+    "normalized_construct": null,
+    "measured_by": "Pain Catastrophizing Scale",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Fear of Pain",
+    "normalized_construct": null,
+    "measured_by": "Fear of Pain Questionnaire",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Behavioral Inhibition System",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition System and Behavioral Activation System scales",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Behavioral Activation System",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition System and Behavioral Activation System scales",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big-Five Inventory",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questionnaires administered included the Need for Cognition Scale (Cacioppo et al., 1984), the Pain Catastrophizing Scale (Sullivan et al., 1995), the Fear of Pain Questionnaire (McNeil & Rainwater, 1998), the Behavioral Inhibition System and Behavioral Activation System scales (Carver & White, 1994), and the Big-Five Inventory (John, Donahue, & Kentle, 1991)."
+  },
+  {
+    "construct": "Working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "Operation Span task",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following completion of the questionnaires, participants completed a computerized version of the Operation Span task (Unsworth, Heitz, Schrock, & Engle, 2005)."
+  },
+  {
+    "construct": "Cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "N-back working memory task",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To elicit different levels of cognitive demand, we used the N-back working memory task, ranging from N = 0 to N = 4, wherein stimuli were sequentially presented, and participants asked to respond whether the stimulus presented N times previous was the same or different from the current stimulus."
+  },
+  {
+    "construct": "Physical pain",
+    "normalized_construct": null,
+    "measured_by": "TSA-II Neurosensory Analyzer",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this, thermal heat was applied to 4 different sites on the surface of the arm using a 9-cm 2 thermal contact probe (TSA-II Neurosensory Analyzer, Medoc Ltd. Advanced Medical Systems, Israel)."
+  },
+  {
+    "construct": "Pain intensity",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scale",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following each stimulation participants indicated the sensation as either painful or nonpainful and rated the intensity of the sensation using a visual analogue scale (VAS)."
+  },
+  {
+    "construct": "Choice behavior",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "Thirty-nine healthy volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a novel effort-pain decision-making paradigm (Figure 1), participants made a series of choices between a cognitively demanding task and a painful stimulus, each of which had five different levels that varied parametrically from low (i.e., low cognitive effort or low pain) to high (i.e., high cognitive effort or high pain)."
+  }
+]

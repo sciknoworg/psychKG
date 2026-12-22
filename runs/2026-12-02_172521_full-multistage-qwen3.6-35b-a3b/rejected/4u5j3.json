@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.7
+    },
+    "record": {
+      "construct": "learning rates",
+      "normalized_construct": null,
+      "measured_by": "RL-CPT model",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Here, + (0 < + < 1) and -(0 < -< 1) are learning rates for positive and negative prediction errors, respectively, and = ( ) − is the prediction error generated after observing the outcome of sample ."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.7
+    },
+    "record": {
+      "construct": "prediction errors",
+      "normalized_construct": null,
+      "measured_by": "RL-CPT model",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Here, + (0 < + < 1) and -(0 < -< 1) are learning rates for positive and negative prediction errors, respectively, and = ( ) − is the prediction error generated after observing the outcome of sample ."
+    }
+  }
+]

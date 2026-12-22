@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "visual variance",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "first-year Psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both practice and experimental blocks, participants had to score the 'randomness' (variance) of the motion of the RDK using a visual analogue scale (see Fig. 1), by adjusting the position of a sliding bar with the mouse."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "first-year Psychology students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the response phase of each trial, two identical visual analogue scales were displayed on the screen: the upper one for scoring 'randomness' (variance) and the lower one for confidence (see Figure 1)."
+  }
+]

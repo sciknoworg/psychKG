@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "moral decision-making",
+    "normalized_construct": null,
+    "measured_by": "realistic moral dilemmas",
+    "population": "participants (N = 387)",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this experiment, participants (N = 387) read the descriptions of 13 realistic moral dilemmas and afterward received feedback about the outcomes."
+  },
+  {
+    "construct": "outcome evaluation",
+    "normalized_construct": null,
+    "measured_by": "outcome rating question",
+    "population": "participants (N = 387)",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After reading the outcome, participants answered the following question: How good or bad is this outcome? (-100 = Extremely bad, 0 = Neutral, 100 = Extremely good)"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision time",
+    "normalized_construct": null,
+    "measured_by": "eye-movement decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "RT was measured as the first time at which the eyes deviated by more than 90% of the distance from the center of the screen to the response circle (around 3.5 • ) and the decision outcome was the point of the last fixation before the participant pressed a button to terminate the trial."
+  },
+  {
+    "construct": "decision outcome",
+    "normalized_construct": null,
+    "measured_by": "eye-movement decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "RT was measured as the first time at which the eyes deviated by more than 90% of the distance from the center of the screen to the response circle (around 3.5 • ) and the decision outcome was the point of the last fixation before the participant pressed a button to terminate the trial."
+  },
+  {
+    "construct": "precision",
+    "normalized_construct": null,
+    "measured_by": "color VWM task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "It was subsequently adapted by Wilken and Ma (2004) to study how the precision of visual working memory (VWM) changes with memory load."
+  },
+  {
+    "construct": "working memory precision",
+    "normalized_construct": null,
+    "measured_by": "color VWM task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "It was subsequently adapted by Wilken and Ma (2004) to study how the precision of visual working memory (VWM) changes with memory load."
+  }
+]

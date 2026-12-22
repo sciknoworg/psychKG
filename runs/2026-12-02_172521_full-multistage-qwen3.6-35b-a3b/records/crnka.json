@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "Likelihood to Choose",
+    "normalized_construct": null,
+    "measured_by": "Rating scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": "b = 4.04 [3.18, 4.89], β = .39 [0.30, 0.47], t(510.65) = 9.22, p < .001",
+    "reliability": null,
+    "justification": "Likelihood to Choose. Participants rated how likely they would be to choose each option if they were to make the decision that day. For each option, likelihood to choose was rated on a scale of 0 to 100 percent."
+  },
+  {
+    "construct": "Everyday Simulation",
+    "normalized_construct": null,
+    "measured_by": "Rating scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": "b = 4.04 [3.18, 4.89], β = .39 [0.30, 0.47], t(510.65) = 9.22, p < .001",
+    "reliability": null,
+    "justification": "Everyday Simulation. Next, participants reported how much they thought about (i.e., mentally simulated) and talked about (i.e., socially simulated) each option over the past week using two separate rating scales from 0 (\"Not at all)\" to 10 (\"All the time\")."
+  },
+  {
+    "construct": "Option Valence",
+    "normalized_construct": null,
+    "measured_by": "Rating scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Option Valence. Participants rated the positive and negative valence of each option. Option valence was rated on separate scales for positive and negative valence from 0 (\"Not at all\") to 10 (\"Extremely\")."
+  },
+  {
+    "construct": "Decision Importance",
+    "normalized_construct": null,
+    "measured_by": "Rating scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision Importance. Both deciders and non-deciders then rated how important the decision was for their life on a scale from 0 (\"Not at all important\") to 10 (\"Extremely important\")."
+  },
+  {
+    "construct": "Vividness",
+    "normalized_construct": null,
+    "measured_by": "Vividness measure (5-item scale)",
+    "population": "adults, college students",
+    "setting": "online questionnaire, laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Vividness. On a separate page, participants rated the vividness of their simulation using a 5-item measure with three forward-scored items (e.g., \"To what extent did you see what you imagined in your mind's eye?\") and two reverse-scored items (e.g., \"How difficult was it for you to describe with words what you imagined?\"), adapted from Meyer, Hershfield, Waytz, Mildner, and Tamir (2019)."
+  },
+  {
+    "construct": "Like-to-Eat Ratings",
+    "normalized_construct": null,
+    "measured_by": "Rating scale",
+    "population": "college students",
+    "setting": "laboratory task",
+    "statistic": "t(33) = 1.49, p = 0.15, d = .25",
+    "reliability": null,
+    "justification": "Like-to-Eat Ratings. Participants rated how much they would like to eat each of the two snacks (presented in a random order and on separate pages). Snack preference was assessed on the same scale used in the pre-screening, ranging from 1 (\"Definitely would not like to eat this\") to 7 (\"Definitely would like to eat this\")."
+  },
+  {
+    "construct": "Excitement",
+    "normalized_construct": null,
+    "measured_by": "Rating scale",
+    "population": "adults, college students",
+    "setting": "online questionnaire, laboratory task",
+    "statistic": "t(279.17) = 2.60, p < .01, d = .31",
+    "reliability": null,
+    "justification": "Pre-watch Ratings. After making their decision, but prior to watching the video, participants rated how excited they were to watch the chosen video, from 1 (\"Not at all\") to 7 (\"Extremely\"), and how certain they were that they chose the better video, from 1 (\"Not at all\") to 7 (\"Extremely\")."
+  },
+  {
+    "construct": "Confidence",
+    "normalized_construct": null,
+    "measured_by": "Rating scale",
+    "population": "college students, adults",
+    "setting": "laboratory task, online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Snack Ratings. As exploratory measures, participants also rated how excited they were to eat the chosen snack and how confident they were in their decision on Likert-type scales ranging from 1 (\"Not at all\") to 7 (\"Extremely\")."
+  },
+  {
+    "construct": "Video Choice",
+    "normalized_construct": null,
+    "measured_by": "Binary choice task",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": "χ2 (1, N = 145) = 30.96, p < .001, Cohen's w = .46 [.30, .62]",
+    "reliability": null,
+    "justification": "Video choice. As our primary outcome of interest, participants then decided which of the two videos to watch by selecting one of the two screenshots to indicate their choice."
+  },
+  {
+    "construct": "Enjoyment",
+    "normalized_construct": null,
+    "measured_by": "Post-watch rating scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": "t(281.26) = 0.19, p = .85, d = .02",
+    "reliability": null,
+    "justification": "Post-watch Ratings. After watching the video, participants rated their enjoyment of the video from 1 (\"Did not enjoy it at all\") to 7 (\"Extremely enjoyed it\"), how certain they were that they chose the better video from 1 (\"Not at all certain\") to 7 (\"Extremely certain\"), and how much they regretted their choice from 1 (\"Do not regret it at all\") to 7 (\"Extremely regret it\")."
+  },
+  {
+    "construct": "Regret",
+    "normalized_construct": null,
+    "measured_by": "Post-watch rating scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Post-watch Ratings. After watching the video, participants rated their enjoyment of the video from 1 (\"Did not enjoy it at all\") to 7 (\"Extremely enjoyed it\"), how certain they were that they chose the better video from 1 (\"Not at all certain\") to 7 (\"Extremely certain\"), and how much they regretted their choice from 1 (\"Do not regret it at all\") to 7 (\"Extremely regret it\")."
+  },
+  {
+    "construct": "Interest in Non-chosen Video",
+    "normalized_construct": null,
+    "measured_by": "Rating scale",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Interest in Non-chosen Video. Finally, as a way to assess the possible effect of simulation on evaluation of the non-simulated option, we asked participants how interested they were in watching the video they did not choose from 1 (\"Not at all interested\") to 7 (\"Extremely interested\")."
+  },
+  {
+    "construct": "Rumination-Reflection",
+    "normalized_construct": null,
+    "measured_by": "Rumination-Reflection Questionnaire",
+    "population": "adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Rumination-Reflection Questionnaire (Study 4b). In Study 4b, we also included an exploratory measure of individual differences in the way participants tend to think about themselves. Specifically, the Rumination-Reflection Questionnaire assesses the degree to which self-oriented thought is focused on threats and potential losses (i.e., rumination) or driven by curiosity and general interest in the self (i.e., reflection;Trapnell & Campbell, 1999)."
+  }
+]

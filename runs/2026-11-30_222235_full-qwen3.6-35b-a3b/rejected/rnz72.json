@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 71.0
+    },
+    "record": {
+      "construct": "reward",
+      "normalized_construct": null,
+      "measured_by": "instrumental learning tasks",
+      "population": "200 subjects on Amazon Mechanical Turk",
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "After making a response, subjects were given probabilistic feedback indicating whether their response was \"correct\" (a reward of +1 is earned) or \"incorrect\" (no reward is earned)."
+    }
+  }
+]

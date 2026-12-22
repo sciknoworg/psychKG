@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 84.1
+    },
+    "record": {
+      "construct": "cooperativeness",
+      "normalized_construct": null,
+      "measured_by": "Space Dilemma",
+      "population": "27 same-sex pairs of adult human participants",
+      "setting": "economic game",
+      "statistic": null,
+      "reliability": null,
+      "justification": "To test the notion that people behave on a continuum between cooperation and competition, we designed a new social game called the Space Dilemma. In the game, two players decide whether and how much to compete or cooperate with each other, by positioning themselves in different locations of a continuous space, whereby each location is rewarded differently on a trial-by-trial basis."
+    }
+  }
+]

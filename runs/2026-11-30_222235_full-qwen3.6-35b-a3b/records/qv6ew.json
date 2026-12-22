@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "explore-exploit decisions",
+    "normalized_construct": null,
+    "measured_by": "matching game task",
+    "population": "adults and six-to eight-year-old children",
+    "setting": "online task administered over Zoom",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our task, participants' performance on a picture-matching game was either overestimated, underestimated, or accurately represented by a confederate (the \"Teacher\"), who then presented three new matching games of varying assessed difficulty (too easy, too hard, just right) at varying potential reward (low, medium, high)."
+  },
+  {
+    "construct": "protest behavior",
+    "normalized_construct": null,
+    "measured_by": "protest coding scale",
+    "population": "six-to eight-year-old children",
+    "setting": "online task administered over Zoom",
+    "statistic": "F (2, 56) = 3.93, p = 0.025, η 2 = 0.123",
+    "reliability": "r ≥ 0.91",
+    "justification": "At each of these three time points, protests were coded on a scale of 0-5, where 0 = no protest, and 5 = the most vehement protest observed in our sample."
+  }
+]

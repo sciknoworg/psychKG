@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "prosocial behaviour",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hypothesis: ΔS is positively correlated with the rate of prosocial behaviour in the dictator game."
+  },
+  {
+    "construct": "sentiment",
+    "normalized_construct": null,
+    "measured_by": "GPT-4",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following Rathje and colleagues [59], we employed the generative AI chatbot GPT-4 to conduct sentiment analysis. In their study, Rathje and colleagues demonstrated that GPT-4 accurately detects sentiments close to fine-tuned machine learning models. We adapted their procedure to our setting, and we prompted GPT-4 to evaluate the sentiment associated with the three prominent actions of the dictator game, namely, 'keeping all the endowment', 'keeping half of the endowment' and 'giving all the endowment'."
+  }
+]

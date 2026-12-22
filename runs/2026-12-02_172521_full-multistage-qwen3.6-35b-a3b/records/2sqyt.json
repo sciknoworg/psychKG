@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "value",
+    "normalized_construct": null,
+    "measured_by": "scale from 0 (not at all) to 10 (a great deal)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the subsequent rating phase participants were asked to rate how much they liked the remaining items individually on a scale from 0 (not at all) to 10 (a great deal)."
+  },
+  {
+    "construct": "value confidence",
+    "normalized_construct": null,
+    "measured_by": "scale from 1 (not at all) to 5 (very)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated their confidence in the value ratings on a scale from 1 (not at all) to 5 (very) by pressing the corresponding number key on a keyboard."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "presentation duration",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We manipulated the relative presentation duration of items so that one item was always presented longer than the other."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "choice phase",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the choice phase, participants viewed pairs of options alternating centrally on the screen inside frames that color coded the corresponding response hands (index fingers placed on A and J keys on a standard keyboard)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "response time",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We analyzed response times with value difference (absolute difference between item values) and overall value."
+  }
+]

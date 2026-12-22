@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "affective states",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM)",
+    "population": "cyber cadets",
+    "setting": "daily self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The self-assessment manikin (SAM) is a non-verbal assessment of affective states (Bradley & Lang, 1994)."
+  },
+  {
+    "construct": "judgment of performance",
+    "normalized_construct": null,
+    "measured_by": "Judgement of Performance (JOP) questionnaire",
+    "population": "cyber cadets",
+    "setting": "daily self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A judgment of performance (JOP) questionnaire was used to assess the participants' prospective estimations of how well they would perform."
+  },
+  {
+    "construct": "team workload demands",
+    "normalized_construct": null,
+    "measured_by": "Team Workload Questionnaire (TWLQ)",
+    "population": "cyber cadets",
+    "setting": "daily self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .839",
+    "justification": "The team workload questionnaire (TWLQ; Sellers et al., 2014) was administered at the end of each day and used to assess how participants experienced workload demands on team tasks during the exercise."
+  },
+  {
+    "construct": "cyber situational awareness",
+    "normalized_construct": null,
+    "measured_by": "Cyber Situational Awareness Questionnaire for Analysts (CSAQA)",
+    "population": "cyber cadets",
+    "setting": "daily self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .771",
+    "justification": "To assess CSA among participants, the CSA Questionnaire for Analysts (CSAQA; Lif et al., 2017) was administered at the end of each day."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "job preference",
+    "normalized_construct": null,
+    "measured_by": "job choice scenario",
+    "population": "1072 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Concerning the job scenarios, the results are based on a logistic model (estimated using the Maximum Likelihood method) to predict job preference with Framing and Default conditions."
+  },
+  {
+    "construct": "medication preference",
+    "normalized_construct": null,
+    "measured_by": "medication scenario",
+    "population": "1072 participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similarly, the medication scenarios presented two medications along with their advantages and drawbacks, and participants had to indicate a preference between them."
+  }
+]

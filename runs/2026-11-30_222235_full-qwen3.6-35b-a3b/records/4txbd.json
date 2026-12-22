@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "discrete 6-point scale",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the mouse click, a confidence scale appears above the chosen CS on which participants have to indicate their confidence in the choice on a discrete 6-point scale, where 0 corresponds to \"guessing\" and 5 to \"100% sure about the choice\"."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "continuous scale",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately after these three choices, participants have to indicate on a continuous scale how valuable each of the six CS feels to them."
+  },
+  {
+    "construct": "instrumental decision making",
+    "normalized_construct": null,
+    "measured_by": "mouse click",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In choice trials, participants have to select one of two CS presented on the left and right side of the screen center by means of a mouse click."
+  }
+]

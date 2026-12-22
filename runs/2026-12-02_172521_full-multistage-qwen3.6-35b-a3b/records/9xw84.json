@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "explicit attitudes",
+    "normalized_construct": null,
+    "measured_by": "feeling thermometer",
+    "population": "257 US-based participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These feeling thermometer questions have been used to measure attitudes explicitly (Alwin, 1997), and responses to these items are positively correlated with other responses to other instruments."
+  },
+  {
+    "construct": "explicit attitudes",
+    "normalized_construct": null,
+    "measured_by": "Generative Narrative Survey",
+    "population": "257 US-based participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Altogether, the convergent validity of the generative narrative survey with the feeling thermometer ratings, which have been shown to correlate with other measures of explicit attitudes (Axt, 2018;Payne et al., 2008), provides a novel approach for investigating explicit attitudes."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Generative Narrative Survey",
+    "population": "257 US-based participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the generative narrative survey, we presented brief scenarios in which agents with distinctive characteristics take an action and the participants play a role and are then asked to decide their course of action."
+  },
+  {
+    "construct": "political views",
+    "normalized_construct": null,
+    "measured_by": "Generative Narrative Survey",
+    "population": "257 US-based participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The survey required participants to self-report their political views from extremely liberal to extremely conservative on a 7-point Likert scale."
+  },
+  {
+    "construct": "comprehension",
+    "normalized_construct": null,
+    "measured_by": "comprehension questions",
+    "population": "257 US-based participants",
+    "setting": null,
+    "statistic": "99.3%",
+    "reliability": null,
+    "justification": "To confirm that the participants indeed attended to the questions and to test their comprehension, the survey included five narratives in which the question was directly related to the narrative."
+  }
+]

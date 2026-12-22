@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "road-crossing decisions",
+    "normalized_construct": null,
+    "measured_by": "road-crossing task",
+    "population": "24 participants (13 females; 22 to 64 years old)",
+    "setting": "online session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The road-crossing task simulated a first-person perspective scenario, where participants acted as pedestrians about to cross a road. We used Unity® for high-quality 3D scenes and motion control."
+  },
+  {
+    "construct": "centro-parietal potential (CPP)",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": "24 participants (13 females; 19 to 62 years old)",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We acquired the EEG using a Biosemi ActiveTwo system with the manufacturer-supplied 64-channel caps, four electrooculogram (EOG) electrodes, monitoring vertical and horizontal eye movements, and two mastoid electrodes."
+  },
+  {
+    "construct": "signal suppression",
+    "normalized_construct": null,
+    "measured_by": "ERP data",
+    "population": "24 participants (13 females; 19 to 62 years old)",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, we explore the signal suppression in ERP data during road crossing, where individuals are explicitly motivated to suppress the decision to walk when faced with imminent collision risk."
+  },
+  {
+    "construct": "risk-taking behaviors",
+    "normalized_construct": null,
+    "measured_by": "road-crossing task",
+    "population": "24 participants (13 females; 22 to 64 years old)",
+    "setting": "online session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Individuals demonstrated a range of risk-taking behaviors when crossing in front of oncoming vehicles."
+  },
+  {
+    "construct": "decision variable",
+    "normalized_construct": null,
+    "measured_by": "centro-parietal potential (CPP)",
+    "population": "24 participants (13 females; 19 to 62 years old)",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recent studies have suggested that the unobservable decision variable can be indirectly observed by analyzing ERPs, particularly the CPP component (Twomey et al., 2015)."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Single-item scale",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each vignette, participants responded to six items: (a) empathy: \"This employee is someone with whom I can empathize\");"
+  },
+  {
+    "construct": "legitimacy",
+    "normalized_construct": null,
+    "measured_by": "Single-item scale",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(b) legitimacy: \"Irrespective of the accommodation, I believe this specific disability to be a legitimate disability\";"
+  },
+  {
+    "construct": "necessity",
+    "normalized_construct": null,
+    "measured_by": "Single-item scale",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(c) necessity: \"This specific accommodation is necessary for organizational productivity\";"
+  },
+  {
+    "construct": "rated cost",
+    "normalized_construct": null,
+    "measured_by": "Single-item scale",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(d) rated cost: \"What cost would you associate with this specific work accommodation?\";"
+  },
+  {
+    "construct": "reasonableness",
+    "normalized_construct": null,
+    "measured_by": "Single-item scale",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(e) reasonableness: \"This work accommodation request is reasonable\";"
+  },
+  {
+    "construct": "granting",
+    "normalized_construct": null,
+    "measured_by": "Single-item scale",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "and (f) granting: \"Would you grant this specific work accommodation request?\"."
+  },
+  {
+    "construct": "Knowledge of disability legislation",
+    "normalized_construct": null,
+    "measured_by": "Knowledge of Disability Legislation Survey - Australian Adaptation (KDLA)",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α=.41",
+    "justification": "Knowledge of Disability Legislation Survey -Australian Adaptation (KDLA). The KDLA was adapted from Hazer and Bedell (2000)."
+  },
+  {
+    "construct": "Productivity perceptions",
+    "normalized_construct": null,
+    "measured_by": "Productivity perceptions scale",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α=.77",
+    "justification": "The productivity perceptions scale measures the degree to which a person believes that employees with disabilities tend to make a positive contribution to the workplace (e.g., the reversed item \"Employees with disabilities slow down the rate at which work is completed\")."
+  },
+  {
+    "construct": "Helpfulness",
+    "normalized_construct": null,
+    "measured_by": "Helpfulness scale",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α=.80",
+    "justification": "The helpfulness scale is designed to measure a person's general willingness to positively interact with employees with a disability (e.g., \"I would assist a new co-worker who was disabled in learning his or her new job\")."
+  },
+  {
+    "construct": "Discomfort",
+    "normalized_construct": null,
+    "measured_by": "Interaction with Disabled Persons Scale (IDPS)",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α=.83",
+    "justification": "The measure of discomfort was drawn from the Interaction with Disabled Persons Scale (IDPS; Gething & Wheeler, 1992)."
+  },
+  {
+    "construct": "Experience with accommodations",
+    "normalized_construct": null,
+    "measured_by": "Single item",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experience with accommodation requests was measured using a single item that was rated 0 = no experience, 1 = limited experience, 2 = moderately experienced, 3 = highly experienced."
+  },
+  {
+    "construct": "Psychological disability contact",
+    "normalized_construct": null,
+    "measured_by": "Three-item composite",
+    "population": "159 Australian adults (mostly managers and HR professionals)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The measure of contact with people with a psychological disability was a three-item composite."
+  }
+]

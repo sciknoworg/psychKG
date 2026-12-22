@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "sharing discernment",
+    "normalized_construct": null,
+    "measured_by": "headline task",
+    "population": "adults recruited via Prolific Academic",
+    "setting": null,
+    "statistic": "0.56 (SD = 1.0)",
+    "reliability": null,
+    "justification": "Sharing discernment was computed as a participant's mean likelihood of sharing true news headlines minus their mean likelihood of sharing false news headlines."
+  },
+  {
+    "construct": "sharing intentions",
+    "normalized_construct": null,
+    "measured_by": "headline task",
+    "population": "adults recruited via Prolific Academic",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants then completed a headline task assessing their sharing intentions for a set of 12 headlines."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test-2 (CRT-2)",
+    "population": "adults recruited via Prolific Academic",
+    "setting": null,
+    "statistic": "2.74 (SD = 0.93)",
+    "reliability": null,
+    "justification": "After the main task, participants completed the Cognitive Reflection Test-2 (CRT-2; Thomson & Oppenheimer, 2016)."
+  },
+  {
+    "construct": "education",
+    "normalized_construct": null,
+    "measured_by": "demographic information",
+    "population": "adults recruited via Prolific Academic",
+    "setting": null,
+    "statistic": "b = 0.23, 95% CI [0.10, 0.37]",
+    "reliability": null,
+    "justification": "After giving consent, all participants provided general demographic information including age, gender, and education."
+  }
+]

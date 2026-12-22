@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "HoNk-Back task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The HoNk-Back task is a gamified redesign of one of the most widely used working memory tasks in neuroscience, the N-Back paradigm (Owen, McMillan, Laird, & Bullmore, 2005)."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "Drag Race",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This test in form of a drag race game is designed to measure reaction times to unpredictable and predictable cues and variation in response time accuracy."
+  },
+  {
+    "construct": "sustained attention",
+    "normalized_construct": null,
+    "measured_by": "Frog Life",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Frog Life is a combinatorial task with increasing difficulty levels consisting of a Go/No-Go paradigm to measure sustained attention and additionally assesses visual vigilance."
+  },
+  {
+    "construct": "short-term memory",
+    "normalized_construct": null,
+    "measured_by": "Shortcuts",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This game is designed as a two-tier short-term memory performance assessment consisting of an episodic picture recognition task and a sequence-learning test."
+  },
+  {
+    "construct": "Theory-of-Mind",
+    "normalized_construct": null,
+    "measured_by": "Joyrate",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This task is primarily designed to measure a subtype of Theory-of-Mind (ToM) by employing entertaining stimulus material."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "Size discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After choosing the largest shape, participants had to report how confident they felt about their decision on a scale from 0% (not confident at all) to 100% (completely confident)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "Target categorization task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported their confidence level on the decision on a continuous scale, as in Experiments 1 and 2."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence scale (0-100%)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After choosing the largest shape, participants had to report how confident they felt about their decision on a scale from 0% (not confident at all) to 100% (completely confident)."
+  }
+]

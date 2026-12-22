@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Task",
+    "population": "women with unilateral breast cancer and healthy controls",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similarly, we pre-registered contrasts to index emotion regulation: IAPS-rethink > IAPS-watch (regulation for IAPS), BC-rethink > BC-watch (regulation for BC), BCrethink > IAPS-rethink (BC-IAPS differential regulation), IAPS-rethink + BC-rethink > IAPS-watch + BC-watch (IAPS+BC overall regulation)."
+  },
+  {
+    "construct": "emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "self-report negativity rating",
+    "population": "women with unilateral breast cancer and healthy controls",
+    "setting": "response pad during fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The self-report negativity rating data of each participant were averaged across trials for each trial type. Following the pre-registered analysis above (more details in the Supplemental Materials), we performed independent samples t-tests to compare the self-report reactivity and regulation measures between (1) BMX recipients vs. non-BMX recipients, and (2) controls vs. BC patients."
+  },
+  {
+    "construct": "emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "functional magnetic resonance imaging",
+    "population": "women with unilateral breast cancer and healthy controls",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pre-registered contrasts were constructed. A secondlevel fixed-effect analysis was performed to average the functional runs for each participant. The group-level GLM analysis using a mixed-effects method (FLAME) was performed in the wholebrain to compare the contrasts between the groups."
+  },
+  {
+    "construct": "emotional reactivity",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Task",
+    "population": "women with unilateral breast cancer and healthy controls",
+    "setting": "laboratory fMRI task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we pre-registered the following contrasts between task conditions to index emotional reactivity: IAPS-watch > neutral-watch (reactivity for IAPS), BC-watch > neutral-watch (reactivity for BC), BC-watch > IAPS-watch (BC-IAPS differential reactivity), and IAPS-watch + BC-watch > 2 × neutral-watch (IAPS+BC overall reactivity)."
+  },
+  {
+    "construct": "emotional reactivity",
+    "normalized_construct": null,
+    "measured_by": "self-report negativity rating",
+    "population": "women with unilateral breast cancer and healthy controls",
+    "setting": "response pad during fMRI task",
+    "statistic": "t(80.7) = 2.30, p = .024",
+    "reliability": null,
+    "justification": "The self-report negativity rating data of each participant were averaged across trials for each trial type. Following the pre-registered analysis above (more details in the Supplemental Materials), we performed independent samples t-tests to compare the self-report reactivity and regulation measures between (1) BMX recipients vs. non-BMX recipients, and (2) controls vs. BC patients."
+  },
+  {
+    "construct": "emotional reactivity",
+    "normalized_construct": null,
+    "measured_by": "functional magnetic resonance imaging",
+    "population": "women with unilateral breast cancer and healthy controls",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The pre-registered contrasts were constructed. A secondlevel fixed-effect analysis was performed to average the functional runs for each participant. The group-level GLM analysis using a mixed-effects method (FLAME) was performed in the wholebrain to compare the contrasts between the groups."
+  },
+  {
+    "construct": "trait emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": "women with unilateral breast cancer",
+    "setting": "questionnaire",
+    "statistic": "t(111.9) = -2.38, p = .019",
+    "reliability": null,
+    "justification": "In additional to the pre-registered analyses, we also examined trait emotion regulation reported in the Emotion Regulation Questionnaire (ERQ). Consistent with our hypothesis, we found that BMX recipients reported less use of cognitive reappraisal (i.e. the regulation strategy in the task) to regulate emotion in their daily life than non-BMXs, t(111.9) = -2.38, p = .019 ( Figure S4B)."
+  }
+]

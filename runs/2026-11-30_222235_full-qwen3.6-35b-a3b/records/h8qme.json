@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "transdiagnostic antagonism",
+    "normalized_construct": null,
+    "measured_by": "transdiagnostic symptom questionnaire battery",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We obtained transdiagnostic antagonism symptom scores from a battery of standardized questionnaires in an online US sample nationally representative for age, sex, and ethnicity."
+  },
+  {
+    "construct": "social prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "US adult sample (N=1196)",
+    "setting": "online",
+    "statistic": "M = 0.737, SD = 0.098, 95% CI [0.731, 0.743], t(1190) = 83.890, p < 0.001",
+    "reliability": null,
+    "justification": "Participants completed a Moral Inference Task where they made a series of predictions about the moral decisions of both a selfish and a generous agent, and periodically reported their beliefs about the agents' moral character."
+  },
+  {
+    "construct": "prior beliefs about moral character",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "US adult sample (N=1196)",
+    "setting": "online",
+    "statistic": "M = 0.602, SD = 0.224, 95% CI [0.589, 0.614], t(1190) = 15.622, p < 0.001",
+    "reliability": null,
+    "justification": "Before observing the gameplay and making predictions, participants were first prompted to report their prior beliefs about the moral character of the upcoming agent (on a scale ranging from \"nice\" to \"nasty\") as well as their level of certainty about these character impressions (Figure 2A, Left panel)."
+  },
+  {
+    "construct": "certainty of beliefs",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "US adult sample (N=1196)",
+    "setting": "online",
+    "statistic": "M = 0.391, SD = 0.265, 95% CI [0.376, 0.406], t(1190) = -14.216, p < 0.001",
+    "reliability": null,
+    "justification": "Before observing the gameplay and making predictions, participants were first prompted to report their prior beliefs about the moral character of the upcoming agent (on a scale ranging from \"nice\" to \"nasty\") as well as their level of certainty about these character impressions (Figure 2A, Left panel)."
+  },
+  {
+    "construct": "trust decisions",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "US adult sample (N=1196)",
+    "setting": "online",
+    "statistic": "generous M = 0.814, SD = 0.262, 95% CI [0.799, 0.828] selfish M = 0.638, SD = 0.340, 95% CI [0.618, 0.657], t(1190) = 19.361, p < 0.001",
+    "reliability": null,
+    "justification": "In a trust game, participants were endowed with money (10 cents), and they could entrust some of the money to the agent, which would then be tripled and sent to the agent, who would subsequently return a portion of it to the participant."
+  }
+]

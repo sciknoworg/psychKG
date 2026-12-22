@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "psychopathic traits",
+    "normalized_construct": null,
+    "measured_by": "Levenson Self-Report Psychopathy Scale",
+    "population": "Polish participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Psychopathic emotional affect and lifestyle were measured using the Levenson Self-Report Psychopathy Scale (LSPR;Levenson et al., 1995) in a Polish adaptation (Rogoza & Cieciuch, 2014)."
+  },
+  {
+    "construct": "psychopathic traits",
+    "normalized_construct": null,
+    "measured_by": "Psychopathic Personality Inventory-Revised",
+    "population": "Polish participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Psychopathic Personality Inventory-Revised (PPI; Lilienfeld & Widows, 2005) in a Polish adaptation , which is a 154-item self-report measure."
+  },
+  {
+    "construct": "psychopathic traits",
+    "normalized_construct": null,
+    "measured_by": "Triarchic Psychopathy Measure",
+    "population": "Polish participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Triarchic Psychopathy Measure (TriPM; Patrick, 2010b) in a Polish adaptation (Pilch et al., 2015), which estimates three distinct aspects of psychopathy, apart from the overall score (1) disinhibition, which consists of sixteen items reflecting an inclination toward problems with impulse control, (2) meanness with ten items measuring the tendency towards aggressive behavior and disregard for others, and (3) boldness with fifteen items, which measures a syndrome that contains social dominance, emotional resiliency, and venturesomeness."
+  },
+  {
+    "construct": "moral dilemma judgment",
+    "normalized_construct": null,
+    "measured_by": "Trolley Problems",
+    "population": "Polish participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with the switch dilemma (Foot, 1967) and the footbridge dilemma (Thomson, 1976) and asked whether they would perform the described action on the 7-point rating scale."
+  },
+  {
+    "construct": "utilitarian moral judgment",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "Polish participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Dimensions of utilitarianism were measured using the Oxford Utilitarianism Scale (OUS) (Kahane et al., 2018)."
+  },
+  {
+    "construct": "moral dilemma judgment",
+    "normalized_construct": null,
+    "measured_by": "CNI dilemmas",
+    "population": "Polish participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to respond to a validated battery of 48 moral dilemmas for research using the CNI model (Körner et al., 2020)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "mind wandering",
+    "normalized_construct": null,
+    "measured_by": "thought probes",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To index mind wandering, participants were occasionally interrupted with thought probes that ask them to introspectively judge whether they were focused on-task or off-task in the preceding trial or series of trials (e.g, Giambra, 1995; for review, see Smallwood & Schooler, 2006)."
+  },
+  {
+    "construct": "self-reported mind wandering",
+    "normalized_construct": null,
+    "measured_by": "thought probes",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Through the use of thought probes, much investigation in the SART and related tasks has found performance to be strongly affected during phases of self-reported mind wandering."
+  },
+  {
+    "construct": "sustained attention",
+    "normalized_construct": null,
+    "measured_by": "Sustained attention to response task (SART)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Although the SART was originally developed to study the effect of brain injury on sustained attention, it has been widely adopted in the study of mind wandering due to its simple structure and non-arousing nature that allows the respondent to take part in various cognitive activities during task completion, including thoughts unrelated to the task, if they so wish."
+  },
+  {
+    "construct": "mind wandering",
+    "normalized_construct": null,
+    "measured_by": "Sustained attention to response task (SART)",
+    "population": "undergraduate psychology students",
+    "setting": "testing laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Almost all previous quantitative theories of mind wandering have studied performance in the sustained attention to response task (SART), as it is the most widely used experimental paradigm in the study of mind wandering."
+  }
+]

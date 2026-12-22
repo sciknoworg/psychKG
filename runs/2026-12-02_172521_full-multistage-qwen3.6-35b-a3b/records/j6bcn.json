@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "intentional stance",
+    "normalized_construct": null,
+    "measured_by": "Instance Test (IST)",
+    "population": "121 participants",
+    "setting": "self-report questionnaire",
+    "statistic": "F(2, 114) = 5.686, p = 0.004, η² = 0.091",
+    "reliability": null,
+    "justification": "this test is a tool used in HRI to assess the adoption of the intentional stance (i.e., attributing intentionality) towards a humanoid robot."
+  },
+  {
+    "construct": "moral characteristics",
+    "normalized_construct": null,
+    "measured_by": "Moral Character Questionnaire (MCQ)",
+    "population": "121 participants",
+    "setting": "self-report questionnaire",
+    "statistic": "F(2, 1.98), p= 0.14, η 2 = 0.03",
+    "reliability": null,
+    "justification": "The MCQ questionnaire was run as a Post-questionnaire. We run a One-Way ANOVA that revealed no significant differences in the general mean scores among the three groups in the attribution of moral characteristics to the robot [F(2, 1.98), p= 0.14, η 2 = 0.03]."
+  },
+  {
+    "construct": "moral dimensions",
+    "normalized_construct": null,
+    "measured_by": "Moral Foundation Questionnaire (MFQ)",
+    "population": "121 participants",
+    "setting": "self-report questionnaire",
+    "statistic": "F(1,8.15), p= 0.005, η 2 p = 0.06",
+    "reliability": null,
+    "justification": "this questionnaire investigates both the relevance of and the judgments about the five morally relevant dimensions: Harm, Fairness, Ingroup, Authority, and Purity."
+  },
+  {
+    "construct": "value alignment",
+    "normalized_construct": null,
+    "measured_by": "moral dilemma task",
+    "population": "121 participants",
+    "setting": "laboratory task",
+    "statistic": "p > 0.1",
+    "reliability": null,
+    "justification": "In order to understand which of the three strategies used as a manipulation to support humans' perception of moral alignment, we compared the frequencies of alignment (or misalignment) perceived by participants during the task."
+  }
+]

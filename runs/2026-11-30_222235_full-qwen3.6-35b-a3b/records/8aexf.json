@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck's Depression Inventory (BDI)",
+    "population": "patients with diagnosed depressive disorder",
+    "setting": "clinical and demographic surveys",
+    "statistic": "Median BDI score in our sample was = 22.0 (Mean: 24.28, standard deviation: 11.34, range: 7-50",
+    "reliability": null,
+    "justification": "After completing the game, patients filled out several clinical and demographic surveys, including the Beck's Depression Inventory (BDI, Beck et al., 1988) which will be used in the current analysis to group patients into high-and low depressed individuals."
+  },
+  {
+    "construct": "interpersonal decision-making",
+    "normalized_construct": null,
+    "measured_by": "trust game",
+    "population": "patients with diagnosed depressive disorder",
+    "setting": "online platform",
+    "statistic": "On average, participants earned 39.97€ (standard deviation (SD): 5.84, range: min. 29.5 -max. 46.5) in rewards",
+    "reliability": null,
+    "justification": "We collected behavioral data from N=23 participants with diagnosed depressive disorder, seeking treatment in a local outpatient setting, who played a 60-trial version of the trust game."
+  }
+]

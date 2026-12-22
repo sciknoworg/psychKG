@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "risk-taking behavior",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To probe risk-taking in BD, the present study examined behavior on the Balloon Analogue Risk Taking (BART; Lejuez et al., 2002) in three groups: euthymic BD with prior SUD (BD+), euthymic BD without prior SUD (BD-), and healthy comparisons (HC)."
+  },
+  {
+    "construct": "bipolar disorder diagnosis",
+    "normalized_construct": null,
+    "measured_by": "Structured Clinical Interview for DSM-IV-TR (SCID-IV)",
+    "population": "33 individuals with BD and 32 HC",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "BD met criteria for either bipolar disorder I, II, or not otherwise specified (NOS) according to the Structured Clinical Interview for DSM-IV-TR (First et al., 2002) (SCID-IV), and euthymic state was confirmed via clinician ratings (i.e., < 10 on the Hamilton Depression Rating Scale [HAM-D;Hamilton, 1960] and < 7 on the Young Mania Rating Scale [YMRS; Young et al., 1978])."
+  },
+  {
+    "construct": "depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Hamilton Depression Rating Scale (HAM-D)",
+    "population": "euthymic BD participants",
+    "setting": "clinician ratings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "BD met criteria for either bipolar disorder I, II, or not otherwise specified (NOS) according to the Structured Clinical Interview for DSM-IV-TR (First et al., 2002) (SCID-IV), and euthymic state was confirmed via clinician ratings (i.e., < 10 on the Hamilton Depression Rating Scale [HAM-D;Hamilton, 1960] and < 7 on the Young Mania Rating Scale [YMRS; Young et al., 1978])."
+  },
+  {
+    "construct": "mania symptoms",
+    "normalized_construct": null,
+    "measured_by": "Young Mania Rating Scale (YMRS)",
+    "population": "euthymic BD participants",
+    "setting": "clinician ratings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "BD met criteria for either bipolar disorder I, II, or not otherwise specified (NOS) according to the Structured Clinical Interview for DSM-IV-TR (First et al., 2002) (SCID-IV), and euthymic state was confirmed via clinician ratings (i.e., < 10 on the Hamilton Depression Rating Scale [HAM-D;Hamilton, 1960] and < 7 on the Young Mania Rating Scale [YMRS; Young et al., 1978])."
+  },
+  {
+    "construct": "behavioral inhibition and activation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition/Activation System Scale (BIS/BAS)",
+    "population": "participants",
+    "setting": "self-report survey",
+    "statistic": "rho = -0.44, p < 0.01",
+    "reliability": null,
+    "justification": "On the BIS/BAS self-reports, reduced aversion to negative events on the BIS correlated with higher risk preference estimates ( ) from the EWMV model, rho = -0.44, p < 0.01 (Supplement 4.2)."
+  },
+  {
+    "construct": "sensation seeking",
+    "normalized_construct": null,
+    "measured_by": "Sensation Seeking Scale (SSS)",
+    "population": "participants",
+    "setting": "self-report survey",
+    "statistic": "rho = 0.25, p < 0.05",
+    "reliability": null,
+    "justification": "For the SSS, greater self-reported boredom susceptibility was associated with more pessimistic prior beliefs ( ; rho = 0.25, p < 0.05), higher learning rates ( ; rho = 0.32, p < 0.05), reduced behavioral consistency ( ; rho = -0.28, p < 0.05), and lower loss aversion ( ; rho = -0.35, p < 0.05)-consistent with the profile of the BD+ group."
+  },
+  {
+    "construct": "executive functioning",
+    "normalized_construct": null,
+    "measured_by": "neuropsychological tests",
+    "population": "participants",
+    "setting": "laboratory task",
+    "statistic": "rho = 0.3, p < 0.05",
+    "reliability": null,
+    "justification": "Finally, poorer executive functioning on neuropsychological tests was related to lower behavioral consistency ( ; rho = 0.3, p < 0.05) and higher learning rates ( ; rho = -0.28, p < 0.05), although executive functioning performance did not differ between groups (F = 2.97, p > 0.05)."
+  }
+]

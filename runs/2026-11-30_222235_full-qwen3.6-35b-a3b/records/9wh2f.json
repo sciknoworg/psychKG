@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "trust in algorithms",
+    "normalized_construct": null,
+    "measured_by": "propensity to trust scale",
+    "population": "1,921 participants from 20 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "a VAS rating scale version of the six-item 'propensity to trust scale items' from[69], with a range of responses from 0 (strongly disagree) to 5 (strongly agree), using up to two decimal places;"
+  },
+  {
+    "construct": "statistical literacy",
+    "normalized_construct": null,
+    "measured_by": "Basic Literacy In Statistics (BLIS) scale",
+    "population": "1,921 participants from 20 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "a selection of 14 items (questions2,4,9,10,12,14,18,19,27,31,[34][35][36][37] from the 37-item Basic Literacy In Statistics (BLIS) scale[70]. The 14 items from the BLIS were chosen to cover different statistical concepts equally, i.e. items 2 and 4 relate to data production, items 9 and 10 to graphs, items 12 and 14 to descriptive statistics, items 18 and 19 to sampling distributions, items 27 and 31 to hypothesis testing, items 34 and 35 to the scope of conclusions, and items 36 and 37 to regression and correlation (these items are available in the supplementary material via the Qualtrics files)."
+  },
+  {
+    "construct": "familiarity with ADA",
+    "normalized_construct": null,
+    "measured_by": "visual analogue rating scale (VAS)",
+    "population": "1,921 participants from 20 countries",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "level of familiarity with ADA (their level of familiarity with ADA was assessed using a visual analogue rating scale (VAS) ranging from 0[not very familiar] to 5 [very familiar] and using up to two decimal places)"
+  }
+]

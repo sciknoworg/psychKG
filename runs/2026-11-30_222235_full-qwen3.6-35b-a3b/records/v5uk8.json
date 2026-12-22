@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "implicit association between psychological distance and speed",
+    "normalized_construct": null,
+    "measured_by": "sorting paired features task (SPF)",
+    "population": "Project Implicit's participant pool",
+    "setting": "online",
+    "statistic": "mean SPF score, 0.09 (SD = 0.47), was significantly different from zero, t(238) = 2.94, p < .005, d = 0.19, 95% CI [0.06, 0.32]",
+    "reliability": null,
+    "justification": "To measure an implicit association between the two dimensions, participants completed a sorting paired features task (SPF; Bar-Anan et al., 2009)."
+  },
+  {
+    "construct": "explicit association between psychological distance and speed",
+    "normalized_construct": null,
+    "measured_by": "visual analog scales (VAS)",
+    "population": "Project Implicit's participant pool",
+    "setting": "online",
+    "statistic": "F(1, 127) = 9.14, p = . 003, η 2 p = .07, 95% CI [0.01, 0.16]",
+    "reliability": null,
+    "justification": "The study further examined whether people experience compatibility between the dimensions by measuring explicit associations between the two sets of concepts using visual analog scales (VAS)."
+  },
+  {
+    "construct": "compatibility between psychological distance and speed",
+    "normalized_construct": null,
+    "measured_by": "matching task with slow and fast music boxes",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": "t(120) = 13.78, p < .0001, d = 1.25, 95% CI [1.01, 1.49]",
+    "reliability": null,
+    "justification": "We asked participants to follow their gut feeling in matching each of two words, one reflecting psychological distance and the other reflecting psychological proximity, to two boxes, one labeled \"slow music\" and the other \"fast music\"."
+  },
+  {
+    "construct": "perceived pace of life",
+    "normalized_construct": null,
+    "measured_by": "175 mm slider anchored at \"very slow\" and \"very fast\"",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": "M= 35.52, SD = 28.26) compared with participants imagining physically close places (M= 59.68, SD = 23.62)",
+    "reliability": null,
+    "justification": "Next, they were asked to imagine the pace of life in that distant (close) place and to indicate it on a 175 mm slider anchored at \"very slow\" on the left and \"very fast\" on the right."
+  },
+  {
+    "construct": "perceived reality",
+    "normalized_construct": null,
+    "measured_by": "175 mm slider from \"real\" to \"imaginary\"",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": "F(1, 111) = 32.04, p < .0001, η 2 p = .22, 95% CI [0.10, 0.35]",
+    "reliability": null,
+    "justification": "Their task was to indicate how imaginary versus real they experienced the behavior to be. They were asked to indicate their judgment on a 175 mm slider from \"real\" on the left to \"imaginary\" on the right."
+  },
+  {
+    "construct": "implicit association between construal level and speed",
+    "normalized_construct": null,
+    "measured_by": "sorting paired features task (SPF)",
+    "population": "Project Implicit's participant pool",
+    "setting": "online",
+    "statistic": "mean SPF score was relatively low, 0.002 (SD = 0.41), and was not significantly different from zero, t(475) = 0.15, p = .876, d = 0.01, 95% CI[-0.08, 0.10]",
+    "reliability": null,
+    "justification": "In the SPF, participants categorized pairs of words (e.g., \"why\" + \"slowly\") into one of four pairs of categories (Abstract+Slow, Abstract+Fast, Concrete+Slow, Concrete+Fast) in three blocks of 40 trials"
+  },
+  {
+    "construct": "explicit association between construal level and speed",
+    "normalized_construct": null,
+    "measured_by": "visual analog scales (VAS)",
+    "population": "Project Implicit's participant pool",
+    "setting": "online",
+    "statistic": "F(1, 226) = 11.21, p < .001, η 2 p = . 047, 95% CI [0.01, 0.11]",
+    "reliability": null,
+    "justification": "Half the participants were given each of the eight words used for the construal-level concepts, and were asked to indicate for each one whether they associated it more with the concept Slow or the concept Fast... They indicated their answers using a visual analog scale ranging from Slow to Fast"
+  },
+  {
+    "construct": "compatibility between construal level and speed",
+    "normalized_construct": null,
+    "measured_by": "matching task with slow and fast music boxes",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": "0.60 (SD = 0.22)",
+    "reliability": null,
+    "justification": "We asked participants to follow their \"gut feeling\" in matching each of two words, one reflecting an abstract concept and the other a concrete concept, to two boxes, one labeled \"slow music\" and the other \"fast music\"."
+  },
+  {
+    "construct": "semantic proximity to speed concepts",
+    "normalized_construct": null,
+    "measured_by": "fastText language model (word embeddings)",
+    "population": null,
+    "setting": "computational analysis",
+    "statistic": "r (30,953) =.24, p < .001",
+    "reliability": null,
+    "justification": "To assess the semantic proximity of each word to the concepts slow and fast we took a word-embeddings approacha latent representation of words derived from a large body of text... In the current study, we extracted pre-trained word vectors from the fastText language model"
+  },
+  {
+    "construct": "perceived speed of change",
+    "normalized_construct": null,
+    "measured_by": "175 mm slider anchored at \"Quickly\" and \"Slowly\"",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Their task was to estimate how quickly or slowly the described situation would change, and to indicate its speed of change on a 175 mm slider anchored at \"Quickly\" on the left and \"Slowly\" on the right."
+  },
+  {
+    "construct": "perceived spatial distance between speaker and audience",
+    "normalized_construct": null,
+    "measured_by": "matching task with spatially close/distant audience boxes",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.72 (SD = 0.31). A t-test comparing this proportion with the constant 0.5 yielded a significant difference, t(98) = 7.22, p < .001, d = 0.73, 95% CI [0.50, 0.95].",
+    "reliability": null,
+    "justification": "For each pair, after listening to both recordings, participants were asked to make a series of three judgments about the two audios in that pair, by dragging and dropping each audio into one of two boxes. The three sets of boxes were labeled \"For an audience spatially close to [/ spatially distant from] the speaker\""
+  },
+  {
+    "construct": "perceived social distance between speaker and audience",
+    "normalized_construct": null,
+    "measured_by": "matching task with socially close/distant audience boxes",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.75 (SD = 0.33), t(98) = 7.46, p < .001, d = 0.75, 95% CI [0.53, 0.97].",
+    "reliability": null,
+    "justification": "The three sets of boxes were labeled \"For an audience spatially close to [/ spatially distant from] the speaker\"; \"For a socially close [/ socially distant] audience\"; and \"For a large [/ a single-person] audience.\""
+  },
+  {
+    "construct": "perceived audience size",
+    "normalized_construct": null,
+    "measured_by": "matching task with large/single-person audience boxes",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.69 (SD = 0.35), t(98) = 5.35, p < .001, d = 0.54, 95% CI [0.33, 0.75].",
+    "reliability": null,
+    "justification": "The three sets of boxes were labeled \"For an audience spatially close to [/ spatially distant from] the speaker\"; \"For a socially close [/ socially distant] audience\"; and \"For a large [/ a single-person] audience.\""
+  },
+  {
+    "construct": "perceived regulatory scope",
+    "normalized_construct": null,
+    "measured_by": "matching task with contractive/expansive regulatory scope boxes",
+    "population": "Hebrew-speaking Israeli university students and graduates aged 18-40",
+    "setting": "online",
+    "statistic": "proportion of pairs placed in congruence with the hypothesis was 0.69 (SD = 0.33). A t-test comparing this proportion with the constant 0.5 yielded a significant difference, t(115) = 6.05, p < . 001,d = 0.56,95% CI [0.36,0.76].",
+    "reliability": null,
+    "justification": "After listening to each pair of audios, participants were asked to make a judgment by dragging and dropping each audio into one of two boxes."
+  }
+]

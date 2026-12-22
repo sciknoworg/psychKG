@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Knowledge about pedophilia",
+    "normalized_construct": null,
+    "measured_by": "Nine-statement true/false measure",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Kuder-Richardson-20 coefficient = .65",
+    "justification": "To measure knowledge about pedophilia (as the most empirically studied chronophilia) we wrote a list of nine statements for the purposes of this research. Five of these were false and four were true (for the full list of items, please see the Supplementary Material for this article). We asked participants to select all statements that they believed were true, before recoding each statement to be scored 0 = incorrect and 1 = correct."
+  },
+  {
+    "construct": "Perceived risk about sexual attractions to children",
+    "normalized_construct": null,
+    "measured_by": "Self-created four-item measure",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .81",
+    "justification": "We measured general levels of perceived risk about sexual attractions to children using a self-created four-item measure to examine concerns about the potential risks posed by patients with sexual attractions to children. This measure asked participants to rate how likely they would be to suggest that such patients were a risk to the general public, and how likely they would be to report such patients to their manager, local safeguarding team (i.e., staff who are specifically employed to investigate issues related to abuse or neglect), and the police (as separate items)."
+  },
+  {
+    "construct": "Stigmatization of people with sexual attractions to children",
+    "normalized_construct": null,
+    "measured_by": "Imhoff's (2015) stigma and punitive attitudes scale (SPS)",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .76 (Dangerousness), α = .76 (Intentionality), α = .71 (Deviance), α = .89 (Punitive attitudes)",
+    "justification": "The stigmatization of people with sexual attractions to children was measured using Imhoff's (2015) stigma and punitive attitudes scale (SPS). This is a questionnaire comprised of 35 items divided into four stigma domains: 1. Dangerousness (e.g., \"Pedophiles are perverse sex offenders\"; α = .76) 2. Intentionality (e.g., \"If someone is pedophilic, there is nothing they can do about it\"; α = .76) 3. Deviance (e.g., \"Pedophiles are sick\"; α = .71) 4. Punitive attitudes (\"Pedophiles should be forced to undergo therapy\"; α = .89)"
+  },
+  {
+    "construct": "Treatment priorities",
+    "normalized_construct": null,
+    "measured_by": "Treatment priorities measure (adapted from B4U-ACT's (2011) survey)",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the treatment priorities measure reported in B4U-ACT's (2011) survey of MAPs in relation to their perceived treatment needs. However, we reframed the items to be suitable for use with healthcare professionals. This measure consists of 11 items stating possible treatment targets (e.g., \"To improve the patient's self-concept\", \"To help the patient control their sexual feelings\", and \"To help the patient to extinguish or reduce an attraction to children\")."
+  },
+  {
+    "construct": "Attributions about sexual interests in children",
+    "normalized_construct": null,
+    "measured_by": "Feldman and Crandall's (2007) 17-item measure of attributions about mental health (adapted)",
+    "population": "220 non-specialist healthcare providers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We adapted Feldman and Crandall's (2007) 17-item measure of attributions about mental health to tap into the kinds of attributions that participants made about the nature of \"sexual interests in children\". Each item (e.g., \"To what extent are the clinical symptoms experienced by people with sexual interests in children completely sexual in nature?\") was rated using a seven-point slider, with each item using semantically appropriate anchors for the extreme values of 1 and 7."
+  }
+]

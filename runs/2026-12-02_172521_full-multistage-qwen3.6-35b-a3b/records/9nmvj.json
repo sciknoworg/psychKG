@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "overharvesting",
+    "normalized_construct": null,
+    "measured_by": "patch leaving task",
+    "population": "176 participants from Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a patch leaving task, we show that human participants adapt their foraging to the richness and dynamics of the environment in ways consistent with our model."
+  },
+  {
+    "construct": "patch leaving",
+    "normalized_construct": null,
+    "measured_by": "patch leaving task",
+    "population": "176 participants from Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a patch leaving task, we show that human participants adapt their foraging to the richness and dynamics of the environment in ways consistent with our model."
+  },
+  {
+    "construct": "structure learning",
+    "normalized_construct": null,
+    "measured_by": "serial stay-switch task",
+    "population": "176 participants from Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested the model's predictions with a novel variant of a serial stay-switch task ( Fig. 2A; (4, 14))."
+  },
+  {
+    "construct": "adaptive discounting",
+    "normalized_construct": null,
+    "measured_by": "serial stay-switch task",
+    "population": "176 participants from Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We implemented this principle by setting the effective discount factor on each choice to be a linear function of the representational uncertainty, with intercept (γ base ) and slope (γ coef ) terms fit to each participant (Fig. 1CD)."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "serial stay-switch task",
+    "population": "176 participants from Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We quantified an agent's uncertainty by taking the entropy of the approximated posterior distribution over clusters ( Fig 1CD)."
+  },
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "serial stay-switch task",
+    "population": "176 participants from Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We implemented this principle by setting the effective discount factor on each choice to be a linear function of the representational uncertainty, with intercept (γ base ) and slope (γ coef ) terms fit to each participant (Fig. 1CD)."
+  },
+  {
+    "construct": "planning horizon",
+    "normalized_construct": null,
+    "measured_by": "serial stay-switch task",
+    "population": "176 participants from Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, our observation that humans adjust their planning horizons dynamically in response to state-space uncertainty may have practical applications in multiple fields."
+  },
+  {
+    "construct": "environment complexity",
+    "normalized_construct": null,
+    "measured_by": "serial stay-switch task",
+    "population": "176 participants from Amazon Mechanical Turk",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of patch types inferred is dependent both on the forager's experience and their prior expectation of environment complexity (i.e. the number of patch types) represented by the parameter, α."
+  }
+]

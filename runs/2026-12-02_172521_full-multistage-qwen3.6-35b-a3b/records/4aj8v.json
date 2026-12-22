@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "explicit ratings",
+    "population": "US adults recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "t(251) = -3.7, p = .002",
+    "reliability": null,
+    "justification": "After the experimental block, participants explicitly rated each of the 6 agents (from 1 -7) on how trustworthy they believed the agents to be (Trust) and how readily they would approach each agent (Approachability)."
+  },
+  {
+    "construct": "approachability",
+    "normalized_construct": null,
+    "measured_by": "explicit ratings",
+    "population": "US adults recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "t(251) = -2.11, p = .036",
+    "reliability": null,
+    "justification": "After the experimental block, participants explicitly rated each of the 6 agents (from 1 -7) on how trustworthy they believed the agents to be (Trust) and how readily they would approach each agent (Approachability)."
+  },
+  {
+    "construct": "economic decision making",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "US adults recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "F(1,976) = 946.44, p < .001",
+    "reliability": null,
+    "justification": "The current paper explores how social decision making with humanoid robots changes as the degree of their human-likeness changes. For that purpose, we created a spectrum of human-like agents via morphing that ranged from very robot-like to very human-like in physical appearance (in increments of 20%) and measured how this change in physical humanness affected decision-making in two economic games: Ultimatum Game (Experiment 1) and Trust Game (Experiment 2)."
+  },
+  {
+    "construct": "economic decision making",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "US adults recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "F(1,2092) = 474.81, p < .001",
+    "reliability": null,
+    "justification": "The current paper explores how social decision making with humanoid robots changes as the degree of their human-likeness changes. For that purpose, we created a spectrum of human-like agents via morphing that ranged from very robot-like to very human-like in physical appearance (in increments of 20%) and measured how this change in physical humanness affected decision-making in two economic games: Ultimatum Game (Experiment 1) and Trust Game (Experiment 2)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "QRTEngine",
+    "population": "US adults recruited via Amazon Mechanical Turk",
+    "setting": "online",
+    "statistic": "F(1,2398) = 0.76, p = .383",
+    "reliability": null,
+    "justification": "The QRTEngine allowed for precise timing of stimuli presentation, RT recording and also provided a speed test for individual computers to ensure that timing was accurate and reliable."
+  }
+]

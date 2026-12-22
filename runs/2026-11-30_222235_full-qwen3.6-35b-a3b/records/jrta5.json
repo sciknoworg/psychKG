@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "user experience",
+    "normalized_construct": null,
+    "measured_by": "User Experience Questionnaire (UEQ)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, as usability is a major component influencing cognitive load, we used the User Experience Questionnaire (UEQ) at the trial's conclusion to identify potential issues related to the round's collaboration method."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "image-based N-back task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The primary task was an image-based N-back task adapted to vehicle reidentification ( Figure 2), designed to assess working memory and cognitive load, based on previous research by Walter and Bex (2021)."
+  },
+  {
+    "construct": "reaction times",
+    "normalized_construct": null,
+    "measured_by": "task timer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavioural metrics consisted of reaction times, which served as an indicator of participants' efficiency. Final reaction time and decision-making outcomes were computed based on mouse presses during the choice task."
+  }
+]

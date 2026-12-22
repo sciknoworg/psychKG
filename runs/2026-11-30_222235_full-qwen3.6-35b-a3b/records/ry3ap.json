@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "moral behavior",
+    "normalized_construct": null,
+    "measured_by": "virtual reality moral dilemmas",
+    "population": "healthy adults aged 18-28",
+    "setting": "laboratory computer task",
+    "statistic": "0.95 (SD = 0.14)",
+    "reliability": null,
+    "justification": "In the VR session, participants were presented with the VR versions of the dilemmas on the same computer screen and asked to respond with the same button of the joystick used in the text session. The trial started with a period of silence for 1 minute with fixation cross on the screen and then the virtual scenarios appeared."
+  },
+  {
+    "construct": "emotional arousal",
+    "normalized_construct": null,
+    "measured_by": "skin conductance response",
+    "population": "healthy adults aged 18-28",
+    "setting": "laboratory physiological recording",
+    "statistic": "F(1,33) = 65.15, p < 0.001, pη 2 = 0.67",
+    "reliability": null,
+    "justification": "While participants performed the task, their electrodermal responses were monitored as an index of arousal and somatic state activation (Dawson, Schell, & Filion, 2007). For each participant, prewired Ag/AgCl electrodes were attached to the volar surfaces of the medial phalanges of the middle and index fingers of the non-dominant hand, which left the dominant hand free for the behavioral task."
+  },
+  {
+    "construct": "decision recall",
+    "normalized_construct": null,
+    "measured_by": "recall questionnaire",
+    "population": "healthy adults aged 18-28",
+    "setting": "post-experiment questionnaire",
+    "statistic": "M = 0.77, SD = 0.77",
+    "reliability": null,
+    "justification": "At the end of the experiment, a recall questionnaire asked participants about how much could they remember about their decisions in the previous session. Participants had to qualitatively describe what they could recall, instead of reporting it on a scale."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "computer-recorded reaction time",
+    "population": "healthy adults aged 18-28",
+    "setting": "laboratory computer task",
+    "statistic": "t(31) = 1.547, p = 0.132",
+    "reliability": null,
+    "justification": "In the text session, the reaction time for the utilitarian decision was taken to be the time difference between the appearance of the question on the screen and participant's response, while in the VR session, it was the interval between the time at which the virtual scenarios started and the time at which response was given."
+  }
+]

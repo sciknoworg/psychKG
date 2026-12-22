@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "lifetime creative accomplishment",
+    "normalized_construct": null,
+    "measured_by": "Carson Creative Achievement Questionnaire",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CAQ is a self-report measure designed to assess lifetime creative accomplishments in 10 domains: visual arts, music, creative writing, dance, drama, architecture, humor, science, invention, and culinary."
+  },
+  {
+    "construct": "willingness to persist on difficult tasks",
+    "normalized_construct": null,
+    "measured_by": "Compound Remote Associates Task",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CRAT is a task designed to assess two key facets of creative thinking: being able to generate a range of associations in response to a stimulus (in this case a word), and then to identify a functional solution."
+  },
+  {
+    "construct": "divergent thinking",
+    "normalized_construct": null,
+    "measured_by": "Unusual Uses Task",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The UUT (Guilford, 1967) is a widely used measure of divergent thinking."
+  },
+  {
+    "construct": "self-rated high ambitions",
+    "normalized_construct": null,
+    "measured_by": "Willingly Approached Set of Statistically Unlikely Pursuits",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "alpha = .83",
+    "justification": "The WASSUP subscales were designed to assess extremely high life ambitions. Participants indicate how likely they are to set specific highly ambitious life goals (e.g., \"you will have 20 million dollars or more\")."
+  },
+  {
+    "construct": "willingness to exert physical effort for reward",
+    "normalized_construct": null,
+    "measured_by": "Effort Discounting Task",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a modification of an effort discounting task developed and validated by Hartmann et al., 2015. The task was programmed in Python, with keyboard control, and a Biopac hand dynamometer TSD121c device with a DA100C transducer synchronized with the task delivery computer through the parallel port using a MP160WSW data acquisition module."
+  },
+  {
+    "construct": "mania severity",
+    "normalized_construct": null,
+    "measured_by": "Young Mania Rating Scale",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "clinician-administered interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The YMRS is one of the most frequently used rating scales for assessing the severity of manic symptoms. Each of the 11 items covers the severity of a core symptom of mania."
+  },
+  {
+    "construct": "depressive symptom severity",
+    "normalized_construct": null,
+    "measured_by": "Quick Inventory of Depressive Symptomatology",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The QIDS-16-SR is a 16-item self-report measure of depressive symptoms. This measure has been validated in both clinical and community samples and has strong convergent validity with well-validated clinician-administered measures of depression."
+  },
+  {
+    "construct": "self-rated manic symptoms",
+    "normalized_construct": null,
+    "measured_by": "Altman Mania Scale",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Altman Mania Scale is a 5-item self-report measure of current mania symptoms that includes ratings of mood, confidence, sleep, activity, and talkativeness."
+  },
+  {
+    "construct": "executive function",
+    "normalized_construct": null,
+    "measured_by": "Reverse Digit Span",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RDS subscale of the Wechsler Adult Intelligence Scale is one of the most sensitive measures of executive function and neurocognitive impairment in BD"
+  },
+  {
+    "construct": "socioeconomic status",
+    "normalized_construct": null,
+    "measured_by": "MacArthur SES scale",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MacArthur SES scale is a single-item rating of where the participant places themselves in comparison with others in their community, on a ladder scale of 1 to 10"
+  },
+  {
+    "construct": "in-the-moment affect",
+    "normalized_construct": null,
+    "measured_by": "Affect Valuation Inventory",
+    "population": "adults with bipolar disorder or no diagnosis",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The AVI is a self-report measure of in-the-moment affect. Participants are asked to indicate how they feel 'right now' on a 5-point scale ranging from 1 (not at all) to 5 (an extreme amount) across 9 different emotional states."
+  }
+]

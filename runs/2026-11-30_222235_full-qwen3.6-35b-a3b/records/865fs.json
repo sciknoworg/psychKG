@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point scale",
+    "population": "78 subjects from the Georgia Institute of Technology community",
+    "setting": "laboratory task",
+    "statistic": "confidence increased by 0.49 from low to high stimulus reliability (t(54) = 11.21, p = 1.04 X 10 -15 )",
+    "reliability": null,
+    "justification": "Subjects then rated their confidence on a 4-point scale (1 = low confidence, 4 = high confidence)."
+  },
+  {
+    "construct": "task sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Gabor orientation discrimination task",
+    "population": "78 subjects from the Georgia Institute of Technology community",
+    "setting": "laboratory task",
+    "statistic": "d' increased by 0.65 from low to high stimulus reliability (t(54) = 10.68, p = 6.33 X 10 -15 )",
+    "reliability": null,
+    "justification": "We first computed subjects' task sensitivity (d') and confidence on each experimental condition."
+  },
+  {
+    "construct": "task sensitivity",
+    "normalized_construct": null,
+    "measured_by": "dot motion direction discrimination task",
+    "population": "78 subjects from the Georgia Institute of Technology community",
+    "setting": "laboratory task",
+    "statistic": "d' increased by 0.63 from low to high stimulus reliability (t(16) = 4.18, p = 7.15 X 10 -4 )",
+    "reliability": null,
+    "justification": "Instead of a Gabor orientation discrimination task, we performed a dot motion direction discrimination task in Experiment 2."
+  }
+]

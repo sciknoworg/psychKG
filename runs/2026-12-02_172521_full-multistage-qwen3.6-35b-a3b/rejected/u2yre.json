@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.0
+    },
+    "record": {
+      "construct": "socioeconomic status",
+      "normalized_construct": null,
+      "measured_by": "parent questionnaire",
+      "population": "7,016 students in 151 primary schools in Luxembourg",
+      "setting": "questionnaire",
+      "statistic": null,
+      "reliability": null,
+      "justification": "All parents with a child in Grade 1 were asked to complete a questionnaire on their child's sociodemographic and sociocultural background. Parents identified their occupation from a list of categories that were based on the ISCO (International Standard Classification of Occupations) classification. To approximate the parents' SES, an average value of all occupational categories was computed on the basis of the validated ISEI (International Socio-Economic Index of occupational status, see [71]) scale."
+    }
+  }
+]

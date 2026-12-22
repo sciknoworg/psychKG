@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "likelihood of coming to mind",
+    "normalized_construct": null,
+    "measured_by": "instance generation task",
+    "population": "MTurk participants (N = 123)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants recruited from MTurk (N = 123, M age = 38.0, SD age = 10.0, 62 females, 3 non-binary) were presented sequentially with each of 10 categories (zoo animals, holidays, jobs, kitchen appliances, chain restaurants, sports, vegetables, types of furniture, types of clothing, and breakfast foods) and asked to list 10 items in that category as they came to mind."
+  },
+  {
+    "construct": "feature predictiveness",
+    "normalized_construct": null,
+    "measured_by": "feature rating task",
+    "population": "MTurk participants (N = 291)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To determine the location of each category member in its category's feature space, we recruited additional participants from MTurk (N = 291, M age = 40.5, SD age = 12.1, 132 females, 2 non-binary) to judge how well each feature in a category's feature space described each category member."
+  },
+  {
+    "construct": "feature relevance",
+    "normalized_construct": null,
+    "measured_by": "ease of response task",
+    "population": "MTurk participants (N = 241)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We take the ease of response to a feature to track the extent to which that feature is relevant to participants' encodings of category members, and so, from this point on, we will refer to the normalized ease of response to a feature simply as \"feature relevance.\""
+  },
+  {
+    "construct": "typicality",
+    "normalized_construct": null,
+    "measured_by": "typicality and goodness judgments",
+    "population": "Prolific participants (N = 337)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In accordance with past work, we asked about typicality in two ways: the extent to which category members are typical of the category (Hampton & Gardiner, 1983;Janczura & Nelson, 1999;Rosch et al., 1976), and the extent to which category members are good members of the category (Mervis et al., 1976)."
+  },
+  {
+    "construct": "goodness of category members",
+    "normalized_construct": null,
+    "measured_by": "typicality and goodness judgments",
+    "population": "Prolific participants (N = 337)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In accordance with past work, we asked about typicality in two ways: the extent to which category members are typical of the category (Hampton & Gardiner, 1983;Janczura & Nelson, 1999;Rosch et al., 1976), and the extent to which category members are good members of the category (Mervis et al., 1976)."
+  },
+  {
+    "construct": "intrusions",
+    "normalized_construct": null,
+    "measured_by": "intrusion task",
+    "population": "Prolific participants (N = 570)",
+    "setting": null,
+    "statistic": "p < .001, z = −5.140, OR = 0.168, 95% CI [.085, .332]",
+    "reliability": null,
+    "justification": "Any consideration that a participant rated as being below the midpoint on this scale (i.e. closer to \"not small\" than \"very small\") was categorized as an intrusion."
+  },
+  {
+    "construct": "consideration set",
+    "normalized_construct": null,
+    "measured_by": "decision making task",
+    "population": "Prolific participants (N = 100)",
+    "setting": null,
+    "statistic": "r = 0.95, p < 0.001",
+    "reliability": null,
+    "justification": "After answering, participants where then asked to list all the zoo animals they considered before making their decision, including the one they gave as their response, providing us with the \"consideration set\" employed in their decision making (Morris et al., 2021)."
+  },
+  {
+    "construct": "selected options",
+    "normalized_construct": null,
+    "measured_by": "decision making task",
+    "population": "Prolific participants (N = 100)",
+    "setting": null,
+    "statistic": "r = 0.14, p = 0.48",
+    "reliability": null,
+    "justification": "All participants were asked to answer the following question: Imagine you are taking a group of children to the zoo. However, the zoo is closing early and you only have time to see one animal. Which zoo animal do you take the children to see, given that you know they might be scared of the larger animals?"
+  }
+]

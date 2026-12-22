@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Thinking Styles Questionnaire",
+    "population": "MTurk participants",
+    "setting": null,
+    "statistic": "r(94) = −0.22, p < 0.05",
+    "reliability": null,
+    "justification": "At the end of the experiment, participants responded to the Comprehensive Thinking Styles Questionnaire (CTSQ) (Newton et al., 2023) and Cognitive Reflection Test (CRT) (Thomson & Oppenheimer, 2016;Frederick, 2005)."
+  },
+  {
+    "construct": "preference for effortful thought",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Thinking Styles Questionnaire",
+    "population": "MTurk participants",
+    "setting": null,
+    "statistic": "r(94) = −0.27, p < 0.01",
+    "reliability": null,
+    "justification": "At the end of the experiment, participants responded to the Comprehensive Thinking Styles Questionnaire (CTSQ) (Newton et al., 2023) and Cognitive Reflection Test (CRT) (Thomson & Oppenheimer, 2016;Frederick, 2005)."
+  },
+  {
+    "construct": "preference for intuitive thought",
+    "normalized_construct": null,
+    "measured_by": "Comprehensive Thinking Styles Questionnaire",
+    "population": "MTurk participants",
+    "setting": null,
+    "statistic": "r(94) = 0.21, p < 0.01",
+    "reliability": null,
+    "justification": "At the end of the experiment, participants responded to the Comprehensive Thinking Styles Questionnaire (CTSQ) (Newton et al., 2023) and Cognitive Reflection Test (CRT) (Thomson & Oppenheimer, 2016;Frederick, 2005)."
+  }
+]

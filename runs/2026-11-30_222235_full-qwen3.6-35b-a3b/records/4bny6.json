@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "absolute values and relative preferences",
+    "normalized_construct": null,
+    "measured_by": "testing trials",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed the degree to which subjects formed absolute values and relative preferences by asking them to choose between images they learned about in separate sessions."
+  },
+  {
+    "construct": "generalization performance",
+    "normalized_construct": null,
+    "measured_by": "novel-pair testing trials",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": "83% of novel-pair trials (SEM ±2%; chance performance = 50%)",
+    "reliability": null,
+    "justification": "To test generalization, we had subjects choose between images that had not been previously pitted against each other ('novel-pair' testing trials)."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "reward learning task",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": "87% (SEM ±1%)",
+    "reliability": null,
+    "justification": "A choice was considered accurate if the subject selected the image with the higher reward probability. Subjects performed significantly above chance (50%) in all trial types and conditions (t(51.8) p<.0001)."
+  },
+  {
+    "construct": "rank bias",
+    "normalized_construct": null,
+    "measured_by": "choice between differently ranked but similarly rewarded images",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": "Meanlow=63% SEM ±6%, p=006",
+    "reliability": null,
+    "justification": "Finally, we tested for a ranking bias by examining subjects' choice between differently ranked but similarly rewarded images (defined as less than a 10% difference in percent rewarded outcomes)."
+  }
+]

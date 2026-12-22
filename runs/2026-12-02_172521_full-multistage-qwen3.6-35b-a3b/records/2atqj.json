@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "numerosity discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data were collected from 19 college-aged participants and 19 older participants who performed both a standard RT task, in which they responded as soon as they had sufficient evidence, and a response-signal task, in which they responded to a random external deadline."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "numerosity discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On half the trials participants were instructed to respond rapidly and on the other half they were told to respond accurately and they were given feedback to encourage them to perform as instructed."
+  },
+  {
+    "construct": "choice probabilities",
+    "normalized_construct": null,
+    "measured_by": "numerosity discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants in Ratcliff's (2008) study were asked to decide whether the number of randomly-placed dots in a 10 × 10 grid was greater or less than 50."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "spatial cuing task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants in the Smith et al. (2004) study performed an attentional cuing task in which low-contrast Gabor patches were presented for 60 ms at either a cued location, which was indicated by a 60 ms, flashed peripheral cue 140 ms before the stimulus, or at one of two uncued locations."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "spatial cuing task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were encouraged to be as accurate as possible but not to deliberate for too long and were given auditory accuracy feedback on each trial."
+  },
+  {
+    "construct": "choice probabilities",
+    "normalized_construct": null,
+    "measured_by": "spatial cuing task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On each trial, participants decided whether the orientation of the patch was vertical or horizontal."
+  }
+]

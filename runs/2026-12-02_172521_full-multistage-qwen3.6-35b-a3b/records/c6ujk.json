@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "pupil-linked arousal",
+    "normalized_construct": null,
+    "measured_by": "pupillometry",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The activity of brainstem arousal systems can be tracked non-invasively by measuring nonluminance-mediated changes in pupil size (De Gee et al., 2017;Joshi et al., 2016;McGinley et al., 2015;Reimer et al., 2016)."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "pupillometry",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Several studies show that pupil responses to outcomes encode prediction errors and surprise governing learning in uncertain and changeable environments (De Berker et al., 2016;Nassar et al., 2012;O'Reilly et al., 2013;Preuschoff, 2011;Van Slooten et al., 2018)."
+  },
+  {
+    "construct": "reward prediction error",
+    "normalized_construct": null,
+    "measured_by": "pupillometry",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pupil responses to outcomes scaled with prediction errors and were down-weighted under higher uncertainty."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "uncertainty-augmented Gabor-Bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The learning rate (LR) is then computed as the extent to which participants updated their belief about the reward probability for that trial's prediction error."
+  },
+  {
+    "construct": "belief updating",
+    "normalized_construct": null,
+    "measured_by": "slider",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The reported reward probability reflected the participants' updated belief after receiving the reward feedback. This allowed us to measure learning from trial to trial ( Fig. 2a)."
+  },
+  {
+    "construct": "belief state",
+    "normalized_construct": null,
+    "measured_by": "uncertainty-augmented Gabor-Bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To approximate belief states contingent on the contrast-difference level, wherein lower difference resulted in higher state uncertainty."
+  },
+  {
+    "construct": "perceptual uncertainty",
+    "normalized_construct": null,
+    "measured_by": "uncertainty-augmented Gabor-Bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We induced uncertainty over the perceptual features of the Gabor patches by manipulating contrast-difference levels on a trial-by-trial basis."
+  }
+]

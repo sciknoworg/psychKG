@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "depression severity",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-II",
+    "population": "participants in a randomised controlled trial",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Individuals identified as severely depressed at pre-treatment (with Beck Depression Inventory-II scores of greater than 24) experienced greater gains in the individualised treatment group at post-treatment and six months later compared to the standardised one and compared to the control group."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory (BDI)",
+    "population": "adult outpatients",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Patients in the Persons et al. (1999) study met the following criteria: Initial Beck Depression Inventory (BDI) score of 14 or greater, the clinical record had a written case formulation, and a minimum of three BDI scores were available."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Burns Anxiety Inventory",
+    "population": "adult outpatients",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Patients in the Persons et al. (2006) study met the following criteria: At least four sessions of symptom data on the BDI or the Burns Anxiety Inventory were available, and the patient was aged 19 -75 years."
+  },
+  {
+    "construct": "symptoms and problems",
+    "normalized_construct": null,
+    "measured_by": "Brief Problem Checklist",
+    "population": "youths aged seven to 13",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On both the Brief Symptom Checklist and Top Problems Assessment, youths who received modular treatment had statistically significantly steeper change trajectories between baseline and post-treatment than those who received standardised treatment and those who received usual care (Weisz et al., 2012)."
+  },
+  {
+    "construct": "symptoms and problems",
+    "normalized_construct": null,
+    "measured_by": "Top Problems Assessment",
+    "population": "youths aged seven to 13",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On both the Brief Symptom Checklist and Top Problems Assessment, youths who received modular treatment had statistically significantly steeper change trajectories between baseline and post-treatment than those who received standardised treatment and those who received usual care (Weisz et al., 2012)."
+  },
+  {
+    "construct": "child behavior",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist (CBCL)",
+    "population": "youths aged seven to 13",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the two other symptoms measures, Child Behavior Checklist (CBCL), and Youth Self Report (YSR), an examination of the trajectory of change over the entire study period, including the two-year follow-up, showed that modular care was superior to usual care but not to standardised treatment (Chorpita et al., 2013)."
+  },
+  {
+    "construct": "youth self-reported symptoms",
+    "normalized_construct": null,
+    "measured_by": "Youth Self Report (YSR)",
+    "population": "youths aged seven to 13",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the two other symptoms measures, Child Behavior Checklist (CBCL), and Youth Self Report (YSR), an examination of the trajectory of change over the entire study period, including the two-year follow-up, showed that modular care was superior to usual care but not to standardised treatment (Chorpita et al., 2013)."
+  },
+  {
+    "construct": "treatment efficacy",
+    "normalized_construct": null,
+    "measured_by": "Mood and Anxiety Symptom Questionnaire",
+    "population": "heterogeneous sample of anxiety disorder patients",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They found that the treatments did not differ in efficacy (as measured by pre-post treatment changes on the Mood and Anxiety Symptom Questionnaire)."
+  },
+  {
+    "construct": "therapy process",
+    "normalized_construct": null,
+    "measured_by": "Session Assignment and Feedback Scale (SAFF)",
+    "population": null,
+    "setting": "paper and pencil scale",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess process, we have developed a paper and pencil scale, the Session Assignment and Feedback Scale (SAFF; Persons et al., in press) to track the patient's homework assignments and assess all of these aspects of process at every therapy session (available at no charge at www.cbtscience.com)."
+  }
+]

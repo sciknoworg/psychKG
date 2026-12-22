@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Belief in a just world",
+    "normalized_construct": null,
+    "measured_by": "Belief in a Just World items",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "⍺ = .88",
+    "justification": "Six items measured a belief in a just world (Dalbert, 1999). A representative item is \"I think basically the world is a just place\" (1 = Strongly disagree to 7 = Strongly agree; ⍺ = .88)."
+  },
+  {
+    "construct": "Political ideology",
+    "normalized_construct": null,
+    "measured_by": "Political ideology items",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "⍺ = .95",
+    "justification": "Three items measured political ideology: \"Where on the following scale of political orientation would you place yourself?\", \"In terms of social and cultural issues, how liberal or conservative are you?\" and \"In terms of economic issues, how liberal or conservative are you?\" (1 = Extremely liberal to 7 = Extremely conservative; ⍺ = .95)."
+  },
+  {
+    "construct": "Structural attributions for poverty",
+    "normalized_construct": null,
+    "measured_by": "Attributions of Poverty Questionnaire",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "⍺ = .81",
+    "justification": "Six items from the Attributions of Poverty Questionnaire (Bullock et al., 2003) measured structural attributions of poverty. The items involved rating the importance of different factors in contributing to poverty (1 = Not at all important to 7 = Very important; ⍺ = .81)."
+  },
+  {
+    "construct": "System-level blame",
+    "normalized_construct": null,
+    "measured_by": "System-level blame items",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "⍺ = .65",
+    "justification": "As in our pilot studies, we used five items to measure systemlevel blame. A representative item is, \"To what extent do you think the nature of the game is to blame for the unfair distribution of money in the game?\" (1 = Not at all, 7 = Extremely; ⍺ = .65)."
+  },
+  {
+    "construct": "Structural attributions for unfairness in the game",
+    "normalized_construct": null,
+    "measured_by": "Structural attributions for unfairness in the game items",
+    "population": "Prolific participants",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "⍺ = .71",
+    "justification": "We created three items to assess structural attributions for unfairness in the game (adapted from the structural attributions for poverty scale; Bullock et al., 2003). The items involved rating the importance of different factors in contributing to the unfairness in the game, including \"The design of the game itself\", \"The rules of the game,\" and \"The incentives in the game\" (1 = Not at all important to 7 = Very important; ⍺ = .71)."
+  }
+]

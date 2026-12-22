@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "latitude of acceptance",
+    "normalized_construct": null,
+    "measured_by": "sliders",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were instructed to use two sliders to indicate the mark the boundaries of their latitudes of acceptance ( Figure 1)."
+  },
+  {
+    "construct": "decontextualized latitude",
+    "normalized_construct": null,
+    "measured_by": "scalar decontextualized method",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Study 2 assessed latitudes using both the scalar \"decontextualized\" method and a newly developed item-by-item \"contextualized\" method, and Study 3 utilized the item-by-item method."
+  },
+  {
+    "construct": "contextualized latitude",
+    "normalized_construct": null,
+    "measured_by": "item-by-item contextualized method",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Study 2 assessed latitudes using both the scalar \"decontextualized\" method and a newly developed item-by-item \"contextualized\" method, and Study 3 utilized the item-by-item method."
+  },
+  {
+    "construct": "cognitive latitude",
+    "normalized_construct": null,
+    "measured_by": "sliders",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the cognitive latitude assessment, participants used two sliders to mark the \"boundaries\" of the range of opinions that they thought were reasonable for each issue."
+  },
+  {
+    "construct": "affective latitude",
+    "normalized_construct": null,
+    "measured_by": "sliders",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They used sliders to mark the boundaries of the range of opinions that did not bother them or make them angry."
+  },
+  {
+    "construct": "cognitive latitude",
+    "normalized_construct": null,
+    "measured_by": "item-by-item contextualized method",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each trial, participants made both a cognitive and affective judgment: they indicated whether or not they thought the person's opinion was reasonable (yes/no) and whether the opinion was inside or outside of their latitude of acceptance (\"inside=does not bother me or make me angry\" or \"outside=bothers me or makes me angry).\""
+  },
+  {
+    "construct": "affective latitude",
+    "normalized_construct": null,
+    "measured_by": "item-by-item contextualized method",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each trial, participants made both a cognitive and affective judgment: they indicated whether or not they thought the person's opinion was reasonable (yes/no) and whether the opinion was inside or outside of their latitude of acceptance (\"inside=does not bother me or make me angry\" or \"outside=bothers me or makes me angry).\""
+  },
+  {
+    "construct": "partner selection",
+    "normalized_construct": null,
+    "measured_by": "hypothetical partner selection scenario",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to measure a social outcome of latitudes, Studies 1 and 3 presented participants with a hypothetical scenario. Participants were asked to think about choosing a partner for a \"difficult math task\" based on information that they learned about one political opinion that each partner held and each partner's math ability."
+  },
+  {
+    "construct": "issue importance",
+    "normalized_construct": null,
+    "measured_by": "sliding scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They also indicated how much they cared about each issue on a sliding scale from 0 (not at all) to 100 (very much)."
+  },
+  {
+    "construct": "math ability",
+    "normalized_construct": null,
+    "measured_by": "sliding scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior to learning about the two potential partners, participants indicated their own math ability on a sliding scale from 0 (extremely bad) to 100 (extremely good)."
+  }
+]

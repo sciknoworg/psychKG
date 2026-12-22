@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.5
+    },
+    "record": {
+      "construct": "health decision-making accuracy",
+      "normalized_construct": null,
+      "measured_by": "Health decision-making problems",
+      "population": "U.S. adults",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Health Decision-Making. Immediately after the intervention, participants completed three health decision-making problems (see Table 3). The first problem assessed whether participants considered the flu or COVID-19 to be more fatal based on the numbers presented in the problem. Decision accuracy was assessed for each problem with a forced choice question (e.g., Which disease is more fatal?). Health decision-making accuracy was scored as correct or incorrect, separately for each decision-making question."
+    }
+  }
+]

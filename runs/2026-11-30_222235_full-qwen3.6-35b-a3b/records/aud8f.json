@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "Cultural orientation",
+    "normalized_construct": null,
+    "measured_by": "Individualism and Collectivism Scale",
+    "population": "diverse cultural samples spanning five continents (N=3,517)",
+    "setting": "online questionnaire, paper & pencil, or interview",
+    "statistic": null,
+    "reliability": "The resulting instrument showed good reliability across Studies 1-3 (individualism: αoverall = .74, .64 ≤ αsite-specific < .82; collectivism: αoverall = .81, .70 ≤ αsite-specific < .85), except for collectivism score among Shipibo participants (α = .44).",
+    "justification": "Cultural orientation was assessed using the Individualism and Collectivism Scale (30) (e.g., 'I determine my own destiny' for individualism; 'In general, I accept the decisions made by my group' for collectivism)."
+  },
+  {
+    "construct": "Need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition Scale",
+    "population": "diverse cultural samples spanning five continents (N=3,517)",
+    "setting": "online questionnaire, paper & pencil, or interview",
+    "statistic": null,
+    "reliability": "The reliability of need for cognition scale was high overall (α = .84) and acceptable across most sites, .63 ≤ αsite-specific ≤ .95, apart from the Zulu participants in South Africa (α = .39), Tamil/Meitei in India (α = .54) and Shiwiar participants (α < .10)-each of these three samples showed a high degree of response bias.",
+    "justification": "Need for cognition, or the tendency to engage in and enjoy thinking, was measured with the Need for Cognition Scale (31) (e.g., 'I would rather do something that requires little thought than something is sure to challenge my thinking abilities')."
+  },
+  {
+    "construct": "Reflective and meta-cognitive styles and problem-solution focus",
+    "normalized_construct": null,
+    "measured_by": "Situated Wise Reasoning Scale",
+    "population": "diverse cultural samples spanning five continents (N=3,517)",
+    "setting": "online questionnaire, paper & pencil, or interview",
+    "statistic": null,
+    "reliability": "Finally, the measure of reflective, meta-cognitive, and problem-solution tendencies showed good reliability (outsider view: αoverall = .78, .67 ≤ αsite-specific < .84; meta-cognition: αoverall = .80, .69 ≤ αsite-specific < .86; conflict-solution: αoverall = .82, .64 ≤ αsite-specific < .88), with the exception of modest reliability for sites discussed above and those from South Africa for outsider view (.40 ≤ α < .54), poor reliability among the Shiwiar for meta-cognition (α = .36), and Shiwiar and Shipibo for conflict-solution (.25 ≤ α < .59).",
+    "justification": "Reflective and meta-cognitive styles and problem-solution focus were evaluated using the Situated Wise Reasoning Scale (32), assessing tendencies to reflect on events from an outsider's perspective, recognize diverse viewpoints, and consider various solutions to problems (e.g., 'Tried to see the conflict from the point of view of an uninvolved person'' for reflective style; 'I looked for alternative explanations before forming my opinion' for meta-cognition; 'I looked for different solutions for this situation' for problem-solution focus)."
+  },
+  {
+    "construct": "Decision-making preferences",
+    "normalized_construct": null,
+    "measured_by": "Vignette-based forced-choice task",
+    "population": "diverse cultural samples spanning five continents (N=3,517)",
+    "setting": "online questionnaire, paper & pencil, or interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked participants to choose between four decision strategies after reading a scenario: i) Internal-Intuition, where one attends to gut feelings, personal experiences, and emotions; ii) Internal-Deliberation, involving reasoning and solitary reflection; iii) External-Friend's advice, where one spends time getting the opinions and advice of friends about the situation; and iv) External-Wisdom of Crowds, where one relies on majority advice from either an online community or anonymous public board contributors (see supplementary methods for verbatim text)."
+  },
+  {
+    "construct": "Anticipated subjective utility",
+    "normalized_construct": null,
+    "measured_by": "5-point rating scale",
+    "population": "diverse cultural samples spanning five continents (N=3,517)",
+    "setting": "online questionnaire, paper & pencil, or interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To ensure the pancultural preference for internal strategies was not a methodological artifact of forced-choice responses, we also examined to what extent participants expected each strategy would made them feel good on a 5-point scale (see further evidence from rating-scale responses in the Supplementary Study 4; Fig. S6)."
+  }
+]

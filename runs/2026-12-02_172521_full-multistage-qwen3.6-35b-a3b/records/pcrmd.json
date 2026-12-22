@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "treatment decisions",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale",
+    "population": "US Americans",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked on a 6-point Likert scale whether they think the character should be treated or not treated under these circumstances, and asked to explain this answer."
+  },
+  {
+    "construct": "true self",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale",
+    "population": "US Americans",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, they were asked whether they thought the character in the T2 vignette was still their \"true self\" on a 6-point Likert scale."
+  },
+  {
+    "construct": "Inclusion of the Other in the Self",
+    "normalized_construct": null,
+    "measured_by": "Inclusion of the Other in the Self scale",
+    "population": "US Americans",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked how strongly and deeply-held they thought the T2 preference was, and to complete the Inclusion of the Other in the Self scale (Aron, et al. 1992) with the T2 character."
+  },
+  {
+    "construct": "utilitarianism",
+    "normalized_construct": null,
+    "measured_by": "Oxford Utilitarianism Scale",
+    "population": "US Americans",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants were given an attention check adapted from Shen et al. (2017), asked to complete the 9-question Oxford Utilitarianism Scale battery (Kahane, et al. 2017), and demographic questions."
+  }
+]

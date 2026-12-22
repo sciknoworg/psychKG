@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Screen for Child Anxiety and Related Emotional Disorders (SCARED)",
+    "population": "early adolescents (ages 9-13)",
+    "setting": "self-report",
+    "statistic": "MAnx=19.27, SDAnx=11.48",
+    "reliability": null,
+    "justification": "Participants were recruited to capture the full spectrum of anxiety symptom severity as measured by the Screen for Child Anxiety and Related Emotional Disorders (SCARED) (46)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Anxiety and Related Disorders Interview Schedule-IV (ADIS-IV)",
+    "population": "early adolescents (ages 9-13)",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the Anxiety and Related Disorders Interview Schedule-IV (ADIS-IV) (47) with a clinician trained to criterion."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Driving Game",
+    "population": "early adolescents (ages 9-13)",
+    "setting": "fMRI task",
+    "statistic": "average of 13.54 risky choices",
+    "reliability": null,
+    "justification": "Here, we measured anxiety, risk-taking, and response inhibition in 137 adolescents (9-13y/o) as they played the Driving Game, a decision-making task, during functional magnetic resonance imaging (fMRI)."
+  },
+  {
+    "construct": "response inhibition",
+    "normalized_construct": null,
+    "measured_by": "Driving Game",
+    "population": "early adolescents (ages 9-13)",
+    "setting": "fMRI task",
+    "statistic": "average of 30.40 successful inhibitions",
+    "reliability": null,
+    "justification": "Here, we measured anxiety, risk-taking, and response inhibition in 137 adolescents (9-13y/o) as they played the Driving Game, a decision-making task, during functional magnetic resonance imaging (fMRI)."
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model captures choices and RTs at various stages of learning, and in learning environments with varying complexity."
+  },
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model captures choices and RTs at various stages of learning, and in learning environments with varying complexity."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM model captures the parallel recruitment of working memory (WM) and reinforcement learning (RL) by training two simultaneous learning modules ( Figure 2A)."
+  },
+  {
+    "construct": "reinforcement learning",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM model captures the parallel recruitment of working memory (WM) and reinforcement learning (RL) by training two simultaneous learning modules ( Figure 2A)."
+  },
+  {
+    "construct": "learning",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The model captures choices and RTs at various stages of learning, and in learning environments with varying complexity."
+  },
+  {
+    "construct": "decision time",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we posit a key latent variable that modulates decision time: a prior uncertainty over actions, where the speed of action selection is influenced by an internal estimate of action uncertainty averaged over all states."
+  },
+  {
+    "construct": "prior uncertainty over actions",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we posit a key latent variable that modulates decision time: a prior uncertainty over actions, where the speed of action selection is influenced by an internal estimate of action uncertainty averaged over all states."
+  },
+  {
+    "construct": "repetition effects",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Repetition RT effects of this nature have been widely documented (Bertelson, 1965;Campbell & Proctor, 1993;Hale, 1969;Proctor & Schneider, 2018). In this analysis, we examined subjects' RTs when they responded to the same stimulus two trials in a row. Consistent with our predictions, the model replicated the effect of repetition on RT ( Figure 8B)."
+  },
+  {
+    "construct": "delay effects",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similarly, delay (i.e., the number of trials since the current stimulus was last responded to) also has a negative effect on performance ( Figure 1C), and subjects' performance at different delays interacts with set size, where longer delays at higher set sizes leads to relatively weaker performance."
+  },
+  {
+    "construct": "stimulus-response mappings",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Critically, each block is associated with a particular set size, which represents the number of distinct stimulus-response pairs to be learned during that block. Moreover, to discourage subjects from trying to infer correct actions for unseen stimuli (e.g., via process-of-elimination), different stimulus-response \"mappings\" are used within set sizes."
+  },
+  {
+    "construct": "feedback reliability",
+    "normalized_construct": null,
+    "measured_by": "probabilistic instrumental learning task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a new experiment ( Figure 9A) we modified our deterministic instrumental learning task by adding two reliability conditions: In the High-prob condition, the \"correct\" response to a stimulus was rewarded on 92% of trials, and an incorrect response was rewarded on 8% of trials. In the Low-Prob conditions, the correct response was rewarded on 77% of trials, and an incorrect response was rewarded on 23% of trials."
+  },
+  {
+    "construct": "stochastic reward schedules",
+    "normalized_construct": null,
+    "measured_by": "probabilistic instrumental learning task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the other hand, RL tasks typically involve stochastic reward schedules (Pedersen et al., 2017)."
+  },
+  {
+    "construct": "deliberation",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Various models of decision-making have focused on perceptual evidence, past experience, and task complexity as important factors determining the degree of deliberation needed for a decision."
+  },
+  {
+    "construct": "task complexity",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Various models of decision-making have focused on perceptual evidence, past experience, and task complexity as important factors determining the degree of deliberation needed for a decision."
+  },
+  {
+    "construct": "internal representations of action values",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This straightforward process model provides a parsimonious account of decision dynamics during instrumental learning and makes unique predictions about internal representations of action values."
+  },
+  {
+    "construct": "action values",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The learning of stimulus-action values is modeled using a variant of a standard RL model (Sutton & Barto, 1998)."
+  },
+  {
+    "construct": "action uncertainty",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, we hypothesized that drift rates should vary as a function of two quantities: First, individual accumulation rates should be affected by the estimated weight of each action i given the current state ( & ), as reflected in the model above. Second, we intuited that prior uncertainty over actions (i.e., over their average weights over all stimuli within a block) would also influence decision time."
+  },
+  {
+    "construct": "nondecision time",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The parameter * determines the \"nondecision time\", commonly interpreted as time taken for visual processing of the stimulus and motor execution (not shown)."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In evidence accumulation models, such as Ratcliff's drift diffusion model (DDM; Ratcliff, 1978) or Brown and Heathcote's Linear Ballistic Accumulator (LBA;Brown & Heathcote, 2008), RT is determined by the accumulation of evidence for different choices, where accumulators move towards a decision boundary."
+  },
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This parameter is determined by two free parameters, the working memory capacity (i.e., resource limit) C, and the initial WM weighting ,"
+  },
+  {
+    "construct": "softmax sensitivity",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Inverse temperature was fixed at 50 for all fits and simulations, consistent with previous studies (A. G. E. Collins & Frank, 2018)."
+  },
+  {
+    "construct": "reward prediction error",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "where is the learning rate, is the reward prediction error, and r is the (binary) reward received."
+  },
+  {
+    "construct": "perseveration",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "human subjects",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perseveration occurs for both the RL and WM modules; in the latter case, the fixed learning rate of 1 is scaled by ."
+  }
+]

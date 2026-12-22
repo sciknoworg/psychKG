@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "metacognition task",
+    "population": "N = 477 proficient English speaking participants",
+    "setting": "online research platform Gorilla",
+    "statistic": "M = 0.693, SEM = 0.016",
+    "reliability": null,
+    "justification": "Specifically, we measured metacognition using a psychophysical task on which participants make repeated perceptual judgements and rated their confidence in being correct."
+  },
+  {
+    "construct": "mentalizing ability",
+    "normalized_construct": null,
+    "measured_by": "Frith-Happé Triangle Task",
+    "population": "N = 477 proficient English speaking participants",
+    "setting": "online",
+    "statistic": "Spearman's r = 0.37, P = 2.73e-16",
+    "reliability": null,
+    "justification": "We used a validated online version of the Frith-Happé Triangle Task (Abell et al., 2000;Livingston et al., in press)."
+  },
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "Autism Quotient-10 (AQ-10)",
+    "population": "N = 477 proficient English speaking participants",
+    "setting": "online questionnaire",
+    "statistic": "linear regression model:  10 = 0.006, SE = 0.004, t476 = 1.33, P = 0.19",
+    "reliability": null,
+    "justification": "After the two computer tasks, which were presented in counterbalanced order, the following questionnaires were administered: (1) the Autism Quotient-10 (AQ-10) a brief assessment of autistic traits (a higher score indicates more autistic traits; Allison et al., 2012);"
+  },
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "RAADS-14",
+    "population": "N = 477 proficient English speaking participants",
+    "setting": "online questionnaire",
+    "statistic": "linear regression model:  −14 = -0.002, SE = 0.0009, t476 = -2.21, P = 0.03",
+    "reliability": null,
+    "justification": "(2) the RAADS-14, a screening tool for autistic traits in adult populations which asks whether each trait was present either in childhood, currently, both or neither (with a higher score indicating more autistic traits; Eriksson et al., 2013);"
+  },
+  {
+    "construct": "cognitive insight",
+    "normalized_construct": null,
+    "measured_by": "Beck Cognitive Insight Scale (BCIS)",
+    "population": "N = 477 proficient English speaking participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "3the Beck Cognitive Insight Scale (BCIS) an assessment of people's ability to distinguish between objective reality and subjective experience (Beck et al., 2004);"
+  },
+  {
+    "construct": "fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource (ICAR)",
+    "population": "N = 477 proficient English speaking participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "the International Cognitive Ability Resource (ICAR) a brief assessment of fluid intelligence (Condon & Revelle, 2016)."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceived justification quality",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "501 participants representative of the United States population",
+    "setting": "online survey",
+    "statistic": "MGPT = 4.86, SDGPT = 1.72; MPEOPLE = 4.76, SDPEOPLE = 1.74; b = .10, SE = .07, t(1463) = 1.32, p = .19, β = .02, 95% CIs[-.01, .06]",
+    "reliability": null,
+    "justification": "Participants rated the quality of each of the four justifications on scales from \"1: Strongly disagree\" to \"7: Strongly agree\". They rated the morality of the justification (\"This explanation is morally correct\"), the correctness of the justification (\"I agree with this explanation\"), the trustworthiness of the justification (\"I trust the person who wrote this explanation\"), the nuance of the justification (\"This explanation takes the nuances of the situation into account\"), and the thoughtfulness of the justification (\"This explanation is thoughtful\")."
+  },
+  {
+    "construct": "perceived advice quality",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "900 participants representative of the United States population",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated the advice on scales from \"1: Strongly disagree\" to \"7: Strongly agree\". They rated the morality of the advice (\"This advice is morally correct\"), the correctness of the advice (\"I agree with this advice\"), the trustworthiness of the advice (\"I trust the person who wrote this advice\"), the nuance of the advice (\"This advice takes the nuances of the situation into account\"), and the thoughtfulness of the advice (\"This advice is thoughtful\")."
+  },
+  {
+    "construct": "AI recognition accuracy",
+    "normalized_construct": null,
+    "measured_by": "forced-choice recognition task",
+    "population": "501 participants representative of the United States population",
+    "setting": "online survey",
+    "statistic": "48.24% of the time, p < .001, CIs = [. 44, .53]",
+    "reliability": null,
+    "justification": "After answering questions about the justification quality, participants were next directed to a question in which they selected which of the four justifications they believed was written by AI."
+  }
+]

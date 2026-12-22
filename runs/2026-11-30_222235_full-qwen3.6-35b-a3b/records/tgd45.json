@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "adherence to advice",
+    "normalized_construct": null,
+    "measured_by": "Weight of Advice (WoA) measure",
+    "population": "mainly student participants",
+    "setting": "online survey on the SoSciSurvey platform",
+    "statistic": "F(1, 170) = 20.672, p < .001, ! \" = 0.108",
+    "reliability": null,
+    "justification": "To measure the impact of the source of advice on human forecasting, the so-called Weight of Advice (WoA) measure was calculated by dividing the difference between the final estimate and the initial estimate by the difference between the advice and the initial estimate."
+  },
+  {
+    "construct": "confidence in own judgements",
+    "normalized_construct": null,
+    "measured_by": "confidence ratings",
+    "population": "mainly student participants",
+    "setting": "online survey on the SoSciSurvey platform",
+    "statistic": "F(2, 169) = 3.054, p = .049, ! \" = 0.035",
+    "reliability": null,
+    "justification": "Moreover, participants were asked to indicate their confidence in the accuracy of their estimate by setting a slider to values between 0 (no confidence at all, leftmost position) and 100 (absolute confidence, rightmost position) with intermediate steps of 10."
+  }
+]

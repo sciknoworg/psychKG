@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "default effect",
+    "normalized_construct": null,
+    "measured_by": "organ donation scenario",
+    "population": "US adults recruited via MTurk (N = 1920)",
+    "setting": "online survey",
+    "statistic": "χ 2 (1) = 12.96, p<.001, Odds ratio (OR) = 1.67, 95% CI [1.27, 2.19]",
+    "reliability": null,
+    "justification": "Consistent with the original study, participants in the Opt-Out condition consented to organ donation at a higher rate (73.5%) than participants in the Opt-In condition (62.5%) (Chi-squared test: χ 2 (1) = 12.96, p<.001, Odds ratio (OR) = 1.67, 95% CI [1.27, 2.19] (see Figure 1)."
+  },
+  {
+    "construct": "framing effect",
+    "normalized_construct": null,
+    "measured_by": "health survey subscription scenario",
+    "population": "US adults recruited via MTurk (N = 1920)",
+    "setting": "online survey",
+    "statistic": "b= 2.74, p < .001, OR = 15.61, 95% CI [10.31, 23.63]",
+    "reliability": null,
+    "justification": "Participants in the positive framing condition consented to receive health-related information (91.7%) at a higher rate than participants in the negative framing condition (28.9%) (b= 2.74, p < .001, OR = 15.61, 95% CI [10.31, 23.63])."
+  },
+  {
+    "construct": "choice permanence",
+    "normalized_construct": null,
+    "measured_by": "temporary vs. permanent choice instruction",
+    "population": "US adults recruited via MTurk (N = 954)",
+    "setting": "online survey",
+    "statistic": "χ 2 (1, N = 954) = 1.94, p = .163; d = 0.11, 95% CI [-0.04, 0.26]",
+    "reliability": null,
+    "justification": "We found no evidence that organ donation rates varied between the temporary (70.3%) and the permanent conditions (65.8%) (χ 2 (1, N = 954) = 1.94, p = .163; d = 0.11, 95% CI [-0.04, 0.26]; Figure 3)."
+  }
+]

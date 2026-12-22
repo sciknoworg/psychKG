@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "rent decision",
+    "normalized_construct": null,
+    "measured_by": "binary, forced-choice",
+    "population": null,
+    "setting": null,
+    "statistic": "F(2,121) = 3.44, p = .035, η 2 = .054",
+    "reliability": null,
+    "justification": "During the main task, users saw one profile at a time, and were asked if they wanted to \"Rent\" or \"Not Rent\" (binary, forced-choice)."
+  },
+  {
+    "construct": "confidence in decision",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert-type scale",
+    "population": null,
+    "setting": null,
+    "statistic": "F < 1, p = .893",
+    "reliability": null,
+    "justification": "Confidence was phrased as \"How confident are you in your decision to Rent/Not rent?\" (1 -Not at all Confident to 10 -Very Confident)."
+  },
+  {
+    "construct": "perceived sociability of host",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert-type scale",
+    "population": null,
+    "setting": null,
+    "statistic": "F(2,121) = 6.41, p = .002 , η 2 = .096",
+    "reliability": null,
+    "justification": "Sociability was phrased as \"How sociable do you think the host would be?\" (1 -Not at all Sociable to 10 -Very Sociable)."
+  },
+  {
+    "construct": "trustworthiness of the host",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert-type scale",
+    "population": null,
+    "setting": null,
+    "statistic": "F(2,121) = 8.94, p < .001 , η 2 = .129",
+    "reliability": null,
+    "justification": "Trustworthiness was phrased as \"How would you rate the trustworthiness of the host?\" (1 -Very Untrustworthy to 10 -Very Trustworthy)."
+  },
+  {
+    "construct": "credibility of information",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert-type scale",
+    "population": null,
+    "setting": null,
+    "statistic": "F(2,121) = 7.00, p < .001 , η 2 = .104",
+    "reliability": null,
+    "justification": "While credibility was phrased as \"How credible do you think the information about this room is?\" (1 -Not at all Credible to 10 -Very Credible)."
+  }
+]

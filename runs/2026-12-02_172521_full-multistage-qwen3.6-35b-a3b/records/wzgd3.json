@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "boredom proneness",
+    "normalized_construct": null,
+    "measured_by": "Short Boredom Proneness Scale (SBPS)",
+    "population": "athletes",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's ɑ = .84",
+    "justification": "All three groups completed the short boredom proneness scale (validated English version 33 , validated German version 34 ), an eight-item questionnaire assessing trait boredom proneness (Cronbach's ɑ = .84) on a 7-point Likert scale."
+  },
+  {
+    "construct": "general risk taking",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "athletes",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The number of bursts was used as a proxy for general risk taking."
+  },
+  {
+    "construct": "general risk taking",
+    "normalized_construct": null,
+    "measured_by": "general willingness to take risks",
+    "population": "athletes",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked all participants to rate their willingness to take risks in general on one widely used and validated single item that uses a 7-point response scale 32,35 ."
+  },
+  {
+    "construct": "sport-specific risk taking",
+    "normalized_construct": null,
+    "measured_by": "sports-specific questions",
+    "population": "athletes",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, we asked them whether others would describe their sport-specific style as risky."
+  },
+  {
+    "construct": "regret after taking a risk",
+    "normalized_construct": null,
+    "measured_by": "sports-specific questions",
+    "population": "athletes",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess noisy decision-making regarding sports-related decisions, athletes indicated their immediate and delayed regret after taking a risk or being too passive in their sport."
+  },
+  {
+    "construct": "regret about having been too passive",
+    "normalized_construct": null,
+    "measured_by": "sports-specific questions",
+    "population": "athletes",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After that, they were asked to assess themselves on the following items: \"I often get mad at myself after I took a risk while climbing [in a game/while snowboarding],\" which was accompanied by examples (e.g., climbing: skipping a hold, gaming: overextending into enemy territory, snowboarding: dangerous overtaking maneuver) and \"I often get mad at myself that I climbed [played/rode] too passively,\" both to be answered on a 100-point visual analog scale ranging from never to always."
+  },
+  {
+    "construct": "self-selected outcome certainty",
+    "normalized_construct": null,
+    "measured_by": "hypothetical sports-specific scenario",
+    "population": "extreme sports athletes (Climbers and Snowboarders)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the outcome certainty they required to incur such risks, we developed hypothetical sportspecific scenarios together with experts in the respective sport (an experienced athlete and a coach)."
+  }
+]

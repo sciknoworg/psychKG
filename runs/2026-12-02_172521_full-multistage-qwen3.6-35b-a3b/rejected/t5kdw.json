@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.4
+    },
+    "record": {
+      "construct": "decision-making time",
+      "normalized_construct": null,
+      "measured_by": "Dice Dual",
+      "population": "undergraduate students",
+      "setting": null,
+      "statistic": "p < .001",
+      "reliability": null,
+      "justification": "To examine the contribution(s) of putatively negative (post-error, post-loss) and positive (post-correct, post-win) cognitive states in producing effects traditionally attributed to post-error states, I examined the sensitivity of absolute post-loss and post-win decision time in response to two manipulations: win rate (Experiment 1), and, the presence or absence of feedback (Experiment 2). Participants completed 480 trials of a novel game Dice Dual (based on Hayes, 1975), divided into 3 conditions defined by fixed win rate (25% [win < lose], 50% [win = lose], 75% [win > lose]; 160 trials each)."
+    }
+  }
+]

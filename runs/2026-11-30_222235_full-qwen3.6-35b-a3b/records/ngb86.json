@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Iowa Gambling Task (IGT)",
+    "population": "university students",
+    "setting": "remote administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the modified IGT (52) and CGT (34) to assess risky decision-making."
+  },
+  {
+    "construct": "risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Criticism Gambling Task (CGT)",
+    "population": "university students",
+    "setting": "remote administration",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the modified IGT (52) and CGT (34) to assess risky decision-making."
+  },
+  {
+    "construct": "self-injurious behaviours",
+    "normalized_construct": null,
+    "measured_by": "Self-Injurious Thoughts and Behaviours Interview-Revised (SITBI-R)",
+    "population": "university students",
+    "setting": "online self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed self-injurious behaviours with the online self-report version of the Self-Injurious Thoughts and Behaviours Interview-Revised (SITBI-R; 70)."
+  }
+]

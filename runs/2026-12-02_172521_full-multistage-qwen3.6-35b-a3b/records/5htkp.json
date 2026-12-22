@@ -1,0 +1,212 @@
+[
+  {
+    "construct": "overall value",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the overall value rating, participants responded to the question, \"How much would you want this as a frequent snack?\" using a horizontal slider scale."
+  },
+  {
+    "construct": "overall value",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rating phase comprised three sets of ratings: one for subjective overall value, and one for a subjective assessment of each of two individual attributes: pleasure and nutrition."
+  },
+  {
+    "construct": "overall value",
+    "normalized_construct": null,
+    "measured_by": "final rating task",
+    "population": "93 participants (mean age 28 years, SD = 6, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sequence of rating sections (overall value, pleasure, nutrition) for each participant was the same in the final rating task as it had been in the initial rating task."
+  },
+  {
+    "construct": "value certainty",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the next screen, participants reported their subjective certainty about the overall value estimate that they had just reported. They responded to the question, \"How sure are you about that?\" using a continuous horizontal slider scale."
+  },
+  {
+    "construct": "value certainty",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the next screen, participants reported their subjective certainty about the overall value estimate that they had just reported. They responded to the question, \"How sure are you about that?\" using a continuous horizontal slider scale."
+  },
+  {
+    "construct": "value certainty",
+    "normalized_construct": null,
+    "measured_by": "final rating task",
+    "population": "93 participants (mean age 28 years, SD = 6, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sequence of rating sections (overall value, pleasure, nutrition) for each participant was the same in the final rating task as it had been in the initial rating task."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then responded to the question, \"How sure are you about your choice?\" using a horizontal slider scale."
+  },
+  {
+    "construct": "choice confidence",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants responded to the question, \"Which would you prefer as a frequent snack?\" by clicking on the image of their preferred item. Participants then responded to the question, \"How sure are you about your choice?\" using a horizontal slider scale."
+  },
+  {
+    "construct": "pleasure",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The format of the attribute rating tasks was identical to that of the overall value rating task, except now participants responded to the question, \"How pleasurable do you consider this item to be?\" or \"How nutritious do you consider this item to be?\""
+  },
+  {
+    "construct": "pleasure",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rating phase comprised three sets of ratings: one for subjective overall value, and one for a subjective assessment of each of two individual attributes: pleasure and nutrition."
+  },
+  {
+    "construct": "pleasure",
+    "normalized_construct": null,
+    "measured_by": "final rating task",
+    "population": "93 participants (mean age 28 years, SD = 6, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sequence of rating sections (overall value, pleasure, nutrition) for each participant was the same in the final rating task as it had been in the initial rating task."
+  },
+  {
+    "construct": "nutrition",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For both attribute ratings, the leftmost end of the scale was labeled \"Very bad!\", the center of the scale was labeled \"Neutral.\", and the rightmost end was labeled \"Very good!\"."
+  },
+  {
+    "construct": "nutrition",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rating phase comprised three sets of ratings: one for subjective overall value, and one for a subjective assessment of each of two individual attributes: pleasure and nutrition."
+  },
+  {
+    "construct": "nutrition",
+    "normalized_construct": null,
+    "measured_by": "final rating task",
+    "population": "93 participants (mean age 28 years, SD = 6, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sequence of rating sections (overall value, pleasure, nutrition) for each participant was the same in the final rating task as it had been in the initial rating task."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All response times (RTs) were log-transformed prior to entering the analyses. Within participant, we excluded trials with outlier RT (which we defined as log(RT) > median(log(RT)) + 3 * median_average_deviation(log(RT)) or log(RT) < median(log(RT)) -3 * median_average_deviation(log(RT)))."
+  },
+  {
+    "construct": "attribute certainty",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After finalizing their attribute rating for each option, participants then reported their subjective certainty about each attribute rating in a manner identical to that by which they reported the overall value certainty."
+  },
+  {
+    "construct": "attribute certainty",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rating phase comprised three sets of ratings: one for subjective overall value, and one for a subjective assessment of each of two individual attributes: pleasure and nutrition."
+  },
+  {
+    "construct": "attribute certainty",
+    "normalized_construct": null,
+    "measured_by": "final rating task",
+    "population": "93 participants (mean age 28 years, SD = 6, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sequence of rating sections (overall value, pleasure, nutrition) for each participant was the same in the final rating task as it had been in the initial rating task."
+  },
+  {
+    "construct": "attribute estimates",
+    "normalized_construct": null,
+    "measured_by": "horizontal slider scale",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The format of the attribute rating tasks was identical to that of the overall value rating task, except now participants responded to the question, \"How pleasurable do you consider this item to be?\" or \"How nutritious do you consider this item to be?\""
+  },
+  {
+    "construct": "attribute estimates",
+    "normalized_construct": null,
+    "measured_by": "rating phase",
+    "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The rating phase comprised three sets of ratings: one for subjective overall value, and one for a subjective assessment of each of two individual attributes: pleasure and nutrition."
+  },
+  {
+    "construct": "attribute estimates",
+    "normalized_construct": null,
+    "measured_by": "final rating task",
+    "population": "93 participants (mean age 28 years, SD = 6, range 18-40)",
+    "setting": "online experimental platform Gorilla",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The sequence of rating sections (overall value, pleasure, nutrition) for each participant was the same in the final rating task as it had been in the initial rating task."
+  }
+]

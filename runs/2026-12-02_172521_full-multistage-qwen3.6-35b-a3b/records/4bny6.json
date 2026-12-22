@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "absolute value learning",
+    "normalized_construct": null,
+    "measured_by": "reward learning task",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the impact of concurrent and cumulative diversity on the formation of absolute values, we designed a novel multi-day reward learning experiment comprising twenty learning sessions, with consecutive sessions separated by twelve hours on average."
+  },
+  {
+    "construct": "relative preference learning",
+    "normalized_construct": null,
+    "measured_by": "reward learning task",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To enhance the distinction between absolute values and relative preferences, we had images with the same reward probability (i.e., equal absolute value) learned against other images 6 with mostly lower reward probabilities (i.e., high relative value) or mostly higher reward probabilities (i.e., low relative value). An absolute value learner would have no preference among these images, whereas a relative preference learner would prefer the option that ranked higher in its original learning context."
+  },
+  {
+    "construct": "generalization",
+    "normalized_construct": null,
+    "measured_by": "reward learning task",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test generalization, we had subjects choose between images that had not been previously pitted against each other ('novel-pair' testing trials)."
+  },
+  {
+    "construct": "rank bias",
+    "normalized_construct": null,
+    "measured_by": "reward learning task",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we tested for a ranking bias by examining subjects' choice between differently ranked but similarly rewarded images (defined as less than a 10% difference in percent rewarded outcomes). Bias was defined as a tendency to choose the image that had been ranked higher during learning."
+  },
+  {
+    "construct": "mood",
+    "normalized_construct": null,
+    "measured_by": "mood self-report questionnaires",
+    "population": "27 human subjects aged 20 to 30",
+    "setting": "mobile phone app",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additional features of the app not relevant for the present work include probing of changes in subjects' mental state, including regular mood self-report questionnaires and life events and activities logging, and recording of electroencephalographic (EEG) and heart rate signals derived from wearable sensors connected using Bluetooth."
+  }
+]

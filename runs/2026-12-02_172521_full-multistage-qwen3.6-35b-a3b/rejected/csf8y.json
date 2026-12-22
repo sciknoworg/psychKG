@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.3
+    },
+    "record": {
+      "construct": "working memory",
+      "normalized_construct": null,
+      "measured_by": "Spatial Memory Updating",
+      "population": "101 younger adults",
+      "setting": "computerized task",
+      "statistic": "MPre = .693; SDPre = .116; MPost = .802; SDPost = .118; t[100] = 16.907; p < .05",
+      "reliability": null,
+      "justification": "Spatial Memory Updating. In each block of this task, first a display of four 3x3 grids was shown for 4000 ms in each of which one black dot was present in one of the nine locations. Those four locations had to be memorized and updated according to shifting operations, which were indicated by arrows appearing below the corresponding field."
+    }
+  }
+]

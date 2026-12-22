@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 79.3
+    },
+    "record": {
+      "construct": "moral judgment",
+      "normalized_construct": null,
+      "measured_by": "text-based moral dilemmas",
+      "population": "healthy adults aged 18-28",
+      "setting": "laboratory computer task",
+      "statistic": "0.76 (SD = 0.32)",
+      "reliability": null,
+      "justification": "In the text session, the trial started with a period of silence for 1 minute with fixation cross on the screen and then the text of the scenario appeared. A second press on the same button presented the question asking for the judgment from the participant (\"Is it appropriate for you to [nature of the action]?\") and lasted for 12 seconds (see Figure 2)."
+    }
+  }
+]

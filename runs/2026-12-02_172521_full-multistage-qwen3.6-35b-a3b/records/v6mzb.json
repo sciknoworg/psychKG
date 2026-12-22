@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants",
+    "setting": "computerized game",
+    "statistic": "t(146.56) = 36.38, p < .001",
+    "reliability": null,
+    "justification": "To what extent do human reward learning and decision-making rely on the ability to represent and generate richly structured relationships between options? We provide evidence that structure learning and the principle of compositionality play crucial roles in human reinforcement learning. In a new multiarmed bandit paradigm, we found evidence that participants are able to learn representations of different reward structures and combine them to make correct generalizations about options in novel contexts."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To what extent do human reward learning and decision-making rely on the ability to represent and generate richly structured relationships between options? We provide evidence that structure learning and the principle of compositionality play crucial roles in human reinforcement learning. In a new multiarmed bandit paradigm, we found evidence that participants are able to learn representations of different reward structures and combine them to make correct generalizations about options in novel contexts."
+  },
+  {
+    "construct": "compositional generalization",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants",
+    "setting": "computerized game",
+    "statistic": "t(846) = 6.35, p < .001",
+    "reliability": null,
+    "justification": "Seeking to expound upon these ideas, we introduce the compositionally-structured bandit task, a paradigm for study-ing compositional generalization and transfer learning in a class of RL tasks in which an agent needs to sequentially choose between options (the \"arms\" of the bandit), balancing exploration and exploitation in order to accumulate as much reward as possible."
+  },
+  {
+    "construct": "structure learning",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To what extent do human reward learning and decision-making rely on the ability to represent and generate richly structured relationships between options? We provide evidence that structure learning and the principle of compositionality play crucial roles in human reinforcement learning. In a new multiarmed bandit paradigm, we found evidence that participants are able to learn representations of different reward structures and combine them to make correct generalizations about options in novel contexts."
+  },
+  {
+    "construct": "transfer learning",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants",
+    "setting": "computerized game",
+    "statistic": "t(46) = 2.51, p = .02",
+    "reliability": null,
+    "justification": "Seeking to expound upon these ideas, we introduce the compositionally-structured bandit task, a paradigm for study-ing compositional generalization and transfer learning in a class of RL tasks in which an agent needs to sequentially choose between options (the \"arms\" of the bandit), balancing exploration and exploitation in order to accumulate as much reward as possible."
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants",
+    "setting": "computerized game",
+    "statistic": "t(751.03) = −8.71, p < .001",
+    "reliability": null,
+    "justification": "Seeking to expound upon these ideas, we introduce the compositionally-structured bandit task, a paradigm for study-ing compositional generalization and transfer learning in a class of RL tasks in which an agent needs to sequentially choose between options (the \"arms\" of the bandit), balancing exploration and exploitation in order to accumulate as much reward as possible."
+  },
+  {
+    "construct": "exploitation",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Seeking to expound upon these ideas, we introduce the compositionally-structured bandit task, a paradigm for study-ing compositional generalization and transfer learning in a class of RL tasks in which an agent needs to sequentially choose between options (the \"arms\" of the bandit), balancing exploration and exploitation in order to accumulate as much reward as possible."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "compositionally-structured bandit task",
+    "population": "47 participants",
+    "setting": "computerized game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Moreover, we reasoned that if participants composed reward functions from past contexts, then uncertainty around the compositional context would be significantly reduced, and the need for exploration would decrease."
+  }
+]

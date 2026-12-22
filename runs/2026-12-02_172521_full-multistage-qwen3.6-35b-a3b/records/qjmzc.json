@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "self-evaluation",
+    "normalized_construct": null,
+    "measured_by": "approval ratings",
+    "population": "healthy young adults (18-25 years old)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each triad of 'rounds', participants were asked to give approval ratings of themselves, their partner and (in the validation samples only) their guess about how much their partner approved of them."
+  },
+  {
+    "construct": "other-evaluation",
+    "normalized_construct": null,
+    "measured_by": "approval ratings",
+    "population": "healthy young adults (18-25 years old)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each triad of 'rounds', participants were asked to give approval ratings of themselves, their partner and (in the validation samples only) their guess about how much their partner approved of them."
+  },
+  {
+    "construct": "self-positivity bias",
+    "normalized_construct": null,
+    "measured_by": "approval ratings",
+    "population": "healthy young adults (18-25 years old)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They approved more of themselves than of their partners, showing self-positivity biases (Fig. 1C)."
+  }
+]

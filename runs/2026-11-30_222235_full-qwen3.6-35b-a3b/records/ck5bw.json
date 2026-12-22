@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "clicking task",
+    "population": "participants recruited on Prolific Academic",
+    "setting": "online computer task",
+    "statistic": "F(1,246) = 18.3, p <.001, η 2 p = .07",
+    "reliability": null,
+    "justification": "The three experiments examine risk preferences for common and rare problems and for either increases or decreases in effort using a task that we created to predominantly require physical effort (clicking task: Exp 1), or a task that we created to predominantly require mental effort (adding task: Exp 2)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "adding task",
+    "population": "participants recruited on Prolific Academic",
+    "setting": "online computer task",
+    "statistic": "F(1,188) = 148, p <.001, η 2 p = .44",
+    "reliability": null,
+    "justification": "The three experiments examine risk preferences for common and rare problems and for either increases or decreases in effort using a task that we created to predominantly require physical effort (clicking task: Exp 1), or a task that we created to predominantly require mental effort (adding task: Exp 2)."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "monetary gambles",
+    "population": "participants recruited on Prolific Academic",
+    "setting": "online computer task",
+    "statistic": "F(1,146) = 70.3, p <.001, η 2 p = .33",
+    "reliability": null,
+    "justification": "Experiment 3 used monetary gambles as a control condition."
+  },
+  {
+    "construct": "effort preference",
+    "normalized_construct": null,
+    "measured_by": "value-preference trials",
+    "population": "participants recruited on Prolific Academic",
+    "setting": "online computer task",
+    "statistic": "r(245) = .63, p <.001",
+    "reliability": null,
+    "justification": "In these trials, there was always a strictly dominant option, whereby the fixed option was better (or worse) than both possible outcomes for the risky option. For the effortbased experiments, we cannot assume that people prefer the higher or the lower effort options. Instead, we use these value-preference trials to calculate the proportion of times a person chooses the high-magnitude option and classify them as high-or low-effort choosers."
+  }
+]

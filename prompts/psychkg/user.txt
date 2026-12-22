@@ -1,0 +1,9 @@
+Extract all supported scientific information from the following research article according to the extraction specification.
+
+<Article-Title>
+$title
+</Article-Title>
+
+<Article>
+$paper_text
+</Article>

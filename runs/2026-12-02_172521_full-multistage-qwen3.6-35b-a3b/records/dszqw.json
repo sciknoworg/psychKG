@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "eyewitness memory",
+    "normalized_construct": null,
+    "measured_by": "k-AFC task",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The design of this study required the collection of eyewitness identification data from three distinct tasks-the k-AFC task, the simultaneous lineup task, and the ranking task."
+  },
+  {
+    "construct": "eyewitness memory",
+    "normalized_construct": null,
+    "measured_by": "simultaneous lineup task",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second experiment collected lineup identification data, confidence ratings, justification statements (required for another study), and ranking probabilities from an 8-item simultaneous lineup."
+  },
+  {
+    "construct": "eyewitness memory",
+    "normalized_construct": null,
+    "measured_by": "ranking task",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The aim of Experiment 2 was to collect within-subject data for the 8-item simultaneous lineup identification and ranking tasks."
+  },
+  {
+    "construct": "eyewitness memory",
+    "normalized_construct": null,
+    "measured_by": "post-identification confidence rating",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The test phase required participants to complete a series of tasks, including: (1) a traditional simultaneous identification task, (2) a decision justification description, (3) a post-identification confidence rating, and (4) a ranking task."
+  },
+  {
+    "construct": "discriminability",
+    "normalized_construct": null,
+    "measured_by": "simultaneous lineup task",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This experiment manipulated target presence and attempted to manipulate both discriminability and decision bias (via memory strength and target-present base-rate information manipulations, respectively)."
+  },
+  {
+    "construct": "discriminability",
+    "normalized_construct": null,
+    "measured_by": "ranking task",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the independence of the model's discriminability parameter, which is inherently linked to the latent variable of familiarity, will be assessed by comparing parameter values across two different task structures-ranking and identification-while keeping all other variables constant (e.g., encoding conditions, stimuli, lineup presentation, and prior expectation)."
+  },
+  {
+    "construct": "decision bias",
+    "normalized_construct": null,
+    "measured_by": "simultaneous lineup task",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Expectation was manipulated by either informing participants that the target has an eight in ten (80%) chance of appearing within the lineups (high expectation), or a three in ten (30%) chance (low expectation)."
+  },
+  {
+    "construct": "familiarity",
+    "normalized_construct": null,
+    "measured_by": "simultaneous lineup task",
+    "population": "adults recruited from Amazon Mechanical Turk",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, the independence of the model's discriminability parameter, which is inherently linked to the latent variable of familiarity, will be assessed by comparing parameter values across two different task structures-ranking and identification-while keeping all other variables constant (e.g., encoding conditions, stimuli, lineup presentation, and prior expectation)."
+  }
+]

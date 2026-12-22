@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "mirror-sensory synesthesia",
+    "normalized_construct": null,
+    "measured_by": "vision-touch interference paradigm",
+    "population": "18 synesthetes and 18 controls (all female)",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, a verification task was completed to confirm the presence of mirror-touch synesthesia by means of an established vision-touch interference paradigm [1]."
+  },
+  {
+    "construct": "mirror-sensory synesthesia",
+    "normalized_construct": null,
+    "measured_by": "exit questionnaire",
+    "population": "18 synesthetes and 18 controls (all female)",
+    "setting": "laboratory",
+    "statistic": "3.4 out of 5",
+    "reliability": null,
+    "justification": "Before leaving the laboratory (and before playing the Dictator's game), participants completed an exit questionnaire rating the intensity of the synesthetic touch (and/or synesthetic pain) as experienced during the two behavioural experiments on a 5-point Likert scale with (1) being \"very slightly\" and (5) \"very much\"."
+  },
+  {
+    "construct": "subjective valence",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM) scales",
+    "population": "18 synesthetes and 18 controls (all female)",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the stimuli that we created ourselves valence and arousal ratings were not yet available, and so 14 volunteers (aged 21-64, nine females) rated them online (presented in Limesurvey, https://www.limesurvey.org/) using the Self-Assessment Manikin (SAM) scales (1 to 9) for valence and arousal [51]."
+  },
+  {
+    "construct": "subjective arousal",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin (SAM) scales",
+    "population": "18 synesthetes and 18 controls (all female)",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, the SAM scale for arousal appeared and was completed."
+  },
+  {
+    "construct": "mood state",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "18 synesthetes and 18 controls (all female)",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The mood state of the participants was assessed along with the cortisol measurements, i.e. before and after the arousing pictures experiment (as well as a baseline measure at home) using the Positive and Negative Affect Schedule (PANAS) questionnaire"
+  },
+  {
+    "construct": "altruism",
+    "normalized_construct": null,
+    "measured_by": "Dictator's game",
+    "population": "17 synesthetes and 13 controls",
+    "setting": "laboratory",
+    "statistic": "t(28)=2.45, p=.021, g=.90",
+    "reliability": null,
+    "justification": "To assess altruism in mirror-sensory synesthetes, our participants played such a one-shot Dictator's game [46]."
+  },
+  {
+    "construct": "prosocial decision making",
+    "normalized_construct": null,
+    "measured_by": "Dictator's game",
+    "population": "17 synesthetes and 13 controls",
+    "setting": "laboratory",
+    "statistic": "t(28)=2.45, p=.021, g=.90",
+    "reliability": null,
+    "justification": "Prosocial decision making was assessed with an economic game assessing altruism, in which participants had to divide money between themselves and a second player."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "11 synesthetes and 6 controls",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Mirror-sensory synesthetes donated more money than non-synesthetes, showing enhanced prosocial behaviour, and also scored higher on the Interpersonal Reactivity Index as a measure of empathy."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Empathy Quotient",
+    "population": "11 synesthetes and 6 controls",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally empathic behaviour was assessed with the Empathy Quotient [26] and the Interpersonal Reactivity Index [27] questionnaires."
+  },
+  {
+    "construct": "theory of mind",
+    "normalized_construct": null,
+    "measured_by": "Reading the Mind in the Eyes test",
+    "population": "11 synesthetes and 6 controls",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Theory of mind abilities were probed with the Reading the Mind in the Eyes test [42]."
+  },
+  {
+    "construct": "synesthesia strength",
+    "normalized_construct": null,
+    "measured_by": "exit questionnaire",
+    "population": "18 synesthetes and 18 controls (all female)",
+    "setting": "laboratory",
+    "statistic": "3.4 out of 5",
+    "reliability": null,
+    "justification": "Before leaving the laboratory (and before playing the Dictator's game), participants completed an exit questionnaire rating the intensity of the synesthetic touch (and/or synesthetic pain) as experienced during the two behavioural experiments on a 5-point Likert scale with (1) being \"very slightly\" and (5) \"very much\"."
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "construct": "procrastination",
+    "normalized_construct": null,
+    "measured_by": "Pure Procrastination Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's αprocrastination = 0.898",
+    "justification": "We used the Polish version of the Pure Procrastination Scale (Stępień & Topolewska, 2014) and the translation of the dependent style subscale from the GDMS (Scott & Bruce, 1995)."
+  },
+  {
+    "construct": "dependent decision-making style",
+    "normalized_construct": null,
+    "measured_by": "General Decision-Making Style Inventory (GDMS) dependent style subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Cronbach's αdependent style = 0.809",
+    "justification": "We used the Polish version of the Pure Procrastination Scale (Stępień & Topolewska, 2014) and the translation of the dependent style subscale from the GDMS (Scott & Bruce, 1995)."
+  },
+  {
+    "construct": "subjective likelihood of investing",
+    "normalized_construct": null,
+    "measured_by": "probability estimation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in the 10% condition estimated the probability of investing an additional million dollars for a project as M = 42.26 (SD = 25.84), in 50 % as M = 52.79 (SD = 25.42), and in 90% as M = 66.33 (SD = 26.74)."
+  },
+  {
+    "construct": "willingness to take instrumental risk",
+    "normalized_construct": null,
+    "measured_by": "7-point scale for willingness to take risks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After solving a puzzle, participants were shown three scenarios related to instrumental risk and declared their willingness to take such risks using 7-point scales."
+  },
+  {
+    "construct": "past risky behaviors",
+    "normalized_construct": null,
+    "measured_by": "nine questions about actual past risky activities using five-point scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the original study, a sample of 657 US students (266 males and 389 females) responded to nine questions about their actual past risky activities using five-point scales."
+  },
+  {
+    "construct": "subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "subjective numeracy test",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a subjective numeracy test and made decisions in 24 choice problems."
+  },
+  {
+    "construct": "choices under risk",
+    "normalized_construct": null,
+    "measured_by": "24 choice problems",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a subjective numeracy test and made decisions in 24 choice problems."
+  },
+  {
+    "construct": "moral acceptability of choices",
+    "normalized_construct": null,
+    "measured_by": "5-point scale for moral acceptability",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Moreover, before the main task, participants were asked whether each choice (safe vs. risky) was morally acceptable using a 5-point scale (1completely disagree, 5-completely agree)."
+  },
+  {
+    "construct": "openness-to-experience",
+    "normalized_construct": null,
+    "measured_by": "TIPI scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our replication, we used a Polish version of the TIPI scale as a measure of openness-toexperience."
+  },
+  {
+    "construct": "numerical estimates",
+    "normalized_construct": null,
+    "measured_by": "anchoring task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our replication, we used a Polish version of the TIPI scale as a measure of openness-toexperience. Participants were asked to estimate the length of the Odra river (the second-longest Polish river)."
+  },
+  {
+    "construct": "self-control",
+    "normalized_construct": null,
+    "measured_by": "Brief Self-Control Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used five items from the Brief Self-Control Scale and four items from the Short-Term Future Orientation Scale to measure self-control."
+  },
+  {
+    "construct": "self-control",
+    "normalized_construct": null,
+    "measured_by": "Short-Term Future Orientation Scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used five items from the Brief Self-Control Scale and four items from the Short-Term Future Orientation Scale to measure self-control."
+  },
+  {
+    "construct": "financial behavior",
+    "normalized_construct": null,
+    "measured_by": "Financial Management Behavior Scale (FMBS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the replication study, we also used the first 12 items from FMBS to measure financial behaviors."
+  },
+  {
+    "construct": "decision quality",
+    "normalized_construct": null,
+    "measured_by": "healthcare plan dilemmas",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our study, we tried to replicate the effect on young adults. In contrast to the original study, older adults were not included in the sample, we did not verify cognitive functions at the beginning of the study, and there were no additional tasks except for healthcare plan dilemmas."
+  },
+  {
+    "construct": "perceived value of dinnerware sets",
+    "normalized_construct": null,
+    "measured_by": "dinnerware set evaluation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the original study, participants (104 college students) were asked to evaluate two dinnerware sets."
+  },
+  {
+    "construct": "willingness to save money",
+    "normalized_construct": null,
+    "measured_by": "purchase scenario task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each condition, participants were asked to decide if they wanted to save $5 and buy a cheaper calculator on sale, but it involved a 30-minute walk from the current shop."
+  },
+  {
+    "construct": "assessment of students' work quality",
+    "normalized_construct": null,
+    "measured_by": "7-point scale for work quality assessment",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our replication, participants were randomly assigned to one of the two conditions (i.e., positive vs. negative framing) and were asked to assess students' quality of work using the same scale as in the original study."
+  },
+  {
+    "construct": "perceived generosity",
+    "normalized_construct": null,
+    "measured_by": "6-point scale for generosity rating",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to rate how generous that friend was using a 6point scale."
+  },
+  {
+    "construct": "anchoring effect",
+    "normalized_construct": null,
+    "measured_by": "15-item anchoring estimation task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used 15 questions that were similar to the original study and adapted to Polish settings."
+  },
+  {
+    "construct": "reward preference",
+    "normalized_construct": null,
+    "measured_by": "loyalty program choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the cinema loyalty program condition (n = 184; 18 participants did not select any reward), 33% of participants preferred a luxury reward when requirements were lower (10 purchased tickets, n = 94)."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 79.7
+    },
+    "record": {
+      "construct": "state uncertainty",
+      "normalized_construct": null,
+      "measured_by": "uncertainty-augmented Gabor-Bandit task",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "We induced uncertainty over the perceptual features of the Gabor patches by manipulating contrast-difference levels on a trial-by-trial basis. Belief states were more uncertain when contrast differences were smaller (patches looked more similar). In contrast, state uncertainty was lower in trials with larger contrast differences."
+    }
+  }
+]

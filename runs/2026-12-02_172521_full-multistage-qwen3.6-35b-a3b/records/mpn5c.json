@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "skew bias",
+    "normalized_construct": null,
+    "measured_by": "Skewed Gambling Task",
+    "population": "adults aged 25 to 85",
+    "setting": "in-person data collection",
+    "statistic": "β = 0.08, p = .044",
+    "reliability": null,
+    "justification": "Skew bias scores were calculated as gamble acceptance rate for positively skewed gambles minus the acceptance rate for negatively skewed gambles, reflecting how much more an individual chose positively, compared to negatively, skewed gambles."
+  },
+  {
+    "construct": "gamble acceptance rate",
+    "normalized_construct": null,
+    "measured_by": "Skewed Gambling Task",
+    "population": "adults aged 25 to 85",
+    "setting": "in-person data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each trial was scored such that rejecting the gamble (i.e., choosing the safe option) was recorded as 0, and accepting the gamble was recorded as 1. Responses were then averaged across trials to determine gamble acceptance rate, calculated separately for positively skewed and negatively skewed gambles."
+  },
+  {
+    "construct": "positive skew bias",
+    "normalized_construct": null,
+    "measured_by": "Skewed Gambling Task",
+    "population": "adults aged 25 to 85",
+    "setting": "in-person data collection",
+    "statistic": "β = 0.08, p = .044",
+    "reliability": null,
+    "justification": "Skew bias scores were calculated as gamble acceptance rate for positively skewed gambles minus the acceptance rate for negatively skewed gambles, reflecting how much more an individual chose positively, compared to negatively, skewed gambles."
+  },
+  {
+    "construct": "executive function",
+    "normalized_construct": null,
+    "measured_by": "Cognition Battery of the NIH Toolbox",
+    "population": "adults aged 25 to 85",
+    "setting": "in-person data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the Cognition Battery of the NIH Toolbox (Weintraub et al., 2013) that tested executive function, processing speed, language, working memory, and episodic memory."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "Cognition Battery of the NIH Toolbox",
+    "population": "adults aged 25 to 85",
+    "setting": "in-person data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the Cognition Battery of the NIH Toolbox (Weintraub et al., 2013) that tested executive function, processing speed, language, working memory, and episodic memory."
+  },
+  {
+    "construct": "language",
+    "normalized_construct": null,
+    "measured_by": "Cognition Battery of the NIH Toolbox",
+    "population": "adults aged 25 to 85",
+    "setting": "in-person data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the Cognition Battery of the NIH Toolbox (Weintraub et al., 2013) that tested executive function, processing speed, language, working memory, and episodic memory."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "Cognition Battery of the NIH Toolbox",
+    "population": "adults aged 25 to 85",
+    "setting": "in-person data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the Cognition Battery of the NIH Toolbox (Weintraub et al., 2013) that tested executive function, processing speed, language, working memory, and episodic memory."
+  },
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "Cognition Battery of the NIH Toolbox",
+    "population": "adults aged 25 to 85",
+    "setting": "in-person data collection",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the Cognition Battery of the NIH Toolbox (Weintraub et al., 2013) that tested executive function, processing speed, language, working memory, and episodic memory."
+  }
+]

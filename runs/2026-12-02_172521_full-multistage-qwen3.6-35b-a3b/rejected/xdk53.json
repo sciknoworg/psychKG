@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 67.2
+    },
+    "record": {
+      "construct": "confidence in decision",
+      "normalized_construct": null,
+      "measured_by": "Phishing discrimination task",
+      "population": "Employees of a large Australian financial organization",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Confidence calibration was calculated as the difference between average confidence ratings across all items and accuracy, with negative values indicating underconfidence (confidence ratings lower than accuracy) and positive values indicating overconfidence (confidence ratings higher than accuracy)."
+    }
+  }
+]

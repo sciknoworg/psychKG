@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Intergenerational concern",
+    "normalized_construct": null,
+    "measured_by": "Moral Expansiveness Scale (MES)",
+    "population": "Americans",
+    "setting": "Qualtrics survey hosted on Prolific",
+    "statistic": "M = 28.08, SD = 21.16",
+    "reliability": null,
+    "justification": "We used the Moral Expansiveness Scale (MES; Crimston et al., 2016) to examine ascriptions of moral concern/worth to the present generation and the subsequent 50 generations hence."
+  },
+  {
+    "construct": "Beliefs about generations for collective decision-making",
+    "normalized_construct": null,
+    "measured_by": "Single-item measure",
+    "population": "Americans",
+    "setting": "Qualtrics survey hosted on Prolific",
+    "statistic": "M = 16.83, SD = 16.93",
+    "reliability": null,
+    "justification": "We captured this with a single item: \"How many future generations should we have in mind when we engage in collective decision making? Please enter the number of generations that you think is most appropriate. Keep in mind that this number reflects generations, such that each generation is the total number of people born over the next 25 years.\""
+  },
+  {
+    "construct": "Beliefs about generations for governmental decision-making",
+    "normalized_construct": null,
+    "measured_by": "Single-item measure",
+    "population": "Americans",
+    "setting": "Qualtrics survey hosted on Prolific",
+    "statistic": "M = 15.57, SD = 16.27",
+    "reliability": null,
+    "justification": "A similarly-worded, single-item measure was thus employed: \"How many future generations should elected officials (i.e., the government) have in mind when they are making decisions about legislation? Please enter the number of generations that you think is most appropriate. Keep in mind that this number reflects generations, such that each generation is the total number of people born over the next 25 years.\""
+  }
+]

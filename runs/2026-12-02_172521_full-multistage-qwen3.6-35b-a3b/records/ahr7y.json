@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "skill",
+    "normalized_construct": null,
+    "measured_by": "room assignment tasks",
+    "population": "Amazon Mechanical Turk (MTurk) participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Skill : defined as the sum of the participant's score on the two hard room assignment tasks."
+  },
+  {
+    "construct": "social perceptiveness",
+    "normalized_construct": null,
+    "measured_by": "Reading the Mind in the Eyes (RME) test",
+    "population": "Amazon Mechanical Turk (MTurk) participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Social perceptiveness level: defined as the number of RME questions the participant correctly answered."
+  },
+  {
+    "construct": "cognitive style",
+    "normalized_construct": null,
+    "measured_by": "room assignment tasks",
+    "population": "Amazon Mechanical Turk (MTurk) participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "1. speed (fast vs. slow), which is decided by whether the total amount of time the participant spent on solving the hard instances of phase one room assignment tasks is below or above the median;"
+  },
+  {
+    "construct": "cognitive style",
+    "normalized_construct": null,
+    "measured_by": "exit survey",
+    "population": "Amazon Mechanical Turk (MTurk) participants",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "2. problem-solving style (pragmatic vs. tenacious), which is decided by the participant's self-reported answer for the exit-survey question \"If you had assigned all students to rooms and had no conflicts, which of the following would be most likely to do?\": pragmatic (i.e., the participant chose \"submit your solution and move on the next task\" or \"try to increase your score by moving students around as long as you did not generate any new conflicts\") or tenacious (i.e., the participant chose \"try to increase your score by moving students around even if it meant generating new conflicts\"));"
+  }
+]

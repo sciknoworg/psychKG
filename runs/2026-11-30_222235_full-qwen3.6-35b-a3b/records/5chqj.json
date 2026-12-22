@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "orientation detection task",
+    "population": "undergraduate students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first study, the goal was to assess the patterns of accuracy and response times in a task where the options could shift during a trial. It used an orientation detection task where participants were asked to match a dynamic stimulus to a pair of response options."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "dots and location priming task",
+    "population": "University of Florida students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The stimulus used in Study 2 is shown in Figure 8A: participants viewed two strips of flickering dots (similar to work by Zeigenfuse et al., 2014), each with a colored box superimposed over part of the strip. Participants were asked to determine which box was most likely to have more dots in it after the end of a trial (i.e., on the next draw)."
+  }
+]

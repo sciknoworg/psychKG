@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Evaluation Scale",
+    "population": "60 young healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the day of the experimental session, participants (n = 60; 30 females; mean age: 24.97 years, s.d.: 4.85) filled out two validated self-report questionnaire measures of impulsivity (Barratt Impulsiveness Scale, BIS-11 8 Urgency, Premeditation (lack of), Perseverance (lack of), Sensation Seeking, Positive Urgency, Impulsive Behavior Scale, UPPS-P 9 ) and two measures of apathy (Apathy Evaluation Scale, AES 7 ; Apathy Motivation Index 10 )."
+  },
+  {
+    "construct": "Apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index",
+    "population": "60 young healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the day of the experimental session, participants (n = 60; 30 females; mean age: 24.97 years, s.d.: 4.85) filled out two validated self-report questionnaire measures of impulsivity (Barratt Impulsiveness Scale, BIS-11 8 Urgency, Premeditation (lack of), Perseverance (lack of), Sensation Seeking, Positive Urgency, Impulsive Behavior Scale, UPPS-P 9 ) and two measures of apathy (Apathy Evaluation Scale, AES 7 ; Apathy Motivation Index 10 )."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale",
+    "population": "60 young healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the day of the experimental session, participants (n = 60; 30 females; mean age: 24.97 years, s.d.: 4.85) filled out two validated self-report questionnaire measures of impulsivity (Barratt Impulsiveness Scale, BIS-11 8 Urgency, Premeditation (lack of), Perseverance (lack of), Sensation Seeking, Positive Urgency, Impulsive Behavior Scale, UPPS-P 9 ) and two measures of apathy (Apathy Evaluation Scale, AES 7 ; Apathy Motivation Index 10 )."
+  },
+  {
+    "construct": "Impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Urgency, Premeditation (lack of), Perseverance (lack of), Sensation Seeking, Positive Urgency, Impulsive Behavior Scale",
+    "population": "60 young healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On the day of the experimental session, participants (n = 60; 30 females; mean age: 24.97 years, s.d.: 4.85) filled out two validated self-report questionnaire measures of impulsivity (Barratt Impulsiveness Scale, BIS-11 8 Urgency, Premeditation (lack of), Perseverance (lack of), Sensation Seeking, Positive Urgency, Impulsive Behavior Scale, UPPS-P 9 ) and two measures of apathy (Apathy Evaluation Scale, AES 7 ; Apathy Motivation Index 10 )."
+  },
+  {
+    "construct": "Fatigue",
+    "normalized_construct": null,
+    "measured_by": "Visual Analogue Scale",
+    "population": "60 young healthy adults",
+    "setting": "computer-based rating",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because of the physical effort component of this version of the TLT, participants were asked to rate their level of subjective fatigue throughout the experimental session. When doing so, a vertical visual analogue scale (VAS) appeared in the middle of the screen with the words \"Not at all\" and \"Extremely\" displayed at its lowest and highest extremes, and the question \"How TIRED do you feel?\" at the top (Fig. S2d)."
+  },
+  {
+    "construct": "Time perception",
+    "normalized_construct": null,
+    "measured_by": "Temporal Duration Discrimination Task",
+    "population": "60 young healthy adults",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to investigate the extent to which performance on the TLT was influenced by inter-individual differences in time perception, participants performed a two-alternative forced choice temporal duration discrimination task at the end of the experimental session ( Fig. S2c; 64 trials; mean duration: 7.38 min, s.d.: 0.51)."
+  }
+]

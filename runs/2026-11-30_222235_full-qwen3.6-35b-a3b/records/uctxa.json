@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "partisan group identity",
+    "normalized_construct": null,
+    "measured_by": "7-point \"Inclusion of Other in the Self\" scale",
+    "population": "U.S. residents aged 18-25",
+    "setting": "online experiment",
+    "statistic": "M = 5.73 out of 7; SD = 0.09",
+    "reliability": null,
+    "justification": "Finally, participants were presented with a group of 20 individuals who were either matched (i.e., ingroup) or were diametrically opposed (i.e., outgroup) to their own profile, and had to indicate how strongly they identified with both groups, using the 7-point \"Inclusion of Other in the Self\" scale (Aron et al., 1992)."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "11-point confidence scale",
+    "population": "U.S. residents aged 18-40",
+    "setting": "online experiment",
+    "statistic": "beta = .15, 95% CI = [.13, .17]",
+    "reliability": null,
+    "justification": "Participants first rated their prediction (i.e., Democratic or Republican) and then indicated their associated level of confidence using an 11-point scale (low to high; Figure 1C)."
+  },
+  {
+    "construct": "social information search",
+    "normalized_construct": null,
+    "measured_by": "Gambling Task",
+    "population": "U.S. residents aged 18-25",
+    "setting": "online experiment",
+    "statistic": "On average, participants initiated search in 27.14% of the trials (1,140 out of 4,200 trials).",
+    "reliability": null,
+    "justification": "To study the effect of group identity, participants could search the decisions of 20 previous participants by clicking on a series of boxes (Figure 1B); they either all belonged to their in- or outgroup (between-subjects). Participants were free to decide how many decisions of the 20 participants to sample on each trial before making their final choice."
+  },
+  {
+    "construct": "social information use",
+    "normalized_construct": null,
+    "measured_by": "Election Prediction Task",
+    "population": "U.S. residents aged 24-73",
+    "setting": "online experiment",
+    "statistic": "Overall, participants adjusted 29% towards social information.",
+    "reliability": null,
+    "justification": "For each round we calculated a participant's social information use (s), as the adjustment from prediction 1 (E1) to prediction 2 (E2), as a fraction of the distance between their first estimate and social information (X): s = (E2 - E1) / (X - E1)."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.6
+    },
+    "record": {
+      "construct": "Professional judgments and decision-making",
+      "normalized_construct": null,
+      "measured_by": "Self-produced progressive vignette with standardized judgment questions",
+      "population": "220 non-specialist healthcare providers",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": null,
+      "justification": "We self-produced a progressive vignette to explore how the disclosure of new case information might affect participant judgments and decision-making. The vignette was comprised of three parts, after each of which participants completed the same set of judgment questions. At the end of each part of the vignette, participants responded to the following questions in a standardized order:"
+    }
+  }
+]

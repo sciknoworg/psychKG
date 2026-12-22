@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "perceptual change-of-mind decisions",
+    "normalized_construct": null,
+    "measured_by": "dynamic luminance discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate whether change-of-mind decisions were sensitive to absolute evidence we ran two separate experiments employing the same dynamic luminance discrimination task."
+  },
+  {
+    "construct": "initial decisions",
+    "normalized_construct": null,
+    "measured_by": "dynamic luminance discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this task participants had to rapidly indicate which of two flickering greyscale squares was on average the brightest by pressing one of two buttons on a response pad."
+  },
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "dynamic luminance discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both experiments we found that increases in absolute evidence led to faster, less accurate initial responses and slower changes of mind."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "dynamic luminance discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants had 800 ms from stimulus onset to make an initial response. From the time of the initial response, the stimuli remained on screen for a fixed duration of 1 s. During this time, participants were able to change their mind and give a second response."
+  },
+  {
+    "construct": "change-of-mind frequency",
+    "normalized_construct": null,
+    "measured_by": "dynamic luminance discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also changed their mind less often (an estimated 1.6% reduction in the overall probability of any change of mind occurring; χ²(1) = 5.12, p = .024) and more slowly (an estimated 36 ms increase in change-of-mind response time; χ²(1) = 14.48, p = 1.42 x 10 -4 ; see Fig 2D) in high absolute evidence trials."
+  },
+  {
+    "construct": "change-of-mind latency",
+    "normalized_construct": null,
+    "measured_by": "dynamic luminance discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also changed their mind less often (an estimated 1.6% reduction in the overall probability of any change of mind occurring; χ²(1) = 5.12, p = .024) and more slowly (an estimated 36 ms increase in change-of-mind response time; χ²(1) = 14.48, p = 1.42 x 10 -4 ; see Fig 2D) in high absolute evidence trials."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "dynamic luminance discrimination task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For both experiments we also conducted a double-pass agreement analysis to investigate whether absolute evidence magnitude was related to the consistency of participants' responses across exact repetitions of the stimuli."
+  }
+]

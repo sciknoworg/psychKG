@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "fairness perception",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "students from the University of Helsinki and Aalto University",
+    "setting": "virtual reality-based economic decision-making game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To study how non-verbal behaviour affects semiotics, we investigate whether and when two common non-verbal channels, emotional expressions and interpersonal touch, modulate the difference between processing of fair and unfair offers in the Ultimatum Game, also referred to as fairness perception (Moser, Gaertig, & Ruz, 2014)."
+  },
+  {
+    "construct": "fairness perception",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": "students from the University of Helsinki and Aalto University",
+    "setting": "virtual reality-based economic decision-making game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ERP analysis showed unfair offers evoked medial frontal negativity (MFN) relative to fair offers, which has previously been related to perception of a social norm of fairness being violated (Boksem & De Cremer, 2010)."
+  },
+  {
+    "construct": "offer evaluation",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "students from the University of Helsinki and Aalto University",
+    "setting": "virtual reality-based economic decision-making game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Due to this, the Ultimatum Game provides a powerful standard to operationalize social, cognitive and affective contributions to message evaluation by studying their influences on offer rejection."
+  },
+  {
+    "construct": "offer evaluation",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": "students from the University of Helsinki and Aalto University",
+    "setting": "virtual reality-based economic decision-making game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Studies of event-related potentials add to this by revealing the temporal dynamics of emotional evaluation of offers (Boksem & De Cremer, 2010)."
+  },
+  {
+    "construct": "offer acceptance",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "students from the University of Helsinki and Aalto University",
+    "setting": "virtual reality-based economic decision-making game",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A repeated measures ANOVA with fairness (very unfair, unfair, fair, and general), touch (none, visual touch, tactile touch), and emotional expression on acceptance (%) showed significant effects of fairness, F (2.05, 114.88) = 205.06, MSE = 3920.53, p < .001, 2 = .79, and emotional expression, F (1.12, 62.76) = 15.14, MSE = 1778.57, p < .001, 2 = .21, but not touch, F (1.81, 101.24) = 1.29, MSE = 75.59, p = .28, 2 = .02, power = .26."
+  }
+]

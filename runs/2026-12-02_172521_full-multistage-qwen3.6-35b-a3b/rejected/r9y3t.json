@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.1
+    },
+    "record": {
+      "construct": "trust",
+      "normalized_construct": null,
+      "measured_by": "trust items",
+      "population": "121 German participants",
+      "setting": "online experiment",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Trust was measured with two items taken from Wang and Benbasat (2005). A sample item was \"I would strongly rely on the colleague/the automated system.\""
+    }
+  }
+]

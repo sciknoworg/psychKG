@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "ambiguity attitude",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice (2-AFC) task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We quantified ambiguity attitude in humans by comparing preferences between varying risky and partially ambiguous gambles."
+  },
+  {
+    "construct": "trait optimism/pessimism",
+    "normalized_construct": null,
+    "measured_by": "Revised Life Orientation Test (LOT-R)",
+    "population": null,
+    "setting": null,
+    "statistic": "AS = 25%: r = 0.03, p = 0.81; AS = 50%: r = 0.1, p = 0.39; AS = 75%: r = 0.18, p = 0.13",
+    "reliability": null,
+    "justification": "After the experiment, the participants completed the Revised Life Orientation Test (LOT-R) [13]. We used this questionnaire as a measure of trait optimism/pessimism and its results did not affect the participant's payment."
+  }
+]

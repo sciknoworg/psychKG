@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "anchoring heuristic",
+    "normalized_construct": null,
+    "measured_by": "Anchoring Heuristic scenarios",
+    "population": "participants aged 20 to 90 years old",
+    "setting": "online survey via Qualtrics Panels",
+    "statistic": "F(1, 305) = .034, p = .854",
+    "reliability": null,
+    "justification": "We used scenarios listed in Furnham and Boo (2011): height of the tallest redwood tree, length of the Mississippi River, and gestation period of an African elephant."
+  },
+  {
+    "construct": "availability heuristic",
+    "normalized_construct": null,
+    "measured_by": "famous names problem",
+    "population": "participants aged 20 to 90 years old",
+    "setting": "online survey via Qualtrics Panels",
+    "statistic": "F(1, 306) = .389, p = .533",
+    "reliability": null,
+    "justification": "Adapted from Tversky and Kahneman (1973), we used a shortened version of the \"famous names problem\" that was implemented in Braga et al. (2015)."
+  },
+  {
+    "construct": "availability heuristic",
+    "normalized_construct": null,
+    "measured_by": "letter likelihood scenario",
+    "population": "participants aged 20 to 90 years old",
+    "setting": "online survey via Qualtrics Panels",
+    "statistic": "F(1, 306) = .389, p = .533",
+    "reliability": null,
+    "justification": "We also used the letter likelihood scenario from Tversky and Kahneman (1974) for the letters R and K."
+  },
+  {
+    "construct": "recognition heuristic",
+    "normalized_construct": null,
+    "measured_by": "disease prevalence and city population inference tasks",
+    "population": "participants aged 20 to 90 years old",
+    "setting": "online survey via Qualtrics Panels",
+    "statistic": "F(1, 306) = .434, p = .511",
+    "reliability": null,
+    "justification": "We adapted the disease prevalence and city population inference tasks used in Pachur et al. (2009)."
+  },
+  {
+    "construct": "representativeness heuristic",
+    "normalized_construct": null,
+    "measured_by": "Linda problem",
+    "population": "participants aged 20 to 90 years old",
+    "setting": "online survey via Qualtrics Panels",
+    "statistic": "F(1, 306) = .545, p = .461",
+    "reliability": null,
+    "justification": "In the Linda problem, participants were given a description of Linda (e.g., bright, outspoken 31-year-old woman concerned with issues of social justice) and asked to indicate whether it is more probable that Linda is 1) a bank teller or 2) a bank teller that is active in the feminist movement."
+  },
+  {
+    "construct": "representativeness heuristic",
+    "normalized_construct": null,
+    "measured_by": "lawyer vs. engineer base rate problem",
+    "population": "participants aged 20 to 90 years old",
+    "setting": "online survey via Qualtrics Panels",
+    "statistic": "F(1, 306) = .545, p = .461",
+    "reliability": null,
+    "justification": "In the lawyer vs. engineer problem, participants were told that 30 engineers and 70 lawyers were interviewed by psychologists."
+  },
+  {
+    "construct": "representativeness heuristic",
+    "normalized_construct": null,
+    "measured_by": "marble problem",
+    "population": "participants aged 20 to 90 years old",
+    "setting": "online survey via Qualtrics Panels",
+    "statistic": "F(1, 306) = .545, p = .461",
+    "reliability": null,
+    "justification": "In the marble problem, five children are playing a game and 20 marbles are distributed randomly among them."
+  },
+  {
+    "construct": "sunk cost fallacy",
+    "normalized_construct": null,
+    "measured_by": "Sunk Cost Fallacy scenarios",
+    "population": "participants aged 20 to 90 years old",
+    "setting": "online survey via Qualtrics Panels",
+    "statistic": "F(1, 306) = 4.55, p = .034",
+    "reliability": null,
+    "justification": "We used three scenarios adapted from Bruine de Bruin et al. 2014and Strough et al. (2014) and participants decided on a scale from 1 (most likely to stick with plans) to 6 (most likely to cancel plans) how willing they were to forego their plans."
+  }
+]

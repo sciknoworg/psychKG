@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "positive and negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": null,
+    "setting": "online survey",
+    "statistic": "M = 26.85, SD = 7.41) than negative affect (M = 21.74, SD = 7.22; t(640) = 10.43, p < .001)",
+    "reliability": "Cronbach's alpha for the positive and negative affect sub-scales were .88 and .87, respectively.",
+    "justification": "Positive and negative affect were measured using the Positive and Negative Affect Schedule (PANAS) 21,22 . This scale is widely used in the literature on emotion evaluation, and it presents two sub-scales with 10 items each, one for positive affect (e.g., \"Excited\"), and another one for negative affect (e.g., \"Upset\")."
+  },
+  {
+    "construct": "depression, anxiety, and stress",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": null,
+    "setting": "online survey",
+    "statistic": "sample mean scores of .81 (SD = .70), .47 (SD = .52), and .86 (SD = .58), respectively.",
+    "reliability": "Cronbach's alpha for the depression, anxiety and stress sub-scales were .90, .82, and .82, respectively.",
+    "justification": "Mental health status was measured using the short form of the Depression, Anxiety and Stress Scale (DASS-21) 23,24 . This questionnaire contains 21 items, 7 for each sub-scale: depression (e.g., \"I couldn't seem to experience any positive feeling at all\"), anxiety (e.g., \"I was aware of dryness in my mouth\"), and stress (e.g., \"I found it hard to wind down\")."
+  },
+  {
+    "construct": "state empathy",
+    "normalized_construct": null,
+    "measured_by": "Measure of State Empathy (MSE)",
+    "population": null,
+    "setting": "online survey",
+    "statistic": "cognitive (M = 14.07, SD = 3.04), affective (M = 11.36, SD = 4.01), and compassionate state empathy (M = 13.92, SD = 3.25)",
+    "reliability": "Cronbach's alpha for the cognitive, affective, and compassionate state empathy sub-scales were .84, .82, and .66, respectively.",
+    "justification": "State empathy was measured using the Measure of State Empathy (MSE) 25 scale. This is a 9-item scale containing three 3-item 7-point Likert sub-scales (0 = Not at all, 6 = Entirely) to measure state levels of cognitive (\"understanding how someone is feeling, but not necessarily also feeling it\"), affective (\"physically feeling the same way as another person is feeling\"), and compassionate empathy (\"in-the-moment feelings of compassion, sympathy or concern\") 40 ."
+  },
+  {
+    "construct": "psychological impact",
+    "normalized_construct": null,
+    "measured_by": "Impact of Event Scale-Revised (IES-R)",
+    "population": null,
+    "setting": "online survey",
+    "statistic": "sample mean score of 1.58 (SD = .94)",
+    "reliability": "Cronbach's alpha for the IES-R was .93.",
+    "justification": "The psychological impact of COVID-19 was measured using the Impact of Event Scale-Revised (IES-R) 26,27 . This questionnaire measures avoidance (e.g., \"I tried not to think about it\"), intrusion (e.g., \"Any reminders brought back feelings about it\") and hyperarousal (e.g., \"I felt irritable and angry\") after being exposed to a traumatic event."
+  },
+  {
+    "construct": "altruistic and egoistic decisions",
+    "normalized_construct": null,
+    "measured_by": "altruistic/egoistic moral dilemmas",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we presented participants with 20 altruistic/egoistic moral dilemmas 10 . Each of the 20 dilemmas offered a more altruistic and a more egoistic decision alternative."
+  },
+  {
+    "construct": "framing effect responses",
+    "normalized_construct": null,
+    "measured_by": "framing problems",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the framing problems, participants were randomly allocated to one out of four possible conditions: the Asian disease problem-Gain frame, the Asian disease problem-Loss frame, the Financial crisis problem-Gain frame, and the Financial crisis problem-Loss frame."
+  },
+  {
+    "construct": "utilitarian decisions",
+    "normalized_construct": null,
+    "measured_by": "classic utilitarian/non-utilitarian moral dilemmas",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the classic utilitarian/non-utilitarian moral dilemmas, participants were randomly presented with either the Switch or the Footbridge dilemma 43,44 ."
+  },
+  {
+    "construct": "dictator game responses",
+    "normalized_construct": null,
+    "measured_by": "dictator game",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the dictator game, participants were asked to imagine that they entered a room together with a stranger. There, participants would be allocated with 100 euros, and the stranger would not receive any money."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "decision stability",
+    "normalized_construct": null,
+    "measured_by": "Lévy Flights (LF) model",
+    "population": "30 participants",
+    "setting": "re-analysis of behavioral data",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For now, we think it is prudent to conclude that the α parameter in LF models can be interpreted as reflecting a psychologically meaningful construct (viz. decision stability)."
+  }
+]

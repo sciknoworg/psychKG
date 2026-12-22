@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "everyday simulation",
+    "normalized_construct": null,
+    "measured_by": "rating scales for thinking and talking about options",
+    "population": "adults recruited via TurkPrime",
+    "setting": "online questionnaire",
+    "statistic": "b = 4.04 [3.18, 4.89], β = .39 [ 0.30, 0.47], t(510.65) = 9.22, p < .001",
+    "reliability": null,
+    "justification": "Next, participants reported how much they thought about (i.e., mentally simulated) and talked about (i.e., socially simulated) each option over the past week using two separate rating scales from 0 (\"Not at all)\" to 10 (\"All the time\"). The sum of a participant's mental and social simulation ratings was taken as the overall everyday simulation score for that option."
+  },
+  {
+    "construct": "likelihood to choose",
+    "normalized_construct": null,
+    "measured_by": "0 to 100 percent rating scale",
+    "population": "adults recruited via TurkPrime",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each option, likelihood to choose was rated on a scale of 0 to 100 percent. These ratings were made independently, so the sum of a person's ratings for all their options would not necessarily sum to 100."
+  },
+  {
+    "construct": "option valence",
+    "normalized_construct": null,
+    "measured_by": "separate scales for positive and negative valence",
+    "population": "adults recruited via TurkPrime",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Option valence was rated on separate scales for positive and negative valence from 0 (\"Not at all\") to 10 (\"Extremely\"). These were combined into an overall valence score for each option by reverse scoring the negative rating and summing the two (positive rating + (10 -negative rating))."
+  },
+  {
+    "construct": "vividness",
+    "normalized_construct": null,
+    "measured_by": "5-item vividness measure",
+    "population": "adults recruited via TurkPrime",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "On a separate page, participants rated the vividness of their simulation using a 5-item measure with three forward-scored items (e.g., \"To what extent did you see what you imagined in your mind's eye?\") and two reverse-scored items (e.g., \"How difficult was it for you to describe with words what you imagined?\"), adapted from Meyer, Hershfield, Waytz, Mildner, and Tamir (2019)."
+  },
+  {
+    "construct": "snack preference",
+    "normalized_construct": null,
+    "measured_by": "1 to 7 rating scale",
+    "population": "Princeton University students",
+    "setting": "online pre-screening survey and in-lab survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Snack preference was assessed on the same scale used in the pre-screening, ranging from 1 (\"Definitely would not like to eat this\") to 7 (\"Definitely would like to eat this\")."
+  },
+  {
+    "construct": "snack choice",
+    "normalized_construct": null,
+    "measured_by": "binary computer choice task",
+    "population": "Princeton University students",
+    "setting": "laboratory task",
+    "statistic": "χ2 (1, N = 34) = 4.24, p = .04, Cohen's w = .35 [.04, .69]",
+    "reliability": null,
+    "justification": "Participants made a binary choice on the computer screen indicating which snack they would like to take at the end of the experiment. The snacks were presented in a random order."
+  },
+  {
+    "construct": "excitement",
+    "normalized_construct": null,
+    "measured_by": "1 to 7 Likert-type scale",
+    "population": "Princeton University students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As exploratory measures, participants also rated how excited they were to eat the chosen snack and how confident they were in their decision on Likert-type scales ranging from 1 (\"Not at all\") to 7 (\"Extremely\")."
+  },
+  {
+    "construct": "self-oriented thought",
+    "normalized_construct": null,
+    "measured_by": "Rumination-Reflection Questionnaire",
+    "population": "adults recruited via Prolific",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, the Rumination-Reflection Questionnaire assesses the degree to which self-oriented thought is focused on threats and potential losses (i.e., rumination) or driven by curiosity and general interest in the self (i.e., reflection;Trapnell & Campbell, 1999)."
+  },
+  {
+    "construct": "excitement for chosen video",
+    "normalized_construct": null,
+    "measured_by": "1 to 7 rating scale",
+    "population": "adults recruited via Prolific",
+    "setting": "online questionnaire",
+    "statistic": "t(279.17) = 2.60, p < .01, d = .31",
+    "reliability": null,
+    "justification": "After making their decision, but prior to watching the video, participants rated how excited they were to watch the chosen video, from 1 (\"Not at all\") to 7 (\"Extremely\"), and how certain they were that they chose the better video, from 1 (\"Not at all\") to 7 (\"Extremely\")."
+  },
+  {
+    "construct": "enjoyment of chosen video",
+    "normalized_construct": null,
+    "measured_by": "1 to 7 rating scale",
+    "population": "adults recruited via Prolific",
+    "setting": "online questionnaire",
+    "statistic": "t(276.76) = 0.74, p = .46, d = .09",
+    "reliability": null,
+    "justification": "After watching the video, participants rated their enjoyment of the video from 1 (\"Did not enjoy it at all\") to 7 (\"Extremely enjoyed it\"), how certain they were that they chose the better video from 1 (\"Not at all certain\") to 7 (\"Extremely certain\"), and how much they regretted their choice from 1 (\"Do not regret it at all\") to 7 (\"Extremely regret it\")."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "trust in automation",
+    "normalized_construct": null,
+    "measured_by": "Lee and Moray's (1994) two item questionnaire of trust in automation and self-confidence",
+    "population": "USA nationals living in the USA",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our primary measure of relative trust in automation was derived from Lee and Moray's (1994) two item questionnaire of trust in automation and self-confidence."
+  },
+  {
+    "construct": "self-confidence",
+    "normalized_construct": null,
+    "measured_by": "Lee and Moray's (1994) two item questionnaire of trust in automation and self-confidence",
+    "population": "USA nationals living in the USA",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to indicate their level of confidence in their ability to match faces accurately (self-confidence), along with their level of trust in the sAFRS to accurately judge whether two photographs show the same person (trust in automation)."
+  },
+  {
+    "construct": "relative trust in automation",
+    "normalized_construct": null,
+    "measured_by": "Lee and Moray's (1994) two item questionnaire of trust in automation and self-confidence",
+    "population": "USA nationals living in the USA",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our primary measure of relative trust in automation was derived from Lee and Moray's (1994) two item questionnaire of trust in automation and self-confidence."
+  },
+  {
+    "construct": "estimated accuracy",
+    "normalized_construct": null,
+    "measured_by": "Trust in automation questionnaire",
+    "population": "USA nationals living in the USA",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to indicate their confidence in their face matching ability, estimate their accuracy on the task, and whether they believed their unassisted performance would be below or above the average human."
+  },
+  {
+    "construct": "preferred partner",
+    "normalized_construct": null,
+    "measured_by": "Trust in automation questionnaire",
+    "population": "USA nationals living in the USA",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were allocated to a Preferred Partner Condition (human, sAFRS) based on their response to a direct question about whether they would prefer a human or sAFRS partner if they were to do the task again."
+  },
+  {
+    "construct": "face matching performance",
+    "normalized_construct": null,
+    "measured_by": "Glasgow Face Matching Test 2 (GFMT2-S)",
+    "population": "USA nationals living in the USA",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in Experiment 2 completed the short version of the Glasgow Face Matching Test 2 (GFMT2-S; White et al., 2022)."
+  },
+  {
+    "construct": "face matching performance",
+    "normalized_construct": null,
+    "measured_by": "Expertise in Facial Comparison Test (EFCT)",
+    "population": "USA nationals living in the USA",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Briefly, these participants completed the Expertise in Facial Comparison Test (EFCT; White, Phillips, et al., 2015) in two phases: an unassisted baseline phase, and an aided task phase where they were shown the identification decision made by an sAFRS prior to making their own response."
+  }
+]

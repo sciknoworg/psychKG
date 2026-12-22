@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "change detection",
+    "normalized_construct": null,
+    "measured_by": "one-shot change detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task was a one-shot change detection task with either an OR or an AND response rule."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "one-shot change detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, we sought to diagnose the processing architecture of change detection decisions using two luminance discs of different polarity presented at different locations (see Figure 3)."
+  },
+  {
+    "construct": "processing architecture",
+    "normalized_construct": null,
+    "measured_by": "double factorial paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the current study, we make use of the double factorial paradigm, which allows us to use Systems Factorial Technology to compute a number of non-parametric measures for which the preceding models make qualitatively unique predictions (Little, Altieri, et al., 2017;Townsend & Nozawa, 1995)."
+  },
+  {
+    "construct": "workload capacity",
+    "normalized_construct": null,
+    "measured_by": "Systems Factorial Technology (SFT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We additionally considered the efficiency of detecting one change versus detecting two changes using the Systems Factorial Technology measure of workload capacity Townsend and Nozawa (1995)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "one-shot change detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "RTs were collected using a calibrated response time box (Li, Liang, Kleiner, & Lu, 2010)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "one-shot change detection task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were then told whether their response was correct, incorrect, or too slow (in the event of taking longer than 5000 ms to respond)."
+  }
+]

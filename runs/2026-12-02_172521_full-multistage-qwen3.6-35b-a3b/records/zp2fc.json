@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "preferences",
+    "normalized_construct": null,
+    "measured_by": "eye fixations",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We apply this approach to the problem of inferring human preferences over food items from visual fixations between those items made during the decision-making process."
+  },
+  {
+    "construct": "utilities",
+    "normalized_construct": null,
+    "measured_by": "liking ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Prior to all choices, participants provided liking ratings (utilities) over the full set of items."
+  },
+  {
+    "construct": "preferences",
+    "normalized_construct": null,
+    "measured_by": "self-reported preferences",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We thus compared the ability of different Transformers to predict real human self-reported preferences, varying whether the Transformers were trained using simulated data only, human data only, or pretrained on simulated data and fine-tuned using human data."
+  },
+  {
+    "construct": "utilities",
+    "normalized_construct": null,
+    "measured_by": "self-reported preferences",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We next sought to examine the ability of Transformers trained on fixation and choice data to predict human self-reported utilities of items from fixations and choices over those items."
+  },
+  {
+    "construct": "utilities",
+    "normalized_construct": null,
+    "measured_by": "eye fixations",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We first test whether we can simply invert the model; that is, we provide neural networks with a sequence of simulated fixations followed by a choice and test whether they output correct utilities over the three items."
+  },
+  {
+    "construct": "preferences",
+    "normalized_construct": null,
+    "measured_by": "trinary choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this, we validate the approach using real human data on a trinary choice task, reported in ."
+  }
+]

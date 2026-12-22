@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk-taking behavior",
+    "normalized_construct": null,
+    "measured_by": "Balloon Analogue Risk Task (BART)",
+    "population": "late adolescent girls",
+    "setting": "laboratory task",
+    "statistic": "participants pumped less in the peer competition condition (M = 5.36, SD = 1.02) relative to the single condition (M = 5.65, SD = 0.72), F(1, 25) = 7.36, p = .012, partial η 2 = 0.242.",
+    "reliability": null,
+    "justification": "In this study, we used the BART (Lejuez et al., 2002) to measure participants' risktaking behavior."
+  },
+  {
+    "construct": "emotion",
+    "normalized_construct": null,
+    "measured_by": "10-items positive and negative affective scale (PNAS)",
+    "population": "late adolescent girls",
+    "setting": "self-report survey",
+    "statistic": "The results of the manipulation check showed that there were no significant differences in positive or negative emotions between single and competition condition (ps = 0.09~0.54).",
+    "reliability": null,
+    "justification": "Participants were asked to provide a self-reported manipulation check, which included (a) emotion under two conditions by using the 10-items positive and negative affective scale (PNAS; Watson et al., 1988);"
+  },
+  {
+    "construct": "task intensity",
+    "normalized_construct": null,
+    "measured_by": "9-point Likert scale",
+    "population": "late adolescent girls",
+    "setting": "self-report survey",
+    "statistic": "the intensity of the task was higher for the competition condition (M = 6.50, SD = 1.75) than for the single condition (M = 4.38, SD = 1.93), t = -5.43, p < .001, Hedges' g = 1.15.",
+    "reliability": null,
+    "justification": "(b) the intensity of the task (i.e., \"How intense you perceived in the task you just performed\") under two conditions with a 9-point Likert scale ranging from 1(not at all) to 9 (extremely);"
+  },
+  {
+    "construct": "task authenticity",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "late adolescent girls",
+    "setting": "self-report survey",
+    "statistic": "the average score of the participants on the question of task authenticity was 5.00 (SD = 1.38)",
+    "reliability": null,
+    "justification": "(c) the authenticity of the tasks (i.e., \"I believe that I was playing with a real student in the lab next door\") with a 7-point Likert scale ranging from 1 (not at all) to 7 (extremely)."
+  }
+]

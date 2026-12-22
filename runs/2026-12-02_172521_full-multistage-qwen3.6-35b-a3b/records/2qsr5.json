@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale (IUS)",
+    "population": "adults (≥ 18 years)",
+    "setting": "self-report survey",
+    "statistic": "β = .32",
+    "reliability": ".91",
+    "justification": "IU was assessed using the German version (Gerlach et al., 2008) of the Intolerance of Uncertainty Scale (Freeston et al., 1994)."
+  },
+  {
+    "construct": "Indecisiveness",
+    "normalized_construct": null,
+    "measured_by": "Indecisiveness Scale",
+    "population": "adults (≥ 18 years)",
+    "setting": "self-report survey",
+    "statistic": "β = .59",
+    "reliability": ".89",
+    "justification": "Trait indecisiveness was measured using the 11-item version (Rassin et al., 2007) of the Indecisiveness Scale (Frost & Shows, 1993), the most common measure of indecisiveness (Rassin, 2007)."
+  },
+  {
+    "construct": "Safety behavior",
+    "normalized_construct": null,
+    "measured_by": "Safety Behavior Ratings",
+    "population": "adults (≥ 18 years)",
+    "setting": "self-report survey",
+    "statistic": "Cohen's d = 1.23",
+    "reliability": ".77",
+    "justification": "To assess whether participants rated the presented behavior as a maladaptive safety behavior, eight items were developed."
+  }
+]

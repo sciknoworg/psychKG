@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "risk-attitudes",
+    "normalized_construct": null,
+    "measured_by": "visual analog scales",
+    "population": "Japanese university students",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective risk-attitudes were assessed before and after each block using visual analog scales."
+  },
+  {
+    "construct": "subjective satisfaction",
+    "normalized_construct": null,
+    "measured_by": "visual analog scales",
+    "population": "Japanese university students",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants provided subjective ratings of risk-attitude and satisfaction by manipulating the slider on a visual analog scale (VAS)."
+  },
+  {
+    "construct": "risk-attitudes",
+    "normalized_construct": null,
+    "measured_by": "temporal response task",
+    "population": "Japanese university students",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For this purpose, participants were required to perform a temporal response task (Experiments 1-2) and a reach movement task (Experiment 3) with instructions on subjective risk-attitudes."
+  },
+  {
+    "construct": "risk-attitudes",
+    "normalized_construct": null,
+    "measured_by": "reach movement task",
+    "population": "Japanese university students",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed a temporal response task (Experiments 1-2) and a reach movement task (Experiment 3) task with instructions on subjective risk-attitudes."
+  }
+]

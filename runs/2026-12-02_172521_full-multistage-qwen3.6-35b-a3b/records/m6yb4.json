@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "boredom",
+    "normalized_construct": null,
+    "measured_by": "Demand and boredom self-report ratings",
+    "population": "undergraduate students",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block, participants were asked two self-report questions for each task they had seen in the previous block: \"how mentally demanding was the [task type] deck?\" and \"how boring was the [task type] deck?\". Ratings were obtained on a 7-point Likert scale, with 1 indicating low demand or boredom, and 7 indicating the highest level of demand or boredom."
+  },
+  {
+    "construct": "mental demand",
+    "normalized_construct": null,
+    "measured_by": "Demand and boredom self-report ratings",
+    "population": "undergraduate students",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After each block, participants were asked two self-report questions for each task they had seen in the previous block: \"how mentally demanding was the [task type] deck?\" and \"how boring was the [task type] deck?\". Ratings were obtained on a 7-point Likert scale, with 1 indicating low demand or boredom, and 7 indicating the highest level of demand or boredom."
+  },
+  {
+    "construct": "mental effort",
+    "normalized_construct": null,
+    "measured_by": "demand-selection task",
+    "population": "undergraduate students",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The work presented here investigates how context-the alternative tasks present and the environmental context-impacts people's aversion to exerting cognitive effort and avoiding boredom via a demand-selection task."
+  },
+  {
+    "construct": "mental effort",
+    "normalized_construct": null,
+    "measured_by": "Add-1 task",
+    "population": "undergraduate students",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Add-1 and Add-3 tasks were introduced by Kahneman et al. (1968) and later used by Wu and colleagues (2023)."
+  },
+  {
+    "construct": "mental effort",
+    "normalized_construct": null,
+    "measured_by": "Add-3 task",
+    "population": "undergraduate students",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Add-1 and Add-3 tasks were introduced by Kahneman et al. (1968) and later used by Wu and colleagues (2023)."
+  },
+  {
+    "construct": "boredom",
+    "normalized_construct": null,
+    "measured_by": "Do-Nothing task",
+    "population": "undergraduate students",
+    "setting": "online and laboratory settings",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Do-Nothing task consisted of, as the name implies, doing nothing. Specifically, participants saw a prompt on the screen, \"do nothing\", for 10 seconds and were required to sit and wait for the trial to end."
+  }
+]

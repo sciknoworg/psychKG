@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "intertemporal choice preference",
+    "normalized_construct": null,
+    "measured_by": "choice trials",
+    "population": "38 participants recruited through Prolific",
+    "setting": "online experiment via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects would indicate which option they preferred by simply pressing the left or right mouse button to select the respective prospect."
+  },
+  {
+    "construct": "willingness-to-pay judgments",
+    "normalized_construct": null,
+    "measured_by": "slider tool on Qualtrics",
+    "population": "38 participants recruited through Prolific",
+    "setting": "online experiment via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the pricing trials, participants entered their willingness to pay (buying) prices using a slider tool on Qualtrics that ranged from $0 (the minimum payoff in the experiment) to $30 (the maximum payoff across all trials of the experiment)."
+  }
+]

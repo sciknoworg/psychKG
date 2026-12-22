@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "prosocial decision-making",
+    "normalized_construct": null,
+    "measured_by": "modified dictator game",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this, we exposed younger and older adults to a widely used task to measure prosociality (modified dictator game, Hutcherson et al., 2015)."
+  },
+  {
+    "construct": "inhibitory control",
+    "normalized_construct": null,
+    "measured_by": "Inhibitory control battery",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate whether inhibitory control moderates the relationship between adult age and the way values for oneself and others are integrated, we used a previously validated, computerized task battery designed to assess (amongst other constructs) inhibition performance (adopted from Wolff et al., 2016)."
+  },
+  {
+    "construct": "inhibitory control",
+    "normalized_construct": null,
+    "measured_by": "Go-Nogo task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The three inhibition tasks included a Go-Nogo, Stroop, and Stop Signal task (see Table 2 for details)."
+  },
+  {
+    "construct": "inhibitory control",
+    "normalized_construct": null,
+    "measured_by": "Stroop task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The three inhibition tasks included a Go-Nogo, Stroop, and Stop Signal task (see Table 2 for details)."
+  },
+  {
+    "construct": "inhibitory control",
+    "normalized_construct": null,
+    "measured_by": "Stop Signal task",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The three inhibition tasks included a Go-Nogo, Stroop, and Stop Signal task (see Table 2 for details)."
+  },
+  {
+    "construct": "fluid abilities",
+    "normalized_construct": null,
+    "measured_by": "Cognitive functioning battery",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We characterized differences between YA and OA in cognitive functioning by adopting a previously used task battery (Reiter et al., 2017) that included the following tests: Trail Making tests A and B (TMT A and B; Reitan, 1955), the Identical Pictures test (IDP; Ekstrom et al., 1976), the Digit Span backward (DSb; Wechsler, 1997), and the Spot A Word test (SAW; Lindenberger et al., 1993)."
+  },
+  {
+    "construct": "verbal abilities",
+    "normalized_construct": null,
+    "measured_by": "Cognitive functioning battery",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "SAW scores (performance and RT), were used for the average composite score of verbal capacities."
+  },
+  {
+    "construct": "fluid abilities",
+    "normalized_construct": null,
+    "measured_by": "Trail Making tests A and B",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To derive the average composite of fluid abilities, we assessed processing speed with the IDP, working memory with the DSb, visual attention with the TMT A, and complex attention with the TMT B."
+  },
+  {
+    "construct": "fluid abilities",
+    "normalized_construct": null,
+    "measured_by": "Identical Pictures test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To derive the average composite of fluid abilities, we assessed processing speed with the IDP, working memory with the DSb, visual attention with the TMT A, and complex attention with the TMT B."
+  },
+  {
+    "construct": "fluid abilities",
+    "normalized_construct": null,
+    "measured_by": "Digit Span backward",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To derive the average composite of fluid abilities, we assessed processing speed with the IDP, working memory with the DSb, visual attention with the TMT A, and complex attention with the TMT B."
+  },
+  {
+    "construct": "verbal abilities",
+    "normalized_construct": null,
+    "measured_by": "Spot A Word test",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "SAW scores (performance and RT), were used for the average composite score of verbal capacities."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "EmpaToM paradigm",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The EmpaToM (Kanske et al., 2015;Tholen et al., 2020), a video-based social understanding task, was designed to measure empathy, compassion, and Theory of Mind (ToM) within the same individual and task."
+  },
+  {
+    "construct": "compassion",
+    "normalized_construct": null,
+    "measured_by": "EmpaToM paradigm",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The EmpaToM (Kanske et al., 2015;Tholen et al., 2020), a video-based social understanding task, was designed to measure empathy, compassion, and Theory of Mind (ToM) within the same individual and task."
+  },
+  {
+    "construct": "Theory of Mind",
+    "normalized_construct": null,
+    "measured_by": "EmpaToM paradigm",
+    "population": "younger and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The EmpaToM (Kanske et al., 2015;Tholen et al., 2020), a video-based social understanding task, was designed to measure empathy, compassion, and Theory of Mind (ToM) within the same individual and task."
+  }
+]

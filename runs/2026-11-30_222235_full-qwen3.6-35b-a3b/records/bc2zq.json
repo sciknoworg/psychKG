@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "four-point scale",
+    "population": "24 participants",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After responding, they reported confidence in their choice on a four-point scale."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "three-choice dot numerosity discrimination task",
+    "population": "24 participants",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During each trial, participants were required to choose the stimulus of the greatest numerosity by pressing the up, left, or right arrow key as quickly as possible."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "three-choice dot numerosity discrimination task",
+    "population": "24 participants",
+    "setting": "laboratory computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They had 3,000 ms to make their choice, and if they failed to respond within this time, a warning message appeared, and the trial was excluded from subsequent data analyses."
+  }
+]

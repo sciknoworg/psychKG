@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision ratings",
+    "normalized_construct": null,
+    "measured_by": "decision task",
+    "population": "Japanese undergraduates and general participants",
+    "setting": "computer-based and online tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the decision task for verbal and numerical probabilities, the participants answered each phrase (or numerical probability) once. The participants answered 16 (or 11) questions regarding verbal (or numerical) probabilities. The decision rating was recorded on a scale of 101 points ranging from 0 (do not recommend at all) to 100 (absolutely)."
+  },
+  {
+    "construct": "choice of directionality",
+    "normalized_construct": null,
+    "measured_by": "phrase choice task",
+    "population": "Japanese participants",
+    "setting": "online tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We conducted a phrase choice task. Participants were asked to choose the phrase out of 16 that would be the most appropriate to convey the probability of treatment effectiveness. The 16 phrases were the same verbal probabilities (eight positive and eight negative expressions) as those used in Experiments 1 and 2."
+  }
+]

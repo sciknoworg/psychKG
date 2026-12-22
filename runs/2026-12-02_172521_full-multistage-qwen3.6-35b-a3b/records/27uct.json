@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "incidental anger",
+    "normalized_construct": null,
+    "measured_by": "Autobiographical emotional memory task",
+    "population": "124 adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To elicit incidental emotions, we implemented a procedure that is considered highly reliable for this purpose (Mills & D'Mello, 2014): participants were asked to recall, and then briefly write down, an autobiographical emotional experience belonging to one of three emotion categories, that is anger, gratitude, and happiness."
+  },
+  {
+    "construct": "incidental gratitude",
+    "normalized_construct": null,
+    "measured_by": "Autobiographical emotional memory task",
+    "population": "124 adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To elicit incidental emotions, we implemented a procedure that is considered highly reliable for this purpose (Mills & D'Mello, 2014): participants were asked to recall, and then briefly write down, an autobiographical emotional experience belonging to one of three emotion categories, that is anger, gratitude, and happiness."
+  },
+  {
+    "construct": "incidental happiness",
+    "normalized_construct": null,
+    "measured_by": "Autobiographical emotional memory task",
+    "population": "124 adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To elicit incidental emotions, we implemented a procedure that is considered highly reliable for this purpose (Mills & D'Mello, 2014): participants were asked to recall, and then briefly write down, an autobiographical emotional experience belonging to one of three emotion categories, that is anger, gratitude, and happiness."
+  },
+  {
+    "construct": "deceptive behaviour",
+    "normalized_construct": null,
+    "measured_by": "Temptation to Lie Card Game (TLCG)",
+    "population": "124 adults",
+    "setting": "online task",
+    "statistic": "z = -11.60, p < 0.001",
+    "reliability": null,
+    "justification": "The Temptation to Lie Card Game is an experimental paradigm that investigates intentional deceiving related to monetary reward."
+  },
+  {
+    "construct": "self-deception",
+    "normalized_construct": null,
+    "measured_by": "Balance Inventory of Desirable Responding - Short Version (BIDR-SV)",
+    "population": "124 adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following, they completed three questionnaires tapping into relevant individual dispositions, i.e., the Balance Inventory of Desirable Responding - Short Version (BIDR-SV) (Bobbio & Manganelli, 2011), which measures self-deception and impression management, both related to social desirability;"
+  },
+  {
+    "construct": "impression management",
+    "normalized_construct": null,
+    "measured_by": "Balance Inventory of Desirable Responding - Short Version (BIDR-SV)",
+    "population": "124 adults",
+    "setting": "online questionnaire",
+    "statistic": "ρ = -0.40, p < 0.001",
+    "reliability": null,
+    "justification": "Following, they completed three questionnaires tapping into relevant individual dispositions, i.e., the Balance Inventory of Desirable Responding - Short Version (BIDR-SV) (Bobbio & Manganelli, 2011), which measures self-deception and impression management, both related to social desirability;"
+  },
+  {
+    "construct": "Machiavellianism",
+    "normalized_construct": null,
+    "measured_by": "Machiavellian Personality Scale (MPS)",
+    "population": "124 adults",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "the Machiavellian Personality Scale (MPS) (Dahling et al., 2009), which measures people's propensity to distrust others, engage in amoral manipulation, seek control over others, and seek status for oneself."
+  },
+  {
+    "construct": "distrust for others",
+    "normalized_construct": null,
+    "measured_by": "Machiavellian Personality Scale (MPS)",
+    "population": "124 adults",
+    "setting": "online questionnaire",
+    "statistic": "ρ = 0.37, p < 0.001",
+    "reliability": null,
+    "justification": "the Machiavellian Personality Scale (MPS) (Dahling et al., 2009), which measures people's propensity to distrust others, engage in amoral manipulation, seek control over others, and seek status for oneself."
+  },
+  {
+    "construct": "amorality",
+    "normalized_construct": null,
+    "measured_by": "Machiavellian Personality Scale (MPS)",
+    "population": "124 adults",
+    "setting": "online questionnaire",
+    "statistic": "ρ = 0.37, p < 0.001",
+    "reliability": null,
+    "justification": "the Machiavellian Personality Scale (MPS) (Dahling et al., 2009), which measures people's propensity to distrust others, engage in amoral manipulation, seek control over others, and seek status for oneself."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "16-item short form of the Need for Cognition Scale",
+    "population": "Healthy participants aged 18 to 30 years",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "NFC was assessed using the 16-item short form of the Need for Cognition Scale 26,27 ."
+  },
+  {
+    "construct": "Subjective value",
+    "normalized_construct": null,
+    "measured_by": "Cognitive and Affective Discounting (CAD) Paradigm",
+    "population": "Healthy participants aged 18 to 30 years",
+    "setting": "computer-based paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We replicated the analysis of Westbrook and colleagues with an adapted version, the Cognitive and Affective Discounting (CAD) Paradigm. It quantifies SVs without assuming that the easiest level is preferred, thereby enabling the assessment of SVs for tasks without objective order of task load."
+  },
+  {
+    "construct": "Perceived task load",
+    "normalized_construct": null,
+    "measured_by": "6-item NASA Task Load Index (NASA-TLX)",
+    "population": "Healthy participants aged 18 to 30 years",
+    "setting": "tablet survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess perceived task load, we used the 6-item NASA Task Load Index (NASA-TLX) 29 , where participants evaluate their subjective perception of mental load, physical load, effort, frustration, performance, and time pressure during the task on a 20-point scale."
+  },
+  {
+    "construct": "Task aversiveness",
+    "normalized_construct": null,
+    "measured_by": "Aversiveness item",
+    "population": "Healthy participants aged 18 to 30 years",
+    "setting": "tablet survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each level, participants filled out the NASA-TLX on a tablet, plus an item with the same response scale, asking them how aversive they found this n-back level."
+  },
+  {
+    "construct": "Working memory performance",
+    "normalized_construct": null,
+    "measured_by": "n-back task",
+    "population": "Healthy participants aged 18 to 30 years",
+    "setting": "computer-based paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "One task that is often used to investigate effort is the n-back task, a working memory task in which a continuous stream of stimuli, e.g. letters, is presented on screen."
+  },
+  {
+    "construct": "Reaction time",
+    "normalized_construct": null,
+    "measured_by": "n-back task",
+    "population": "Healthy participants aged 18 to 30 years",
+    "setting": "computer-based paradigm",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The n-back task is well suited to investigate effort because it is an almost continuous manipulation of task load as has been shown by monotonic increases in error rates, reaction times 4 , and brain activity in areas associated with working memory 5,6 ."
+  }
+]

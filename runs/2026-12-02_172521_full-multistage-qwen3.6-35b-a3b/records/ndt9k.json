@@ -1,0 +1,202 @@
+[
+  {
+    "construct": "state loneliness",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Measures of self-reported state loneliness (0-100), social craving (0-100), boredom (100) and current affect (using the Positive and Negative Affect Schedule (PANAS 70 ) were also acquired at the beginning of the baseline session."
+  },
+  {
+    "construct": "chronic loneliness",
+    "normalized_construct": null,
+    "measured_by": "UCLA loneliness scale",
+    "population": "adolescents aged 16-19 years",
+    "setting": "online screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report exploratory analyses assessing interactions between individual differences in trait anxiety and depression, in addition to measures of chronic loneliness (UCLA loneliness scale 27 ) collected during the online screening, and the effects of our experimental manipulations in the SI."
+  },
+  {
+    "construct": "reward seeking",
+    "normalized_construct": null,
+    "measured_by": "effort-based decision making (EBDM) task",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure reward seeking, we used an effort-based decision making (EBDM) task with three factors: reward (high/low), effort (high/low) and context (social/non-social)."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reinforcement and reversal learning (RL) task",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used a probabilistic reinforcement and reversal learning (RL) task 29 to measure how isolation affects the ability to learn stimulus-reinforcement associations, and to reverse them, based on probabilistic feedback."
+  },
+  {
+    "construct": "current affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Measures of self-reported state loneliness (0-100), social craving (0-100), boredom (100) and current affect (using the Positive and Negative Affect Schedule (PANAS 70 ) were also acquired at the beginning of the baseline session."
+  },
+  {
+    "construct": "boredom",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Measures of self-reported state loneliness (0-100), social craving (0-100), boredom (100) and current affect (using the Positive and Negative Affect Schedule (PANAS 70 ) were also acquired at the beginning of the baseline session."
+  },
+  {
+    "construct": "social craving",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Measures of self-reported state loneliness (0-100), social craving (0-100), boredom (100) and current affect (using the Positive and Negative Affect Schedule (PANAS 70 ) were also acquired at the beginning of the baseline session."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Index (STAI)",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the beginning of the baseline session, participants completed self-report questionnaires assessing trait and state anxiety (the State Trait Anxiety Index (STAI 68 )) and depression (the Center for Epidemiological Studies Depression (CES-D) scale) 69 ."
+  },
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State Trait Anxiety Index (STAI)",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the beginning of the baseline session, participants completed self-report questionnaires assessing trait and state anxiety (the State Trait Anxiety Index (STAI 68 )) and depression (the Center for Epidemiological Studies Depression (CES-D) scale) 69 ."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiological Studies Depression (CES-D) scale",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the beginning of the baseline session, participants completed self-report questionnaires assessing trait and state anxiety (the State Trait Anxiety Index (STAI 68 )) and depression (the Center for Epidemiological Studies Depression (CES-D) scale) 69 ."
+  },
+  {
+    "construct": "neural reward sensitivity",
+    "normalized_construct": null,
+    "measured_by": "monetary incentive delay (MID) task",
+    "population": "adolescents aged 16-19 years",
+    "setting": "functional magnetic resonance imaging (fMRI)",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MID task is a well-established task used to study neural correlates of reward anticipation (i.e., winning money) and was used here as a marker of neural reward sensitivity."
+  },
+  {
+    "construct": "exploration",
+    "normalized_construct": null,
+    "measured_by": "computational reinforcement learning and decision-making model",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then extracted the population-level mean posterior distributions of each parameter estimated by the model: learning rates (learning_pos and learning_neg) and inverse temperature (beta; a measure of exploration)."
+  },
+  {
+    "construct": "perseverative errors",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reinforcement and reversal learning (RL) task",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we assessed perseverative errors, which were quantified as two or more consecutive errors following reversal (following methods of Crawley et al. 2020 30 )."
+  },
+  {
+    "construct": "learning rates",
+    "normalized_construct": null,
+    "measured_by": "computational reinforcement learning and decision-making model",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess learning during the task, we first extracted the trial-by-trial responses for each participant, then employed a computational reinforcement learning model for probabilistic reversal learning using a hierarchical Bayesian modelling approach 73 to estimate the learning rates for each participant."
+  },
+  {
+    "construct": "inverse temperature",
+    "normalized_construct": null,
+    "measured_by": "computational reinforcement learning and decision-making model",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then extracted the population-level mean posterior distributions of each parameter estimated by the model: learning rates (learning_pos and learning_neg) and inverse temperature (beta; a measure of exploration)."
+  },
+  {
+    "construct": "social connectedness",
+    "normalized_construct": null,
+    "measured_by": "online screening questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": "online screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Individuals first completed an online screening questionnaire to assess eligibility and social connectedness."
+  },
+  {
+    "construct": "number of close friends",
+    "normalized_construct": null,
+    "measured_by": "online screening questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": "online screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Interested individuals completed a screening questionnaire to assess eligibility for the study (questionnaire data was collected using Qualtrics 65 , which we adapted to number of close friends to simplify the question for our adolescent sample); and (b) Number of social interactions in the past month: counting face-to-face and virtual social interactions that were primarily social in nature (i.e., excluding professional interactions, like talking to a doctor, teacher, or hairdresser)."
+  },
+  {
+    "construct": "number of social interactions",
+    "normalized_construct": null,
+    "measured_by": "online screening questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": "online screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Interested individuals completed a screening questionnaire to assess eligibility for the study (questionnaire data was collected using Qualtrics 65 , which we adapted to number of close friends to simplify the question for our adolescent sample); and (b) Number of social interactions in the past month: counting face-to-face and virtual social interactions that were primarily social in nature (i.e., excluding professional interactions, like talking to a doctor, teacher, or hairdresser)."
+  },
+  {
+    "construct": "alcohol craving",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, participants were asked whether they drink alcohol and whether they vape (at least once per month). If yes, participants were asked to rate their current urge to drink alcohol and to vape on a scale from (0) not at all to (100) extremely."
+  },
+  {
+    "construct": "vape craving",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaire",
+    "population": "adolescents aged 16-19 years",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, participants were asked whether they drink alcohol and whether they vape (at least once per month). If yes, participants were asked to rate their current urge to drink alcohol and to vape on a scale from (0) not at all to (100) extremely."
+  }
+]

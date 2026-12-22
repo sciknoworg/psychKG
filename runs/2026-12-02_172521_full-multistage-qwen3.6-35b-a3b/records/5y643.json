@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "exploration/exploitation trade-off",
+    "normalized_construct": null,
+    "measured_by": "two-armed contextual bandit task",
+    "population": "students from UNSW Sydney",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To summarise, the overall aim of the current study was to directly compare how participants perform the EE trade-off in both choice and attention when uncertainty was expected versus when it was unexpected. This was accomplished by employing a contextual two-armed bandit task, which made it possible to assess the EE trade-off in both choice and attention."
+  },
+  {
+    "construct": "choice behaviour",
+    "normalized_construct": null,
+    "measured_by": "two-armed contextual bandit task",
+    "population": "students from UNSW Sydney",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This was accomplished by employing a contextual two-armed bandit task, which made it possible to assess the EE trade-off in both choice and attention."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Tobii TX-300 eye-tracker",
+    "population": "students from UNSW Sydney",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' gaze was tracked using a Tobii TX-300 eye-tracker (Tobii Technology, Danderyd, Sweden) connected to a 23-inch monitor (1920 by 1080 pixels) that sampled gaze location at 300 Hz."
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "learned predictiveness design",
+    "population": "students from UNSW Sydney",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the EE trade-off in attention, the current paper employs a version of the learned predictiveness design (Le Pelley & McLaren, 2003)."
+  }
+]

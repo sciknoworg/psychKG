@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Intoxication language",
+    "normalized_construct": null,
+    "measured_by": "Intoxication Language",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Text-entry items asked for up to three terms describing a person at each of the following intoxication levels: low, moderate, and severe. These items were adapted from Linden-Carmichael et al. 2021."
+  },
+  {
+    "construct": "Standard drinks definitions",
+    "normalized_construct": null,
+    "measured_by": "Standard Drinks",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Text-entry items asked for the number of standard drinks an adult male must consume over two hours to achieve low, moderate, and severe intoxication. These items were replicated to assess female consumption."
+  },
+  {
+    "construct": "BAC definitions",
+    "normalized_construct": null,
+    "measured_by": "BAC",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported the BAC they associate with low, moderate, and severe intoxication via text-entry items. There were provided with an explanation of BAC and its parameters according to the ADF (2017): This is the legal limit for driving in Australia.'"
+  },
+  {
+    "construct": "Symptoms of intoxication",
+    "normalized_construct": null,
+    "measured_by": "Symptoms",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Three multi-answer items explored the symptoms associated with low, moderate, and severe intoxication. Participants selected any of the 21 response options they believed matched each intoxication level."
+  },
+  {
+    "construct": "Alcohol-induced impairment thresholds",
+    "normalized_construct": null,
+    "measured_by": "Alcohol-Induced Impairment Thresholds",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated when alcohol impairs a person's memory for events in terms of intoxication level (low, moderate, or severe), standard drinks, and BAC. All three items were adapted from Monds et al. (2021a). These items were repeated to determine thresholds for impaired capacity for sexual consent."
+  },
+  {
+    "construct": "Perceived accuracy of judging intoxication",
+    "normalized_construct": null,
+    "measured_by": "Intoxication Assessment",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participates rated the accuracy of their ability to judge their own intoxication level. Responses were delivered on a 7-point Likert scale (1 = Not accurately at all, 7 = Extremely accurately), where higher scores indicated greater perceived accuracy."
+  },
+  {
+    "construct": "Perceived difficulty of judging intoxication",
+    "normalized_construct": null,
+    "measured_by": "Intoxication Assessment",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Four items asked participants to rate the difficulty of judging another person's degree of intoxication when they are sober and at a low, moderate, and severe level of intoxication. Responses were delivered on a 7-point Likert scale (1 = Not difficult at all, 7 = Extremely difficult), where higher scores indicated greater difficulty."
+  },
+  {
+    "construct": "Preferred forms of intoxication evidence",
+    "normalized_construct": null,
+    "measured_by": "Intoxication Evidence",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A twelve-item measure assessed preferred evidence formats when judging a person's intoxication status and its relevance to a legal case. Responses were delivered on a 7-point Likert scale (1 = Not helpful at all, 7 = Extremely helpful), where higher scores indicated greater usefulness."
+  },
+  {
+    "construct": "Alcohol stigma",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Stigma",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A four-item measure adapted from Dilevski et al. (2022) assessed alcohol stigma. Responses to each statement (e.g., 'Would you be afraid to talk to someone who consumed alcohol?') were delivered on a 5-point Likert scale (1 = Definitely not, 5 = Definitely)."
+  },
+  {
+    "construct": "Personal alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test - Consumption (AUDIT-C)",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The three-item Alcohol Use Disorders Identification Test -Consumption (AUDIT-C; Bush et al., 1998) assessed personal alcohol consumption. Higher total scores indicated greater alcohol consumption."
+  },
+  {
+    "construct": "Alcohol-related work and training",
+    "normalized_construct": null,
+    "measured_by": "Alcohol-Related Work and Training",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants reported whether had served alcohol at work and if they had received training for this purpose. Those who responded affirmatively to the second item were asked to provide the name of the training and the country it was completed in."
+  },
+  {
+    "construct": "Definitions of intoxication and drunkenness",
+    "normalized_construct": null,
+    "measured_by": "Defining Intoxication and Drunkenness",
+    "population": "Australian laypeople (N = 147)",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Text-entry items asked for brief definitions of 'intoxication' and 'drunk'. For brevity, these items will not be discussed further in this publication."
+  }
+]

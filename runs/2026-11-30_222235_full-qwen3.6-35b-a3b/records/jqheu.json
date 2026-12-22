@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "sliding a marker along a scale with a fixed midpoint",
+    "population": "Thirty-nine adults (27 female; mean age ± SD, 22.49 ± 2.10)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Once the display terminated, participants had to decide whether the net motion direction was left or right and indicate their confidence in this decision. Participants responded (decision and confidence) by sliding a marker along a scale with a fixed midpoint."
+  },
+  {
+    "construct": "metacognition",
+    "normalized_construct": null,
+    "measured_by": "resolution and calibration",
+    "population": "Thirty-nine adults (27 female; mean age ± SD, 22.49 ± 2.10)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We decomposed metacognition into resolution and calibration [32]. Resolution, a measure of metacognitive sensitivity, is the difference in mean confidence between correct and incorrect decisions -with higher values indicating higher resolution. Calibration, a measure of metacognitive bias, is the sum of differences between mean confidence and choice accuracy across confidence levels -with negative values indicating underconfidence and positive values indicating overconfidence."
+  },
+  {
+    "construct": "susceptibility to social advice",
+    "normalized_construct": null,
+    "measured_by": "trialby-trial multiple linear regression",
+    "population": "Thirty-nine adults (27 female; mean age ± SD, 22.49 ± 2.10)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We quantified a participant's susceptibility to social advice using trialby-trial multiple linear regression in which we predicted a participant's revised signed confidence (left, negative; right, positive) using an advisor's signed confidence, the participant's initial signed confidence and the participant's initial choice accuracy."
+  },
+  {
+    "construct": "benefit from social information",
+    "normalized_construct": null,
+    "measured_by": "strictly proper scoring rule",
+    "population": "Thirty-nine adults (27 female; mean age ± SD, 22.49 ± 2.10)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We submitted participants' revised responses to a strictly proper scoring rule [31], with a the score (reward or loss) on trial ! calculated as follows: \" = 100 × (0.5 − (+ , − -, ) / ), where confidence + is {0.6, 0.7, 0.8, 0.9, 1} and accuracyis {0, 1}."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive Affect Negative Affect Schedule (PANAS)",
+    "population": "university students",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected data on several stress measures, namely five salivary cortisol samples (HPA axis response), five samples of the Positive Affect Negative Affect Schedule (PANAS; subjective response) (Watson, Anna, & Tellegen, 1988), and SCL sampled at 64 Hz (SAM response)."
+  },
+  {
+    "construct": "Perceived stress",
+    "normalized_construct": null,
+    "measured_by": "perceived stress rating scale",
+    "population": "university students",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, every 9 trials, the participants rated how they were feeling on a scale of 0 (relaxed) to 5 (stressed), which we denote perceived stress (subjective response)."
+  },
+  {
+    "construct": "Perceived difficulty",
+    "normalized_construct": null,
+    "measured_by": "perceived difficulty rating scale",
+    "population": "university students",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following each answer, participants rated the trial's difficulty on a discrete scale from (very easy) to 5 (very hard)."
+  },
+  {
+    "construct": "Decision quality",
+    "normalized_construct": null,
+    "measured_by": "knapsack decision task (KDT)",
+    "population": "university students",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each trial had two measures of performance: accuracy and time on task, operationalised as the proportion of the maximum available time used."
+  },
+  {
+    "construct": "Decision time",
+    "normalized_construct": null,
+    "measured_by": "knapsack decision task (KDT)",
+    "population": "university students",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each trial had two measures of performance: accuracy and time on task, operationalised as the proportion of the maximum available time used."
+  },
+  {
+    "construct": "Salivary cortisol",
+    "normalized_construct": null,
+    "measured_by": "salivary cortisol samples",
+    "population": "university students",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected data on several stress measures, namely five salivary cortisol samples (HPA axis response), five samples of the Positive Affect Negative Affect Schedule (PANAS; subjective response) (Watson, Anna, & Tellegen, 1988), and SCL sampled at 64 Hz (SAM response)."
+  },
+  {
+    "construct": "Skin conductance level",
+    "normalized_construct": null,
+    "measured_by": "skin conductance level (SCL)",
+    "population": "university students",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Saliva samples were stored at -20C until analysis and SCL data were recorded using a Shimmer3 GSR+ and electrodes strapped around the base of the digit and middle fingers of their non-dominant hand."
+  },
+  {
+    "construct": "Gaze tracking measures",
+    "normalized_construct": null,
+    "measured_by": "TobiiPro eye tracker",
+    "population": "university students",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye-tracking data were collected using a TobiiPro eye tracker with a sampling rate of 300 Hz, and Tobii Pro Lab software version 1.116.1."
+  }
+]

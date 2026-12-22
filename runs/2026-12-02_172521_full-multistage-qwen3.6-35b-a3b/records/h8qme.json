@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "antagonism",
+    "normalized_construct": null,
+    "measured_by": "Self-Report Clinical and Transdiagnostic Symptom Questionnaire Battery",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online questionnaire battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a battery of transdiagnostic symptom questionnaires."
+  },
+  {
+    "construct": "internalizing symptoms",
+    "normalized_construct": null,
+    "measured_by": "Self-Report Clinical and Transdiagnostic Symptom Questionnaire Battery",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online questionnaire battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on the questionnaire items' loadings on each factor, we labeled the three factors (see Supplementary Table 2 for factor loadings). \"Antagonism\" emerged as one of the factors. In addition, there were two additional factors, \"internalizing symptoms\", and \"detachment.\""
+  },
+  {
+    "construct": "detachment",
+    "normalized_construct": null,
+    "measured_by": "Self-Report Clinical and Transdiagnostic Symptom Questionnaire Battery",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online questionnaire battery",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on the questionnaire items' loadings on each factor, we labeled the three factors (see Supplementary Table 2 for factor loadings). \"Antagonism\" emerged as one of the factors. In addition, there were two additional factors, \"internalizing symptoms\", and \"detachment.\""
+  },
+  {
+    "construct": "prior beliefs",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before observing the gameplay and making predictions, participants were first prompted to report their prior beliefs about the moral character of the upcoming agent (on a scale ranging from \"nice\" to \"nasty\") as well as their level of certainty about these character impressions (Figure 2A, Left panel)."
+  },
+  {
+    "construct": "certainty",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "While making predictions, approximately every 3 trials, participants were asked to report their current beliefs about the agent's moral character and the certainty of their beliefs."
+  },
+  {
+    "construct": "prediction accuracy",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "During this phase, participants made a series of predictions about the agent's decisions under different pairs of options with profit for the Decider and the number of shocks for the Receivers. After making each prediction, participants received feedback regarding the agent's actual choice and the accuracy of their prediction."
+  },
+  {
+    "construct": "subjective impressions",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Throughout the task, participants occasionally reported their overall subjective impressions of the agents."
+  },
+  {
+    "construct": "trust decisions",
+    "normalized_construct": null,
+    "measured_by": "Moral Inference Task",
+    "population": "online US sample nationally representative for age, sex, and ethnicity",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a trust game, participants were endowed with money (10 cents), and they could entrust some of the money to the agent, which would then be tripled and sent to the agent, who would subsequently return a portion of it to the participant."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "effortful control",
+    "normalized_construct": null,
+    "measured_by": "frontal midline theta power",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we focus on two electrophysiological correlates believed to reflect effortful control and reward processes. First, we will focus on 4 to 8 Hz oscillations measured by EEG, observed at the frontal midline area of the scalp, known as frontal midline theta (FMT)."
+  },
+  {
+    "construct": "reward valuation",
+    "normalized_construct": null,
+    "measured_by": "reward positivity amplitude",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "A growing number of studies indicates that RewP amplitude may index individuals' subjective reward valuation signals (Holroyd & Umemoto, 2016 for review), with a higher reward sensitivity reflected by a larger RewP amplitude (Bress & Hajcak, 2013, Umemoto & Holroyd, 2017) and a lower reward sensitivity reflected by a smaller RewP amplitude, as seen in depression (e.g., Proudfit, 2015;Umemoto & Holroyd, 2017; see also Paul & Pourtois, 2017)."
+  },
+  {
+    "construct": "reward valuation",
+    "normalized_construct": null,
+    "measured_by": "delta power",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Consistent with the aforementioned finding between RewP and reward insensitivity in depression, reduced reward-related delta power was associated with internalizing psychopathology symptoms, including depression (Foti et al., 2015). Therefore, delta power may provide additional information about the effect of reward on decision making."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "computational models",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We will model behavioral choices using computational models previously used in this task to estimate the subjective value of each effort and reward combination (e.g., Lockwood et al., 2017)."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "hand-dynamometer",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The baseline choice is always associated with minimal effort and reward (i.e., slightly squeezing a hand-dynamometer for 5 cents), whereas the alternative effort offer will vary on the effort required and reward offered (e.g., squeezing a hand-dynamometer strongly for 8 cents; squeezing it very strongly for 12 cents, etc.)."
+  }
+]

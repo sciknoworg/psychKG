@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "subjective perception of hunger, fullness, thirst, nausea, and stress",
+    "normalized_construct": null,
+    "measured_by": "condensed visual analog scale from 0-10",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At each time point, participants first rated their subjective perception of hunger, fullness, thirst, nausea, and stress on a condensed visual analog scale from 0-10."
+  },
+  {
+    "construct": "food amount preference",
+    "normalized_construct": null,
+    "measured_by": "electronic questionnaires with visual food",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Food amount preferences and intertemporal food preferences (preference for immediate vs. delayed consumption) were assessed using electronic questionnaires with visual food."
+  },
+  {
+    "construct": "intertemporal food preferences",
+    "normalized_construct": null,
+    "measured_by": "electronic questionnaires with visual food",
+    "population": "41 healthy participants",
+    "setting": "electronic format on a handheld tablet",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Food amount preferences and intertemporal food preferences (preference for immediate vs. delayed consumption) were assessed using electronic questionnaires with visual food."
+  }
+]

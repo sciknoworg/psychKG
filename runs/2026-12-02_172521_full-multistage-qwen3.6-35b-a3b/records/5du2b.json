@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "paired comparison task",
+    "population": "students from the University of Marburg",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision-making problems we focus on in this article are paired comparison tasks with continuous features."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "paired comparison study",
+    "population": "students from the University of Marburg",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In three empirical paired comparison studies with continuous features, we verify predictions of our theory and show that it captures several characteristics of human decision-making not explained by alternative theories."
+  }
+]

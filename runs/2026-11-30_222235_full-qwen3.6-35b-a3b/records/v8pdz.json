@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Perceptual accuracy",
+    "normalized_construct": null,
+    "measured_by": "Temporal judgment task",
+    "population": "169 participants",
+    "setting": "web-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess perceptual abilities, participants completed a temporal judgment task (based on Anicha et al., 2012)."
+  },
+  {
+    "construct": "Cognitive control",
+    "normalized_construct": null,
+    "measured_by": "Stroop task",
+    "population": "167 participants",
+    "setting": "web-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also hypothesized that cognitive control (measured through a Stroop task) would interact with scores on the Non-reactivity facet, and be unrelated to the other facets;"
+  },
+  {
+    "construct": "Five facets of trait mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Five Facet Mindfulness Questionnaire",
+    "population": "169 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, they completed the 15-item Mindful Attention and Awareness Scale (MAAS), followed by the 39-item Five Facet Mindfulness Questionnaire (FFMQ, Baer et al., 2006), and ending with demographics questions (gender [binary choice between female or male], age, and race/ethnicity)."
+  },
+  {
+    "construct": "General trait mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Mindful Attention and Awareness Scale",
+    "population": "169 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In light of the work by Ostafin and Kassman (2012) who found a positive correlation between a broad measure of trait mindfulness-using the Mindful Attention and Awareness Scale (Brown & Ryan, 2003)-and solving problems requiring insight, we aimed to determine which of the five facets of mindfulness would be correlated with successful insight problem solving."
+  },
+  {
+    "construct": "Stress",
+    "normalized_construct": null,
+    "measured_by": "Perceived Stress Scale",
+    "population": "169 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the recognition memory test, participants completed the 16-item Self-reported Meyer, Miller, Metzger, & Borkovec, 1990), and 10item version of the Perceived Stress Scale (10-item version of the Perceived Stress Scale, PSS, Cohen & Williamson, 1988)."
+  },
+  {
+    "construct": "Insight problem solving",
+    "normalized_construct": null,
+    "measured_by": "Insight problems",
+    "population": "169 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After this, participants completed three insight problems (Schooler et al., 1993), followed by a recognition memory test for the DRM task."
+  },
+  {
+    "construct": "Non-insight problem solving",
+    "normalized_construct": null,
+    "measured_by": "Non-insight problems",
+    "population": "169 participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then completed two non-insight problems (Schooler, Ohlsson, & Brooks, 1993), followed by a second repetition of the ten DRM lists."
+  }
+]

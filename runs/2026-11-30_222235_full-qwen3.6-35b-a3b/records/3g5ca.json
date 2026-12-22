@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "utilitarianism/deontology",
+    "normalized_construct": null,
+    "measured_by": "Process Dissociation procedure",
+    "population": "107 volunteering male students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure utilitarianism/deontology, we used the Process Dissociation procedure with 16 out of 20 original scenarios from Conway & Gawronski (2013)."
+  },
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "self-created set of lotteries",
+    "population": "107 volunteering male students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured two other variables unrelated to this research: risk-taking (using selfcreated set of lotteries) and disgust sensitivity (using self-created Sounds of Disgust Scale, and Three Domain Disgust Scale, Tybur et al., 2009)."
+  },
+  {
+    "construct": "disgust sensitivity",
+    "normalized_construct": null,
+    "measured_by": "self-created Sounds of Disgust Scale",
+    "population": "107 volunteering male students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured two other variables unrelated to this research: risk-taking (using selfcreated set of lotteries) and disgust sensitivity (using self-created Sounds of Disgust Scale, and Three Domain Disgust Scale, Tybur et al., 2009)."
+  },
+  {
+    "construct": "disgust sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Three Domain Disgust Scale",
+    "population": "107 volunteering male students",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also measured two other variables unrelated to this research: risk-taking (using selfcreated set of lotteries) and disgust sensitivity (using self-created Sounds of Disgust Scale, and Three Domain Disgust Scale, Tybur et al., 2009)."
+  }
+]

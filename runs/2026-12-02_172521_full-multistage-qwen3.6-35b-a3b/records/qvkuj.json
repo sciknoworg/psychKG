@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "moral judgment development",
+    "normalized_construct": null,
+    "measured_by": "Defining Issues Test-1 revised (DIT-1r)",
+    "population": "college students",
+    "setting": "online survey and computer lab",
+    "statistic": "r = .71",
+    "reliability": "Cronbach's alpha = .79",
+    "justification": "The most widely used measurement of the development of moral judgment based on the Neo-Kohlbergian model is the Defining Issues Test-1 revised (DIT-1r, revised 2015) ."
+  },
+  {
+    "construct": "moral judgment development",
+    "normalized_construct": null,
+    "measured_by": "behavioral Defining Issues Test (bDIT)",
+    "population": "college students",
+    "setting": "online survey and computer lab",
+    "statistic": "r = .71",
+    "reliability": "Cronbach's alpha = .79",
+    "justification": "These results suggest that the bDIT is a reliable and valid measurement for the development of moral judgment presented in a form suitable for behavioral experiments."
+  },
+  {
+    "construct": "moral competence",
+    "normalized_construct": null,
+    "measured_by": "Moral Competence Test (MCT)",
+    "population": "college students",
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This tendency is quantified in a competence score (C) measured by the Moral Competence Test (MCT), which indicates whether a person makes moral judgments consistently based on a specific schema across different situations (Lind, 2008)."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "behavioral Defining Issues Test (bDIT)",
+    "population": "college students",
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As mentioned in the methods section in Study 1, the design of the bDIT enabled us to measure participants' reaction time when they were responding to presented individual dilemma questions."
+  },
+  {
+    "construct": "moral schema preference",
+    "normalized_construct": null,
+    "measured_by": "Defining Issues Test-1 revised (DIT-1r)",
+    "population": "college students",
+    "setting": "online survey and computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DIT-1r has been extensively validated and shown to have good psychometric properties as a measure of the comprehension and preference for moral schema (Thoma, 2006)."
+  }
+]

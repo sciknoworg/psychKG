@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "computational modeling framework",
+    "population": "participants aged 14-22 years",
+    "setting": "laboratory task",
+    "statistic": "B=0.06, SE=0.021, t(63) = 2.55, p = .013",
+    "reliability": null,
+    "justification": "We used a computational modeling framework to derive risk tolerance and ambiguity aversion for each participant."
+  },
+  {
+    "construct": "ambiguity aversion",
+    "normalized_construct": null,
+    "measured_by": "computational modeling framework",
+    "population": "participants aged 14-22 years",
+    "setting": "laboratory task",
+    "statistic": "B=− 0.19, SE=0.13, t(63) = − 1.41, p = .164",
+    "reliability": null,
+    "justification": "We used a computational modeling framework to derive risk tolerance and ambiguity aversion for each participant."
+  }
+]

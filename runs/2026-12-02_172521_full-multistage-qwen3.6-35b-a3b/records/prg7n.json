@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "mental disorders",
+    "normalized_construct": null,
+    "measured_by": "Brief Version of the Diagnostic Interview for Mental Disorders (Mini-DIPS)",
+    "population": "adults (age ≥ 18 years) with anxiety disorders and/or unipolar depression",
+    "setting": "clinical interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Exclusion criteria were comorbid mental disorders, other than depression and anxiety, or suicidality as determined with the Brief Version of the Diagnostic Interview for Mental Disorders (Mini-DIPS; Margraf et al., 2017), as well as illiteracy, insufficient German knowledge, and age < 18 years."
+  },
+  {
+    "construct": "negative mental health",
+    "normalized_construct": null,
+    "measured_by": "Brief Symptom Inventory (BSI)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 1.36, T-value = 80",
+    "reliability": null,
+    "justification": "Before and after the EMA, we assessed negative and positive mental health using the Brief Symptom Inventory (BSI; Derogatis & Melisaratos, 1983) and the Positive Mental Health Scale (PMH; Lukat et al., 2016; see Supplemental Material 2 for more detail)."
+  },
+  {
+    "construct": "positive mental health",
+    "normalized_construct": null,
+    "measured_by": "Positive Mental Health Scale (PMH)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 1.44",
+    "reliability": null,
+    "justification": "Before and after the EMA, we assessed negative and positive mental health using the Brief Symptom Inventory (BSI; Derogatis & Melisaratos, 1983) and the Positive Mental Health Scale (PMH; Lukat et al., 2016; see Supplemental Material 2 for more detail)."
+  },
+  {
+    "construct": "maladaptive schemata",
+    "normalized_construct": null,
+    "measured_by": "Young Schema Questionnaire - Short Form 3 (YSQ-SF3)",
+    "population": "participants",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 6",
+    "reliability": null,
+    "justification": "Emotional deprivation (pre: M = 6; post: M = 6) and defectiveness/shame (pre: M = 6; post: M = 5.6) were the most prominent maladaptive schemata in the YSQ-SF3 in the pre-and post-assessment."
+  },
+  {
+    "construct": "situations",
+    "normalized_construct": null,
+    "measured_by": "Individual set of items assessing situations and emotional, cognitive, physiological and behavioral responses, and consequences",
+    "population": "participants",
+    "setting": "smartphone-enabled webbased survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The individual set of items was presented for 30 days three times per day."
+  },
+  {
+    "construct": "emotional responses",
+    "normalized_construct": null,
+    "measured_by": "Individual set of items assessing situations and emotional, cognitive, physiological and behavioral responses, and consequences",
+    "population": "participants",
+    "setting": "smartphone-enabled webbased survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The individual set of items was presented for 30 days three times per day."
+  },
+  {
+    "construct": "cognitive responses",
+    "normalized_construct": null,
+    "measured_by": "Individual set of items assessing situations and emotional, cognitive, physiological and behavioral responses, and consequences",
+    "population": "participants",
+    "setting": "smartphone-enabled webbased survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The individual set of items was presented for 30 days three times per day."
+  },
+  {
+    "construct": "physiological responses",
+    "normalized_construct": null,
+    "measured_by": "Individual set of items assessing situations and emotional, cognitive, physiological and behavioral responses, and consequences",
+    "population": "participants",
+    "setting": "smartphone-enabled webbased survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The individual set of items was presented for 30 days three times per day."
+  },
+  {
+    "construct": "behavioral responses",
+    "normalized_construct": null,
+    "measured_by": "Individual set of items assessing situations and emotional, cognitive, physiological and behavioral responses, and consequences",
+    "population": "participants",
+    "setting": "smartphone-enabled webbased survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The individual set of items was presented for 30 days three times per day."
+  },
+  {
+    "construct": "consequences",
+    "normalized_construct": null,
+    "measured_by": "Individual set of items assessing situations and emotional, cognitive, physiological and behavioral responses, and consequences",
+    "population": "participants",
+    "setting": "smartphone-enabled webbased survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The individual set of items was presented for 30 days three times per day."
+  },
+  {
+    "construct": "feasibility",
+    "normalized_construct": null,
+    "measured_by": "feedback questionnaire",
+    "population": "participants",
+    "setting": "self-report survey",
+    "statistic": "M = 4.7 to M = 5",
+    "reliability": null,
+    "justification": "Following Larsen et al. (1979), we constructed a feedback questionnaire for participants (https://osf.io/3p7dg/); it targeted feasibility, effects, and general evaluation and comprised 28 statements (e.g., \"Time and effort were adequate.\"; \"The assessment interfered with my everyday life.\") rated on a 5point Likert scale from 1 (strongly disagree) to 5 (strongly agree)."
+  },
+  {
+    "construct": "acceptance",
+    "normalized_construct": null,
+    "measured_by": "feedback questionnaire",
+    "population": "participants",
+    "setting": "self-report survey",
+    "statistic": "M = 4.7 to M = 5",
+    "reliability": null,
+    "justification": "Following Larsen et al. (1979), we constructed a feedback questionnaire for participants (https://osf.io/3p7dg/); it targeted feasibility, effects, and general evaluation and comprised 28 statements (e.g., \"Time and effort were adequate.\"; \"The assessment interfered with my everyday life.\") rated on a 5point Likert scale from 1 (strongly disagree) to 5 (strongly agree)."
+  }
+]

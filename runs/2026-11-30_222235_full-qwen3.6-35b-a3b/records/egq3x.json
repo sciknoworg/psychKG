@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "compulsivity",
+    "normalized_construct": null,
+    "measured_by": "Obsessive-Compulsive Inventory-Revised",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to complete a set of self-report surveys, which included measures of obsessive/compulsive behavior (OCI-R: Obsessive-Compulsive Inventory-Revised [37]), impulsivity (BIS: Barratt Impulsivity Scale [38], anxiety (STAI: State-Trait Anxiety Inventory [39]), and depression (BDI: Beck's Depression Inventory [40])."
+  },
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsivity Scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to complete a set of self-report surveys, which included measures of obsessive/compulsive behavior (OCI-R: Obsessive-Compulsive Inventory-Revised [37]), impulsivity (BIS: Barratt Impulsivity Scale [38], anxiety (STAI: State-Trait Anxiety Inventory [39]), and depression (BDI: Beck's Depression Inventory [40])."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to complete a set of self-report surveys, which included measures of obsessive/compulsive behavior (OCI-R: Obsessive-Compulsive Inventory-Revised [37]), impulsivity (BIS: Barratt Impulsivity Scale [38], anxiety (STAI: State-Trait Anxiety Inventory [39]), and depression (BDI: Beck's Depression Inventory [40])."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Beck's Depression Inventory",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to complete a set of self-report surveys, which included measures of obsessive/compulsive behavior (OCI-R: Obsessive-Compulsive Inventory-Revised [37]), impulsivity (BIS: Barratt Impulsivity Scale [38], anxiety (STAI: State-Trait Anxiety Inventory [39]), and depression (BDI: Beck's Depression Inventory [40])."
+  },
+  {
+    "construct": "model-based and model-free control",
+    "normalized_construct": null,
+    "measured_by": "two-step decision task",
+    "population": null,
+    "setting": "web-based portal",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two-stage decision-making tasks are designed to dissociate model-based and model-free response patterns by embedding probabilistic state transitions and reward outcomes into the task design."
+  }
+]

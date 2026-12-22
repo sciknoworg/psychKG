@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "depression risk",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiological Studies Depression Scale (CES)",
+    "population": "undergraduates",
+    "setting": "self-report inventory",
+    "statistic": null,
+    "reliability": "The Cronbach α of this Chinese version was 0.938 in the current study.",
+    "justification": "The Center for Epidemiological Studies Depression Scale (CES) [28] was first developed by Radloff in 1977 [29], Jie made its adaptation in Chinese in 2010 [28], and was used to measure the risk of depression."
+  },
+  {
+    "construct": "subjective well-being",
+    "normalized_construct": null,
+    "measured_by": "Subjective Well-Being Questionnaire (SWB)",
+    "population": "undergraduates",
+    "setting": "self-report inventory",
+    "statistic": null,
+    "reliability": "The two subscales' Cronbach α in the current study were 0.902 and 0.890, respectively.",
+    "justification": "The subjective well-being questionnaire (SWB) consisted of the positive affect and negative affect scale (PANAS) [30] and the life satisfaction scale [31]."
+  },
+  {
+    "construct": "coping style",
+    "normalized_construct": null,
+    "measured_by": "Ways of Coping Questionnaire (WCQ)",
+    "population": "undergraduates",
+    "setting": "self-report inventory",
+    "statistic": null,
+    "reliability": "In the current study, Cronbach α was 0.90, while the positive and negative coping dimensions were 0.711 and 0.848, respectively.",
+    "justification": "The coping style questionnaire was based on the Ways of Coping Questionnaire (WCQ) by Folkman and Lazarus [34] and then simplified and modified by Jie [35] to be suitable for Chinese participants."
+  },
+  {
+    "construct": "emotion regulation",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire (ERQ)",
+    "population": "undergraduates",
+    "setting": "self-report inventory",
+    "statistic": null,
+    "reliability": "In this study, Cronbach α is 0.710.",
+    "justification": "The Chinese version of the Emotion Regulation Questionnaire (ERQ) [36] was used to collect emotion regulation strategies in this study."
+  }
+]

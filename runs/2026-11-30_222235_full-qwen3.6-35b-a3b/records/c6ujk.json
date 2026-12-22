@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "pupil-linked arousal",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000 plus desktop mount eye-tracker",
+    "population": "47 participants",
+    "setting": "dark room",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pupil diameter along with horizontal and vertical eye position was measured from the left eye using an EyeLink 1000 plus desktop mount eye-tracker (SR Research, Ontario, Canada) at a sampling rate of 1000 Hz while participants performed the behavioral task in a dark room."
+  },
+  {
+    "construct": "reward probability estimate",
+    "normalized_construct": null,
+    "measured_by": "slider",
+    "population": "47 participants",
+    "setting": "task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, in the third trial stage, the task included an additional probe phase. In this phase, participants were first presented with a slider to report their learned estimate of the reward probability after a delay of 1.5 seconds."
+  },
+  {
+    "construct": "learning",
+    "normalized_construct": null,
+    "measured_by": "uncertainty-augmented Gabor-Bandit task",
+    "population": "47 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The reported reward probability reflected the participants' updated belief after receiving the reward feedback. This allowed us to measure learning from trial to trial ( Fig. 2a)."
+  }
+]

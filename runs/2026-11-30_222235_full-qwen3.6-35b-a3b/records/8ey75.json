@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "odd beliefs",
+    "normalized_construct": null,
+    "measured_by": "Peters Delusions Inventory [PDI]",
+    "population": "general population",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The PDI is a 21-item questionnaire that measures odd, delusion-like ideas in the general population."
+  },
+  {
+    "construct": "paranoid beliefs",
+    "normalized_construct": null,
+    "measured_by": "Paranoia Checklist",
+    "population": "general population",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Paranoia Checklist is a 18-item measure of paranoid beliefs in the general population."
+  },
+  {
+    "construct": "sequential base-rate neglect",
+    "normalized_construct": null,
+    "measured_by": "probability-estimates beads task",
+    "population": null,
+    "setting": "incentive-compatible procedure",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test this, we developed a novel 'urn-and-beads' task that systematically manipulated the order of colored bead sequences and elicited beliefs via an incentive-compatible procedure."
+  }
+]

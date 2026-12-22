@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "state depression",
+    "normalized_construct": null,
+    "measured_by": "PHQ-8",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also conducted further analyses examining effects of specific depression and anxiety symptoms, measured using the PHQ-8 and GAD-7 respectively."
+  },
+  {
+    "construct": "state anxiety",
+    "normalized_construct": null,
+    "measured_by": "GAD-7",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also conducted further analyses examining effects of specific depression and anxiety symptoms, measured using the PHQ-8 and GAD-7 respectively."
+  },
+  {
+    "construct": "model-basedness",
+    "normalized_construct": null,
+    "measured_by": "Modified cannon blast task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We calculated the difference in model fit between the pure modelbased and model-free models to provide an index of model-basedness."
+  },
+  {
+    "construct": "uncertainty about task structure",
+    "normalized_construct": null,
+    "measured_by": "Modified cannon blast task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we extracted the mean variance of task structure probability estimates for further analyses, providing an index of participants' general level of reducible uncertainty."
+  },
+  {
+    "construct": "transition update rate",
+    "normalized_construct": null,
+    "measured_by": "Modified cannon blast task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The update rate ( ) reflects the extent to the perceived likelihood of a given outcome is increased when it is observed."
+  },
+  {
+    "construct": "confidence ratings",
+    "normalized_construct": null,
+    "measured_by": "Modified cannon blast task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also included trials to assess implicit confidence in task structure. Participants were presented with an array of asteroids that they could target."
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 75.9
+    },
+    "record": {
+      "construct": "sensitivity",
+      "normalized_construct": null,
+      "measured_by": "fine-scale orientation categorization task",
+      "population": "13 subjects (Experiment 1)",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In Experiment 1, subjects performed a fine-scale orientation categorization task in which a Gabor stimulus was tilted counterclockwise or clockwise of 45⁰ ( Figure 2A). To compare subjects' sensitivity to orientation across conditions, we computed d' using the standard formula (D. M. Green & Swets, 1966) by treating clockwise tilt trials as the target and calculating the hit rate (HR) and false alarm rate (FAR):"
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 72.6
+    },
+    "record": {
+      "construct": "sensitivity",
+      "normalized_construct": null,
+      "measured_by": "coarse-scale orientation categorization task",
+      "population": "12 subjects (Experiment 2)",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "In Experiment 2, subjects performed a coarse-scale orientation categorization task in which a Gabor stimulus was tilted left (counterclockwise) or right (clockwise) of vertical ( Figure 2B). To compare subjects' sensitivity to orientation across conditions, we computed d' using the standard formula (D. M. Green & Swets, 1966) by treating clockwise tilt trials as the target and calculating the hit rate (HR) and false alarm rate (FAR):"
+    }
+  }
+]

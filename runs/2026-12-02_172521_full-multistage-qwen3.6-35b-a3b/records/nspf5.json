@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS)",
+    "population": "methamphetamine abusers and healthy controls",
+    "setting": "self-report questionnaire",
+    "statistic": "Mean (SD): HC = 60.44(6.4), MA = 76.33(10.8)",
+    "reliability": null,
+    "justification": "Different aspects of impulsivity, including non-planning, motor, and attentional aspect was measured using the Barratt Impulsiveness Scale (BIS) (Patton et al., 1995)."
+  },
+  {
+    "construct": "instrumental learning",
+    "normalized_construct": null,
+    "measured_by": "probabilistic learning task",
+    "population": "methamphetamine abusers and healthy controls",
+    "setting": "computerized laboratory task",
+    "statistic": "Mean accuracy: HC = 0.67(SD=0.09), MA = 0.62(SD=0.07); Mean RT: HC = 1.13(SD=0.25), MA = 1.27(SD=0.26)",
+    "reliability": null,
+    "justification": "This task whose paradigm follows a multi-armed bandit problem (Sutton and Barto, 1998) and has two phases (training and testing) examines a variety of complex cognitive functions including instrumental learning and decision making (see Figure 1), so that it has already been utilized for a better understanding of these functions in Parkinson's disease (Frank et al., 2004(Frank et al., , 2007b, attention deficit hyperactivity disorder (ADHD, (Frank et al., 2007c)), autism spectrum disorder (ASD, (Solomon et al., 2015)), and schizophrenia (Doll et al., 2014)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "probabilistic learning task",
+    "population": "methamphetamine abusers and healthy controls",
+    "setting": "computerized laboratory task",
+    "statistic": "Mean accuracy: HC = 0.67(SD=0.09), MA = 0.62(SD=0.07); Mean RT: HC = 1.13(SD=0.25), MA = 1.27(SD=0.26)",
+    "reliability": null,
+    "justification": "This task whose paradigm follows a multi-armed bandit problem (Sutton and Barto, 1998) and has two phases (training and testing) examines a variety of complex cognitive functions including instrumental learning and decision making (see Figure 1), so that it has already been utilized for a better understanding of these functions in Parkinson's disease (Frank et al., 2004(Frank et al., , 2007b, attention deficit hyperactivity disorder (ADHD, (Frank et al., 2007c)), autism spectrum disorder (ASD, (Solomon et al., 2015)), and schizophrenia (Doll et al., 2014)."
+  },
+  {
+    "construct": "experience-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "probabilistic learning task",
+    "population": "methamphetamine abusers and healthy controls",
+    "setting": "computerized laboratory task",
+    "statistic": "Mean accuracy: HC = 0.67(SD=0.09), MA = 0.62(SD=0.07); Mean RT: HC = 1.13(SD=0.25), MA = 1.27(SD=0.26)",
+    "reliability": null,
+    "justification": "In this study, to uncover the latent neurobiological and psychological meaningful processes of such impairment, we apply a reinforcement learning diffusion decision model (RL-DDM) while methamphetamine abuser participants (n = 18, all men; mean (±SD) age: 27.3±5) and age/sex-matched healthy controls (n = 25, all men; mean (±SD) age: 26.8.0±3.63) perform choices to resolve uncertainty within a simple probabilistic learning task with rewards and punishments."
+  }
+]

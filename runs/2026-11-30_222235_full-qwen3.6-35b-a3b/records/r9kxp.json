@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "conjunction fallacy",
+    "normalized_construct": null,
+    "measured_by": "questionnaire with personality sketches",
+    "population": "Amazon Mechanical Turk users",
+    "setting": "online questionnaire on Qualtrics",
+    "statistic": "61% fallacy rate",
+    "reliability": null,
+    "justification": "In the RANK condition, the participants were asked to rank the statements according to their perceived probability. In the CHOOSE condition, participants were presented with two rankings; one that represented a ranking with no fallacies, e.g., the conjunction statement was ranked lowest and; one that represented a conjunction fallacy, e.g., the conjunction statement was ranked higher than one of the other statements. Participants in the CHOOSE condition were asked to choose which ranking they agreed with."
+  }
+]

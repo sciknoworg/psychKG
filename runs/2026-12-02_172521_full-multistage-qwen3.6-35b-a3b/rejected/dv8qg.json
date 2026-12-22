@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.8
+    },
+    "record": {
+      "construct": "betting strategies",
+      "normalized_construct": null,
+      "measured_by": "observe or bet task",
+      "population": "USA-based participants recruited via Amazon Mechanical Turk and undergraduate students",
+      "setting": "online and laboratory task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Up to this point we have focused the discussion on how people choose to allocate their observations, because this is where the MDP analysis makes critical predictions. Nevertheless, it is also instructive to consider the strategies that people use to make bets."
+    }
+  }
+]

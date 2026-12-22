@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "unfamiliar face matching ability",
+    "normalized_construct": null,
+    "measured_by": "Glasgow Face Matching Test",
+    "population": "participants living in the UK",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants completed the short version of the Glasgow Face Matching Test (GFMT: Burton et al., 2010), which consists of 40 pairs of unfamiliar faces (20 identity matches, 20 mismatches)."
+  },
+  {
+    "construct": "unfamiliar face matching ability",
+    "normalized_construct": null,
+    "measured_by": "Kent Face Matching Test",
+    "population": "participants living in the USA",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed the short version of the Kent Face Matching Test (KFMT) which consists of 40 trials, including 20 identity matches ."
+  }
+]

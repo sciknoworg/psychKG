@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "trait intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale",
+    "population": "247 participants",
+    "setting": "baseline survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At baseline, participants completed the Intolerance of Uncertainty Scale (Freeston et al., 1994; German version by Gerlach et al., 2008). The German version has 18 items (e.g., \"Unforeseen events upset me greatly\"), answered on a scale from 1 (not at all characteristic of me) to 5 (entirely characteristic of me)."
+  },
+  {
+    "construct": "state intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "State IU measure",
+    "population": "247 participants",
+    "setting": "mobile surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "State IU was assessed for each decision with an uncertainty score of 2 or higher (on a scale from 1 = not at all to 5 = very). Three items were adapted from the Intolerance of Uncertainty Scale, each representing a subscale of the German version (Items 6, 8, and 20;Gerlach et al., 2008, p. 194)."
+  },
+  {
+    "construct": "trait indecisiveness",
+    "normalized_construct": null,
+    "measured_by": "Indecisiveness Scale",
+    "population": "247 participants",
+    "setting": "baseline survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Trait indecisiveness was measured using the 15 item Indecisiveness Scale (Frost & Shows, 1993), the most common measure of indecisiveness (Rassin, 2007)."
+  },
+  {
+    "construct": "state indecisiveness",
+    "normalized_construct": null,
+    "measured_by": "State indecisiveness measure",
+    "population": "247 participants",
+    "setting": "mobile surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "State indecisiveness was assessed using three items adapted from the Indecisiveness Scale. We chose items that could be worded so that they referred to the decision at hand."
+  },
+  {
+    "construct": "problematic safety behavior",
+    "normalized_construct": null,
+    "measured_by": "Safety behavior measure",
+    "population": "247 participants",
+    "setting": "mobile surveys",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After providing this description, participants rated the described behavior on eight items representing criteria of problematic safety behavior on a scale from 1 (strongly disagree) to 5 (strongly agree)."
+  }
+]

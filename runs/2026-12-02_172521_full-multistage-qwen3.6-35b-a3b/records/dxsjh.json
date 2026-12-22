@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "motion perception",
+    "normalized_construct": null,
+    "measured_by": "random dot motion task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a first step, we fit GCDF to the joint distributions of PMT and MT in correct and incorrect trials and to accuracy data from the left/right random dot motion task of Servant et al. (2021)."
+  },
+  {
+    "construct": "numerical cognition",
+    "normalized_construct": null,
+    "measured_by": "numerosity judgment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we use another common task in numeracy research in which subjects have to determine whether the number of dots (range: 31-70) randomly scattered in a 10×10 virtual array is greater or less than a criterion quantity (50)."
+  },
+  {
+    "construct": "recognition memory",
+    "normalized_construct": null,
+    "measured_by": "recognition memory task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we perform an EMG analysis of response-relevant muscles in a standard study-test task."
+  },
+  {
+    "construct": "lexical knowledge",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The ability to recognize words is essential for reading, and the lexical decision task has been widely used to study this process."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "electromyography (EMG)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recording the EMG activity of agonist muscles in a reaction time (RT) task (e.g., the flexor pollicis brevis for a button press with the thumb) allows researchers to partition each RT into two latencies: a premotor time (PMT, from stimulus onset to the EMG onset of the response; see Figure 1) and a motor time (MT, from EMG onset to the response; Botwinick and Thompson, 1966;Weiss, 1965)."
+  },
+  {
+    "construct": "motor preparation",
+    "normalized_construct": null,
+    "measured_by": "electromyography (EMG)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recording the EMG activity of agonist muscles in a reaction time (RT) task (e.g., the flexor pollicis brevis for a button press with the thumb) allows researchers to partition each RT into two latencies: a premotor time (PMT, from stimulus onset to the EMG onset of the response; see Figure 1) and a motor time (MT, from EMG onset to the response; Botwinick and Thompson, 1966;Weiss, 1965)."
+  },
+  {
+    "construct": "motor execution",
+    "normalized_construct": null,
+    "measured_by": "electromyography (EMG)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recording the EMG activity of agonist muscles in a reaction time (RT) task (e.g., the flexor pollicis brevis for a button press with the thumb) allows researchers to partition each RT into two latencies: a premotor time (PMT, from stimulus onset to the EMG onset of the response; see Figure 1) and a motor time (MT, from EMG onset to the response; Botwinick and Thompson, 1966;Weiss, 1965)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "reaction time (RT) task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recording the EMG activity of agonist muscles in a reaction time (RT) task (e.g., the flexor pollicis brevis for a button press with the thumb) allows researchers to partition each RT into two latencies: a premotor time (PMT, from stimulus onset to the EMG onset of the response; see Figure 1) and a motor time (MT, from EMG onset to the response; Botwinick and Thompson, 1966;Weiss, 1965)."
+  },
+  {
+    "construct": "motor preparation",
+    "normalized_construct": null,
+    "measured_by": "reaction time (RT) task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recording the EMG activity of agonist muscles in a reaction time (RT) task (e.g., the flexor pollicis brevis for a button press with the thumb) allows researchers to partition each RT into two latencies: a premotor time (PMT, from stimulus onset to the EMG onset of the response; see Figure 1) and a motor time (MT, from EMG onset to the response; Botwinick and Thompson, 1966;Weiss, 1965)."
+  },
+  {
+    "construct": "motor execution",
+    "normalized_construct": null,
+    "measured_by": "reaction time (RT) task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Recording the EMG activity of agonist muscles in a reaction time (RT) task (e.g., the flexor pollicis brevis for a button press with the thumb) allows researchers to partition each RT into two latencies: a premotor time (PMT, from stimulus onset to the EMG onset of the response; see Figure 1) and a motor time (MT, from EMG onset to the response; Botwinick and Thompson, 1966;Weiss, 1965)."
+  }
+]

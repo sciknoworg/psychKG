@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "Attitudes toward the treatment of sex offenders",
+    "normalized_construct": null,
+    "measured_by": "ATTSO",
+    "population": "people convicted of sexual offences against children, Canadian general public, and undergraduate students",
+    "setting": "online questionnaire and in-person",
+    "statistic": "F(3, 171) = 30.92, p < .0001, ηp 2 = .35",
+    "reliability": "α = .90",
+    "justification": "The ATTSO (Wnuk, Chapman, & Jeglic 2006) is originally a 35-item measure of attitudes toward the treatment of PCSO, which was later reduced to 15 items found to function well both statistically and theoretically (Cronbach's alpha = .78, n = 170). For this study, we used a revised version with 26 items, including all 15 items selected by the developers. Cronbach's alpha was slightly higher for the 26 items (α = .90) compared to the 15 items (α = .85)."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.2
+    },
+    "record": {
+      "construct": "punishment learning",
+      "normalized_construct": null,
+      "measured_by": "Planets and Pirates task",
+      "population": "humans",
+      "setting": "digital task",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Moreover, like the rodent task, the same behavioral measure is used to quantify the different forms of learning."
+    }
+  }
+]

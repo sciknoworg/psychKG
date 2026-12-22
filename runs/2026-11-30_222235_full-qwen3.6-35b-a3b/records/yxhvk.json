@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "automatic evaluations",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": "adult volunteers",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the learning phase of Experiment 1, participants first completed measures of (a) transition structure (4 items) and (b) choice (4 items), as well as (c) a standard 5-block Implicit Association Test (IAT) as a measure of automatic evaluations of the stage-1 stimuli (in the same fixed order)."
+  },
+  {
+    "construct": "deliberate evaluations",
+    "normalized_construct": null,
+    "measured_by": "self-report measures",
+    "population": "adult volunteers",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, the measures of deliberate evaluation asked participants to indicate, using a 7-point scale, how warmly or coldly they felt toward each social group."
+  },
+  {
+    "construct": "morality judgements",
+    "normalized_construct": null,
+    "measured_by": "self-report measures",
+    "population": "adult volunteers",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 1, the self-report measures of moral character asked participants to indicate, using 9-point scales, to what extent each social group was good and moral vs. bad and immoral."
+  }
+]

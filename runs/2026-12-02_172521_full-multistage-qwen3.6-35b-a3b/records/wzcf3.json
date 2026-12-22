@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "willingness to join the programme",
+    "normalized_construct": null,
+    "measured_by": "single-item question on willingness to join the described programme",
+    "population": null,
+    "setting": null,
+    "statistic": "average likelihood of joining the advertised program was 65.33% (SD = 28.36)",
+    "reliability": null,
+    "justification": "The primary outcome was a single-item question on willingness to join the described programme: \"What is the likelihood you would join this programme?\" rated on a 100-point Likert scale (\"I definitely would not take part\" to \"I definitely would take part).\""
+  },
+  {
+    "construct": "prior experience with self-improvement programmes",
+    "normalized_construct": null,
+    "measured_by": "self-report question on previous participation in workplace-based self-improvement, health, or wellbeing programmes",
+    "population": null,
+    "setting": null,
+    "statistic": "n = 378, 56.84% reported to not have previously participated",
+    "reliability": null,
+    "justification": "To index likely covariates, we asked respondents to report whether they had taken previously part in workplace-based self-improvement, health, or wellbeing programmes."
+  },
+  {
+    "construct": "prior experience with mindfulness programmes",
+    "normalized_construct": null,
+    "measured_by": "self-report question on length of lifetime experience with meditation in hours",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Where participants reported they had taken mindfulness or other contemplative practice programmes, we asked the length of lifetime experience with meditation in hours."
+  },
+  {
+    "construct": "mindfulness commonness in community",
+    "normalized_construct": null,
+    "measured_by": "100-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": "mean of 31 (out of 100; SD = 25.69)",
+    "reliability": null,
+    "justification": "Finally, we asked all respondents (regardless of their self-reported experience with mindfulness programmes), whether mindfulness was a common practice in their community (100-point scale, definitely not…definitely yes)."
+  },
+  {
+    "construct": "perceived programme content",
+    "normalized_construct": null,
+    "measured_by": "manipulation check question",
+    "population": null,
+    "setting": null,
+    "statistic": "participants in the mindfulness condition (M = 48.32,SD = 28.88) perceived their advertised programme to consist of a higher degree of mindfulness techniques relative to those in the wellbeing condition (M = 36.33, SD = 24.15), t(645.96) = 5.80, p < .001 d=0.45.",
+    "reliability": null,
+    "justification": "As a manipulation check (for wellbeing programme type), to better understand what techniques (i.e., stress reduction, mindfulness, time management, emotion regulation, relaxation) the participants thought the advertised wellbeing programme contained, we asked participants to indicate the share of each technique in percentages."
+  },
+  {
+    "construct": "perceived stress reduction",
+    "normalized_construct": null,
+    "measured_by": "self-report question on perceived stress reduction",
+    "population": null,
+    "setting": null,
+    "statistic": "no statistically significant difference in amount of anticipated stress reduction between the mindfulness (M = 57.11, SD = 23.76) and wellbeing group (M = 58.24, SD = 21.05), t(656.63) =-0.65, p = .516, d=0.05.",
+    "reliability": null,
+    "justification": "We also asked participants to indicate to what extent they thought the advertised programme would reduce stress (100-point scale, definitely would not reduce stress…definitely would reduce stress)."
+  }
+]

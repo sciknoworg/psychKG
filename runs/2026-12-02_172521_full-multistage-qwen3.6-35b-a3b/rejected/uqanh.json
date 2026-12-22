@@ -1,0 +1,28 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "emotional state",
+      "measured_by": "Action Control Scale (ACS-90)",
+      "population": "66 males",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "emotional state",
+      "measured_by": "Interpersonal Reactivity Index",
+      "population": "66 males",
+      "setting": "self-report survey",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

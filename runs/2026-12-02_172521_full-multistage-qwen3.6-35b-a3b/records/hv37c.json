@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "absolute perceptual threshold",
+    "normalized_construct": null,
+    "measured_by": "Threshold Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "t(41) = -2.942, p = .005, Cohen's d = .265",
+    "reliability": null,
+    "justification": "Each participant's absolute threshold for perception (75% correct) was determined using a 2 alternative forced-choice perceptual discrimination task (Summerfield et al., 2006)."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "Perceptual Cued Discrimination Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To determine the impact of cue salience on subsequent perceptual decision making, participants viewed the spider and crab stimuli from the threshold task in the same manner, but with three main differences ( Figure 1B)."
+  },
+  {
+    "construct": "accuracy",
+    "normalized_construct": null,
+    "measured_by": "Perceptual Cued Discrimination Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "F(1, 41) = 15.999, p < .001, ηp 2 = 0.281",
+    "reliability": null,
+    "justification": "Accuracy and reaction time (RT) were recorded."
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "Perceptual Cued Discrimination Task",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "F(1, 41) = 81.534, p < .001, ηp 2 = 0.600",
+    "reliability": null,
+    "justification": "Accuracy and reaction time (RT) were recorded."
+  },
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "t(42) = 4.403, p < .001, Cohen's d = 0.768",
+    "reliability": null,
+    "justification": "We investigated perceptual decision making by utilizing the two measures based on signal detection theory (SDT) with the equal variance Guassian assumption: perceptual sensitivity and criterion shift (Green & Swets, 1966)."
+  },
+  {
+    "construct": "criterion shift",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "t(42) = -1.678, p = .101, Cohen's d = 2.749",
+    "reliability": null,
+    "justification": "We investigated perceptual decision making by utilizing the two measures based on signal detection theory (SDT) with the equal variance Guassian assumption: perceptual sensitivity and criterion shift (Green & Swets, 1966)."
+  },
+  {
+    "construct": "starting point of evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Modeling (HDDM)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "posterior probability of z > .50 was q > .99",
+    "reliability": null,
+    "justification": "This accumulation of evidence starts from a starting point denoted as z, which lies between two decision boundaries, representing different choice alternatives such as spider and crab decisions."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Modeling (HDDM)",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": "posterior probability of the spider cue/spider stimulus v > the crab cue/spider stimulus was q > .99",
+    "reliability": null,
+    "justification": "The rate at which evidence accumulates is indexed by the drift rate, v, while the nondecision component, t, represents sensory encoding and motor execution."
+  }
+]

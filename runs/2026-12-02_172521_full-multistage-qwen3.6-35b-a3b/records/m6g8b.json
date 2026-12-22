@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "forecasting accuracy",
+    "normalized_construct": null,
+    "measured_by": "Brier score",
+    "population": "strategic intelligence analysts",
+    "setting": null,
+    "statistic": "0.074",
+    "reliability": null,
+    "justification": "For the scorable forecasts, Brier scores were calculated. The Brier score, B, is a proper scoring rule equal to the squared deviation between probabilities assigned to forecasts and outcomes, which were coded 0 for non-occurrence and 1 for occurrence (Brier, 1950;Murphy, 1973)."
+  },
+  {
+    "construct": "discrimination",
+    "normalized_construct": null,
+    "measured_by": "normalized discrimination index",
+    "population": "strategic intelligence analysts",
+    "setting": null,
+    "statistic": "76%",
+    "reliability": null,
+    "justification": "Using another standard metric, the normalized discrimination index (Yaniv et al., 1991), which computes discrimination over uncertainty (i.e., a measure of the proportion of outcome variance explained by the forecasts, akin to R 2 in multiple linear regression), found that 76% of outcome variance was explained by the forecasts."
+  },
+  {
+    "construct": "discrimination",
+    "normalized_construct": null,
+    "measured_by": "area under the receiver-operator characteristic curve",
+    "population": "strategic intelligence analysts",
+    "setting": null,
+    "statistic": "0.96 for MEA forecasts and 0.93 for non-MEA forecasts",
+    "reliability": null,
+    "justification": "Discrimination in both groups was very good. For instance, the slight difference in area under the receiver-operator characteristic curve (0.96 for MEA forecasts and 0.93 for non-MEA forecasts) was not statistically significant."
+  },
+  {
+    "construct": "verbal probability interpretation",
+    "normalized_construct": null,
+    "measured_by": "Barnes (2016) probability scheme",
+    "population": "university students and intelligence analysts",
+    "setting": null,
+    "statistic": "less than 2%",
+    "reliability": null,
+    "justification": "In the first stage of the research, university students and intelligence analysts were asked to provide their best numeric probability equivalent for each of the 20 probability terms in the MEA division probability scheme (Barnes, 2016)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Construal level",
+    "normalized_construct": null,
+    "measured_by": "Construal Statement Task",
+    "population": null,
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before each block in the coin-toss task, Construal level was manipulated using a 'Why' task and a 'How' task adapted from Krastev et al., (2020) and Freitas et al., (2004)."
+  },
+  {
+    "construct": "Cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Stroop task",
+    "population": null,
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A Stroop task was used to induce cognitive load (Morra et al., 2018;Zihisire Muke et al., 2021)."
+  },
+  {
+    "construct": "Cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Go/NoGo task",
+    "population": null,
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A Go/NoGo task was added the cognitive load phase of the experiment."
+  },
+  {
+    "construct": "Self-control",
+    "normalized_construct": null,
+    "measured_by": "Brief Self-control Scale (BSCS)",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-control was measured using BSCS (Lindner, Nagy, and Retelsdorf, 2015)."
+  },
+  {
+    "construct": "Financial literacy",
+    "normalized_construct": null,
+    "measured_by": "Financial Literacy questionnaire",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Financial Literacy was measured using a questionnaire adapted from Fernandes et al, (2014) which comprises 13 items representing a reliable unidimensional construct of financial literacy, which correlated strongly with constructs such as numeracy, confidence in financial information search, planning for money-short term, being spendthrift, preference for numerical information, attitude/concern for money, self-efficacy and delayed gratification (see Fernandes et al., 2014 for details)."
+  },
+  {
+    "construct": "Subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale",
+    "population": null,
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective Numeracy was measured using the Subjective Numeracy Scale, developed by Fagerlin et al., (2007) which comprises 8 items related to respondents' preference for information in numerical formats and their confidence in completing basic arithmetic calculations."
+  }
+]

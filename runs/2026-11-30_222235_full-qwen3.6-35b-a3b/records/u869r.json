@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "perceived similarity between traits",
+    "normalized_construct": null,
+    "measured_by": "Trait-trait task",
+    "population": "119 participants from Prolific",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants read 91 pairs of traits (taken from the list of fourteen trait adjectives described above) and rated how similar each pair of traits was to each other (1 to 7 scale, 1 = \"not at all similar\" and 7= \"extremely similar\")."
+  },
+  {
+    "construct": "perceived similarity between traits",
+    "normalized_construct": null,
+    "measured_by": "Trait Pairs Task",
+    "population": "217 undergraduate students at the University of Delaware",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Similar to the trait pairs task in our previous pilot studies, participants also were presented with 30 trait pairs to rate on a 7-point scale from \"very dissimilar\" to \"very similar.\""
+  },
+  {
+    "construct": "trait valence",
+    "normalized_construct": null,
+    "measured_by": "Valence Ratings Task",
+    "population": "217 undergraduate students at the University of Delaware",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants rated the valence of all 40 traits they encountered in the main task. These ratings were made on a scale from -3 (\"very negative\") to +3 (\"very positive\"), with the midpoint 0 anchored with \"neither negative nor positive.\""
+  },
+  {
+    "construct": "false recognition of traits",
+    "normalized_construct": null,
+    "measured_by": "false recognition task",
+    "population": "125 undergraduate students at the University of Delaware",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a false recognition task adapted from previous work on spontaneous trait inference (Winter & Uleman, 1984;Winter, Uleman, & Cunniff, 1985;Todorov & Uleman, 2002;2003)."
+  },
+  {
+    "construct": "perceived similarity between traits",
+    "normalized_construct": null,
+    "measured_by": "similarity rating",
+    "population": "125 undergraduate students at the University of Delaware",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceived similarity between the originally presented trait and the lure trait (collected from each participant after the Test Phase; rated on a 1-to-7 scale from very dissimilar to very similar) as a predictor of choice."
+  },
+  {
+    "construct": "trait inferences",
+    "normalized_construct": null,
+    "measured_by": "Task-trait task",
+    "population": "63 participants randomly assigned to the Task-trait task",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "After these descriptions, participants saw a list of fourteen trait adjectives and rated the degree to which they felt they could infer each trait from the hypothetical player's in-game behavior (-3 to +3 scale; -3 = \"They definitely don't have this trait,\" 0 = \"Unclear as to whether or not they have this trait,\" +3 = \"They definitely have this trait\")."
+  },
+  {
+    "construct": "behavioral likelihood across games",
+    "normalized_construct": null,
+    "measured_by": "Task-task task",
+    "population": "29 participants randomly assigned to the Task-task task",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants read about a hypothetical player's behavior in each game and then judged how likely it was that they would behave in a particular way in each of the other games (1 to 7 scale; 1 = not at all likely, 7 = extremely likely)."
+  }
+]

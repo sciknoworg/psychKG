@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Numeracy",
+    "normalized_construct": null,
+    "measured_by": "Lipkus, Samsa, and Rimer's numeracy scale",
+    "population": "participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Numeracy was measured using eight questions from Lipkus, Samsa, and Rimer's (2001) numeracy scale and two questions from the Berlin Numeracy Test (Cokely, Galesic, Schulz, Ghazal, & Garcia-Retamero, 2012)."
+  },
+  {
+    "construct": "Numeracy",
+    "normalized_construct": null,
+    "measured_by": "Berlin Numeracy Test",
+    "population": "participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Numeracy was measured using eight questions from Lipkus, Samsa, and Rimer's (2001) numeracy scale and two questions from the Berlin Numeracy Test (Cokely, Galesic, Schulz, Ghazal, & Garcia-Retamero, 2012)."
+  },
+  {
+    "construct": "Verbal reasoning skill",
+    "normalized_construct": null,
+    "measured_by": "Penn Verbal Reasoning Test (PVRT)",
+    "population": "participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The verbal-skills test comprised eight verbal-analogy questions drawn from the 29-item Penn Verbal Reasoning Test (PVRT) (Bilker et al., 2014)."
+  },
+  {
+    "construct": "Actively open-minded thinking",
+    "normalized_construct": null,
+    "measured_by": "AOT scale",
+    "population": "participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, we used the eight-item AOT scale used in Baron et al. (2015)."
+  },
+  {
+    "construct": "Arithmetic accuracy",
+    "normalized_construct": null,
+    "measured_by": "Standardized absolute error (SAE)",
+    "population": "participants",
+    "setting": "online experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dependent variable for tests of accuracy was the standardized absolute error (SAE) between the participant's response, p̂, and the true response, p:"
+  },
+  {
+    "construct": "Arithmetic coherence",
+    "normalized_construct": null,
+    "measured_by": "Incoherence scores",
+    "population": "participants",
+    "setting": "online experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dependent variable for tests of coherence was the number of incoherent responses across the two sets and within arithmetic operation."
+  },
+  {
+    "construct": "Strategy use",
+    "normalized_construct": null,
+    "measured_by": "Self-reported strategy use measure",
+    "population": "participants",
+    "setting": "online experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We further asked participants to indicate whether they reached their answer by mental calculation or rough estimation."
+  },
+  {
+    "construct": "Intra-individual reliability",
+    "normalized_construct": null,
+    "measured_by": "Mean absolute distance (MAD)",
+    "population": "participants",
+    "setting": "online experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The mean absolute distance (MAD) between the best numeric-probability equivalents of these terms (with MAD further averaged across the two terms) served as a measure of intra-individual reliability."
+  }
+]

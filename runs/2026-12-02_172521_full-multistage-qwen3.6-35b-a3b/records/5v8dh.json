@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "decision bias",
+    "normalized_construct": null,
+    "measured_by": "decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a measure for bias in the decision task, we first calculated the mean bias (SDT criterion; see Methods) of each participant for each bias manipulation ( Figure 2A) and computed the difference between the biases in the long-and short-bias conditions ( Figure 2C)."
+  },
+  {
+    "construct": "decision bias",
+    "normalized_construct": null,
+    "measured_by": "2AFC task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision task consisted of a standard 2AFC task where observers discriminate between two categories ('short' and 'long')."
+  },
+  {
+    "construct": "subjective experience",
+    "normalized_construct": null,
+    "measured_by": "reproduction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To gauge shifts in subjective experience, we introduce a novel task in which participants not only make decisions about what they have just seen, but are also asked to reproduce their experience of a target stimulus."
+  },
+  {
+    "construct": "subjective experience",
+    "normalized_construct": null,
+    "measured_by": "length reproduction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked observers to categorize a series of target lines as being shorter or longer than a reference line (decision task), or alternatively, to reproduce their subjective experience of the target line length to the best of their ability (reproduction task) (see Figure 1A)."
+  },
+  {
+    "construct": "perceptual experience",
+    "normalized_construct": null,
+    "measured_by": "reproduction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assay perceptual experience, we designed a task where observers were either asked to categorize a series of target lines as being shorter or longer than a reference or to directly reproduce the length of each target line."
+  },
+  {
+    "construct": "perceptual experience",
+    "normalized_construct": null,
+    "measured_by": "length reproduction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We first showed that the Müller-Lyer illusion biases both decisions as well as perceptual experience as measured in the reproduction task."
+  },
+  {
+    "construct": "sensory experience",
+    "normalized_construct": null,
+    "measured_by": "reproduction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using Bayesian ordinal modeling, we show that each of these three manipulations affects decision criterion as intended, but that the visual illusion uniquely affects sensory experience as measured by reproduction."
+  },
+  {
+    "construct": "sensory experience",
+    "normalized_construct": null,
+    "measured_by": "length reproduction task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using Bayesian ordinal modeling, we show that each of these three manipulations affects decision criterion as intended, but that the visual illusion uniquely affects sensory experience as measured by reproduction."
+  },
+  {
+    "construct": "decision criterion",
+    "normalized_construct": null,
+    "measured_by": "Signal detection theory (SDT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To separate criterion shifts from changes in performance, researchers have long relied on signal detection theory (SDT) (Green & Swets, 1966), as this framework quantifies bias and sensitivity independently."
+  },
+  {
+    "construct": "decision criterion",
+    "normalized_construct": null,
+    "measured_by": "Bayesian ordinal modeling",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address this long-standing problem we combined a two-task experimental setup with Bayesian ordinal modeling (Haaf et al., 2018(Haaf et al., , 2021 to establish a framework for assessing whether decision criterion shifts are sensory or decisional in nature."
+  },
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Signal detection theory (SDT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To determine performance and bias on the tasks we computed signal detection sensitivity (d') and criterion (c) based on hit rate and false alarms as follows:"
+  },
+  {
+    "construct": "reaction time",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion models (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reaction time (RT) distributions and choices can be used to model this evidence accumulation process."
+  },
+  {
+    "construct": "drift criterion",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion models (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Unlike standard signal detection theory which has only a single parameter to quantify bias ( Figure 3A, left panel), the drift diffusion framework contains two potential parameters to model bias: either the starting point shifts closer to one boundary ( Figure 3A, right panel), resulting in less evidence needed to make a decision, or the drift criterion parameter biases the drift rate ( Figure 3A, middle panel), so that the evidence accumulation process drifts faster towards the biased-choice boundary"
+  },
+  {
+    "construct": "starting point",
+    "normalized_construct": null,
+    "measured_by": "drift diffusion models (DDM)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Unlike standard signal detection theory which has only a single parameter to quantify bias ( Figure 3A, left panel), the drift diffusion framework contains two potential parameters to model bias: either the starting point shifts closer to one boundary ( Figure 3A, right panel), resulting in less evidence needed to make a decision, or the drift criterion parameter biases the drift rate ( Figure 3A, middle panel), so that the evidence accumulation process drifts faster towards the biased-choice boundary"
+  }
+]

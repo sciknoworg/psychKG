@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "interoceptive sensibility",
+    "normalized_construct": null,
+    "measured_by": "Body Perception Questionnaire (BPQ)",
+    "population": "30 healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To gathered measures of interoceptive sensibility and awareness, we used the Body Perception Questionnaire (BPQ), a self-report measure of body awareness and autonomic reactivity [55] and the MAIA-2 [56]."
+  },
+  {
+    "construct": "interoceptive awareness",
+    "normalized_construct": null,
+    "measured_by": "MAIA-2",
+    "population": "30 healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To gathered measures of interoceptive sensibility and awareness, we used the Body Perception Questionnaire (BPQ), a self-report measure of body awareness and autonomic reactivity [55] and the MAIA-2 [56]."
+  },
+  {
+    "construct": "positive and negative affectivity",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative affectivity Scale (PANAS)",
+    "population": "30 healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Positive and Negative affectivity Scale (PANAS) [57] have been used to measure the tendency the positively or negatively evaluate life events."
+  },
+  {
+    "construct": "state depressive mood",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory-Second Edition (BDI-II)",
+    "population": "30 healthy adults",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Beck Depression Inventory-Second Edition (BDI-II) [58] to evaluate state depressive mood."
+  }
+]

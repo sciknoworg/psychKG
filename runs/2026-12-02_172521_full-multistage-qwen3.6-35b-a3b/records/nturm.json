@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "sleepiness",
+    "normalized_construct": null,
+    "measured_by": "Stanford Sleepiness Scale (SSS)",
+    "population": "healthy participants",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The SSS is a subjective measure of an individual's current level of sleepiness 22 . Participants rate their sleepiness on a 7-point scale ranging from \"1 -Feeling active and vital; alert; wide awake\" to \"7 -Almost in reverie; sleep onset soon; lost struggle to remain awake\"."
+  },
+  {
+    "construct": "vigilance",
+    "normalized_construct": null,
+    "measured_by": "Psychomotor Vigilance Task (PVT)",
+    "population": "healthy participants",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The PVT is a sustained attention task, which measures an individual's objective vigilance."
+  },
+  {
+    "construct": "memory strength",
+    "normalized_construct": null,
+    "measured_by": "Motivated Learning Task",
+    "population": "healthy participants",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this framework, items associated with higher rewards are retained better, usually assessed with a version of the \"Motivated Learning Task\" [7][8][9] ."
+  },
+  {
+    "construct": "decision-making strategies",
+    "normalized_construct": null,
+    "measured_by": "Motivated Learning Task",
+    "population": "healthy participants",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "However, without correction for false alarms, (i.e., incorrectly identifying a lure as target), the hit rate cannot be used to disentangle memory strength (discriminability, the ability to discriminate between old and new stimuli 19 ) from decision-making strategies (response bias, the tendency to respond \"old\" during recognition 19 ). Memory strength and decision-making strategies can be distinguished by considering the hit rate and the false alarm rate together (calculating discriminability ' and response bias ). However, in the standard implementation of the Motivated Learning Task lures are not assigned a reward, which makes it impossible to calculate those indices per reward level."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "3-point scale",
+    "population": "healthy participants",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Afterwards, participants were asked to rate their confidence in their old/new decision on a 3-point scale (\"guess\", \"sure\", \"very sure\")."
+  },
+  {
+    "construct": "reward expectations",
+    "normalized_construct": null,
+    "measured_by": "Motivated Learning Task",
+    "population": "healthy participants",
+    "setting": "online web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Whenever a participant identified an image as old during recognition, we asked them how many gems they expected to win for their answer -irrespective of whether the image was in fact a target or a lure (see Figure 1)."
+  }
+]

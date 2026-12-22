@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Thought Disorder",
+    "normalized_construct": null,
+    "measured_by": "Schizotypal Personality Questionnaire (SPQ)",
+    "population": "neurotypicals",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We focused on the following specters: 1) Thought Disorder: Schizotypal Personality Questionnaire (SPQ); seventy-four items (Raine, 1991);"
+  },
+  {
+    "construct": "Somatoform",
+    "normalized_construct": null,
+    "measured_by": "Othmer and DeSouza Test for Detection of Somatization Disorder",
+    "population": "neurotypicals",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "2) Somatoform: Othmer and DeSouza Test for Detection of Somatization Disorder; seven items (Othmer and DeSouza, 1985);"
+  },
+  {
+    "construct": "Internalizing",
+    "normalized_construct": null,
+    "measured_by": "State and trait Anxiety Inventory (STAI)",
+    "population": "neurotypicals",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "3) Internalizing: State and trait Anxiety Inventory (STAI; split by two subscales); forty items (Spielberger et al., 1970);"
+  },
+  {
+    "construct": "Disinhibited Externalizing",
+    "normalized_construct": null,
+    "measured_by": "Plutchik Impulsivity Scale, El",
+    "population": "neurotypicals",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "4) Disinhibited Externalizing: Plutchik Impulsivity Scale, El; fifteen items (Plutchik and Van Praag, 1989);"
+  },
+  {
+    "construct": "Detachment",
+    "normalized_construct": null,
+    "measured_by": "Revised Physical Anhedonia Scale (RPhA)",
+    "population": "neurotypicals",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "5) Detachment: Revised Physical Anhedonia Scale (RPhA); sixty-six (Chapman et al., 1976);"
+  },
+  {
+    "construct": "Antagonistic Externalizing",
+    "normalized_construct": null,
+    "measured_by": "Hypersensitive Narcissism Scale, (HSNS)",
+    "population": "neurotypicals",
+    "setting": "self-report questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "6) Antagonistic Externalizing: Hypersensitive Narcissism Scale, (HSNS); ten items (Hendin and Cheek, 1997)."
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "construct": "generosity",
+    "normalized_construct": null,
+    "measured_by": "interpersonal discounting task",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 4.65, p = 0.03, ηp 2 = 0.047",
+    "reliability": null,
+    "justification": "In the interpersonal discounting task, participants chose between a generous and a selfish choice option."
+  },
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "SVO task",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "χ 2 (9,99) = 16.87, p = 0.051",
+    "reliability": null,
+    "justification": "We used the SVO task to assess baseline prosociality in the four groups of participants ( Table 1)."
+  },
+  {
+    "construct": "prosociality",
+    "normalized_construct": null,
+    "measured_by": "interpersonal discounting task",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 4.65, p = 0.03, ηp 2 = 0.047",
+    "reliability": null,
+    "justification": "To this purpose, healthy female and male participants embodied a typified avatar representative of either the \"female\" or \"male\" gender in a virtual environment, in which they completed an interpersonal (generosity, as a measure of prosociality) and intertemporal (delay discounting) discounting task."
+  },
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "intertemporal discounting task",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 5.29, p = 0.01, ηp 2 = 0.067",
+    "reliability": null,
+    "justification": "To this purpose, healthy female and male participants embodied a typified avatar representative of either the \"female\" or \"male\" gender in a virtual environment, in which they completed an interpersonal (generosity, as a measure of prosociality) and intertemporal (delay discounting) discounting task."
+  },
+  {
+    "construct": "implicit identification with gendered traits",
+    "normalized_construct": null,
+    "measured_by": "Self-Concept IAT",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 4.14, p < 0.05, ηp 2 = 0.042",
+    "reliability": null,
+    "justification": "The Self-Concept IAT combines the contrast of \"self\" versus \"other\" with a contrast of interest 27 . In the current study, the contrast of interest was \"female\" versus \"male\" to which participants had to associate pictorial stimuli of female and male faces."
+  },
+  {
+    "construct": "explicit identification with gendered traits",
+    "normalized_construct": null,
+    "measured_by": "Gender adjectives task",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1,95) = 3.41, p = 0.068, ηp 2 = 0.035",
+    "reliability": null,
+    "justification": "To assess explicit associations with gender, we asked participants to attribute gender adjectives to themselves."
+  },
+  {
+    "construct": "sense of ownership",
+    "normalized_construct": null,
+    "measured_by": "Embodiment Questionnaire",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 6.12, p < 0.05, ηp 2 = 0.061",
+    "reliability": null,
+    "justification": "The sense of ownership over the virtual body was assessed by Embodiment Questions (Q1 + (1 -Q2) + Q3) / 3, the sense of agency by Q4 and sense of embodying a body of the avatar's gender by Q5."
+  },
+  {
+    "construct": "sense of agency",
+    "normalized_construct": null,
+    "measured_by": "Embodiment Questionnaire",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 29, p < 0.001, ηp 2 = 0.235",
+    "reliability": null,
+    "justification": "The sense of ownership over the virtual body was assessed by Embodiment Questions (Q1 + (1 -Q2) + Q3) / 3, the sense of agency by Q4 and sense of embodying a body of the avatar's gender by Q5."
+  },
+  {
+    "construct": "sense of embodying a body of the avatar's gender",
+    "normalized_construct": null,
+    "measured_by": "Embodiment Questionnaire",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 29, p < 0.001, ηp 2 = 0.235",
+    "reliability": null,
+    "justification": "The sense of ownership over the virtual body was assessed by Embodiment Questions (Q1 + (1 -Q2) + Q3) / 3, the sense of agency by Q4 and sense of embodying a body of the avatar's gender by Q5."
+  },
+  {
+    "construct": "perceived influence of virtual body on decisions",
+    "normalized_construct": null,
+    "measured_by": "Debriefing questions",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 6.12, p < 0.05, ηp 2 = 0.061",
+    "reliability": null,
+    "justification": "D1: I felt like my decisions on the tasks were influenced by the virtual body."
+  },
+  {
+    "construct": "perceived similarity to physical appearance",
+    "normalized_construct": null,
+    "measured_by": "Debriefing questions",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 32.12, p < 0.001, ηp 2 = 0.253",
+    "reliability": null,
+    "justification": "D2: I felt like the virtual body looked similar to my own body."
+  },
+  {
+    "construct": "liking of virtual body's appearance",
+    "normalized_construct": null,
+    "measured_by": "Debriefing questions",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1,95) = 0.02, p = 0.902, ηp 2 = 0.0002",
+    "reliability": null,
+    "justification": "D3: I liked the virtual body's appearance."
+  },
+  {
+    "construct": "Social Value Orientation",
+    "normalized_construct": null,
+    "measured_by": "SVO task",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "χ 2 (9,99) = 16.87, p = 0.051",
+    "reliability": null,
+    "justification": "To measure participants'SVO, we implemented nine game items suggested in Van Lange et al.34 into the virtual environment."
+  },
+  {
+    "construct": "voice pitch",
+    "normalized_construct": null,
+    "measured_by": "Voice Recordings",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1,84) = 294.30, p < 0.001, ηp 2 = 0.778",
+    "reliability": null,
+    "justification": "The recordings were processed with Praat 38,39 in order to extract the mean and standard deviation of the pitch for each repetition."
+  },
+  {
+    "construct": "automatic association strength between self and gender",
+    "normalized_construct": null,
+    "measured_by": "Self-Concept IAT",
+    "population": "healthy female and male participants",
+    "setting": "immersive virtual reality",
+    "statistic": "F(1, 95) = 4.14, p < 0.05, ηp 2 = 0.042",
+    "reliability": null,
+    "justification": "The IAT measures the categorization speed and accuracy in conditions involving verbal or pictorial stimuli and is therefore used to assess automatic association strength between two concepts 26 . The Self-Concept IAT combines the contrast of \"self\" versus \"other\" with a contrast of interest 27 . In the current study, the contrast of interest was \"female\" versus \"male\" to which participants had to associate pictorial stimuli of female and male faces."
+  }
+]

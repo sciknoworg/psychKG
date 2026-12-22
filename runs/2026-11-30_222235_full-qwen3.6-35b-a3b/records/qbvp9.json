@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "self-rated angling skill",
+    "normalized_construct": null,
+    "measured_by": "six questions on self-perceived angling skills",
+    "population": "ice-fishers",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": "Cronbach's [95%CI] = .76 [.66, .84]",
+    "justification": "Self-rated angling skill was assessed using six questions on self-perceived angling skills (all on a 5-point Likert scale). Participants were asked to compare their fishing abilities with other anglers in ice-fishing perch, ice-fishing other predators (e.g., pike and pike perch), ice-fishing cyprinides, ice-fishing competitions, all hook and line fishing, and all fishing other than hook and line fishing (Cronbach's [95%CI] = .76 [.66, .84])."
+  },
+  {
+    "construct": "motives for participation in ice-fishing competitions",
+    "normalized_construct": null,
+    "measured_by": "survey adapted from (74)",
+    "population": "ice-fishers",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the motives for participating in ice-fishing competitions, we administered a survey adapted from (74) designed to assess motives for participation in recreational angling competitions on six distinct dimensions (Being with Similar People, Skill Development, Autonomy, Independence, Observing other People, Social Recognition and Fitness, Nature Experience, Challenge, Exploration, Catch/Consumption, Trophy)."
+  },
+  {
+    "construct": "reasons for engaging in fishing-related leisure activity",
+    "normalized_construct": null,
+    "measured_by": "surveys from(74,75)",
+    "population": "ice-fishers",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we adapted surveys from(74,75) assessing the reasons why individuals engage in a fishing-related leisure activity on six dimensions (Fitness, Nature Experience, Challenge, Exploration, Catch/Consumption, Trophy) and from(76) to measure how involved individuals are in a particular leisure activity in general on five dimensions (Social Bonding, Identity Affirmation, Attraction, Centrality, Identity Expression)."
+  },
+  {
+    "construct": "involvement in leisure activity",
+    "normalized_construct": null,
+    "measured_by": "survey from(76)",
+    "population": "ice-fishers",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition, we adapted surveys from(74,75) assessing the reasons why individuals engage in a fishing-related leisure activity on six dimensions (Fitness, Nature Experience, Challenge, Exploration, Catch/Consumption, Trophy) and from(76) to measure how involved individuals are in a particular leisure activity in general on five dimensions (Social Bonding, Identity Affirmation, Attraction, Centrality, Identity Expression)."
+  }
+]

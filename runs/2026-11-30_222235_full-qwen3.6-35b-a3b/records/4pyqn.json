@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "visual search performance",
+    "normalized_construct": null,
+    "measured_by": "visual search paradigm",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": "average effect size estimate = 0.887 [CI -/+ 95%: 0.799 -0.976]; n = 668",
+    "reliability": null,
+    "justification": "For the topic of Perception, the visual search paradigm and feature integration theory (FIT;Treisman, 1983) were introduced."
+  },
+  {
+    "construct": "intentional memory",
+    "normalized_construct": null,
+    "measured_by": "doodle task",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": "average effect size = -0.340 [CI -/+ 95%: -0.497 --0.182] (n = 653",
+    "reliability": null,
+    "justification": "Not only were the doodle group observed to have better intentional memory of the party-goers (Andrade, 2010, n = 40; Hedges g = 0.826 [CI -/+ 95%: 0.094, 1.377]), but in a surprise memory test, the doodle group also performed better at incidentally remembering locations that were mentioned during the message"
+  },
+  {
+    "construct": "perspective-consistent memory",
+    "normalized_construct": null,
+    "measured_by": "House task",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": "average effect size = -0.016 [CI -/+ 95%: -0.188 -0.155]",
+    "reliability": null,
+    "justification": "When tested on buyer-related and burglar-related items contained within the passage, the influence of perspective on memory was demonstrated in that perspective-consistent information (e.g., buyerleaking roof) was better remembered than perspective-inconsistent information (e.g., burglarleaking roof)."
+  },
+  {
+    "construct": "long-term memory for visual objects",
+    "normalized_construct": null,
+    "measured_by": "Object task",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": "average effect size estimate = 0.314 [CI -/+ 95%: 0.227 -0.400; n = 543",
+    "reliability": null,
+    "justification": "Brady et al. (2008) were able to assess the level of detail retained within long-term memory by manipulating the degree of similarity between old and new objects."
+  },
+  {
+    "construct": "trivia knowledge retention",
+    "normalized_construct": null,
+    "measured_by": "Trivia task",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": "average effect size contrary to this claim (-0.951 [CI -/+ 95%: -1.072 --0.831]; n = 572",
+    "reliability": null,
+    "justification": "we asked whether providing the feedback labels of 'correct' and 'incorrect' would have similarly detrimental effects, relative to a no feedback condition in the context of updating trivia knowledge."
+  },
+  {
+    "construct": "decision-making performance",
+    "normalized_construct": null,
+    "measured_by": "Rock, Paper, Scissors game",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": "0.295 [CI -/+ 95%: 0.209 -0.382]; n = 560",
+    "reliability": null,
+    "justification": "To demonstrate this concept, the three-response zerosum game of Rock, Paper, Scissors was introduced."
+  },
+  {
+    "construct": "mental rotation speed",
+    "normalized_construct": null,
+    "measured_by": "Rotate task",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": "average effect size = 1.039 [CI -/+ 95%: 1.009 -1.070]; n = 518",
+    "reliability": null,
+    "justification": "Of principle concern was whether the degree of effort involved in physical rotation was akin to the degree of effort involved in mental rotation."
+  },
+  {
+    "construct": "Vividness of Visual Imagery",
+    "normalized_construct": null,
+    "measured_by": "Vividness of Visual Imagery Questionnaire",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To finish the study, participants were invited to completed both the Vividness of Visual Imagery Questionnaire (VVIQ; Marks, 1973) and the Object-Spatial Imagery Questionnaire (OSIQ; Blajenkova, Kozhevnikov, Motes, 2006)."
+  },
+  {
+    "construct": "Object-Spatial Imagery",
+    "normalized_construct": null,
+    "measured_by": "Object-Spatial Imagery Questionnaire",
+    "population": "undergraduate students",
+    "setting": "online mobile app task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To finish the study, participants were invited to completed both the Vividness of Visual Imagery Questionnaire (VVIQ; Marks, 1973) and the Object-Spatial Imagery Questionnaire (OSIQ; Blajenkova, Kozhevnikov, Motes, 2006)."
+  }
+]

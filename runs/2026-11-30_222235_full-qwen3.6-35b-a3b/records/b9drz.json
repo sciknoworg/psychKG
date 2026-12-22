@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Conjunction fallacy",
+    "normalized_construct": null,
+    "measured_by": "Frequency estimation task",
+    "population": "Online Amazon Mechanical Turk (MTurk) participants",
+    "setting": "Online survey using Qualtrics surveying platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The dependent variable was the estimated frequency of the described personality in the scenario measured on a scale from 1 to 100."
+  },
+  {
+    "construct": "Conjunction effect",
+    "normalized_construct": null,
+    "measured_by": "Personality profiles (Linda and James stories)",
+    "population": "Online Amazon Mechanical Turk (MTurk) participants",
+    "setting": "Online survey using Qualtrics surveying platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants read two personality profiles, one of Linda and the other of James, exactly as in the original study."
+  },
+  {
+    "construct": "Lay perceptions of population percentages",
+    "normalized_construct": null,
+    "measured_by": "Extension questions",
+    "population": "Online Amazon Mechanical Turk (MTurk) participants",
+    "setting": "Online survey using Qualtrics surveying platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Depending on their assigned condition participants were asked to estimate the percentage of people, females, and males in the United States that match the target item (likely, unlikely, \"and\", \"and are\"), and they did so for both profiles."
+  }
+]

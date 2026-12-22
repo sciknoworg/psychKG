@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "global care evaluation",
+    "normalized_construct": null,
+    "measured_by": "integer scale from 1 to 9",
+    "population": "Norwegian child welfare workers",
+    "setting": "paper-based questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants (N = 49) were first asked to provide a global care evaluation for each vignette using an integer scale from 1 to 9, where the endpoints were defined as follows: 1 = Severe neglect, and 9 = Normal care."
+  },
+  {
+    "construct": "level of concern",
+    "normalized_construct": null,
+    "measured_by": "integer scale from 1 to 9",
+    "population": "Norwegian child welfare workers",
+    "setting": "paper-based questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each domain, participants rated their level of concern on an integer scale from 1 (Not at all worried) to 9 (Extremely worried) as shown in Figure 1."
+  },
+  {
+    "construct": "intervention effectiveness",
+    "normalized_construct": null,
+    "measured_by": "integer scale from 1 to 9",
+    "population": "Norwegian child welfare workers",
+    "setting": "paper-based questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, participants were asked to evaluate the potential effectiveness of child welfare interventions in improving the situation, using a scale from 1 to 9, where 1 = Not effective and 9 = Very effective."
+  }
+]

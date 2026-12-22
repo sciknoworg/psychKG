@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "exploratory behavior",
+    "normalized_construct": null,
+    "measured_by": "computer game",
+    "population": "child and adult participants",
+    "setting": "museum or school setting on a tablet device and Amazon Mechanical Turk",
+    "statistic": "proportion of switch choices, Figure 2A, BF 10 = 6.20 x 10 10 ; proportion of non-maximizing choices, Figure 2B, BF 10 = 2.57 x 10 7",
+    "reliability": null,
+    "justification": "We defined exploratory behavior as switching responses and non-maximizing responses. A switching response was defined as choosing a different monster than the one chosen on the previous trial. A non-maximizing response was defined as choosing a monster other than the one offering the highest payoff observed thus far."
+  },
+  {
+    "construct": "change detection",
+    "normalized_construct": null,
+    "measured_by": "computer game",
+    "population": "child and adult participants",
+    "setting": "museum or school setting on a tablet device and Amazon Mechanical Turk",
+    "statistic": "93.3% of children but only 33.3% of adults correctly identified the monster that gave out 8 stars ( Figure 2D, Bayesian test of association, BF 10 = 276.43 in favor of a relationship between age group and answers to this question)",
+    "reliability": null,
+    "justification": "By the end of 80 trials in the dynamic version, 93.3% of children but only 33.3% of adults correctly identified the monster that gave out 8 stars ( Figure 2D, Bayesian test of association, BF 10 = 276.43 in favor of a relationship between age group and answers to this question)."
+  }
+]

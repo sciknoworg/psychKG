@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "dogmatism",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale (Altemeyer, 2002)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "alpha = 0.89",
+    "justification": "Dogmatism was measured by a 7-point Likert scale (Altemeyer, 2002) with 20-items (al pha = 0.89,)."
+  },
+  {
+    "construct": "personal need for structure",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale (Neuberg & Newsom, 1993)",
+    "population": "undergraduate students",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α = 0.81",
+    "justification": "Personal need for structure (Neuberg & Newsom, 1993) was measured by a 6-point Likert scale, with 12 items (α = 0.81)."
+  },
+  {
+    "construct": "polarization",
+    "normalized_construct": null,
+    "measured_by": "Kullback-Leibler distance (KLD)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "More formally, polarization is the difference between the true distribution of true information and the distribution of information sampled by the participant. It is measured by the Kullback-Leibler distance (KLD) between two probability distributions and mathematically formalized as:"
+  },
+  {
+    "construct": "polarization",
+    "normalized_construct": null,
+    "measured_by": "bimodality coefficient (BMC)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To preemptively correct for this, we also quantified polarization as the degree of bimodality using the bimodality coefficient BMC (Ellison, 1987)."
+  },
+  {
+    "construct": "extremeness",
+    "normalized_construct": null,
+    "measured_by": "variance ratio",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Extremeness is defined as the ratio of the variance of the information sampled by participants to the variance of the true information distribution, hereby referred to as variance ratio."
+  },
+  {
+    "construct": "information sampling",
+    "normalized_construct": null,
+    "measured_by": "number of pieces of information sampled",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We focused on two main outcomes: how many pieces of information participants sampled (in total), and how extreme the information they sampled was upon conclusion of the information search process."
+  }
+]

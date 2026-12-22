@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "paranoia",
+    "normalized_construct": null,
+    "measured_by": "Revised Green et al. Paranoia Thoughts Scale (R-GPTS)",
+    "population": "Amazon Mechanical Turk participants (N = 615)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the Revised Green et al. Paranoia Thoughts Scale (R-GPTS) 52 , Self-Report Psychopathy - Short Form (SRP-SF) 53 , Short Dark Triad (SD3) machiavellianism scale and narcissism subscales 15 , and the Personality Assessment Inventory-Borderline Scale (PAI-BOR) 54 ."
+  },
+  {
+    "construct": "subclinical psychopathy",
+    "normalized_construct": null,
+    "measured_by": "Self-Report Psychopathy - Short Form (SRP-SF)",
+    "population": "Amazon Mechanical Turk participants (N = 615)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the Revised Green et al. Paranoia Thoughts Scale (R-GPTS) 52 , Self-Report Psychopathy - Short Form (SRP-SF) 53 , Short Dark Triad (SD3) machiavellianism scale and narcissism subscales 15 , and the Personality Assessment Inventory-Borderline Scale (PAI-BOR) 54 ."
+  },
+  {
+    "construct": "machiavellianism",
+    "normalized_construct": null,
+    "measured_by": "Short Dark Triad (SD3) machiavellianism scale",
+    "population": "Amazon Mechanical Turk participants (N = 615)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the Revised Green et al. Paranoia Thoughts Scale (R-GPTS) 52 , Self-Report Psychopathy - Short Form (SRP-SF) 53 , Short Dark Triad (SD3) machiavellianism scale and narcissism subscales 15 , and the Personality Assessment Inventory-Borderline Scale (PAI-BOR) 54 ."
+  },
+  {
+    "construct": "narcissism",
+    "normalized_construct": null,
+    "measured_by": "Short Dark Triad (SD3) narcissism subscales",
+    "population": "Amazon Mechanical Turk participants (N = 615)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the Revised Green et al. Paranoia Thoughts Scale (R-GPTS) 52 , Self-Report Psychopathy - Short Form (SRP-SF) 53 , Short Dark Triad (SD3) machiavellianism scale and narcissism subscales 15 , and the Personality Assessment Inventory-Borderline Scale (PAI-BOR) 54 ."
+  },
+  {
+    "construct": "borderline personality disorder traits",
+    "normalized_construct": null,
+    "measured_by": "Personality Assessment Inventory-Borderline Scale (PAI-BOR)",
+    "population": "Amazon Mechanical Turk participants (N = 615)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected the Revised Green et al. Paranoia Thoughts Scale (R-GPTS) 52 , Self-Report Psychopathy - Short Form (SRP-SF) 53 , Short Dark Triad (SD3) machiavellianism scale and narcissism subscales 15 , and the Personality Assessment Inventory-Borderline Scale (PAI-BOR) 54 ."
+  },
+  {
+    "construct": "deception propensity",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": "Amazon Mechanical Turk participants (N = 615)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a perceptual decision-making task under uncertainty which offered participants the choice to deceive others in different contexts."
+  }
+]

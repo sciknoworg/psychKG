@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Retributive justice",
+    "normalized_construct": null,
+    "measured_by": "Justice Game",
+    "population": "551 subjects (37% female, average age = 32.23, SD = 9.25)",
+    "setting": "online experiment via Amazon Mechanical Turk",
+    "statistic": "β = 0.81 ± 0.12, 95% CI = [0.56, 1.05], p < .001",
+    "reliability": null,
+    "justification": "In Experiment 1, we examined whether deciding to punish (or compensate) is enhanced by witnessing a vindictive (or compassionate) in-/out-group member, with the hypothesis that immoral behavior (vindicative punishment) will only be transmitted within-groups, and moral behavior (compensation) will be transmitted both within and across-groups."
+  },
+  {
+    "construct": "Distributive justice",
+    "normalized_construct": null,
+    "measured_by": "Dictator Game",
+    "population": "398 participants (38% female, average age = 31.54, SD = 8.42)",
+    "setting": "online experiment via Amazon Mechanical Turk",
+    "statistic": "β = 0.81 ± 0.23, 95% CI = [0.36, 1.25], p < .001",
+    "reliability": null,
+    "justification": "In Experiment 2, we directly tested fairness concerns by exploring decisions to divide a monetary endowment in the Dictator Game (Engel, 2011), positing that people will demonstrate asymmetrical conformity effects depending on whether the unfair/fair individual is an in-/outgroup."
+  },
+  {
+    "construct": "Procedural justice",
+    "normalized_construct": null,
+    "measured_by": "Cheating Game",
+    "population": "409 participants (32% female, average age = 32.53 SD = 9.66)",
+    "setting": "online experiment via Amazon Mechanical Turk",
+    "statistic": "β = -0.13 ± 0.07, 95% CI = [-0.26, -0.0006], p = .04",
+    "reliability": null,
+    "justification": "In Experiment 3, we increased the severity of the immoral action by modifying the paradigm such that the advantageous unequal split was associated with an even more immoral trait: dishonesty."
+  },
+  {
+    "construct": "Perceived fairness",
+    "normalized_construct": null,
+    "measured_by": "0 to 10 scale",
+    "population": null,
+    "setting": "online experiment via Amazon Mechanical Turk",
+    "statistic": "F(1,405) = 18.28, p < .001, partial η 2 = 0.04",
+    "reliability": null,
+    "justification": "After this, participants judged how fair the In-/Out-group member they interacted with was on a scale from 0 (=not very fair) to 10 (=very fair)."
+  }
+]

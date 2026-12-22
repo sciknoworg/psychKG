@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "animacy perception",
+    "normalized_construct": null,
+    "measured_by": "stimuli exposure time manipulation",
+    "population": "university students",
+    "setting": "computer-based task",
+    "statistic": "b = 0.34, z = 3.19, p < .001",
+    "reliability": null,
+    "justification": "After viewing a pair of faces, participants chose a face in which they perceived animacy more (Study 1a), preferred more (Study 1b), or perceived rounder (Study 1c) by pressing the corresponding keys."
+  },
+  {
+    "construct": "preference",
+    "normalized_construct": null,
+    "measured_by": "stimuli exposure time manipulation",
+    "population": "university students",
+    "setting": "computer-based task",
+    "statistic": "b = 0.53, z = 4.21, p < .001",
+    "reliability": null,
+    "justification": "After viewing a pair of faces, participants chose a face in which they perceived animacy more (Study 1a), preferred more (Study 1b), or perceived rounder (Study 1c) by pressing the corresponding keys."
+  },
+  {
+    "construct": "roundness judgment",
+    "normalized_construct": null,
+    "measured_by": "stimuli exposure time manipulation",
+    "population": "university students",
+    "setting": "computer-based task",
+    "statistic": "b = -0.02, z = -0.08, p = .98",
+    "reliability": null,
+    "justification": "After viewing a pair of faces, participants chose a face in which they perceived animacy more (Study 1a), preferred more (Study 1b), or perceived rounder (Study 1c) by pressing the corresponding keys."
+  }
+]

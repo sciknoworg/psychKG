@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "longtermism beliefs",
+    "normalized_construct": null,
+    "measured_by": "Longtermism Beliefs Scale (LBS)",
+    "population": "US participants from Prolific",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .985",
+    "justification": "Moreover, attitudes towards intergenerational beneficence were measured using the 28item Longtermism Beliefs Scale (LBS; Syropoulos, Law, Kraft-Tond, et al., 2023), which captures concern for protecting the welfare of future humans across four timeframes (i.e., 1,000, 10,000, 100,000, and 1,000,000 years from the present)."
+  },
+  {
+    "construct": "support for future-oriented reform",
+    "normalized_construct": null,
+    "measured_by": "10-item measure of support for legal reform",
+    "population": "US participants from Prolific",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .93",
+    "justification": "For the first, participants responded to 10 items capturing support for legal reform to protect the welfare of different entities (Syropoulos, Law, & Young, 2024;adapted from Martínez & Winter, 2023). Five of these items were filler items (e.g., humans living in the present, non-human animals, the environment), and five items captured the target outcome, support for reform to protect the welfare of future generations (humans living 100, 1,000, 10,000, 100,000 and 1,000,000 years in the future). The five future generations items were averaged into a single composite measure (Cronbach's α = .93)."
+  },
+  {
+    "construct": "perceptions of entities doing more to protect future generations",
+    "normalized_construct": null,
+    "measured_by": "6-item measure of perceived obligation to protect future generations",
+    "population": "US participants from Prolific",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .96",
+    "justification": "For the second additional measure, participants indicated their agreement on a 7-point Likert to six items assessing their perceptions of whether different individual and collective entities (i.e., themselves, their community, their country, countries all over the world, the President, legislative bodies) should be doing more to protect future generations. These items too were averaged into a single composite measure (Cronbach's α = .96)."
+  },
+  {
+    "construct": "moral obligation to help and protect future generations",
+    "normalized_construct": null,
+    "measured_by": "slider-scale measure of moral obligation",
+    "population": "US participants from Prolific",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, to expand the scope of the investigation to additional intergenerational attitudes studied in related research (e.g., Law et al., 2023), participants were asked to indicate how morally obligated they felt to help and protect people in future generations, depicted to exist 100, 1,000, 10,000, 100,000, and 1,000,000 years from the present. Measurements were recorded on a 0 \"No moral obligation\" -100 \"Same moral obligation as someone living today\" slider-scale and averaged across timeframes to yield a single composite metric for each subject."
+  },
+  {
+    "construct": "certainty perceptions",
+    "normalized_construct": null,
+    "measured_by": "slider scale rating of certainty",
+    "population": "US participants from Prolific",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thus, in the first phase of the experiment, pre-manipulation certainty perceptions were first assessed by asking participants, \"Here, we ask you to provide your most honest rating of how certain you feel (from 0% = completely uncertain -100% = completely certain) that efforts taken by people living today can effectively reduce the risk of the challenges described above.\" Participants responded using a slider scale."
+  },
+  {
+    "construct": "intergenerational probability discounting",
+    "normalized_construct": null,
+    "measured_by": "Intergenerational Probability Discounting Task",
+    "population": "US participants from Prolific",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed and administered the \"Intergenerational Probability Discounting Task,\" which comprised four series of 11 dichotomous forced-choice trials (44 trials total), prompting participants to decide between saving a single individual from the current generation with absolute certainty (Option A) and saving the lives of 10 individuals from a future generation with varying degrees of certainty (Option B)."
+  }
+]

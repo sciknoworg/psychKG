@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 78.6
+    },
+    "record": {
+      "construct": "vaccination intention",
+      "normalized_construct": null,
+      "measured_by": "cross-sectional online survey",
+      "population": "university students",
+      "setting": "online survey",
+      "statistic": "80 % positive",
+      "reliability": null,
+      "justification": "A third study, a cross-sectional online survey with the University students' panel (N = 434) on vaccination behavior, was conducted in March 2021 (Varol et al., 2021c). We explored university students' intentions to be vaccinated and selected the most relevant determinants and their underlying beliefs to facilitate informed decision-making around COVID-19 vaccine uptake. We found that students' intention to be vaccinated is high (80 % positive)."
+    }
+  }
+]

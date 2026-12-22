@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 86.9
+    },
+    "record": {
+      "construct": "Perceived level of effort",
+      "normalized_construct": null,
+      "measured_by": "Borg's rating of perceived exertion (RPE) scale",
+      "population": "individuals with fibromyalgia and pain-free controls",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": "found reliable for rating exertion [32].",
+      "justification": "Participants rated their perceived level of effort while walking/jogging on a treadmill using Borg's rating of perceived exertion (RPE) scale [9] to four effort levels. RPE accurately reflects physiological responses during exercise like heart rate, breathing rate, sweating, and muscle exertion [47]. It has been validated against heart rate [3] and found reliable for rating exertion [32]."
+    }
+  }
+]

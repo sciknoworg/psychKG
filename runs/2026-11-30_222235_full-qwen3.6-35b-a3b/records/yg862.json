@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "personality",
+    "normalized_construct": null,
+    "measured_by": "personality dictionary",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed the final personality dictionary by collecting personality adjectives from a comprehensive study of the Big-5 personality markers (Goldberg, 1992)."
+  },
+  {
+    "construct": "motivation",
+    "normalized_construct": null,
+    "measured_by": "LIWC2015",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": "OR = 2.87",
+    "reliability": null,
+    "justification": "Four dictionaries—personality, motivation, critical thinking, ability—represented psychological constructs relevant to performance in graduate school (Table 1)."
+  },
+  {
+    "construct": "critical thinking",
+    "normalized_construct": null,
+    "measured_by": "LIWC2015",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": "OR = 2.51",
+    "reliability": null,
+    "justification": "Four dictionaries—personality, motivation, critical thinking, ability—represented psychological constructs relevant to performance in graduate school (Table 1)."
+  },
+  {
+    "construct": "ability",
+    "normalized_construct": null,
+    "measured_by": "LIWC2015",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": "OR = 2.51",
+    "reliability": null,
+    "justification": "Four dictionaries—personality, motivation, critical thinking, ability—represented psychological constructs relevant to performance in graduate school (Table 1)."
+  },
+  {
+    "construct": "standout words",
+    "normalized_construct": null,
+    "measured_by": "Schmader et al. (2007) dictionary",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": "OR = 2.64",
+    "reliability": null,
+    "justification": "Seven of the dictionaries came from LIWC2015 (Pennebaker et al., 2015), a popular text analysis software with 125 well-validated dictionaries (Tausczik & Pennebaker, 2010), and one dictionary came from a published study of LORs (Schmader et al., 2007)."
+  },
+  {
+    "construct": "positive emotional tone",
+    "normalized_construct": null,
+    "measured_by": "LIWC2015",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": "OR = 3.00",
+    "reliability": null,
+    "justification": "The other five—standout words, positive emotional tone, negative emotional tone, tentativeness, certainty—index overall tone of the letter, approximate an overall intuitive assessment of a candidate, and investigate whether writers take different tones in LORs across groups."
+  },
+  {
+    "construct": "negative emotional tone",
+    "normalized_construct": null,
+    "measured_by": "LIWC2015",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": "OR = 1.48",
+    "reliability": null,
+    "justification": "The other five—standout words, positive emotional tone, negative emotional tone, tentativeness, certainty—index overall tone of the letter, approximate an overall intuitive assessment of a candidate, and investigate whether writers take different tones in LORs across groups."
+  },
+  {
+    "construct": "tentativeness",
+    "normalized_construct": null,
+    "measured_by": "LIWC2015",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other five—standout words, positive emotional tone, negative emotional tone, tentativeness, certainty—index overall tone of the letter, approximate an overall intuitive assessment of a candidate, and investigate whether writers take different tones in LORs across groups."
+  },
+  {
+    "construct": "certainty",
+    "normalized_construct": null,
+    "measured_by": "LIWC2015",
+    "population": "graduate school applicants",
+    "setting": "text analysis of submitted letters of recommendation",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The other five—standout words, positive emotional tone, negative emotional tone, tentativeness, certainty—index overall tone of the letter, approximate an overall intuitive assessment of a candidate, and investigate whether writers take different tones in LORs across groups."
+  }
+]

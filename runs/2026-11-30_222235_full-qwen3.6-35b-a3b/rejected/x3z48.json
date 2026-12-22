@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 85.2
+    },
+    "record": {
+      "construct": "cognitive ability",
+      "normalized_construct": null,
+      "measured_by": "Ammons Quick Test",
+      "population": "White US citizens",
+      "setting": "online questionnaire",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Finally, participants completed the Ammons Quick Test (Ammons & Ammons, 1962). In this cognitive ability test, participants are presented with four different pictures and a list of 50 words of varying difficulty in their meaning (e.g. edible, bellicose). Participants are asked to assign each word to the picture that best represents its meaning."
+    }
+  }
+]

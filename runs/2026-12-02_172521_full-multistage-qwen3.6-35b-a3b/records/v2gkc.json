@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "anticipatory timing",
+    "normalized_construct": null,
+    "measured_by": "perceptual paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine patterns of anticipatory timing, we used a perceptual paradigm to expose participants to a moving ball and asked them to predict when the ball would reach a target location (Study 1) or where the ball would be at a given point in time (Study 2), both represented schematically in Figure 2."
+  },
+  {
+    "construct": "subjective tracking of time under uncertainty",
+    "normalized_construct": null,
+    "measured_by": "perceptual paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using a simple perceptual paradigm, we manipulate the total length of time that a stimulus must be tracked, the rate at which it moves, and the uncertainty that participants have about its position (length of occlusion)."
+  },
+  {
+    "construct": "time management",
+    "normalized_construct": null,
+    "measured_by": "novel timing problems scale",
+    "population": null,
+    "setting": null,
+    "statistic": "average score of 46.80 (SD = 10.09)",
+    "reliability": "Cronbach's α coefficient ρ T = 0.85",
+    "justification": "Using a novel timing problems scale, we show that individual differences in model parameters representing subjective tracking of time under uncertainty predicted real-world difficulties managing time, tardiness, and procrastination."
+  },
+  {
+    "construct": "tardiness",
+    "normalized_construct": null,
+    "measured_by": "novel timing problems scale",
+    "population": null,
+    "setting": null,
+    "statistic": "average score of 46.80 (SD = 10.09)",
+    "reliability": "Cronbach's α coefficient ρ T = 0.85",
+    "justification": "Using a novel timing problems scale, we show that individual differences in model parameters representing subjective tracking of time under uncertainty predicted real-world difficulties managing time, tardiness, and procrastination."
+  },
+  {
+    "construct": "procrastination",
+    "normalized_construct": null,
+    "measured_by": "Steel's procrastination scale",
+    "population": null,
+    "setting": null,
+    "statistic": "average score was 28.39 (SD = 7.79)",
+    "reliability": "Cronbach's α, was ρ T = 0.89",
+    "justification": "In addition to the new timing scale, we also evaluated timing problems related to procrastination and time management using Steel's procrastination scale (Steel, 2010)."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "need for cognition scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We therefore included a need for cognition scale (Cacioppo & Petty, 1982)."
+  }
+]

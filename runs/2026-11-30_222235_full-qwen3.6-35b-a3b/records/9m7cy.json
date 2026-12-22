@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Experientiality",
+    "normalized_construct": null,
+    "measured_by": "Pacini and Epstein's (1999) 20-item experientiality scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .83",
+    "justification": "We measured the preference for making judgments based on feelings with Pacini and Epstein's (1999) 20-item experientiality scale, which showed good reliability (α = .83)."
+  },
+  {
+    "construct": "Predictor validity beliefs",
+    "normalized_construct": null,
+    "measured_by": "percentage weight assignment task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated how important they believed the predictors were by assigning percentage weights (e.g., 70% cognitive ability, 20% conscientiousness, 10% interview). We subtracted from the participant's percentage weights the algorithm's relative percentage weights (53%, 28%, and 19%, respectively) 1 . Then, we calculated the absolute value for each of the three subtractions and summed up these values. This score reflects a participant's inaccuracy of predictor validity beliefs."
+  },
+  {
+    "construct": "Cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "International Cognitive Ability Resource",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .64, α = .77, composite α = .75",
+    "justification": "We measured cognitive ability using the International Cognitive Ability Resource (Condon & Revelle, 2014) 11-item matrix reasoning (α = .64) and 9-item letter and number series test (α = .77). Example items are shown in the pre-registration on OSF. We created a composite score (α = .75) by calculating the mean of the standardized sum scores of the two tests."
+  }
+]

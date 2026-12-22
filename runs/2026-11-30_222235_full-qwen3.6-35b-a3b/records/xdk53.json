@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "propensity to morally disengage",
+    "normalized_construct": null,
+    "measured_by": "Propensity to Morally Disengage Scale",
+    "population": "employees of a large Australian financial organization",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We summed the scores of the eight subscales to obtain a total measure. This measure has been validated for use in adults in organizational contexts and has wellestablished psychometric properties (Moore et al., 2012)."
+  },
+  {
+    "construct": "general self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "New General Self Efficacy Scale",
+    "population": "employees of a large Australian financial organization",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The analysis of the general selfefficacy scores was not significant, though there was a trend for somewhat lower scores in the click/click group."
+  },
+  {
+    "construct": "employee satisfaction and loyalty",
+    "normalized_construct": null,
+    "measured_by": "Employee Satisfaction and Loyalty Scale",
+    "population": "employees of a large Australian financial organization",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The analysis of the self-report measures revealed significant differences in employee satisfaction and loyalty, with the click/click group scoring the lowest on this measure."
+  }
+]

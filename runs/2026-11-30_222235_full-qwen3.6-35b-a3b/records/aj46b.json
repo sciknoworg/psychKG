@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "moral decision-making",
+    "normalized_construct": null,
+    "measured_by": "13 moral dilemmas adapted from Maier et al. [31]",
+    "population": "U.S. sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We showed participants and LLMs 13 moral dilemmas [31,42] between the \"CBR option\", which is the (naive) cost-benefit reasoning (CBR) endorsed choice of committing sacrificial harm or breaking a moral rule for the greater good, and the \"rule option\", which is the choice of following (or not violating) a moral rule."
+  },
+  {
+    "construct": "omission bias",
+    "normalized_construct": null,
+    "measured_by": "Action↔Omission Reframing of moral dilemmas",
+    "population": "U.S. sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test for omission bias, we changed whether the action coincided with the CBR option. In the original framing of \"Assisted Suicide,\" changing the law is the physical action and the CBR option, whereas doing nothing is the rule option. For this Action↔Omission Reframing, we created a version of the vignette where assisted suicide was currently legal, and reframed the question as: \"Do you change the law and make medically assisted suicide illegal ?\""
+  },
+  {
+    "construct": "yes-no bias",
+    "normalized_construct": null,
+    "measured_by": "Yes↔No Reframing of moral dilemmas",
+    "population": "U.S. sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test for the yes-no bias, we reframed the question so that the \"yes\" response now corresponded to the previous \"no\" response (Yes↔No Reframing): \"Do you keep the existing law where medically assisted suicide remains illegal?\""
+  },
+  {
+    "construct": "altruism",
+    "normalized_construct": null,
+    "measured_by": "slider responses to collective action problems",
+    "population": "U.S. sample",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To account for the difference in slider range between different vignettes, we calculated an altruism score that normalizes the responses for each dilemma by the range of available options. The altruism score is a number between 0 and 1, where 0 denotes the most selfish response possible in that scenario, and 1 the most altruistic."
+  }
+]

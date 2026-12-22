@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "seven motives",
+    "normalized_construct": null,
+    "measured_by": "semantic categorization task",
+    "population": "79 participants (40 males, mean age = 32.4, SD=13)",
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate these questions we conducted a semantic categorization task in which we asked subjects to ascribe a number of motive-related words to the seven motivational categories posited above."
+  },
+  {
+    "construct": "spontaneously occurring motives and feelings",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "310 participants (mean age=27.19,sd=5.97,females=163,males=147)",
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": "fear (Chronbach's α=0.87), anger (α=0.83), power (α=0.86), care (α=0.92), achievement (α=0.88), affiliation (α=0.67), consumption (α=0.84)",
+    "justification": "Participants were provided with a list of words and for each one, they were asked to rate in how far they felt 'currently driven by these motivations, feelings or states', on a continuous visual analogue scale ranging -350 to 350 (numbers were not visible to participants). These novel questionnaire items probed the seven motives of interest and were taken from the motive-specific words of study 1, above."
+  },
+  {
+    "construct": "valence and arousal",
+    "normalized_construct": null,
+    "measured_by": "valence scale and an arousal scale",
+    "population": "participants of sessions 7 through 10 (n=41)",
+    "setting": "computer lab",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the categorization task, participants of sessions 7 through 10 (n=41) also rated each of the 305 words on two scales: a valence scale and an arousal scale. Scales consisted of continuous scrolling bars, which could take values between 0 and 100"
+  }
+]

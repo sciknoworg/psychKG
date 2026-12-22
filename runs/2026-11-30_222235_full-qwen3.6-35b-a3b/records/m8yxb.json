@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Likelihood of information use",
+    "normalized_construct": null,
+    "measured_by": "100-point sliders",
+    "population": "intelligence analysts and non-experts",
+    "setting": "Qualtrics survey link",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each item, participants responded to two of five questions about information quality below (determined by the block) using 100-point sliders with a starting position of 50: 1. Use: \"How likely would you be to use a piece of information with this combination of reliability and credibility ratings in your analysis?\" [0 = Extremely unlikely, 100 = Extremely likely]"
+  },
+  {
+    "construct": "Intuitive response rate",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Task (CRT)",
+    "population": "non-experts",
+    "setting": "Qualtrics survey link",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We provide a test of this general idea by considering both the intuitive response rate and overall accuracy on the Cognitive Reflection Task (CRT; Frederick, 2005) as proximate indicators of less reflective responding"
+  },
+  {
+    "construct": "CRT accuracy rate",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Task (CRT)",
+    "population": "non-experts",
+    "setting": "Qualtrics survey link",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We provide a test of this general idea by considering both the intuitive response rate and overall accuracy on the Cognitive Reflection Task (CRT; Frederick, 2005) as proximate indicators of less reflective responding"
+  }
+]

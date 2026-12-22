@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.6
+    },
+    "record": {
+      "construct": "decision weights",
+      "normalized_construct": null,
+      "measured_by": "mouse tracking technique",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "To estimate the decision weight dynamics, we regressed the attribute values (i.e., Δm and Δp) on v_x over 100 time bins equally distributed over the reaction time (RT) of each trial."
+    }
+  }
+]

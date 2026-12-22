@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "social distancing compliance",
+    "normalized_construct": null,
+    "measured_by": "self-report questionnaire",
+    "population": "U.S. residents",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's a = .83",
+    "justification": "In this self-report questionnaire, we asked participants to report how closely they followed a set of social distancing practice in the past week (from \"Do not consider following\" = 0 to \"Follow very frequently\" = 3). These items include whether a participant has \"held no social gathering with friends\", \"cancelled events or plans to go to an event,\" \"stopped going to the church or attending other community activity,\" and \"had no handshakes, hugs, or kisses when greeting.\" We combined participants' responses from these questions to formulate a composite score of social distancing compliance (Cronbach's a = .83)."
+  },
+  {
+    "construct": "depressed mood",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire-9 (PHQ-9)",
+    "population": "U.S. residents",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's a = .94",
+    "justification": "We used the Patient Health Questionnaire-9 (PHQ-9) to measure participants' depressed feelings within the past week (67). Participants indicated how often in the past week they have been bothered by one of the 9 symptoms using a 4-point scale (from \"Not at all = 0\" to \"Nearly Every Day = 3\"). Possible scores range from 0-27, with 0 indicating no experience of depressed mood and 27 reflecting severe depression (Cronbach's a = .94)."
+  },
+  {
+    "construct": "anxious feelings",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder-7 (GAD-7) scale",
+    "population": "U.S. residents",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's a = .94",
+    "justification": "We used the Generalized Anxiety Disorder-7 (GAD-7) scale to capture participants' overall anxious feelings about an uncertain situation (68). Participants respond to 7 symptom questions by indicating how often in the past week they have been bothered by that symptom using a 4point scale (from \"Not at all = 0\" to \"Nearly Every Day = 3\"). Possible scores range from 0-21, with a higher score indicating more anxious feelings (Cronbach's a = .94)."
+  },
+  {
+    "construct": "sleep quality",
+    "normalized_construct": null,
+    "measured_by": "Pittsburgh Sleep Quality Index (PSQI)",
+    "population": "U.S. residents",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's a as .60",
+    "justification": "Pittsburgh Sleep Quality Index (PSQI) was used to assess participants' sleep quality over last week (69). The full index ranges from 0 to 21, with higher scores indicating poorer sleep quality. This scale has a reasonable internal reliability with a Cronbach's a as .60 in the current sample."
+  },
+  {
+    "construct": "understanding of benefits and costs about social distancing",
+    "normalized_construct": null,
+    "measured_by": "self-report rating scale",
+    "population": "U.S. residents",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's a of the full scale is .61",
+    "justification": "We collected a set of statements based on news reports and opinions from medical experts (see Supplementary Table S2), and asked participants to report the extent to which they think these statements were true on a 4-point scale (\"Don't think it is true\" = 0 to \"It is very true\" = 3). These statements can be categorized into benefitrelated and cost-related items. We calculated the sum scores within each category, and then standardized them separately before taking the difference between the benefit-related and cost-related scores."
+  },
+  {
+    "construct": "fairness norm compliance",
+    "normalized_construct": null,
+    "measured_by": "Fairness Norm Compliance Task",
+    "population": "U.S. residents",
+    "setting": "computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Fairness Norm Compliance Task. This task was modified from the ultimatum game in previous studies to assess fairness norm compliance (35,46). We simplified this task to optimize behavioral performance for the online data collection environment."
+  },
+  {
+    "construct": "fluid intelligence",
+    "normalized_construct": null,
+    "measured_by": "Raven's Advanced Progressive Matrices",
+    "population": "U.S. residents",
+    "setting": "computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the short version of Raven's Advanced Progressive Matrices to assess one's reasoning and problem solving skill (70,71), which is referred to as fluid intelligence (72)."
+  },
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "short-form \"Big Five\" personality inventory",
+    "population": "U.S. residents",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To account for personality covariates associated with social distancing compliance, we included a short-form \"Big Five\" personality inventory (74). Participants were asked to indicate the extent to which they agree with a statement about themselves (e.g., \"I see myself as someone who is relaxed‚ handles stress well) from \"strongly disagree\" to \"strongly agree\" on a 5-point Likert scale."
+  },
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "visual WM change localization task",
+    "population": "U.S. residents",
+    "setting": "computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' performance in this task was measured as K [(proportion correct × set size) -1] for the number of items held in visual WM (42), which is a reliable and valid estimate of visual WM capacity (36,38)."
+  }
+]

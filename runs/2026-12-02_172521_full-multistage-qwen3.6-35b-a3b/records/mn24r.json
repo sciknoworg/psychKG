@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "quantity judgments",
+    "normalized_construct": null,
+    "measured_by": "Popcorn bag evaluation",
+    "population": "U.S. Prolific Academic workers",
+    "setting": "online study",
+    "statistic": "t(99) = 7.37, p < .001, d = 0.74",
+    "reliability": null,
+    "justification": "On each of 20 trials, participants were asked to determine if the bag being displayed contained more caramel or cheese popcorn."
+  },
+  {
+    "construct": "quantity judgments",
+    "normalized_construct": null,
+    "measured_by": "Product assortment evaluation",
+    "population": "Prolific Academic workers",
+    "setting": "online study",
+    "statistic": "χ2(1) = 265.54, p < .001, d = 1.20",
+    "reliability": null,
+    "justification": "Participants reported quantity ratio impressions for five product categories. Each product featured two types of items arranged in a pile, and participants had to judge which type was more numerous: yellow versus green bell peppers, yellow versus blue jellybeans, cashews versus almonds, pink versus brown buttons, and long versus wide screws."
+  },
+  {
+    "construct": "product preference",
+    "normalized_construct": null,
+    "measured_by": "Popcorn bag evaluation",
+    "population": "Prolific Academic workers and museum visitors",
+    "setting": "online and field settings",
+    "statistic": "χ2(1) = 88.23, p < .001, d = 0.54",
+    "reliability": null,
+    "justification": "On each of 12 trials, participants saw two illustrated bags of popcorn shown side-by-side and were asked to indicate which bag they preferred."
+  },
+  {
+    "construct": "perceived value",
+    "normalized_construct": null,
+    "measured_by": "Flower bouquet evaluation",
+    "population": "Prolific Academic workers",
+    "setting": "online study",
+    "statistic": "t(554.68) = 22.19, p < .001, d = 1.67",
+    "reliability": null,
+    "justification": "Participants were informed that one bouquet costs more than the other, and their task was to identify the more expensive bouquet."
+  },
+  {
+    "construct": "perceived value",
+    "normalized_construct": null,
+    "measured_by": "101-point scale",
+    "population": "Prolific Academic workers",
+    "setting": "online study",
+    "statistic": "t(408) = 29.66, p < .001, d = 1.46",
+    "reliability": null,
+    "justification": "Next, participants who indicated that one bouquet was more expensive were asked to estimate the price difference between the two options on a 101-point scale ranging from \"$1\" to $100 (or more)."
+  },
+  {
+    "construct": "selective attention",
+    "normalized_construct": null,
+    "measured_by": "Coin pile evaluation",
+    "population": "Prolific Academic workers",
+    "setting": "online study",
+    "statistic": "t(199) = 8.72, p < .001, d = 0.64",
+    "reliability": null,
+    "justification": "Specifically, they were either instructed to judge which pile had more dimes (dimes-judged condition) or which had more pennies (pennies-judged condition), directing their attention toward the specified coin type."
+  },
+  {
+    "construct": "selective attention",
+    "normalized_construct": null,
+    "measured_by": "Sequential display",
+    "population": "Prolific Academic workers",
+    "setting": "online study",
+    "statistic": "χ2(1) = 35.80, p < .001",
+    "reliability": null,
+    "justification": "In Study 6, participants saw a single pile containing an equal number of dimes and pennies and were asked to identify which coin type was more numerous. However, instead of presenting the pile as a static image, the coins appeared sequentially, with the order of appearance manipulated within subjects."
+  }
+]

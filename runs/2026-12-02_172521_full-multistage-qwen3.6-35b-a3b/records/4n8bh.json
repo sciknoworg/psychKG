@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "sensitivity to social influence",
+    "normalized_construct": null,
+    "measured_by": "estimation tasks",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We define, in all treatments, the sensitivity to social influence S of a subject answering a specific question, as the (barycentric) weight they give to the average M = log(G) of the social information received for this question, where G is the geometric mean of the shared estimates (see Statistical methods)."
+  },
+  {
+    "construct": "estimation accuracy",
+    "normalized_construct": null,
+    "measured_by": "estimation tasks",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We find that improvements in estimation accuracy are comparable in both cases."
+  },
+  {
+    "construct": "collective accuracy",
+    "normalized_construct": null,
+    "measured_by": "estimation tasks",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following [20], we define (i) collective accuracy as |Median i,q (X i,q )|, where i runs over individuals and q over quantities, and (ii) individual accuracy as Median i,q (|(X i,q )|)."
+  },
+  {
+    "construct": "individual accuracy",
+    "normalized_construct": null,
+    "measured_by": "estimation tasks",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following [20], we define (i) collective accuracy as |Median i,q (X i,q )|, where i runs over individuals and q over quantities, and (ii) individual accuracy as Median i,q (|(X i,q )|)."
+  },
+  {
+    "construct": "social influenceability",
+    "normalized_construct": null,
+    "measured_by": "estimation tasks",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we address this important issue through the prism of estimation tasks, a highly suitable paradigm for quantitative studies on social influenceability [14][15][16][17][18][19][20][21]."
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.1
+    },
+    "record": {
+      "construct": "state feelings of guilt",
+      "normalized_construct": null,
+      "measured_by": "State Shame and Guilt Scale (SSGS-S)",
+      "population": "U.S., Canadian, and UK student participants",
+      "setting": "immersive role-playing study",
+      "statistic": null,
+      "reliability": "α = .82-.89",
+      "justification": "The shortened State Shame and Guilt Scale (SSGS-S: Tangney & Dearing, 2002, α = .82-.89), a 11-item self-report questionnaire, assessed state feelings of guilt and shame (e.g., \"I feel remorse, regret\") and shame (e.g., \"I feel humiliated, disgraced\") using a 5-point Likert scale ranging from (1 = Not feeling this way at all, 3 = Feeling this way somewhat, 5 = Feeling this way very strongly)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 73.1
+    },
+    "record": {
+      "construct": "state feelings of shame",
+      "normalized_construct": null,
+      "measured_by": "State Shame and Guilt Scale (SSGS-S)",
+      "population": "U.S., Canadian, and UK student participants",
+      "setting": "immersive role-playing study",
+      "statistic": null,
+      "reliability": "α = .82-.89",
+      "justification": "The shortened State Shame and Guilt Scale (SSGS-S: Tangney & Dearing, 2002, α = .82-.89), a 11-item self-report questionnaire, assessed state feelings of guilt and shame (e.g., \"I feel remorse, regret\") and shame (e.g., \"I feel humiliated, disgraced\") using a 5-point Likert scale ranging from (1 = Not feeling this way at all, 3 = Feeling this way somewhat, 5 = Feeling this way very strongly)."
+    }
+  }
+]

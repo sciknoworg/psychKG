@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "facial trait judgements",
+    "normalized_construct": null,
+    "measured_by": "radiobutton responses",
+    "population": "300 subjects recruited from the crowd-sourcing platform Prolific",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In each of the three measurement contexts, questions were hidden until the image had been displayed for a total of 600ms, at which point, the image disappeared from the screen. Questions were then presented in the form of radiobutton responses."
+  }
+]

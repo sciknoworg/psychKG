@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "Attention-guided emotion-related perceptual decision-making task",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Attention-guided emotion-related perceptual decision-making task (Experiment 1-2). In Experiment 1 participants completed a novel computerized perceptual decision-making task delivered using PsychoPy version 3 (Peirce et al., 2019)."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "Simple emotion discrimination task",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Simple emotion discrimination task. Experiment 3 consisted of two stim emo (ff, nf) and three stim SF (BSF, HSF, LSF), with happy face (hf) images removed from the stimuli space ( Figure 1A)."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "Gender-discrimination task",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Gender-discrimination task. In Experiment 4, participants decided whether a face was \"male\" or \"female\" by pressing one of two adjacent keys marked by with \"M\" and \"F\" ( Figure 1A)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "four-point confidence scale",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, participants rated how confident they were about the preceding decision from low to high on a four-point scale using a slider on the screen (Figure 1C)."
+  },
+  {
+    "construct": "perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory (SDT)",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptual sensitivity (d') and response bias (c) were measured using Signal Detection Theory (SDT) with equal variance Gaussian assumptions (Green & Swets, 1966)."
+  },
+  {
+    "construct": "response bias",
+    "normalized_construct": null,
+    "measured_by": "Signal Detection Theory (SDT)",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perceptual sensitivity (d') and response bias (c) were measured using Signal Detection Theory (SDT) with equal variance Gaussian assumptions (Green & Swets, 1966)."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Model (HDDM)",
+    "population": "young adult participants",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hierarchical Drift Diffusion Model (HDDM) Analysis. After establishing the behavioral findings, we used the drift diffusion model (DDM) to investigate the hidden computational processes in Experiment 1-2."
+  }
+]

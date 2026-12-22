@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "mind wandering",
+    "normalized_construct": null,
+    "measured_by": "thought probes",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Interspersed throughout the SART, participants were occasionally presented with 'thought probes'. In Experiment 1, thought probes asked \"Where was your attention during the previous trials?\" with responses given on a 4-point Likert scale with labels \"on task\" (position 1) and \"off task\" (position 4)."
+  },
+  {
+    "construct": "sustained attention",
+    "normalized_construct": null,
+    "measured_by": "Sustained Attention to Response Task (SART)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We re-evaluated performance in the SART. The SART's very low proportion of nogo (target) stimuli induces a pattern of rapid, repetitive responding with key properties including very fast responses, unconventionally-shaped RT distributions, and error responses that are much faster than correct responses (Hawkins et al., 2019)."
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "construct": "good",
+    "normalized_construct": null,
+    "measured_by": "\"At this moment, I feel…\" item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first question assessed the extent to which participants felt \"good\", \"hungry\", \"uncertain\", and \"stressed\", anchored by \"At this moment, I feel…\"."
+  },
+  {
+    "construct": "hungry",
+    "normalized_construct": null,
+    "measured_by": "\"At this moment, I feel…\" item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first question assessed the extent to which participants felt \"good\", \"hungry\", \"uncertain\", and \"stressed\", anchored by \"At this moment, I feel…\"."
+  },
+  {
+    "construct": "uncertain",
+    "normalized_construct": null,
+    "measured_by": "\"At this moment, I feel…\" item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first question assessed the extent to which participants felt \"good\", \"hungry\", \"uncertain\", and \"stressed\", anchored by \"At this moment, I feel…\"."
+  },
+  {
+    "construct": "stressed",
+    "normalized_construct": null,
+    "measured_by": "\"At this moment, I feel…\" item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first question assessed the extent to which participants felt \"good\", \"hungry\", \"uncertain\", and \"stressed\", anchored by \"At this moment, I feel…\"."
+  },
+  {
+    "construct": "Conflict about meat consumption",
+    "normalized_construct": null,
+    "measured_by": "single item adapted from scale-development research on felt ambivalence",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conflict about meat consumption was measured on an item adapted from scale-development research on felt ambivalence (Buttlar et al., 2023;Priester & Petty, 1996) using a 6-point response scale: \"I feel some conflict in relation to meat consumption\"."
+  },
+  {
+    "construct": "Positive evaluations",
+    "normalized_construct": null,
+    "measured_by": "split-semantic-differential item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Positive and negative evaluations were measured on a split-semantic-differential item each (Kaplan, 1972) thinking about the topic of meat consumption\"."
+  },
+  {
+    "construct": "Negative evaluations",
+    "normalized_construct": null,
+    "measured_by": "split-semantic-differential item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Positive and negative evaluations were measured on a split-semantic-differential item each (Kaplan, 1972) thinking about the topic of meat consumption\"."
+  },
+  {
+    "construct": "Cognitive elaboration",
+    "normalized_construct": null,
+    "measured_by": "item based on Holbrook et al. (2005)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Cognitive elaboration was assessed on an item based on Holbrook et al. (2005): \"I am\" (Figure 7)."
+  },
+  {
+    "construct": "Perceived freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "item drawing on Armitage and Conner (1999)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured perceived freedom of choice on an item drawing on Armitage and Conner (1999) and : \"I would be able to choose a meat-free dish for my next meal, if I wanted to\"."
+  },
+  {
+    "construct": "Food choice",
+    "normalized_construct": null,
+    "measured_by": "7-point response scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subsequently, they indicated their food choice on a 7-point response scale: \"What proportion of the meal was meat?\" (1 -only meat, 4 -about half, 7 -no meat)."
+  },
+  {
+    "construct": "Evaluative inconsistency",
+    "normalized_construct": null,
+    "measured_by": "Thompson et al. (1995)'s formula for potential ambivalence",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The magnitude of evaluative inconsistency was calculated by subjecting positive (P) and negative (N) evaluations to Thompson et al. (1995)'s formula for potential ambivalence, as per the preregistration: (P + N)/2 − |P − N|."
+  },
+  {
+    "construct": "Evaluative spreading",
+    "normalized_construct": null,
+    "measured_by": "rolling correlation analysis",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We modeled evaluative spreading of positive and negative evaluations by estimating their rolling correlations across time."
+  },
+  {
+    "construct": "Hunger",
+    "normalized_construct": null,
+    "measured_by": "\"At this moment, I feel…\" item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first question assessed the extent to which participants felt \"good\", \"hungry\", \"uncertain\", and \"stressed\", anchored by \"At this moment, I feel…\"."
+  },
+  {
+    "construct": "Stress",
+    "normalized_construct": null,
+    "measured_by": "\"At this moment, I feel…\" item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first question assessed the extent to which participants felt \"good\", \"hungry\", \"uncertain\", and \"stressed\", anchored by \"At this moment, I feel…\"."
+  },
+  {
+    "construct": "Attitudinal conflict",
+    "normalized_construct": null,
+    "measured_by": "single item adapted from scale-development research on felt ambivalence",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conflict about meat consumption was measured on an item adapted from scale-development research on felt ambivalence (Buttlar et al., 2023;Priester & Petty, 1996) using a 6-point response scale: \"I feel some conflict in relation to meat consumption\"."
+  },
+  {
+    "construct": "Felt ambivalence",
+    "normalized_construct": null,
+    "measured_by": "single item adapted from scale-development research on felt ambivalence",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Conflict about meat consumption was measured on an item adapted from scale-development research on felt ambivalence (Buttlar et al., 2023;Priester & Petty, 1996) using a 6-point response scale: \"I feel some conflict in relation to meat consumption\"."
+  },
+  {
+    "construct": "Potential ambivalence",
+    "normalized_construct": null,
+    "measured_by": "Thompson et al. (1995)'s formula for potential ambivalence",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The magnitude of evaluative inconsistency was calculated by subjecting positive (P) and negative (N) evaluations to Thompson et al. (1995)'s formula for potential ambivalence, as per the preregistration: (P + N)/2 − |P − N|."
+  }
+]

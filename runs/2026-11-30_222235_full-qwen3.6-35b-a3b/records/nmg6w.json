@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "cognitive processing stages",
+    "normalized_construct": null,
+    "measured_by": "HsMM-MVPA analysis",
+    "population": "university students",
+    "setting": "laboratory task with EEG recording",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The HsMM-MVPA analysis was applied to discover cognitive stages."
+  },
+  {
+    "construct": "decision and non-decision components",
+    "normalized_construct": null,
+    "measured_by": "Shifted Wald models",
+    "population": "university students",
+    "setting": "behavioral analysis",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To identify how these differences in RTs were caused by decision and non-decision components we fitted Shifted Wald models to RTs."
+  }
+]

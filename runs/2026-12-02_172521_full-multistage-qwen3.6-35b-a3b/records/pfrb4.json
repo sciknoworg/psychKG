@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the diffusion model (Ratcliff, 1978) -the most commonly applied EAM - Ratcliff, Thapar, and McKoon (2001) was able to contrast these different theoretical accounts: a change in drift rate between groups would reflect a cognitive slowdown, a change in decision threshold would reflect an increase in caution, and a change in non-decision time would reflect slower motor responding."
+  },
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This assumption means that the LBA has separate parameters for each accumulator, and that the evidence accumulation process for each accumulator can be expressed using only 3 parameters: the accumulation rate (v ), the decision threshold (b), and the non-decision time (t 0 ; similar to the t er parameter in the diffusion model)."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the diffusion model (Ratcliff, 1978) -the most commonly applied EAM - Ratcliff, Thapar, and McKoon (2001) was able to contrast these different theoretical accounts: a change in drift rate between groups would reflect a cognitive slowdown, a change in decision threshold would reflect an increase in caution, and a change in non-decision time would reflect slower motor responding."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This assumption means that the LBA has separate parameters for each accumulator, and that the evidence accumulation process for each accumulator can be expressed using only 3 parameters: the accumulation rate (v ), the decision threshold (b), and the non-decision time (t 0 ; similar to the t er parameter in the diffusion model)."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "diffusion model",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the diffusion model (Ratcliff, 1978) -the most commonly applied EAM - Ratcliff, Thapar, and McKoon (2001) was able to contrast these different theoretical accounts: a change in drift rate between groups would reflect a cognitive slowdown, a change in decision threshold would reflect an increase in caution, and a change in non-decision time would reflect slower motor responding."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "linear ballistic accumulator",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This assumption means that the LBA has separate parameters for each accumulator, and that the evidence accumulation process for each accumulator can be expressed using only 3 parameters: the accumulation rate (v ), the decision threshold (b), and the non-decision time (t 0 ; similar to the t er parameter in the diffusion model)."
+  }
+]

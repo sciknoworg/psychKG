@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test (CRT)",
+    "population": "students and random passers-by",
+    "setting": "laboratory and field experiments",
+    "statistic": "Overall, only 15% gave the correct answer of 0.05, and among those who gave an incorrect answer, 93% gave the intuitive answer of 0.1.",
+    "reliability": null,
+    "justification": "We also included a question from the Cognitive Reflection Test (CRT) (Frederick, 2005), which, as suggested by Toplak et al. (2011), may be predictive of the use of heuristics in decision-making."
+  },
+  {
+    "construct": "susceptibility to the representativeness heuristic",
+    "normalized_construct": null,
+    "measured_by": "puzzles previously used to measure susceptibility to the RH",
+    "population": "undergraduate students",
+    "setting": "laboratory experiment",
+    "statistic": "incorrect answers (typically consistent with the RH) prevailed; see Table 5.",
+    "reliability": null,
+    "justification": "In Part 2, we gave our subjects a number of puzzles previously used to measure susceptibility to the RH, such as the well-known Linda problem."
+  },
+  {
+    "construct": "perceived possibility of lottery combinations",
+    "normalized_construct": null,
+    "measured_by": "1-7 scale",
+    "population": "undergraduate students",
+    "setting": "laboratory experiment",
+    "statistic": "on average, the Random combinations were rated at 4.8, compared to 3.5 for Distinctive, 3.7 for Previous, and 4.2 for Distant Previous.",
+    "reliability": null,
+    "justification": "The subjects were subsequently asked to rate each combination on a 1-7 scale with \"1\", meaning it would be \"fully impossible\" that this combination is obtained in the next drawing, and \"7\" meaning it would be \"fully possible\"."
+  }
+]

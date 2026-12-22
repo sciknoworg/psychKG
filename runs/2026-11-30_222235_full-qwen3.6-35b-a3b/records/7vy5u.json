@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "utilitarianism",
+    "normalized_construct": null,
+    "measured_by": "process dissociation approach",
+    "population": "young adults",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We investigated decisions in moral dilemma situations in N = 157 young adults using a process dissociation approach to allow an independent estimate of underlying utilitarianism and deontology."
+  },
+  {
+    "construct": "deontology",
+    "normalized_construct": null,
+    "measured_by": "process dissociation approach",
+    "population": "young adults",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We investigated decisions in moral dilemma situations in N = 157 young adults using a process dissociation approach to allow an independent estimate of underlying utilitarianism and deontology."
+  },
+  {
+    "construct": "traditional score",
+    "normalized_construct": null,
+    "measured_by": "moral dilemma situations",
+    "population": "young adults",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We calculated the proportion of decisions for outcome-based options in incongruent dilemmas (traditional score)."
+  },
+  {
+    "construct": "perceived difficulty of decision",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scales",
+    "population": "young adults",
+    "setting": "laboratory session",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following each dilemma, participants rated the perceived difficulty of their decision on 5-point Likert scales ranging from 1 (very easy) to 5 (very difficult)."
+  }
+]

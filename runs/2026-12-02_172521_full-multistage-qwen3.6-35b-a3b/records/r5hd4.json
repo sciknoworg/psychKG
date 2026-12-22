@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "human planning",
+    "normalized_construct": null,
+    "measured_by": "Maze Search Task",
+    "population": "119 subjects via Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MST takes a step toward measuring planning in natural behaviors, however it is limited by the grid-world topology, in which the layout of the entire environment can be seen at all times."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Maze Search Task",
+    "population": "119 subjects via Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We use a Maze Search Task (MST) to study human decision-making."
+  },
+  {
+    "construct": "planning strategies",
+    "normalized_construct": null,
+    "measured_by": "Maze Search Task",
+    "population": "119 subjects via Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also found substantial individual differences, revealing that humans are best explained by a diversity of planning strategies rather than a single best model."
+  }
+]

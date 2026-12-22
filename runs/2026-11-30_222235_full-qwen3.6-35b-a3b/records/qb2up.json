@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "contextual choice reversals",
+    "normalized_construct": null,
+    "measured_by": "questionnaire with Wedell (1991) stimuli",
+    "population": "undergraduate psychology subject pool at the University of Michigan",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We constructed a questionnaire that contained 40 pairs of questions (80 in total) with the original stimuli from Wedell (1991;Table 11, Appendix B). There were 10 pairs of questions for each type of decoy."
+  },
+  {
+    "construct": "ethical decisions",
+    "normalized_construct": null,
+    "measured_by": "Qualtrics questionnaire with disaster rescue plan dilemmas",
+    "population": "undergraduate psychology subject pool at the University of Michigan",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The task was implemented as a questionnaire using the Qualtrics software (Qualtrics, Provo, UT). Since our ethical dilemmas are isomorphic to Wedell (1991) tasks, all numerical values of the attributes are identical to Wedell (1991)'s ⟨p, v⟩ attributes."
+  },
+  {
+    "construct": "contextual choice reversals",
+    "normalized_construct": null,
+    "measured_by": "8 critical items/scenarios",
+    "population": "U.S. participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Part 2 contains the 8 critical items with Wedell (1991)-like structures. Details of the two parts are provided below in the Method section."
+  }
+]

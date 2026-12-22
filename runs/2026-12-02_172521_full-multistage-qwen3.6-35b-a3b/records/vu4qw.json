@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Center for Epidemiologic Studies Depression Scale",
+    "population": "Sample 1",
+    "setting": "survey items on a computer program",
+    "statistic": null,
+    "reliability": "alpha = .90",
+    "justification": "The Center for Epidemiologic Studies Depression Scale (Radloff, 1977) includes 20 items on the frequency of various symptoms of depression (e.g., ''I was bothered by things that don't usually bother me.\") with ratings of 1-4 (rarely -most of the time) (alpha = .90)."
+  },
+  {
+    "construct": "life satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Satisfaction With Life Scale",
+    "population": "Sample 1",
+    "setting": "survey items on a computer program",
+    "statistic": null,
+    "reliability": "alpha = .87",
+    "justification": "The Satisfaction With Life Scale (SWLS; Diener, Emmons, Larsen, & Griffin, 1985) contained 5 items (e.g., ''in most ways, my life is close to ideal\") rated from 1 to 7 (strongly disagree -strongly agree) (alpha = .87)."
+  },
+  {
+    "construct": "physical symptoms",
+    "normalized_construct": null,
+    "measured_by": "Pennebaker Inventory of Limbic Languidness",
+    "population": "Sample 1",
+    "setting": "survey items on a computer program",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Pennebaker Inventory of Limbic Languidness (PILL: Pennebaker, 1982) includes 54 physical symptoms (e.g., insomnia, dizziness), which are rated on a 5-point scale assessing the frequency with each symptom is experienced (never -more than once a week)."
+  },
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "60-item NEO",
+    "population": "Sample 2",
+    "setting": "online self-report measures",
+    "statistic": null,
+    "reliability": "alpha = .72 to .86",
+    "justification": "The 60-item NEO (McCrae & Costa, 2004) was used to assess the five personality traits, each item rated on a 5-point scale (agreeableness, alpha = .72; conscientiousness, alpha = .85; extraversion, alpha = .76; neuroticism, alpha = .86; and openness to experience, alpha = .76.)."
+  },
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory",
+    "population": "Sample 3",
+    "setting": "booklet of measures",
+    "statistic": null,
+    "reliability": "alpha = .72 to .85",
+    "justification": "The 44-item Big Five Inventory (John & Srivastava, 1999) was used to assess the five personality traits of extraversion (alpha = .76), neuroticism (alpha = .86), openness (alpha = .76), agreeableness (alpha = .72), and conscientiousness (alpha = .85)."
+  },
+  {
+    "construct": "growth",
+    "normalized_construct": null,
+    "measured_by": "Growth coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs, range from .73 -.77 across datasets",
+    "justification": "Growth. The coding of growth was adapted from several previous studies (Bauer et al., 2005;Lilgendahl & McAdams, 2011;McLean & Thorne, 2003;Pals, 2006;Singer, Rexhaj, & Baddeley, 2007), and captured the extent to which a sense of positive personal growth was described as an outcome of the event narrated."
+  },
+  {
+    "construct": "meaning-making",
+    "normalized_construct": null,
+    "measured_by": "Meaning-making coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .73 - 1.00 across datasets",
+    "justification": "Meaning-making. Meaning is defined as the degree to which the participant narrates selfknowledge derived from reflecting on the past experience (e.g., learning lessons, gaining insights), which directs behavior, or changes thoughts or understanding of self, other, or one's worldview (McLean & Pratt, 2006)."
+  },
+  {
+    "construct": "self-event connections",
+    "normalized_construct": null,
+    "measured_by": "Self-event Connections coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "percent agreement is reported... and ranged from 76% -82% across datasets",
+    "justification": "Self-event Connections. Each narrative was coded for the presence of absence of four types of self-event connections (see Pasupathi et al., 2007)."
+  },
+  {
+    "construct": "elaboration of facts and interpretations",
+    "normalized_construct": null,
+    "measured_by": "Elaboration of Facts and Interpretations coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .73 -.80 across datasets",
+    "justification": "Elaboration of Facts and Interpretations. Facts are statements in narratives that can be objectively verified."
+  },
+  {
+    "construct": "coherence",
+    "normalized_construct": null,
+    "measured_by": "Coherence coding scheme",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .80 -.95 across datasets",
+    "justification": "Coherence. The coherence of the narratives was evaluated with a coding scheme developed by Reese et al. (2012)."
+  },
+  {
+    "construct": "affective tone",
+    "normalized_construct": null,
+    "measured_by": "Affective tone coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .71 -.91 across datasets",
+    "justification": "Affective tone. Affective tone captures the overall emotional tone of narratives 2 . This coding system relies upon a five-point ranging from one (very negative or pessimistic) to five (very positive or optimistic)."
+  },
+  {
+    "construct": "ending valence",
+    "normalized_construct": null,
+    "measured_by": "Ending Valence coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from = .86 -.90 across datasets",
+    "justification": "Ending Valence. Adapted from coding for positive resolution (Pals, 2006), the valence of the ending of the narrative was coded using a five-point scale (from very negative to very positive)."
+  },
+  {
+    "construct": "redemption",
+    "normalized_construct": null,
+    "measured_by": "Redemption and Contamination coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .74 -.87 across datasets)... (kappa = .71).",
+    "justification": "Redemption and Contamination. Redemption is defined as a narrative that begins in a negative state (e.g., loss, illness, divorce), and ends in a positive state (e.g., health, recovery, insights gained)."
+  },
+  {
+    "construct": "contamination",
+    "normalized_construct": null,
+    "measured_by": "Redemption and Contamination coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs range from .74 -.87 across datasets)... (kappa = .71).",
+    "justification": "Contamination is the reverse -the story begins in a positive or neutral state, and ends in a negative state."
+  },
+  {
+    "construct": "agency",
+    "normalized_construct": null,
+    "measured_by": "Agency and Communion coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs ranged from .77 -.84 across datasets",
+    "justification": "Agency and Communion. Narratives high in agency are fundamentally concerned with the autonomy of the protagonist."
+  },
+  {
+    "construct": "communion",
+    "normalized_construct": null,
+    "measured_by": "Agency and Communion coding system",
+    "population": "Samples 1, 2, 3",
+    "setting": "narrative coding",
+    "statistic": null,
+    "reliability": "ICCs ranged from .77 -.84 across datasets",
+    "justification": "Narratives are high in communion are fundamentally concerned with the connection, intimacy, love, belonging, union, friendship, and caring of the protagonist."
+  }
+]

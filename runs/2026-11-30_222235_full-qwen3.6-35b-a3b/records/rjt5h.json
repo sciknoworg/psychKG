@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Attitudes towards individuals with sexual convictions",
+    "normalized_construct": null,
+    "measured_by": "Attitudes to Sexual Offenders Scale (ATS-21)",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": "F(1, 521) = 255.92, p < .001, ηp 2 = 0.33",
+    "reliability": "α = 0.94",
+    "justification": "The ATS-21 is a shortened version of the original ATS tool (Hogue, 1993) that consists of 21 statements related to individuals with sexual convictions. It has previously demonstrated very good reliability and validity across multiple contexts (see Hogue & Harper, 2019)."
+  },
+  {
+    "construct": "Risk judgments",
+    "normalized_construct": null,
+    "measured_by": "eight-item scale purpose-created for this study",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": "F(1, 512) = 79.60, p < .001, ηp 2 = 0.14",
+    "reliability": "α = 0.81",
+    "justification": "Our key outcome variable (risk assessment) was measured using an eight-item scale that was purpose-created for this study. The items were informed by factors used within risk assessments used in forensic practice, including the Violence Risk Scale -Sexual Offender version (Olver et al., 2018)."
+  },
+  {
+    "construct": "Perceptions of sex offenders",
+    "normalized_construct": null,
+    "measured_by": "Perceptions of Sex Offenders Scale (PSO)",
+    "population": "undergraduate and postgraduate students and forensic professionals",
+    "setting": "online survey",
+    "statistic": "F(1, 509) = 188.85, p < .001, ηp 2 = 0.27",
+    "reliability": "α = 0.92",
+    "justification": "The PSO is a revised version of the Community Attitudes to Sex Offenders (CATSO) scale (Church et al., 2008) produced by Harper and Hogue (2015) after concerns about the CATSO's theoretical validity. The scale consists of 20 statements pertaining to respondents' views about 'Sentencing and Management' of individuals with sexual convictions (e.g., \"People who commit sex offences should be subject to harsh restrictions on their liberty for the rest of their lives\"; α = 0.92), 'Stereotype Endorsement' (e.g., \"Most sex offenders do not have close friends\"; α = 0.84), and 'Risk Perception' (e.g., \"People are far too on edge about the risks posed by sex offenders\"; α = 0.72)."
+  }
+]

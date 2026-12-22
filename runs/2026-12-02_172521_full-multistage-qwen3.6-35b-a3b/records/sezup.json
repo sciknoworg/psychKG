@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "credit assignment precision",
+    "normalized_construct": null,
+    "measured_by": "credit assignment RL algorithm",
+    "population": "30 right-handed adults (ages 21-36)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a credit assignment RL algorithm to capture the degree to which outcomes are precisely attributed to specific states at the stimulus level (i.e., to specific partners and bandits) or more generally to a single task state (i.e., across partners and bandits) through credit spreading."
+  },
+  {
+    "construct": "credit spreading",
+    "normalized_construct": null,
+    "measured_by": "credit assignment RL algorithm",
+    "population": "30 right-handed adults (ages 21-36)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a credit assignment RL algorithm to capture the degree to which outcomes are precisely attributed to specific states at the stimulus level (i.e., to specific partners and bandits) or more generally to a single task state (i.e., across partners and bandits) through credit spreading."
+  },
+  {
+    "construct": "credit assignment precision",
+    "normalized_construct": null,
+    "measured_by": "V-LR, V-CA model",
+    "population": "30 right-handed adults (ages 21-36)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavior was best fit by the credit assignment model with valenced CA parameters (V-LR, V-CA) in both the trust and bandit task (see Methods and Supplement for model comparison)."
+  },
+  {
+    "construct": "prediction error",
+    "normalized_construct": null,
+    "measured_by": "V-LR, V-CA model",
+    "population": "30 right-handed adults (ages 21-36)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In our baseline model, we used the Rescorla-Wagner learning rule (Rescorla, 1972) to compute the reward prediction error ( ) on each trial (t), which updated the expected value (V) of investing with each partner/bandit type (j) after each outcome observation."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "V-LR, V-CA model",
+    "population": "30 right-handed adults (ages 21-36)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To account for valence-dependent learning effects, we fit models with valenced learning rate (V-LR) parameters, in which PEs greater or less than 0 were scaled by positive or negative learning rates, respectively (V-LR, CA model)."
+  },
+  {
+    "construct": "state representation fidelity",
+    "normalized_construct": null,
+    "measured_by": "Representational Similarity Analysis (RSA)",
+    "population": "30 right-handed adults (ages 21-36)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our modeling framework allows us to estimate the precision of credit assignment from behavior, while RSA allows us to directly measure the content and fidelity of evoked neural state representations during choice and feedback."
+  },
+  {
+    "construct": "investment",
+    "normalized_construct": null,
+    "measured_by": "time-lagged regression models",
+    "population": "30 right-handed adults (ages 21-36)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To shed light on the credit assignment problem, we used a series of time-lagged regression models to examine how participants use relevant and irrelevant outcomes to guide learning."
+  }
+]

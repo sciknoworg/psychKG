@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "Becker-DeGroot-Marschak (BDM) auction",
+    "population": "participants from the University of Melbourne",
+    "setting": "online and in-person",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The auction procedure allowed us to measure a participant's SPEs in an incentive-compatible manner (see Methods for details)."
+  },
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "6-point Likert scale",
+    "population": "participants from the University of Melbourne",
+    "setting": "online and in-person",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were also asked to report their selfperformance directly. Specifically, a participant was asked to indicate on a 6-point Likert scale (0 = none of them, 5 = all of them) of how many additional trials they thought they could solve correctly."
+  }
+]

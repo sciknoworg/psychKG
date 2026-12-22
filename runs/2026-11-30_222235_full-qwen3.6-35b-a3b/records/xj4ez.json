@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "affect rating task",
+    "population": "68 German-speaking participants",
+    "setting": "laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the affect rating task, participants used a slider to indicate the amount of (negative) affect triggered by each of 46 side effects on a 1-100 scale (Figure 6a; a higher value indicated stronger negative affect)."
+  },
+  {
+    "construct": "attention to probabilities",
+    "normalized_construct": null,
+    "measured_by": "proportional dwell time on probabilities",
+    "population": "68 German-speaking participants",
+    "setting": "eye-tracking experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As preregistered, we used the proportional dwell time on probabilities to measure the trial-level amount of attention to probabilities."
+  }
+]

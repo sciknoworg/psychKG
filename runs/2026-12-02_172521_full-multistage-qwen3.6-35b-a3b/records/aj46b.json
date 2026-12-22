@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "moral decision-making",
+    "normalized_construct": null,
+    "measured_by": "moral dilemmas adapted from Maier et al. [31]",
+    "population": "representative U.S. sample",
+    "setting": "online study on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the moral dilemmas, we used a set of 13 vignettes from Maier et al. [31], which were originally developed by Körner and Deutsch [42] and adapted for clarity and removing potential confounds (e.g., by making it clear that the decision-maker is not impacted by the outcomes of their decisions)."
+  },
+  {
+    "construct": "moral decision-making",
+    "normalized_construct": null,
+    "measured_by": "everyday moral dilemmas adapted from the /r/AmItheAsshole (AITA) forum on Reddit",
+    "population": "representative U.S. sample",
+    "setting": "online study on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used moral dilemmas from an online forum (AITA on Reddit, https://www.reddit .r/AmItheAsshole). We used six posts from a large dataset of AITA posts [116] to develop a new set of vignettes that are less polished and have lower stakes compared to the moral dilemmas in Studies 1 and 2 (SI Appendix, S3.1; full materials at https:// osf.io/3ahrb)."
+  },
+  {
+    "construct": "collective action problems",
+    "normalized_construct": null,
+    "measured_by": "collective action problems adapted from Burga et al. and Groß et al.",
+    "population": "representative U.S. sample",
+    "setting": "online study on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the collective action problems, we used a set of nine vignettes from Burga et al. [48] and Groß et al. [49] (SI Appendix, S3.2), where the conflict is between selfinterest and the greater good."
+  },
+  {
+    "construct": "omission bias",
+    "normalized_construct": null,
+    "measured_by": "Action↔Omission Reframing",
+    "population": "representative U.S. sample",
+    "setting": "online study on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For Action↔Omission Reframing, we rewrote the vignette and reframed the question such that the response that had corresponded with action now corresponded with omission, and vice versa."
+  },
+  {
+    "construct": "yes-no bias",
+    "normalized_construct": null,
+    "measured_by": "Yes↔No Reframing",
+    "population": "representative U.S. sample",
+    "setting": "online study on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For Yes↔No Reframing, we reframed the vignette such that the question reversed the \"yes\" or \"no\" responses referred to a given choice (compared to the original framing)."
+  },
+  {
+    "construct": "altruism",
+    "normalized_construct": null,
+    "measured_by": "collective action problems adapted from Burga et al. and Groß et al.",
+    "population": "representative U.S. sample",
+    "setting": "online study on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Most problems were framed so that higher values on the slider indicate more altruistic decisions (as in the example, switching more hours to volunteering is more altruistic), and only reversed in one vignette (\"Drought\")."
+  }
+]

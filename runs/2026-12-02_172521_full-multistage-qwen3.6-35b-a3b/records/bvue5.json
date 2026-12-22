@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "learning performance",
+    "normalized_construct": null,
+    "measured_by": "probabilistic instrumental learning task",
+    "population": "60 subjects",
+    "setting": "computer-based task",
+    "statistic": "F(59)=9.09, P<0.004",
+    "reliability": null,
+    "justification": "In order to characterize the learning behavior of participants in our tasks, we first simply analyzed the correct response rate in the learning sessions, i.e., choices directed toward the most favorable stimulus (i.e. associated with the highest expected reward or the lowest expected loss)."
+  },
+  {
+    "construct": "option preference",
+    "normalized_construct": null,
+    "measured_by": "transfer test",
+    "population": "60 subjects",
+    "setting": "computer-based task",
+    "statistic": "T(59)>3.0, P<0.004",
+    "reliability": null,
+    "justification": "The choice rate per symbol is the average frequency with which a given symbol is chosen in the transfer test, and can therefore be taken as a measure of the subjective preference for a given option."
+  },
+  {
+    "construct": "explicit understanding of task structure",
+    "normalized_construct": null,
+    "measured_by": "structured interview",
+    "population": "60 subjects",
+    "setting": "structured interview",
+    "statistic": "T(59)=3.0, P=0.0035",
+    "reliability": null,
+    "justification": "More precisely the structured interview assessed: 1) whether or not the subjects were aware about the cues being presented in fixed pairs (choice contexts); 2) how many choice contexts they believed were simultaneously present in a learning session."
+  }
+]

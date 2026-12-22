@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "values",
+    "normalized_construct": null,
+    "measured_by": "values-related questionnaire",
+    "population": "a large group of individuals",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Through a combination of personal invitations sent to organizations and advertisements placed on psychological research platforms (Psychological Research on the Net and Social Psychology Network) and at Bournemouth University psychology department, participants were recruited to complete online questionnaires in which they were presented with a values-related questionnaire followed by a series of decision-making challenges."
+  },
+  {
+    "construct": "heuristic biases",
+    "normalized_construct": null,
+    "measured_by": "Kahneman and Tversky type propositions",
+    "population": "a large group of individuals",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To explore this, we tested a large group of individuals with a range of decision-making tasks, including Kahneman and Tversky type propositions intended to explore values-related heuristic biases, Raven's Progressive Matrices (RPM; and a Guilford et al.'s (1978) Alternative Uses Test (GAUT) of creativity."
+  },
+  {
+    "construct": "creativity",
+    "normalized_construct": null,
+    "measured_by": "Alternative Uses Test (GAUT)",
+    "population": "a large group of individuals",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To explore this, we tested a large group of individuals with a range of decision-making tasks, including Kahneman and Tversky type propositions intended to explore values-related heuristic biases, Raven's Progressive Matrices (RPM; and a Guilford et al.'s (1978) Alternative Uses Test (GAUT) of creativity."
+  },
+  {
+    "construct": "decision-making performance",
+    "normalized_construct": null,
+    "measured_by": "Raven's Progressive Matrices (RPM)",
+    "population": "a large group of individuals",
+    "setting": "online questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To explore this, we tested a large group of individuals with a range of decision-making tasks, including Kahneman and Tversky type propositions intended to explore values-related heuristic biases, Raven's Progressive Matrices (RPM; and a Guilford et al.'s (1978) Alternative Uses Test (GAUT) of creativity."
+  }
+]

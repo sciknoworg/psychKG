@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Scale of Intelligence (WASI)",
+    "population": "adolescents and young adults (ages 14-25)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also collected basic demographic variables (age and self-reported sex, referred to as sex), Socio-Economic status (Neighbourhood 'households in poverty index' of the Office of National Statistics 2014) and IQ (Wechsler Abbreviated Scale of Intelligence (WASI) Score, see Weiss et al, 2010 )."
+  },
+  {
+    "construct": "Socio-Economic status",
+    "normalized_construct": null,
+    "measured_by": "Neighbourhood 'households in poverty index'",
+    "population": "adolescents and young adults (ages 14-25)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also collected basic demographic variables (age and self-reported sex, referred to as sex), Socio-Economic status (Neighbourhood 'households in poverty index' of the Office of National Statistics 2014) and IQ (Wechsler Abbreviated Scale of Intelligence (WASI) Score, see Weiss et al, 2010 )."
+  },
+  {
+    "construct": "decision-making factors",
+    "normalized_construct": null,
+    "measured_by": "multi-round trust task (MRT)",
+    "population": "adolescents and young adults (ages 14-25)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we leverage a large (n=784) cross-sectional sample of adolescents and young adults to investigate the relationship of behaviour in the MTG with individual differences regarding age, IQ, sex and socio-economic status. To gain detailed insight into this question, we use our novel computational model to dissociate latent factors contributing to decision-making in this task (namely, theory of mind, planning, social risk aversion, inequality aversion, Irritability, Irritation belief), in order to link them to our inter-individual variables of interest (age, IQ, sex and socioeconomic status)."
+  }
+]

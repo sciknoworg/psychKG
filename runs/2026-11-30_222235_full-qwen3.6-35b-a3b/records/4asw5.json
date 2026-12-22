@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Grandiose narcissism",
+    "normalized_construct": null,
+    "measured_by": "Narcissism Personality Inventory (NPI-13)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "It demonstrated good internal reliability when originally validated (α = .82)",
+    "justification": "Grandiose narcissism was measured using the 13-item, forced-choice version of the Narcissism Personality Inventory (NPI-13; Gentile, Miller, Hoffman, Reidy, Zeichner, & Campbell, 2013)."
+  },
+  {
+    "construct": "Vulnerable narcissism",
+    "normalized_construct": null,
+    "measured_by": "Hypersensitive Narcissism Scale (HSNS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Hendin and Cheek (1997) reported an average reliability of α =.71 across four samples in their original validation study.",
+    "justification": "Vulnerable narcissism was assessed with the 10-item Hypersensitive Narcissism Scale (HSNS; Hendin & Cheek, 1997)."
+  },
+  {
+    "construct": "Impulsiveness",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale (BIS-11)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "When originally created, the BIS-11 showed good average internal reliability (α = .81, across four samples).",
+    "justification": "Impulsiveness was assessed with the 30-item Barratt Impulsiveness Scale (BIS-11;Patton, Stanford, and Barratt, 1995)."
+  },
+  {
+    "construct": "Cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test -Long (CRT-L)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "The CRT-L showed an acceptable average reliability of α = .74 across three samples when originally constructed.",
+    "justification": "To assess propensity to engage in analytic thinking processes, participants completed the Cognitive Reflection Test -Long (CRT-L; Primi, Morsanyi, Chiesi, Donati, & Hamilton, 2016)."
+  },
+  {
+    "construct": "Intuitive thinking",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI) Experiential subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .87 in the original sample",
+    "justification": "Intuitive thinking (α = .87 in the original sample), which encompass one's preference for utilizing intuitive, \"gut feelings\" when making decisions, was assessed using the REI's 20-item Experiential subscale (Pacini & Epstein, 1999), commonly referred to as Faith in Intuition (FI)."
+  },
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Rational-Experiential Inventory (REI) Rationality subscale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Pacini and Epstein (1999) reported excellent reliability (α = .90) for the NFC scale when it was constructed.",
+    "justification": "Participants' preference for engaging in effortful cognitive endeavours, or Need for Cognition (NFC), was assessed using the 20-item Rationality subscale of Pacini and Epstein's (1999) Rational-Experiential Inventory (REI)."
+  },
+  {
+    "construct": "Metacognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Self-Reflection and Insight Scale (SRIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Both scales showed excellent reliability in Grant, Franklin, and Langford's (2002) original validation research (MR, α = .91; MI, α = .87).",
+    "justification": "Twelve items from Grant, Franklin, and Langford's (2002) 20-item Self-Reflection and Insight Scale (SRIS) were used to measure metacognitive reflection (MR), which describes the selfreported need and propensity to metacognitively reflect on and evaluate one's thoughts, feelings, and behaviours."
+  },
+  {
+    "construct": "Metacognitive insight",
+    "normalized_construct": null,
+    "measured_by": "Self-Reflection and Insight Scale (SRIS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "Both scales showed excellent reliability in Grant, Franklin, and Langford's (2002) original validation research (MR, α = .91; MI, α = .87).",
+    "justification": "The remaining 8-items measured metacognitive insight (MI), which is the degree to which a person clearly understands his or her thoughts, feelings, and behaviours."
+  }
+]

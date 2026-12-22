@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "recognition of decision-making structures",
+    "normalized_construct": null,
+    "measured_by": "open-ended questions ('What is different about the Wugs and the Flurps?')",
+    "population": "6-to-8-year-old children",
+    "setting": "video chat",
+    "statistic": "26/32, BF10=143.62",
+    "reliability": null,
+    "justification": "Of the 32 children tested, 26 included decision-making in their answers (26/32, BF10=143.62 in favor of the alt. hypothesis that children said the two groups differed by decision-making more than half of the time)."
+  },
+  {
+    "construct": "preference for egalitarian versus hierarchical groups",
+    "normalized_construct": null,
+    "measured_by": "preference questions ('Would you rather be a Wug or a Flurp?' and 'Who would you rather go camping with?')",
+    "population": "4-to-8-year-old children",
+    "setting": "children's museum",
+    "statistic": "92/170 (54%) chose the egalitarian group, BF=3.05 in favor of the null",
+    "reliability": null,
+    "justification": "When we asked children, 'Who would you rather go camping with?' children chose both groups equally often 92/170 (54%) of the children chose the egalitarian group, BF=3.05 in favor of the null )."
+  },
+  {
+    "construct": "inference of resource sharing",
+    "normalized_construct": null,
+    "measured_by": "resource sharing prediction task",
+    "population": "6-to-8-year-old children",
+    "setting": "video chat",
+    "statistic": "Mhierarchical=1.885, SD=1.033; Megalitarian=2.731, SD=.652, BF10=21.132",
+    "reliability": null,
+    "justification": "Among our pre-registered analyses was one that only included children who said that the two groups differed by decision-making structure. For these 26 children, we found strong evidence that they thought the member of the egalitarian group would share more resources than the member of the hierarchical group (Mhierarchical=1.885, SD=1.033; Megalitarian=2.731, SD=.652, BF10=21.132; See Figure 6)."
+  },
+  {
+    "construct": "recognition of group hierarchy",
+    "normalized_construct": null,
+    "measured_by": "hierarchy identification questions ('Which ones had someone who is in charge? Which ones had a boss?')",
+    "population": "4-to-8-year-old children",
+    "setting": "children's museum",
+    "statistic": "119/170 (69.82%) chose the hierarchical group, ROPE=0.35%",
+    "reliability": null,
+    "justification": "When we asked children, \"Which ones had someone in charge\", 119/170 (69.82%) of children chose the hierarchical group. Older children were more likely than younger children to do so (ROPE=0.35%)."
+  }
+]

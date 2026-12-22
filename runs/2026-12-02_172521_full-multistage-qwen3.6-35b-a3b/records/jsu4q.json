@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "impulsivity",
+    "normalized_construct": null,
+    "measured_by": "Short Version of the UPPS-P Impulsive Behavior scale",
+    "population": "undergraduate students",
+    "setting": "self-report questionnaire",
+    "statistic": "Total impulsivity scores ranged from 26 to 63",
+    "reliability": "total = .83",
+    "justification": "To measure impulsivity, we used the Short Version of the UPPS-P Impulsive Behavior scale, measuring Urgency, Premeditation (lack of), Perseverance (lack of), Sensation Seeking, and Positive Urgency (S-UPPS-P) (Cyders et al., 2014)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "RLWM task",
+    "population": "undergraduate students",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed two independent learning tasks in a single one-hour session: the RLWM task with a learning and testing phase (Collins, 2018;Collins & Frank, 2012), and the probabilistic reversal learning task (one or two blocks, depending on time)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "decision accuracy",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice",
+    "population": null,
+    "setting": null,
+    "statistic": "65.65% (sd = 10.92%)",
+    "reliability": null,
+    "justification": "In all conditions, each trial consists of a description of an individual and a two-alternative forced choice for the classification of that individual. Each choice was correct on 50% of the trials, thus chance performance for human decisionmaking accuracy was 50%."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "Likert scale of 1 (No Confidence) to 5 (Full Confidence)",
+    "population": null,
+    "setting": null,
+    "statistic": "r rm = 0.48, p < 0.001",
+    "reliability": null,
+    "justification": "After a decision is made, participants are asked to enter their confidence in that choice, on a Likert scale of 1 (No Confidence) to 5 (Full Confidence)."
+  },
+  {
+    "construct": "adherence to AI recommendations",
+    "normalized_construct": null,
+    "measured_by": "proportion of participant choices matching AI prediction",
+    "population": null,
+    "setting": null,
+    "statistic": "F (1, 196) = 36.15, p < 0.001, η 2 p = 0.16",
+    "reliability": null,
+    "justification": "Figure 4: Mean proportion of participant choices matching AI prediction as a function of whether the AI correct/incorrect and the dataset condition."
+  },
+  {
+    "construct": "self-reported decision strategies",
+    "normalized_construct": null,
+    "measured_by": "brief questionnaire assessing general demographic information and comments on strategies used during the task",
+    "population": null,
+    "setting": null,
+    "statistic": "κ = 0.70, p < 0.001",
+    "reliability": null,
+    "justification": "They completed 10 practice trials, followed by 50 test trials and a brief questionnaire assessing general demographic information and comments on strategies used during the task."
+  }
+]

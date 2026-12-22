@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "moral acceptability",
+    "normalized_construct": null,
+    "measured_by": "moral acceptability ratings",
+    "population": "undergraduate students",
+    "setting": "online survey",
+    "statistic": "p = .02, d = -.37; p < .001, d = -.54",
+    "reliability": null,
+    "justification": "To determine the extent to which the action by the agent is morally acceptable, participants provided moral acceptability ratings between 1 (completely unacceptable) and 9 (completely acceptable)."
+  },
+  {
+    "construct": "confusion",
+    "normalized_construct": null,
+    "measured_by": "Confusion",
+    "population": "undergraduate students",
+    "setting": "online survey",
+    "statistic": "N = 7",
+    "reliability": null,
+    "justification": "To assess for confusion, participants indicated whether they were: not confused, confused at first but understood the material enough by the end, or confused enough to believe their answers to the questions were not reasonable."
+  },
+  {
+    "construct": "realism",
+    "normalized_construct": null,
+    "measured_by": "Realism",
+    "population": "undergraduate students",
+    "setting": "online survey",
+    "statistic": "N = 11",
+    "reliability": null,
+    "justification": "To assess whether participants believed the dilemmas were realistic, participants indicated whether they found the dilemmas: to be realistic, did not find it realistic but responded under the assumption that it was accurate, or did not find it unrealistic which resulted in inability to take the description seriously."
+  }
+]

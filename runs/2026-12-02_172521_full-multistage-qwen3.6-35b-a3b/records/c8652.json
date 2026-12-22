@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "ease of lexical access",
+    "normalized_construct": null,
+    "measured_by": "lexical decision task",
+    "population": "Hungarian native speakers",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study investigates how age and vocabulary size influence ease of lexical access in a lexical decision task."
+  },
+  {
+    "construct": "vocabulary size",
+    "normalized_construct": null,
+    "measured_by": "novel, calibrated measure for assessing lexical strength and vocabulary size",
+    "population": "Hungarian native speakers",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We introduced a novel, calibrated measure for assessing lexical strength and vocabulary size, diverging from traditional word corpus frequency and standard vocabulary tests."
+  },
+  {
+    "construct": "word familiarity",
+    "normalized_construct": null,
+    "measured_by": "novel, calibrated measure for assessing lexical strength and vocabulary size",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our aim was to aggregate over effects of frequency, lexical access, and lexical discriminability, which go into the decisions of our baseline raters, and use these ratings as a basis of a complex word familiarity measure."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "simple visual task",
+    "population": "119 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used two processing speed measures, one from a simple visual task (detecting the image of a polka-dot ball on the screen) and a visual decision task (judging whether two visual grating plots have the same orientation)."
+  },
+  {
+    "construct": "processing speed",
+    "normalized_construct": null,
+    "measured_by": "visual decision task",
+    "population": "119 participants",
+    "setting": null,
+    "statistic": "est = .27",
+    "reliability": null,
+    "justification": "We used two processing speed measures, one from a simple visual task (detecting the image of a polka-dot ball on the screen) and a visual decision task (judging whether two visual grating plots have the same orientation)."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "task representation",
+    "normalized_construct": null,
+    "measured_by": "sequence-generation task",
+    "population": "students at the University of New South Wales",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We set out to measure the temporal aspect of people's task representation. We did this by asking participants to generate the aspects of interest once they had completed the \"actual\" experiment, which is a generally promising method to measure people's task representation."
+  },
+  {
+    "construct": "risky choice behavior",
+    "normalized_construct": null,
+    "measured_by": "repeated-choice gambling task",
+    "population": "students at the University of New South Wales",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the repeated-choice gamble (Figure 2A), participants were asked to choose between a risky and a safe option for 200 trials."
+  }
+]

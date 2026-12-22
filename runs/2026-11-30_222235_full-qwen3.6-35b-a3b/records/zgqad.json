@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "driving practices",
+    "normalized_construct": null,
+    "measured_by": "Positive Driver Behavior Questionnaire (P-DBQ)",
+    "population": "psychology undergraduates",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": "α = .69",
+    "justification": "We adapted 26 items derived from the Positive Driver Behavior Questionnaire (P-DBQ) (Özkan & Lajunen, 2005), which assesses positive driving practices, driving errors, aggressive driving (e.g., following too closely to annoy another driver), and violations (e.g., speeding)."
+  },
+  {
+    "construct": "value priorities",
+    "normalized_construct": null,
+    "measured_by": "Schwartz Values Instrument",
+    "population": "psychology undergraduates",
+    "setting": "survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used 57 statements from the Schwartz Values Instrument (Schwartz, 1992) to assess value priorities."
+  },
+  {
+    "construct": "driving styles",
+    "normalized_construct": null,
+    "measured_by": "Driver Behaviors Questionnaire",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .79",
+    "justification": "As in Study 1, we computed prosocial driving style (α = .79, M = 4.31, SD = .83) and competitive driving style (α = .87, M = 2.05, SD = .77) scores for each participant."
+  },
+  {
+    "construct": "values",
+    "normalized_construct": null,
+    "measured_by": "Basic Values Survey",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .85",
+    "justification": "Next, we regressed prosocial and competitive driving, in separate models, on the four values of benevolence (α = .85, M = 5.77, SD = .86), security (α = .84, M = 5.50, SD = .97), power (α = .90, M = 3.39, SD = 1.38), and stimulation (α = .81, M = 5.67, SD = .90), controlling for age and gender."
+  },
+  {
+    "construct": "crash decisions",
+    "normalized_construct": null,
+    "measured_by": "trolley-problem crash scenarios",
+    "population": "Amazon Mechanical Turk workers",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to imagine driving the car shown in the diagram. In each scenario, a trolley-type dilemma was illustrated and then described in the text with a statement that there would not have been enough time to stop the car. Participants were asked how they would respond in each scenario."
+  }
+]

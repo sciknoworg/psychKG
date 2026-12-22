@@ -1,0 +1,182 @@
+[
+  {
+    "construct": "valid consent",
+    "normalized_construct": null,
+    "measured_by": "Consent 1",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": "α = .74",
+    "justification": "Consent 1: X had Y's permission to proceed with z."
+  },
+  {
+    "construct": "valid consent",
+    "normalized_construct": null,
+    "measured_by": "Consent 2",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": "α = .74",
+    "justification": "Consent 2: If X proceeds with z-ing now, he'll be acting without Y's consent."
+  },
+  {
+    "construct": "valid consent",
+    "normalized_construct": null,
+    "measured_by": "Consent 3",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": "α = .74",
+    "justification": "Consent 3: Y's 'yes' didn't count as consent."
+  },
+  {
+    "construct": "right choice",
+    "normalized_construct": null,
+    "measured_by": "Right Choice",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Right Choice: Z-ing was probably the right choice for X."
+  },
+  {
+    "construct": "rational capacity",
+    "normalized_construct": null,
+    "measured_by": "Rational capacity",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Rational capacity: Y has the ability to make rational decisions."
+  },
+  {
+    "construct": "rational exercise",
+    "normalized_construct": null,
+    "measured_by": "Rational exercise",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Rational exercise: Y made this particular decision rationally."
+  },
+  {
+    "construct": "authentic capacity",
+    "normalized_construct": null,
+    "measured_by": "Authentic capacity",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Authentic capacity: Y has the ability to be true to him[her]self when making decisions."
+  },
+  {
+    "construct": "authentic exercise",
+    "normalized_construct": null,
+    "measured_by": "Authentic exercise",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Authentic exercise: When Y said 'yes' to z-ing, [s]he was not being true to him[her]self."
+  },
+  {
+    "construct": "general autonomous capacity",
+    "normalized_construct": null,
+    "measured_by": "Autonomy capacity",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Autonomy capacity: Marvin has the ability to shape his own life freely according to his own values and what is right for him."
+  },
+  {
+    "construct": "general autonomous exercise",
+    "normalized_construct": null,
+    "measured_by": "Autonomy exercise",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Autonomy exercise: The way Marvin made this particular decision expressed an ability to shape his life freely according to his own values and what is right for him."
+  },
+  {
+    "construct": "freedom",
+    "normalized_construct": null,
+    "measured_by": "Freedom",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Freedom: Y freely chose to z."
+  },
+  {
+    "construct": "morality",
+    "normalized_construct": null,
+    "measured_by": "Morality",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Morality: Under these circumstances, it would be morally wrong for Y to proceed with z-ing."
+  },
+  {
+    "construct": "ownership transfer",
+    "normalized_construct": null,
+    "measured_by": "Ownership Transfer 1",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "Ownership Transfer 1: The bracelet does not truly belong to Melanie. (reverse-scored)"
+  },
+  {
+    "construct": "ownership transfer",
+    "normalized_construct": null,
+    "measured_by": "Ownership Transfer 2",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "Ownership Transfer 2: Even if Melanie was told about the bracelet's true history, it would be morally acceptable for her to keep the bracelet if that's what she wanted to do."
+  },
+  {
+    "construct": "ownership transfer",
+    "normalized_construct": null,
+    "measured_by": "Ownership Transfer 3",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "Ownership Transfer 3: If Melanie was told about the bracelet's true history, it wouldn't just be nice of her to give the bracelet back to Jessica: it would be her moral duty to give it back. (reverse-scored)"
+  },
+  {
+    "construct": "ownership transfer",
+    "normalized_construct": null,
+    "measured_by": "Ownership Transfer 4",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "Ownership Transfer 4: Melanie should be forced to return the bracelet. (reverse-scored)"
+  },
+  {
+    "construct": "ownership transfer",
+    "normalized_construct": null,
+    "measured_by": "Ownership Transfer 5",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "Ownership Transfer 5: A good law would require the bracelet to be returned to Jessica under these circumstances. (reverse-scored)"
+  },
+  {
+    "construct": "ownership",
+    "normalized_construct": null,
+    "measured_by": "Ownership, binary",
+    "population": "adults recruited on Amazon Mechanical Turk",
+    "setting": "online self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Ownership, binary: Who is the rightful owner of the bracelet? [Options: Jessica/Melanie]"
+  }
+]

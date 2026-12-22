@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "symptom stress",
+    "normalized_construct": null,
+    "measured_by": "PHQ-9",
+    "population": "patients",
+    "setting": "daily assessments via mobile device",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For daily measurement of symptom stress, we decided to use a well-validated measure of major depression (Kroenke, Spitzer, & Williams, 2001). This nine-item questionnaire was used successfully in previous studies with similar settings (Burns et al., 2011;Torous et al., 2015)."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "GAD-7",
+    "population": "patients",
+    "setting": "daily assessments via mobile device",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For daily assessment of anxiety symptoms, we used another short measure, the GAD-7 (Spitzer, Kroenke, Williams, & Löwe, 2006). Just like the PHQ-9, the GAD-7 was shown to be of good psychometric quality regarding its reliability and validity."
+  },
+  {
+    "construct": "social anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "SAD-D",
+    "population": "patients",
+    "setting": "daily assessments via mobile device",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For social anxiety symptoms, we used a ten-item severity measure based on DSM-5 criteria (Knappe et al., 2014). This scale assesses cognitive, behavioral and affective symptoms of social anxiety disorder."
+  },
+  {
+    "construct": "intersession processes",
+    "normalized_construct": null,
+    "measured_by": "Short Intersession Process Scale (SIPS)",
+    "population": "patients",
+    "setting": "daily assessments via mobile device",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The SIPS is a short scale with ten items for assessing various aspects of intersession processes in psychotherapy . The SIPS was developed specifically for ambulatory assessment studies on intersession processes."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Hamilton rating scales for anxiety (HAM-A)",
+    "population": "patients",
+    "setting": "admission and termination",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The diagnostic instruments at admission and termination included the structured clinical interview MINI-DIPS (Margraf, 2013) and the Hamilton rating scales for anxiety and depression (HAM-A, HAM-D, Hamilton, 1959Hamilton, , 1960."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Hamilton rating scales for depression (HAM-D)",
+    "population": "patients",
+    "setting": "admission and termination",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The diagnostic instruments at admission and termination included the structured clinical interview MINI-DIPS (Margraf, 2013) and the Hamilton rating scales for anxiety and depression (HAM-A, HAM-D, Hamilton, 1959Hamilton, , 1960."
+  }
+]

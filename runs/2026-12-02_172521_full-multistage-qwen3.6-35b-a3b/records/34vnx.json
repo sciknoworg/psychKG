@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "trust",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Task",
+    "population": "healthy adolescents (n=570, aged 14-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess trusting behaviour, participants engaged in 10 rounds of an interactive multiround 'trust game' (7,12) (Figure 1A), in which they played the role of the 'investor'."
+  },
+  {
+    "construct": "reciprocity",
+    "normalized_construct": null,
+    "measured_by": "Multi-Round Trust Task",
+    "population": "healthy adolescents (n=570, aged 14-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, we derived a measure of reciprocity, based on prior literature (6), defined as relative change in investment from one round to another in response to a change in repayment by the partner on a previous round."
+  },
+  {
+    "construct": "social risk aversion",
+    "normalized_construct": null,
+    "measured_by": "Computational trust model",
+    "population": "healthy adolescents (n=570, aged 14-25)",
+    "setting": "computational modelling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As defined by our computational model, social risk aversion denotes a preference for play coins that were not invested over and above play coins that were returned by the trustee."
+  },
+  {
+    "construct": "irritability",
+    "normalized_construct": null,
+    "measured_by": "Computational trust model",
+    "population": "healthy adolescents (n=570, aged 14-25)",
+    "setting": "computational modelling",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Irritability is a parameter with levels ∈ 0;0.25;0.5;0.75;1 that governs a shift from a \"rational\" or \"non-irritated\" state to an \"irritated\" state."
+  },
+  {
+    "construct": "family adversity",
+    "normalized_construct": null,
+    "measured_by": "MOPS",
+    "population": "healthy adolescents (n=570, aged 14-25)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha maternal over control = 0.70, indifference = 0.86, abuse = 0.78; paternal over control = 0.65, abuse = 0.88, indifference = 0.93",
+    "justification": "Measure of Parenting Style:The MOPS is a self-report measure that assesses perceived parenting styles across three domains; indifference, over-control and abuse."
+  },
+  {
+    "construct": "family adversity",
+    "normalized_construct": null,
+    "measured_by": "Alabama Parenting Questionnaire",
+    "population": "healthy adolescents (n=570, aged 14-25)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "Cronbach's alpha > 0.62 for inconsistent discipline & poor supervision; > 0.71 for positive parenting, involvement, Corporal Punishment",
+    "justification": "Alabama Parenting Questionnaire: The APQ (85) measures parenting practices. In NSPN, the nine-item short-form(86) was used and the 'Corporal Punishment' (three items) and 'Involvement' scale (three items) were added."
+  },
+  {
+    "construct": "quality of peer relations",
+    "normalized_construct": null,
+    "measured_by": "Cambridge Friendship Questionnaire",
+    "population": "healthy adolescents (n=570, aged 14-25)",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Cambridge Friendship Questionnaire (CFQ) to assess the perceived quality of peer relations (28), a measure available as part of a Home Questionnaire Pack delivered close in time to the in-lab measurements (64)."
+  },
+  {
+    "construct": "non-social risk-taking",
+    "normalized_construct": null,
+    "measured_by": "Non-Social Risk Paradigm",
+    "population": "healthy adolescents (n=570, aged 14-25)",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Only at baseline (T1) participants underwent an additional roulette-type of risk-taking task, following closely the methodology described in (32). The gambling task involved a choice between a sure amount and a four-sector roulette, defining an Expectation, Variance and Skewness over roulette outcomes."
+  }
+]

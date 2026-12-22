@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "empathy choice",
+    "normalized_construct": null,
+    "measured_by": "Empathy Selection Task",
+    "population": "Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The main dependent variable for all experiments is empathy choice as measured by the Empathy Selection Task ."
+  },
+  {
+    "construct": "mental demand",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index",
+    "population": "Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questions from the NASA Task Load Index are \"How mentally demanding was this deck?\" \"How hard did you have to work to accomplish your level of performance with this deck?\" \"How insecure, discouraged, irritated, stressed, and annoyed were you by this deck?\" \"How successful were you in accomplishing what you were asked to do in this deck?\" The first two questions assess effort, the third assessed aversiveness, and the fourth measures self-efficacy."
+  },
+  {
+    "construct": "self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index",
+    "population": "Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questions from the NASA Task Load Index are \"How mentally demanding was this deck?\" \"How hard did you have to work to accomplish your level of performance with this deck?\" \"How insecure, discouraged, irritated, stressed, and annoyed were you by this deck?\" \"How successful were you in accomplishing what you were asked to do in this deck?\" The first two questions assess effort, the third assessed aversiveness, and the fourth measures self-efficacy."
+  },
+  {
+    "construct": "aversiveness",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index",
+    "population": "Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questions from the NASA Task Load Index are \"How mentally demanding was this deck?\" \"How hard did you have to work to accomplish your level of performance with this deck?\" \"How insecure, discouraged, irritated, stressed, and annoyed were you by this deck?\" \"How successful were you in accomplishing what you were asked to do in this deck?\" The first two questions assess effort, the third assessed aversiveness, and the fourth measures self-efficacy."
+  },
+  {
+    "construct": "moral motivation",
+    "normalized_construct": null,
+    "measured_by": "moral motivation measure",
+    "population": "Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all experiments, participants answered two questions on a five-point Likert scale (1 = not at all, 5 = very much) following the Empathy Selection Task: \"To what extent does moral character involve feeling empathy for other people?\" \"To what extent did you want to show that you had high moral character on the card task you just completed?\""
+  },
+  {
+    "construct": "moral beliefs",
+    "normalized_construct": null,
+    "measured_by": "moral belief questions",
+    "population": "Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The additional moral belief questions asked in Experiments 3b and 3c (i.e., \"To what extent were you trying to show that you had good ethics and values on the card task you just completed?\" and \"To what degree did you believe that the card task you just completed was a measure of moral character and values?\") did not differ by condition in either Experiment 3b or 3c (ps > 0.075), though in Experiment 3b the motivation to demonstrate good ethics and values (i.e., \"To what extent were you trying to show that you had good ethics and values on the card task you just completed?\") measure was nominally different between conditions as individuals in the empathy-as-moral frame condition reported more of this motivation (M = 3.12 [2.87, 3.37]) than those in the no frame condition (M = 2.79 [2.53, 3.06], b = 0.33, SE = 0.18, t(200) = 1.79, p = .075, adjusted R 2 = 0.011, though this difference was not statistically significant."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3a, participants also completed the Interpersonal Reactivity Index (Davis, 1980) and the 22-item version of the Empathy Quotient (Wakabayashi et al., 2006). In Experiments 3b and 3c, participants only completed the Interpersonal Reactivity Index (Davis, 1980)."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Empathy Quotient",
+    "population": "Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3a, participants also completed the Interpersonal Reactivity Index (Davis, 1980) and the 22-item version of the Empathy Quotient (Wakabayashi et al., 2006)."
+  }
+]

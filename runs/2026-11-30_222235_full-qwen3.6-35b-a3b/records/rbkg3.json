@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "source memory",
+    "normalized_construct": null,
+    "measured_by": "continuous report source memory task",
+    "population": "online participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, in the source memory retrieval task, participants were cued with the words for 1500 ms, and then indicated the recalled location by a clicking a mouse on the circumference of a gray response circle."
+  },
+  {
+    "construct": "recognition confidence",
+    "normalized_construct": null,
+    "measured_by": "six-point Old/New confidence scale",
+    "population": "online participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this, they were shown a scrambled list of 10 previously studied items and 10 foils and asked to rate each item on a six-point Old/New confidence scale."
+  }
+]

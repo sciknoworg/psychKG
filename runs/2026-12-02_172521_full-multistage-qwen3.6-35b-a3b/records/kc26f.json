@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "electromyography (EMG)",
+    "population": "students at Aix-Marseille University",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We recorded the EMG activation and the latency of every manual response, hence deriving single trial distributions not only for RT , but also for PMT and MT , and assessed the impact of the experimental factors on each of these variables."
+  },
+  {
+    "construct": "pre-motor time",
+    "normalized_construct": null,
+    "measured_by": "electromyography (EMG)",
+    "population": "students at Aix-Marseille University",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pre-motor time (PMT ) was defined as the time between stimulus onset and this last EMG onset."
+  },
+  {
+    "construct": "motor time",
+    "normalized_construct": null,
+    "measured_by": "electromyography (EMG)",
+    "population": "students at Aix-Marseille University",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Motor time (MT ) was defined as the time between the onset of the last EMG activation preceding the responding hand button press."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision task",
+    "population": "students at Aix-Marseille University",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In two canonical perceptual decision tasks, we manipulated stimulus strength, speed-accuracy trade-off, and response force, and quantified their effects on PMT , MT , and RT."
+  },
+  {
+    "construct": "response accuracy",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision task",
+    "population": "students at Aix-Marseille University",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These models are applied empirically to fit response accuracy and latency measures along different alternativechoice tasks and experimental manipulations."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "Drift Diffusion Model (DDM)",
+    "population": "students at Aix-Marseille University",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DDM parameter for nondecision processes recovered the MT effects in most situations, with the exception of the fastest responses."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "HDDM package",
+    "population": "students at Aix-Marseille University",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the implementation of a hierarchical Bayesian DDM provided in the HDDM python package (Wiecki et al., 2013)."
+  }
+]

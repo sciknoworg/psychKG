@@ -1,0 +1,59 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.6
+    },
+    "record": {
+      "construct": "Sensitivity to consequences",
+      "normalized_construct": null,
+      "measured_by": "CNI dilemmas",
+      "population": "Polish participants",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": "Cronbach's alpha = 0.67",
+      "justification": "Using the CNI model template files provided by Körner et al. (2020), the total numbers of yes vs. no responses on each type of dilemma were used to estimate three scores for each participant via multinomial modeling (Hütter & Klauer, 2016): a score reflecting sensitivity to consequences (C parameter); a score reflecting sensitivity to moral norms (N parameter); and a score reflecting a general preference for inaction versus action (I parameter)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.6
+    },
+    "record": {
+      "construct": "Sensitivity to moral norms",
+      "normalized_construct": null,
+      "measured_by": "CNI dilemmas",
+      "population": "Polish participants",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": "Cronbach's alpha = 0.71",
+      "justification": "Using the CNI model template files provided by Körner et al. (2020), the total numbers of yes vs. no responses on each type of dilemma were used to estimate three scores for each participant via multinomial modeling (Hütter & Klauer, 2016): a score reflecting sensitivity to consequences (C parameter); a score reflecting sensitivity to moral norms (N parameter); and a score reflecting a general preference for inaction versus action (I parameter)."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 88.6
+    },
+    "record": {
+      "construct": "General preference for inaction versus action",
+      "normalized_construct": null,
+      "measured_by": "CNI dilemmas",
+      "population": "Polish participants",
+      "setting": "online survey",
+      "statistic": null,
+      "reliability": "Cronbach's alpha = 0.23",
+      "justification": "Using the CNI model template files provided by Körner et al. (2020), the total numbers of yes vs. no responses on each type of dilemma were used to estimate three scores for each participant via multinomial modeling (Hütter & Klauer, 2016): a score reflecting sensitivity to consequences (C parameter); a score reflecting sensitivity to moral norms (N parameter); and a score reflecting a general preference for inaction versus action (I parameter)."
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "episodic memory",
+    "normalized_construct": null,
+    "measured_by": "free recall task",
+    "population": "participants",
+    "setting": "online self-paced reading and typing task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After story reading, all participants were asked to recall the story in as much as detail as possible, by typing in a customized text box (see Methods)."
+  },
+  {
+    "construct": "recognition memory",
+    "normalized_construct": null,
+    "measured_by": "multiple-choice recognition test",
+    "population": "participants",
+    "setting": "online",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the Romance story only, a multiple-choice recognition test was administered, as well as a number of trait surveys."
+  }
+]

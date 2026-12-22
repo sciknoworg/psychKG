@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "intelligence",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Test of Adult Reading",
+    "population": "adults aged 18-92",
+    "setting": null,
+    "statistic": "F(2,118) = 0.16; p = 0.854",
+    "reliability": null,
+    "justification": "We collected the Wechsler Test of Adult Reading from all participants to ensure that age groups were matched on intelligence (F(2,118) = 0.16; p = 0.854)."
+  },
+  {
+    "construct": "item and associative memory",
+    "normalized_construct": null,
+    "measured_by": "Memory task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, they did a Memory task, in which item and associative memory, as well as confidence in associative memory, were assessed (see Methods, Fig. 1)."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "Decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then they proceeded to the Decision task, in which they decided whether to interact with each of the faces and houses again, or instead with a face or house chosen at random."
+  },
+  {
+    "construct": "feelings about outcomes",
+    "normalized_construct": null,
+    "measured_by": "self-reported ratings in the Reward task",
+    "population": null,
+    "setting": null,
+    "statistic": "F(1,206) = 368.51; p < 0.001; η 2 p = 0.641",
+    "reliability": null,
+    "justification": "We investigated effects of age, stimulus type, and value on participants' self-reported ratings in the Reward task by performing a repeated-measures analysis of variance (ANOVA) with stimulus type (face / house) and value ($5 / $0) as withinsubjects factors and age as a covariate."
+  }
+]

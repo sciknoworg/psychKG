@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "six-item scale",
+    "population": "97 participants (mean age = 23)",
+    "setting": "neutral room",
+    "statistic": "M = 5.23 (SD = 0.83)",
+    "reliability": "Cronbach's alpha = .86",
+    "justification": "In the free recall phase, participant were asked to write down all they could remember about the incident and subsequently rate their confidence in the accuracy of the statement they had just provided on a six-item scale ranging from 1 (not confident at all) to 7 (very confident)."
+  },
+  {
+    "construct": "memorial performance",
+    "normalized_construct": null,
+    "measured_by": "template technique",
+    "population": "97 participants (mean age = 23)",
+    "setting": "neutral room",
+    "statistic": "M = 35.64 (SD = 12.31)",
+    "reliability": null,
+    "justification": "All statements were coded using a well-tried template technique, developed by Memon, Holley, Wark, Bull, and Kohnken (1996). First, a comprehensive list of all details that could possibly be mentioned in the statements was compiled, resulting in a list of 353 details. Every detail that was recalled by each participant was classified as either correct, incorrect (e.g. saying the man's shirt was green instead of blue) or confabulation (e.g. mentioning a detail that was not present or did not happen)."
+  }
+]

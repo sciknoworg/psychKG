@@ -1,0 +1,292 @@
+[
+  {
+    "construct": "temperament",
+    "normalized_construct": null,
+    "measured_by": "Infant Behavior Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": "hub values measured at the age of 6 days predicted 10% variability in temperament at 6 months",
+    "reliability": null,
+    "justification": "Furthermore, they assessed the infants' temperament at 6 months using the Infant Behavior Questionnaire (Rothbart, 1981), where the hub values measured at the age of 6 days predicted 10% variability in temperament at 6 months."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Preschool and Primary Scale of Intelligence",
+    "population": null,
+    "setting": null,
+    "statistic": "Control group had significantly higher full IQ and verbal IQ than SSRI-exposed (p<.005)",
+    "reliability": null,
+    "justification": "Nulman et al. (2012) studied IQ and behavior using The Wechsler Preschool and Primary Scale of Intelligence (Wechsler, 2002) for IQ measurement and the Child Behavior Checklist (Achenbach, 1991) and Conners' Parent Rating Scale (Conners, 1997) for measurement of behavior."
+  },
+  {
+    "construct": "behavior",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist",
+    "population": null,
+    "setting": null,
+    "statistic": "more clinically significant behavioral problems as assessed with the Child Behavior Checklist internalizing, externalizing, and total problems subscales (total score ≥64)",
+    "reliability": null,
+    "justification": "Nulman et al. (2012) studied IQ and behavior using The Wechsler Preschool and Primary Scale of Intelligence (Wechsler, 2002) for IQ measurement and the Child Behavior Checklist (Achenbach, 1991) and Conners' Parent Rating Scale (Conners, 1997) for measurement of behavior."
+  },
+  {
+    "construct": "behavior",
+    "normalized_construct": null,
+    "measured_by": "Conners' Parent Rating Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "more clinically significant behavioral problems... on the Conners' Parent Rating Scale total and DSM-IV total symptom indices (total score ≥65)",
+    "reliability": null,
+    "justification": "Nulman et al. (2012) studied IQ and behavior using The Wechsler Preschool and Primary Scale of Intelligence (Wechsler, 2002) for IQ measurement and the Child Behavior Checklist (Achenbach, 1991) and Conners' Parent Rating Scale (Conners, 1997) for measurement of behavior."
+  },
+  {
+    "construct": "internalizing problems",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist",
+    "population": null,
+    "setting": null,
+    "statistic": "total score ≥64",
+    "reliability": null,
+    "justification": "Exposed groups had more clinically significant behavioral problems as assessed with the Child Behavior Checklist internalizing, externalizing, and total problems subscales (total score ≥64) and on the Conners' Parent Rating Scale total and DSM-IV total symptom indices (total score ≥65) compared to control group."
+  },
+  {
+    "construct": "internalizing problems",
+    "normalized_construct": null,
+    "measured_by": "Conners' Parent Rating Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "total score ≥65",
+    "reliability": null,
+    "justification": "Exposed groups had more clinically significant behavioral problems as assessed with the Child Behavior Checklist internalizing, externalizing, and total problems subscales (total score ≥64) and on the Conners' Parent Rating Scale total and DSM-IV total symptom indices (total score ≥65) compared to control group."
+  },
+  {
+    "construct": "externalizing problems",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist",
+    "population": null,
+    "setting": null,
+    "statistic": "total score ≥64",
+    "reliability": null,
+    "justification": "Exposed groups had more clinically significant behavioral problems as assessed with the Child Behavior Checklist internalizing, externalizing, and total problems subscales (total score ≥64) and on the Conners' Parent Rating Scale total and DSM-IV total symptom indices (total score ≥65) compared to control group."
+  },
+  {
+    "construct": "externalizing problems",
+    "normalized_construct": null,
+    "measured_by": "Conners' Parent Rating Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "total score ≥65",
+    "reliability": null,
+    "justification": "Exposed groups had more clinically significant behavioral problems as assessed with the Child Behavior Checklist internalizing, externalizing, and total problems subscales (total score ≥64) and on the Conners' Parent Rating Scale total and DSM-IV total symptom indices (total score ≥65) compared to control group."
+  },
+  {
+    "construct": "visual attention",
+    "normalized_construct": null,
+    "measured_by": "Neuropsychological Assessment II (NEPSY-II)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hermansen et al. (2016) further assessed visual attention and inhibition of motor control with two subtasks within the Neuropsychological Assessment II (NEPSY-II; Korkman et al. 2000), and the children's processing efficiency of their attentional network with the Attentional Network Task (ANT; Rueda et al. 2004)."
+  },
+  {
+    "construct": "inhibition of motor control",
+    "normalized_construct": null,
+    "measured_by": "Neuropsychological Assessment II (NEPSY-II)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hermansen et al. (2016) further assessed visual attention and inhibition of motor control with two subtasks within the Neuropsychological Assessment II (NEPSY-II; Korkman et al. 2000), and the children's processing efficiency of their attentional network with the Attentional Network Task (ANT; Rueda et al. 2004)."
+  },
+  {
+    "construct": "processing efficiency of attentional network",
+    "normalized_construct": null,
+    "measured_by": "Attentional Network Task (ANT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Hermansen et al. (2016) further assessed visual attention and inhibition of motor control with two subtasks within the Neuropsychological Assessment II (NEPSY-II; Korkman et al. 2000), and the children's processing efficiency of their attentional network with the Attentional Network Task (ANT; Rueda et al. 2004)."
+  },
+  {
+    "construct": "interference suppression",
+    "normalized_construct": null,
+    "measured_by": "Attentional Network Task (ANT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the same cohort as Hermansen et al. (2016), Hermansen et al. (2017) investigated attention and interference suppression with a flanker task as a subtest of the ANT while simultaneously collecting data on event-related potentials with electroencephalogram (EEG), which could give insight into the cognitive control."
+  },
+  {
+    "construct": "psychomotor development",
+    "normalized_construct": null,
+    "measured_by": "Psychomotor Development Index",
+    "population": null,
+    "setting": null,
+    "statistic": "significant decline in scores... (P = .038)",
+    "reliability": null,
+    "justification": "SSRI-exposed infants at the 26-weeks and 52-weeks assessments displayed a significant decline in scores in the Psychomotor Development Index."
+  },
+  {
+    "construct": "mental development",
+    "normalized_construct": null,
+    "measured_by": "Mental Development Index",
+    "population": null,
+    "setting": null,
+    "statistic": "All groups showed a decrease in MDI scores over the 4 assessment times (p = .002)",
+    "reliability": null,
+    "justification": "Santucci et al. (2014) investigated infant's psychomotor, mental, and behavioral development at 12, 26, 52, and 78 weeks with the Bayley Scales of Infant Development, Second Edition (BSID-II), consisting of three primary scales; the Mental Development Index, Psychomotor Development Index and the Behavioral Rating"
+  },
+  {
+    "construct": "behavioral rating",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Rating Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "SSRI-exposed had significantly lower scores on the PDI, p= .03, and on the BRS, p= .04, than AD-only.",
+    "reliability": null,
+    "justification": "Santucci et al. (2014) investigated infant's psychomotor, mental, and behavioral development at 12, 26, 52, and 78 weeks with the Bayley Scales of Infant Development, Second Edition (BSID-II), consisting of three primary scales; the Mental Development Index, Psychomotor Development Index and the Behavioral Rating"
+  },
+  {
+    "construct": "attention",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": null,
+    "setting": null,
+    "statistic": "mean diff, p<0.001",
+    "reliability": null,
+    "justification": "Finally, Salisbury et al. (2011) assessed infants with the Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS) (Lester & Tronick, 2004). The NNNS measures both physiological and neurobehavioral development, and while the authors do report some significant physiological differences between non-exposed, AD-only and SSRI-exposed infants, those results are not strictly related to psychological development and are therefore not within the scope of this review. Of interest here, AD-only infants had lower attention scores compared to non-exposed and SSRI-exposed infants."
+  },
+  {
+    "construct": "quality of movement",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": null,
+    "setting": null,
+    "statistic": "mean diff p<0.05",
+    "reliability": null,
+    "justification": "Meanwhile, the SSRI-exposed infants scored lower on the Quality of Movement measure and higher on CNS stress, which is a measurement of drug abstinence symptoms and stress across five organs, compared to non-exposed and AD-only infants."
+  },
+  {
+    "construct": "CNS stress",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": null,
+    "setting": null,
+    "statistic": "mean diff p<0.001",
+    "reliability": null,
+    "justification": "Meanwhile, the SSRI-exposed infants scored lower on the Quality of Movement measure and higher on CNS stress, which is a measurement of drug abstinence symptoms and stress across five organs, compared to non-exposed and AD-only infants."
+  },
+  {
+    "construct": "arousal",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": null,
+    "setting": null,
+    "statistic": "p<0.02",
+    "reliability": null,
+    "justification": "Compared to non-exposed, infants in the AD-only group scored significantly lower on arousal, marginally higher on lethargy, and required significantly less handling (maneuvers needed to keep the infant alert and calm during orientation) with increasing age at assessment."
+  },
+  {
+    "construct": "lethargy",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": null,
+    "setting": null,
+    "statistic": "marginally higher",
+    "reliability": null,
+    "justification": "Compared to non-exposed, infants in the AD-only group scored significantly lower on arousal, marginally higher on lethargy, and required significantly less handling (maneuvers needed to keep the infant alert and calm during orientation) with increasing age at assessment."
+  },
+  {
+    "construct": "handling",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": null,
+    "setting": null,
+    "statistic": "p<0.04",
+    "reliability": null,
+    "justification": "Compared to non-exposed, infants in the AD-only group scored significantly lower on arousal, marginally higher on lethargy, and required significantly less handling (maneuvers needed to keep the infant alert and calm during orientation) with increasing age at assessment."
+  },
+  {
+    "construct": "orientation/engagement",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": null,
+    "setting": null,
+    "statistic": "p = .632",
+    "reliability": null,
+    "justification": "No significant effects of exposure on BRS total score (p = .744), attention/arousal (p = .525), orientation/engagement (p = .632), motor quality (p = .968), and emotional regulation (p = .535)"
+  },
+  {
+    "construct": "emotional regulation",
+    "normalized_construct": null,
+    "measured_by": "Neonatal Intensive Care Unit Network Neurobehavioral Scale (NNNS)",
+    "population": null,
+    "setting": null,
+    "statistic": "p = .535",
+    "reliability": null,
+    "justification": "No significant effects of exposure on BRS total score (p = .744), attention/arousal (p = .525), orientation/engagement (p = .632), motor quality (p = .968), and emotional regulation (p = .535)"
+  },
+  {
+    "construct": "speech perception",
+    "normalized_construct": null,
+    "measured_by": "Hindi sound discrimination",
+    "population": null,
+    "setting": null,
+    "statistic": "p = 0.006",
+    "reliability": null,
+    "justification": "Hindi sound discrimination"
+  },
+  {
+    "construct": "speech perception",
+    "normalized_construct": null,
+    "measured_by": "Visual language discrimination",
+    "population": null,
+    "setting": null,
+    "statistic": "p = 0.001",
+    "reliability": null,
+    "justification": "Visual language discrimination."
+  },
+  {
+    "construct": "speech perception",
+    "normalized_construct": null,
+    "measured_by": "Verbal discrimination",
+    "population": null,
+    "setting": null,
+    "statistic": "p = 0.024",
+    "reliability": null,
+    "justification": "Verbal discrimination: A significant main effect for trial in the non-exposed group at 6 months: the infants looked significantly longer during the alternating trials for verbal discrimination (p = 0.006)"
+  },
+  {
+    "construct": "speech perception",
+    "normalized_construct": null,
+    "measured_by": "Fetal sound discrimination",
+    "population": null,
+    "setting": null,
+    "statistic": "p = 0.04",
+    "reliability": null,
+    "justification": "Fetal sound discrimination: Showed no significant difference between the state of the infants in the non-exposed group versus the SSRIexposed group for the consonant study There was a significant group (exposure)-by-trial type (preswitch vs. postswitch)-by-trial interaction (p =0.04), with no interaction for maternal mood."
+  },
+  {
+    "construct": "phonemic discrimination",
+    "normalized_construct": null,
+    "measured_by": "Hindi sound discrimination",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Healthy 4-to-6-month-olds can discriminate broadly across phonemic contrasts, a finding that disappears at 8 months of age unless the child is raised bilingual (Weikum et al., 2012)."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist",
+    "population": null,
+    "setting": null,
+    "statistic": "p=.0019",
+    "reliability": null,
+    "justification": "Smaller global brain structure was associated with more child depressive symptoms (p=.000115) SSRI exposure was associated with a small increase in depressive symptoms among children (p=.0019). However, not after accounting for recent maternal depressive symptoms (p=.63)."
+  }
+]

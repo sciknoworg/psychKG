@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Effort Discounting Paradigm (Cog-ED)",
+    "population": "adults aged 18-40 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate these mechanisms, we used the Cognitive Effort Discounting Paradigm (Cog-ED) during fMRI scanning to precisely quantify the neural encoding of varying cognitive effort demands relative to reward outcomes, within two distinct cognitive domains (working memory, speech comprehension)."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Effort Discounting Paradigm (Cog-ED)",
+    "population": "adults aged 18-40 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The offer for the smaller reward was stepwise titrated across trials to determine the point of subjective indifference (i.e., the reward level at which they would choose either offer equally; Figure 1a). These indifference points calibrated the \"cost\" of cognitive effort for each individual in each task (N-back, speech-innoise) and each difficulty level."
+  },
+  {
+    "construct": "decision difficulty",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Effort Discounting Paradigm (Cog-ED)",
+    "population": "adults aged 18-40 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this pre-registered analysis, and consistent with prior work (Culbreth et al., 2019;Westbrook et al., 2019), we used an assumed hemodynamic response (gamma) function (GAM) time-locked to the decisionmaking phase of the trial to contrast between \"hard\" trials, when the differences in SV of were small (|proximity| < 0.6), and \"easy\" trials, when differences in SV were large (proximity = -1.0 or 1.0)."
+  },
+  {
+    "construct": "choice behavior",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Effort Discounting Paradigm (Cog-ED)",
+    "population": "adults aged 18-40 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Furthermore, participant choice behavior during the Cog-ED across both the domains in the scanner also replicated prior work (Westbrook et al., 2019)."
+  },
+  {
+    "construct": "cognitive motivation",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Effort Discounting Paradigm (Cog-ED)",
+    "population": "adults aged 18-40 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The present study is part of a larger pre-registered project that aimed to assess the neural mechanisms of domain-general cognitive motivation using the combination of simultaneous PET-fMRI neuroimaging during cognitive effort decision-making and the repeated sampling of decision-making in daily life contexts (https://doi.org/10.17605/OSF.IO/Z5DSR)."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "N-back task",
+    "population": "adults aged 18-40 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, a higher value of N indicating increased working memory load, and accordingly, greater demands on cognitive effort engagement."
+  },
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "speech-in-noise task",
+    "population": "adults aged 18-40 years",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In parallel with the N-back task, in the speechin-noise task, more negative numbers indicated an increased load on speech comprehension, and accordingly, greater demands on cognitive effort engagement (McLaughlin et al., 2021;Peelle, 2018)."
+  }
+]

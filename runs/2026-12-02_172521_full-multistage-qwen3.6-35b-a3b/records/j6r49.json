@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "fMRI",
+    "population": "27 subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper, we showed how we could compute the cognitive effort of rational inattention models by adopting the running cost method from fMRI data."
+  },
+  {
+    "construct": "utility",
+    "normalized_construct": null,
+    "measured_by": "double auction experiment",
+    "population": "27 subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The utility function in a double auction market works based on two main principles: The first object is to outbid other players, i.e., a − s be positive. Second, higher bids reward less than lower bids, i.e., 1/a. By putting these two principles together, we define utility function as: u(a, s) = max{ 1 a − s , 0}(3)"
+  },
+  {
+    "construct": "performance",
+    "normalized_construct": null,
+    "measured_by": "101-point slider scale",
+    "population": "27 subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "During the CHOICE stage (self-paced, but with a prompt to answer quicker after 15s), subjects had to purchase (by bidding) fish in a market using a 101-point slider scale."
+  }
+]

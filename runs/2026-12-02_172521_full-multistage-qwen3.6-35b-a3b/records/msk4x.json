@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "objective numeracy",
+    "normalized_construct": null,
+    "measured_by": "11-item objective numeracy battery",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": "M = 6.58, Mdn = 7, SD = 2.86",
+    "reliability": null,
+    "justification": "We show the percentage of correct responses for each question included in the 11-item objective numeracy battery, item and factor analyses indicating all 11 items fit well into a unidimensional scale, and the distribution of the 11-item numeracy scale (M = 6.58, Mdn = 7, SD = 2.86) in Table SM2 and Figure SM1 in the Supplementary Materials."
+  },
+  {
+    "construct": "political knowledge",
+    "normalized_construct": null,
+    "measured_by": "series of six questions on the political system and US political issues",
+    "population": "US adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given our use of Realpolitik frames on the May 2023 US debt ceiling debates in US Congress, we would expect that, in addition to objective Numeracy, Political Knowledge (assessed with a series of six questions on the political system and US political issues; see the Survey Question Wording and Coding and Figure SM2 in the Supplementary Materials for complete details) might also play a role in decision-making under risk."
+  }
+]

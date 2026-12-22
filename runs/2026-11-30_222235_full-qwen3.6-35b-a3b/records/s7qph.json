@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "empathy choice",
+    "normalized_construct": null,
+    "measured_by": "Empathy Selection Task",
+    "population": "Workers on Mechanical Turk",
+    "setting": "online computer task",
+    "statistic": "z = 11.98, p < .001, R 2 m = 0.365",
+    "reliability": "split-half reliability was moderate (Experiment 1a r = 0.56) to high (Experiment 3a r = 0.80)",
+    "justification": "The main dependent variable for all experiments is empathy choice as measured by the Empathy Selection Task ."
+  },
+  {
+    "construct": "subjective cognitive costs",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index",
+    "population": "Workers on Mechanical Turk",
+    "setting": "post-task assessment",
+    "statistic": "t(151) = 4.41, p < .001",
+    "reliability": null,
+    "justification": "These questions were always followed by questions from the NASA Task Load Index (Hart & Staveland, 1988), which is an assessment of subjective cognitive costs."
+  },
+  {
+    "construct": "interpersonal empathy",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index",
+    "population": "participants in Experiments 3a, 3b, and 3c",
+    "setting": "post-task assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3a, participants also completed the Interpersonal Reactivity Index (Davis, 1980) and the 22-item version of the Empathy Quotient (Wakabayashi et al., 2006). In Experiments 3b and 3c, participants only completed the Interpersonal Reactivity Index (Davis, 1980)."
+  },
+  {
+    "construct": "dispositional empathy",
+    "normalized_construct": null,
+    "measured_by": "Empathy Quotient",
+    "population": "participants in Experiment 3a",
+    "setting": "post-task assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 3a, participants also completed the Interpersonal Reactivity Index (Davis, 1980) and the 22-item version of the Empathy Quotient (Wakabayashi et al., 2006)."
+  },
+  {
+    "construct": "moral motivation",
+    "normalized_construct": null,
+    "measured_by": "moral motivation questions",
+    "population": "participants in all experiments",
+    "setting": "post-task assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all experiments, participants answered two questions on a five-point Likert scale (1 = not at all, 5 = very much) following the Empathy Selection Task: \"To what extent does moral character involve feeling empathy for other people?\" \"To what extent did you want to show that you had high moral character on the card task you just completed?\""
+  }
+]

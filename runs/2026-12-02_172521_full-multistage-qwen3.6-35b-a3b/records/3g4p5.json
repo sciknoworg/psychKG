@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "explore-exploit dilemma",
+    "normalized_construct": null,
+    "measured_by": "multi-armed restless bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The explore-exploit dilemma is often studied using the multi-armed restless bandit task, in which people repeatedly select from multiple options, and human behaviour is modelled as a form of reinforcement learning via Kalman filters."
+  },
+  {
+    "construct": "aversion to option loss",
+    "normalized_construct": null,
+    "measured_by": "vanishing bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A Kalman filter model using Thompson sampling provides an excellent account of human learning in a standard restless bandit task, but there are systematic departures in the vanishing bandit task. We explore the nature of this loss aversion signal and consider theoretical explanations for the results."
+  },
+  {
+    "construct": "decision-making",
+    "normalized_construct": null,
+    "measured_by": "multiarmed bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the psychological literature these problems are often studied using multi-armed bandit problems, where the decision maker is presented with several possible options that they must repeatedly choose between, and the distribution of rewards associated with each option is unknown to the decision maker (e.g., Acuna & Schrater, 2010;Anderson, 2012;Banks, Olson, & Porter, 1997;Biele, Erev, & Ert, 2009;Cohen, McClure, & Yu, 2007;Daw, O'Doherty, Dayan, Seymour, & Dolan, 2006;Reverdy, Srivastava, & Leonard, 2014;Speekenbrink & Konstantinidis, 2015;Steyvers, Lee, & Wagenmakers, 2009;Yi, Steyvers, & Lee, 2009;Zhang & Yu, 2013)."
+  },
+  {
+    "construct": "option loss",
+    "normalized_construct": null,
+    "measured_by": "vanishing bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To introduce option loss into this task, a variant on the game introduced the concept of an \"availability counter\" displayed adjacent to the option."
+  },
+  {
+    "construct": "switching behavior",
+    "normalized_construct": null,
+    "measured_by": "multi-armed restless bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A slightly different perspective is offered by Figure 7, which plots the proportion of trials on which human participants switched options (i.e., made a different choice than the one made on the previous trial) against the corresponding proportion for the Kalman filter model."
+  },
+  {
+    "construct": "number of options retained",
+    "normalized_construct": null,
+    "measured_by": "vanishing bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To explore how people adapted to the threat of option loss in more detail, Figure 8 plots the average number of options that remain viable at every stage of the task, for both human participants and the model."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "multi-armed restless bandit task",
+    "population": "Workers from Amazon Mechanical Turk",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Kalman filter learning rule provides a Bayesian approach to reinforcement learning (Daw et al., 2006) that is well-suited to learning in dynamic environments."
+  }
+]

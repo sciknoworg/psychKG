@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "likelihood of granting requests",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "adult US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants rated the likelihood the request would be granted using a 5-point Likert scale ranging from very unlikely (1) to very likely (5)."
+  },
+  {
+    "construct": "explanations for granting requests",
+    "normalized_construct": null,
+    "measured_by": "5-point Likert scale",
+    "population": "adult US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Each participant then rated four explanations for why the agent granted this request. Participants rated how likely each explanation was using a 5-point Likert scale ranging from very unlikely (1) to very likely (5)."
+  }
+]

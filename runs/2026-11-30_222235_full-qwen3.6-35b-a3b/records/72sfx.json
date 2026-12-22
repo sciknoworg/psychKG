@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "exploration and exploitation",
+    "normalized_construct": null,
+    "measured_by": "simplified n-armed bandit task",
+    "population": "4-year-olds and adults",
+    "setting": "touch screen and computer mouse",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The primary planned behavioral analyses were to examine (1) the proportion of the highestvalue option choices over the course of the experiment as an indicator of exploitation, and (2) the proportion of trials that participants switched between different options as an indicator of exploratory tendencies."
+  },
+  {
+    "construct": "memory",
+    "normalized_construct": null,
+    "measured_by": "follow-up memory test",
+    "population": "child participants",
+    "setting": null,
+    "statistic": "Mean accuracy across all memory items was 77.2%.",
+    "reliability": null,
+    "justification": "Following the main experiment, a subset (N=22) of child participants completed a follow-up memory test. The experimenter pointed to each of the four locations in turn and asked the child how many candies they would get if they chose that option."
+  },
+  {
+    "construct": "exploration strategies",
+    "normalized_construct": null,
+    "measured_by": "Reinforcement Learning (RL) model",
+    "population": "children and adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate participants' exploration strategies, we developed a Reinforcement Learning (RL) model (Sutton & Barto, 1998) that included both systematic and random exploration."
+  }
+]

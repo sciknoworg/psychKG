@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "similarity judgments",
+    "normalized_construct": null,
+    "measured_by": "similarity judgment task",
+    "population": "German and American adults",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Web panel participants made similarity judgments between 50 pairs of amount values (e.g., €6 vs. €8) and 49 pairs of delay values (e.g., 6 days vs. 8 days): \"Please decide whether the numbers are similar\"."
+  }
+]

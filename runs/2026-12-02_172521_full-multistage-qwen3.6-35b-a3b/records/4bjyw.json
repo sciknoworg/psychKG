@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "visual short-term memory capacity",
+    "normalized_construct": null,
+    "measured_by": "individual visual short-term memory assessment",
+    "population": "Lund University participants (N=32 pairs)",
+    "setting": "computer-based laboratory task",
+    "statistic": "mean of 3.62, and a standard deviation of 1.22",
+    "reliability": null,
+    "justification": "The individual short-term memory assessment aimed to test participants' capacity to recall and reproduce visual information (Figure 2)."
+  },
+  {
+    "construct": "apathy",
+    "normalized_construct": null,
+    "measured_by": "Apathy Motivation Index",
+    "population": "Lund University participants (N=32 pairs)",
+    "setting": "online questionnaire",
+    "statistic": "t=4.116, p<0.001",
+    "reliability": null,
+    "justification": "Within each pair, we computed the difference between the higher-capacity and lower-capacity player in the following independently assessed traits: visual short-term capacity (measured in our independent assessment); behavioural activation apathy, social motivation apathy, and emotional stability (Apathy Motivation Index subscales); extraversion, agreeableness, conscientiousness, emotional stability, and openness (Big Five subscales)."
+  },
+  {
+    "construct": "Big Five personality traits",
+    "normalized_construct": null,
+    "measured_by": "Big Five personality questionnaire",
+    "population": "Lund University participants (N=32 pairs)",
+    "setting": "online questionnaire",
+    "statistic": "t=-3.67, p=0.001",
+    "reliability": null,
+    "justification": "Within each pair, we computed the difference between the higher-capacity and lower-capacity player in the following independently assessed traits: visual short-term capacity (measured in our independent assessment); behavioural activation apathy, social motivation apathy, and emotional stability (Apathy Motivation Index subscales); extraversion, agreeableness, conscientiousness, emotional stability, and openness (Big Five subscales)."
+  },
+  {
+    "construct": "collaboration quality",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "Lund University participants (N=32 pairs)",
+    "setting": "laboratory post-task rating",
+    "statistic": "τ=-0.49, p<0.001",
+    "reliability": null,
+    "justification": "Each individual indicated on a visual analogue scale how good they thought the collaboration was, how fair they thought their collaborator was, and how likeable they thought their collaborator was."
+  },
+  {
+    "construct": "collaborator fairness",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "Lund University participants (N=32 pairs)",
+    "setting": "laboratory post-task rating",
+    "statistic": "τ=-0.42, p<0.001",
+    "reliability": null,
+    "justification": "Each individual indicated on a visual analogue scale how good they thought the collaboration was, how fair they thought their collaborator was, and how likeable they thought their collaborator was."
+  },
+  {
+    "construct": "collaborator likeability",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "Lund University participants (N=32 pairs)",
+    "setting": "laboratory post-task rating",
+    "statistic": "τ=-0.42, p<0.001",
+    "reliability": null,
+    "justification": "Each individual indicated on a visual analogue scale how good they thought the collaboration was, how fair they thought their collaborator was, and how likeable they thought their collaborator was."
+  }
+]

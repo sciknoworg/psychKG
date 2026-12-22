@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "reference point-dependence",
+    "normalized_construct": null,
+    "measured_by": "bandit tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In bandit tasks, human behavior is explained by models assuming that individuals do not learn the objective value of an outcome, but rather its subjective, context-dependent representation."
+  },
+  {
+    "construct": "range adaptation",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In a couple of recent studies, we tested if the range principle also applies to outcome encoding and retrospective retrieval from memory in reinforcement learning [**26,**27]."
+  },
+  {
+    "construct": "outcome context-dependence",
+    "normalized_construct": null,
+    "measured_by": "bandit tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In bandit tasks, human behavior is explained by models assuming that individuals do not learn the objective value of an outcome, but rather its subjective, context-dependent representation."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "reinforcement learning paradigm",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Another recent study investigated choices in a reinforcement learning paradigm featuring repeated choices between a deterministic (i.e. risk-free) and a probabilistic (i.e. risky) option. Results showed that the outcome range matters in subjective outcome values [*31]. Specifically, the authors convincingly demonstrated that risk preferences were strongly driven by an increased saliency of the extreme (i.e. the highest and the lowest possible) outcomes presented locally, in a given context, rather than being attached to any specific objective outcome value."
+  },
+  {
+    "construct": "option value learning",
+    "normalized_construct": null,
+    "measured_by": "two-armed bandits task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Both the REFERENCE [13] and the RANGE [27] models build on a standard Q-learning model, applied to a two-armed bandits task with complete feedback information [57]."
+  }
+]

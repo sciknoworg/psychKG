@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "beliefs about others' dishonesty",
+    "normalized_construct": null,
+    "measured_by": "belief measure prompt",
+    "population": "U.S. American participants from Prolific",
+    "setting": "online survey",
+    "statistic": "meta-analytic effect: Hedge's g = 0.58",
+    "reliability": null,
+    "justification": "The study contained a general measure about beliefs about the rate of dishonesty of other participants completing the survey (e.g., \"What percentage of participants do you think, completing the same study as you, would falsely state (intentionally) that they guessed correctly?\")"
+  },
+  {
+    "construct": "actual dishonest behavior",
+    "normalized_construct": null,
+    "measured_by": "mind game paradigm",
+    "population": "U.S. American participants from Prolific",
+    "setting": "incentivized online experiment",
+    "statistic": "about 70% of our participants told the truth",
+    "reliability": null,
+    "justification": "Of the 11 separate experiments, 9 measured actual dishonest behavior using adaptations of the mind game paradigm (Jiang, 2013) and the color game paradigm (Albertazzi, 2022)."
+  },
+  {
+    "construct": "actual dishonest behavior",
+    "normalized_construct": null,
+    "measured_by": "color game paradigm",
+    "population": "U.S. American participants from Prolific",
+    "setting": "incentivized online experiment",
+    "statistic": "about 70% of our participants told the truth",
+    "reliability": null,
+    "justification": "Of the 11 separate experiments, 9 measured actual dishonest behavior using adaptations of the mind game paradigm (Jiang, 2013) and the color game paradigm (Albertazzi, 2022)."
+  },
+  {
+    "construct": "dishonest intentions in marketplace scenarios",
+    "normalized_construct": null,
+    "measured_by": "marketplace scenarios",
+    "population": "U.S. American participants from Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the two non-behavioral experiments (November 2022 and July 2023), we asked participants whether they intended to behave honestly or dishonestly in marketplace scenarios (merchandise returns fraud and not reporting being underbilled)."
+  },
+  {
+    "construct": "honesty beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online survey",
+    "statistic": "M = 6.50, SD = 1.91) than the control (M = 5.35, SD = 1.91) condition, t (979) = 8.55, p < .001, d = .55",
+    "reliability": null,
+    "justification": "Moving on to the outcome measures, all participants in both conditions then responded to the same set of social beliefs measures, reflecting different kinds of pro-social expectations from the existing literature, by rating their agreement with each item on a scale from 0 (Strongly disagree) to 10 (Strongly agree). These measures consisted of a manipulation check asking about specific honesty beliefs (\"Generally speaking, most people tend to tell the truth.\"), followed by broader measures of different pro-social expectations concerning trust beliefs (\"Generally speaking, most people can be trusted.\"; (Delhey et al., 2011), fairness (\"Most people try to be fair and not take advantage of others if they get a chance.\"; OECD, 2017), helpfulness (\"Most people try to be helpful and not just look out for themselves.\"; OECD, 2017), reciprocity (\"To help somebody is the best policy to be certain that he or she will help you in the future.\"; Perugini et al., 2003) and cynicism (\"Kind-hearted people usually suffer losses.\"; (Leung et al., 2010)."
+  },
+  {
+    "construct": "trust beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online survey",
+    "statistic": "t (979) = 5.17, p < .001, d = .33",
+    "reliability": null,
+    "justification": "Moving on to the outcome measures, all participants in both conditions then responded to the same set of social beliefs measures, reflecting different kinds of pro-social expectations from the existing literature, by rating their agreement with each item on a scale from 0 (Strongly disagree) to 10 (Strongly agree). These measures consisted of a manipulation check asking about specific honesty beliefs (\"Generally speaking, most people tend to tell the truth.\"), followed by broader measures of different pro-social expectations concerning trust beliefs (\"Generally speaking, most people can be trusted.\"; (Delhey et al., 2011), fairness (\"Most people try to be fair and not take advantage of others if they get a chance.\"; OECD, 2017), helpfulness (\"Most people try to be helpful and not just look out for themselves.\"; OECD, 2017), reciprocity (\"To help somebody is the best policy to be certain that he or she will help you in the future.\"; Perugini et al., 2003) and cynicism (\"Kind-hearted people usually suffer losses.\"; (Leung et al., 2010)."
+  },
+  {
+    "construct": "fairness beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online survey",
+    "statistic": "t (979) = 6.97, p < .001, d = .45",
+    "reliability": null,
+    "justification": "Moving on to the outcome measures, all participants in both conditions then responded to the same set of social beliefs measures, reflecting different kinds of pro-social expectations from the existing literature, by rating their agreement with each item on a scale from 0 (Strongly disagree) to 10 (Strongly agree). These measures consisted of a manipulation check asking about specific honesty beliefs (\"Generally speaking, most people tend to tell the truth.\"), followed by broader measures of different pro-social expectations concerning trust beliefs (\"Generally speaking, most people can be trusted.\"; (Delhey et al., 2011), fairness (\"Most people try to be fair and not take advantage of others if they get a chance.\"; OECD, 2017), helpfulness (\"Most people try to be helpful and not just look out for themselves.\"; OECD, 2017), reciprocity (\"To help somebody is the best policy to be certain that he or she will help you in the future.\"; Perugini et al., 2003) and cynicism (\"Kind-hearted people usually suffer losses.\"; (Leung et al., 2010)."
+  },
+  {
+    "construct": "helpfulness beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online survey",
+    "statistic": "t (979) = 5.58, p < .001, d = .38",
+    "reliability": null,
+    "justification": "Moving on to the outcome measures, all participants in both conditions then responded to the same set of social beliefs measures, reflecting different kinds of pro-social expectations from the existing literature, by rating their agreement with each item on a scale from 0 (Strongly disagree) to 10 (Strongly agree). These measures consisted of a manipulation check asking about specific honesty beliefs (\"Generally speaking, most people tend to tell the truth.\"), followed by broader measures of different pro-social expectations concerning trust beliefs (\"Generally speaking, most people can be trusted.\"; (Delhey et al., 2011), fairness (\"Most people try to be fair and not take advantage of others if they get a chance.\"; OECD, 2017), helpfulness (\"Most people try to be helpful and not just look out for themselves.\"; OECD, 2017), reciprocity (\"To help somebody is the best policy to be certain that he or she will help you in the future.\"; Perugini et al., 2003) and cynicism (\"Kind-hearted people usually suffer losses.\"; (Leung et al., 2010)."
+  },
+  {
+    "construct": "reciprocity beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online survey",
+    "statistic": "t (979) = -3.33, p = .024, d = .14",
+    "reliability": null,
+    "justification": "Moving on to the outcome measures, all participants in both conditions then responded to the same set of social beliefs measures, reflecting different kinds of pro-social expectations from the existing literature, by rating their agreement with each item on a scale from 0 (Strongly disagree) to 10 (Strongly agree). These measures consisted of a manipulation check asking about specific honesty beliefs (\"Generally speaking, most people tend to tell the truth.\"), followed by broader measures of different pro-social expectations concerning trust beliefs (\"Generally speaking, most people can be trusted.\"; (Delhey et al., 2011), fairness (\"Most people try to be fair and not take advantage of others if they get a chance.\"; OECD, 2017), helpfulness (\"Most people try to be helpful and not just look out for themselves.\"; OECD, 2017), reciprocity (\"To help somebody is the best policy to be certain that he or she will help you in the future.\"; Perugini et al., 2003) and cynicism (\"Kind-hearted people usually suffer losses.\"; (Leung et al., 2010)."
+  },
+  {
+    "construct": "cynicism beliefs",
+    "normalized_construct": null,
+    "measured_by": "social beliefs measures",
+    "population": "participants based in the United States",
+    "setting": "online survey",
+    "statistic": "t (979) = -3.33, p < .001, d = -.21",
+    "reliability": null,
+    "justification": "Moving on to the outcome measures, all participants in both conditions then responded to the same set of social beliefs measures, reflecting different kinds of pro-social expectations from the existing literature, by rating their agreement with each item on a scale from 0 (Strongly disagree) to 10 (Strongly agree). These measures consisted of a manipulation check asking about specific honesty beliefs (\"Generally speaking, most people tend to tell the truth.\"), followed by broader measures of different pro-social expectations concerning trust beliefs (\"Generally speaking, most people can be trusted.\"; (Delhey et al., 2011), fairness (\"Most people try to be fair and not take advantage of others if they get a chance.\"; OECD, 2017), helpfulness (\"Most people try to be helpful and not just look out for themselves.\"; OECD, 2017), reciprocity (\"To help somebody is the best policy to be certain that he or she will help you in the future.\"; Perugini et al., 2003) and cynicism (\"Kind-hearted people usually suffer losses.\"; (Leung et al., 2010)."
+  }
+]

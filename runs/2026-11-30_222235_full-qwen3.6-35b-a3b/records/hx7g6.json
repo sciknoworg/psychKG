@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "regulatory focus in sexuality",
+    "normalized_construct": null,
+    "measured_by": "Regulatory Focus in Sexuality Scale",
+    "population": "Portuguese and Spanish participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "a = .82 and a = .70",
+    "justification": "We used the measure developed by Rodrigues et al. (2019) and asked participants to indicate the extent to which their sexual motives and behaviors are focused on promotion (six items, a = .82; e.g., \"I am typically striving to fulfill my desires with my sex life\") or prevention (three reverse-scored items, a = .70; e.g., \"Not being careful enough with my sex life has gotten me into trouble at times\"). Responses were given on 7-point rating scales (from 1 = Not at all true of me to 7 = Very true of me)."
+  },
+  {
+    "construct": "condom use expectancies",
+    "normalized_construct": null,
+    "measured_by": "Condom Use Expectancy Scale",
+    "population": "Portuguese and Spanish participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .93, α = .89, and Spearman-Brown coefficient = .64",
+    "justification": "We adapted the measure developed by Nydegger et al. (2015) to assess different outcomes when using condoms with casual partners. The scale includes positive outcomes (six items; e.g., \"Sex feels good\"), negative outcomes (five items; e.g., \"Sex is uncomfortable\"), and safe sex outcomes related to condom use (three items; e.g., \"Sex is safe\")."
+  },
+  {
+    "construct": "condom use barriers",
+    "normalized_construct": null,
+    "measured_by": "Condom Barriers Scale",
+    "population": "Portuguese and Spanish participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": "α = .90 and α = .89",
+    "justification": "We adapted the measure developed by Crosby et al. (2017) to assess different types of barriers related to condoms when having sex with casual partners. Specifically, we assessed barriers related to condom use in three domains: partner (five items; e.g., \"I won't use a condom unless casual partners ask me to do it\"), physical sensations (five items; e.g., \"Condoms reduce the intensity of my orgasm\"), and relational motives (four items; e.g., \"I feel closer to casual partners without a condom\")."
+  }
+]

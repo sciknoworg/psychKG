@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Generalized Anxiety Disorder symptoms",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder Questionnaire (GAD7)",
+    "population": "participants recruited via Amazon's Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "= .93",
+    "justification": "The GAD7 is a 7-item scale designed to measure the core symptoms of Generalized Anxiety Disorder per the DSM-5 (American Psychiatric Association [AMA], 2013)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire Depression Module (PHQ-9)",
+    "population": "participants recruited via Amazon's Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "= .92",
+    "justification": "The PHQ-9 is a 9-item scale designed to measure the nine depression criteria as per the DSM-5 (AMA, 2013; Kroenke et al., 2001)."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": "participants recruited via Amazon's Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "= .94",
+    "justification": "The DASS is a 21-item scale designed to measure negative affect (depression), physiological arousal (anxiety), and general anxiety/tension (stress)."
+  },
+  {
+    "construct": "physiological arousal",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": "participants recruited via Amazon's Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "= .90",
+    "justification": "The DASS is a 21-item scale designed to measure negative affect (depression), physiological arousal (anxiety), and general anxiety/tension (stress)."
+  },
+  {
+    "construct": "general anxiety/tension",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale (DASS-21)",
+    "population": "participants recruited via Amazon's Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "= .90",
+    "justification": "The DASS is a 21-item scale designed to measure negative affect (depression), physiological arousal (anxiety), and general anxiety/tension (stress)."
+  },
+  {
+    "construct": "repetitive negative thought",
+    "normalized_construct": null,
+    "measured_by": "Repetitive Negative Thought Questionnaire (RNTQ)",
+    "population": "participants recruited via Amazon's Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "α ≥ .88",
+    "justification": "The RNTQ is a 22-item scale designed to measure trans-diagnostic and disorder-specific repetitive negative thought."
+  },
+  {
+    "construct": "intolerance of uncertainty",
+    "normalized_construct": null,
+    "measured_by": "Intolerance of Uncertainty Scale -Short form (IUS-SF)",
+    "population": "participants recruited via Amazon's Mechanical Turk",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": "= .94",
+    "justification": "The IUS-SF is a 12-item scale designed to measure one's aversion to the uncertainty of a negative event occurring (Carleton et al., 2007)."
+  },
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "Decision Under Ambiguity and Risk Task (DART)",
+    "population": "participants recruited via Amazon's Mechanical Turk",
+    "setting": "online behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The decision under ambiguity and risk task (DART) was developed to expand on the principles of a similar task (Levy et al., 2010)."
+  }
+]

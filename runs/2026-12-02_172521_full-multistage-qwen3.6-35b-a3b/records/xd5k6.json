@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "subjective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "freedom of choice scale",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjective FoC was measured by the mean rating of freedom on the FoC scale."
+  },
+  {
+    "construct": "objective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "detach trials",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Objective FoC was measured as the percentage of motion congruent responses on detach trials (chance level = 50%)."
+  },
+  {
+    "construct": "objective freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "proportion of motion congruent responses",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Objective FoC was measured as the percentage of motion congruent responses on detach trials (chance level = 50%)."
+  },
+  {
+    "construct": "freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "random dot kinematograms (RDK) task",
+    "population": null,
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were presented with a series of random dot kinematograms (RDK) moving either to the left or to the right."
+  }
+]

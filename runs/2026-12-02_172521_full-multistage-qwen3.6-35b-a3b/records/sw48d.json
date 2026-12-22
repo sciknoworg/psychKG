@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "importance of decision criteria",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "adults aged 18-40 without children",
+    "setting": "online survey via Prolific Academic",
+    "statistic": "t(252) = 4.77, p < .001",
+    "reliability": null,
+    "justification": "The first part of the survey was similar to Study 1, asking participants to rate the importance of various criteria for arriving at the decision of becoming a parent."
+  },
+  {
+    "construct": "subjective value",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "adults aged 18-40 without children",
+    "setting": "online survey via Prolific Academic",
+    "statistic": "r = 0.15, p = 0.018",
+    "reliability": null,
+    "justification": "Participants rated six decision criteria, including discussing the decision with one's partner (\"partner\"), financial costs (\"cost\"), whether becoming a parent is consistent with life goals (\"consistent\"), what it will feel like to have the experiences and emotions of being a parent (\"subjective value\"), whether they are happy to undergo changes to personality (\"openness\"), and reading about the pros and cons of having a baby (\"reading\")."
+  },
+  {
+    "construct": "financial costs",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "adults aged 18-40 without children",
+    "setting": "online survey via Prolific Academic",
+    "statistic": "t(252) = 4.77, p < .001",
+    "reliability": null,
+    "justification": "Participants rated six decision criteria, including discussing the decision with one's partner (\"partner\"), financial costs (\"cost\"), whether becoming a parent is consistent with life goals (\"consistent\"), what it will feel like to have the experiences and emotions of being a parent (\"subjective value\"), whether they are happy to undergo changes to personality (\"openness\"), and reading about the pros and cons of having a baby (\"reading\")."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "adults aged 18-40 without children",
+    "setting": "online survey via Prolific Academic",
+    "statistic": "t(80.80) = 2.77, p = .007",
+    "reliability": null,
+    "justification": "Following this, we asked a number of additional demographic questions, including whether or not they wanted to have children, and how certain they were about this preference."
+  },
+  {
+    "construct": "willingness to pay",
+    "normalized_construct": null,
+    "measured_by": "hypothetical scenarios",
+    "population": "adults aged 18-40 without children",
+    "setting": "online survey via Prolific Academic",
+    "statistic": "mean $275.97",
+    "reliability": null,
+    "justification": "We asked participants several questions regarding this scenario. First, we asked them if they would take this opportunity. Second, we asked them to explain, in their own words, why or why not. Third, we asked them how much money they would be willing to pay for this opportunity."
+  },
+  {
+    "construct": "adequacy of information",
+    "normalized_construct": null,
+    "measured_by": "survey",
+    "population": "adults aged 18-40 without children",
+    "setting": "online survey via Prolific Academic",
+    "statistic": "r = 0.15, p = 0.018",
+    "reliability": null,
+    "justification": "To provide a more direct test of the evaluability bias in transformative decisions, in addition to asking participants to rate the importance of the subjective value and financial cost criteria, we also asked them to rate the extent to which they felt they had adequate information to evaluate each criterion."
+  }
+]

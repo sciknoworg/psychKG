@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "automatic product appraisals",
+    "normalized_construct": null,
+    "measured_by": "Implicit Attribute Classification Task (IMPACT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we present the Implicit Attribute Classification Task ('IMPACT'), a new measure of automatic product appraisals that, crucially, was designed specifically to reflect the multidimensionality of products by assessing automatic product appraisals of multiple product facets simultaneously."
+  },
+  {
+    "construct": "explicit evaluations",
+    "normalized_construct": null,
+    "measured_by": "brief questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the IMPACT, participants were redirected to a brief questionnaire. All items were generated and displayed using Qualtrics Software 2005, Version March 2022. For each of the stimulus groups, participants were asked to indicate their explicit evaluations of the products."
+  }
+]

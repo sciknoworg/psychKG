@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "4-point Likert scale single statement format",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the section of single statements, we presented items in a 4-point Likert scale single statement format with response options \"strongly disagree\", \"disagree\", \"agree\", and \"strongly agree\"."
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice pairs",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the section with single statements, participants also receive a section with 2AFC pairs. For this section, participants were presented with 100 forced-choice pairs, each consisting of two personality statements, and they were asked to choose the statement from each pair that they considered a better description of themselves."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "4-point Likert scale single statement format",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the section of single statements, we presented items in a 4-point Likert scale single statement format with response options \"strongly disagree\", \"disagree\", \"agree\", and \"strongly agree\"."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice pairs",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the section with single statements, participants also receive a section with 2AFC pairs. For this section, participants were presented with 100 forced-choice pairs, each consisting of two personality statements, and they were asked to choose the statement from each pair that they considered a better description of themselves."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "4-point Likert scale single statement format",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the section of single statements, we presented items in a 4-point Likert scale single statement format with response options \"strongly disagree\", \"disagree\", \"agree\", and \"strongly agree\"."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice pairs",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the section with single statements, participants also receive a section with 2AFC pairs. For this section, participants were presented with 100 forced-choice pairs, each consisting of two personality statements, and they were asked to choose the statement from each pair that they considered a better description of themselves."
+  },
+  {
+    "construct": "Emotional Stability",
+    "normalized_construct": null,
+    "measured_by": "4-point Likert scale single statement format",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the section of single statements, we presented items in a 4-point Likert scale single statement format with response options \"strongly disagree\", \"disagree\", \"agree\", and \"strongly agree\"."
+  },
+  {
+    "construct": "Emotional Stability",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice pairs",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the section with single statements, participants also receive a section with 2AFC pairs. For this section, participants were presented with 100 forced-choice pairs, each consisting of two personality statements, and they were asked to choose the statement from each pair that they considered a better description of themselves."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "4-point Likert scale single statement format",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the section of single statements, we presented items in a 4-point Likert scale single statement format with response options \"strongly disagree\", \"disagree\", \"agree\", and \"strongly agree\"."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "two-alternative forced choice pairs",
+    "population": "undergraduate students",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the section with single statements, participants also receive a section with 2AFC pairs. For this section, participants were presented with 100 forced-choice pairs, each consisting of two personality statements, and they were asked to choose the statement from each pair that they considered a better description of themselves."
+  }
+]

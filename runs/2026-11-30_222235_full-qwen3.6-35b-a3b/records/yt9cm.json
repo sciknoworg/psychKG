@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "perceived likelihood of winning a prize",
+    "normalized_construct": null,
+    "measured_by": "single-item scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 3.04, SD = 1.52",
+    "reliability": null,
+    "justification": "Adopted from Walker and colleagues (2018, 2019), participants' perceived likelihood of winning a prize while playing Power 5 was assessed with the following item: \"How likely do you think you are to win a prize while playing Power 5?\" Participants responded to this item using a 7-point scale that ranged from 1 (Extremely unlikely) to 7 (Extremely likely)."
+  },
+  {
+    "construct": "excitement to play",
+    "normalized_construct": null,
+    "measured_by": "single-item scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 3.62, SD = 1.72",
+    "reliability": null,
+    "justification": "Participants reported their excitement to play Power 5 by responding to the question \"How excited would you be to play Power 5?\" Participants responded to this item using a scale that ranged from 1 (Not at all excited) to 7 (Extremely excited)."
+  },
+  {
+    "construct": "urge to gamble",
+    "normalized_construct": null,
+    "measured_by": "single-item scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 3.03, SD = 1.76",
+    "reliability": null,
+    "justification": "Participants' urge to gamble was assessed with the item: \"Please indicate your urge to gamble on Power 5.\" Responses to this item were provided using a scale that ranged from 1 (No urge to gamble) to 7 (Strong urge to gamble)."
+  },
+  {
+    "construct": "hypothetical card purchasing behaviour",
+    "normalized_construct": null,
+    "measured_by": "hypothetical purchasing scenario",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We assessed participants' hypothetical card purchasing behaviour by presenting them with the following scenario: \"Say you had the opportunity to purchase Power 5 scratch cards. Each card costs $5. Hypothetically speaking, how many Power 5 cards would you like to purchase?\" Following this scenario, participants indicated how many Power 5 scratch cards they would elect to purchase (up to a maximum of ten)."
+  },
+  {
+    "construct": "problem gambling symptomotology",
+    "normalized_construct": null,
+    "measured_by": "Problem Gambling Severity Index",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 2.34, SD = 4.22",
+    "reliability": null,
+    "justification": "The Problem Gambling Severity Index (PGSI; Ferris & Wynne, 2001) is a subscale of the Canadian Problem Gambling Index and provides a reliable and valid measure of problem gambling symptomotology. Participants completed 9 items addressing gambling-related harms on a scale from 0 (Never) to 3 (Almost always)."
+  },
+  {
+    "construct": "cognitive reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 1.64, SD = 1.32",
+    "reliability": null,
+    "justification": "The Cognitive Reflection Test (CRT; Frederick, 2005) was designed to evaluate individuals' ability to suppress an intuitive incorrect response in favour of a deliberative correct answer. Participants were presented with four CRT items taken from Toplak and colleagues"
+  },
+  {
+    "construct": "numeracy",
+    "normalized_construct": null,
+    "measured_by": "Numeracy Scale",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "online questionnaire",
+    "statistic": "M = 2.08, SD = 0.94",
+    "reliability": null,
+    "justification": "We administered three numeracy scale items (Schwartz et al., 1997;Weller et al., 2013) to assess participants' ability to understand and properly use numerical information. We calculated a numeracy score for each participant (ranging from zero to three), which reflected the number of correct responses they provided."
+  }
+]

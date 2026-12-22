@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "cognitive map structure",
+    "normalized_construct": null,
+    "measured_by": "behavioral representational similarity analysis (behRSA)",
+    "population": "younger adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used participants' relatedness ratings of objects to measure the structure of their cognitive maps ( Figure 1C, 1D)."
+  },
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "dual-system reinforcement-learning model",
+    "population": "younger adults",
+    "setting": null,
+    "statistic": "mean w = 0.57",
+    "reliability": null,
+    "justification": "We used maximum a-posteriori estimation [26,27] to fit a dual-system reinforcement-learning model to behavior on this task (Methods: Reinforcement learning model). This model describes behavior as a mixture of model-free and model-based control weighted according to a mixture parameter w."
+  },
+  {
+    "construct": "task performance",
+    "normalized_construct": null,
+    "measured_by": "decision-making task",
+    "population": "younger adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We computed average performance on the decision-making task as the average number of points earned per trial."
+  },
+  {
+    "construct": "memory for object-background pairings",
+    "normalized_construct": null,
+    "measured_by": "surprise memory test",
+    "population": "younger adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Therefore, we tested participants' memory of the object-background pairings encountered in the first stage of the two-step task. Some of these pairings were indeed encountered before (targets), but others consisted of two first-stage objects on a new exemplar from the correct background category (lures), or two first-stage objects on a background from a different first-stage state (mismatch)."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Obsessive-Compulsive traits",
+    "normalized_construct": null,
+    "measured_by": "Padua Inventory",
+    "population": "undergraduates",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 55.7,SD = 25.8",
+    "reliability": null,
+    "justification": "Participants filled out 3 scales measuring individual differences in Obsessive-Compulsive (OC) traits (41 item Padua Inventory; Van Oppen, Hoekstra & Emmelkamp, 1995; validated in Turkish by Beşiroğlu et al., 2005), trait anxiety (STAI; State-Trait Anxiety Inventory trait form; Spielberger, Gorsuch & Lushene, 1970; validated in Turkish by Öner & Le Compte, 1985), and perfectionism (Frost Multidimensional Perfectionism Scale -FMPS;Frost, Marten, Lahart, & Rosenblate, 1990; validated in Turkish by Kağan, 2011)."
+  },
+  {
+    "construct": "Trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory trait form",
+    "population": "undergraduates",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 44.1, SD = 8.67",
+    "reliability": null,
+    "justification": "Participants filled out 3 scales measuring individual differences in Obsessive-Compulsive (OC) traits (41 item Padua Inventory; Van Oppen, Hoekstra & Emmelkamp, 1995; validated in Turkish by Beşiroğlu et al., 2005), trait anxiety (STAI; State-Trait Anxiety Inventory trait form; Spielberger, Gorsuch & Lushene, 1970; validated in Turkish by Öner & Le Compte, 1985), and perfectionism (Frost Multidimensional Perfectionism Scale -FMPS;Frost, Marten, Lahart, & Rosenblate, 1990; validated in Turkish by Kağan, 2011)."
+  },
+  {
+    "construct": "Maladaptive perfectionism",
+    "normalized_construct": null,
+    "measured_by": "Frost Multidimensional Perfectionism Scale",
+    "population": "undergraduates",
+    "setting": "self-report questionnaire",
+    "statistic": "M = 32.6, SD = 9.05",
+    "reliability": null,
+    "justification": "For the latter, maladaptive perfectionism scores were calculated using only the Concern About Mistakes and Doubts About Actions subscales of the FMPS as they are the two most relevant aspects for the transdiagnostic cognitive effects that we were interested in (see Egan, Wade & Shafran, 2011;Shafran & Mansell, 2001;Stöber, 1998)."
+  }
+]

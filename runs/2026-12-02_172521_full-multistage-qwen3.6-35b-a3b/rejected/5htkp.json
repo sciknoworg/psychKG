@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 76.3
+    },
+    "record": {
+      "construct": "choice consistency",
+      "normalized_construct": null,
+      "measured_by": "choice task",
+      "population": "107 participants (mean age 29 years, SD = 7, range 18-40)",
+      "setting": "online experimental platform Gorilla",
+      "statistic": null,
+      "reliability": null,
+      "justification": "For this task, 50 pairs of stimuli were displayed on the screen, one pair at a time, in a sequence randomized across participants. Participants responded to the question, \"Which would you prefer as a frequent snack?\" by clicking on the image of their preferred item."
+    }
+  }
+]

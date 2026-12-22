@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "decision latencies",
+    "normalized_construct": null,
+    "measured_by": "expanded judgement task",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Thirdly, we measured the resulting decision latencies in terms of number of samples."
+  },
+  {
+    "construct": "EEG signals",
+    "normalized_construct": null,
+    "measured_by": "electroencephalographic (EEG) recordings",
+    "population": "undergraduate students",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This further allowed us to measure, using a singletrial analysis approach, how scalp electroencephalographic (EEG) signals accompanying each discrete sample covaried with both time and evidence during the formation of decisions."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "simulated driving task",
+    "population": "16 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We investigate drivers' decision making during unprotected left turns in a simulated driving task, and model the cognitive process underlying these decisions."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "virtual driving simulator",
+    "population": "16 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Sixteen participants (mean age 27 (range: 22 to 34) years old; 10 male, 6 female) performed a virtual driving task in exchange for a gift voucher worth €15."
+  },
+  {
+    "construct": "gap acceptance decisions",
+    "normalized_construct": null,
+    "measured_by": "simulated driving task",
+    "population": "16 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We investigate drivers' decision making during unprotected left turns in a simulated driving task, and model the cognitive process underlying these decisions."
+  },
+  {
+    "construct": "gap acceptance decisions",
+    "normalized_construct": null,
+    "measured_by": "virtual driving simulator",
+    "population": "16 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The participants performed the experiment in a first-person-view fixed-base driving simulator, which included a 65-inch screen and a commercially available Logitech G29 steering wheel (Figure 1)."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "simulated driving task",
+    "population": "16 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response time was defined as the time between the appearance of the oncoming vehicle and the time when the participant first pressed the gas pedal after the oncoming vehicle appeared (Figure 3)."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "virtual driving simulator",
+    "population": "16 participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response time was defined as the time between the appearance of the oncoming vehicle and the time when the participant first pressed the gas pedal after the oncoming vehicle appeared (Figure 3)."
+  }
+]

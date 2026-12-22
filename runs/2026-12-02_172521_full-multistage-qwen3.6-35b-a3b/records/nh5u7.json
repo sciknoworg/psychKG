@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "BIS/BAS personality traits",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS personality questionnaire",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While the experimenter prepared the electroencephalogram (EEG), participants completed a demographic questionnaire as well as the BIS/BAS personality questionnaire (Carver & White, 1994), the identical pictures, spot a word (Yuspeh & Vanderploeg, 2000) and an N-back task."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "N-back task",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While the experimenter prepared the electroencephalogram (EEG), participants completed a demographic questionnaire as well as the BIS/BAS personality questionnaire (Carver & White, 1994), the identical pictures, spot a word (Yuspeh & Vanderploeg, 2000) and an N-back task."
+  },
+  {
+    "construct": "demographic information",
+    "normalized_construct": null,
+    "measured_by": "demographic questionnaire",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "While the experimenter prepared the electroencephalogram (EEG), participants completed a demographic questionnaire as well as the BIS/BAS personality questionnaire (Carver & White, 1994), the identical pictures, spot a word (Yuspeh & Vanderploeg, 2000) and an N-back task."
+  },
+  {
+    "construct": "model-based decision-making",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study we used a modified two-stage Markov task in combination with computational modeling and single-trial EEG analyses to establish neural markers of age-related changes in goal-directed decision-making under different demands on the representation of state spaces."
+  },
+  {
+    "construct": "model-free decision-making",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This model first acquires independent state-action values (Q values) for both a model-free and a model-based decisionmaking algorithm and then computes an integrated Q value as a weighted mean of model-based and model-free Q values."
+  },
+  {
+    "construct": "choice stickiness",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also found a main effect of age group for the choice stickiness parameter, ( ; F(1,49)=17.177, p < 0.001) suggesting that older adults showed more perseverative behavior than younger adults in both conditions."
+  },
+  {
+    "construct": "learning rate",
+    "normalized_construct": null,
+    "measured_by": "computational modeling",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Our analyses also revealed a main effect of age group for the learning rate at the second stage (α 2 ; F(1,49)=4.412, p = 0.041), indicating that in younger adults recent outcomes had a greater impact on value predictions than in older adults."
+  },
+  {
+    "construct": "representation of state spaces",
+    "normalized_construct": null,
+    "measured_by": "modified two-stage Markov decision task",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study we used a modified two-stage Markov task in combination with computational modeling and single-trial EEG analyses to establish neural markers of age-related changes in goal-directed decision-making under different demands on the representation of state spaces."
+  },
+  {
+    "construct": "transition structure",
+    "normalized_construct": null,
+    "measured_by": "modified two-stage Markov decision task",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To address our first aim, we had younger and older adults complete a modified two-stage Markov decision task with two conditions which differed with respect to the predictability of the state transitions (see Figure 1)."
+  },
+  {
+    "construct": "reward prediction errors",
+    "normalized_construct": null,
+    "measured_by": "single-trial EEG analyses",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following work by Fischer and Ullsperger (2013) and Fischer and colleagues (2016) we ran Multiple Single-Trial Robust Regression analyses on the EEG data to examine the impact of state and reward prediction errors on the corresponding event-related potentials."
+  },
+  {
+    "construct": "value prediction errors",
+    "normalized_construct": null,
+    "measured_by": "single-trial EEG analyses",
+    "population": "healthy young and older adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine if VPEs explained significant variance in the P300 component elicited by second stage stimuli, we regressed trial-by-trial VPEs on the second stage stimulus-locked EEG data in each condition (60%-40% and 80%-20%) (based onFischer & Ullsperger, 2013; Fisher et al., 2016)."
+  }
+]

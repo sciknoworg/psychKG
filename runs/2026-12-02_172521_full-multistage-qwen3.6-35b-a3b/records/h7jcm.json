@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "flexible behavior",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reversal learning (PRL) task",
+    "population": "children, adolescents and adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we used a developmental approach and examined flexible behavior on a probabilistic reversal learning task in 572 children, adolescents and adults (ASD N=321; typical development, TD; N=251)."
+  },
+  {
+    "construct": "perseveration",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reversal learning (PRL) task",
+    "population": "children, adolescents and adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Perseverative errors were defined as two or more consecutive errors during the reversal phase, i.e. trials in which the subject chose the previously rewarded stimulus, despite negative feedback, and are reported as a proportion of reversal phase trials."
+  },
+  {
+    "construct": "feedback sensitivity",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reversal learning (PRL) task",
+    "population": "children, adolescents and adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Behavioral performance on the task was assessed using accuracy during acquisition and reversal phases, perseverative errors and win/lose feedback sensitivity."
+  },
+  {
+    "construct": "restricted, repetitive behaviors (RRB)",
+    "normalized_construct": null,
+    "measured_by": "Autism Diagnostic Interview-Revised (ADI-R)",
+    "population": "individuals with ASD",
+    "setting": "structured parent/caregiver interview",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two measures were used to assess RRB symptom severity in ASD: (i) The Autism Diagnostic Interview-Revised (ADI-R, [44]) is a structured parent/caregiver interview comprising 93 questions assessing most severe/early developmental ASD symptoms, which yields an algorithm score for RRB based on 12 items;"
+  },
+  {
+    "construct": "restricted, repetitive behaviors (RRB)",
+    "normalized_construct": null,
+    "measured_by": "Repetitive Behavior Scale-Revised (RBS-R)",
+    "population": "individuals with ASD",
+    "setting": "parent-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "(ii) The Repetitive Behavior Scale-Revised (RBS-R; [61]) is a 43-item parent-report questionnaire tapping current RRB, which typically yields a total score and five subscales [62]."
+  },
+  {
+    "construct": "insistence on sameness",
+    "normalized_construct": null,
+    "measured_by": "Repetitive Behavior Scale-Revised (RBS-R)",
+    "population": "individuals with ASD",
+    "setting": "parent-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here we use the Ritualistic-Sameness and Stereotyped Behavior subscales as the best indices of behavioral rigidity (see Table S2 for a comparison of all subscales)."
+  },
+  {
+    "construct": "ADHD symptoms",
+    "normalized_construct": null,
+    "measured_by": "DSM-5 rating scale of ADHD",
+    "population": "individuals with ASD",
+    "setting": "parent-report form and self-report form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DSM-5 rating scale of ADHD [64] and the Beck Anxiety Inventory (BAI; [65]) were used to assess associated symptoms."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Anxiety Inventory (BAI)",
+    "population": "ASD adults",
+    "setting": "self-report form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DSM-5 rating scale of ADHD [64] and the Beck Anxiety Inventory (BAI; [65]) were used to assess associated symptoms."
+  },
+  {
+    "construct": "anxiety symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck Youth Inventories (BYI-II)",
+    "population": "ASD children and adolescents",
+    "setting": "self-report form and parent-report form",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For anxiety, adult participants completed the BAI in self-report form, while adolescents completed the self-report version of the anxiety subscale of the Beck Youth Inventories (BYI-II; [66]). Parents/caregivers of children completed the same BYI-II subscale in parent-report form."
+  },
+  {
+    "construct": "value sensitivity",
+    "normalized_construct": null,
+    "measured_by": "probabilistic reversal learning (PRL) task",
+    "population": "children, adolescents and adults",
+    "setting": "computerized task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We refer to β in this paper as value sensitivity, as it reflects sensitivity to the difference in stimulus values, that is, the degree to which a (perceived) difference in stimulus values determines choice (see Text S1)."
+  },
+  {
+    "construct": "full-scale IQ",
+    "normalized_construct": null,
+    "measured_by": "Wechsler scales",
+    "population": "children, adolescents and adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Full-scale IQ was measured using the Wechsler scales (see [41])."
+  }
+]

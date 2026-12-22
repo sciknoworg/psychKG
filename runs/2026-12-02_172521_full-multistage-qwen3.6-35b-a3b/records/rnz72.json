@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "policy complexity",
+    "normalized_construct": null,
+    "measured_by": "instrumental learning tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects completed a series of three instrumental learning tasks that all shared the same experimental structure (Fig 3)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "instrumental learning tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used maximum likelihood estimation to jointly fit choice and response time data for each subject."
+  },
+  {
+    "construct": "action selection",
+    "normalized_construct": null,
+    "measured_by": "Task 1",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Task 1, we asked whether an asymmetric state distribution, P (s), would bias behavior in line with predictions of our policy compression model (Fig 4)."
+  },
+  {
+    "construct": "action bias",
+    "normalized_construct": null,
+    "measured_by": "Task 2",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Task 2, we directly tested the prediction that the marginal action distribution, P (a), biases subjects' behavior ( Fig 5)."
+  },
+  {
+    "construct": "reward maximization",
+    "normalized_construct": null,
+    "measured_by": "instrumental learning tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Subjects were instructed to learn which of three key press responses was associated with a particular image stimulus to maximize reward."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "instrumental learning tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To understand how this resource limitation affects human decision making, we conducted experiments where we manipulated factors such as the number of optimal choices and the time limit within which choices were made."
+  },
+  {
+    "construct": "memory load",
+    "normalized_construct": null,
+    "measured_by": "Task 2",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Task 2, the two conditions differed in their reward functions and the number of optimal responses per state."
+  },
+  {
+    "construct": "time pressure",
+    "normalized_construct": null,
+    "measured_by": "Task 3",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Task 3, we tested this hypothesis by designing two task conditions that shared the same reward function but differed in the time allowed for subjects to make their response (Fig 7A)."
+  },
+  {
+    "construct": "working memory",
+    "normalized_construct": null,
+    "measured_by": "instrumental learning tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The RLWM model was originally developed to capture behavior in an instrumental learning task that examined the effects of memory load on learning and action selection (by varying the set size over blocks)."
+  }
+]

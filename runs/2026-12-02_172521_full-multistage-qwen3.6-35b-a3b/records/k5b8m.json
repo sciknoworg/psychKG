@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "anxiety symptomatology",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "healthy controls and individuals with unmedicated mood and anxiety symptoms",
+    "setting": null,
+    "statistic": "t(128)=8.7, p<0.001, d=1.6",
+    "reliability": null,
+    "justification": "Continuous measures of anxiety symptomatology were obtained using the State-Trait Anxiety Inventory (STAI) and recent depression symptoms using the Beck depression inventory (BDI)."
+  },
+  {
+    "construct": "recent depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Beck depression inventory (BDI)",
+    "population": "healthy controls and individuals with unmedicated mood and anxiety symptoms",
+    "setting": null,
+    "statistic": "t(124)=9.0, p<0.001, d=1.7",
+    "reliability": null,
+    "justification": "Continuous measures of anxiety symptomatology were obtained using the State-Trait Anxiety Inventory (STAI) and recent depression symptoms using the Beck depression inventory (BDI)."
+  }
+]

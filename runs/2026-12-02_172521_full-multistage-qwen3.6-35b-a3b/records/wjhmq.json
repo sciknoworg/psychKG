@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "consumption/resource seeking",
+    "normalized_construct": null,
+    "measured_by": "semantic categorization task",
+    "population": "79 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All box labels began with the phrase \"motivated by…\" and ended with one of the following: \"…care for others\", \"…the desire to belong\", \"…power\", \"…achievement\", \"…anger\", \"…fear\" and \"…the desire for possession and consumption\" 5 ."
+  },
+  {
+    "construct": "care",
+    "normalized_construct": null,
+    "measured_by": "semantic categorization task",
+    "population": "79 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All box labels began with the phrase \"motivated by…\" and ended with one of the following: \"…care for others\", \"…the desire to belong\", \"…power\", \"…achievement\", \"…anger\", \"…fear\" and \"…the desire for possession and consumption\" 5 ."
+  },
+  {
+    "construct": "affiliation",
+    "normalized_construct": null,
+    "measured_by": "semantic categorization task",
+    "population": "79 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All box labels began with the phrase \"motivated by…\" and ended with one of the following: \"…care for others\", \"…the desire to belong\", \"…power\", \"…achievement\", \"…anger\", \"…fear\" and \"…the desire for possession and consumption\" 5 ."
+  },
+  {
+    "construct": "achievement",
+    "normalized_construct": null,
+    "measured_by": "semantic categorization task",
+    "population": "79 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All box labels began with the phrase \"motivated by…\" and ended with one of the following: \"…care for others\", \"…the desire to belong\", \"…power\", \"…achievement\", \"…anger\", \"…fear\" and \"…the desire for possession and consumption\" 5 ."
+  },
+  {
+    "construct": "status-power",
+    "normalized_construct": null,
+    "measured_by": "semantic categorization task",
+    "population": "79 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All box labels began with the phrase \"motivated by…\" and ended with one of the following: \"…care for others\", \"…the desire to belong\", \"…power\", \"…achievement\", \"…anger\", \"…fear\" and \"…the desire for possession and consumption\" 5 ."
+  },
+  {
+    "construct": "threat approach",
+    "normalized_construct": null,
+    "measured_by": "semantic categorization task",
+    "population": "79 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All box labels began with the phrase \"motivated by…\" and ended with one of the following: \"…care for others\", \"…the desire to belong\", \"…power\", \"…achievement\", \"…anger\", \"…fear\" and \"…the desire for possession and consumption\" 5 ."
+  },
+  {
+    "construct": "threat avoidance",
+    "normalized_construct": null,
+    "measured_by": "semantic categorization task",
+    "population": "79 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All box labels began with the phrase \"motivated by…\" and ended with one of the following: \"…care for others\", \"…the desire to belong\", \"…power\", \"…achievement\", \"…anger\", \"…fear\" and \"…the desire for possession and consumption\" 5 ."
+  },
+  {
+    "construct": "consumption/resource seeking",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "310 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α=0.84",
+    "justification": "Participants were provided with a list of words and for each one, they were asked to rate in how far they felt \"currently driven by these motivations, feelings or states\", on a continuous visual analogue scale ranging -350 to 350 (numbers were not visible to participants)."
+  },
+  {
+    "construct": "care",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "310 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α=0.92",
+    "justification": "Participants were provided with a list of words and for each one, they were asked to rate in how far they felt \"currently driven by these motivations, feelings or states\", on a continuous visual analogue scale ranging -350 to 350 (numbers were not visible to participants)."
+  },
+  {
+    "construct": "affiliation",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "310 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α=0.67",
+    "justification": "Participants were provided with a list of words and for each one, they were asked to rate in how far they felt \"currently driven by these motivations, feelings or states\", on a continuous visual analogue scale ranging -350 to 350 (numbers were not visible to participants)."
+  },
+  {
+    "construct": "achievement",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "310 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α=0.88",
+    "justification": "Participants were provided with a list of words and for each one, they were asked to rate in how far they felt \"currently driven by these motivations, feelings or states\", on a continuous visual analogue scale ranging -350 to 350 (numbers were not visible to participants)."
+  },
+  {
+    "construct": "status-power",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "310 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α=0.86",
+    "justification": "Participants were provided with a list of words and for each one, they were asked to rate in how far they felt \"currently driven by these motivations, feelings or states\", on a continuous visual analogue scale ranging -350 to 350 (numbers were not visible to participants)."
+  },
+  {
+    "construct": "threat approach",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "310 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "α=0.83",
+    "justification": "Participants were provided with a list of words and for each one, they were asked to rate in how far they felt \"currently driven by these motivations, feelings or states\", on a continuous visual analogue scale ranging -350 to 350 (numbers were not visible to participants)."
+  },
+  {
+    "construct": "threat avoidance",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "310 participants",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": "Chronbach's α=0.87",
+    "justification": "Participants were provided with a list of words and for each one, they were asked to rate in how far they felt \"currently driven by these motivations, feelings or states\", on a continuous visual analogue scale ranging -350 to 350 (numbers were not visible to participants)."
+  }
+]

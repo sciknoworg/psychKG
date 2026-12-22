@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg score",
+    "population": "young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In separate regression models we introduced individual self-esteem (Rosenberg score) as an additional regressor to examine if it could explain additional variance in task choice or task ratings."
+  },
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "Task choice",
+    "population": "young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each block, participants selected the task on which they believed they performed better (Task choice) and were rewarded on the basis of their performance on the chosen task (see Methods)."
+  },
+  {
+    "construct": "self-performance estimates",
+    "normalized_construct": null,
+    "measured_by": "Task ratings",
+    "population": "young adults",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "They additionally provided a subjective rating of self-performance on each of the two tasks on a continuous scale (Task ratings) ( Fig. 1a)."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "communication preferences",
+    "normalized_construct": null,
+    "measured_by": "Common currency, Intervention label specificity, Subgroup effects",
+    "population": "expert and public samples",
+    "setting": "online survey",
+    "statistic": "Common currency M (SD) = 2.39 (1.53); Intervention label specificity M (SD) = 2.09 (1.34); Subgroup effects M (SD) = 1.78 (1.28)",
+    "reliability": null,
+    "justification": "Common currency. Participants read an explanation of why Centres might summarize different interventions by combining their outcomes into a combined effectiveness rating, and the pros and cons of that approach, and saw a graphical example. They reported their preferences (see Table 1)."
+  },
+  {
+    "construct": "evidence type priorities",
+    "normalized_construct": null,
+    "measured_by": "Evidence type priorities",
+    "population": "expert and public samples",
+    "setting": "online survey",
+    "statistic": "Effectiveness and evidence quality were ranked highest priority",
+    "reliability": null,
+    "justification": "Evidence type priorities. Participants were asked to indicate which types of evidence were most important to them when considering different interventions, and 13 options were shown in randomized order. Participants were asked to drag-and-drop to put the interventions in the order of importance."
+  },
+  {
+    "construct": "subjective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Subjective Numeracy Scale",
+    "population": "expert and public samples",
+    "setting": "online survey",
+    "statistic": "expert M (SD) = 4.51 (.92), public M (SD) = 4.38 (.93)",
+    "reliability": "Cronbach's alpha = .84",
+    "justification": "Subjective numeracy. Participants completed the eight-item Subjective Numeracy Scale (Fagerlin et al., 2007) indicating their comfort with understanding and working with numbers, with most items responded to on a Likert-type scale from 1 (not at all good) to 6 (extremely good)."
+  },
+  {
+    "construct": "objective numeracy",
+    "normalized_construct": null,
+    "measured_by": "Objective numeracy question",
+    "population": "public sample",
+    "setting": "online survey",
+    "statistic": "92.4% answered correctly",
+    "reliability": null,
+    "justification": "Objective numeracy (public sample only). Objective numeracy provides an estimate of individual facility with numbers and calculations that does not have the measurement problems of self-report (e.g., lack of insight and/or social desirability). Participants were asked which of the following numbers represents the biggest risk of getting a disease: 1 in 100 risk of getting a disease; 1 in 1,000 risk of getting a disease; 1 in 10 risk of getting a disease [correct]; validation by Wright et al., 2009)."
+  },
+  {
+    "construct": "user goals",
+    "normalized_construct": null,
+    "measured_by": "User goals checklist",
+    "population": "expert sample",
+    "setting": "online survey",
+    "statistic": "See the scope of the evidence base 100%, Find latest output or news 95.2%, Learn about a specific problem 90.4%",
+    "reliability": null,
+    "justification": "Goals. Participants were asked about their main goals when visiting that Centre's website, and marked all that applied."
+  },
+  {
+    "construct": "demographics",
+    "normalized_construct": null,
+    "measured_by": "Demographics",
+    "population": "expert and public samples",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Demographics. Participants reported their job type, age, gender, ethnicity, and highest education level completed. The job item was shown before the objective comprehension section; the other items were shown in the final survey section."
+  }
+]

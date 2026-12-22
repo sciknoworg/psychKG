@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "covert attention",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To perform our analysis independently of previous individual analyses' choices, such as area-of-interest (AOI) definitions or data exclusions, we used raw eye-tracking data 4 ."
+  },
+  {
+    "construct": "overt attention",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To perform our analysis independently of previous individual analyses' choices, such as area-of-interest (AOI) definitions or data exclusions, we used raw eye-tracking data 4 ."
+  },
+  {
+    "construct": "response times",
+    "normalized_construct": null,
+    "measured_by": "choice tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To analyze the effect of covert attention on participants' RTs, we fitted linear mixed models to the trials in which participants chose the target option as a function of target attribute fixation (binary: yes vs no) and trial order (continuous: [0, +∞], first trial set to 0)."
+  },
+  {
+    "construct": "choice accuracy",
+    "normalized_construct": null,
+    "measured_by": "choice tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We found that participants were in general more likely to choose the target option if they had fixated on the target attribute"
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "choice tasks",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The data sets share several features which make them suitable for quantifying the role of covert attention in decision making. In all data sets participants made a series of one-shot choices in choice sets of two to four multi-attribute options."
+  },
+  {
+    "construct": "covert attention",
+    "normalized_construct": null,
+    "measured_by": "Tobii T60 XL eye tracker",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' eye movements were tracked using a Tobii T60 XL eye tracker with a screen resolution of 1,920 × 1,200 pixels."
+  },
+  {
+    "construct": "overt attention",
+    "normalized_construct": null,
+    "measured_by": "Tobii T60 XL eye tracker",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' eye movements were tracked using a Tobii T60 XL eye tracker with a screen resolution of 1,920 × 1,200 pixels."
+  },
+  {
+    "construct": "covert attention",
+    "normalized_construct": null,
+    "measured_by": "Tobii T60XL",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Peschel et al., 2019 | 127 | Tobii T60XL |"
+  },
+  {
+    "construct": "overt attention",
+    "normalized_construct": null,
+    "measured_by": "Tobii T60XL",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Peschel et al., 2019 | 127 | Tobii T60XL |"
+  },
+  {
+    "construct": "covert attention",
+    "normalized_construct": null,
+    "measured_by": "Tobii 2150",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Orquin et al., 2013 | 46 | Tobii 2150 |"
+  },
+  {
+    "construct": "overt attention",
+    "normalized_construct": null,
+    "measured_by": "Tobii 2150",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Orquin et al., 2013 | 46 | Tobii 2150 |"
+  },
+  {
+    "construct": "covert attention",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Orquin et al., 2020 | 72 | EyeLink 1000 |"
+  },
+  {
+    "construct": "overt attention",
+    "normalized_construct": null,
+    "measured_by": "EyeLink 1000",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Orquin et al., 2020 | 72 | EyeLink 1000 |"
+  }
+]

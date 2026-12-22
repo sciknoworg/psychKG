@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "information avoidance",
+    "normalized_construct": null,
+    "measured_by": "eight-item information avoidance scale",
+    "population": "Florida residents and national homeowners",
+    "setting": "survey and online questionnaire",
+    "statistic": null,
+    "reliability": "α = .93 for Experiment 1a, α = .82 for Experiment 1b, and α = .91 for Experiment 2",
+    "justification": "In addition, participants completed the eight-item information avoidance scale using a 7-point scale (1=Strongly Disagree; 7=Strongly Agree), which we tailored to include items such as, \"I would rather not know how much radon is in my house\" (Howell & Shepperd, 2016). We averaged responses (after reverse coding when necessary) to form a single index in which higher values indicate a greater desire to avoid learning one's home radon level (for the current sample, range = 1 to 7, α = .91, M = 2.43, SD = 1.45)."
+  },
+  {
+    "construct": "information avoidance",
+    "normalized_construct": null,
+    "measured_by": "dichotomous choice item",
+    "population": "national homeowners",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately after reading the burden manipulation, participants answered whether they would like to learn the radon level of homes in their neighborhood."
+  },
+  {
+    "construct": "financial security",
+    "normalized_construct": null,
+    "measured_by": "brief measure of financial security",
+    "population": "national homeowners",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed a brief measure of financial security (Shepperd, Emanuel, & Logan, 2018) that assessed participants' perceptions of their ability to handle financial challenges (Range: -0.50 to 0.44; M = 0.09, SD = 0.19)."
+  },
+  {
+    "construct": "perceived burden",
+    "normalized_construct": null,
+    "measured_by": "two-item perceived burden index",
+    "population": "national homeowners",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .80",
+    "justification": "We included two checks on our burden manipulation: \"Reducing radon would be burdensome for me,\" and \"Reducing radon in my house would require more resources than I have,\" (1 = not at all true; 10 = very true). We averaged responses to these two items to form an index of perceived burden (α = .80, M = 4.11, SD = 2.86)."
+  }
+]

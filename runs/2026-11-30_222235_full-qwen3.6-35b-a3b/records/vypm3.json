@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Risky Decision Making Task",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": "online testing session on Qualtrics",
+    "statistic": "Mean Alpha in Friend Predicted vs.Baseline: 0.63 vs. 0.55, B=0.08, t=2.45, SE=0.03, p=.015",
+    "reliability": null,
+    "justification": "Participants completed an economic decision making task consisting of different choice options varying in monetary payout and odds of winning, which has been used in previous studies to quantify individuals' risk preferences in adult (Chung et al., 2015;Levy et al., 2010;Sip et al., 2015;Tymula et al., 2012, Powers et al., 2018 and adolescent samples (Tymula et al., 2012, Powers et al., 2018."
+  },
+  {
+    "construct": "beliefs about peer preferences",
+    "normalized_construct": null,
+    "measured_by": "Risky Decision Making Task",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": "online testing session on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Friend Predicted condition is meant to capture participants' beliefs about their friend's risk preferences."
+  },
+  {
+    "construct": "risk attitudes",
+    "normalized_construct": null,
+    "measured_by": "probabilistic choice model",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": "online testing session on Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fit a probabilistic choice model with two free parameters to each participant's choices for Baseline and Friend Predicted conditions to quantify individual risk attitudes (Gilaie-Dotan et al., 2014;Levy & Glimcher, 2011;Levy et al., 2012;Levy et al., 2010)."
+  },
+  {
+    "construct": "weight placed on friend's outcome",
+    "normalized_construct": null,
+    "measured_by": "probabilistic choice model",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": "online testing session on Qualtrics",
+    "statistic": "Mean Desired Opposite vs. Opposite: 0.46 vs. 0.35, B=0.11, t=3.21, SE=0.03, p=.002",
+    "reliability": null,
+    "justification": "Weightfriend (w) represents how much one's utility is based on one's own outcome in contrast to how much one incorporates their estimation of their friend's outcome and is bounded between 0 and 1."
+  },
+  {
+    "construct": "relinquishing preferred options",
+    "normalized_construct": null,
+    "measured_by": "Risky Decision Making Task",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": "online testing session on Qualtrics",
+    "statistic": "Mean probability of relinquishing when originally preferred safe vs. risky option: 0.32 vs. 0.28, SE=0.09,p<.001",
+    "reliability": null,
+    "justification": "Then, we evaluated in Preference Revealed condition, when they encounter these trials again and were made aware of their friend's wishes, whether they would relinquish their original preference to accommodate their friend's preference (coded as 1) or not (coded as 0)."
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "construct": "risk taking",
+    "normalized_construct": null,
+    "measured_by": "risky decision making task",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To this end, we measured propensity to take different types of risks at different time of the day in a within-subject design, availing a sample of 2,599 participants who played a gamified risky decision making task more than once on a smartphone platform (The Great Brain Experiment)."
+  },
+  {
+    "construct": "risk attitudes",
+    "normalized_construct": null,
+    "measured_by": "The Great Brain Experiment",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We tested risk attitudes for gains and losses in humans as a function of time of day. To this end, we measured propensity to take different types of risks at different time of the day in a within-subject design, availing a sample of 2,599 participants who played a gamified risky decision making task more than once on a smartphone platform (The Great Brain Experiment)."
+  },
+  {
+    "construct": "loss sensitivity",
+    "normalized_construct": null,
+    "measured_by": "computational models based on prospect theory",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fitted choices to individual game plays with a prospect theory model using maximum likelihood, where the subjective utility of the gamble and certain options were determined by a separate power function for the gain and loss values (loss sensitivity: αloss, and gain sensitivity: αgain) and a multiplier for any loss values (loss aversion: λ)."
+  },
+  {
+    "construct": "gain sensitivity",
+    "normalized_construct": null,
+    "measured_by": "computational models based on prospect theory",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fitted choices to individual game plays with a prospect theory model using maximum likelihood, where the subjective utility of the gamble and certain options were determined by a separate power function for the gain and loss values (loss sensitivity: αloss, and gain sensitivity: αgain) and a multiplier for any loss values (loss aversion: λ)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "computational models based on prospect theory",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fitted choices to individual game plays with a prospect theory model using maximum likelihood, where the subjective utility of the gamble and certain options were determined by a separate power function for the gain and loss values (loss sensitivity: αloss, and gain sensitivity: αgain) and a multiplier for any loss values (loss aversion: λ)."
+  },
+  {
+    "construct": "choice stochasticity",
+    "normalized_construct": null,
+    "measured_by": "computational models based on prospect theory",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choice probabilities were then determined by a softmax rule which converts the difference in subjective utilities to the probability of gambling. The softmax includes an inverse temperature parameter (µ) which quantifies choice stochasticity."
+  },
+  {
+    "construct": "loss sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Dual Alpha Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Using the Dual Alpha Model (also preferred by model comparison when using the full sample, Table 3) we examined each parameter in relation to the time of day the game was played. As expected, time of day was correlated with αloss (r = -0.039, p < 0.0001, BF10 = 3.12 × 10 +6 , Figure 4A)."
+  },
+  {
+    "construct": "gain sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Dual Alpha Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As expected, gain sensitivity, αgain (1.02 ± 0.31, mean ± SD), was not associated with time of day (r = -0.011, p = 0.59, BF01= 34.94)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Dual Alpha Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also observed a modest increase in loss aversion log(λ) (r = 0.013, p = 0.036 Figure 4B)."
+  },
+  {
+    "construct": "choice stochasticity",
+    "normalized_construct": null,
+    "measured_by": "Dual Alpha Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "αgain (1.02 ± 0.30, mean ± SD) was not associated with time of day (r = -0.0042, p = 0.50, BF01= 103.49) nor was choice stochasticity μ (0.74 ± 2.76; r = -0.0071, p = 0.24, BF01= 66.84)."
+  },
+  {
+    "construct": "loss sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Single Alpha Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report the effects of time of day on the parameters in the Single Alpha Model in the Supplementary Results (S3)."
+  },
+  {
+    "construct": "gain sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Single Alpha Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report the effects of time of day on the parameters in the Single Alpha Model in the Supplementary Results (S3)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Single Alpha Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report the effects of time of day on the parameters in the Single Alpha Model in the Supplementary Results (S3)."
+  },
+  {
+    "construct": "choice stochasticity",
+    "normalized_construct": null,
+    "measured_by": "Single Alpha Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We report the effects of time of day on the parameters in the Single Alpha Model in the Supplementary Results (S3)."
+  },
+  {
+    "construct": "loss aversion",
+    "normalized_construct": null,
+    "measured_by": "Split Lambda Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to test whether the time of day effect could be attributed to changes in loss aversion, we simultaneously fit the two plays (60 trials) from the within-subjects group using the winning Dual Alpha Model first allowing for only λ to vary separately for each fit (Split Lambda Model) and secondly allowing for only αloss to vary separately for each fit (Split Alpha Loss Model)."
+  },
+  {
+    "construct": "loss sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Split Alpha Loss Model",
+    "population": "26,720 participants from the UK and USA aged 18-69",
+    "setting": "smartphone platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In order to test whether the time of day effect could be attributed to changes in loss aversion, we simultaneously fit the two plays (60 trials) from the within-subjects group using the winning Dual Alpha Model first allowing for only λ to vary separately for each fit (Split Lambda Model) and secondly allowing for only αloss to vary separately for each fit (Split Alpha Loss Model)."
+  }
+]

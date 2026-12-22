@@ -1,0 +1,15 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "response biases",
+      "measured_by": "full 3 diffusion model",
+      "population": "undergraduate students",
+      "setting": "online",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "decision confidence",
+    "normalized_construct": null,
+    "measured_by": "6point likert scale",
+    "population": "young adults",
+    "setting": "computer-based recognition memory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "participants reported success of memory retrieval (i.e., \"I was shown this object during the encoding task\") or failure (i.e., \"I was not shown this object during the encoding task\") along with their decision confidence using 6point likert scale (\"Definitely old,\" \"Probably old,\" \"Maybe old,\" \"Maybe new,\" \"Probably new,\" \"Definitely new\")."
+  },
+  {
+    "construct": "recollection",
+    "normalized_construct": null,
+    "measured_by": "Late posterior positivity (LPP)",
+    "population": "young adults",
+    "setting": "EEG recording during recognition memory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "we show that the LPP is not a pure measure of recollection."
+  },
+  {
+    "construct": "evidence accumulation",
+    "normalized_construct": null,
+    "measured_by": "Late posterior positivity (LPP)",
+    "population": "young adults",
+    "setting": "EEG recording during recognition memory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "we show that the LPP is not a pure measure of recollection. Instead, it primarily tracks the evidence accumulation process for recognition decisions regardless of the presence of the episodic memory signal, striking a close parallel with the neural correlate of evidence accumulator for perceptual decision making."
+  }
+]

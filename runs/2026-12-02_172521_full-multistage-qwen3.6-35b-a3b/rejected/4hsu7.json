@@ -1,0 +1,41 @@
+[
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "first impressions of trustworthiness",
+      "measured_by": "Social Iowa Gambling Task (S-IGT)",
+      "population": "younger and older adults",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "first impressions of trustworthiness",
+      "measured_by": "Congruent Social Iowa Gambling Task (CS-IGT)",
+      "population": "younger and older adults",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null
+    }
+  },
+  {
+    "reason": "no_evidence",
+    "stage": "evidence",
+    "attempt": 1,
+    "record": {
+      "construct": "first impressions of trustworthiness",
+      "measured_by": "Incongruent Social Iowa Gambling Task (IS-IGT)",
+      "population": "younger and older adults",
+      "setting": "laboratory task",
+      "statistic": null,
+      "reliability": null
+    }
+  }
+]

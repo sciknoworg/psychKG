@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Desire to consume liquids",
+    "normalized_construct": null,
+    "measured_by": "Desire ratings",
+    "population": "68 participants (M age = 20.9)",
+    "setting": null,
+    "statistic": "F(2.46, 162.33) = 49.52, p < .001, η²p = .429",
+    "reliability": null,
+    "justification": "Desire ratings. Participants reported how much they would like to consume each liquid (chocolate milk, orange juice, water, peppermint tea) at the current moment on a scale from 0 (not at all) to 100 (very much)."
+  },
+  {
+    "construct": "Hunger",
+    "normalized_construct": null,
+    "measured_by": "Hunger ratings",
+    "population": "68 participants (M age = 20.9)",
+    "setting": null,
+    "statistic": "F(1.73, 114.09) = 25.21, p < .001, η²p = .276",
+    "reliability": null,
+    "justification": "Hunger ratings. Participants reported their hunger on a scale from 0 (not hungry at all) to 100 (very hungry)."
+  },
+  {
+    "construct": "Stressfulness",
+    "normalized_construct": null,
+    "measured_by": "Subjective ratings",
+    "population": "68 participants (M age = 20.9)",
+    "setting": null,
+    "statistic": "t(66) = -5.16, p < .001",
+    "reliability": null,
+    "justification": "Subjective ratings. Subjective ratings of stressfulness, painfulness, and unpleasantness were collected after the stress induction phase. Participants indicated on a scale from 0 (\"not at all\") to 100 (\"very much\") how stressful, painful, and unpleasant they experienced the previous situation."
+  },
+  {
+    "construct": "Cortisol levels",
+    "normalized_construct": null,
+    "measured_by": "Salivary cortisol",
+    "population": "68 participants (M age = 20.9)",
+    "setting": null,
+    "statistic": "F(2.14, 119.68) = 3.07, p = .047, η²p = .052",
+    "reliability": null,
+    "justification": "Salivary cortisol. Saliva samples were collected as an objective measure of stress, using synthetic Salivettes (Sarstedt®, Etten-Leur, the Netherlands)."
+  },
+  {
+    "construct": "Blood pressure",
+    "normalized_construct": null,
+    "measured_by": "NIBP100D blood pressure unit",
+    "population": "68 participants (M age = 20.9)",
+    "setting": null,
+    "statistic": "F(1.53, 96.65) = 5.56, p = .010, η²p = .081",
+    "reliability": null,
+    "justification": "Blood pressure. To measure blood pressure, we placed an arm cuff on participants' left upper arm and a double-finger sensor on their left index and left middle finger. The cuff and sensor were connected to a NIBP100D blood pressure unit."
+  },
+  {
+    "construct": "Action selection",
+    "normalized_construct": null,
+    "measured_by": "Proportion of high-probability actions",
+    "population": "68 participants (M age = 20.9)",
+    "setting": null,
+    "statistic": "F(1.89, 124.33) = 7.43, p = .001, η²p = .101",
+    "reliability": null,
+    "justification": "For the acquisition phase, the test phase, and the reacquisition phase, the proportion of high-probability actions for each trial type was averaged per block (i.e., across every 15 trials)."
+  },
+  {
+    "construct": "Explicit response-outcome knowledge",
+    "normalized_construct": null,
+    "measured_by": "Multiple-choice questions",
+    "population": "68 participants (M age = 20.9)",
+    "setting": null,
+    "statistic": "t(66) = 0.50, p = .619",
+    "reliability": null,
+    "justification": "assessed with multiple-choice questions. Participants were asked for each liquid in random order which symbol they had to select (out of all six symbols) and where the symbol was positioned (out of the four corners of the screen)."
+  }
+]

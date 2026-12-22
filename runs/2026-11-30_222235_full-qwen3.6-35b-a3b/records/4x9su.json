@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "alcohol stigma",
+    "normalized_construct": null,
+    "measured_by": "four-item measure adapted from Dilevski et al. (2022)",
+    "population": "Australian laypeople",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A four-item measure adapted from Dilevski et al. (2022) assessed alcohol stigma. Responses to each statement (e.g., 'Would you be afraid to talk to someone who consumed alcohol?') were delivered on a 5-point Likert scale (1 = Definitely not, 5 = Definitely)."
+  },
+  {
+    "construct": "personal alcohol consumption",
+    "normalized_construct": null,
+    "measured_by": "Alcohol Use Disorders Identification Test -Consumption (AUDIT-C)",
+    "population": "Australian laypeople",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The three-item Alcohol Use Disorders Identification Test -Consumption (AUDIT-C; Bush et al., 1998) assessed personal alcohol consumption. Higher total scores indicated greater alcohol consumption."
+  },
+  {
+    "construct": "perceived accuracy of judging intoxication",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "Australian laypeople",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participates rated the accuracy of their ability to judge their own intoxication level. Responses were delivered on a 7-point Likert scale (1 = Not accurately at all, 7 = Extremely accurately), where higher scores indicated greater perceived accuracy."
+  },
+  {
+    "construct": "difficulty of judging intoxication",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "Australian laypeople",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Four items asked participants to rate the difficulty of judging another person's degree of intoxication when they are sober and at a low, moderate, and severe level of intoxication. Responses were delivered on a 7-point Likert scale (1 = Not difficult at all, 7 = Extremely difficult), where higher scores indicated greater difficulty."
+  },
+  {
+    "construct": "preferred forms of intoxication evidence",
+    "normalized_construct": null,
+    "measured_by": "twelve-item measure",
+    "population": "Australian laypeople",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A twelve-item measure assessed preferred evidence formats when judging a person's intoxication status and its relevance to a legal case. Responses were delivered on a 7-point Likert scale (1 = Not helpful at all, 7 = Extremely helpful), where higher scores indicated greater usefulness."
+  },
+  {
+    "construct": "thresholds for alcohol-induced memory impairment",
+    "normalized_construct": null,
+    "measured_by": "items adapted from Monds et al. (2021a)",
+    "population": "Australian laypeople",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants indicated when alcohol impairs a person's memory for events in terms of intoxication level (low, moderate, or severe), standard drinks, and BAC. All three items were adapted from Monds et al. (2021a)."
+  },
+  {
+    "construct": "thresholds for impaired capacity for sexual consent",
+    "normalized_construct": null,
+    "measured_by": "items adapted from Monds et al. (2021a)",
+    "population": "Australian laypeople",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "All three items were adapted from Monds et al. (2021a). These items were repeated to determine thresholds for impaired capacity for sexual consent."
+  }
+]

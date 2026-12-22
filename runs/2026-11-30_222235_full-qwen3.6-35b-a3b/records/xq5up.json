@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "inhibitory control",
+    "normalized_construct": null,
+    "measured_by": "Toolbox Flanker Task",
+    "population": "early adolescents",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Inhibitory control will be measured using the Toolbox Flanker Task, a variation of the Eriksen Flanker task (Eriksen & Eriksen, 1974)."
+  },
+  {
+    "construct": "visuospatial processing",
+    "normalized_construct": null,
+    "measured_by": "Little Man Test",
+    "population": "early adolescents",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Visuospatial processing will be measured using the Little Man Test (LMT; Acker, 1987)."
+  },
+  {
+    "construct": "decision making",
+    "normalized_construct": null,
+    "measured_by": "Game of Dice Task",
+    "population": "early adolescents",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Decision making will be measured using the Game of Dice Task (GDT; Brand et al., 2005)."
+  },
+  {
+    "construct": "pubertal status",
+    "normalized_construct": null,
+    "measured_by": "Pubertal Development Scale",
+    "population": "early adolescents",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Pubertal status will be assessed via the Pubertal Development Scale (PDS; Crockett & Petersen, 1987)."
+  }
+]

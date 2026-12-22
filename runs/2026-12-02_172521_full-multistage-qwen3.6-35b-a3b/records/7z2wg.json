@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Attitudes toward the treatment of PCSO",
+    "normalized_construct": null,
+    "measured_by": "Attitudes toward the Treatment of Sex Offenders (ATTSO)",
+    "population": "PCSO-C, general public, and undergraduate students",
+    "setting": "online questionnaire and in-person survey",
+    "statistic": "F(3, 171) = 30.92, p < .0001, ηp 2 = .35, with the most negative attitudes reported by the UG group (M = 2.75, SD = 0.42), followed by the GP (M = 2.53, SD = 0.54), and PCSO-C groups (M = 1.84, SD = 0.26)",
+    "reliability": "Cronbach's alpha = .90",
+    "justification": "The ATTSO (Wnuk, Chapman, & Jeglic 2006) is originally a 35-item measure of attitudes toward the treatment of PCSO, which was later reduced to 15 items found to function well both statistically and theoretically (Cronbach's alpha = .78, n = 170)."
+  },
+  {
+    "construct": "Support for 161 Order Conditions",
+    "normalized_construct": null,
+    "measured_by": "Support for 161 Order Conditions",
+    "population": "PCSO-C, general public, and undergraduate students",
+    "setting": "online questionnaire and in-person survey",
+    "statistic": "F(3, 171) = 18.20, p < .0001, ηp 2 = .24, with participants in both the GP (M = 3.92, SD = 0.65) and UG groups (M = 3.86, SD = 0.67) showing greater support than forensic participants (M = 2.94, SD = 0.78)",
+    "reliability": null,
+    "justification": "We created this measure to assess participants' degree of support for the specific conditions included in s. 161."
+  },
+  {
+    "construct": "Legal decision-making",
+    "normalized_construct": null,
+    "measured_by": "Order Scenarios",
+    "population": "PCSO-C, general public, and undergraduate students",
+    "setting": "online questionnaire and in-person survey",
+    "statistic": "Mean Could Breach scores were not significantly different between groups, F(3, 375) = 0.503, p = .681, ηp 2 = .01, whereas mean Should Breach scores were higher for the UG group (M = 0.28, SD = 0.19) compared to both the GP (M = 0.17, SD = 0.17) and PCSO-C groups (M = 0.11, SD = 0.12), F(3, 375) = 10.70, p < .0001, ηp 2 = .16",
+    "reliability": null,
+    "justification": "We created this measure to identify inconsistencies in the interpretation and enforcement of 161 order conditions. It included 10 short scenarios describing situations that could technically constitute a breach of s. 161, some of which were based on true events (see Appendix B for full scenarios)."
+  }
+]

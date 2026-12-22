@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "anchoring bias",
+    "normalized_construct": null,
+    "measured_by": "diagnosis choice matching first-presented symptoms index",
+    "population": "advanced medical students",
+    "setting": "online survey during classroom lectures",
+    "statistic": null,
+    "reliability": null,
+    "justification": "An index was created to reflect whether the initial diagnosis (at T1b) matched the symptoms presented first in the descriptions for the two cases (thus having a value of 0, 1 or 2)."
+  },
+  {
+    "construct": "confirmation bias",
+    "normalized_construct": null,
+    "measured_by": "number of requests for confirmatory information index",
+    "population": "advanced medical students",
+    "setting": "online survey during classroom lectures",
+    "statistic": null,
+    "reliability": null,
+    "justification": "An index was created to reflect the number of times the participants requested information that could support the diagnosis they had stated to prefer (on T1b and T2)."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "10-point certainty scale",
+    "population": "advanced medical students",
+    "setting": "online survey during classroom lectures",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The response was made by clicking on a 10-point scale on which the extreme ends represented the highest degree of certainty for the case's two diagnoses."
+  }
+]

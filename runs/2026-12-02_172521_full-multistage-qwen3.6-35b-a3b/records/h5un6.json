@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Psychological Distress",
+    "normalized_construct": null,
+    "measured_by": "Kessler Psychological Distress Scale (KPDS)",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .96",
+    "justification": "The Kessler Psychological Distress Scale (KPDS; Kessler et al., 2002) is a 10-item scale that measures the amount of psychological distress in the last 30 days (e.g., \"During the last 30 days, about how often did you feel worthless?\")."
+  },
+  {
+    "construct": "Attitudes towards Seeking Mental Health Care",
+    "normalized_construct": null,
+    "measured_by": "Mental Help Seeking Attitudes Scale (MHSAS)",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .90",
+    "justification": "The Mental Help Seeking Attitudes Scale (MHSAS; Hammer et al., 2018) is a 9-item scale that measures attitudes towards mental health care."
+  },
+  {
+    "construct": "Perceived Mental Health Professional Sexual Minority Affirmativeness",
+    "normalized_construct": null,
+    "measured_by": "Gay Affirmative Practice Scale (GAP)",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "To assess participants' perceived level of mental health professionals' affirmative beliefs toward sexual minorities, we slightly modified a previously adapted version of the Gay Affirmative Practice Scale (GAP; Crisp, 2006) so that participants, instead of therapists, could evaluate their perceived level of mental health professionals' affirmative beliefs toward sexual minorities (Alessi et al., 2019)."
+  },
+  {
+    "construct": "Perceived Mental Health Professional Sexual Minority Prejudice",
+    "normalized_construct": null,
+    "measured_by": "Attitudes Toward Homosexuality (ATH) scale",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "To assess participants' perception of heterosexism in professionals, we slightly modified a previously adapted version of the Attitudes Toward Homosexuality (ATH) scale (Kite & Deaux, 1986) to reflect how participants believe a counselor would answer the items (Spengler & AEgisdóttir, 2015)."
+  },
+  {
+    "construct": "Self-Concealment",
+    "normalized_construct": null,
+    "measured_by": "Self-Concealment Scale (SCS)",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "The Self-Concealment Scale (SCS; Larson & Chastain, 1990) is a 10-item scale that assess participants' concealment of personal information from others."
+  },
+  {
+    "construct": "Social Support",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Scale of Perceived Social Support (MSPSS)",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .92",
+    "justification": "The Multidimensional Scale of Perceived Social Support (MSPSS; Zimet et al., 1988) is a 12-item scale that assesses perceived level of social support."
+  },
+  {
+    "construct": "Perceived Help-Seeking Stigma",
+    "normalized_construct": null,
+    "measured_by": "Stigma Scale for Receiving Psychological Help",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .86",
+    "justification": "The Stigma Scale for Receiving Psychological Help (Komiya et al., 2000) is a 5-item scale that assesses perceptions of public stigma towards engaging in mental health care."
+  },
+  {
+    "construct": "Structural Barriers",
+    "normalized_construct": null,
+    "measured_by": "Perceived Barriers to Mental Health Treatment Scale",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .68",
+    "justification": "The practical barriers subscale (Kung, 2004) of the Perceived Barriers to Mental Health Treatment Scale (Kung, 2004) is a 4-item scale that measures structural barriers associated with seeking out mental health care, which we operationalized as distal social forces that influence help-seeking (e.g., being able to afford, knowing how to access services, having time)."
+  },
+  {
+    "construct": "Help-Seeking Intentions",
+    "normalized_construct": null,
+    "measured_by": "Mental Help-Seeking Intention Scale (MHSIS)",
+    "population": "398 sexual minority individuals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "The Mental Help-Seeking Intention Scale (MHSIS; Hammer & Spiker, 2018) is a 3-item scale that assesses participants' intention to seek counseling."
+  }
+]

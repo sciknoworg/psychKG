@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "confidence in judgment",
+    "normalized_construct": null,
+    "measured_by": "confidence rating (from 50% to 100%)",
+    "population": "97 participants",
+    "setting": null,
+    "statistic": "M = .71",
+    "reliability": null,
+    "justification": "For every statement in all three topic domains, participants indicated (1) their assessment of a statement (i.e., true or false) or picture (i.e., benign or malignant), (2) their confidence in their assessment (from 50% to 100%), and (3) their estimate of the percentage of other respondents believing the statement to be true or the picture to show a benign lesion (from 0% to 100%)."
+  },
+  {
+    "construct": "social projection",
+    "normalized_construct": null,
+    "measured_by": "estimate of the percentage of other respondents (from 0% to 100%)",
+    "population": "97 participants",
+    "setting": null,
+    "statistic": "M = .52",
+    "reliability": null,
+    "justification": "For every statement in all three topic domains, participants indicated (1) their assessment of a statement (i.e., true or false) or picture (i.e., benign or malignant), (2) their confidence in their assessment (from 50% to 100%), and (3) their estimate of the percentage of other respondents believing the statement to be true or the picture to show a benign lesion (from 0% to 100%)."
+  }
+]

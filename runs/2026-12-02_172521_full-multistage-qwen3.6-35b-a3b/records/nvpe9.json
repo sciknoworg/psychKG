@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "subjective preferences",
+    "normalized_construct": null,
+    "measured_by": "click each robot in order of their preference",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "When stating their design preferences in the final phase, participants were asked to click each robot in order of their preference (from highest to lowest)."
+  },
+  {
+    "construct": "agreement with political beliefs",
+    "normalized_construct": null,
+    "measured_by": "slider",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "web browser",
+    "statistic": "F(1, 952) = 28.89, p < 0.001, CL=0.563",
+    "reliability": null,
+    "justification": "Participants were prompted to use the new slider to state the extent to which they agreed with the candidates' newly revealed opinions."
+  },
+  {
+    "construct": "political party affiliation",
+    "normalized_construct": null,
+    "measured_by": "state which party they most affiliated with",
+    "population": "Amazon Mechanical Turk participants",
+    "setting": "web browser",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After confirming the slider position, participants were asked to state which party they most affiliated with (Democrat or Republican), their gender and their age."
+  }
+]

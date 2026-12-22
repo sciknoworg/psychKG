@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "job performance",
+    "normalized_construct": null,
+    "measured_by": "medical image experiment",
+    "population": "nurses and medical doctors",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This study used a task in which participants judged whether a medical image of the inside of a bladder was normal (no disease included in the image) or abnormal (cancer included in the image) called the medical image experiment."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index (NASA-TLX)",
+    "population": "medical doctors who completed 100 tasks",
+    "setting": "questionnaire",
+    "statistic": "mean and standard deviation of NASA-TLX scores were 330.7 (± 97.5), 328.6 (± 90.9), 336.5 (± 90.5), 337.1 (± 109.0), 331.3 (± 87.0), 317.1 (± 76.7), and 319.9 (± 97.2) for each group with a forced decision time of 0.0-6.0 s, respectively",
+    "reliability": null,
+    "justification": "After completing 100 binary judgment tasks, the participants were asked to rate the NASA Task Load Index (NASA-TLX) [raw-TLX (0: the smallest mental workload; 600: the maximum mental workload) (Hart, 2006) in Japanese (Miyake & Kumashiro, 1993)] and their subjective stress in their judgments (0: nonstressful -100: very stressful) using a 101-point Likert scale."
+  },
+  {
+    "construct": "mental workload",
+    "normalized_construct": null,
+    "measured_by": "NASA Task Load Index (NASA-TLX)",
+    "population": "medical doctors who completed 100 tasks",
+    "setting": "questionnaire",
+    "statistic": "mean and standard deviation of NASA-TLX scores were 330.7 (± 97.5), 328.6 (± 90.9), 336.5 (± 90.5), 337.1 (± 109.0), 331.3 (± 87.0), 317.1 (± 76.7), and 319.9 (± 97.2) for each group with a forced decision time of 0.0-6.0 s, respectively",
+    "reliability": null,
+    "justification": "After completing 100 binary judgment tasks, the participants were asked to rate the NASA Task Load Index (NASA-TLX) [raw-TLX (0: the smallest mental workload; 600: the maximum mental workload) (Hart, 2006) in Japanese (Miyake & Kumashiro, 1993)] and their subjective stress in their judgments (0: nonstressful -100: very stressful) using a 101-point Likert scale."
+  },
+  {
+    "construct": "subjective stress",
+    "normalized_construct": null,
+    "measured_by": "101-point Likert scale",
+    "population": "medical doctors who completed 100 tasks",
+    "setting": "questionnaire",
+    "statistic": "mean and standard deviation was 62.41 (± 23.62), 57.80 (± 25.08), 59.33 (± 25.61), 61.59 (± 26.45), 60.91 (± 23.50), 64.34 (± 23.03), and 57.35 (± 27.09) for each group with a forced decision time of 0.0-6.0 s, respectively",
+    "reliability": null,
+    "justification": "After completing 100 binary judgment tasks, the participants were asked to rate the NASA Task Load Index (NASA-TLX) [raw-TLX (0: the smallest mental workload; 600: the maximum mental workload) (Hart, 2006) in Japanese (Miyake & Kumashiro, 1993)] and their subjective stress in their judgments (0: nonstressful -100: very stressful) using a 101-point Likert scale."
+  },
+  {
+    "construct": "total decision time",
+    "normalized_construct": null,
+    "measured_by": "medical image experiment",
+    "population": "nurses and medical doctors",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Since the recorded response time reflects factors irrelevant to actual thinking about the judgments (i.e. the time needed for peripheral processes, such as stimulus encoding and response execution (Dutilh & Rieskamp, 2016)), the total decision time (i.e. the time a participant spent thinking about a judgment) was calculated as the recorded response minus the time that was irrelevant to thinking about the judgments, which was called non-decision time."
+  },
+  {
+    "construct": "correct answer rate",
+    "normalized_construct": null,
+    "measured_by": "medical image experiment",
+    "population": "nurses and medical doctors",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, the mean correct answer rate of all judgments was defined as Acc(0)."
+  }
+]

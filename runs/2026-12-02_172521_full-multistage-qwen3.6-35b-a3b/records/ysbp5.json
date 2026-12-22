@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "self-control",
+    "normalized_construct": null,
+    "measured_by": "mouse-tracking",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we develop a new quantitative approach and apply it to a dynamic measurement technique (mouse-tracking) to assess the structure and variability of the in-vivo decision-making processes that lead to successful self-control."
+  },
+  {
+    "construct": "impulsiveness",
+    "normalized_construct": null,
+    "measured_by": "quasi-hyperbolic discounting model",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because of this, this parameter is generally discussed interchangeably as representing impulsiveness and present-bias."
+  },
+  {
+    "construct": "present-bias",
+    "normalized_construct": null,
+    "measured_by": "quasi-hyperbolic discounting model",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Because of this, this parameter is generally discussed interchangeably as representing impulsiveness and present-bias."
+  },
+  {
+    "construct": "exponential discounting",
+    "normalized_construct": null,
+    "measured_by": "quasi-hyperbolic discounting model",
+    "population": "undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, (which varies between 0 and 1) corresponds to an exponential discounting parameter: every subsequent day of delay corresponds to some decrease of the present value of the larger-later option (median value in our dataset = .9987)."
+  }
+]

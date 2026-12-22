@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "scale from 1-4",
+    "population": "60 subjects",
+    "setting": "laboratory task",
+    "statistic": "confidence decreased from 3.50 in the easy to 3.14 in the difficult condition (t(59) = 11.768, p < 0.001)",
+    "reliability": null,
+    "justification": "Subjects reported the perceived digit by pressing a key between 1-8 and subsequently reported their confidence on a scale from 1-4 via another key press (where 1 corresponds to lowest confidence and 4 corresponds to highest confidence)."
+  }
+]

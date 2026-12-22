@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-d'",
+    "population": "55 participants recruited from the online Prolific platform",
+    "setting": "online experiment",
+    "statistic": "t(16) = -2.58, p = .02, Cohen's d = -0.62",
+    "reliability": null,
+    "justification": "First, we calculated the meta-d' following Maniscalco and Lau's (2012) method, which provides a measure of metacognitive sensitivity which is independent of criterion biases."
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence scale",
+    "population": "55 participants recruited from the online Prolific platform",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure type-2 performance, participants used a confidence scale ranging from \"I am not confident at all\" to \"I am completely sure that I was correct\", with 10 possible ratings."
+  }
+]

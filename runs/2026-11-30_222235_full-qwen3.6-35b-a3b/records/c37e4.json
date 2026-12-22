@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risk-taking",
+    "normalized_construct": null,
+    "measured_by": "risk-taking task",
+    "population": "forty healthy male participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "One was a risktaking task with binary choices under positive and negative framing with different probabilities."
+  },
+  {
+    "construct": "endowment effect",
+    "normalized_construct": null,
+    "measured_by": "Endowment effect task",
+    "population": "37 subjects",
+    "setting": null,
+    "statistic": "p < 0.001, Bayes Factor 1.298e+23",
+    "reliability": null,
+    "justification": "When it was indicated that they own an item, participants were asked to indicate the minimum amount of money they were willing to accept (WTA) to give it up. When the item belonged to someone else, participants were asked to indicate the maximum amount of money they were willing to pay (WTP) to acquire it."
+  }
+]

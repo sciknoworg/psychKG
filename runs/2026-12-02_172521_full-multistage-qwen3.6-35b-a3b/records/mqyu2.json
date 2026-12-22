@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "confidence rating scale",
+    "population": "USA residents recruited online through Amazon Mechanical Turk",
+    "setting": "online incentivized decision-making experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After the image had disappeared, participants were asked to give an estimate of the correct number of animals by using a slider, and to rate their confidence in their estimate on a scale from 1 ('Not confident at all') to 10 ('Extremely confident')."
+  },
+  {
+    "construct": "social information use",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "USA residents recruited online through Amazon Mechanical Turk",
+    "setting": "online incentivized decision-making experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measure social information use (s) as the relative adjustment from first to second estimates (see Fig. 1 for formal definition)."
+  },
+  {
+    "construct": "social information use",
+    "normalized_construct": null,
+    "measured_by": "election prediction task",
+    "population": "USA residents recruited online through Amazon Mechanical Turk",
+    "setting": "online incentivized decision-making experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both experiments we measure social information use (s) as the relative adjustment from first to second judgments = ( 2 − 1 ) ( − 1 ) ."
+  },
+  {
+    "construct": "adjustment heuristics",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "USA residents recruited online through Amazon Mechanical Turk",
+    "setting": "online incentivized decision-making experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to measuring adjustments in each round, we considered three heuristics: stay (ignore social information; = 0), compromise (move towards social information, 0 < < 1) and copy (adopt social information, = 1) (19,23)."
+  },
+  {
+    "construct": "adjustment heuristics",
+    "normalized_construct": null,
+    "measured_by": "election prediction task",
+    "population": "USA residents recruited online through Amazon Mechanical Turk",
+    "setting": "online incentivized decision-making experiments",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Figure 3 shows the distribution of heuristics participants used in individual rounds, broken down by experiment and conditions."
+  }
+]

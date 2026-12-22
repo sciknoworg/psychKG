@@ -1,0 +1,132 @@
+[
+  {
+    "construct": "Mindfulness",
+    "normalized_construct": null,
+    "measured_by": "Five-Facets Mindfulness Questionnaire",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Individuals rated the extent to which they experienced these states ranging from 1 = 'Never or very rarely true' to 5 = 'Very often or always true'."
+  },
+  {
+    "construct": "Self-compassion",
+    "normalized_construct": null,
+    "measured_by": "Self-Compassion Scale",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The SCS consists of six self-compassion subscale factors: Self-Kindness (5 items), Self-Judgment (5 items), Common Humanity (4 items), Isolation (4 items), Mindfulness (4 items), and Over-identification (4 items)."
+  },
+  {
+    "construct": "Dispositional positive emotions",
+    "normalized_construct": null,
+    "measured_by": "Dispositional Positive Emotion Scale",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We included the following DPES subscales: Joy (6 items), Contentment (5 items), Love (6 items), Compassion (5 items), and Awe (6 items)."
+  },
+  {
+    "construct": "Repetitive thinking",
+    "normalized_construct": null,
+    "measured_by": "Cambridge-Exeter Repetitive Thought Scale",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The CERTS assesses individuals' dispositional tendency for Brooding (section 1); the temporal course of their brooding thinking (section 2); dispositional tendency for repetitive thinking in general (section 3); difficulties disengaging from repetitive thinking (section 4); and attitudes toward repetitive thinking (section 5)."
+  },
+  {
+    "construct": "Parental abuse",
+    "normalized_construct": null,
+    "measured_by": "Measure of Parental Style",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The MOPS was administered to assess levels of parental abuse experienced as a child."
+  },
+  {
+    "construct": "Self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "General Self-Efficacy Scale",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The GSE is a ten-item scale that assessed individuals' sense of self-efficacy over the past two week period."
+  },
+  {
+    "construct": "Stigmatization due to depression",
+    "normalized_construct": null,
+    "measured_by": "Stigmatization and Normalization questionnaire",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "SN was a bespoke 7-item questionnaire asking individuals to indicate how often they experienced stigmatization due to their depression."
+  },
+  {
+    "construct": "Warning signs of depression",
+    "normalized_construct": null,
+    "measured_by": "Warning Signs questionnaire",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "WS was a bespoke 6-item questionnaire assessing individuals' ability to recognize warning signs of depression."
+  },
+  {
+    "construct": "Relationship satisfaction",
+    "normalized_construct": null,
+    "measured_by": "Relationship Satisfaction questionnaire",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "RS was assessed with a bespoke questionnaire that individuals were asked to complete thinking of the most important relationship in their lives."
+  },
+  {
+    "construct": "Preference for MBCT",
+    "normalized_construct": null,
+    "measured_by": "Preference for Mindfulness-Based Cognitive Therapy item",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Item assessing participants' sentiment about being assigned to MBCT (Question: \"How do you feel about the possibility of being in an MBCT group\"), rated on a Likert scale from 1-5 (1 = not positive at all and 5 = extremely positive)."
+  },
+  {
+    "construct": "Preference for antidepressant medication",
+    "normalized_construct": null,
+    "measured_by": "Preference for antidepressant medication item",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Item assessing participants' sentiment about being assigned to ADM (Question: \"How do you feel about remaining on your ADMs\"), rated on a Likert scale from 1-5 (1 = not positive at all and 5 = extremely positive)."
+  },
+  {
+    "construct": "Preference for treatment type",
+    "normalized_construct": null,
+    "measured_by": "Preference for therapy type item",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Item assessing participants' preferred treatment option (Question: \"Do you have a preference for a group\"), rated on a Likert scale from 1-5 (1 = MBCT, 3 = no pref, and 5 = continue on ADM)."
+  },
+  {
+    "construct": "Depressive relapse",
+    "normalized_construct": null,
+    "measured_by": "Structured Clinical Interview for DSM-IV",
+    "population": "patients with recurrent depression",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Outcome for all models was relapse, which was assessed via retrospectively via the Structured Clinical Interview for DSM-IV (SCID) at five timepoints across the 24 month study period (1 month post acute-intervention, and then 9, 12, 18, and 24 months post-randomization; ."
+  }
+]

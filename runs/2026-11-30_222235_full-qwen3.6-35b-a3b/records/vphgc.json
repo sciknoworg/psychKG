@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risky choice",
+    "normalized_construct": null,
+    "measured_by": "decisions-from-experience task",
+    "population": "adults aged 18-65",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiments 1a and 1b use a decisions-from-experience task (Ludvig et al., 2014) where participants choose between pairs of risky and safe coloured doors, which lead to different reward outcomes."
+  },
+  {
+    "construct": "memory recall",
+    "normalized_construct": null,
+    "measured_by": "free-recall task",
+    "population": "adults aged 18-65",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all experiments, at the end of this task, participants were shown each of the 4 doors one at a time in a randomised order. They were asked to type as many outcomes as they could recall for each door within two minutes."
+  },
+  {
+    "construct": "value estimation",
+    "normalized_construct": null,
+    "measured_by": "estimation task",
+    "population": "adults aged 18-65",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "They were then shown each door again and asked to type what they thought the average value of that door was. They had 30 s to type their answers."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "physiognomic beliefs",
+    "normalized_construct": null,
+    "measured_by": "physiognomic belief scale",
+    "population": "first-year psychology students from a Dutch university",
+    "setting": "self-report survey",
+    "statistic": "M = 41.43, SD = 23.96 for sociability; M = 22.64, SD = 21.50 for morality; M = 21.73, SD = 20.19 for competence, t(337) = 21.10, p < .001, d = 0.82",
+    "reliability": "sociability ω = .90; competence ω = .90; morality ω = .89",
+    "justification": "We measured physiognomic beliefs for sociability, morality, and competence with the physiognomic belief scale (Jaeger et al., 2020)."
+  }
+]

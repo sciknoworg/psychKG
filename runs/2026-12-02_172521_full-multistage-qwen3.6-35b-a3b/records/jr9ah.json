@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "willingness to provide care",
+    "normalized_construct": null,
+    "measured_by": "caregiving index",
+    "population": "Prolific participants",
+    "setting": "online experiment",
+    "statistic": "Caregiving scores for aversive treatments were .72 points higher than for no treatment vignettes.",
+    "reliability": "> .89",
+    "justification": "The caregiving index was the primary outcome variable and consisted of seven questions, each accompanied by a 5-point Likert scale (strongly agree, agree, neither agree nor disagree, disagree, strongly disagree)."
+  },
+  {
+    "construct": "principle of care",
+    "normalized_construct": null,
+    "measured_by": "principle of care",
+    "population": "a separate sample",
+    "setting": "validation work",
+    "statistic": "r = .36",
+    "reliability": null,
+    "justification": "In brief, scores on the caregiving index correlate (r = .36) with principle of care, an index of the position that one is morally obliged to help those in need."
+  },
+  {
+    "construct": "empathic concern",
+    "normalized_construct": null,
+    "measured_by": "empathic concern sub-scale of the interpersonal reactivity index",
+    "population": "a separate sample",
+    "setting": "validation work",
+    "statistic": null,
+    "reliability": null,
+    "justification": "It is also associated with high scores on the empathic concern sub-scale of the interpersonal reactivity index and the lower scores on the distrust of others sub-scale of the Machiavellianism scale."
+  },
+  {
+    "construct": "distrust of others",
+    "normalized_construct": null,
+    "measured_by": "distrust of others sub-scale of the Machiavellianism scale",
+    "population": "a separate sample",
+    "setting": "validation work",
+    "statistic": null,
+    "reliability": null,
+    "justification": "It is also associated with high scores on the empathic concern sub-scale of the interpersonal reactivity index and the lower scores on the distrust of others sub-scale of the Machiavellianism scale."
+  },
+  {
+    "construct": "treatment acceptance",
+    "normalized_construct": null,
+    "measured_by": "treatment acceptance items",
+    "population": "people who reported 3 months or more of pain",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all three studies, treatment acceptance was assessed by asking participants if they would accept a series of treatments in order to access one additional pain-free day during their worst period of their pain."
+  },
+  {
+    "construct": "illness legitimacy",
+    "normalized_construct": null,
+    "measured_by": "legitimacy index",
+    "population": "182 people with chronic pain",
+    "setting": "cross-sectional study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In these between-subjects studies, participants were randomised to complete the legitimacy index or a control chronotype index with the same number of items."
+  },
+  {
+    "construct": "illness stigma",
+    "normalized_construct": null,
+    "measured_by": "Stigma Scale for Chronic Illnesses (SSCI-8)",
+    "population": "182 people with chronic pain",
+    "setting": "cross-sectional study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the correlational study, we included a measure of stigma, the eight-item Stigma Scale for Chronic Illnesses (SSCI-8, Molina et al. (2013)) to assess people's sense that their value as a social partner has declined due to their illness."
+  },
+  {
+    "construct": "chronic pain levels",
+    "normalized_construct": null,
+    "measured_by": "Chronic Pain Grade Scale",
+    "population": "835 participants recruited for Study 3",
+    "setting": "online pre-screening questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess chronic pain levels use used the Chronic Pain Grade Scale, it its original (studies 3a or 3b, B. H. Smith et al. (1997)) or newly revised form (study 3c, Von Korff et al. (2020))."
+  },
+  {
+    "construct": "chronotype",
+    "normalized_construct": null,
+    "measured_by": "control chronotype index",
+    "population": "chronic pain patients",
+    "setting": "experimental study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In these between-subjects studies, participants were randomised to complete the legitimacy index or a control chronotype index with the same number of items."
+  }
+]

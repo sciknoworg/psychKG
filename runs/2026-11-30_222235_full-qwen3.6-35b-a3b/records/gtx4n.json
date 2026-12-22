@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "anticipated food scarcity",
+    "normalized_construct": null,
+    "measured_by": "Anticipated Food Scarcity Scale (AFSS)",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .96",
+    "justification": "We have developed and psychometrically validated the 8-item Anticipated Food Scarcity Scale (AFSS) in eight studies (N = 1333)."
+  },
+  {
+    "construct": "food insecurity",
+    "normalized_construct": null,
+    "measured_by": "Food Insecurity Experience Scale (FIES)",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "Kendall's τ = .12, p = .017",
+    "reliability": null,
+    "justification": "To assess the discriminant validity of the AFSS, we used the Food Insecurity Experience Scale developed by the Food and Agriculture Organization of the United Nations (FAO, 2014)."
+  },
+  {
+    "construct": "life-history strategy",
+    "normalized_construct": null,
+    "measured_by": "Mini-K",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "r = -0.01, p = .867",
+    "reliability": null,
+    "justification": "The life-history strategy was measured with the Mini-K, which is a short, 20-item version of the Arizona Life History Battery (Figueredo et al., 2006)."
+  },
+  {
+    "construct": "emotionality",
+    "normalized_construct": null,
+    "measured_by": "HEXACO-60 Personality Inventory",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "r = .19, p = .005",
+    "reliability": null,
+    "justification": "HEXACO-60 Personality Inventory. We measured one personality dimension from the HEXACO-60 short personality inventory (Ashton & Lee, 2009)."
+  },
+  {
+    "construct": "sense of power",
+    "normalized_construct": null,
+    "measured_by": "Generalized Sense of Power Scale",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "r = -0.16, p = .018",
+    "reliability": null,
+    "justification": "Generalized Sense of Power Scale. The 8-item Generalized Sense of Power Scale (Anderson & Galinsky, 2006) was used to test the prediction that people who believe that they can wield power over others perceive future food resources as more secure as such people may see more ways of obtaining food and other resources than those who have a lower sense of power."
+  },
+  {
+    "construct": "locus of control",
+    "normalized_construct": null,
+    "measured_by": "Locus of Control Scale",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "r = .21, p = .002",
+    "reliability": null,
+    "justification": "Locus of Control Scale. The 29-item Locus of Control Scale (Rotter, 1966) measures the external versus internal locus of control among participants."
+  },
+  {
+    "construct": "positive affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "r = .04, p = .634",
+    "reliability": null,
+    "justification": "Positive and Negative Affect Schedule (PANAS). Positive and negative affect was captured on a 20-item (10 for positive and 10 for negative affect) Positive and Negative Affect Schedule (PANAS) (Watson et al., 1988), with responses ranging from 1 = very slightly or not at all to 5 = extremely."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Schedule (PANAS)",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "r = .21, p = .012",
+    "reliability": null,
+    "justification": "Positive and Negative Affect Schedule (PANAS). Positive and negative affect was captured on a 20-item (10 for positive and 10 for negative affect) Positive and Negative Affect Schedule (PANAS) (Watson et al., 1988), with responses ranging from 1 = very slightly or not at all to 5 = extremely."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory (STAI)",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "r = .23, p = .007",
+    "reliability": null,
+    "justification": "Short form of the State-Trait Anxiety Inventory (STAI). We measures anxiety using a six-item short-form of the Spielberger State-Trait Anxiety Inventory (Marteau & Bekker, 1992), with responses ranging from 1 = Not at all to 4 = Very much."
+  },
+  {
+    "construct": "food preference",
+    "normalized_construct": null,
+    "measured_by": "Food preference index",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "b = .031, SE = .010, t = 3.04, p = .003",
+    "reliability": "α = .88",
+    "justification": "We created the food preference index (α = .88) by averaging responses to 30 questions about a desire to consume each food."
+  },
+  {
+    "construct": "calorie estimates",
+    "normalized_construct": null,
+    "measured_by": "Calorie estimates index",
+    "population": "native English speakers recruited via Prolific",
+    "setting": "online survey",
+    "statistic": "b = 7.920, SE = 3.617, t = 2.19, p = .029",
+    "reliability": "α = .94",
+    "justification": "Likewise, we created an index of calorie estimates (α = .94) by averaging 30 foods' caloric content judgments."
+  }
+]

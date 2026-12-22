@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "motivation for change",
+    "normalized_construct": null,
+    "measured_by": "University of Rhode Island Change Assessment (URICA)",
+    "population": "women experiencing domestic violence",
+    "setting": null,
+    "statistic": "d = .92, 95% CI [-.001, 1.84], p = .029",
+    "reliability": null,
+    "justification": "Findings from Rasmussen and colleagues (2008) pilot study revealed that, compared to controls, intervention women were significantly more motivated for change (i.e. leave their partner) at posttest (d = .92, 95% CI [-.001, 1.84], p = .029), as measured through the University of Rhode Island Change Assessment (URICA)."
+  },
+  {
+    "construct": "readiness for change",
+    "normalized_construct": null,
+    "measured_by": "stage-of-readiness-to-change",
+    "population": "abused women",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Saftlas and colleagues (2014) randomised control trial also investigated the effectiveness of MI on 306 abused women for 6-months across a number of domains: readiness for change (measured using the \"stage-of-readiness-to-change\" derived from the transtheoretical model), depressive symptoms (assessed via the CESD-10, short version) and self-efficacy (via the Domestic Violence Coping and Self-Efficacy Scale). In terms of readiness to change, from pretest, intervention women were less likely to be in the precontemplation stage, and more likely to be in the action or maintenance stage at 6-months, however this difference was not significant compared to controls."
+  },
+  {
+    "construct": "decisional conflict",
+    "normalized_construct": null,
+    "measured_by": "Decisional Conflict Scale (DCS)",
+    "population": "women contemplating dissolution within DV populations",
+    "setting": null,
+    "statistic": "d = .53, 95% CI [.108, .948], p = .01",
+    "reliability": null,
+    "justification": "Glass and Colleagues (2010) pilot study assessed 90 women using the low literacy version of the Decisional Conflict Scale (DCS) at pretest and posttest compared to controls. Findings indicate that intervention women experienced less total decisional conflict(d = .53, 95% CI [.108, .948], p = .01) at posttest compared to pre-test."
+  },
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Center of Epidemiologic Studies Depression Scale-Revised (CESD-R)",
+    "population": "women in DV populations",
+    "setting": null,
+    "statistic": "d = .004, 95% CI [-.147, .155], p =.40",
+    "reliability": null,
+    "justification": "Glass and Colleagues (2017) also investigated participants' depressive symptoms (measured using the Center of Epidemiologic Studies Depression Scale-Revised; CESD-R), Post-Traumatic Stress (PTSD; via the Post-traumatic Checklist-civilian version; PCL-C) and whether they left their partner. Results found no meaningful group differences in depressive symptoms (d = .004, 95% CI [-.147, .155], p =.40) or PTSD symptoms (d = -.04, 95% CI [-0.186, .116], p =.75) at 12-months follow-up."
+  },
+  {
+    "construct": "Post-Traumatic Stress (PTSD) symptoms",
+    "normalized_construct": null,
+    "measured_by": "Post-traumatic Checklist -Civilian version (PCL-C)",
+    "population": "women in DV populations",
+    "setting": null,
+    "statistic": "d = -.04, 95% CI [-0.186, .116], p =.75",
+    "reliability": null,
+    "justification": "Glass and Colleagues (2017) also investigated participants' depressive symptoms (measured using the Center of Epidemiologic Studies Depression Scale-Revised; CESD-R), Post-Traumatic Stress (PTSD; via the Post-traumatic Checklist-civilian version; PCL-C) and whether they left their partner. Results found no meaningful group differences in depressive symptoms (d = .004, 95% CI [-.147, .155], p =.40) or PTSD symptoms (d = -.04, 95% CI [-0.186, .116], p =.75) at 12-months follow-up."
+  }
+]

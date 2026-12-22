@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "decision sensitivity",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT) parameter decision sensitivity (d')",
+    "population": "319 subjects",
+    "setting": "computer-based perceptual discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We computed the signal detec_on theory (SDT) parameter decision sensi_vity (d') (Green & Swets, 1966;Macmillan & Creelman, 2004):"
+  },
+  {
+    "construct": "decision criterion",
+    "normalized_construct": null,
+    "measured_by": "signal detection theory (SDT) parameter decision criterion (c)",
+    "population": "319 subjects",
+    "setting": "computer-based perceptual discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also computed the SDT parameter decision criterion (c) to quan_fy the bias in repor_ng one choice alterna_ve over the other:"
+  },
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "binary confidence scale",
+    "population": "319 subjects",
+    "setting": "computer-based perceptual discrimination task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Immediately ager, they reported their confidence level on a binary scale: low confidence (i.e., 50-75% probability of being correct) or high confidence (75-100% probability of being correct)."
+  },
+  {
+    "construct": "criterion shift",
+    "normalized_construct": null,
+    "measured_by": "difference in decision criteria values",
+    "population": "319 subjects",
+    "setting": "computer-based perceptual discrimination task",
+    "statistic": null,
+    "reliability": "split-half reliability (r-value between .503 and .765)",
+    "justification": "In the four cue condi_ons, we computed criterion shig as the difference in the values of the decision criteria for trials with biased cues favoring the right vs. leg op_ons."
+  },
+  {
+    "construct": "computational noise",
+    "normalized_construct": null,
+    "measured_by": "degree of d' drop calculation",
+    "population": "319 subjects",
+    "setting": "computer-based perceptual discrimination task",
+    "statistic": null,
+    "reliability": "split-half reliability (r-value between .066 and .471)",
+    "justification": "We calculated the degree of d' drop as:"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "animal detection task",
+    "population": "participants aged 18-28",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this study, participants performed an animal detection task on low, medium or high complexity scenes as determined by two biologically plausible natural scene statistics, contrast energy (CE) or spatial coherence (SC)."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "animal/non-animal categorization task",
+    "population": "participants aged 18-28",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants performed an animal/non-animal categorization task 19 ( Figure 2B)."
+  },
+  {
+    "construct": "perceptual decision-making",
+    "normalized_construct": null,
+    "measured_by": "Hierarchical Drift Diffusion Model (HDDM)",
+    "population": "participants aged 18-28",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We fitted a hierarchical version of the DDM (HDDM21 ) using the RT distributions of correct and incorrect responses."
+  }
+]

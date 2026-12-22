@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "proportion of risky choices",
+    "normalized_construct": null,
+    "measured_by": "choice problems",
+    "population": "paid participant pool at the University of Warwick",
+    "setting": "computer-based laboratory task",
+    "statistic": "46.6±3.0% vs. 40.3±3.1% respectively; z = 1.77, d = .23, p = .076, BF = 0.439",
+    "reliability": null,
+    "justification": "The proportion of risky choices was defined as the ratio of the number of times the risky option was chosen in the final decision and calculated across all (non-trick) choice problems in each condition (see Table 1)."
+  },
+  {
+    "construct": "underweighting of rare events",
+    "normalized_construct": null,
+    "measured_by": "choice problems",
+    "population": "paid participant pool at the University of Warwick",
+    "setting": "computer-based laboratory task",
+    "statistic": "54.0±3.1% vs. 59.7±3.0%; W(n=80) = 926, d = 0.23, p = .076, BF = 0.439",
+    "reliability": null,
+    "justification": "In Exp 1, the degree of underweighting was defined as the sum of safe choices made in Problems 1-2 (where the rare event was a large win) and risky choices made in Problems 3-4 (where the rare event was a zero outcome) divided by four, the overall number of choice problems."
+  }
+]

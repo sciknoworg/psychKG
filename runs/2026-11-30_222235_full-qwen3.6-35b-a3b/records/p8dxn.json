@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "gap acceptance decisions",
+    "normalized_construct": null,
+    "measured_by": "virtual driving task",
+    "population": "16 participants",
+    "setting": "first-person-view fixed-base driving simulator",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured how the participants' decisions and response times varied with distance and time-to-arrival of the oncoming vehicle."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "virtual driving task",
+    "population": "16 participants",
+    "setting": "first-person-view fixed-base driving simulator",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Response time was defined as the time between the appearance of the oncoming vehicle and the time when the participant first pressed the gas pedal after the oncoming vehicle appeared"
+  }
+]

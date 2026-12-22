@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "eating disorder symptom severity",
+    "normalized_construct": null,
+    "measured_by": "Eating Disorder Examination Questionnaire 6.0 (EDE-Q)",
+    "population": "participants in two clinical trials on eating disorders",
+    "setting": "self-report instrument",
+    "statistic": null,
+    "reliability": " = 0.84",
+    "justification": "The Eating Disorder Examination Questionnaire 6.0 (EDE-Q; Fairburn & Beglin, 2008) is a 28-item self-report instrument that asks participants to rate eating disorder symptoms over the past 28 days on a 0 (no days, not at all) to 6 (every day, markedly) scale. The global score from the EDE-Q was used to measure eating disorder symptom severity."
+  },
+  {
+    "construct": "clinical impairment",
+    "normalized_construct": null,
+    "measured_by": "Clinical Impairment Assessment (CIA)",
+    "population": "participants in two clinical trials on eating disorders",
+    "setting": "questionnaire",
+    "statistic": null,
+    "reliability": " = 0.90",
+    "justification": "The Clinical Impairment Assessment (CIA; Bohn et al., 2008) is a 16-item questionnaire that assesses impairment due to one's eating disorder across life domains (e.g., personal impairment, social impairment, cognitive impairment). Items are rated on a 0 (not at all) to 3 (a lot) scale. A global score of impairment is obtained by summing items, with higher scores indicating greater impairment resulting from one's eating disorder."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "reliance on a similarity-over rule-based process",
+    "normalized_construct": null,
+    "measured_by": "cognitive modeling",
+    "population": "48 students from the University of Zurich",
+    "setting": "laboratory eye tracking experiment",
+    "statistic": "M = .40, SD = .32",
+    "reliability": null,
+    "justification": "Eye tracking measured participants' gazes to the now empty exemplar locations (a phenomenon called looking-at-nothing); cognitive modeling of the test phase judgments quantified participants' reliance on a similarity-over a rule-based process."
+  },
+  {
+    "construct": "looking-at-nothing",
+    "normalized_construct": null,
+    "measured_by": "eye tracking",
+    "population": "48 students from the University of Zurich",
+    "setting": "laboratory eye tracking experiment",
+    "statistic": "M = 38% of the trials (SD = 32 percentage points)",
+    "reliability": null,
+    "justification": "Eye tracking measured participants' gazes to the now empty exemplar locations (a phenomenon called looking-at-nothing); cognitive modeling of the test phase judgments quantified participants' reliance on a similarity-over a rule-based process."
+  }
+]

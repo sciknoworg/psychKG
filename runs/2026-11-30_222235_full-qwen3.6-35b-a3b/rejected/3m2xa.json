@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 82.2
+    },
+    "record": {
+      "construct": "modes of production of episodic future thoughts",
+      "normalized_construct": null,
+      "measured_by": "word cueing paradigm",
+      "population": "93 participants residing in Belgium",
+      "setting": "online via Gorilla experiment builder",
+      "statistic": "b = -0.625, SE = 0.2798, Z = -2.232, p = .026",
+      "reliability": null,
+      "justification": "Experiment 2 used a word cueing paradigm to further examine to what extent the two main modes of production of episodic future thoughts-direct and generative-are impacted by uncertainty."
+    }
+  }
+]

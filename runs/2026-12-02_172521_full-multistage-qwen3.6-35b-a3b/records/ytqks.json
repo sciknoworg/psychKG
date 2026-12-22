@@ -1,0 +1,112 @@
+[
+  {
+    "construct": "Negative Emotions",
+    "normalized_construct": null,
+    "measured_by": "NIH Toolbox instruments",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": "Cronbach's alpha of α = .90",
+    "justification": "NIH Toolbox instruments were used to collect the Emotion-Battery 46 , and survey scores were calculated with the NIH Toolbox manual (www.nihtoolbox.org)."
+  },
+  {
+    "construct": "Fulfillment & Support",
+    "normalized_construct": null,
+    "measured_by": "NIH Toolbox instruments",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": "Cronbach's alpha of α = .86",
+    "justification": "NIH Toolbox instruments were used to collect the Emotion-Battery 46 , and survey scores were calculated with the NIH Toolbox manual (www.nihtoolbox.org)."
+  },
+  {
+    "construct": "Creative Capacity",
+    "normalized_construct": null,
+    "measured_by": "Alternative Uses Task",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": "intraclass coefficient of .7 for originality and .94 for fluency",
+    "justification": "'Creative Capacity' includes three subscales relating to creativity and openness to ideas: the alternative uses fluency score, the alternative uses originality score, and NEO openness (Figure 1D)."
+  },
+  {
+    "construct": "Creative Capacity",
+    "normalized_construct": null,
+    "measured_by": "NEO Five-Factor Inventory",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The NEO Five-Factor Inventory scores were summed in each domain 44 and converted into t-scores using the provided t-tables."
+  },
+  {
+    "construct": "Collaborative Personality",
+    "normalized_construct": null,
+    "measured_by": "NEO Five-Factor Inventory",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": "Cronbach's alpha value of α = .75",
+    "justification": "'Collaborative Personality' comprises three subscales from the NEO personality test: agreeableness, conscientiousness, and extraversion (Figure 1E)."
+  },
+  {
+    "construct": "Decision-Making Avoidance & Hypervigilance",
+    "normalized_construct": null,
+    "measured_by": "Melbourne Decision-Making Questionnaire",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": "Cronbach's alpha of α = .78",
+    "justification": "'Decision-Making Avoidance & Hypervigilance' comprises three subscales from the Melbourne Decision Making Quotient."
+  },
+  {
+    "construct": "Self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "General Self-Efficacy",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "General Self-Efficacy scores were summed to derive a total 43 ."
+  },
+  {
+    "construct": "Empathy",
+    "normalized_construct": null,
+    "measured_by": "Toronto Empathy Questionnaire",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Toronto Empathy answers were summed to derive totals according to the Toronto Empathy Questionnaire protocol 41 ."
+  },
+  {
+    "construct": "Entrepreneurial experience",
+    "normalized_construct": null,
+    "measured_by": "Entrepreneur Manager Quotient",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The groups were defined based on the participant's responses to the Entrepreneur Manager Quotient, which established their experience in both entrepreneurship and management 48 ."
+  },
+  {
+    "construct": "Managerial experience",
+    "normalized_construct": null,
+    "measured_by": "Entrepreneur Manager Quotient",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This questionnaire asks participants about their entrepreneurial experience, managerial experience, motivations, feelings of success, and position within their company."
+  },
+  {
+    "construct": "Career success",
+    "normalized_construct": null,
+    "measured_by": "Entrepreneur Manager Quotient",
+    "population": "managers and entrepreneurs (N=100, ages 20-50)",
+    "setting": "online assessment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This questionnaire asks participants about their entrepreneurial experience, managerial experience, motivations, feelings of success, and position within their company."
+  }
+]

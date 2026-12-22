@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "attractiveness",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the rating phase, participants saw 60 lotteries and rated each of them on a 7-point Likert scale by clicking on one of seven radio buttons distributed horizontally across the browser window (see Figure 2 left)."
+  },
+  {
+    "construct": "subjective utility difference",
+    "normalized_construct": null,
+    "measured_by": "rating task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Differences in ratings were used as a measure of the subjective utility difference between two choice options."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We standardized RTs by dividing them by the participant's mean RT across all trials to account for individual heterogeneity in average RTs."
+  },
+  {
+    "construct": "error rate",
+    "normalized_construct": null,
+    "measured_by": "choice task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Figure 3 presents the error rates, defined as the rate of choices for the option with the lower rating, for five bins of mean-standardized RTs separately for the known and unknown difficulty condition and the rating differences."
+  }
+]

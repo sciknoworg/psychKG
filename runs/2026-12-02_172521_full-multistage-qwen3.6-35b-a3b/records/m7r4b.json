@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "salivary cortisol",
+    "normalized_construct": null,
+    "measured_by": "salivary cortisol samples",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected data on several stress measures, namely five salivary cortisol samples (HPA axis response), five samples of the Positive Affect Negative Affect Schedule (PANAS; subjective response) (Watson, Anna, & Tellegen, 1988), and SCL sampled at 64 Hz (SAM response)."
+  },
+  {
+    "construct": "negative affect",
+    "normalized_construct": null,
+    "measured_by": "Positive Affect Negative Affect Schedule (PANAS)",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected data on several stress measures, namely five salivary cortisol samples (HPA axis response), five samples of the Positive Affect Negative Affect Schedule (PANAS; subjective response) (Watson, Anna, & Tellegen, 1988), and SCL sampled at 64 Hz (SAM response)."
+  },
+  {
+    "construct": "skin conductance level",
+    "normalized_construct": null,
+    "measured_by": "skin conductance level (SCL)",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We collected data on several stress measures, namely five salivary cortisol samples (HPA axis response), five samples of the Positive Affect Negative Affect Schedule (PANAS; subjective response) (Watson, Anna, & Tellegen, 1988), and SCL sampled at 64 Hz (SAM response)."
+  },
+  {
+    "construct": "perceived stress",
+    "normalized_construct": null,
+    "measured_by": "self-reported stress measures",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, every 9 trials, the participants rated how they were feeling on a scale of 0 (relaxed) to 5 (stressed), which we denote perceived stress (subjective response)."
+  },
+  {
+    "construct": "decision quality",
+    "normalized_construct": null,
+    "measured_by": "knapsack decision task (KDT)",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the effect of acute stress on decision quality, we estimated a logistic mixed-effects model regressing accuracy onto log cort ∆, IC, a log cort ∆ × IC interaction, satisfiability, sex, zscored trial number, and session number (AIC: 3,647.2)."
+  },
+  {
+    "construct": "decision time",
+    "normalized_construct": null,
+    "measured_by": "knapsack decision task (KDT)",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the effect of acute stress on decision time, we estimated a mixed-effects oneinflated beta regression, regressing time on task (measured as a proportion of the maximum available time) onto log cort ∆, IC, a log cort ∆ × IC interaction, satisfiability, sex, session number, and z-scored trial number (AIC: 1,546.9)."
+  },
+  {
+    "construct": "gaze",
+    "normalized_construct": null,
+    "measured_by": "TobiiPro eye tracker",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Eye-tracking data were collected using a TobiiPro eye tracker with a sampling rate of 300 Hz, and Tobii Pro Lab software version 1.116.1."
+  },
+  {
+    "construct": "perceived difficulty",
+    "normalized_construct": null,
+    "measured_by": "perceived difficulty rating",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following each answer, participants rated the trial's difficulty on a discrete scale from (very easy) to 5 (very hard)."
+  },
+  {
+    "construct": "pupil diameter",
+    "normalized_construct": null,
+    "measured_by": "TobiiPro eye tracker",
+    "population": "young adults",
+    "setting": "in-person laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To compute the average pupil diameter for a trial we took the median pupil diameter of the preceding inter-trial-interval to avoid the confounding effects of the task on pupil diameter."
+  }
+]

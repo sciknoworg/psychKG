@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "state feelings of guilt",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale (PANAS)",
+    "population": "undergraduates and online/crowdsourced students",
+    "setting": "post-decision questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Those who remained (n = 83) completed a post-decision questionnaire where they reported feelings of \"guilt\" and \"shame\" using 1 item each randomly presented as part of the 20item Positive and Negative Affect Scale (PANAS; Watson et al., 1988) on on 5-point Likert scales (1 = Very slightly or not at all to 5 = Extremely), as well as other exploratory items reported in the Supplemental Materials."
+  },
+  {
+    "construct": "state feelings of shame",
+    "normalized_construct": null,
+    "measured_by": "Positive and Negative Affect Scale (PANAS)",
+    "population": "undergraduates and online/crowdsourced students",
+    "setting": "post-decision questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Those who remained (n = 83) completed a post-decision questionnaire where they reported feelings of \"guilt\" and \"shame\" using 1 item each randomly presented as part of the 20item Positive and Negative Affect Scale (PANAS; Watson et al., 1988) on on 5-point Likert scales (1 = Very slightly or not at all to 5 = Extremely), as well as other exploratory items reported in the Supplemental Materials."
+  },
+  {
+    "construct": "deservingness of their predicament",
+    "normalized_construct": null,
+    "measured_by": "2-item deservingness scale",
+    "population": "students from a small US liberal arts college",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .89",
+    "justification": "Then, participants rated how deserving they were of their predicament and the fairness of the outcome (α = .89) and completed the General Just World Belief scale (GBJW: α = .79)."
+  },
+  {
+    "construct": "General Just World Beliefs",
+    "normalized_construct": null,
+    "measured_by": "General Just World Belief scale (GBJW)",
+    "population": "students from a small US liberal arts college",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "α = .79",
+    "justification": "Then, participants rated how deserving they were of their predicament and the fairness of the outcome (α = .89) and completed the General Just World Belief scale (GBJW: α = .79)."
+  },
+  {
+    "construct": "state hostility",
+    "normalized_construct": null,
+    "measured_by": "Hostility subscale from the PANAS-X",
+    "population": "U.S., Canadian, and UK student participants",
+    "setting": "immersive role-playing study",
+    "statistic": null,
+    "reliability": "α = .90 [.89, .91]",
+    "justification": "To measure anger, we used the 6-item Hostility subscale from the PANAS-X, which comprises self-report ratings of state emotions of hostility (e.g.\"angry\", \"irritable\") uses a five-point Likert scale (1 = Very slightly or not at all, 5 = Extremely) (α = .90 [.89, .91])."
+  },
+  {
+    "construct": "State Beliefs About Deservingness",
+    "normalized_construct": null,
+    "measured_by": "6-item scale adapted from Feather et al. (2011)",
+    "population": "U.S., Canadian, and UK student participants",
+    "setting": "immersive role-playing study",
+    "statistic": null,
+    "reliability": "α = .93",
+    "justification": "To assess whether participants felt they deserved to be punished, we asked 6 questions adapted from Feather et al. (2011; α = .93) such as \"I deserve to be punished for my actions during the research session\" (1 = strongly disagree, 5 = strongly agree; α = .97 [.97, .98])."
+  },
+  {
+    "construct": "perceived fairness of the plea deal",
+    "normalized_construct": null,
+    "measured_by": "3-item fairness scale",
+    "population": "U.S., Canadian, and UK student participants",
+    "setting": "immersive role-playing study",
+    "statistic": null,
+    "reliability": "α = .84 [.82, .86]",
+    "justification": "We assessed how fair participants thought the plea deal was relative to their alleged misconduct, their actual misconduct, to the consequences of their alleged misconduct, and to the potential consequences of being found guilty by the AIB using a 3-item summed and averaged composite score (1 = not at all fair, 4 = neutral, 7 = very fair; α = .84 [.82, .86])."
+  }
+]

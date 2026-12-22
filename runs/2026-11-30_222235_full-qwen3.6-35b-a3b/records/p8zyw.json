@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "Perceptual sensitivity",
+    "normalized_construct": null,
+    "measured_by": "d'",
+    "population": "Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": "d'Feedback = 1.79, d'No Feedback = 1.80; t(392) = -.16, p = .87, Cohen's d = -.02",
+    "reliability": null,
+    "justification": "We computed the signal detection theoretic (Green & Swets, 1966;Macmillan & Creelman, 2005) parameters stimulus sensitivity (d') and response criterion (c) to determine subjects' performance and degree of response bias on the tasks."
+  },
+  {
+    "construct": "Response criterion",
+    "normalized_construct": null,
+    "measured_by": "c",
+    "population": "Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": "cFeedback = -.03, cNo Feedback = -.02; t(392) = -.50, p = .62, Cohen's d = -.05, BF01 = 8.0",
+    "reliability": null,
+    "justification": "Response bias was assessed by comparing the across-subject variability of the criterion c for each of the two groups using a two-tailed F-test for equality of variances."
+  },
+  {
+    "construct": "Metacognitive sensitivity",
+    "normalized_construct": null,
+    "measured_by": "meta-d'",
+    "population": "Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": "meta-d'Feedback = 1.15, meta-d'No Feedback = 1.20; t(393) =-.57, p = .57, Cohen's d = -.06, BF01 = 7.7",
+    "reliability": null,
+    "justification": "We quantified metacognitive sensitivity using the measure meta-d' developed by Maniscalco & Lau (2012), which is derived based on a signal detection model and is expressed in the same units as the measure d'."
+  },
+  {
+    "construct": "Metacognitive bias",
+    "normalized_construct": null,
+    "measured_by": "d'-confidence correlation",
+    "population": "Mechanical Turk participants",
+    "setting": "online computer task",
+    "statistic": "r = .27; p = .0001",
+    "reliability": null,
+    "justification": "Finally, we computed metacognitive bias as one's tendency to have confidence ratings that are too low or too high relative to one's level of perceptual sensitivity (Fleming & Lau, 2014). This was assessed as the across-subject Pearson's correlation between d' and average confidence for each subject."
+  }
+]

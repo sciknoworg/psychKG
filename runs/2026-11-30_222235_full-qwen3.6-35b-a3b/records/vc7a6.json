@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "visual decision making",
+    "normalized_construct": null,
+    "measured_by": "head-fixed visual decision task",
+    "population": "GCaMP8 transgenic mice",
+    "setting": "head-fixed",
+    "statistic": "accuracy of above 75% after, on average, 14 days of training",
+    "reliability": null,
+    "justification": "Here we show that GCaMP8 transgenic mice, specifically TetO-jGCaMP8s x CaMK2a-tTA mice, learn to perform head-fixed visual decision tasks with a rate and accuracy comparable to wildtype mice."
+  }
+]

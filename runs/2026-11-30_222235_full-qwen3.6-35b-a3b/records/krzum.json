@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "willingness to stay with a host",
+    "normalized_construct": null,
+    "measured_by": "a scale from -3 (I would not consider staying with this person) to 3 (I would really like to stay with this person)",
+    "population": "psychology students at a Dutch university",
+    "setting": null,
+    "statistic": "M = 0.11, SD = 1.72",
+    "reliability": null,
+    "justification": "To measure host preferences, participants were asked to rate their willingness to stay with a given host on a scale from -3 (I would not consider staying with this person) to 3 (I would really like to stay with this person)."
+  },
+  {
+    "construct": "trust in hosts",
+    "normalized_construct": null,
+    "measured_by": "a scale from -3 (I do not trust this person at all) to 3 (I trust this person very much)",
+    "population": "psychology students at a Dutch University",
+    "setting": null,
+    "statistic": "M = 0.14, SD = 1.78",
+    "reliability": null,
+    "justification": "To measure trust in hosts, participants then saw each profile again and they were asked to rate how much they think they can trust the host on a scale from -3 (I do not trust this person at all) to 3 (I trust this person very much)."
+  },
+  {
+    "construct": "perceived trustworthiness, competence, and attractiveness",
+    "normalized_construct": null,
+    "measured_by": "a 9-point scale ranging from 1 (not at all [trait]) to 9 (extremely [trait])",
+    "population": "US workers from Amazon Mechanical Turk",
+    "setting": null,
+    "statistic": "b = 0.0003, SE = 0.005, 95% CI [-0.010, 0.010], t(373.1) = 0.05, p = .96",
+    "reliability": null,
+    "justification": "Participants saw a random subset of 56 profile photos and were asked to rate the person on trustworthiness, competence, or attractiveness on a 9-point scale ranging from 1 (not at all [trait]) to 9 (extremely [trait])."
+  }
+]

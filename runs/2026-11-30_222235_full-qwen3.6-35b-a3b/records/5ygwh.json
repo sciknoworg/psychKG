@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "opportunity cost of time",
+    "normalized_construct": null,
+    "measured_by": "prey selection foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The prey selection foraging paradigm allows for the estimation of optimal, reward maximizing choice patterns on the basis of the opportunity cost of time (Charnov, 1976;Krebs et al., 1977)."
+  },
+  {
+    "construct": "acceptance rates",
+    "normalized_construct": null,
+    "measured_by": "prey selection foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Overall, participants accepted an average of 64% of trials (SD = 17%, range = 35% to 100%)."
+  },
+  {
+    "construct": "choice consistency",
+    "normalized_construct": null,
+    "measured_by": "prey selection foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To evaluate consistency, we visually examined survival curves indicating at what point during the handling time participants quit a trial; large numbers of late quit times would indicate a lack of consistency."
+  },
+  {
+    "construct": "choice stability",
+    "normalized_construct": null,
+    "measured_by": "prey selection foraging task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Stability was defined as the maintenance of similar acceptance rates throughout the experimental session. The scatterplot in Fig. 4C shows the overall proportion accepted by each participant before and after the midpoint of the session."
+  }
+]

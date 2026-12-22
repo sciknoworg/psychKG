@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "gambling severity",
+    "normalized_construct": null,
+    "measured_by": "Gambling Timeline Followback (GTLFB)",
+    "population": "individuals with problem gambling and healthy controls",
+    "setting": "calendar prompts",
+    "statistic": null,
+    "reliability": "test-retest reliability among frequent (r = .75 -.96) and disordered gamblers (r = .73 -.93)",
+    "justification": "The GTLFB assesses the dollar amount wagered and frequency of gambling behavior over the past 60 days using calendar prompts (Weinstock, Whelan, & Meyers, 2004). This measure was used as an indicator of gambling severity and to determine eligibility as part of the inclusion criteria, requiring participants with problem gambling to spend at least $100 on 4 occasions over the previous 60 days. As reported by Weinstock and colleagues (2004), the GTLFB had good test-retest reliability among frequent (r = .75 -.96) and disordered gamblers (r = .73 -.93) as well as validity due to strong correlations between the measure and daily self-monitoring of gambling behavior."
+  },
+  {
+    "construct": "diurnal cortisol profile",
+    "normalized_construct": null,
+    "measured_by": "Salivette collection devices",
+    "population": "individuals with problem gambling and healthy controls",
+    "setting": "saliva collection over two consecutive weekdays outside the laboratory",
+    "statistic": null,
+    "reliability": "Intraassay coefficients of variation were less than 10%.",
+    "justification": "Participants collected saliva samples using Salivette collection devices (Sarstedt, Nümbrecht, Germany) at 10 time points over two consecutive weekdays outside the laboratory to reliably assess the cortisol awakening response and the post-awakening diurnal fall of cortisol (Hellhammer et al., 2007;Smyth, Thorn, Hucklebridge, Evans, & Clow, 2015)."
+  },
+  {
+    "construct": "decision making under risk",
+    "normalized_construct": null,
+    "measured_by": "Columbia Card Task",
+    "population": "individuals with problem gambling and healthy controls",
+    "setting": "dynamic computerized card game in the laboratory",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Columbia Card Task (Figner, Mackinlay, Wilkening, & Weber, 2009) is a dynamic computerized card game that assesses risk taking levels and information use strategies."
+  },
+  {
+    "construct": "decision making under risk",
+    "normalized_construct": null,
+    "measured_by": "Cups Task",
+    "population": "individuals with problem gambling and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Cups Task (Levin & Hart, 2003;Weller, Levin, Shiv, & Bechara, 2007). In the Cups Task, participants made 54 choices between a certain and uncertain option, comprised of gain trials (in which money can be won) and loss trials (in which money can be lost)."
+  },
+  {
+    "construct": "decision strategy",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale",
+    "population": "individuals with problem gambling and healthy controls",
+    "setting": "self-report after task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of each version of the CCT, participants were asked to report what decision strategy they used to make their choices, with their responses to the following items: (a) I mainly focused on the number of loss cards; (b) I mainly focused on the gain amount; and (c) I mainly focused on the loss amount. Participants rated each of these options using a visual analogue scale (scored 0-100)."
+  }
+]

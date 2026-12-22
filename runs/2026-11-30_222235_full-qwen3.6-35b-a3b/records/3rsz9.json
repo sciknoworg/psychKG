@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Alexithymia",
+    "normalized_construct": null,
+    "measured_by": "Toronto Alexithymia Scale (TAS)",
+    "population": "autistic and non-autistic adults",
+    "setting": "online via Qualtrics and Pavlovia",
+    "statistic": "t(30) = -0.10, p = .92, BF01 = 2.96",
+    "reliability": null,
+    "justification": "Participants provided information on age and gender to ensure group matching, in addition to completing the Toronto Alexithymia Scale (TAS; Bagby, Taylor, & Parker, 1994)"
+  },
+  {
+    "construct": "Non-verbal reasoning",
+    "normalized_construct": null,
+    "measured_by": "Matrix Reasoning Item bank (MaRs-IB)",
+    "population": "autistic and non-autistic adults",
+    "setting": "online via Qualtrics and Pavlovia",
+    "statistic": "t(30) = -1.18, p = .25, BF01 = 1.75",
+    "reliability": null,
+    "justification": "and the Matrix Reasoning Item bank (MaRs-IB; Chierchia et al., 2019), a measure of non-verbal reasoning (NVR) lasting 8 minutes."
+  },
+  {
+    "construct": "Risky decision-making",
+    "normalized_construct": null,
+    "measured_by": "Risky decision-making task",
+    "population": "autistic and non-autistic adults",
+    "setting": "online via Qualtrics and Pavlovia",
+    "statistic": "F(1,30) = 0.99, p = .33; BF01 = 2.83",
+    "reliability": null,
+    "justification": "Participants completed group-matching measures followed by the risky decision-making task, both of which were administered online via Qualtrics and Pavlovia respectively."
+  }
+]

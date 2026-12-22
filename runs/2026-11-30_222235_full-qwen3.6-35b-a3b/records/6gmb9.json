@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "temporal discounting",
+    "normalized_construct": null,
+    "measured_by": "temporal discounting task",
+    "population": "undergraduate students",
+    "setting": "virtual reality environment",
+    "statistic": "Mean Temporal K = 0.818, ± 0.315 SE",
+    "reliability": null,
+    "justification": "For the temporal discounting task, subjects were presented with two boxes on the screen with a monetary reward and asked to choose between the two."
+  },
+  {
+    "construct": "spatial discounting",
+    "normalized_construct": null,
+    "measured_by": "spatial discounting task",
+    "population": "undergraduate students",
+    "setting": "virtual reality environment",
+    "statistic": "Mean Spatial K = 0.96 ± 318",
+    "reliability": null,
+    "justification": "For the spatial discounting task, subjects were placed in the VR environment as described above."
+  }
+]

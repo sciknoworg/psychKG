@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "habits",
+    "normalized_construct": null,
+    "measured_by": "Self Report Habit Index",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": "ɑ = 0.91",
+    "justification": "Habits pertaining to car driving were measured on a 7-point Likert scale (1 = not at all, 7 = very much; ɑ = 0.91) with the Self Report Habit Index (Gardner et al., 2012)."
+  },
+  {
+    "construct": "attitudes toward private cars",
+    "normalized_construct": null,
+    "measured_by": "scale from Kroesen et al. (2017)",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": "ɑ = 0.85",
+    "justification": "To measure attitudes, we used the scale from Kroesen et al. (2017)."
+  },
+  {
+    "construct": "perception of the transportation system",
+    "normalized_construct": null,
+    "measured_by": "self-constructed items",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": "ɑ = 0.85",
+    "justification": "The last barrier identified in the pilot study pertained to features of the transportation system containing aspects of satisfaction, safety, efficiency, convenience, and effectiveness. We displayed the following self-constructed items, again measured on a 7-point Likert scale (1 = not at all, 7 = very much) which we aggregated into an index (ɑ = 0."
+  },
+  {
+    "construct": "environmental transport intention",
+    "normalized_construct": null,
+    "measured_by": "single-item question",
+    "population": null,
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "As a result, we proceeded with using the intention \"to make more use of environmental transport in general\" as the sole dependent variable in the further analyses (henceforth as \"environmental transport intention\", ETI)."
+  }
+]

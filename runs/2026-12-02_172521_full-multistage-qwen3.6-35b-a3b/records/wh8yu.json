@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "human planning",
+    "normalized_construct": null,
+    "measured_by": "4-in-a-row task",
+    "population": "1,234,844 unique users",
+    "setting": "mobile platform",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we apply this method to the domain of planning with a heuristic search model for human play in 4-in-a-row, a combinatorial game where participants think multiple steps into the future."
+  },
+  {
+    "construct": "playing strength",
+    "normalized_construct": null,
+    "measured_by": "Elo ratings",
+    "population": "1,234,844 unique users",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We then investigated the negative log-likelihood for the network's predictions as a function of playing strength, computed using Elo ratings 33 , which are a standard metric for relative skill level in zero-sum games such as chess."
+  }
+]

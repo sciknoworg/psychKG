@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "drift rate",
+    "normalized_construct": null,
+    "measured_by": "stop-signal task",
+    "population": "children and adolescents aged 8-14",
+    "setting": "visual SST performed while the participants were in the magnetic resonance imaging (MRI) scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Hierarchical Drift-Diffusion Modelling (HDDM) package in Python (Wiecki et al., 2013) to estimate DDM parameters from choice and RT data from the go trials in the SST (see Supplementary Figure S1)."
+  },
+  {
+    "construct": "decision threshold",
+    "normalized_construct": null,
+    "measured_by": "stop-signal task",
+    "population": "children and adolescents aged 8-14",
+    "setting": "visual SST performed while the participants were in the magnetic resonance imaging (MRI) scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Hierarchical Drift-Diffusion Modelling (HDDM) package in Python (Wiecki et al., 2013) to estimate DDM parameters from choice and RT data from the go trials in the SST (see Supplementary Figure S1)."
+  },
+  {
+    "construct": "non-decision time",
+    "normalized_construct": null,
+    "measured_by": "stop-signal task",
+    "population": "children and adolescents aged 8-14",
+    "setting": "visual SST performed while the participants were in the magnetic resonance imaging (MRI) scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the Hierarchical Drift-Diffusion Modelling (HDDM) package in Python (Wiecki et al., 2013) to estimate DDM parameters from choice and RT data from the go trials in the SST (see Supplementary Figure S1)."
+  },
+  {
+    "construct": "attention problems",
+    "normalized_construct": null,
+    "measured_by": "Child Behavior Checklist (CBCL)",
+    "population": "children and adolescents aged 8-14",
+    "setting": "parent-reported",
+    "statistic": null,
+    "reliability": "Cronbach's alpha of .88 for our baseline data and .86 for the follow-up data",
+    "justification": "Attention problems were measured using the attention problems subscale from the Child Behavior Checklist (CBCL, age 6-18 form (Achenbach & Ruffle, 2000))."
+  }
+]

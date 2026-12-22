@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "face-car perceptual decision task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first public data set arises from a car-face perceptual decision task by Georgie et al. (2018), which we previously analyzed to see how spatial prioritization can affect latent cognitive parameters."
+  },
+  {
+    "construct": "perceptual decision making",
+    "normalized_construct": null,
+    "measured_by": "perceptual decision-making task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The second dataset is related to a perceptual decision-making task with some embedded visual signal-to-noise manipulations (Nunez et al., 2019)."
+  },
+  {
+    "construct": "N200 latencies",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, we introduce a new integrative joint modeling framework for the simultaneous description of single-trial EEG measures and cognitive modeling parameters of decision making. As specific examples, we formalized how single-trial N200 latencies and Centro-Parietal Positivities (CPPs) are predicted by changing single-trial parameters of various drift-diffusion models (DDMs)."
+  },
+  {
+    "construct": "N200 latencies",
+    "normalized_construct": null,
+    "measured_by": "single-trial EEG analysis",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Single-trial ERPs can help the neurocognitive models estimate and restrict cognitive parameters simultaneously because of fluctuations in cognition across experimental trials (Nunez et al., 2017)."
+  },
+  {
+    "construct": "N200 latencies",
+    "normalized_construct": null,
+    "measured_by": "singular value decomposition (SVD)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Then, to capture single-trial N200 latencies, we use singular-value decomposition (SVD) for calculating the weighted map on the window from 125 to 225 msec."
+  },
+  {
+    "construct": "Centro-Parietal Positivities (CPP)",
+    "normalized_construct": null,
+    "measured_by": "EEG",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "O'Connell et al. discovered an ERP signiture called the Centro-parietal positivity (CPP) identifying a build-to-threshold decision variable (O'Connell et al., 2012a)."
+  },
+  {
+    "construct": "CPP slopes",
+    "normalized_construct": null,
+    "measured_by": "single-trial EEG analysis",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this section, we propose an integrative neurocognitive model that predicts CPP slope is related to the rate of accumulation evidence variable on single trials."
+  }
+]

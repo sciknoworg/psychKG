@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "Attitudes",
+    "normalized_construct": null,
+    "measured_by": "Attitudes metric",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The attitudes metric includes component questions about: • The importance to participants that their job has high impact for animals (assessed via a five-point scale from \"Irrelevant for you\" to \"The most important factor for you\"). • Participants' confidence that there are career paths that are viable for them that will enable them to have a high impact for animals (assessed via a five-point Likert-type scale from \"Very low confidence\" to \"Very high confidence\"). • Whether the participants are focusing on the causes that seem likely to have the best opportunities to do good (scored as a 1 or 0). 43 • Whether the participants hold beliefs that seem likely to enable them to focus on the best opportunities within those causes, assessed via seven-point Likert-type scales. 44"
+  },
+  {
+    "construct": "Career plans",
+    "normalized_construct": null,
+    "measured_by": "Career plans metric",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess career plans, we asked whether participants had changed their study plans, internship plans, job plans, or long-term plans. The options provided were \"changed substantially\" (scored as 1), \"changed somewhat\" (scored as 0.5), \"no change\" (scored as 0) or \"I wasn't previously planning to do this and still am not\" (scored as 0)."
+  },
+  {
+    "construct": "Career-related behaviours",
+    "normalized_construct": null,
+    "measured_by": "Career-related behaviours metric",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Given that we did not expect the intended outcome of the intervention -career changes that increase the participants' expected impact for animals -to occur within the six-month follow-up period employed in the study, we ask about career-related behaviours that seem likely to be useful intermediary steps."
+  },
+  {
+    "construct": "Self-assessed expected impact for altruistic causes",
+    "normalized_construct": null,
+    "measured_by": "Self-assessed expected impact for altruistic causes metric",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These questions are not specific to altruistic causes, but are supplemented by a question about whether, all things considered, the participants expect that their impact for altruistic causes has changed (assessed via a five-point Likert-type scale from \"substantially lower impact\" to \"substantially higher impact\")."
+  },
+  {
+    "construct": "Importance of impact for animals",
+    "normalized_construct": null,
+    "measured_by": "five-point scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The importance to participants that their job has high impact for animals (assessed via a five-point scale from \"Irrelevant for you\" to \"The most important factor for you\")."
+  },
+  {
+    "construct": "Confidence that there are viable career paths in effective animal advocacy",
+    "normalized_construct": null,
+    "measured_by": "five-point Likert-type scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants' confidence that there are career paths that are viable for them that will enable them to have a high impact for animals (assessed via a five-point Likert-type scale from \"Very low confidence\" to \"Very high confidence\")."
+  },
+  {
+    "construct": "Inclination towards effective altruism",
+    "normalized_construct": null,
+    "measured_by": "seven-point Likert-type scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questions were about their willingness to use limited time and resources in whichever ways will achieve the most good (scored from 1 to 7, from \"strongly disagree\" to \"strongly agree\") and willingness to think about actions to help others in terms of the numbers of individuals affected (scored from 1 to 7, from \"strongly agree\" to \"strongly disagree\"). These two scores were averaged together to form a measure of inclination towards effective altruism."
+  },
+  {
+    "construct": "Willingness to use limited time and resources in whichever ways will achieve the most good",
+    "normalized_construct": null,
+    "measured_by": "seven-point Likert-type scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questions were about their willingness to use limited time and resources in whichever ways will achieve the most good (scored from 1 to 7, from \"strongly disagree\" to \"strongly agree\") and willingness to think about actions to help others in terms of the numbers of individuals affected (scored from 1 to 7, from \"strongly agree\" to \"strongly disagree\")."
+  },
+  {
+    "construct": "Willingness to think about actions to help others in terms of the numbers of individuals affected",
+    "normalized_construct": null,
+    "measured_by": "seven-point Likert-type scales",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The questions were about their willingness to use limited time and resources in whichever ways will achieve the most good (scored from 1 to 7, from \"strongly disagree\" to \"strongly agree\") and willingness to think about actions to help others in terms of the numbers of individuals affected (scored from 1 to 7, from \"strongly agree\" to \"strongly disagree\")."
+  }
+]

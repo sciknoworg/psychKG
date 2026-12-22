@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "affective states",
+    "normalized_construct": null,
+    "measured_by": "Self-Assessment Manikin",
+    "population": "13 cadets",
+    "setting": "daily self-report survey",
+    "statistic": null,
+    "reliability": "Mood Cronbach's a= .633; Activation Cronbach's a = .891; Control Cronbach's a = .928",
+    "justification": "The Self-assessment Manikin (SAM;[77]) was used to measure affective states."
+  },
+  {
+    "construct": "team workload demands",
+    "normalized_construct": null,
+    "measured_by": "Team Workload Questionnaire",
+    "population": "13 cadets",
+    "setting": "daily self-report survey",
+    "statistic": null,
+    "reliability": "Teamwork Cronbach's a = .847; Task-team Cronbach's a = .624",
+    "justification": "The Team Workload Questionnaire (TWLQ)[80] was used to assess the workload demand in team tasks."
+  }
+]

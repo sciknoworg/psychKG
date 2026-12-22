@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder [GAD-7] scale",
+    "population": "non-clinical sample",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-report questionnaires were standard instruments for assessing the severity of emotional disorder symptoms, including anxiety (the seven-item Generalized Anxiety Disorder [GAD-7] scale; Spitzer et al., 2006), depression (the seven-item depression subscale [7-down] of the 7-up/7-down scale; Youngstrom et al., 2013), hypomania (the seven-item hypomania subscale [7-up] of the 7-up/7-down scale) and anhedonia (the 14-item Snaith-Hamilton Pleasure Scale [SHAPS]; Snaith et al., 1995)."
+  },
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "7-up/7-down scale",
+    "population": "non-clinical sample",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-report questionnaires were standard instruments for assessing the severity of emotional disorder symptoms, including anxiety (the seven-item Generalized Anxiety Disorder [GAD-7] scale; Spitzer et al., 2006), depression (the seven-item depression subscale [7-down] of the 7-up/7-down scale; Youngstrom et al., 2013), hypomania (the seven-item hypomania subscale [7-up] of the 7-up/7-down scale) and anhedonia (the 14-item Snaith-Hamilton Pleasure Scale [SHAPS]; Snaith et al., 1995)."
+  },
+  {
+    "construct": "hypomania",
+    "normalized_construct": null,
+    "measured_by": "7-up/7-down scale",
+    "population": "non-clinical sample",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-report questionnaires were standard instruments for assessing the severity of emotional disorder symptoms, including anxiety (the seven-item Generalized Anxiety Disorder [GAD-7] scale; Spitzer et al., 2006), depression (the seven-item depression subscale [7-down] of the 7-up/7-down scale; Youngstrom et al., 2013), hypomania (the seven-item hypomania subscale [7-up] of the 7-up/7-down scale) and anhedonia (the 14-item Snaith-Hamilton Pleasure Scale [SHAPS]; Snaith et al., 1995)."
+  },
+  {
+    "construct": "anhedonia",
+    "normalized_construct": null,
+    "measured_by": "Snaith-Hamilton Pleasure Scale [SHAPS]",
+    "population": "non-clinical sample",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Self-report questionnaires were standard instruments for assessing the severity of emotional disorder symptoms, including anxiety (the seven-item Generalized Anxiety Disorder [GAD-7] scale; Spitzer et al., 2006), depression (the seven-item depression subscale [7-down] of the 7-up/7-down scale; Youngstrom et al., 2013), hypomania (the seven-item hypomania subscale [7-up] of the 7-up/7-down scale) and anhedonia (the 14-item Snaith-Hamilton Pleasure Scale [SHAPS]; Snaith et al., 1995)."
+  },
+  {
+    "construct": "affective reactivity",
+    "normalized_construct": null,
+    "measured_by": "risky decision-making task",
+    "population": "non-clinical sample",
+    "setting": "behavioral task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To quantify individual differences in affective reactivity we used a variant of a recently developed behavioral task (Forbes & Bennett, 2024) in which self-report probes of participants' momentary affective valence were embedded within a behavioral task involving choices between different risky 'gambles' (in line with similar earlier work; Mellers et al., 1997;Rutledge et al., 2014)."
+  }
+]

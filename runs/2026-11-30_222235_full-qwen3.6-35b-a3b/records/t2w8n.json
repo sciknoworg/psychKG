@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "judged safety",
+    "normalized_construct": null,
+    "measured_by": "7-point scale",
+    "population": "recreational backcountry skiers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in the Safe Group judged the scenarios by answering the question \"How safe is it?\" responding on a 7-point scale labeled \"Not at all safe\" and \"Completely safe\" at the extreme points. Participants in the Danger Group judged the same scenarios by answering the question \"How dangerous is it?\" responding on a 7-point scale labeled \"Not at all dangerous\" and \"Completely dangerous\" at the extreme points."
+  },
+  {
+    "construct": "behavior intention",
+    "normalized_construct": null,
+    "measured_by": "question \"Would you ski this slope?\"",
+    "population": "recreational backcountry skiers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Upon completing each risk judgment, participants in both experimental groups were asked the question \"Would you ski this slope?\" with the three response options \"No\", \"I cannot say\" or \"Yes\"."
+  }
+]

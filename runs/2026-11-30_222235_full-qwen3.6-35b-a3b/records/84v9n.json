@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Implicit gender identification",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Task (IAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "The IAT measures the categorization speed and accuracy in conditions involving verbal or pictorial stimuli and is therefore used to assess automatic association strength between two concepts 26 . The Self-Concept IAT combines the contrast of \"self\" versus \"other\" with a contrast of interest 27 . In the current study, the contrast of interest was \"female\" versus \"male\" to which participants had to associate pictorial stimuli of female and male faces."
+  },
+  {
+    "construct": "Explicit identification with gendered traits",
+    "normalized_construct": null,
+    "measured_by": "Gender adjectives task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We asked participants to rate how strongly they associate themselves with nine adjectives representing typically \"feminine\" or \"masculine\" categories 31,32 on a visual analogue scale (VAS)."
+  },
+  {
+    "construct": "Strength of the embodiment illusion",
+    "normalized_construct": null,
+    "measured_by": "Embodiment Questionnaire",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess the strength of the embodiment illusion, participants answered an Embodiment Questionnaire, which was adapted from Peck et al. 5 Participants answered on a virtual VAS ranging from 0 (strongly disagree) to 1 (strongly agree)."
+  },
+  {
+    "construct": "Prosociality",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal discounting task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the interpersonal discounting task, participants chose between a generous and a selfish choice option. If they chose the generous option, they shared a reward of 15 Swiss francs (7.50 each) with a person of varying social distance, whereas the selfish option offered a varying amount (7.50 to 15.50 Swiss francs) to participants."
+  },
+  {
+    "construct": "Delay discounting",
+    "normalized_construct": null,
+    "measured_by": "Intertemporal discounting task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the intertemporal discounting task, participants chose between a smaller-sooner or larger-later choice option. Smaller-sooner options varied from 0 to 16 Swiss francs and were paid \"today\" (i.e., the day of participation)."
+  },
+  {
+    "construct": "Social Value Orientation",
+    "normalized_construct": null,
+    "measured_by": "SVO task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure participants' SVO, we implemented nine game items suggested in Van Lange et al.34 into the virtual environment. For each item, participants made a choice between three different combinations of outcomes to self and other (e.g., Option A: 480 points to self and 80 points to other, B: 540 points to self and 280 points to other, C: 500 points to self and 100 points to other)."
+  }
+]

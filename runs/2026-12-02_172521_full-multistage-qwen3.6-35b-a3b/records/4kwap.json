@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "subjective understanding",
+    "normalized_construct": null,
+    "measured_by": "To what extent do you understand how a doctor [algorithm] examines the scans of your skin to identify cancerous skin lesions?",
+    "population": "US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, all participants provided a first rating of their subjective understanding of the provider's decision making with a measure adapted from relevant prior research 22,23 (\"To what extent do you understand how a doctor [algorithm] examines the scans of your skin to identify cancerous skin lesions?\" 1 = not at all, 7 = completely)."
+  },
+  {
+    "construct": "subjective understanding",
+    "normalized_construct": null,
+    "measured_by": "3-item binary choice measure",
+    "population": "US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In subjective understanding conditions in Study 2B, we used a measure of subjective understanding more similar in to the measure of objective understanding, a 3-item binary choice measure using more concrete descriptions of each facet of the decision process, in which participants reported whether (1) or not (0) they subjectively understood the criteria, process, and output of the decision process (See Supplementary Appendix 4)."
+  },
+  {
+    "construct": "objective understanding",
+    "normalized_construct": null,
+    "measured_by": "3-item multiple-choice test",
+    "population": "US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "Cronbach's α = .65 in the human condition and α = .67 in the algorithm condition",
+    "justification": "Building on these 3 differences, we created a 3-item multiple-choice test intended to assess objective understanding."
+  },
+  {
+    "construct": "healthcare utilization intentions",
+    "normalized_construct": null,
+    "measured_by": "How likely would you be to utilize a healthcare service that relies on a doctor [algorithm] to identify cancerous skin lesions?",
+    "population": "US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Healthcare utilization intentions were measured in Study 3A with the item, \"How likely would you be to utilize a healthcare service that relies on a doctor [algorithm] to identify cancerous skin lesions?\" scored on a 7-point scale with endpoints 1 = not at all likely and 7 = very likely."
+  },
+  {
+    "construct": "perceived susceptibility to skin cancer",
+    "normalized_construct": null,
+    "measured_by": "Relative to an average person of your same age and gender, to what extent do you consider yourself to be at risk of skin cancer (melanoma)?",
+    "population": "US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on prior research on resistance to AI in the medical domain 10 , participants also reported three control variables related to skin cancer in Studies 1-3B: their perceived susceptibility to skin cancer (\"Relative to an average person of your same age and gender, to what extent do you consider yourself to be at risk of skin cancer (melanoma)?\" 1 -Much lower, 5 -Much higher), their self-examination frequency (\"Skin self-examination is the careful and deliberate checking for changes in spots or moles on all areas of your skin, including those areas rarely exposed to the sun. How often do you practice skin self-examination?\" 1-Never, 5 -Weekly), and their perceived self-efficacy (\"In general, to what extent do you feel that you are confident in your ability to conduct skin self-examination?\" 1-Not at all confident, 5 -Extremely confident)."
+  },
+  {
+    "construct": "self-examination frequency",
+    "normalized_construct": null,
+    "measured_by": "How often do you practice skin self-examination?",
+    "population": "US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on prior research on resistance to AI in the medical domain 10 , participants also reported three control variables related to skin cancer in Studies 1-3B: their perceived susceptibility to skin cancer (\"Relative to an average person of your same age and gender, to what extent do you consider yourself to be at risk of skin cancer (melanoma)?\" 1 -Much lower, 5 -Much higher), their self-examination frequency (\"Skin self-examination is the careful and deliberate checking for changes in spots or moles on all areas of your skin, including those areas rarely exposed to the sun. How often do you practice skin self-examination?\" 1-Never, 5 -Weekly), and their perceived self-efficacy (\"In general, to what extent do you feel that you are confident in your ability to conduct skin self-examination?\" 1-Not at all confident, 5 -Extremely confident)."
+  },
+  {
+    "construct": "perceived self-efficacy",
+    "normalized_construct": null,
+    "measured_by": "In general, to what extent do you feel that you are confident in your ability to conduct skin self-examination?",
+    "population": "US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Based on prior research on resistance to AI in the medical domain 10 , participants also reported three control variables related to skin cancer in Studies 1-3B: their perceived susceptibility to skin cancer (\"Relative to an average person of your same age and gender, to what extent do you consider yourself to be at risk of skin cancer (melanoma)?\" 1 -Much lower, 5 -Much higher), their self-examination frequency (\"Skin self-examination is the careful and deliberate checking for changes in spots or moles on all areas of your skin, including those areas rarely exposed to the sun. How often do you practice skin self-examination?\" 1-Never, 5 -Weekly), and their perceived self-efficacy (\"In general, to what extent do you feel that you are confident in your ability to conduct skin self-examination?\" 1-Not at all confident, 5 -Extremely confident)."
+  },
+  {
+    "construct": "illusory understanding",
+    "normalized_construct": null,
+    "measured_by": "mechanistic explanation",
+    "population": "US residents",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test the degree to which this rating was illusory, participants then generated a mechanistic explanation of the provider's decision process (see Supplementary Appendix 2 for instructions)."
+  }
+]

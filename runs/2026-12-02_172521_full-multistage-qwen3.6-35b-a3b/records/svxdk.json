@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "delay discounting",
+    "normalized_construct": null,
+    "measured_by": "monetary choice questionnaire (MCQ-27)",
+    "population": "N=97 psychology students (46 females, 51 males)",
+    "setting": "laboratory EEG task",
+    "statistic": "M = −5.12, SD = 1.22",
+    "reliability": null,
+    "justification": "The EEG was recorded during the classic monetary choice questionnaire (MCQ-27), and both ERPs and EROs following responses were studied to identify whether this possible relationship was manifest."
+  },
+  {
+    "construct": "BIS/BAS",
+    "normalized_construct": null,
+    "measured_by": "BIS/BAS questionnaire",
+    "population": "N=97 psychology students (46 females, 51 males)",
+    "setting": "self-report survey",
+    "statistic": "BIS: M = -.00, SD = 1.00; BAS: M = .04, SD = 1.00",
+    "reliability": null,
+    "justification": "The order of the experiment was as follows: time estimation task/ Eriksen-flanker task (counterbalanced), the DD-task (Kirby et al., 1999), demographics, smoking questionnaire, BIS/BAS questionnaire, and alcohol use questionnaire (Lemmens et al., 1992)."
+  },
+  {
+    "construct": "smoking",
+    "normalized_construct": null,
+    "measured_by": "smoking questionnaire",
+    "population": "N=97 psychology students (46 females, 51 males)",
+    "setting": "self-report survey",
+    "statistic": "52%",
+    "reliability": null,
+    "justification": "The order of the experiment was as follows: time estimation task/ Eriksen-flanker task (counterbalanced), the DD-task (Kirby et al., 1999), demographics, smoking questionnaire, BIS/BAS questionnaire, and alcohol use questionnaire (Lemmens et al., 1992)."
+  },
+  {
+    "construct": "alcohol use",
+    "normalized_construct": null,
+    "measured_by": "alcohol use questionnaire",
+    "population": "N=97 psychology students (46 females, 51 males)",
+    "setting": "self-report survey",
+    "statistic": "60%",
+    "reliability": null,
+    "justification": "The order of the experiment was as follows: time estimation task/ Eriksen-flanker task (counterbalanced), the DD-task (Kirby et al., 1999), demographics, smoking questionnaire, BIS/BAS questionnaire, and alcohol use questionnaire (Lemmens et al., 1992)."
+  }
+]

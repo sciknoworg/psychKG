@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "risky choice task",
+    "population": "43 healthy adults, all males, aged 20 to 49 years old",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Risk preferences can be deduced by examining how people's choice probabilities deviate from classical economic theory."
+  },
+  {
+    "construct": "choice uncertainty",
+    "normalized_construct": null,
+    "measured_by": "maximum deviation (MD) of the mouse trajectories",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "With respect to mouse movement, we focused on the maximum deviation (MD) of the trajectories, which indexes choice uncertainty and the competition between response alternatives (Hehman et al., 2015;Spivey et al., 2005)."
+  },
+  {
+    "construct": "response time",
+    "normalized_construct": null,
+    "measured_by": "response time (RT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Choice and response time (RT, from when participants pressed START until they reached and pressed one of the response buttons) were recorded for each trial, as were the x and y coordinates of the mouse trajectories (with a sampling rate of approximately 70Hz)."
+  }
+]

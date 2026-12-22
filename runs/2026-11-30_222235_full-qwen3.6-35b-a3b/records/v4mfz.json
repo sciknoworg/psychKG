@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "anticipated reduction in belief",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "general public in the US, Mexico, Brazil, India, and China",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure the anticipated effect on belief in the depicted events, we used a single 7-point Likert scale that had \"I would definitely NOT think the events occurred\" as the low anchor and \"No effect on what I think about whether the event occurred\" as the high anchor."
+  },
+  {
+    "construct": "feelings towards content and poster",
+    "normalized_construct": null,
+    "measured_by": "two 7-point Likert scales",
+    "population": "general public in the US, Mexico, Brazil, India, and China",
+    "setting": "online survey via Qualtrics",
+    "statistic": "r=0.801",
+    "reliability": null,
+    "justification": "To measure negative versus positive feelings towards the content and its poster, we used two 7-point Likert scales (one asking about the content, the other about the poster) that had Very Negative as the low anchor, Neutral as the central anchor, and Very Positive as the high anchor."
+  },
+  {
+    "construct": "digital literacy",
+    "normalized_construct": null,
+    "measured_by": "five multiple choice questions",
+    "population": "general public in the US, Mexico, Brazil, India, and China",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first completed two trivial attention screeners, demographics, and measures of digital literacy (five multiple choice questions; scored as number of correct answers) [16, 34] and familiarity with generative AI (two seven-point Likert scales asking about how much the participant has heard/read about, and used, generative AI)."
+  },
+  {
+    "construct": "familiarity with generative AI",
+    "normalized_construct": null,
+    "measured_by": "two seven-point Likert scales",
+    "population": "general public in the US, Mexico, Brazil, India, and China",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants first completed two trivial attention screeners, demographics, and measures of digital literacy (five multiple choice questions; scored as number of correct answers) [16, 34] and familiarity with generative AI (two seven-point Likert scales asking about how much the participant has heard/read about, and used, generative AI)."
+  },
+  {
+    "construct": "public understanding of AI labeling terms",
+    "normalized_construct": null,
+    "measured_by": "20-item content classification task",
+    "population": "general public in the US, Mexico, Brazil, India, and China",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess how accurately participants associated each term with content that is produced by generative AI and content that is misleading, we create variability by including types of content that both involved AI and content that did not involve AI (similar for misleadingness): the 20 content descriptions (exactly as they were shown to participants) along with our classification of whether each content type is AI-generated and is misleading, are shown in Table 2."
+  },
+  {
+    "construct": "perceived human and AI involvement in content creation",
+    "normalized_construct": null,
+    "measured_by": "two 7-point Likert scales",
+    "population": "robustness check sample",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were not assigned a labeling term, and instead were asked: \"How much was a human involved in the creation of this content?\" (Likert scale: 1 -No human involvement whatsoever, to 7 -Completely human created) and \"How much was AI involved in the creation of this content?\" (1 -No AI involvement whatsoever, to 7 -Completely AI created)."
+  }
+]

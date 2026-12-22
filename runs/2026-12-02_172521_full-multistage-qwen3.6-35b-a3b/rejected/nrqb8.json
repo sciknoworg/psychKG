@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 76.9
+    },
+    "record": {
+      "construct": "trait anxiety",
+      "normalized_construct": null,
+      "measured_by": "State-Trait Anxiety Inventory (STAI)",
+      "population": "69 participants",
+      "setting": "online survey",
+      "statistic": "43.72 (SD = 8.98)",
+      "reliability": null,
+      "justification": "The State-Trait Anxiety Inventory (STAI) Spielberger et al., 1971 is a commonly used measure including two, twenty-item self-report scales, for assessing trait and state anxiety, respectively. We are interested in exploring the personality perspective of anxiety, thus only the trait subscale is adopted in the experiment."
+    }
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "construct": "model-based control",
+    "normalized_construct": null,
+    "measured_by": "dual-system RL model",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": "mean w of 0.52 (SD = 0.18)",
+    "reliability": null,
+    "justification": "To measure whether participants used model-based control to plan towards islands, we fit a dual-system RL model to their travel choices."
+  },
+  {
+    "construct": "model-based planning",
+    "normalized_construct": null,
+    "measured_by": "structured foraging task",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used our task to explore the interaction between model-based planning and foraging decisions in structured environments."
+  },
+  {
+    "construct": "foraging decisions",
+    "normalized_construct": null,
+    "measured_by": "structured foraging task",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a novel task to investigate the interaction between model-based planning and foraging decisions (using the jsPsych library; de Leeuw, 2015)."
+  },
+  {
+    "construct": "stay/leave decisions",
+    "normalized_construct": null,
+    "measured_by": "structured foraging task",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We modeled participants' stay/leave decisions with a series of hierarchical mixed effects logistic regressions (following Hall-McMaster et al., 2021)."
+  },
+  {
+    "construct": "patch-leaving decisions",
+    "normalized_construct": null,
+    "measured_by": "structured foraging task",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a novel paradigm that allowed us to simultaneously investigate patch-leaving decisions, planning, and reward learning throughout a limited foraging period."
+  },
+  {
+    "construct": "goal-directed control",
+    "normalized_construct": null,
+    "measured_by": "structured foraging task",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "This independence strongly suggests that goal-directed control played a key role during decision making in our foraging task."
+  },
+  {
+    "construct": "model-free control",
+    "normalized_construct": null,
+    "measured_by": "dual-system RL model",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure whether participants used model-based control to plan towards islands, we fit a dual-system RL model to their travel choices. This is possible because this task dissociates model-free from model-based control by exploiting low-probability pairings between behavior and reward."
+  },
+  {
+    "construct": "choice stochasticity",
+    "normalized_construct": null,
+    "measured_by": "dual-system RL model",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Additionally, we varied the inverse temperature parameter, β0, which governs choice stochasticity or the tradeoff between exploration and exploitation (Addicott et al., 2017; Cohen et al., 2007)."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "structured foraging task",
+    "population": "younger adults",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We developed a novel paradigm that allowed us to simultaneously investigate patch-leaving decisions, planning, and reward learning throughout a limited foraging period."
+  }
+]

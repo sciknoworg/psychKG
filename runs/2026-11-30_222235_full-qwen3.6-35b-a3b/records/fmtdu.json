@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "social value orientation",
+    "normalized_construct": null,
+    "measured_by": "Ring Task",
+    "population": "student participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants worked on two consecutive SVO tasks: first, the Ring Task (Liebrand, 1984; and then the Slider Task (Murphy, Ackermann, & Handgraaf, 2011)."
+  },
+  {
+    "construct": "social value orientation",
+    "normalized_construct": null,
+    "measured_by": "Slider Task",
+    "population": "student participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In both tasks, they decided on the allocation of points between themselves and an anonymous other participant."
+  },
+  {
+    "construct": "controlled information acquisition",
+    "normalized_construct": null,
+    "measured_by": "Mouselab",
+    "population": "student participants",
+    "setting": "computer-based task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measure controlled information acquisition with the process tracing tool Mouselab and demonstrate its potential for advancing research on social decision-making."
+  },
+  {
+    "construct": "reflective versus intuitive decision making",
+    "normalized_construct": null,
+    "measured_by": "comprehension check",
+    "population": "student participants",
+    "setting": "final questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .72",
+    "justification": "We then averaged answers to all six items into a single composite score (Cronbach's α = .72), which reflected the degree to which participants felt required to engage in reflective rather than intuitive decision making."
+  },
+  {
+    "construct": "plan commitment",
+    "normalized_construct": null,
+    "measured_by": "plan commitment items",
+    "population": "student participants",
+    "setting": "final questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .76",
+    "justification": "We assessed plan commitment with a set of four items (e.g., \"I was strongly committed to the plan\", \"Frankly, I didn't care if I acted upon the plan or not\") that has been validated for research purposes (Klein, Wesson, Hollenbeck, Wright, & DeShon, 2001), coded all answers towards higher commitment, and averaged them into a single score (Cronbach's α = .76)."
+  },
+  {
+    "construct": "general plan relevance",
+    "normalized_construct": null,
+    "measured_by": "general plan relevance items",
+    "population": "student participants",
+    "setting": "final questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .71",
+    "justification": "We collapsed the corresponding answers into a general plan relevance score (Cronbach's α = .71) that reflects whether the provided plan described an obstacle of general relevance for participants."
+  },
+  {
+    "construct": "specific plan relevance",
+    "normalized_construct": null,
+    "measured_by": "specific plan relevance items",
+    "population": "student participants",
+    "setting": "final questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .62",
+    "justification": "We collapsed the corresponding answers into a specific plan relevance score (Cronbach's α = .62) that reflects whether the provided plan provided a relevant strategy that participants could use to deal with the specified obstacle."
+  }
+]

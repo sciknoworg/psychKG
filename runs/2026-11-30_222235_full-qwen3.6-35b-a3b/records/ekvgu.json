@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "visual working memory precision",
+    "normalized_construct": null,
+    "measured_by": "eye-movement decision task",
+    "population": "five experienced subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiments 1 and 2 followed and used an eye-movement decision task, in which subjects made saccadic eye movements from a central home position to points on the color wheel to indicate their decisions;"
+  },
+  {
+    "construct": "visual working memory precision",
+    "normalized_construct": null,
+    "measured_by": "mouse-movement decision task",
+    "population": "five experienced subjects",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Experiments 3 and 4 used mouse movements, in which subjects moved a mouse from a home position to points on the color wheel."
+  }
+]

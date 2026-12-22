@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "Right-Wing Authoritarianism (RWA)",
+    "normalized_construct": null,
+    "measured_by": "Evans, Heath, and Lalljee (1996) measure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data availability also affected variable reliability, with only non-standard measures available for RWA (Evans, Heath, and Lalljee, 1996), and only the shortest recognised measure for personality (Gosling, Peter J. Rentfrow, and Swann, 2003, TIPI, )."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This dataset derives from a largen convenience sample of participants who completed the Big Five Inventory."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This dataset derives from a largen convenience sample of participants who completed the Big Five Inventory."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This dataset derives from a largen convenience sample of participants who completed the Big Five Inventory."
+  },
+  {
+    "construct": "Neuroticism",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This dataset derives from a largen convenience sample of participants who completed the Big Five Inventory."
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "Big Five Inventory",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "This dataset derives from a largen convenience sample of participants who completed the Big Five Inventory."
+  },
+  {
+    "construct": "Openness",
+    "normalized_construct": null,
+    "measured_by": "TIPI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data availability also affected variable reliability, with only non-standard measures available for RWA (Evans, Heath, and Lalljee, 1996), and only the shortest recognised measure for personality (Gosling, Peter J. Rentfrow, and Swann, 2003, TIPI, )."
+  },
+  {
+    "construct": "Conscientiousness",
+    "normalized_construct": null,
+    "measured_by": "TIPI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data availability also affected variable reliability, with only non-standard measures available for RWA (Evans, Heath, and Lalljee, 1996), and only the shortest recognised measure for personality (Gosling, Peter J. Rentfrow, and Swann, 2003, TIPI, )."
+  },
+  {
+    "construct": "Agreeableness",
+    "normalized_construct": null,
+    "measured_by": "TIPI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data availability also affected variable reliability, with only non-standard measures available for RWA (Evans, Heath, and Lalljee, 1996), and only the shortest recognised measure for personality (Gosling, Peter J. Rentfrow, and Swann, 2003, TIPI, )."
+  },
+  {
+    "construct": "Neuroticism",
+    "normalized_construct": null,
+    "measured_by": "TIPI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data availability also affected variable reliability, with only non-standard measures available for RWA (Evans, Heath, and Lalljee, 1996), and only the shortest recognised measure for personality (Gosling, Peter J. Rentfrow, and Swann, 2003, TIPI, )."
+  },
+  {
+    "construct": "Extraversion",
+    "normalized_construct": null,
+    "measured_by": "TIPI",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Data availability also affected variable reliability, with only non-standard measures available for RWA (Evans, Heath, and Lalljee, 1996), and only the shortest recognised measure for personality (Gosling, Peter J. Rentfrow, and Swann, 2003, TIPI, )."
+  },
+  {
+    "construct": "Neighbourhood Social Capital",
+    "normalized_construct": null,
+    "measured_by": "Neighbourhood Social Capital scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "These are measured in their 'neighbourhood social capital' scale, drawing on Putnam (2001), which they find to moderate the size of neighbourhood effects on individuals."
+  }
+]

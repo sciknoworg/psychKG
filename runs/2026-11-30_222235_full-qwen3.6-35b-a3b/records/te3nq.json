@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "action-outcome learning",
+    "normalized_construct": null,
+    "measured_by": "two-arm bandit task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants then performed a two-arm bandit task, in which they were instructed to try to learn the actions that would make the two individuals shown in the photos happy (Figure 1, middle)."
+  },
+  {
+    "construct": "action preference",
+    "normalized_construct": null,
+    "measured_by": "preference task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following the two-arm bandit task, participants were presented with pairs of the abstract symbols, and instructed to choose between them as quickly as possible (Figure 1, bottom)."
+  },
+  {
+    "construct": "social evaluations of faces",
+    "normalized_construct": null,
+    "measured_by": "face ratings procedure",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following completion of the consent page, participants were randomly assigned to rate the two male faces or the two female faces from 0 (strongly disagree) to 4 (strongly agree) if they thought the individual shown looked friendly, warm, trustworthy, if they would like to socialize with the individual shown, and if the individual looked like they were good at solving problems (Figure 1, top)."
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 89.3
+    },
+    "record": {
+      "construct": "decision noise",
+      "normalized_construct": null,
+      "measured_by": "Horizon Task",
+      "population": "undergraduate students",
+      "setting": "laboratory task",
+      "statistic": "t(64) = 5.35, p < 0.001",
+      "reliability": null,
+      "justification": "In this case, we model participants' choices on the first free-choice trial by assuming they make decisions by computing the difference in value (or utility) ∆Q between the right and left options, choosing right when ∆Q > 0 and left otherwise. Specifically, we write ∆Q = ∆R + A∆I + b + n (1) where, the experimentally controlled variables are ∆R = R right − R lef t , the difference between the mean of rewards shown on the forced-choice trials, and ∆I, the difference in information available for playing the two options on the first free-choice trial. Here, n denotes decision noise, which, in this version of the model is a combination of deterministic and random noise."
+    }
+  }
+]

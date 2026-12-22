@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "16-item short form of the Need for Cognition Scale",
+    "population": "Healthy participants aged 18 to 30 years",
+    "setting": "online",
+    "statistic": null,
+    "reliability": "Cronbach's α > .80",
+    "justification": "NFC was assessed using the 16-item short form of the Need for Cognition Scale 26,27 . Responses to each item (e.g., \"Thinking is not my idea of fun\", recoded) were recorded on a 7-point Likert scale. The NFC scale shows comparably high internal consistency (Cronbach's α > .80) 27,28 ."
+  },
+  {
+    "construct": "perceived task load",
+    "normalized_construct": null,
+    "measured_by": "6-item NASA Task Load Index (NASA-TLX)",
+    "population": null,
+    "setting": "on a tablet",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess perceived task load, we used the 6-item NASA Task Load Index (NASA-TLX) 29 , where participants evaluate their subjective perception of mental load, physical load, effort, frustration, performance, and time pressure during the task on a 20-point scale. At the end of each level, participants filled out the NASA-TLX on a tablet, plus an item with the same response scale, asking them how aversive they found this n-back level."
+  },
+  {
+    "construct": "subjective values",
+    "normalized_construct": null,
+    "measured_by": "Cognitive and Affective Discounting (CAD) Paradigm",
+    "population": null,
+    "setting": "on screen",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We therefore adapted the COG-ED paradigm in a way that allows the computation of SVs for different n-back levels without presuming that all individuals inherently prefer the easiest level. Since we also aim to establish this paradigm for the assessment of tasks with no objective task load, e.g., emotion regulation tasks 17 , we call it the Cognitive and Affective Discounting Paradigm (CAD)."
+  }
+]

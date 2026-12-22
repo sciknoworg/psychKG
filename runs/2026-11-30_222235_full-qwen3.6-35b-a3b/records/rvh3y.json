@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "Cognitive Reflection",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test",
+    "population": "UK nationals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "α = 0.79, 95% CI [0.74, 0.84], α = 0.73, 95% CI [0.66, 0.79] and α = 0.71, 95% CI [0.63, 0.78]",
+    "justification": "The Cognitive Reflection Test (hereafter, CRT) measures the ability to suppress a prepotent but incorrect intuitive answer and engage in cognitive reflection when solving a set of mathematical word problems (Frederick, 2005)."
+  },
+  {
+    "construct": "Belief Bias",
+    "normalized_construct": null,
+    "measured_by": "Syllogisms task",
+    "population": "UK nationals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .86",
+    "justification": "The participants assessed the logical validity of the conclusion of eight syllogisms (Evans, Barston, & Pollard, 1983;Markovits & Nantel, 1989)."
+  },
+  {
+    "construct": "Paranormal Beliefs",
+    "normalized_construct": null,
+    "measured_by": "Revised Paranormal Belief Scale",
+    "population": "UK nationals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = 0.95",
+    "justification": "We assessed paranormal beliefs across different domains (e.g., witchcraft, superstition, spiritualism) with the Revised Paranormal Belief Scale (Tobacyk, 2004)."
+  },
+  {
+    "construct": "Denominator Neglect",
+    "normalized_construct": null,
+    "measured_by": "Denominator neglect task",
+    "population": "UK nationals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .80",
+    "justification": "We used five scenarios describing a game of chance in which the participants could draw a single ticket from one of two bowlsa small bowl and a big bowleach containing folded tickets (Kirkpatrick & Epstein, 1992;Toplak et al., 2014)."
+  },
+  {
+    "construct": "Numeracy",
+    "normalized_construct": null,
+    "measured_by": "Lipkus Numeracy Scale",
+    "population": "UK nationals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .65",
+    "justification": "We used the Lipkus Numeracy Scale, perhaps the most commonly used measure of numeracy in this area (Lipkus, Samsa, & Rimer, 2001)."
+  },
+  {
+    "construct": "Actively Open-Minded Thinking",
+    "normalized_construct": null,
+    "measured_by": "Actively Open-Minded Thinking-Beliefs Scale",
+    "population": "UK nationals",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's α = .79",
+    "justification": "The participants expressed their agreement with 11 statements (e.g., \"People should revise their beliefs in response to new information or evidence\") on a 5-point Likert scale (anchored at 1 = Completely Disagree, 5 = Completely Agree). The scale had good internal consistency (Cronbach's α = .79)."
+  }
+]

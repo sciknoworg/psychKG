@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "sentencing decision",
+    "normalized_construct": null,
+    "measured_by": "openended response to the question \"On what sentence do you decide?\"",
+    "population": "advanced law students",
+    "setting": "classroom setting",
+    "statistic": "F(5, 467) = 8.57, p< .001, ηp 2 = 0.08",
+    "reliability": null,
+    "justification": "We gave advanced students of law (recruited in university lectures) a case file with relevant information (e.g., witness report, police report, relevant laws, prosecution and defence speeches) and asked them to decide what verdict they would give, were they the responsible judge."
+  }
+]

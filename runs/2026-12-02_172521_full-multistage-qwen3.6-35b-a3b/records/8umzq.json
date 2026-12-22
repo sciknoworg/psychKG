@@ -1,0 +1,122 @@
+[
+  {
+    "construct": "dispositional empathic concern",
+    "normalized_construct": null,
+    "measured_by": "Interpersonal Reactivity Index (IRI)",
+    "population": null,
+    "setting": null,
+    "statistic": "r = −0.177",
+    "reliability": null,
+    "justification": "In Study 1, we found that participants scoring high on dispositional empathic concern (EC, assessed with Interpersonal Reactivity Index or IRI 42 ) judged accidental harms to be less morally permissible (r = −0.177, 95% CI [−0.306, −0.042], t(205) = −2.574, p = 0.011)."
+  },
+  {
+    "construct": "trait empathy",
+    "normalized_construct": null,
+    "measured_by": "Empathy index",
+    "population": null,
+    "setting": null,
+    "statistic": "r = 0.133",
+    "reliability": null,
+    "justification": "In Study 2, we replicated this effect using another measure of trait empathy (Empathy index 43 ) and found a positive association between higher self-report scores of empathy and condemnation of accidents (r = 0.133, 95% CI [0.072, 0.193], t(1002) = 4.234, p < 0.001)."
+  },
+  {
+    "construct": "empathy",
+    "normalized_construct": null,
+    "measured_by": "Empathy-Compassion Task (ECT)",
+    "population": null,
+    "setting": null,
+    "statistic": "r = 0.167",
+    "reliability": null,
+    "justification": "Behavioral studies 1-4 revealed that individuals who scored high on empathy, as assessed using (a) empathic concern (EC) subscale of Interpersonal Reactivity Index (IRI), (b) Empathy index measure, (c) empathy scores from the Empathy-Compassion Task (ECT), and (d) trial-by-trial victim suffering ratings, condemned accidental harm-doers more severely."
+  },
+  {
+    "construct": "perceived victim suffering",
+    "normalized_construct": null,
+    "measured_by": "perceived victim suffering ratings",
+    "population": null,
+    "setting": null,
+    "statistic": "r = 0.496",
+    "reliability": null,
+    "justification": "In Study 4, we found that trial-by-trial ratings of perceived victim suffering for each moral vignette predicted harsher moral condemnation only for the accidental harms (r = 0.496, 95% CI [0.106, 0.754], t(21) = 2.618, p = 0.016)."
+  },
+  {
+    "construct": "moral permissibility",
+    "normalized_construct": null,
+    "measured_by": "moral permissibility ratings",
+    "population": null,
+    "setting": null,
+    "statistic": "r = −0.177",
+    "reliability": null,
+    "justification": "In Study 1, we found that participants scoring high on dispositional empathic concern (EC, assessed with Interpersonal Reactivity Index or IRI 42 ) judged accidental harms to be less morally permissible (r = −0.177, 95% CI [−0.306, −0.042], t(205) = −2.574, p = 0.011)."
+  },
+  {
+    "construct": "wrongness",
+    "normalized_construct": null,
+    "measured_by": "wrongness and punishment ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Different questions were asked across studies 1-4: (a) moral permissibility, (b,c) wrongness and punishment, and (d) acceptability and blame."
+  },
+  {
+    "construct": "punishment",
+    "normalized_construct": null,
+    "measured_by": "wrongness and punishment ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Different questions were asked across studies 1-4: (a) moral permissibility, (b,c) wrongness and punishment, and (d) acceptability and blame."
+  },
+  {
+    "construct": "acceptability",
+    "normalized_construct": null,
+    "measured_by": "acceptability and blame ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Different questions were asked across studies 1-4: (a) moral permissibility, (b,c) wrongness and punishment, and (d) acceptability and blame."
+  },
+  {
+    "construct": "blame",
+    "normalized_construct": null,
+    "measured_by": "acceptability and blame ratings",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Different questions were asked across studies 1-4: (a) moral permissibility, (b,c) wrongness and punishment, and (d) acceptability and blame."
+  },
+  {
+    "construct": "empathy for pain",
+    "normalized_construct": null,
+    "measured_by": "empathy localizer task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "To localize the empathy network in each participant, we used a modified version of a prior task 49 . Participants were shown 18 videos, each lasting for 3 s, of people experiencing painful auditory stimulation."
+  },
+  {
+    "construct": "affective sharing",
+    "normalized_construct": null,
+    "measured_by": "empathy and compassion questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Boxplots with jittered data-points represent participants' trial-by-trial ratings for empathy (affective sharing, i.e.) and compassion questions revealed that they empathized with and felt compassion for the victim, and not the agent, of the third-party dyad."
+  },
+  {
+    "construct": "compassion",
+    "normalized_construct": null,
+    "measured_by": "empathy and compassion questions",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Boxplots with jittered data-points represent participants' trial-by-trial ratings for empathy (affective sharing, i.e.) and compassion questions revealed that they empathized with and felt compassion for the victim, and not the agent, of the third-party dyad."
+  }
+]

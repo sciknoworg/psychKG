@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "discrimination in social judgment",
+    "normalized_construct": null,
+    "measured_by": "Judgment Bias Task (JBT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in these studies completed a version of the Judgment Bias Task (JBT; Axt, Nguyen & Nosek, 2018), which is designed to measure discrimination in social judgment."
+  },
+  {
+    "construct": "racial bias in judgment",
+    "normalized_construct": null,
+    "measured_by": "First-Person Shooter Task (FPST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Study 2a, participants completed a First-Person Shooter Task (FPST; Correll, Park, Judd & Wittenbrink., 2002), which required making 'Shoot' or 'Don't Shoot' decisions when viewing Black and White targets holding either guns or benign objects."
+  },
+  {
+    "construct": "implicit evaluations of more versus less physically attractive people",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in Study 1a completed a seven-block Implicit Association Test (IAT; Greenwald, McGhee & Schwartz, 1998) assessing implicit evaluations of more versus less physically attractive people, with stimuli coming from separate faces pre-rated to vary in physical attractiveness (Ma, Correll & Wittenbrink, 2015)."
+  },
+  {
+    "construct": "implicit identification with Democrats and Republicans",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in Study 1b completed an IAT measuring implicit identification with Democrats and Republicans (e.g., liberal, conservative, Barack Obama, George Bush)."
+  },
+  {
+    "construct": "associations between White and Black people with the concepts of danger versus safety",
+    "normalized_construct": null,
+    "measured_by": "Brief Implicit Association Test (BIAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also reported their relative explicit racial preferences and completed a fourblock Brief Implicit Association Test (BIAT;Sriram & Greenwald, 2009) measuring associations between White and Black people with the concepts of danger versus safety (see Appendix B for procedure details and exclusion criteria)."
+  },
+  {
+    "construct": "faith in intuition",
+    "normalized_construct": null,
+    "measured_by": "Faith in Intuition scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ɑ = .82",
+    "justification": "Participants also completed the 12-item Faith in Intuition scale (Epstein, Pacini, Denes-Raj, & Heier, 1996; ɑ = .82, sample item: \"I trust my initial feelings about people\") 7 and the 18item Need for Cognition scale (Cacioppo, Petty & Kao, 1984; ɑ = .88, sample item: \"I find satisfaction in deliberating hard and for long hours\") in a randomized order."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ɑ = .88",
+    "justification": "Participants also completed the 12-item Faith in Intuition scale (Epstein, Pacini, Denes-Raj, & Heier, 1996; ɑ = .82, sample item: \"I trust my initial feelings about people\") 7 and the 18item Need for Cognition scale (Cacioppo, Petty & Kao, 1984; ɑ = .88, sample item: \"I find satisfaction in deliberating hard and for long hours\") in a randomized order."
+  },
+  {
+    "construct": "internal motivation to respond without prejudice",
+    "normalized_construct": null,
+    "measured_by": "Internal Motivation to Respond Without Prejudice scale (IMS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the five-item Internal Motivation to Respond Without Prejudice scale (IMS; Plant & Devine, 1998), adapted to be about treatment of less physically attractive people (e.g., \"I am personally motivated by my beliefs to be non-prejudiced toward less physically attractive people\"; 1= Strongly disagree, 9= Strongly agree)."
+  }
+]

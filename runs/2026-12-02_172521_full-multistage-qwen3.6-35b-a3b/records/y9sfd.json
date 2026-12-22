@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "holistic prediction",
+    "normalized_construct": null,
+    "measured_by": "online questionnaire",
+    "population": "decision makers involved in personnel selection",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants who indicated using multiple sources (n = 92) reported how frequently (1 = never, 5 = always) they use several methods to combine information, and which method they use most often (see Table 1; results from Study 1 and Study 2 are also included in this Table, but are further discussed in the results sections below)."
+  },
+  {
+    "construct": "mechanical prediction",
+    "normalized_construct": null,
+    "measured_by": "online questionnaire",
+    "population": "decision makers involved in personnel selection",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants who indicated using multiple sources (n = 92) reported how frequently (1 = never, 5 = always) they use several methods to combine information, and which method they use most often (see Table 1; results from Study 1 and Study 2 are also included in this Table, but are further discussed in the results sections below)."
+  },
+  {
+    "construct": "algorithm use",
+    "normalized_construct": null,
+    "measured_by": "online questionnaire",
+    "population": "decision makers involved in personnel selection",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants who reported that they do not always use an algorithm (decision strategy 4 in Table 1, n = 86) selected pre-listed reasons why they do not always use an algorithm (see Table 2)."
+  },
+  {
+    "construct": "knowledge of evidence-based decision making",
+    "normalized_construct": null,
+    "measured_by": "online questionnaire",
+    "population": "decision makers involved in personnel selection",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Lastly, after reading an explanation on the distinction between holistic and mechanical prediction, participants indicated for each of three fictitious hiring scenarios whether information was combined holistically, mechanically, or whether they could not tell without further information. These \"knowledge check\" items were administered to investigate whether participants understood the distinction between holistic and mechanical prediction."
+  }
+]

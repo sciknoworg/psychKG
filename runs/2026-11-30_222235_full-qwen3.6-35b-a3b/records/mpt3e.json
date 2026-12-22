@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "confidence",
+    "normalized_construct": null,
+    "measured_by": "4-point confidence rating",
+    "population": "30 adults (aged 27-65)",
+    "setting": "online task via Pavlovia server",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We employed an online 2AFC task of dot numerosity discrimination accompanying a 4-point confidence rating."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "choice",
+    "normalized_construct": null,
+    "measured_by": "Left/Right button task",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the first response on each trial, participants specified their choice by either clicking a button labeled \"Left\"or a button labeled \"Right\"."
+  },
+  {
+    "construct": "relative preference",
+    "normalized_construct": null,
+    "measured_by": "sliding scale from -30 to 30",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "For the second response on each trial, participants recorded their relative preference between the two gift cards using a sliding scale from -30 to 30."
+  },
+  {
+    "construct": "attribute importance",
+    "normalized_construct": null,
+    "measured_by": "0 to 100 percentage scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "At the end of the experiment, participants were asked what percentage of the time they paid attention to each attribute (on a scale of 0 to 100) to identify the importance they placed on each attribute."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "depressive symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire (PHQ-8)",
+    "population": "online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the main task, participants were administered Patient Health Questionnaire (PHQ-8) and Generalized Anxiety Disorder-7 (GAD-7) questionnaires."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Generalized Anxiety Disorder-7 (GAD-7)",
+    "population": "online participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the main task, participants were administered Patient Health Questionnaire (PHQ-8) and Generalized Anxiety Disorder-7 (GAD-7) questionnaires."
+  },
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "risky decision task",
+    "population": "online participants",
+    "setting": "online task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were endowed with 500 points and completed a risky decision task with 192 trials (Experiment 1) or 120 trials (Experiments 2-6; SI Methods)."
+  }
+]

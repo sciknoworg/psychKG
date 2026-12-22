@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "behavioral trust",
+    "normalized_construct": null,
+    "measured_by": "Weight on Advice (WoA)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Specifically, we measure participants' Weight on Advice (WoA), which tells us how much an individual relies on the AI's advice. Sniezek and van Swol's [65] Judge-Advisor System paradigm calculates the degree to which people change their behavior -it is calculated by weighing two consecutive estimations, the first estimate before seeing the estimate of the automated system, and the second estimate after seeing the estimate of the automated system."
+  },
+  {
+    "construct": "subjective trust",
+    "normalized_construct": null,
+    "measured_by": "single-question item",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We ask participants to indicate their level of trust after every legal case. This is done with a single-question item asking participants to indicate their current level of trust in the AI system (1 = no trust at all, 10 = full trust)."
+  },
+  {
+    "construct": "law expertise",
+    "normalized_construct": null,
+    "measured_by": "10-point Likert scale",
+    "population": null,
+    "setting": null,
+    "statistic": "4.2 (10-point Likert scale)",
+    "reliability": null,
+    "justification": "We ask participants to indicate their level of law expertise (10-point Likert scale: 1 = no expertise at all; 10 = very high)."
+  },
+  {
+    "construct": "prosocialness",
+    "normalized_construct": null,
+    "measured_by": "Prosocial Behavioral Intentions Scale",
+    "population": null,
+    "setting": null,
+    "statistic": "6.0 (7-point Likert scale)",
+    "reliability": "= .81",
+    "justification": "Following the assumption that personality traits affect trust behavior, as done before [62], we propose to measure whether prosocialness influences trust in AI, we apply the Prosocial Behavioral Intentions Scale [4] ( = .81). Participants have to rate their willingness to get involved in social situations on a 7-point Likert scale (1 = I would definitely not do this; 7 = I would definitely do this)."
+  },
+  {
+    "construct": "affinity for technology",
+    "normalized_construct": null,
+    "measured_by": "Affinity for Technology Interaction Short Scale (ATI-S)",
+    "population": null,
+    "setting": null,
+    "statistic": "3.7 on average (6-point Likert scale)",
+    "reliability": "= .87",
+    "justification": "Finally, we ask study participants to indicate their affinity for technology, using the 4-item Affinity for Technology Interaction Short Scale (ATI-S, = .87) from Wessel et al. [70]. Participants have to indicate to what extent they agree with the four statements on a 6-Point Likert scale (1 = completely disagree; 6 = completely agree)."
+  }
+]

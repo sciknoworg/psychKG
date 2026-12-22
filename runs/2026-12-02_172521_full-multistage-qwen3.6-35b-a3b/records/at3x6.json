@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "physical strength",
+    "normalized_construct": null,
+    "measured_by": "chest strength",
+    "population": "male students",
+    "setting": "laboratory experiment",
+    "statistic": "r = .55, p < .001, N = 50",
+    "reliability": null,
+    "justification": "We measured the chest strength (Chest). The participants held a dynamometer with inversely set hand grips. Then with both hands they pushed the grips together (Fig. S1a)."
+  },
+  {
+    "construct": "physical strength",
+    "normalized_construct": null,
+    "measured_by": "handgrip strength",
+    "population": "male students",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Grip strength (Handgrip) was recorded using the participant's dominant arm (Fig. S1b). The participant was asked to hold his elbow at the side of his body and point the arm downward to achieve maximum tension. He then squeezed as hard as he could."
+  },
+  {
+    "construct": "physical strength",
+    "normalized_construct": null,
+    "measured_by": "biceps circumference",
+    "population": "male students",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "A measurement tape was put around the biceps of the participant and he was asked to flex it. The circumference of the flexed biceps (in centimeters) was then measured at its widest point."
+  },
+  {
+    "construct": "physical strength",
+    "normalized_construct": null,
+    "measured_by": "self-reported strength measure",
+    "population": "male students",
+    "setting": "laboratory experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We took the following measures: their height (M=182.86 cm, SD=6.44), their weight (M=81.08kg, SD=6.44), their chest strength (mean = 54.12 kg/F, sd=14.46), their handgrip strength (M=55.66 kg/F, SD=8.83), the circumference of their flexed biceps (M=34.95 cm, SD=2.50), and a selfreported strength measure on a scale of 0 to 100 1 (M=57.40, SD=20.53)."
+  },
+  {
+    "construct": "physical attractiveness",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "200 male participants recruited through a Qualtrics Panel from the USA",
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For each body picture, they assessed separately physical strength/physical attractiveness on 7-point Likert scales (1 = Very weak/Homely and 7 = Very strong/Handsome)."
+  },
+  {
+    "construct": "risk tolerance",
+    "normalized_construct": null,
+    "measured_by": "validated survey measure of Dohmen et al. (2011)",
+    "population": "male participants",
+    "setting": "laboratory experiment",
+    "statistic": "r = .01, p = .96, N = 66 for MAT and SAT combined in Study 2; r = .16, p = .101, N = 103 in Study 3",
+    "reliability": null,
+    "justification": "At the end of the experiment, participants completed a brief questionnaire on basic background data and on their risk tolerance using the validated survey measure of Dohmen et al. (2011): \"How do you see yourself: Are you generally a person who is fully prepared to take risks or do you try to avoid taking risks? Please tick a box on the scale, where the value 0 means: 'unwilling to take risks' and the value 10 means: 'fully prepared to take risks'.\""
+  },
+  {
+    "construct": "proneness to physical aggression",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "375 male participants recruited through a Qualtrics Panel from the USA",
+    "setting": "online survey",
+    "statistic": "r = .63, p < .001, N = 42",
+    "reliability": null,
+    "justification": "Participants then rated each picture on the personality feature associated with the condition by answering the following question \"Please look at the person in the picture. How likely do you think it is that the pictured person is someone who is <personality feature>\" on a 7-point Likert scale (Extremely likely (1), Moderately likely (2), Slightly likely (3), Neither likely nor unlikely (4), Slightly unlikely (5), Moderately unlikely (6), Extremely unlikely (7))."
+  },
+  {
+    "construct": "used to getting his way",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "375 male participants recruited through a Qualtrics Panel from the USA",
+    "setting": "online survey",
+    "statistic": "r = .49, p < .001",
+    "reliability": null,
+    "justification": "Condition 2: someone who is used to getting his way"
+  },
+  {
+    "construct": "valuable friend",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "375 male participants recruited through a Qualtrics Panel from the USA",
+    "setting": "online survey",
+    "statistic": "r=-.28, p=.077",
+    "reliability": null,
+    "justification": "Condition 3: someone who is a valuable friend"
+  },
+  {
+    "construct": "intelligent",
+    "normalized_construct": null,
+    "measured_by": "7-point Likert scale",
+    "population": "375 male participants recruited through a Qualtrics Panel from the USA",
+    "setting": "online survey",
+    "statistic": "r=-.25, p=.11",
+    "reliability": null,
+    "justification": "Condition 4: someone who is intelligent"
+  }
+]

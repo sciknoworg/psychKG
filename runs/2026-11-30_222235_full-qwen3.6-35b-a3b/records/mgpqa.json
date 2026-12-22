@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "personality traits",
+    "normalized_construct": null,
+    "measured_by": "Barratt Impulsiveness Scale",
+    "population": "90 human participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first session of the experiment, participants also completed a survey about their demographic data and personality traits, including Barratt Impulsiveness Scale [80] and the DOSPERT scale for domain-specific risk-attitude [81]."
+  },
+  {
+    "construct": "domain-specific risk-attitude",
+    "normalized_construct": null,
+    "measured_by": "DOSPERT scale",
+    "population": "90 human participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In the first session of the experiment, participants also completed a survey about their demographic data and personality traits, including Barratt Impulsiveness Scale [80] and the DOSPERT scale for domain-specific risk-attitude [81]."
+  },
+  {
+    "construct": "mood, habits, and daily activities",
+    "normalized_construct": null,
+    "measured_by": "daily self-report survey",
+    "population": "90 human participants",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To examine the influence of state effects, each week participants provided reports tracking their mood, habits and daily activities."
+  },
+  {
+    "construct": "learning, memory, perception, and decision making",
+    "normalized_construct": null,
+    "measured_by": "Go/No-Go, Change detection, Random dot motion, Lottery ticket, Intertemporal choice, Two-armed bandit, and Numerosity comparison",
+    "population": "90 human participants",
+    "setting": "online computer-based tasks",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These tasks were chosen since they cover various aspects of cognition such as learning, memory, perception, and decision making."
+  }
+]

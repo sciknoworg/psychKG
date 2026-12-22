@@ -1,0 +1,72 @@
+[
+  {
+    "construct": "Perceived control over mental states",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale",
+    "population": "University of Pennsylvania undergraduates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Four questions assessed how much control subjects attributed to the agent described in each item. Two assessed the agent's general control: (1) \"How much control did she have over believing that she did well on the exam?\" (1: no control at all, 7: complete control; underlining included in the original materials), and (2) \"How much do you agree with the following statement: If she had wanted to, she could have not believed that she did well on the exam?\" (1: completely disagree, 7: completely agree)."
+  },
+  {
+    "construct": "Intentionality of mental states",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale",
+    "population": "University of Pennsylvania undergraduates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Another two probed the agent's intentionality: (3) \"Did she intentionally believe that she did well on the exam?\" (1: definitely not intentionally, 7: definitely intentionally), and (4) \"Did she choose to believe that she did well on the exam?\" (1: definitely did not choose, 7: definitely chose)."
+  },
+  {
+    "construct": "Blameworthiness for mental states",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale",
+    "population": "University of Pennsylvania undergraduate students",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, subjects indicated how blameworthy the target person was for holding the mental state (\"How blameworthy was this person for having this [desire/emotion/belief/attitude]?\" 1: not blameworthy at all, 7: extremely blameworthy), and how much it impacted their own (i.e., the subjects') impressions of his or her character (\"How much did this [desire/emotion/belief/attitude] negatively influence your impression of this person's character?\" 1: did not negatively influence my impression at all, 7: negatively influenced my impression to a great degree)."
+  },
+  {
+    "construct": "Responsibility for mental states",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale",
+    "population": "Amazon's Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The last condition called for a social/moral judgment of Responsibility: \"How responsible do you think she was for this?\""
+  },
+  {
+    "construct": "Character-relevance of mental states",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale",
+    "population": "University of Pennsylvania undergraduates",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Two final questions probed judgments of the agent themselves: (7) \"How responsible was she for believing that she did well on the exam?\" (1: not responsible at all, 7: completely responsible), and (8) \"How much does it reveal about her that she believed that she did well on the exam?\" (1: reveals nothing at all, 7: reveals a lot)."
+  },
+  {
+    "construct": "Ability to stop mental states",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale",
+    "population": "Amazon's Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, Study 4c measured perceptions of the degree to which the agent could stop the particular mental state (or behavior) once it had started. In the Katy vignette above, subjects were asked \"Can Katy choose to stop feeling angry at her professor?\" on a scale from 1 (definitely can not choose) to 7 (definitely can choose)."
+  },
+  {
+    "construct": "Preventability of mental states",
+    "normalized_construct": null,
+    "measured_by": "7-point rating scale",
+    "population": "Amazon's Mechanical Turk workers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The first three conditions probed for different judgments of control, as follows: Control: \"To what extent did he/she have control over this?\"; Intentionality: \"How intentional do you think this was?\"; Preventability: \"To what extent could she have prevented this?\""
+  }
+]

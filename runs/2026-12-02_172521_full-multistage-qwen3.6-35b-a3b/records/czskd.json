@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "perceived risk of contracting COVID-19",
+    "normalized_construct": null,
+    "measured_by": "0 (not at all likely) to 100 (very likely) scale",
+    "population": "UK-based participants (mean age 26.2, SD = 10.74)",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants were asked to indicate how likely they believed they were to contract the COVID-19 virus, on a 0 (not at all likely) to 100 (very likely) scale."
+  },
+  {
+    "construct": "attribution of risk",
+    "normalized_construct": null,
+    "measured_by": "content analysis",
+    "population": "UK-based participants (mean age 26.2, SD = 10.74)",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Deductive content analysis was conducted at first to find commonalities across responses (Krippendorff, 2004); and was guided by a conceptual framework (attribution theory)."
+  },
+  {
+    "construct": "response typology",
+    "normalized_construct": null,
+    "measured_by": "framework analysis",
+    "population": "UK-based participants (mean age 26.2, SD = 10.74)",
+    "setting": "online survey via Qualtrics",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Following this, framework analysis was conducted. Once data familiarisation had been achieved, reflections and initial impressions of the similarities and differences between the responses were noted. Building upon the codes generated within the deductive content analysis, and these reflections an initial classification system was created, this initial system was refined during several iterations by reading and re reading the responses to ensure the final framework encapsulated all responses."
+  }
+]

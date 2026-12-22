@@ -1,0 +1,102 @@
+[
+  {
+    "construct": "depression severity",
+    "normalized_construct": null,
+    "measured_by": "Beck Depression Inventory (BDI)",
+    "population": "MDD participants and healthy controls",
+    "setting": "self-report",
+    "statistic": "mean score of 30.03 (SD=10.46) on the BDI-II, which was significantly higher than control subjects (M=2.9, SD=4.32, p<.001)",
+    "reliability": null,
+    "justification": "Depression severity was assessed with the Beck Depression Inventory (BDI; Beck, Steer, & Brown, 1996)."
+  },
+  {
+    "construct": "self-esteem",
+    "normalized_construct": null,
+    "measured_by": "Rosenberg Self-Esteem Scale",
+    "population": "MDD participants and healthy controls",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the BDI, the participants also completed the Rosenberg Self-Esteem Scale (Rosenberg, 1965), the Cognitive Behavioral Avoidance Scale (Ottenbreit & Dobson, 2004), the Behavioral Inhibition and Behavioral Activation Scale (Carver & White, 1994), the Snaith Hamilton Pleasure Scale (Snaith et al., 1995), the Beck Anxiety Inventory (Aaron Beck, Epstein, Brown, & Steer, 1988) and the Depression, Anxiety and Stress Scale (Lovibond & Lovibond, 1995)."
+  },
+  {
+    "construct": "cognitive behavioral avoidance",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Behavioral Avoidance Scale",
+    "population": "MDD participants and healthy controls",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the BDI, the participants also completed the Rosenberg Self-Esteem Scale (Rosenberg, 1965), the Cognitive Behavioral Avoidance Scale (Ottenbreit & Dobson, 2004), the Behavioral Inhibition and Behavioral Activation Scale (Carver & White, 1994), the Snaith Hamilton Pleasure Scale (Snaith et al., 1995), the Beck Anxiety Inventory (Aaron Beck, Epstein, Brown, & Steer, 1988) and the Depression, Anxiety and Stress Scale (Lovibond & Lovibond, 1995)."
+  },
+  {
+    "construct": "behavioral inhibition and activation",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Inhibition and Behavioral Activation Scale",
+    "population": "MDD participants and healthy controls",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the BDI, the participants also completed the Rosenberg Self-Esteem Scale (Rosenberg, 1965), the Cognitive Behavioral Avoidance Scale (Ottenbreit & Dobson, 2004), the Behavioral Inhibition and Behavioral Activation Scale (Carver & White, 1994), the Snaith Hamilton Pleasure Scale (Snaith et al., 1995), the Beck Anxiety Inventory (Aaron Beck, Epstein, Brown, & Steer, 1988) and the Depression, Anxiety and Stress Scale (Lovibond & Lovibond, 1995)."
+  },
+  {
+    "construct": "pleasure",
+    "normalized_construct": null,
+    "measured_by": "Snaith Hamilton Pleasure Scale",
+    "population": "MDD participants and healthy controls",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the BDI, the participants also completed the Rosenberg Self-Esteem Scale (Rosenberg, 1965), the Cognitive Behavioral Avoidance Scale (Ottenbreit & Dobson, 2004), the Behavioral Inhibition and Behavioral Activation Scale (Carver & White, 1994), the Snaith Hamilton Pleasure Scale (Snaith et al., 1995), the Beck Anxiety Inventory (Aaron Beck, Epstein, Brown, & Steer, 1988) and the Depression, Anxiety and Stress Scale (Lovibond & Lovibond, 1995)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "Beck Anxiety Inventory",
+    "population": "MDD participants and healthy controls",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the BDI, the participants also completed the Rosenberg Self-Esteem Scale (Rosenberg, 1965), the Cognitive Behavioral Avoidance Scale (Ottenbreit & Dobson, 2004), the Behavioral Inhibition and Behavioral Activation Scale (Carver & White, 1994), the Snaith Hamilton Pleasure Scale (Snaith et al., 1995), the Beck Anxiety Inventory (Aaron Beck, Epstein, Brown, & Steer, 1988) and the Depression, Anxiety and Stress Scale (Lovibond & Lovibond, 1995)."
+  },
+  {
+    "construct": "depression, anxiety, and stress",
+    "normalized_construct": null,
+    "measured_by": "Depression, Anxiety and Stress Scale",
+    "population": "MDD participants and healthy controls",
+    "setting": "self-report",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the BDI, the participants also completed the Rosenberg Self-Esteem Scale (Rosenberg, 1965), the Cognitive Behavioral Avoidance Scale (Ottenbreit & Dobson, 2004), the Behavioral Inhibition and Behavioral Activation Scale (Carver & White, 1994), the Snaith Hamilton Pleasure Scale (Snaith et al., 1995), the Beck Anxiety Inventory (Aaron Beck, Epstein, Brown, & Steer, 1988) and the Depression, Anxiety and Stress Scale (Lovibond & Lovibond, 1995)."
+  },
+  {
+    "construct": "cognitive ability",
+    "normalized_construct": null,
+    "measured_by": "Wechsler Abbreviated Intelligence Scale (WASI)",
+    "population": "MDD participants and healthy controls",
+    "setting": "laboratory task",
+    "statistic": "p=.35",
+    "reliability": null,
+    "justification": "Cognitive ability was assessed with the Wechsler Abbreviated Scale of Intelligence - Second Edition (WASI-II)."
+  },
+  {
+    "construct": "reward learning",
+    "normalized_construct": null,
+    "measured_by": "Reward Probabilistic Reversal Learning Task",
+    "population": "MDD participants and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Reward Probabilistic Reversal Learning Task. In this task, subjects chose between two distinct fractal stimuli ( Figure 1a), which were positioned randomly at one of two locations (left and right of the central white dot) on screen."
+  },
+  {
+    "construct": "punishment learning",
+    "normalized_construct": null,
+    "measured_by": "Punishment Probabilistic Reversal Learning Task",
+    "population": "MDD participants and healthy controls",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Punishment Probabilistic Reversal Learning Task. This task was similar to the reward probabilistic reversal learning task except the goal for the participant was to try to avoid choosing the fractal leading to punishment (signified by a red cross overlaying a quarter; Figure 1b)."
+  }
+]

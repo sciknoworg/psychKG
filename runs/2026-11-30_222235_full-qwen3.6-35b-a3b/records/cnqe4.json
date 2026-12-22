@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "depression",
+    "normalized_construct": null,
+    "measured_by": "Depression Anxiety and Stress Scales (DASS-21)",
+    "population": "participants in Study 4",
+    "setting": "online version of the task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the task described above, participants in this study also completed the Depression Anxiety and Stress Scales (DASS-21) 3 and the De Long Gierveld Loneliness Scale (DGLS) 59 ."
+  },
+  {
+    "construct": "loneliness",
+    "normalized_construct": null,
+    "measured_by": "De Long Gierveld Loneliness Scale (DGLS)",
+    "population": "participants in Study 4",
+    "setting": "online version of the task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In addition to the task described above, participants in this study also completed the Depression Anxiety and Stress Scales (DASS-21) 3 and the De Long Gierveld Loneliness Scale (DGLS) 59 ."
+  }
+]

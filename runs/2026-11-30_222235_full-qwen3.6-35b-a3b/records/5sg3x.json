@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "case review duration",
+    "normalized_construct": null,
+    "measured_by": "custom image display and navigation software",
+    "population": "resident pathologists",
+    "setting": "computer monitor during data collection sessions",
+    "statistic": "on average, a participant took 1.9 seconds longer to review a repeated case compared to another participant who reviewed the same case as a novel case [P=0.57].",
+    "reliability": null,
+    "justification": "A custom image display and navigation (zoom, pan) software was used to track the duration of image interpretations, which was logged automatically to a local SQL database that detailed system timestamps relating case opening and case closing commands."
+  },
+  {
+    "construct": "self-reported confidence",
+    "normalized_construct": null,
+    "measured_by": "histology form with six-point Likert scale",
+    "population": "resident pathologists",
+    "setting": "computer monitor during data collection sessions",
+    "statistic": "No statistically significant difference in review time, confidence, or difficulty as a function of whether the case was repeated or novel in a Phase 2 review occurring 9-39 months after initial viewing;",
+    "reliability": null,
+    "justification": "After reviewing each case, participants completed a histology form to document their diagnosis, and they also reported their perception of case difficulty (\"Please rate on the following scale your opinion of the level of diagnostic difficulty of this case\"; six-point Likert scale from very easy to very challenging) and confidence in their diagnosis (\"Please rate on the following scale your confidence in your assessment\"; six-point Likert scale from not at all confident to very confident)."
+  },
+  {
+    "construct": "self-reported difficulty",
+    "normalized_construct": null,
+    "measured_by": "histology form with six-point Likert scale",
+    "population": "resident pathologists",
+    "setting": "computer monitor during data collection sessions",
+    "statistic": "No statistically significant difference in review time, confidence, or difficulty as a function of whether the case was repeated or novel in a Phase 2 review occurring 9-39 months after initial viewing;",
+    "reliability": null,
+    "justification": "After reviewing each case, participants completed a histology form to document their diagnosis, and they also reported their perception of case difficulty (\"Please rate on the following scale your opinion of the level of diagnostic difficulty of this case\"; six-point Likert scale from very easy to very challenging) and confidence in their diagnosis (\"Please rate on the following scale your confidence in your assessment\"; six-point Likert scale from not at all confident to very confident)."
+  }
+]

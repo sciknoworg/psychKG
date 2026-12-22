@@ -1,0 +1,182 @@
+[
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Judgment Bias Task (JBT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "JBT performance was analyzed both in terms of overall noise (i.e., sensitivity) and bias (i.e., differences in criterion based on social group membership)."
+  },
+  {
+    "construct": "criterion",
+    "normalized_construct": null,
+    "measured_by": "Judgment Bias Task (JBT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "JBT performance was analyzed both in terms of overall noise (i.e., sensitivity) and bias (i.e., differences in criterion based on social group membership)."
+  },
+  {
+    "construct": "bias",
+    "normalized_construct": null,
+    "measured_by": "Judgment Bias Task (JBT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "JBT performance was analyzed both in terms of overall noise (i.e., sensitivity) and bias (i.e., differences in criterion based on social group membership)."
+  },
+  {
+    "construct": "noise",
+    "normalized_construct": null,
+    "measured_by": "Judgment Bias Task (JBT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "JBT performance was analyzed both in terms of overall noise (i.e., sensitivity) and bias (i.e., differences in criterion based on social group membership)."
+  },
+  {
+    "construct": "discrimination",
+    "normalized_construct": null,
+    "measured_by": "Judgment Bias Task (JBT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in these studies completed a version of the Judgment Bias Task (JBT; Axt, Nguyen & Nosek, 2018), which is designed to measure discrimination in social judgment."
+  },
+  {
+    "construct": "implicit associations",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in Study 1a completed a seven-block Implicit Association Test (IAT; Greenwald, McGhee & Schwartz, 1998) assessing implicit evaluations of more versus less physically attractive people, with stimuli coming from separate faces pre-rated to vary in physical attractiveness (Ma, Correll & Wittenbrink, 2015)."
+  },
+  {
+    "construct": "physical attractiveness",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in Study 1a completed a seven-block Implicit Association Test (IAT; Greenwald, McGhee & Schwartz, 1998) assessing implicit evaluations of more versus less physically attractive people, with stimuli coming from separate faces pre-rated to vary in physical attractiveness (Ma, Correll & Wittenbrink, 2015)."
+  },
+  {
+    "construct": "political affiliation",
+    "normalized_construct": null,
+    "measured_by": "Implicit Association Test (IAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants in Study 1b completed an IAT measuring implicit identification with Democrats and Republicans (e.g., liberal, conservative, Barack Obama, George Bush)."
+  },
+  {
+    "construct": "racial bias",
+    "normalized_construct": null,
+    "measured_by": "Brief Implicit Association Test (BIAT)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also reported their relative explicit racial preferences and completed a fourblock Brief Implicit Association Test (BIAT;Sriram & Greenwald, 2009) measuring associations between White and Black people with the concepts of danger versus safety (see Appendix B for procedure details and exclusion criteria)."
+  },
+  {
+    "construct": "faith in intuition",
+    "normalized_construct": null,
+    "measured_by": "Faith in Intuition scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ɑ = .82",
+    "justification": "Participants also completed the 12-item Faith in Intuition scale (Epstein, Pacini, Denes-Raj, & Heier, 1996; ɑ = .82, sample item: \"I trust my initial feelings about people\") and the 18item Need for Cognition scale (Cacioppo, Petty & Kao, 1984; ɑ = .88, sample item: \"I find satisfaction in deliberating hard and for long hours\") in a randomized order."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition scale",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": "ɑ = .88",
+    "justification": "Participants also completed the 12-item Faith in Intuition scale (Epstein, Pacini, Denes-Raj, & Heier, 1996; ɑ = .82, sample item: \"I trust my initial feelings about people\") and the 18item Need for Cognition scale (Cacioppo, Petty & Kao, 1984; ɑ = .88, sample item: \"I find satisfaction in deliberating hard and for long hours\") in a randomized order."
+  },
+  {
+    "construct": "internal motivation to avoid prejudice",
+    "normalized_construct": null,
+    "measured_by": "Internal Motivation to Respond Without Prejudice scale (IMS)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants also completed the five-item Internal Motivation to Respond Without Prejudice scale (IMS; Plant & Devine, 1998), adapted to be about treatment of less physically attractive people (e.g., \"I am personally motivated by my beliefs to be non-prejudiced toward less physically attractive people\"; 1= Strongly disagree, 9= Strongly agree)."
+  },
+  {
+    "construct": "racial bias",
+    "normalized_construct": null,
+    "measured_by": "First-Person Shooter Task (FPST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Replicating past work using the FPST, participants displayed a racial bias in criterion, adopting a lower criterion to 'shoot' for Black versus White targets (Correll et al., 2002;Correll et al., 2007)."
+  },
+  {
+    "construct": "sensitivity",
+    "normalized_construct": null,
+    "measured_by": "First-Person Shooter Task (FPST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Sensitivity differed across conditions, F(2,448) = 30.17, p < .001, η 2 p = .12, 95% C.I. [.07, .17]."
+  },
+  {
+    "construct": "criterion",
+    "normalized_construct": null,
+    "measured_by": "First-Person Shooter Task (FPST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Here, lower criterion values mean greater likelihood of making a 'Shoot' versus 'Don't Shoot' response, indicating a bias for Black targets to be shot relative to White targets regardless of whether targets were holding guns versus benign objects."
+  },
+  {
+    "construct": "noise",
+    "normalized_construct": null,
+    "measured_by": "First-Person Shooter Task (FPST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "In contrast, increased time pressure resulted in more noise (i.e., lower sensitivity)."
+  },
+  {
+    "construct": "discrimination",
+    "normalized_construct": null,
+    "measured_by": "First-Person Shooter Task (FPST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "As errors were biased toward erroneously shooting Black versus White targets, or erroneously not shooting White versus Black targets, an increase in time pressure meant an increase in race-based discrimination in decisions to shoot."
+  },
+  {
+    "construct": "bias",
+    "normalized_construct": null,
+    "measured_by": "First-Person Shooter Task (FPST)",
+    "population": null,
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Racial bias in criterion was similar regardless of how much time pressure there was."
+  }
+]

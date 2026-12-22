@@ -1,0 +1,40 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 81.2
+    },
+    "record": {
+      "construct": "pedestrian road-crossing decisions",
+      "normalized_construct": null,
+      "measured_by": "HTC Vive Virtual Reality (VR) headset",
+      "population": "University participants",
+      "setting": "virtual reality experiment",
+      "statistic": null,
+      "reliability": null,
+      "justification": "Standing upright and wearing an HTC Vive Virtual Reality (VR) headset, the participants experienced a VR scene, created in Unity 2018, consisting of a straight two-lane road of total width 5.85 m, with a zebra crossing at the participant's location; see Figure 2 for an illustration. The participants' task was to cross the road as soon as they felt safe to do so, either before or after the car had passed them, by pressing a button on the HTC Vive's controller."
+    }
+  },
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "segments",
+      "score": 87.3
+    },
+    "record": {
+      "construct": "pedestrian road-crossing decisions",
+      "normalized_construct": null,
+      "measured_by": "CAVE-based pedestrian simulator",
+      "population": "University participants",
+      "setting": "CAVE-based pedestrian simulator",
+      "statistic": null,
+      "reliability": null,
+      "justification": "The experiment took place in the University of Leeds HIKER (Highly Immersive Kinematic Experimental Research) lab, a CAVE-based pedestrian simulator with projection on three walls and a 9 m × 4 m floor space on which participants could walk freely, while their head position and orientation was being tracked, for perspective correction and movement recording. The instruction to the participants was to \"cross (or decide not to cross) between the two approaching cars [...] when you feel comfortable to do so, such as you would in real traffic\"."
+    }
+  }
+]

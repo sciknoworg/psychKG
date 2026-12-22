@@ -1,0 +1,12 @@
+[
+  {
+    "construct": "cognitive effort",
+    "normalized_construct": null,
+    "measured_by": "running cost",
+    "population": "27 subjects",
+    "setting": "fMRI scanner",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this paper, we showed how we could compute the cognitive effort of rational inattention models by adopting the running cost method from fMRI data."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "depression symptoms",
+    "normalized_construct": null,
+    "measured_by": "Patient Health Questionnaire-9",
+    "population": "200 participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the main task, participants completed four questionnaires (presented in random order): 1) the Patient Health Questionnaire-9 (PHQ-9) (77), 2) the State-Trait Anxiety Inventory for Adults (STAI) (78), 3) the Revised Life Orientation Test (LOT-R) (79), and the Zanarini Rating Scale for Borderline Personality Disorder (80)."
+  },
+  {
+    "construct": "anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory for Adults",
+    "population": "200 participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the main task, participants completed four questionnaires (presented in random order): 1) the Patient Health Questionnaire-9 (PHQ-9) (77), 2) the State-Trait Anxiety Inventory for Adults (STAI) (78), 3) the Revised Life Orientation Test (LOT-R) (79), and the Zanarini Rating Scale for Borderline Personality Disorder (80)."
+  },
+  {
+    "construct": "optimism",
+    "normalized_construct": null,
+    "measured_by": "Revised Life Orientation Test",
+    "population": "200 participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the main task, participants completed four questionnaires (presented in random order): 1) the Patient Health Questionnaire-9 (PHQ-9) (77), 2) the State-Trait Anxiety Inventory for Adults (STAI) (78), 3) the Revised Life Orientation Test (LOT-R) (79), and the Zanarini Rating Scale for Borderline Personality Disorder (80)."
+  },
+  {
+    "construct": "borderline personality disorder symptoms",
+    "normalized_construct": null,
+    "measured_by": "Zanarini Rating Scale for Borderline Personality Disorder",
+    "population": "200 participants",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "After completing the main task, participants completed four questionnaires (presented in random order): 1) the Patient Health Questionnaire-9 (PHQ-9) (77), 2) the State-Trait Anxiety Inventory for Adults (STAI) (78), 3) the Revised Life Orientation Test (LOT-R) (79), and the Zanarini Rating Scale for Borderline Personality Disorder (80)."
+  }
+]

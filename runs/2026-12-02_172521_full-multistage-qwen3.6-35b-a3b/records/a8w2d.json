@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "sentencing decisions",
+    "normalized_construct": null,
+    "measured_by": "legal sentencing task",
+    "population": null,
+    "setting": null,
+    "statistic": "OR = 1.38",
+    "reliability": null,
+    "justification": "To measure sentencing decisions, participants were instructed to carefully read each case and to indicate a sentence by ruling in favor of the plaintiff or the defendant."
+  },
+  {
+    "construct": "confidence in verdicts",
+    "normalized_construct": null,
+    "measured_by": "legal sentencing task",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 0.243, SE = 0.052, t(3,016) = 4.75, p < .001, 95% CI [0.142, 0.344]",
+    "reliability": null,
+    "justification": "After each ruling, participants also indicated their confidence in the ruling on a scale that ranged from 1 (not confident at all) to 9 (extremely confident)."
+  },
+  {
+    "construct": "damages awarded",
+    "normalized_construct": null,
+    "measured_by": "legal sentencing task",
+    "population": null,
+    "setting": null,
+    "statistic": "β = 1.655, SE = 0.727, t(137.4) = 2.28, p = .024, 95% CI [0.191,3.078]",
+    "reliability": null,
+    "justification": "In case participants ruled in favor of the plaintiff, they were asked to indicate the amount of damages that the plaintiff should be awarded on a scale that ranged from 50% to 100% (in steps of 10%) of the original claim."
+  },
+  {
+    "construct": "physiognomic beliefs",
+    "normalized_construct": null,
+    "measured_by": "physiognomic belief scale",
+    "population": null,
+    "setting": null,
+    "statistic": "r(977) = .200, p < .001",
+    "reliability": "Cronbach's α = .84",
+    "justification": "Next, to measure belief in the visibility of personality traits in facial appearance, participants completed the physiognomic belief scale (Jaeger et al., 2019b)."
+  },
+  {
+    "construct": "reliance on facial stereotypes",
+    "normalized_construct": null,
+    "measured_by": "legal sentencing task",
+    "population": null,
+    "setting": null,
+    "statistic": "OR = 1.38",
+    "reliability": null,
+    "justification": "We created a novel legal sentencing task, tailored to measure reliance on facial stereotypes."
+  }
+]

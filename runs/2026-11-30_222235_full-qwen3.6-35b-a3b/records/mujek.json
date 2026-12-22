@@ -1,0 +1,32 @@
+[
+  {
+    "construct": "risk preference",
+    "normalized_construct": null,
+    "measured_by": "marble task",
+    "population": "n=61 subjects (aged 18-26, m= 20.82)",
+    "setting": "laboratory",
+    "statistic": "m = 51.3%, sem = 0.1%",
+    "reliability": null,
+    "justification": "When they decided to choose safe, they gained five points. When subjects chose the risky option, they could win either 8, 20 or 50 points."
+  },
+  {
+    "construct": "uncertainty",
+    "normalized_construct": null,
+    "measured_by": "marble task",
+    "population": "n=61 subjects (aged 18-26, m= 20.82)",
+    "setting": "laboratory",
+    "statistic": "ρ = 0.45 CI = [0.2, 0.65]",
+    "reliability": null,
+    "justification": "In the uncertainty condition (figure 1b), participants had to learn about the underlying probabilities before deciding."
+  },
+  {
+    "construct": "social influence",
+    "normalized_construct": null,
+    "measured_by": "marble task",
+    "population": "n=61 subjects (aged 18-26, m= 20.82)",
+    "setting": "laboratory",
+    "statistic": "odds_socialrisk = 1.58, CI = [1.44, 1.78]",
+    "reliability": null,
+    "justification": "Social information was presented to the current subject by framing the option that the advisor previously chose on a trial with the same value and probability."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "Sociability",
+    "normalized_construct": null,
+    "measured_by": "Godspeed Questionnaire",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .85",
+    "justification": "We assessed Sociability with three subscales: Warmth (three items; e.g., warm) (Fiske, 2018;Fiske et al., 2002;Meyer & Asbrock, 2018), Animacy (three items; e.g., interactive), and Likeability (two items; e.g., friendly), the latter two subscales taken from the Godspeed Questionnaire (Bartneck et al., 2009), resulting in a total of eight items for the Sociability scale."
+  },
+  {
+    "construct": "Morality",
+    "normalized_construct": null,
+    "measured_by": "Moral Identity Questionnaire",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .78",
+    "justification": "We adapted eight attributions which people high in Moral Identity possess of the German version of the Moral Identity Questionnaire (Aquino & Reed, 2002) based on theoretical considerations, that is, intelligibility and relevance, and chose corresponding antonyms to use for the present study (e.g., ethical)."
+  },
+  {
+    "construct": "Anthropomorphism",
+    "normalized_construct": null,
+    "measured_by": "Godspeed Questionnaire",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": "McDonald's Omega = .88",
+    "justification": "We used five items from the Godspeed Questionnaire (Bartneck et al., 2009) to assess perceived Anthropomorphism of the robots (e.g., humanlike)."
+  },
+  {
+    "construct": "Affinity for Technology Interaction",
+    "normalized_construct": null,
+    "measured_by": "Affinity for Technology Interaction (ATI) Scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the German version of the Affinity for Technology Interaction (ATI) Scale (Franke et al., 2019)."
+  },
+  {
+    "construct": "Need for Cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition (NFC) scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We used the German short version of the Need for Cognition (NFC) scale (Bless et al., 1994), comprising of sixteen items (e.g., I consider finding new solutions to problems a fun activity), to assess NFC."
+  },
+  {
+    "construct": "HEXACO Personality Dimensions",
+    "normalized_construct": null,
+    "measured_by": "HEXACO Personality Inventory",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The HEXACO Personality Inventory (Ashton & Lee, 2009) consists of six scales: Honesty-Humility (H), Emotionality (E), Extraversion (X), Agreeableness (A), guilty when I enrich myself at the cost of others (PS), It makes me angry when others are undeservingly better off than me (VS)), which are rated on a 6-point scale anchored at 1 = not at all and 6 = exactly."
+  },
+  {
+    "construct": "Justice Sensitivity",
+    "normalized_construct": null,
+    "measured_by": "Injustice Sensitivity Scales-8 (USS-8)",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Justice Sensitivity covers four perspectives: Victim Sensitivity, Observer Sensitivity, Beneficiary Sensitivity, and Perpetrator Sensitivity (Beierlein et al., 2014)."
+  },
+  {
+    "construct": "Moral Identity",
+    "normalized_construct": null,
+    "measured_by": "German Moral Identity Scale",
+    "population": null,
+    "setting": "online survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We measured Moral Identity with the German Moral Identity Scale (Aquino & Reed, 2002), which includes two subscales, Internalization and Symbolization."
+  }
+]

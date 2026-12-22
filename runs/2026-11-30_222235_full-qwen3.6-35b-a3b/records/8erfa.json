@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "social discounting",
+    "normalized_construct": null,
+    "measured_by": "social discounting task",
+    "population": "altruists and matched controls",
+    "setting": "fMRI scanning",
+    "statistic": "β=-1.64, SE=.67, CI95%=[-2.96, -.33], p=.015, n=77",
+    "reliability": null,
+    "justification": "We compared altruists to demographically matched typical adults as they completed a social discounting task in which they had the opportunity to make selfish or costly, generous choices (21,22) during fMRI scanning."
+  },
+  {
+    "construct": "psychological illness",
+    "normalized_construct": null,
+    "measured_by": "SCL-90",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants did not have any current psychological illness (e.g., depression, bipolar disorder, psychosis) as assessed by scores above clinical thresholds on the SCL-90 (78) or use of psychotropic medication, did not have any history of head injury followed by 10+ minutes loss of consciousness, or neurological disorder (epilepsy, Tourette's disorder, etc.), did not have previous formal meditation training and/or current meditation practice, did not have any contraindication to safe MRI scanning (e.g., ferrous metal implants, pregnancy), and did not have an IQ score less than 80 as assessed by the Kaufman Brief Intelligence Test -Second Edition (KBIT-2) (79)."
+  },
+  {
+    "construct": "IQ",
+    "normalized_construct": null,
+    "measured_by": "Kaufman Brief Intelligence Test -Second Edition (KBIT-2)",
+    "population": "participants",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "All participants did not have any current psychological illness (e.g., depression, bipolar disorder, psychosis) as assessed by scores above clinical thresholds on the SCL-90 (78) or use of psychotropic medication, did not have any history of head injury followed by 10+ minutes loss of consciousness, or neurological disorder (epilepsy, Tourette's disorder, etc.), did not have previous formal meditation training and/or current meditation practice, did not have any contraindication to safe MRI scanning (e.g., ferrous metal implants, pregnancy), and did not have an IQ score less than 80 as assessed by the Kaufman Brief Intelligence Test -Second Edition (KBIT-2) (79)."
+  },
+  {
+    "construct": "emotional closeness",
+    "normalized_construct": null,
+    "measured_by": "pen/paper questionnaire",
+    "population": "participants",
+    "setting": "pen/paper questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To validate that groups ranked people similarly across social distances, we administered a pen/paper questionnaire that evaluated their emotional closeness towards each nominated social other (#1, #2, #5, #10, #20, #50) and for two strangers of the opposite sex (#100) using a Likert scale (\"How emotionally close do you feel with this person?\" 1 = Not at all; 9 = Very much)."
+  },
+  {
+    "construct": "decision difficulty",
+    "normalized_construct": null,
+    "measured_by": "Post-scan questionnaire",
+    "population": "participants",
+    "setting": "post-scan questionnaire",
+    "statistic": "β=-.004, SE=.001, CI95%=[-.01, -.003], p<.001, n=77",
+    "reliability": null,
+    "justification": "After the scanning session, participants' answers to the $75 magnitude questions (63 trials) during the social discounting task were presented back to them. Participants then rated how difficult each decision was for each trial on a scale from 1 (very easy) to 7 (very difficult)."
+  }
+]

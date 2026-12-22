@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "perceived freedom of choice",
+    "normalized_construct": null,
+    "measured_by": "free-sliding visual analogue scale",
+    "population": null,
+    "setting": null,
+    "statistic": "F(1,26)=10.843, p=0.003",
+    "reliability": null,
+    "justification": "Following each block, participants provided a rating of their perceived level of freedom for the left and right rooms on a free-sliding visual analogue scale with 'Not free' (0) at one end and 'Very free' at the other (10) (Filevich et al., 2013)."
+  },
+  {
+    "construct": "choice bias",
+    "normalized_construct": null,
+    "measured_by": "two-step decision task",
+    "population": null,
+    "setting": null,
+    "statistic": "59% (SE=2%)",
+    "reliability": null,
+    "justification": "We calculated choice bias by the proportion of trials the 2-Choice room was selected over the 1-Choice room."
+  },
+  {
+    "construct": "decision variability",
+    "normalized_construct": null,
+    "measured_by": "discrete (Fréchet) distance",
+    "population": null,
+    "setting": null,
+    "statistic": "M=0.44, S.E.=0.01",
+    "reliability": null,
+    "justification": "We also measured a second, related, factor of decision variability using the discrete (Fréchet) distance equation 3."
+  },
+  {
+    "construct": "changes of mind",
+    "normalized_construct": null,
+    "measured_by": "x-flips",
+    "population": null,
+    "setting": null,
+    "statistic": "M=6.2%, S.E.=0.9",
+    "reliability": null,
+    "justification": "We first calculated trials that contained one or more reversals in direction that occurred along the x-axis in the trajectory, termed 'x-flips' (Dale et al., 2008)."
+  }
+]

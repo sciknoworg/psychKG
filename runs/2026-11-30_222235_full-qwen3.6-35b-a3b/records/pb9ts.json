@@ -1,0 +1,142 @@
+[
+  {
+    "construct": "financial exploitation",
+    "normalized_construct": null,
+    "measured_by": "Older Adult Financial Exploitation Measure (OAFEM)",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To measure financial exploitation, we used the 30-item Older Adult Financial Exploitation Measure (OAFEM, Conrad et al., 2010 ). Each item asks the participant to indicate whether a potential financial exploitation experience occurred at any point during the past twelve months, including the present."
+  },
+  {
+    "construct": "trust in others",
+    "normalized_construct": null,
+    "measured_by": "Trust Game",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess participant's trust in others and fairness preference in economic activities, we used hypothetical questions from the Trust Game (Berg et al., 1995) and the Ultimatum Game (Güth et al., 1982) , respectively."
+  },
+  {
+    "construct": "fairness preference",
+    "normalized_construct": null,
+    "measured_by": "Ultimatum Game",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess participant's trust in others and fairness preference in economic activities, we used hypothetical questions from the Trust Game (Berg et al., 1995) and the Ultimatum Game (Güth et al., 1982) , respectively."
+  },
+  {
+    "construct": "physical health",
+    "normalized_construct": null,
+    "measured_by": "PROMIS global items",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess health, we adopted the physical health and mental health subscales from PROMIS global items (Ader, 2007) as measures of physical health and mental health."
+  },
+  {
+    "construct": "mental health",
+    "normalized_construct": null,
+    "measured_by": "PROMIS global items",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To assess health, we adopted the physical health and mental health subscales from PROMIS global items (Ader, 2007) as measures of physical health and mental health."
+  },
+  {
+    "construct": "perceived decline of everyday cognitive abilities",
+    "normalized_construct": null,
+    "measured_by": "Everyday Cognition Scale",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For psychosocial factors, we used the Everyday Cognition Scale (Farias et al., 2008) to measure perceived decline of everyday cognitive abilities (i.e., memory, language, visuospatial skills, executive function), the Need to Belong Scale (Leary et al., 2013) to measure participants' desire of acceptance and belonging, the Multidimensional Scale of Perceived Social Support (Zimet et al., 1988) to measure participants' subjectively assessed social support, the persuadability subscale and insensitivity to untrustworthiness cues subscales from the two-factor Gullibility Scale (citation) to measure participants' propensity to be persuaded and insensitivity to the presence of untrustworthiness cues."
+  },
+  {
+    "construct": "desire of acceptance and belonging",
+    "normalized_construct": null,
+    "measured_by": "Need to Belong Scale",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For psychosocial factors, we used the Everyday Cognition Scale (Farias et al., 2008) to measure perceived decline of everyday cognitive abilities (i.e., memory, language, visuospatial skills, executive function), the Need to Belong Scale (Leary et al., 2013) to measure participants' desire of acceptance and belonging, the Multidimensional Scale of Perceived Social Support (Zimet et al., 1988) to measure participants' subjectively assessed social support, the persuadability subscale and insensitivity to untrustworthiness cues subscales from the two-factor Gullibility Scale (citation) to measure participants' propensity to be persuaded and insensitivity to the presence of untrustworthiness cues."
+  },
+  {
+    "construct": "subjectively assessed social support",
+    "normalized_construct": null,
+    "measured_by": "Multidimensional Scale of Perceived Social Support",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For psychosocial factors, we used the Everyday Cognition Scale (Farias et al., 2008) to measure perceived decline of everyday cognitive abilities (i.e., memory, language, visuospatial skills, executive function), the Need to Belong Scale (Leary et al., 2013) to measure participants' desire of acceptance and belonging, the Multidimensional Scale of Perceived Social Support (Zimet et al., 1988) to measure participants' subjectively assessed social support, the persuadability subscale and insensitivity to untrustworthiness cues subscales from the two-factor Gullibility Scale (citation) to measure participants' propensity to be persuaded and insensitivity to the presence of untrustworthiness cues."
+  },
+  {
+    "construct": "propensity to be persuaded",
+    "normalized_construct": null,
+    "measured_by": "persuadability subscale from the two-factor Gullibility Scale",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For psychosocial factors, we used the Everyday Cognition Scale (Farias et al., 2008) to measure perceived decline of everyday cognitive abilities (i.e., memory, language, visuospatial skills, executive function), the Need to Belong Scale (Leary et al., 2013) to measure participants' desire of acceptance and belonging, the Multidimensional Scale of Perceived Social Support (Zimet et al., 1988) to measure participants' subjectively assessed social support, the persuadability subscale and insensitivity to untrustworthiness cues subscales from the two-factor Gullibility Scale (citation) to measure participants' propensity to be persuaded and insensitivity to the presence of untrustworthiness cues."
+  },
+  {
+    "construct": "insensitivity to untrustworthiness cues",
+    "normalized_construct": null,
+    "measured_by": "insensitivity to untrustworthiness cues subscale from the two-factor Gullibility Scale",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "For psychosocial factors, we used the Everyday Cognition Scale (Farias et al., 2008) to measure perceived decline of everyday cognitive abilities (i.e., memory, language, visuospatial skills, executive function), the Need to Belong Scale (Leary et al., 2013) to measure participants' desire of acceptance and belonging, the Multidimensional Scale of Perceived Social Support (Zimet et al., 1988) to measure participants' subjectively assessed social support, the persuadability subscale and insensitivity to untrustworthiness cues subscales from the two-factor Gullibility Scale (citation) to measure participants' propensity to be persuaded and insensitivity to the presence of untrustworthiness cues."
+  },
+  {
+    "construct": "emotion regulation of improving or worsening feelings of self/others",
+    "normalized_construct": null,
+    "measured_by": "Emotional Regulation of Others and Self",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also used the Emotional Regulation of Others and Self (citation) to measure emotion regulation of improving or worsening the feelings of self of others and the Emotion Regulation Questionnaire (citation) to measure emotion reappraisal and suppression."
+  },
+  {
+    "construct": "emotion reappraisal and suppression",
+    "normalized_construct": null,
+    "measured_by": "Emotion Regulation Questionnaire",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "We also used the Emotional Regulation of Others and Self (citation) to measure emotion regulation of improving or worsening the feelings of self of others and the Emotion Regulation Questionnaire (citation) to measure emotion reappraisal and suppression."
+  },
+  {
+    "construct": "contextual risk of financial exploitation",
+    "normalized_construct": null,
+    "measured_by": "The Short Form of Financial Exploitation Vulnerability Scale (FEVS-SF)",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "First, in order to capture a second assessment of risk for financial exploitation, we also administered The Short Form of Financial Exploitation Vulnerability Scale (FEVS-SF, Campbell & Lichtenberg, 2021), a nine-item scale to detect contextual risk of financial exploitation."
+  },
+  {
+    "construct": "ability to resist reporting an intuitive response",
+    "normalized_construct": null,
+    "measured_by": "Cognitive Reflection Test",
+    "population": "adults",
+    "setting": "online survey via Qualtrics panels",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Second, we added an additional measure of cognitive function, the Cognitive Reflection Test (Frederick, 2005;Thomson & Oppenheimer, 2016) which measures the ability or disposition to resist reporting an intuitive response that occurs to one first yet may be wrong."
+  }
+]

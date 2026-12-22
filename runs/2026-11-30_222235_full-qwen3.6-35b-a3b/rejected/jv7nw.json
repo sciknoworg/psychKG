@@ -1,0 +1,21 @@
+[
+  {
+    "reason": "justification_not_found",
+    "attempt": 1,
+    "detail": {
+      "found": false,
+      "method": "fuzzy",
+      "score": 77.8
+    },
+    "record": {
+      "construct": "decision conservativeness",
+      "normalized_construct": null,
+      "measured_by": "drift-diffusion model (DDM)",
+      "population": null,
+      "setting": null,
+      "statistic": null,
+      "reliability": null,
+      "justification": "Higher decision thresholds (i.e., weighting accuracy over speed) are typically interpreted as more conservative decision-making [49]."
+    }
+  }
+]

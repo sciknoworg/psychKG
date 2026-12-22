@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "social adjustment",
+    "normalized_construct": null,
+    "measured_by": "Social Responsiveness Scale (SRS-2)",
+    "population": "early adolescents",
+    "setting": "parent-report questionnaires",
+    "statistic": "β=0.05, SE=0.024, p=0.025",
+    "reliability": null,
+    "justification": "These were a publisher approved version of the Social Responsiveness Scale (SRS-2, Constantino, 2013), which measures social adjustment in typical and autistic populations with a focus on social deficits in ASD and the autism-spectrum quotient (AQ, Constantino, 2013), which measures of autistic traits."
+  },
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "autism-spectrum quotient (AQ)",
+    "population": "early adolescents",
+    "setting": "parent-report questionnaires",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These were a publisher approved version of the Social Responsiveness Scale (SRS-2, Constantino, 2013), which measures social adjustment in typical and autistic populations with a focus on social deficits in ASD and the autism-spectrum quotient (AQ, Constantino, 2013), which measures of autistic traits."
+  },
+  {
+    "construct": "cooperation decisions",
+    "normalized_construct": null,
+    "measured_by": "Information Sampling Trust Game",
+    "population": "early adolescents",
+    "setting": "online computer game",
+    "statistic": "The TD group chose to share 32.8 (SD=8.53) trials in the game.",
+    "reliability": null,
+    "justification": "The Information Sampling Trust Game introduced in previous studies (Ma et al., 2020) combines a well-established behavioral economics paradigm known as the single-shot Trust Game (Berg et al., 1995) with sequential information sampling (see Fig. 1)."
+  },
+  {
+    "construct": "information sampling",
+    "normalized_construct": null,
+    "measured_by": "Information Sampling Trust Game",
+    "population": "early adolescents",
+    "setting": "online computer game",
+    "statistic": "TD children sampled on average 15 (SD=9.56) out of 25 tiles and ASD children sampled on average 14.7 (SD=9.88) out of 25 tiles per trial.",
+    "reliability": null,
+    "justification": "To investigate the trustee's reciprocation history, they could uncover up to 25 tiles arranged in a 5x5 grid."
+  }
+]

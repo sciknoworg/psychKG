@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "risky decision making",
+    "normalized_construct": null,
+    "measured_by": "risky decision-making paradigm",
+    "population": "adults recruited online through Prolific",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To test whether sensory prediction errors systematically influence risky decision making, we interleave an established risky decision-making paradigm (26)(27)(28)(29) with auditory stimuli that previous studies (30,31) have shown elicit multiple forms of surprise."
+  },
+  {
+    "construct": "option switching",
+    "normalized_construct": null,
+    "measured_by": "risky decision-making paradigm",
+    "population": "adults recruited online through Prolific",
+    "setting": "online experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Next, we investigated whether surprising sounds influence how likely participants are to repeat choices. We quantified this tendency by computing the percentage of trials in which the same choice (e.g., choosing the safe option) was made on consecutive trials."
+  }
+]

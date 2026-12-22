@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "Autism-Spectrum Quotient",
+    "population": "neurotypical participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha was 0.89 for the AQ, indicating good internal consistency.",
+    "justification": "The AQ is the most well-known questionnaire for measuring autistic traits (Baron-Cohen et al., 2001;Dutch version: Hoekstra, Bartels, Cath & Boomsma, 2008)."
+  },
+  {
+    "construct": "social symptoms of ASD",
+    "normalized_construct": null,
+    "measured_by": "Social Responsiveness Scale - Adult version",
+    "population": "neurotypical participants",
+    "setting": "self-report questionnaire",
+    "statistic": null,
+    "reliability": "Cronbach's alpha for the SRS-A was 0.76 which indicates acceptable internal consistency.",
+    "justification": "The SRS-A measures social symptoms of ASD (Constantino et al., 2003;Dutch version: Noens, De la Marche & Scholte, 2012)."
+  }
+]

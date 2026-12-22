@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "food preference",
+    "normalized_construct": null,
+    "measured_by": "visual analogue scale (VAS)",
+    "population": "adult volunteers",
+    "setting": "online study",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In all trials of Studies 1 and 2, participants rated the food items ('How much would you like to consume this product at this moment?') on a visual analogue scale (VAS) from 0 (not at all) to 100 (very much) (self-paced and without time limit), which was displayed underneath the photo of the food item."
+  },
+  {
+    "construct": "food craving",
+    "normalized_construct": null,
+    "measured_by": "willingness-to-pay (WTP) task",
+    "population": "adult volunteers",
+    "setting": "laboratory task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Study 3 assessed WTP as an incentive-compatible measure of food craving. In each trial, participants indicated their WTP on a slider scale from 0-3 Euro (in 10-cent increments), which was displayed below the food item."
+  },
+  {
+    "construct": "food decision-making",
+    "normalized_construct": null,
+    "measured_by": "online supermarket task (Howe's Grocery)",
+    "population": "adult volunteers",
+    "setting": "online questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Studies 2 and 3, participants performed an online supermarket task following the food choice task. We used Howe's Grocery (https://openscienceonlinegrocery.com/), an online supermarket developed for research purposes (Howe et al., 2022) which allows to investigate food decision-making in a naturalistic setting very similar to many real online grocery shops (Fig. 1D)."
+  },
+  {
+    "construct": "hunger",
+    "normalized_construct": null,
+    "measured_by": "custom rating item",
+    "population": "adult volunteers",
+    "setting": "self-report survey",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Before and after the task, participants rated how hungry they felt (see Supplementary Table S1)."
+  }
+]

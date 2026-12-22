@@ -1,0 +1,42 @@
+[
+  {
+    "construct": "trait anxiety",
+    "normalized_construct": null,
+    "measured_by": "State-Trait Anxiety Inventory for Adults",
+    "population": "adults aged 18 years or older recruited through Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": "mean of 42.32, and an SD of 11.39",
+    "reliability": null,
+    "justification": "To assess we also collected the State-Trait Anxiety Inventory for Adults (Skapinakis, 2014) and the Behavioral Anger Response Questionnaire (Miers et al., 2007). The raw trait anxiety score has a mean of 42.32, and an SD of 11.39; the raw direct anger-approach score has a mean of 8.91, and an SD of 2.33."
+  },
+  {
+    "construct": "trait anger",
+    "normalized_construct": null,
+    "measured_by": "Behavioral Anger Response Questionnaire",
+    "population": "adults aged 18 years or older recruited through Amazon Mechanical Turk",
+    "setting": "online questionnaire",
+    "statistic": "mean of 8.91, and an SD of 2.33",
+    "reliability": null,
+    "justification": "To assess we also collected the State-Trait Anxiety Inventory for Adults (Skapinakis, 2014) and the Behavioral Anger Response Questionnaire (Miers et al., 2007). The raw trait anxiety score has a mean of 42.32, and an SD of 11.39; the raw direct anger-approach score has a mean of 8.91, and an SD of 2.33."
+  },
+  {
+    "construct": "fear",
+    "normalized_construct": null,
+    "measured_by": "continuous scale bar (1-10)",
+    "population": "adults aged 18 years or older recruited through Amazon Mechanical Turk",
+    "setting": "online experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, after making their choices, participants are asked to rate their emotions, by being asked \"How fearful do you feel?\" and \"How angry do you feel?\" by moving a cursor on the screen to match a number that reflects their relative rating of the question. A continuous scale bar ranging from 1 (not angry/fearful at all) to 10 (very angry/fearful) was used for the rating."
+  },
+  {
+    "construct": "anger",
+    "normalized_construct": null,
+    "measured_by": "continuous scale bar (1-10)",
+    "population": "adults aged 18 years or older recruited through Amazon Mechanical Turk",
+    "setting": "online experimental task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Finally, after making their choices, participants are asked to rate their emotions, by being asked \"How fearful do you feel?\" and \"How angry do you feel?\" by moving a cursor on the screen to match a number that reflects their relative rating of the question. A continuous scale bar ranging from 1 (not angry/fearful at all) to 10 (very angry/fearful) was used for the rating."
+  }
+]

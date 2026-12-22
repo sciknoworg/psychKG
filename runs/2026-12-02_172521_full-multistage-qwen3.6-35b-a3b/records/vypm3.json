@@ -1,0 +1,52 @@
+[
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "Risky Decision Making Task",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": "online testing session on Qualtrics and Zoom",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Participants completed an economic decision making task consisting of different choice options varying in monetary payout and odds of winning, which has been used in previous studies to quantify individuals' risk preferences in adult (Chung et al., 2015;Levy et al., 2010;Sip et al., 2015;Tymula et al., 2012, Powers et al., 2018 and adolescent samples (Tymula et al., 2012, Powers et al., 2018."
+  },
+  {
+    "construct": "prosocial motives",
+    "normalized_construct": null,
+    "measured_by": "Risky Decision Making Task",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": "online testing session on Qualtrics and Zoom",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Young adults were willing to shield their friends from unwanted risks even when no monetary incentive was on the line."
+  },
+  {
+    "construct": "risk preferences",
+    "normalized_construct": null,
+    "measured_by": "modified expected utility model",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "We modeled the adjudication between one's own and friend's outcome with a modified expected utility model and characterized age-related changes with Generalized Additive Models."
+  },
+  {
+    "construct": "beliefs about peer preferences",
+    "normalized_construct": null,
+    "measured_by": "modified expected utility model",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "a friend was estimated from the Friend Predicted condition with the original model, representing one's assumed friend's baseline risk preference."
+  },
+  {
+    "construct": "prosocial motives",
+    "normalized_construct": null,
+    "measured_by": "modified expected utility model",
+    "population": "typically developing friend dyads (N=128, 12.0-22.8 years)",
+    "setting": null,
+    "statistic": null,
+    "reliability": null,
+    "justification": "Weightfriend (w) represents how much one's utility is based on one's own outcome in contrast to how much one incorporates their estimation of their friend's outcome and is bounded between 0 and 1. The larger it is, the more the participant values the utility of their friend's outcome relative to their own."
+  }
+]

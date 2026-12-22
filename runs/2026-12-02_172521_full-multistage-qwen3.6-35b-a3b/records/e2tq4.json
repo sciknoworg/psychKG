@@ -1,0 +1,22 @@
+[
+  {
+    "construct": "working memory capacity",
+    "normalized_construct": null,
+    "measured_by": "operation span task",
+    "population": "participants from the Heidelberg Psychology Department",
+    "setting": "laboratory session",
+    "statistic": "80 % (SD = 11 %)",
+    "reliability": "α = .88",
+    "justification": "We measured working memory capacity (WMC) with the operation span task (Turner & Engle, 1989), following the recommendations for partial scoring by Conway et al. (2005)."
+  },
+  {
+    "construct": "need for cognition",
+    "normalized_construct": null,
+    "measured_by": "Need for Cognition (NFC) scale",
+    "population": "participants from the Heidelberg Psychology Department",
+    "setting": "laboratory session",
+    "statistic": "2.94 (SD = 0.94)",
+    "reliability": "α = .88",
+    "justification": "We assessed participants' disposition to engage in critical thinking with the need for cognition (NFC) scale of the Rational-Experiential Inventory (REI; Epstein et al., 1996; Keller et al., 2000)."
+  }
+]

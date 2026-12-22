@@ -1,0 +1,82 @@
+[
+  {
+    "construct": "attention allocation",
+    "normalized_construct": null,
+    "measured_by": "Multiple-Object-Tracking task (MOT)",
+    "population": "online participants recruited from Prolific Academic",
+    "setting": "computer-based dual-task experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we propose that individuals divide a limited pool of attentional resources, referred to as resource capacity (G), between the DRT and the MOT task."
+  },
+  {
+    "construct": "attention allocation",
+    "normalized_construct": null,
+    "measured_by": "Detection Response Task (DRT)",
+    "population": "online participants recruited from Prolific Academic",
+    "setting": "computer-based dual-task experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In Experiment 2, we propose that individuals divide a limited pool of attentional resources, referred to as resource capacity (G), between the DRT and the MOT task."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Multiple-Object-Tracking task (MOT)",
+    "population": "online participants recruited from Prolific Academic",
+    "setting": "computer-based dual-task experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Paired alongside this visual DRT, Innes et al. (2021) used the Multiple Object Tracking task (MOT;Pylyshyn and Storm, 1988) to manipulate cognitive load."
+  },
+  {
+    "construct": "cognitive load",
+    "normalized_construct": null,
+    "measured_by": "Detection Response Task (DRT)",
+    "population": "online participants recruited from Prolific Academic",
+    "setting": "computer-based dual-task experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The DRT has been extensively used in driving research where it is a stimulus-response task that indexes residual cognitive resources (Strayer et al., 2017;Strayer & Drews, 2007)."
+  },
+  {
+    "construct": "workload",
+    "normalized_construct": null,
+    "measured_by": "Multiple-Object-Tracking task (MOT)",
+    "population": "online participants recruited from Prolific Academic",
+    "setting": "computer-based dual-task experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Workload is manipulated by increasing the number of dots to track where the motion of the target dots is random and could overlap with distractors."
+  },
+  {
+    "construct": "workload",
+    "normalized_construct": null,
+    "measured_by": "Detection Response Task (DRT)",
+    "population": "online participants recruited from Prolific Academic",
+    "setting": "computer-based dual-task experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "In this dual DRT-MOT design, Innes et al. (2021) found that the visual DRT was sensitive to changes in MOT workload."
+  },
+  {
+    "construct": "dual-task performance",
+    "normalized_construct": null,
+    "measured_by": "Multiple-Object-Tracking task (MOT)",
+    "population": "online participants recruited from Prolific Academic",
+    "setting": "computer-based dual-task experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across two experiments, decision-makers are placed in an environment where they must simultaneously complete two tasks; the Multiple Object-Tracking task (MOT: Pylyshyn & Storm, 1988) and a Detection Response Task (DRT, ISO:17488, 2016)."
+  },
+  {
+    "construct": "dual-task performance",
+    "normalized_construct": null,
+    "measured_by": "Detection Response Task (DRT)",
+    "population": "online participants recruited from Prolific Academic",
+    "setting": "computer-based dual-task experiment",
+    "statistic": null,
+    "reliability": null,
+    "justification": "Across two experiments, decision-makers are placed in an environment where they must simultaneously complete two tasks; the Multiple Object-Tracking task (MOT: Pylyshyn & Storm, 1988) and a Detection Response Task (DRT, ISO:17488, 2016)."
+  }
+]

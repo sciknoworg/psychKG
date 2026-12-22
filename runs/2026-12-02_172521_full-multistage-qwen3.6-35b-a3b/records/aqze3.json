@@ -1,0 +1,62 @@
+[
+  {
+    "construct": "cooperation decisions",
+    "normalized_construct": null,
+    "measured_by": "Information Sampling Trust Game",
+    "population": "early adolescents (aged 8-12)",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Information Sampling Trust Game introduced in previous studies (Ma et al., 2020) combines a well-established behavioral economics paradigm known as the single-shot Trust Game (Berg et al., 1995) with sequential information sampling (see Fig. 1)."
+  },
+  {
+    "construct": "information sampling",
+    "normalized_construct": null,
+    "measured_by": "Information Sampling Trust Game",
+    "population": "early adolescents (aged 8-12)",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "The Information Sampling Trust Game introduced in previous studies (Ma et al., 2020) combines a well-established behavioral economics paradigm known as the single-shot Trust Game (Berg et al., 1995) with sequential information sampling (see Fig. 1)."
+  },
+  {
+    "construct": "trustworthiness",
+    "normalized_construct": null,
+    "measured_by": "Information Sampling Trust Game",
+    "population": "early adolescents (aged 8-12)",
+    "setting": "online computer task",
+    "statistic": null,
+    "reliability": null,
+    "justification": "To investigate the trustee's reciprocation history, they could uncover up to 25 tiles arranged in a 5x5 grid. They were told that if the tile turned green upon clicking on it, the trustee reciprocated in that past game (i.e., shared back), while a red tile indicated the trustee's decision to defect (i.e., kept)."
+  },
+  {
+    "construct": "social skills",
+    "normalized_construct": null,
+    "measured_by": "Social Responsiveness Scale (SRS-2)",
+    "population": "early adolescents (aged 8-12)",
+    "setting": "parent-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These were a publisher approved version of the Social Responsiveness Scale (SRS-2, Constantino, 2013), which measures social adjustment in typical and autistic populations with a focus on social deficits in ASD and the autism-spectrum quotient (AQ, Constantino, 2013), which measures of autistic traits."
+  },
+  {
+    "construct": "social deficits",
+    "normalized_construct": null,
+    "measured_by": "Social Responsiveness Scale (SRS-2)",
+    "population": "early adolescents (aged 8-12)",
+    "setting": "parent-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These were a publisher approved version of the Social Responsiveness Scale (SRS-2, Constantino, 2013), which measures social adjustment in typical and autistic populations with a focus on social deficits in ASD and the autism-spectrum quotient (AQ, Constantino, 2013), which measures of autistic traits."
+  },
+  {
+    "construct": "autistic traits",
+    "normalized_construct": null,
+    "measured_by": "autism-spectrum quotient (AQ)",
+    "population": "early adolescents (aged 8-12)",
+    "setting": "parent-report questionnaire",
+    "statistic": null,
+    "reliability": null,
+    "justification": "These were a publisher approved version of the Social Responsiveness Scale (SRS-2, Constantino, 2013), which measures social adjustment in typical and autistic populations with a focus on social deficits in ASD and the autism-spectrum quotient (AQ, Constantino, 2013), which measures of autistic traits."
+  }
+]
