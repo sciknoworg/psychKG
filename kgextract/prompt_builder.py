@@ -2,48 +2,40 @@
 
 Templates are plain text files using ``$name`` placeholders
 (``string.Template``), so JSON braces in a template need no escaping.
-Available placeholders:
+
+System template (rendered once, identical for every paper of a run):
 
     $domain_name, $domain_description   from config.domain
-    $record_description                  the schema's top-level description
-                                         (what one record is)
-    $required_fields                     bullet list of the schema's required fields
-    $conditional_fields                  bullet list of the optional fields
-    $field_spec                          both in one list, labelled (required)/(optional)
-    $output_example                      JSON example generated from the schema
-    $title                               paper title
-    $paper_text                          paper text: the full (possibly truncated)
-                                         text, or retrieved chunks when
-                                         retrieval is enabled
+    $extraction_schema                  complete JSON Schema of the answer,
+                                        generated from the response model
 
-The templates use XML-style sections (<Role>, <Task-Description>,
-<Required-Fields>, <Conditional-Fields>, <Critical-Rules>, <Default>,
-<Response-Format>, <Article>); the section names are only a convention of
-the template files, the code does not parse them.
+User template (rendered per paper):
 
-The field lists and ``$output_example`` come from the schema's field
-descriptions and examples, so changing the schema updates the prompt; only
-fields the LLM fills are included (``normalized_construct`` is not).
+    $title                              paper title
+    $paper_text                         paper text: the full (possibly truncated)
+                                        text, or retrieved chunks when
+                                        retrieval is enabled
+
+A placeholder used in the wrong template raises a KeyError.
+
+The property descriptions, types and examples reach the LLM only through
+``$extraction_schema``, which is ``response_model.model_json_schema()``,
+unmodified, so changing the Pydantic classes updates the prompt.
 """
 
 from __future__ import annotations
 
 import json
-import typing
+import re
 from dataclasses import dataclass, field
 from string import Template
-from typing import TYPE_CHECKING, Any, Optional
-
-from pydantic import BaseModel
+from typing import TYPE_CHECKING, Optional
 
 from .config import Config
-from .schemas import ExtractionRecord
-from .schemas.base import CONTEXT_SUFFIX, ITEM_CONTEXT_KEY
+from .schemas import BaseResponse
 
 if TYPE_CHECKING:
     from .retrieval import Chunk, Retriever
-
-QUOTE_PLACEHOLDER = "<verbatim text from the article>"
 
 
 @dataclass
@@ -53,10 +45,10 @@ class PaperContext:
     title: str
     text: str                 # inserted as $paper_text
     full_text: str            # complete paper text, used for grounding checks
-    truncated: bool           # full-text mode: text was cut at max_paper_chars
+    truncated: bool           # full-text mode: text was cut to fit the limit
     n_chars: int              # length of the full paper text
     chunks: Optional[list["Chunk"]] = None   # retrieval mode: chunks in the prompt
-    meta: dict = field(default_factory=dict)
+    meta: dict = field(default_factory=dict) # "coverage": which sections/tables were given
 
 
 @dataclass
@@ -87,24 +79,39 @@ class BuiltPrompt:
         return self.context.n_chars
 
 
-def render_paper_text(paper: dict, include_tables: bool = True,
-                      include_back_matter: bool = True) -> str:
-    """Flatten paper.json into readable text with markdown-style headings."""
-    parts: list[str] = []
+def paper_parts(paper: dict, include_tables: bool = True,
+                include_back_matter: bool = True) -> list[tuple[str, str, str]]:
+    """The paper as (kind, label, text) parts in prompt order; kind is
+    "abstract", "section" or "table" (tables and figures)."""
+    parts: list[tuple[str, str, str]] = []
     if paper.get("abstract"):
-        parts.append("## Abstract\n" + paper["abstract"])
+        parts.append(("abstract", "Abstract", "## Abstract\n" + paper["abstract"]))
     for sec in paper.get("sections", []):
         if sec.get("part") == "back" and not include_back_matter:
             continue
         heading = sec.get("heading") or ("Appendix" if sec.get("part") == "back" else "Section")
-        parts.append(f"## {heading}\n{sec['text']}")
+        parts.append(("section", heading, f"## {heading}\n{sec['text']}"))
     if include_tables:
         for fig in paper.get("figures", []):
             title = " ".join(x for x in (fig.get("heading"), fig.get("label")) if x) \
                 or fig.get("type", "figure").title()
             body = "\n".join(x for x in (fig.get("caption"), fig.get("content")) if x)
-            parts.append(f"## [{fig.get('type', 'figure').title()}] {title}\n{body}")
-    return "\n\n".join(parts)
+            parts.append(("table", title, f"## [{fig.get('type', 'figure').title()}] {title}\n{body}"))
+    return parts
+
+
+def render_paper_text(paper: dict, include_tables: bool = True,
+                      include_back_matter: bool = True) -> str:
+    """Flatten paper.json into readable text with markdown-style headings."""
+    return "\n\n".join(t for _k, _l, t in paper_parts(paper, include_tables, include_back_matter))
+
+
+def _typographic_quotes(text: str) -> str:
+    """Replace plain double quotes by “ and ”. A model that copies a plain one
+    into its answer without escaping it ends the JSON string; constrained
+    decoding then only allows whitespace, which it repeats up to the token
+    limit. The evidence check treats all kinds of double quotes as equal."""
+    return re.sub(r'(^|[\s(\[{/\-–—])"', r"\1“", text).replace('"', "”")
 
 
 def _truncate(text: str, limit: int) -> tuple[str, bool]:
@@ -116,117 +123,88 @@ def _truncate(text: str, limit: int) -> tuple[str, bool]:
     return text[:cut], True
 
 
-def field_spec(schema: type[ExtractionRecord], names: list[str],
-               required: Optional[bool] = None, labels: bool = True) -> str:
-    """Bullet list ``- name: description (e.g. "example")`` for the prompt.
+def fit_parts(parts: list[tuple[str, str, str]], limit: int) -> tuple[str, dict]:
+    """The paper text within ``limit`` characters, and what of it is given.
 
-    ``required=True/False`` keeps only required / optional fields (for the
-    <Required-Fields> and <Conditional-Fields> sections); ``labels`` adds
-    "(required)"/"(optional)" after the name for a single combined list.
-    """
-    lines = []
-    for name in names:
-        f = schema.model_fields[name]
-        if required is not None and f.is_required() != required:
-            continue
-        tag = f" ({'required' if f.is_required() else 'optional'})" if labels else ""
-        desc = f.description or ""
-        if f.examples:
-            desc += f" (e.g. {json.dumps(f.examples[0], ensure_ascii=False)})"
-        lines.append(f"- {name}{tag}: {desc}".rstrip())
-    return "\n".join(lines) or "- (none)"
-
-
-def field_values(schema: type[ExtractionRecord], names: list[str]) -> dict:
-    """Template values for a field list: $field_spec, $required_fields, $conditional_fields."""
-    return {
-        "field_spec": field_spec(schema, names),
-        "required_fields": field_spec(schema, names, required=True, labels=False),
-        "conditional_fields": field_spec(schema, names, required=False, labels=False),
+    Tables come last in the paper text but often hold the statistics, so
+    when the paper is too long the text before them is cut first; tables
+    are cut only if they alone exceed the limit. Coverage lists every part
+    that was cut or left out."""
+    sep = "\n\n"
+    body = [p for p in parts if p[0] != "table"]
+    tables = [p for p in parts if p[0] == "table"]
+    table_text = sep.join(t for _k, _l, t in tables)
+    body_text = sep.join(t for _k, _l, t in body)
+    full = sep.join(x for x in (body_text, table_text) if x)
+    if len(full) <= limit:
+        given = full
+    elif len(table_text) + len(sep) < limit * 0.5:          # keep all tables, cut the text
+        given = sep.join(x for x in (_truncate(body_text, limit - len(table_text) - len(sep))[0],
+                                     table_text) if x)
+    else:                                                   # tables are too long themselves
+        given = _truncate(full, limit)[0]
+    def status(t: str) -> str:            # "cut": its heading line made it in, the rest not all
+        return "full" if t in given else "cut" if t.split("\n", 1)[0] + "\n" in given else "omitted"
+    given_parts = [(k, label, status(t)) for k, label, t in parts]
+    coverage = {
+        "chars_given": len(given), "chars_total": len(full),
+        "sections": f"{sum(k != 'table' and s == 'full' for k, _l, s in given_parts)}/{len(body)}",
+        "tables": f"{sum(k == 'table' and s == 'full' for k, _l, s in given_parts)}/{len(tables)}",
+        "not_given_in_full": [{"kind": k, "label": label, "status": s}
+                              for k, label, s in given_parts if s != "full"],
     }
-
-
-def _item_model(annotation: Any) -> Optional[type[BaseModel]]:
-    """The object model inside ``Optional[list[Model]]``, if any."""
-    for arg in typing.get_args(annotation):
-        found = _item_model(arg)
-        if found:
-            return found
-    if isinstance(annotation, type) and issubclass(annotation, BaseModel):
-        return annotation
-    return None
-
-
-def _item_example(model: type[BaseModel]) -> dict:
-    return {n: (QUOTE_PLACEHOLDER if n == ITEM_CONTEXT_KEY
-                else f.examples[0] if f.examples else "...")
-            for n, f in model.model_fields.items()}
-
-
-def example_record(schema: type[ExtractionRecord], names: list[str]) -> dict:
-    """One example record: field examples where the schema has them; for an
-    optional field without an example, null (and null for its context)."""
-    example: dict[str, Any] = {}
-    for name in names:
-        f = schema.model_fields[name]
-        item = _item_model(f.annotation)
-        if f.examples:
-            example[name] = f.examples[0]
-        elif item is not None:
-            example[name] = [_item_example(item)]
-        elif name.endswith(CONTEXT_SUFFIX) and name[:-len(CONTEXT_SUFFIX)] in schema.model_fields:
-            example[name] = None   # filled below if its value has an example
-        else:
-            example[name] = "..." if f.is_required() else None
-    for value_field, ctx in schema.context_pairs():
-        if example.get(value_field) is not None and ctx in example:
-            example[ctx] = QUOTE_PLACEHOLDER
-    return example
+    return given, coverage
 
 
 class PromptBuilder:
-    def __init__(self, cfg: Config, schema: type[ExtractionRecord],
+    def __init__(self, cfg: Config, response_model: type[BaseResponse],
                  retriever: Optional["Retriever"] = None):
         self.cfg = cfg
-        self.schema = schema
         self.retriever = retriever
-        self.system_template = self._load(cfg.domain.system_prompt)
         self.user_template = self._load(cfg.domain.user_prompt)
-        names = schema.llm_field_names()
-        self.field_values = field_values(schema, names)
-        self.output_example = json.dumps({"records": [example_record(schema, names)]},
-                                         ensure_ascii=False, indent=2)
+        self.system_prompt = self._load(cfg.domain.system_prompt).substitute(
+            domain_name=cfg.domain.name,
+            domain_description=cfg.domain.description,
+            extraction_schema=json.dumps(response_model.model_json_schema(),
+                                         ensure_ascii=False, indent=2))
 
     def _load(self, path) -> Template:
         return Template(self.cfg.resolve(path).read_text(encoding="utf-8").strip())
 
     # ---- paper text --------------------------------------------------------
+    def paper_char_limit(self) -> int:
+        """``prompt.max_paper_chars``, lowered to fit ``llm.context_window``
+        if one is set: the window minus the output tokens, the system prompt
+        and the user template, at ``prompt.chars_per_token``."""
+        limit = self.cfg.prompt.max_paper_chars
+        window = self.cfg.llm.context_window
+        if window:
+            fixed = len(self.system_prompt) + len(self.user_template.template)
+            tokens = window - (self.cfg.llm.max_output_tokens or 0) - 100   # chat formatting
+            limit = min(limit, int(tokens * self.cfg.prompt.chars_per_token) - fixed)
+            if limit <= 0:
+                raise ValueError("llm.context_window leaves no room for the paper text")
+        return limit
+
     def context(self, paper: dict) -> PaperContext:
-        """Full text (cut at max_paper_chars) or, with retrieval, the top chunks."""
-        full_text = render_paper_text(paper, self.cfg.prompt.include_tables,
-                                      self.cfg.prompt.include_back_matter)
+        """Full text (cut to fit, see ``fit_parts``) or, with retrieval, the top chunks."""
+        parts = paper_parts(paper, self.cfg.prompt.include_tables, self.cfg.prompt.include_back_matter)
+        full_text = "\n\n".join(t for _k, _l, t in parts)
         title = (paper.get("metadata") or {}).get("title") or "(untitled)"
         if self.retriever is not None:
             got = self.retriever.retrieve(paper)
             return PaperContext(paper["paper_id"], title, got.text, full_text, False,
                                 len(full_text), chunks=got.chunks, meta={"retrieval": got.meta})
-        text, truncated = _truncate(full_text, self.cfg.prompt.max_paper_chars)
-        return PaperContext(paper["paper_id"], title, text, full_text, truncated, len(full_text))
-
-    def _base_values(self, ctx: PaperContext) -> dict:
-        return {
-            "domain_name": self.cfg.domain.name,
-            "domain_description": self.cfg.domain.description,
-            "record_description": self.schema.record_description,
-            "title": ctx.title,
-            "paper_text": ctx.text,
-        }
+        text, coverage = fit_parts(parts, self.paper_char_limit())
+        return PaperContext(paper["paper_id"], title, text, full_text,
+                            coverage["chars_given"] < coverage["chars_total"], len(full_text),
+                            meta={"coverage": coverage})
 
     def build(self, paper: dict, ctx: Optional[PaperContext] = None) -> BuiltPrompt:
         ctx = ctx or self.context(paper)
-        values = {**self._base_values(ctx), **self.field_values,
-                  "output_example": self.output_example}
-        messages = [{"role": "system", "content": self.system_template.substitute(values)},
-                    {"role": "user", "content": self.user_template.substitute(values)}]
+        user_prompt = self.user_template.substitute(title=_typographic_quotes(ctx.title),
+                                                    paper_text=_typographic_quotes(ctx.text))
+        messages = [{"role": "system", "content": self.system_prompt},
+                    {"role": "user", "content": user_prompt}]
         return BuiltPrompt(ctx, messages,
                            meta={"prompt_chars": sum(len(m["content"]) for m in messages)})
